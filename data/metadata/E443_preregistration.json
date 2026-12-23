@@ -1,0 +1,52 @@
+{
+  "frozen_utc": "2026-10-09T13:25:42.560154+00:00",
+  "bindings": {
+    "experiments/E443_HIGHER_RESOLUTION_FIXED_TRACE_VIEW_PROTOCOL.md": "27a914ef87cebff8f1e2c7355b0bc56c6afa458143fb8bac83250515afee583a",
+    "tools/E443_fixed_projection.py": "2ef145b38cf600ec3d9f0b3586f63727d2ce90e60e28037b2d3d5988363d821a",
+    "tests/test_E443_fixed_projection.py": "7105396330315ae1407ad09b054a9ee26c6b70f0c7eb5c8814a28cebfffe7510",
+    "tools/E439_display_coordinates.py": "0d5d3729457a77d69f94f8c72b14dfd14058eb236e0842707264d29b5cda56f9",
+    "tests/test_E439_display_coordinates.py": "148158fb889f56a21a3c5f2b7c0434fd5a3becd0bca039904cb40ce898652b97",
+    "src/imaging/annotation_geometry.py": "c3f9078af173936967d4446ad8605e3fc2252949ba62087a3d8c76ba513289e6",
+    "tests/test_annotation_geometry.py": "07e0b26e7e504371baa2628c5675c58755631f7442e429745b9f621c3b86ec2b",
+    "tools/prepare_E443_high_resolution_alignment.py": "d4488b2f8be1dd31a53fb81a9892014393bf0ebdf7ddabf4e3116c66c1f6dd3a",
+    "tools/verify_E443_high_resolution_alignment.py": "8272383301fdb925c68edeacc70909f3250abcb3e44fc3167da72c51120bf7cd",
+    "tools/register_E443_high_resolution_view.py": "1a4ee4d140b8b13e12d9b84c45c16e6ac5d05d33f82bad0bd183d70cb5376ff3",
+    "tools/freeze_E443_prepared_display.py": "43ce8e40361f7474ade2e3b4aafcb34a1e3239c104d4cef917d4a29dbbdb333d",
+    "data/raw/E440_Yale_TRAIN/foldout.jpg": "4b08afeee514691b0a511099ca299aed544d6fd1782b7dee8df163dfc06354ed",
+    "results/E442/v1/original_frame_candidate.json": "affd8bfc5c9039d961997ceffba7167abb31b4606a724861b98ed813807b4a10",
+    "results/E442/v1/fitted_candidate.npz": "ae3014ca54c57343020158242d2474ff3ba1e0c6ae839b76fa73a47c6a87a712",
+    "results/E442/v1/working_frames.json": "9d41d12985b3ca84b3a7067505812f1b0d2f98c800b885f41150f1ec78f65b1b",
+    "results/E442/retention_validation.json": "f8f0923526b761ed35aeeaed88bbe052cbd2648966bdc354fc064936ae9f8790",
+    "results/E438/v1/mapped_records.json": "24738923d630e749828856785999127865f3841148df6413897cf2a0be310fd4",
+    "results/E438/v1/fixed_future_view_plan.json": "deccab91424d6c504d605b7ad596f72398e7aea53c2efad7f44ca98661bb7d27",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "source_path": "data/raw/E440_Yale_TRAIN/foldout.jpg",
+  "institutional_size": [
+    7925,
+    7268
+  ],
+  "viewer_context_box": [
+    1296,
+    802,
+    1395,
+    898
+  ],
+  "selected_id": 1,
+  "source_index": 0,
+  "display_scale": 3,
+  "line_color": [
+    255,
+    0,
+    255
+  ],
+  "line_width": 2,
+  "maximum_views": 2,
+  "minimum_local_check_points": 3,
+  "local_median_limit": 1,
+  "local_p95_limit": 3,
+  "no_transform_refit_or_candidate_change": true
+}

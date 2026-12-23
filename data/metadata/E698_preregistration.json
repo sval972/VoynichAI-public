@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-15T23:02:11.415080+00:00",
+  "bindings": {
+    "experiments/E698_SOFT_BOUNDARY_MARGINAL_PROTOCOL.md": "9c6bce223d65229c451c86effe374e335e8f65219609b5ee99f5a8c519f13854",
+    "tools/register_E698_soft_boundaries.py": "b379f780b53c817cfaccb8a8c77b30c2abae63f704ada23ab987afab51f01299",
+    "results/E697/report_artifact_manifest.json": "3bf3326344c4b8b967b2cfd676064e825920769939a49bb38649c4a1d5b29983",
+    "src/statistics/exact_char_prior.py": "769315130ed4c741811a3283095bba8724ca08660b855699b9fb96e96ca469cc",
+    "tools/E695_independent_literal_oracle.py": "445f8de995b8fc029974b351543ac52f09f70c94b8175cbb1bca03b4cc0baf47"
+  },
+  "seed": 698,
+  "cases": 1024,
+  "lengths": [
+    1,
+    8
+  ],
+  "log_agreement_tolerance": 1e-10,
+  "stress_lengths": [
+    64,
+    4096
+  ],
+  "sourcefree_only": true,
+  "before_boundary_code": true
+}

@@ -1,0 +1,147 @@
+{
+  "utc": "2026-10-19T18:26:31.712095+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 47,
+  "cases": [
+    "static_plain",
+    "static_annotated",
+    "static_comment",
+    "static_multiple",
+    "static_chain",
+    "static_compound",
+    "static_nested",
+    "static_conditional",
+    "static_load",
+    "static_attribute",
+    "static_dynamic",
+    "static_escape",
+    "static_unicode",
+    "static_triple",
+    "static_parentheses",
+    "static_augassign",
+    "static_delete",
+    "static_fstring",
+    "static_no_terminal_LF",
+    "bad_utf8",
+    "raw_bound",
+    "binding_cap",
+    "syntax_or_lexical_refusal_not_executed",
+    "query_good",
+    "query_single_terminator",
+    "query_nonzero_last_error_on_success",
+    "query_count_zero",
+    "query_count_bool",
+    "query_count_oversize",
+    "query_short_buffer",
+    "query_empty_mapping",
+    "query_unterminated",
+    "query_surrogate",
+    "query_multiple",
+    "query_wrong",
+    "handle_type_write19_close_oracle",
+    "probe_invalid_handle",
+    "probe_null_handle",
+    "probe_wrong_type",
+    "probe_float_type",
+    "probe_short_write",
+    "probe_float_write_count",
+    "probe_write_failure",
+    "probe_close_failure",
+    "no_open_or_write_before_mapping_identity",
+    "other_path",
+    "other_bytes"
+  ],
+  "logical_worker_cases": [
+    {
+      "variant": "good",
+      "P1": "STATIC_VERSION_LITERAL_AGREES",
+      "P2": "SPECIFIC_NUL_MAPPING_CHARACTER_SINK_VERIFIED"
+    },
+    {
+      "variant": "multiple_version",
+      "P1": "NOT_READY",
+      "P2": "SPECIFIC_NUL_MAPPING_CHARACTER_SINK_VERIFIED"
+    },
+    {
+      "variant": "same_metadata",
+      "P1": "STATIC_VERSION_LITERAL_AGREES",
+      "P2": "SPECIFIC_NUL_MAPPING_CHARACTER_SINK_VERIFIED"
+    },
+    {
+      "variant": "dynamic_version",
+      "P1": "NOT_READY",
+      "P2": "SPECIFIC_NUL_MAPPING_CHARACTER_SINK_VERIFIED"
+    },
+    {
+      "variant": "wrong_mapping",
+      "P1": "STATIC_VERSION_LITERAL_AGREES",
+      "P2": "NOT_READY"
+    },
+    {
+      "variant": "multiple_mapping",
+      "P1": "STATIC_VERSION_LITERAL_AGREES",
+      "P2": "NOT_READY"
+    },
+    {
+      "variant": "query_failure",
+      "P1": "STATIC_VERSION_LITERAL_AGREES",
+      "P2": "NOT_READY"
+    },
+    {
+      "variant": "wrong_type",
+      "P1": "STATIC_VERSION_LITERAL_AGREES",
+      "P2": "NOT_READY"
+    },
+    {
+      "variant": "invalid_handle",
+      "P1": "STATIC_VERSION_LITERAL_AGREES",
+      "P2": "NOT_READY"
+    },
+    {
+      "variant": "short_write",
+      "P1": "STATIC_VERSION_LITERAL_AGREES",
+      "P2": "NOT_READY"
+    },
+    {
+      "variant": "write_failure",
+      "P1": "STATIC_VERSION_LITERAL_AGREES",
+      "P2": "NOT_READY"
+    },
+    {
+      "variant": "close_failure",
+      "P1": "STATIC_VERSION_LITERAL_AGREES",
+      "P2": "NOT_READY"
+    }
+  ],
+  "real_staged_driver_cases": [
+    {
+      "mode": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "corrupt_receipt",
+      "corruption_rejected": true
+    }
+  ],
+  "all_query_and_handle_adapters_FAKE_no_real_device_calls": true,
+  "no_actual_source_parse_or_target_imports": true,
+  "all_owned_children_ended": true,
+  "reused_E865_reader5_process3_gate10_not_fresh": true,
+  "reused_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc"
+  }
+}

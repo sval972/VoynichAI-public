@@ -1,0 +1,63 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1487/IT_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1487/ZL_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/E1487/metadata_history.json": "cfadd7eb26180ba033f9e654af5acdd22fe6e6826b94823f6ba3e2d25e76745d",
+    "data/metadata/E1494_registration.json": "8f9ce926a2392ef99a9ea9f5aa8ff93913a593ac565a71bc9bb3719f15324b5b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1495_COMPLETE_NORMAL_GRAMMAR_PROTOCOL.md": "3e4165f26e40f09ab40d868afd40815decf92cc8a4334c7523789034d099b5ea",
+    "logs/E1495/owned_auditor_native_qualification.json": "08e14cf730e2b5a1a325ab975ccaf800148bb10d46d44268c71e853d339ca7ff",
+    "logs/E1495/owned_producer_native_qualification.json": "08e14cf730e2b5a1a325ab975ccaf800148bb10d46d44268c71e853d339ca7ff",
+    "results/E1494/assessment_and_closure.json": "d4193fed0882f3a40ad9e23ff88fef5c497750c9b5b7f547386441a8c64e40e6",
+    "results/E1495/compile_complete.json": "e346dce23cfa3d8941d6765ea576bdb149bb62372e89161eab22798e94b18948",
+    "tools/E1377.py": "cf1645038729f3fce5630baaf5fa7375717a952a2119450962b8bb6ef84c3c21",
+    "tools/E1479.py": "d4ced29695e3417fcd22400d751313a79b147e4dfdde7c5d324bb72a0b25e4f4",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1491.py": "95fdd32d69ced9f9495f1091c69d738575726011962ec0a45ad4748f8d018eae",
+    "tools/E1495.py": "638bd8b4e82b02d38c965363a52c5bba34c1c5e21865927e2e5f55fd30c2912d",
+    "tools/E1495_grammar.py": "56c0f71334f59abf018f122665ca7b56bc5a5852db5a0c6d9b2eaab8c3729abe"
+  },
+  "block": 5,
+  "budgets": {
+    "DFA_configuration_passes": 2,
+    "native_auditor_passes": 3,
+    "native_producer_passes": 3,
+    "output_cap": 67108864,
+    "progress_cap": 16777216,
+    "protected_access": 0,
+    "seconds_per_phase": 600,
+    "source_requests": 0
+  },
+  "compile_provenance": "a627f2c1d4 one owned structure pass, DFA733/NFA3296, unambiguous finite surface count agrees; later component interface alphabet attribute/mixture control added before native freeze, compiler algorithm and DFA unchanged. Initial pre-access import failure preserved.",
+  "cycle": 84,
+  "date": "2026-11-05",
+  "scientific_checks": {
+    "ambiguous_surface_deduplicated": true,
+    "complete_prefix_densities": true,
+    "conditional_sampling": true,
+    "conditioned_word_probabilities": true,
+    "direct_language_enumeration": true,
+    "epsilon_nonempty_interface": true,
+    "escape_interior_and_boundary": true,
+    "exact_weighted_acceptance": true,
+    "first_word_marginal_charged": true,
+    "forward_backward": true
+  },
+  "source_history": "Same reused TRAIN identities as E1491, old native passes closed. E1494 exact user-provided document independently history checked, structural rules externally manuscript-fitted prior; no source counts/examples/exception lexicon; never pristine.",
+  "sources": {
+    "auditor": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1495/dfa.json": "2cb2a208c65ddd1b6a66910a95ebcd79952b721e64cc7f006709fb8d7e4cfe34"
+    },
+    "producer": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1495/dfa.json": "2cb2a208c65ddd1b6a66910a95ebcd79952b721e64cc7f006709fb8d7e4cfe34"
+    }
+  },
+  "status": "REGISTERED_BEFORE_NATIVE"
+}

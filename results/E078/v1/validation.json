@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-25T00:35:49.308722+00:00",
+  "verifier_sha256": "d0dd76faa18258455c82ad2c142f3b24d0deddb294db6d5e59a3212c312533e2",
+  "tests": 10,
+  "prior_unique_hash_checks": 3200,
+  "source_token_ids": 88000,
+  "prediction_rows": 16000,
+  "candidate_count_vector_checks": 48000,
+  "summary_rows": 40,
+  "block_rows": 160,
+  "transition_tables": 20,
+  "main_holdout_used": false
+}

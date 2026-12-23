@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "all_normalized_source_shapes": 138,
+  "all_score_records": 232,
+  "all_score_entries": 5382,
+  "invariance_records": 92,
+  "exact_cell_overlap_oracle": true,
+  "no_production_shape_import": true,
+  "final_predictions": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS"
+  },
+  "not_independent_handwriting_or_key_recovery": true,
+  "seconds": 5.897590000007767
+}

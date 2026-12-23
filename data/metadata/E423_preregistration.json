@@ -1,0 +1,33 @@
+{
+  "frozen_utc": "2026-10-09T08:57:27.707489+00:00",
+  "bindings": {
+    "experiments/E423_COREML_SOURCE_PORTABILITY_PROTOCOL.md": "feca9631fa27c0525637c0476cfefbf00c61a98fadd5133861c5e680b953bb97",
+    "tools/register_E423_coreml_source.py": "eb4f10f93e5fb77a30ff9ede65f51fe89fdb219754db0dd49610b552b8c5ca58",
+    "tools/run_E423_coreml_source.py": "f325682f67d0f6715ac341c373289a1dd539ba37be93ac9db5d6ca03d8eee568",
+    "tools/verify_E423_coreml_source.py": "196a02c0ea2672f75da6ea490a799f0ce6ac150f89c6d43e8b7e01560f35c2c2",
+    "tools/E419_exact_assets.py": "8f4cca1117217b7d0e63c99d1c34ec77ffe8cb9ad09c1625f9ee756c9ac5624a",
+    "tools/E421_static_zip.py": "92fd1384c92f4eefc4d93cf9d2bb3a8ed30648b8117681ebb94739308e0af36d",
+    "tests/test_E419_exact_assets.py": "fa1c3563378de5ca4775a8632fa4ae7a77705395d81802ff22cfea9a1e8b0417",
+    "tests/test_E421_static_zip.py": "eddd5aac88b7be7eb2a93277396c6c83dbc66432c767f2cf8f9a42fe296dd136",
+    "results/E422/v1/coremltools_selected_metadata.json": "320ee01728919c6caec674f6223cb6ca4a28345daf524bd3f9e07fbe5b1ab984",
+    "results/E422/retention_validation.json": "504beaf4cde4e85897a844fdce11a77a7dc22df21e53e55f0608a096c3f53d55"
+  },
+  "asset": {
+    "filename": "coremltools-8.1.tar.gz",
+    "path": "data/raw/E423_dependency_sources/coremltools-8.1.tar.gz",
+    "url": "https://files.pythonhosted.org/packages/35/10/ab575a13646fa3ee5d8d7d1cb9eaf68d45b257ca9c0d563c4693a670ef0d/coremltools-8.1.tar.gz",
+    "size": 1512677,
+    "digest_kind": "sha256",
+    "digest": "4ec92ef1d4b203b1763cf7107edbfab2054ab47ac676ae09b2c5cf5a9af2ad44"
+  },
+  "members": [
+    "coremltools-8.1/setup.py",
+    "coremltools-8.1/pyproject.toml",
+    "coremltools-8.1/coremltools/__init__.py",
+    "coremltools-8.1/coremltools/models/model.py",
+    "coremltools-8.1/coremltools/models/utils.py"
+  ],
+  "timeout": 30,
+  "maximum_seconds": 120,
+  "no_execution": true
+}

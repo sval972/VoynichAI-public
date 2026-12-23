@@ -1,0 +1,1 @@
+Internal v0.16 selected-claim/context/preservation/local-link audit passes. Prior v0.15 unchanged. No submission/publication; novelty, redistribution rights, human responsibility and external review remain unresolved. No native decipherment.

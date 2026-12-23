@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-24T23:02:10.045355+00:00",
+  "verifier_sha256": "cf149106d55b1298a4afb6914e632ee28b044e630005022bf2ae1059b6640502",
+  "evaluator_sha256": "0dcdbebcbce5a7a559fadec23a33b782a5ddd7c636c62379282d0a305f357ee3",
+  "tests": 14,
+  "prior_unique_hash_checks": 2311,
+  "annealing_proposals": 80000,
+  "greedy_neighbor_scores": 10376,
+  "accepted_states": 4156,
+  "final_bag_type_checks": 38848,
+  "prediction_rows": 192000,
+  "block_rows": 384,
+  "search_starts": 16,
+  "exact_keys": 5,
+  "main_holdout_used": false
+}

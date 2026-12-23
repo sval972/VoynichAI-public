@@ -1,0 +1,9 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E2431 | Rank and line
+
+Use the exact graph and benchmarks there. SHA256 of Python repr seeds Random. Shared position randomness by replication 0–39, opening key (page,number,class), line, segment, offset. Fair effects keyed to sheet and opening, common across arms. Heading uses the same seeds and ends at the first break. Separate shuffles keyed by view and replication or real, ordered by first participating site. Each seed uses all draws, integer sums and inclusive comparison. Bootstrap sheet averages with replacement at indices 49,1949 of 2000 sorted replicates, fixed graph. No formal significance. Require both views ≥.10, positive rebuilt deletions, disruption ≤.05, ≥32 plant and ≤2 each null separately and jointly. Failure blocks promotion. No heading distinction.
+
+Include separate and combined restrictions. Shared opening uses page, number, P class and both per-line counts. Common sites also agree on rank and line. Exact two-line total sensitivity both with and without length. Character and word ordinals one-based across both lines, count literal letters only and every original segment or certain group respectively. Report signed weights, inverse squared weights per role and minimum adversarial units when each affected opening or sheet allows any subset of its sites to change. Disjointness certificates already saved. Independent reassembly via incident edge lists, exact checks of each disruption by permuting indices, variance by second moments and direct reversal rescoring. Invented tests include all four wrapping cases. Fixture mistakes in hand-counted rank and missing toy role labels corrected before scoring.
+
+From root after guard run python -I -B tools/mo_A.py cal then mo_A_audit.py cal. Resume on completed edition only. Seal before mo_A.py measure and mo_A_audit.py real. One-shot measurement, no retry. Allow 3 minutes / 10 MB.

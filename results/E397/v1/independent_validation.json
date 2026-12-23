@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "full_control_graphs": 347,
+  "states": 825,
+  "admissible_placements": 572,
+  "all_renderings": 228,
+  "final_predictions": {
+    "B1": "PASS",
+    "B2": "PASS",
+    "B3": "PASS",
+    "B4": "PASS",
+    "B5": "PASS",
+    "B6": "PASS",
+    "B7": "PASS"
+  },
+  "independent_source_frames_layers_pixel_unions_graphs_and_errors": true,
+  "no_production_decoder_or_source_frame_helper_import": true,
+  "seconds": 49.89240670000436
+}

@@ -1,0 +1,20 @@
+{
+  "created_utc": "2026-10-02T03:07:11.335105+00:00",
+  "extractor_sha256": "b22de4e9f006187ba20b75d032f9c1df022919e27751ddaae39e411043d4a452",
+  "prediction_pass": true,
+  "matched_targets": [
+    "BAX_POROR",
+    "BAX_TOROR"
+  ],
+  "target_records": 6,
+  "allowed_pages": [
+    "f15v",
+    "f16r"
+  ],
+  "main_holdout_used": false,
+  "public_examples_are_discovery": true,
+  "complete_name_reading": false,
+  "botanical_identification": false,
+  "phonetic_mapping": false,
+  "final_sign_merge_accepted": false
+}

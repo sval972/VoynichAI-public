@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-10-15T07:07:43.109752+00:00",
+  "before_source_free_enumeration": true,
+  "bindings": {
+    "experiments/E615_QUERY_ONLY_ENUMERATION_PROTOCOL.md": "a0ef4d2418815de63800e8a2baa6cc0977004be891466e0b4912616e7d7e6879",
+    "src/statistics/query_key_enumeration.py": "645772974ffc46b2ca6c78a59974f5400c21fbb328bfc7df6bb8c73f16a225c5",
+    "tests/test_query_key_enumeration.py": "e05d25edb2db5ab34b8af1575f183c1cd68e7a0fe7be00c9710e45be59e1e4f0",
+    "data/metadata/E598_input_freeze.json": "f416fbcc4f3b766c3ae3d7e19085802585fed212493e49f17cd3542fa849fa27",
+    "results/E598/v1/models.json": "74bbf5ef140a3ac05221fc7237690e4289a81abf6196176fdb67459cc23d68c6",
+    "results/E598/v1/queries.jsonl.gz": "65813b7debfb1ddec1a1280ce8792ff8ec639fa80ff3bb39332244198494eaca",
+    "results/E598/retention_validation.json": "a1171c15fcc4840ead0214df67a938408f4a45f6a6600c4dbe8495360ef42754",
+    "tools/freeze_E615_query_enumeration.py": "1586c109390b5bc7a692b9a74565653c66e793a6d77bf505a71094160d0f5cb0",
+    "tools/prepare_E615_query_enumeration.py": "c5f73796b3c8e6033df90b946f1e914b6d5187a9899f1f84d31b4bd7a24603e6",
+    "tools/register_E615_query_enumeration.py": "fa9e4515d5b9f9efc99786a7419f126f7f36a69b4d5793ebe6c598b1a7291ce2",
+    "tools/run_E615_query_enumeration.py": "3d5c2f3f4002dfd23f0fe4fdb2d2f5e9c372111a3dc19634ff1249187a855946",
+    "tools/verify_E615_query_enumeration.py": "da435d41447ed6623abc363952208b1f498a1ce7de3a501395b1533bd5cc1ed2"
+  },
+  "legacy_question_identities": 279885,
+  "scale_cases": 5000,
+  "fixtures": 14,
+  "seed": 615,
+  "max_nodes": 1000000,
+  "max_keys": 100000,
+  "question_seconds": 1,
+  "max_seconds": 1800,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E615_STOP_AFTER_CURRENT_QUESTION"
+}

@@ -1,0 +1,20 @@
+{
+  "gates": {
+    "all_zero_exact": true,
+    "all_truth_retained": true,
+    "all_supplied_lengths_respected": true,
+    "matching_no_worse_each": true,
+    "strict_pooled_matching_improvement": true,
+    "all_eight_natural_matching_exact": true,
+    "matching_exact_count_no_worse_each": true
+  },
+  "supplied_length_recovery_gate": true,
+  "outputs": 128,
+  "source_messages": 16,
+  "known_key": true,
+  "supplied_true_length": 120,
+  "not_language_discrimination_gate": true,
+  "same_E228_encodings": true,
+  "no_native_or_language_identity_claim": true,
+  "seconds": 133.93314760000067
+}

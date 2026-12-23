@@ -1,0 +1,1 @@
+{"audit":"PASS","outcome":"COUNT_ROBUSTNESS_CRITERION_NOT_MET","seconds":9.862891600001603,"groups_across_policies":82,"pairs":525,"excluded":686,"max_pooled_score_residual":3.524958103184872e-15,"max_leaf_count_log_residual":5.684341886080801e-13,"source_passes":1}

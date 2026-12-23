@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "report_sha256": "abd53465c9d70642415f86d8e50b48d448a5bfb87a617fbf932a73d676d9f6bf",
+  "writer_sha256": "defeae58d982c03e59f77fd18cf1b16bb059c1d175111b6ae8eb7099eb62667b",
+  "numeric_facts": {
+    "gates": {
+      "all_short_literal_oracles": true,
+      "order2_E215_exact": true,
+      "history_components_and_barriers": true,
+      "path_and_aggregated_stream_distinction": true,
+      "long_numeric_mass_exact": true,
+      "invalid_empty_boundary_fixtures": true
+    },
+    "joint_mathematical_qualification": true,
+    "cases": 5814,
+    "disabled": 1938,
+    "long": 12,
+    "positive_paths_enumerated": 103524,
+    "old_order2_fields_exact": 3876,
+    "uniform_order3_fields_exact": 1292,
+    "long_full_independent_lex_extrema_qualified": false,
+    "no_corpus_or_native": true,
+    "not_full_encoder_likelihood": true
+  },
+  "plain_language": true,
+  "long_lex_audit_limit_retained": true
+}

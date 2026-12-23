@@ -1,0 +1,9 @@
+{
+  "audit": "PASS",
+  "decoded_bytes": 70950702,
+  "named_sources": 392,
+  "original_lines": 2257,
+  "outcome": "NO_SAME_DIRECTION_PHRASE_MISMATCH",
+  "seconds": 8.685427799937315,
+  "surrogate_lines": 88023
+}

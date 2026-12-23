@@ -1,0 +1,11 @@
+# E176 numerical architecture clarification, version 2
+
+The original [pre-CAL proposal](E176_design_brief.md) and context record remain unchanged. This source-free design refinement removes redundant trainable bias parameters before any E174qualification/inference or recurrent fitting. The feature vector already contains a finalconstant1; its inputweight row supplies the recurrentbias, so adding a separatebias duplicates that parameterization. This is code/mathematical design reasoning, not a response to CAL labels or outcomes.
+
+Use hf[t]=tanh(X[t]Wf+hf[t-1]Uf),hb[t]=tanh(X[t]Wb+hb[t+1]Ub),zeroinitial/endstates,logits[t]=concat(hf[t],hb[t],1)Wo. Everyoriginal41or81feature remains; no new normalization/context/labels. Arrays float64, boundedT<=512/H<=32/classes32. No separate recurrentbias. CoarseH24:2*(41*24+24*24)+(49*32)=4,688parameters. FineH18:2*(81*18+18*18)+(37*32)=4,748. The feedforwardE172references have4,704/4,665parameters. These are roughly comparable budgets, not exact parameter equality or a pure banding intervention.
+
+A separate source-free registration must verify analytic backward propagation through eachdirection/input/threeweighttypes against independent finite differences, standardCTCgraphs/exhaustive tiny paths, time reversal with exchanged directions, zero/one/long-timeboundaries, repeated/empty/infeasible targets, constantbiascontracts, no mutation, numericalstability and fullAdam checkpoint replay. Use no manuscripttext/pixels. Standard bidirectionalRNN/CTC requires prior-art citation and is not an algorithm novelty claim.
+
+Only after numericalverification and CPUtiming may a distinct registered FIT176training test the four paired/mispaired recurrentarms. Preserve the frozen sampler/donors/data/frontend/nullobjective600roundbudget and allsyntheticbackgrounds. No CALfitting, winnerselection or language inference. Allproposals and executionversions remain; a newweight/loss/seed/timestep policy requires its own contract.
+
+LongCPUtraining is notauthorizedby this design alone without advance duration/storage/checkpoint notice. User already authorizes local research/code; no Azure/GPU resource requirement is identified. Physicalglyphs,natural-paperrefusal,independent-sourceperformances and rights remain open.

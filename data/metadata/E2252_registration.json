@@ -1,0 +1,36 @@
+{
+  "id": "E2252",
+  "source": "results/E008/v1/converted_loci.jsonl.gz",
+  "sha256": "b25d5ac56490cfa4645d89bf4ed66074f52ea0c6a8ad2d49cc8ca75be4a2bbd8",
+  "metadata": [
+    "data/metadata/folio_split.json",
+    "data/metadata/E005_development_folds.json"
+  ],
+  "meta_hashes": [
+    "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56"
+  ],
+  "bindings": {
+    "experiments/20261123_WORD_ALLOCATION_DECISION.md": "5a6b49af5994434b6619e928ead6f14f59b780e33cd27711acd590747283481b",
+    "experiments/E2252_WHOLE_WORD_ALLOCATION_PROTOCOL.md": "1d43dc01c74a223b9f5ee2c7c65d64e22b355d63655b0b62188317dfe8e622ea",
+    "tools/run_word_allocation.py": "893e7fbaa23465d5d07ce3bdea6729440001ba3a92871a7f8c3fc26a30f7cd24",
+    "src/statistics/word_allocation.py": "0e6ad6164036b49b404860fb13055c8e7240564a0a7f137409f3c60ac043549e",
+    "src/statistics/canonical_families.py": "998de5ecfe53cb04f28ed0342a1fbb05bf5633d3609fa49c1986c72f23905e48",
+    "tools/E1588.py": "b38c4bc8e7013c54548d404e51df274108e8491deae9ca0731c7c4b65627a529",
+    "tools/E1569_projection.py": "8db52c2c5a2ee2a07113ee9b887fc5a23409cec83e832447bbd8b6bf66ce7bcc",
+    "tools/profile_cell_runner.py": "a3de4977086eb8716ac90f8be34259e4e7fdd4f84bff4880962f90854aa2dcf4",
+    "tools/check_word_allocation.py": "224b1881448a5679b237eb717890a3b8025a12bf262343083643b419b4bf410d",
+    "tools/prepare_word_allocation.py": "01f9feec70f2c8696daea617e6914d39228012498fbbc04a29a15442eed2411f",
+    "tests/test_word_allocation.py": "993d102726e523e94ecd69e35323961989360b9cdcd619debfd7e754ccd7699d",
+    "data/metadata/20261123_E2252_E008_history.json": "54639d6594b79a26ad1e3d5f0a6257fdc5ce878febf728a291ccfddb54b6db74",
+    "data/metadata/E2193_closure.json": "64af98bb52b9cf89b78d58b883580244c2c8ce0d8f70ac6611b2773d1973fece",
+    "results/preparation/20261123_word_allocation/rehearsal/output/auditor_receipt.json": "828cd470cc867fb9e328d6b1ed63cf5f638b8179189fbf091559d3806201d5e0",
+    "results/preparation/20261123_word_allocation/revised/teachers.json": "1b533a39c38a0214bcfd4111e34e19534cbf9c0e373688adfd124050f065197d"
+  },
+  "out": "results/E2252",
+  "passes": {
+    "producer": 1,
+    "auditor": 1
+  },
+  "status": "FROZEN_READY"
+}

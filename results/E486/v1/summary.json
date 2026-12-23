@@ -1,0 +1,9 @@
+{
+  "status": "pass_execution",
+  "ready_images": 1,
+  "requests": 2,
+  "received_bytes": 6088230,
+  "body_seconds": 11.267042999970727,
+  "manual_views": 0,
+  "server_resampled_derivatives": true
+}

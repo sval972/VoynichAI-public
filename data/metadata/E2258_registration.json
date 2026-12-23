@@ -1,0 +1,45 @@
+{
+  "id": "E2258",
+  "source": "results/E008/v1/converted_loci.jsonl.gz",
+  "sha256": "b25d5ac56490cfa4645d89bf4ed66074f52ea0c6a8ad2d49cc8ca75be4a2bbd8",
+  "metadata": [
+    "data/metadata/folio_split.json",
+    "data/metadata/E005_development_folds.json"
+  ],
+  "meta_hashes": [
+    "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56"
+  ],
+  "bindings": {
+    "tools/run_causal_spelling_lists.py": "c5a1a9e4397753522280a7e15f877c2ee7a66239234db3bf277ce8d9cc9466d4",
+    "tools/prepare_causal_spelling_lists.py": "a92b15c7a38291c69683e44a465c9638e090c87c9973a5829277afde1db1a747",
+    "tools/check_causal_spelling_lists.py": "e7c471d95e8acfb5660747bf48069edc6bbf966030ae60eb7270e89a26d12f1d",
+    "tools/E1588.py": "b38c4bc8e7013c54548d404e51df274108e8491deae9ca0731c7c4b65627a529",
+    "tools/E1569_projection.py": "8db52c2c5a2ee2a07113ee9b887fc5a23409cec83e832447bbd8b6bf66ce7bcc",
+    "tools/profile_cell_runner.py": "a3de4977086eb8716ac90f8be34259e4e7fdd4f84bff4880962f90854aa2dcf4",
+    "tools/productive_profile_runner.py": "d2a1cb04bfe97dc7fa2f8671efb1c6ed2e9ed70b96e2fe717e314d9de287752b",
+    "tools/run_indel_partners.py": "702fe931eb395207c4ba5df89778edee0a6392c9119298d73edb4887f2c4bd70",
+    "src/statistics/causal_generator_study.py": "33c17f274e2e403715e296ba2b1c5c73245402345402f326f3a5664b003163a0",
+    "src/statistics/causal_spelling_lists.py": "d923e33f7d31c1bbe12a98ebde23bdca2de5f9ce8e08ffb670f1593cf61a2f9b",
+    "src/statistics/canonical_families.py": "998de5ecfe53cb04f28ed0342a1fbb05bf5633d3609fa49c1986c72f23905e48",
+    "src/statistics/indel_partners.py": "a68c3ae8ddd418b2e39a3861bf1d57ced1041cb49395e8faec794ff431c6cab1",
+    "src/statistics/two_choice_coverage.py": "a9e77ad34b190a796568aae8f965fbb2ddc90d4ff76189d8fe4d149996628df6",
+    "src/statistics/factored_word_rows.py": "73524d4a9d095a405bdd4b24954e23fd68274f40e805fe54ebb1b8cdb71bdfd7",
+    "src/statistics/stopped_extent_words.py": "c29c3ec9324710b9744c6e5f7ac89d2dc59bd4b52a264e2519abcfb373c0e728",
+    "src/statistics/stopped_word_stock.py": "a9ecdbed6994776ae52f58c551b433a975e8a47d692d2485ac491ed047d9ed13",
+    "src/statistics/word_allocation.py": "0e6ad6164036b49b404860fb13055c8e7240564a0a7f137409f3c60ac043549e",
+    "tests/test_causal_spelling_lists.py": "a0957f1645d07e215f3d2c20b5457ea96d6214816ef9824f2cdfff2e1fda9205",
+    "data/metadata/20261123_LIST_GENERATOR_history.json": "54639d6594b79a26ad1e3d5f0a6257fdc5ce878febf728a291ccfddb54b6db74",
+    "experiments/E2258_CAUSAL_SPELLING_GENERATORS_PROTOCOL.md": "e6211d8b8636ac387c0224bb3a301f24e09f8e919bb4a5611970c432c1f23905",
+    "experiments/20261123_CAUSAL_LEXICAL_EDIT_DECISION.md": "938f686fc78c3434c4d2736ca4c4ceec3a614653734e730a044c2e57be51acf1",
+    "results/preparation/20261123_causal_spelling_lists/known_forecasts.json": "51e88efb9c186d5a4407f69e917c028a8bfff2290f91ef6b4013bd44bea8edee",
+    "results/preparation/20261123_causal_spelling_lists/rehearsal/output/producer_receipt.json": "4dab3993e3a881858ab34fceaf139e4c8cf21183180ad0ea42f46760084fc150",
+    "results/preparation/20261123_causal_spelling_lists/rehearsal/output/auditor_receipt.json": "1a585aa144d07724336195aa43c12867cbeacb435629d0625f333f2706bbec7d"
+  },
+  "out": "results/E2258",
+  "passes": {
+    "producer": 1,
+    "auditor": 1
+  },
+  "status": "FROZEN_READY"
+}

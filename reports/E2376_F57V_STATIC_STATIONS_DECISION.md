@@ -1,0 +1,19 @@
+# E2376 decision · 27 November 2026
+
+**The measurement failed on a known medieval wheel. The Voynich ring remains unscored.** On the Narbonne calendar, the middle of every one of the 27 readable outer letters fell nearest a station with the correct weekday number. One decorated letter was uncertain. Yet the full ink of the letters, the width of the reference marks and the allowance for locating the center left **zero of 28** certainly in the required nearest cell. The protocol required at least 22. Replacing the ink ranges with their midpoints now would change what was tested.
+
+The question on f57v concerned eight isolated signs on the innermost text ring. Each has an independently identifiable text location and four same-sign positions on another ring. If at least six frequently marked their own static stations, that geometry would justify looking for an independently testable shared construction. A small upper bound would have excluded dense static references. Neither conclusion can be drawn from this study. E2360's ink-join decision and E2375's f58r exclusion stand. H001–H004 remain 2/5, 3/5, 3/5 and 3/5. [Frozen study](../experiments/E2376_F57V_STATIC_STATIONS.md)
+
+**Known answer and controls.** The 1350 Narbonne Pontifical has an independently documented mapping between the Sunday letter used in March and the weekday of March 24. The two bands were rendered with separate random origins. The producer read all 28 outer groups, including seven double letters, and all 28 inner numerals before joining the circles. One large red outer sign could not be identified with certainty. Two year examples were previously public. Both original observation files and their rotations were committed at `ddd8a94944` before the comparison. With 27 of 27 readable midpoint agreements, the failure is chiefly positional uncertainty under the frozen definition. It also demonstrates that agreement at the centers is a different, much easier criterion. Outer record · Inner record · [Historical manuscript](https://arca.irht.cnrs.fr/iiif/110227/canvas/canvas-1214589/view)
+
+| Reference assignment | Strict certain–possible / 28 | With one neighboring station / 28 | Strict midpoint matches among 27 readable |
+|---|---:|---:|---:|
+| As drawn | 0–28 | 27–28 | 27 |
+| +11 stations | 0–21 | 20–21 | 20 |
+| −11 stations | 0–21 | 20–21 | 20 |
+| +2 stations | 0–1 | 0–28 | 0 |
+| −2 stations | 0–1 | 0–28 | 0 |
+
+Each of the three admission gates failed. The conservative as-drawn lower count missed 22. Both eleven-station wrong upper counts exceeded that lower count. Even two stations away, granting one neighbor left all 28 possible, against a required upper below 21. The strict upper reached 22 or more at five shifts (0, 1, 22, 23, 27). All 28 shifts and both tolerances are retained. A separate possible-nearest-cell enumeration agreed on every scored bound. On invented data 4,032 comparisons covered uncertain locations, a missing reference, wraps and ties. A synthetic fourfold pattern without pointer semantics gave eight exact correspondences at shifts 0, 17, 34 and 51. The exposed Walters calendar gave three false rotational aliases when any matching letter was accepted. [All counts](../results/E2376/calibration.json) · [Known-wheel calculation](../tools/narbonne_calibration.py) · [Walters comparison](../literature/notes/F57V_RADIAL_REFERENCE_ADMISSION_2026-11-27.md)
+
+**Consequence.** No f57v ring was rendered, measured or scored for this study. No target packet was sent because calibration stopped it. A future angular-location method would need an independently justified definition of the point a scribe intended, validated on fresh comparable handwriting with convincing wrong phases. Shrinking these intervals using the known answers on this wheel would supply no independent check. The next admission work turns to observations independent of ring angles.

@@ -1,0 +1,11 @@
+{
+  "audit": "PASS",
+  "decoded_bytes": 1983865,
+  "outcome": "CONTEXT_ADVANTAGE_WITH_HIDDEN_SPACES",
+  "seconds": 29.408525199978612,
+  "sources_read": [
+    "results/E1151_preparation/TRAIN_models.json.gz",
+    "results/E1165/v1/IT_EVA/frame.json.gz",
+    "results/E1165/v1/ZL_EVA/frame.json.gz"
+  ]
+}

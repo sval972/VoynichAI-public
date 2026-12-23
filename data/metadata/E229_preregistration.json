@@ -1,0 +1,32 @@
+{
+  "experiment": "E229",
+  "frozen_utc": "2026-10-04T13:16:49.377915+00:00",
+  "protocol": "experiments/E229_joint_key_parse_protocol_v1.md",
+  "sha256": "3d6c6853e7aab2a6db8d5029f37bfb9ff2a0a5d24f385b203d16fa3d2ee37129",
+  "code": {
+    "src/statistics/joint_channel_key.py": "cc706823ea0bf3bbc41d766e662dd11dedd06301af1681c1004481bdef8e8434",
+    "tests/test_joint_channel_key.py": "b9b58f80811cd58a82fb0b1dd6b98c39c0e00acdf1a3afe01fd5eac74a6fd259",
+    "tools/run_E229_joint_key_parse.py": "728bab5fa1a913af0d306992c4411753947811c0e3c40613e7174cffb02e29c3",
+    "tools/verify_E229_joint_key_parse.py": "5e4e13bbdbc7eff719c62460e6f8090138a6d71fe1f9b25cddbff6fa28d44a42",
+    "tools/register_E229_joint_key_parse.py": "7f0a51300ceb34a20f16e782f02e5c08c9d31451945f71522fe8e5808829e052"
+  },
+  "inputs": {
+    "results/E227/report_artifact_manifest.json": "2bc5f1c330f27ff23e49eeee6c17daf2d7bfce87e087745d1002e3f68af44dee",
+    "results/E227/v1/summary.json": "97c17e43f9088bbbe99912b2c257a5258eed73fe6079004217d82e5ab080ab98",
+    "src/statistics/trigram_channel_graph.py": "98f82c1f8d3dfa7ce5b53cae69ad8b276f7af0b923d8ed8be02f2ae6956a8473",
+    "src/statistics/component_channel_graph.py": "ebfc99502893679d4f186f68a1feeefe19cf36662074ed209d8e866b97da27b2",
+    "src/statistics/context_reading_graph.py": "5c6e2739a301eb26420a54ed8c2921f86f49e1cb8565614c1c2b0278adcfbb02",
+    "src/statistics/reading_graph.py": "9112bdbdcfa90056393215fe88e5850cf021b20b9c6a4999b04da19fa9ac2e1f",
+    "tests/test_trigram_channel_graph.py": "e92e711559fd312889de5949cbb47f72d3bddf864c2165fd253ae931836c32bf",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "before_generated_grid": true,
+  "fixtures": 46,
+  "instances": 2070,
+  "key_evaluations": 12420,
+  "searches": 24840,
+  "source_free": true,
+  "all_initial_keys_exhaustive_not_practical_search": true,
+  "prior_unique_hash_checks": 18449
+}

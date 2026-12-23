@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-05T00:20:34.760355+00:00",
+  "protocol": "experiments/E282_historical_graph_resource_protocol.md",
+  "sha256": "0fc7d96165c104e61de60676de1d9bdc863598ca75bc271df68f7c600e3ffc3c",
+  "code": {
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_E282_historical_graph_resources.py": "a1cf74821a125196e9281f26a98aaf670d7bff9cb56c6f8a85a18bbae02891f0",
+    "tools/register_E282_historical_graph_resources.py": "60768e98546abbfec1992be9f0499a703d6d2624632a112b1b84fa4d5dffaafd"
+  },
+  "inputs": {
+    "src/statistics/shared_lexicon_wildcard.py": "da5894bd72a1e950baf3a2ac6dbc3bce953f858de6d82f5f362733b786fd8484",
+    "tests/test_shared_lexicon_wildcard.py": "3e4b0764cd8d9f7ebd90939c646b05e31dc8fd7bd7fa71788b3ec7608927b28d",
+    "src/statistics/wildcard_abbreviation_channel.py": "6deb5148d9893a7fac1de9e4ca218fccb4d7bc8901d263bc02e5b8113c99168b",
+    "src/statistics/latent_abbreviation_channel.py": "c9ee629c102e77eb0020575b9d4a6dd522a20f9dc2b1276c7b57bfd0b72d8d14",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E280/v1/fold_lexicons.jsonl.gz": "832799ad8444a14261f653dd404a05752cf656e841d3b5894e023aef64a0ec75",
+    "results/E280/v1/candidate_rows.jsonl.gz": "0b5093afae28a3e641f6afcda1be69077c16ba3c2bb899fbf27f07989d6da250",
+    "results/E280/report_artifact_manifest.json": "f7dd6e31b10b922480e8822a0360ec8eeeaf4d3802f8c4152a92982bacbf2ef1",
+    "results/E281/report_artifact_manifest.json": "195fcd3a14ab3c283b98a23d2952e4d75f425af9597b690f74dd6c36214fae23"
+  },
+  "before_graph_resource_or_uniform_outcomes": true,
+  "training_groups": 400,
+  "occurrences": 500,
+  "maximum_consumption": 8,
+  "max_states_per_graph": 300000,
+  "max_edges_per_graph": 3000000,
+  "no_fit_or_target_evaluation": true
+}

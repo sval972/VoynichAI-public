@@ -1,0 +1,14 @@
+{
+  "frozen_utc": "2026-10-02T06:00:46.640643+00:00",
+  "protocol": "experiments/E149_prefix_beam_protocol_v1.md",
+  "sha256": "22b88ff82f9169c1bf8ee8f657a307de9d69304b3e557433a1a99309713d9ec6",
+  "code": {
+    "src/imaging/ctc_prefix_beam.py": "ff5a8dd1f0a740ce0cd231e9f8146a0f341859e47cc35f3b97db6d15025d75b3",
+    "tests/test_ctc_prefix_beam.py": "c443dd66d25d91c0219439309735643683f9f4e2d83a12da19fd79cb48b4ca19",
+    "tools/run_prefix_beam_controls.py": "01a29b5aa8b9432a502a13e338d4f828e1f5e52859ffd5b7793b98275a74b671"
+  },
+  "prior_unique_hash_checks": 9508,
+  "primary": "unpruned exact sequence probabilities and pruning lower bounds within frozen tolerances",
+  "model_fitted": false,
+  "source_data_used": false
+}

@@ -1,0 +1,91 @@
+{
+  "utc": "2026-10-17T16:17:09.288047+00:00",
+  "before_implementation_and_repeated_views": true,
+  "source_path": "data/raw/external_methods/E805/01_entity.bin",
+  "source_sha256": "a11b4ac97ec4797bd5b274c765d9cf4b41b20d79eaf63c5a55544114af3f2a05",
+  "pages": [
+    9,
+    12,
+    14,
+    15,
+    16
+  ],
+  "images": [
+    {
+      "PDF_page": 9,
+      "path": "results/E807/v1/render/pages/page-09.png",
+      "sha256": "1965e5bf6dfe56ddf2491e52106c818761921bdc0f0811d69d0a01f23de51518",
+      "pixels": [
+        1871,
+        2880
+      ]
+    },
+    {
+      "PDF_page": 12,
+      "path": "results/E807/v1/render/pages/page-12.png",
+      "sha256": "6d81611305def762a7984aa69ac2b976b8e6dc48db50f2ade9092a1a49ed91f5",
+      "pixels": [
+        1875,
+        2889
+      ]
+    },
+    {
+      "PDF_page": 14,
+      "path": "results/E807/v1/render/pages/page-14.png",
+      "sha256": "97edd68788dae7779d02ffa3c7906a59b24b9807b565cdb9d6017867c5a1d4c2",
+      "pixels": [
+        1884,
+        2871
+      ]
+    },
+    {
+      "PDF_page": 15,
+      "path": "results/E807/v1/render/pages/page-15.png",
+      "sha256": "8019f8343f6f6e7304771a19a86938e8ff3ac42b7e61a4bf78bccb7edc3e1a28",
+      "pixels": [
+        1884,
+        2871
+      ]
+    },
+    {
+      "PDF_page": 16,
+      "path": "results/E807/v1/render/pages/page-16.png",
+      "sha256": "e7f2f8498b4d23fcb179477bfc3b7ce72feefd055b5ea1adadf32dfbd043d521",
+      "pixels": [
+        1884,
+        2889
+      ]
+    }
+  ],
+  "repeat_events": 5,
+  "new_distinct_pages": 0,
+  "mode": "GENERAL_MONOSYLLABLE_CVC_ONLY",
+  "fixed_examples": [
+    "Mere",
+    "Moore"
+  ],
+  "annotations_not_derivations": true,
+  "bindings": {
+    "experiments/E810_WILLIS_CVC_TRANSCRIPTION_PROTOCOL.md": "173bac3d066f42f2368ab3b75d99d165afd125de8b75673b1cb99f3c01900d82",
+    "logs/source_history_lookups/E810_fixed_transcription_v1.json": "a19c221fb600f87d41a6969a3b7fad836383aee643e6337e381ac162745e1b1b",
+    "reports/E807_WILLIS_FIXED_RULE_LOCATORS_REPORT.md": "a0c2e3766b201892787415fb8f0f79c9850ca1fb27d2f24fd2935aa56b145abe",
+    "reports/E809_WILLIS_REMAINING_INSTRUCTIONS_REPORT.md": "b0a697c2980f87acd902e9b16654a5478766a061278df2f7b72fee4e786555aa",
+    "data/metadata/E809_exposure_log.json": "31d1ce1e7458fa18d763ec4a88e34f31fa1d41364a9605f002f9c23c8c39cad7",
+    "results/E807/v1/pre_view_audit.json": "47e3c05ef7eaef88f83d0b780487c7a9bb21837948308b6852510db60a8049fb",
+    "results/E807/v1/independent_audit.json": "4ff3a6bd81fcdef43313871d0a127d4f93e3de271d44e7fe9fb75f6d6a1872bc",
+    "results/E807/report_artifact_manifest.json": "6d8ed6e510ddd8ba1751acb12a38414e69cbd48d6b7635ab014b4f4c21ef38be",
+    "results/E809/report_artifact_manifest.json": "50760d7c3dc9ee416d1069abf53185753df54ccd35533885a7ce77af6fcbd2cc",
+    "data/raw/external_methods/E805/01_entity.bin": "a11b4ac97ec4797bd5b274c765d9cf4b41b20d79eaf63c5a55544114af3f2a05",
+    "results/E807/v1/observations/09_observation.json": "5570026f7fbf2b35fc248b76fbb9bb81e6c6be1579d5c49f2a6cd2f74466da49",
+    "results/E807/v1/render/pages/page-09.png": "1965e5bf6dfe56ddf2491e52106c818761921bdc0f0811d69d0a01f23de51518",
+    "results/E807/v1/observations/12_observation.json": "337ce32ec72bbda7509872975e8f330fc8a0c7a6432f7f3185049896e9459d8f",
+    "results/E807/v1/render/pages/page-12.png": "6d81611305def762a7984aa69ac2b976b8e6dc48db50f2ade9092a1a49ed91f5",
+    "results/E807/v1/observations/14_observation.json": "81d42d7e929dc49698dc243f1e67bbe8fb11a86f2abf07393a71aa0070744871",
+    "results/E807/v1/render/pages/page-14.png": "97edd68788dae7779d02ffa3c7906a59b24b9807b565cdb9d6017867c5a1d4c2",
+    "results/E807/v1/observations/15_observation.json": "bbd3dc32e84dc17b6be890a441ca43efceb8c60370cb351ed47a59ca30d9d23c",
+    "results/E807/v1/render/pages/page-15.png": "8019f8343f6f6e7304771a19a86938e8ff3ac42b7e61a4bf78bccb7edc3e1a28",
+    "results/E807/v1/observations/16_observation.json": "d42c438dce4058cb0ea1529adc690bc19dbce844179b7f2373fff2519e7ed3d7",
+    "results/E807/v1/render/pages/page-16.png": "e7f2f8498b4d23fcb179477bfc3b7ce72feefd055b5ea1adadf32dfbd043d521",
+    "logs/source_history_lookups/E810_manual_history_v1.json": "ddaf229f412999a09c7bdd1d1bfe535694f19d5f1c67dd5a2e3aaae6e36f6154"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T06:58:59.848056+00:00",
+  "verifier_sha256": "33ea0bfffee6b0a02a4f53c16a970d31506aa0d61e74c1e7d8310082b8d8e428",
+  "numeric_cells_verified": 92,
+  "table_blocks_verified": 4,
+  "local_links_verified": 4,
+  "earlier_manuscripts_pinned_unchanged": 5,
+  "source1FIT_role_expansion_and_source2_freeze_chronology_checked": true,
+  "failed_endpoints_retained": true,
+  "prior_unique_hash_checks": 9870,
+  "new_native_data": false,
+  "model_fitted": false,
+  "internal_unpublished": true
+}

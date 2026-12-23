@@ -1,0 +1,1 @@
+Internal v0.18 selected metadata/context/preservation/local-link audit passes. Prior edition unchanged. No new empirical experiment, raw source, corpus, coordinate, pixel or holdout read. Unsubmitted/unpublished; novelty, rights, human responsibility and external review unresolved. No native decipherment.

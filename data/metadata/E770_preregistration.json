@@ -1,0 +1,48 @@
+{
+  "utc": "2026-10-17T06:27:59.941971+00:00",
+  "before_new_pixels": true,
+  "exploratory_outcome_conditioned": true,
+  "prior_failed_gates_unchanged": true,
+  "source": "data/raw/external_methods/E752/source_entity.bin",
+  "prior_viewed_PDF_pages": [
+    1,
+    2,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+  ],
+  "selected_PDF_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "max_views": 10,
+  "dpi": 144,
+  "network_requests": 0,
+  "OCR": 0,
+  "explicit_text_extractions": 0,
+  "retained_source_exposure_not_original_edition_completeness": true,
+  "bindings": {
+    "experiments/E770_EXPLORATORY_RETAINED_CONTEXT_COMPLETION_PROTOCOL.md": "f85c077eb89529865dfd51c2c2493b08942a116b309221215de32b9f09ead8e5",
+    "tools/register_E770.py": "2083370438fd8c9d27c82f146ccbc1f4a29957504893c2caeea093b4a8b4ef86",
+    "data/raw/external_methods/E752/source_entity.bin": "9ea09b12e0c0e0683698f8703a4bc7de793bd0df7ccead0c009f7f170cde7ef7",
+    "data/metadata/E752_exposure_log.json": "409d32177a11f93f4fb747ea3b960aa3f456d2b8d71ca59801f9742e87ffe51d",
+    "data/metadata/E766_exposure_log.json": "7a27266cc890b962e025706e2df1cc1b3026e24d9f21d9cdfe90b299630732fb",
+    "data/metadata/E769_exposure_log.json": "2aaaca92db32bd319c70bcaf5531843d282f877b1cd16ec045528b5c1e49ce33",
+    "results/E769/v1/visual_observations.json": "b03cace6eee8c93e6b349148103921f15f5b8ff902d0960161dd869005c74cf1",
+    "results/E769/v1/independent_audit.json": "7b53b6b59350d15254d04dc60b343f6ad3cc1ec9acb9ad87836fc3c1b136da90",
+    "reports/E769_EXPLORATORY_CORPUS_REFERENCE_READING_REPORT.md": "24eff40f0a516e455cde19deb19098860da233923715933f01470c61f6546b89",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

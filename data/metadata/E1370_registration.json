@@ -1,0 +1,20 @@
+{
+  "bindings": {
+    "data/metadata/E1173_proposed_sources.json": "48442116016a2a6b0a8b71d93d32bccea1ee74fb5a294129cdfaf12a17fd6f6b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1370_GROUP_SUBSTITUTION_POSITION_PROTOCOL.md": "f0216c370aff9c0dc8b7cc41034dc8ac8f863cb52e8907ef158cec3915d35e02",
+    "src/statistics/local_composition_position.py": "3dc451d4ead6a04d8c6d5fe28b9dccb4ca0e52361bfe428dd3e171aada08d1eb",
+    "tools/E1367.py": "c28c1e86521e5f5ee298d6ccc9442aecb92c2c2ed05dfe45ad4ba29185e7e0ae",
+    "tools/E1369.py": "c703755c2e7a8274142dda20c63fcf380e01f8e5026b577893c325a255b097f6",
+    "tools/E1370.py": "1ffeda4f502c4cf24f6f204b48b42a51a2ec95e5b1acbc006a107d650abc132f"
+  },
+  "lane": "adaptive TRAIN same-line substitution positions",
+  "passes_per_phase": 2,
+  "protected_access": false,
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "study": "E1370",
+  "wall_seconds_per_phase": 60
+}

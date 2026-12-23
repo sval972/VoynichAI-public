@@ -1,0 +1,10 @@
+{
+  "positive_correct": 69,
+  "positive_wrong": 0,
+  "edited_correct": 135,
+  "edited_wrong": 0,
+  "edited_refused": 3,
+  "edited_geometry_eligible": 135,
+  "full_control_graphs": 347,
+  "seconds": 65.57544879999477
+}

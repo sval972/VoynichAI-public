@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "unique_inputs": 128,
+  "source_table_cells": 256,
+  "seeded_cases": 700,
+  "complete_inputs": 128,
+  "censored_inputs": 0,
+  "positive_inputs": 0,
+  "keys": 0,
+  "new_complete_formerly_censored": 16,
+  "nodes": 1032672,
+  "body_seconds": 72.36048759997357,
+  "no_translation": true
+}

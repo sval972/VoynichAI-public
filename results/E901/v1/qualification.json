@@ -1,0 +1,128 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "name": "valid_owned_fixture",
+      "producer_status": "RECORDED_METADATA_CONSISTENT_ONLY",
+      "reference_status": "RECORDED_METADATA_CONSISTENT_ONLY",
+      "expected_accept": true
+    },
+    {
+      "name": "protected_role",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "duplicate_group_owner",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "duplicate_page_in_owner",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "missing_owner",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "wrong_saved_role",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "duplicate_canvas",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "missing_canvas",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "altered_frame",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "different_redirect",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "dimensions_mismatch",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "image_digest_mismatch",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "manifest_digest_mismatch",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "metadata_hash_mismatch",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "old_seal_hash_mismatch",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "no_priming_disclosure",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "missing_field",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "uncompleted_historical_validation",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "invented_rights",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    },
+    {
+      "name": "boolean_byte_count",
+      "producer_status": "NOT_READY",
+      "reference_status": "NOT_READY",
+      "expected_accept": false
+    }
+  ],
+  "count": 20,
+  "owned_synthetic_only": true,
+  "real_metadata_not_parsed": true
+}

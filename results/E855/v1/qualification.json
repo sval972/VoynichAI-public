@@ -1,0 +1,44 @@
+{
+  "utc": "2026-10-19T12:15:59.995368+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 15,
+  "cases": [
+    "independent-complete-design-and-canonicalhash",
+    "refuse-heading",
+    "refuse-hash",
+    "refuse-order",
+    "refuse-duplicate",
+    "refuse-role",
+    "refuse-confidence",
+    "refuse-handwriting",
+    "refuse-wrongID",
+    "refuse-partialview",
+    "refuse-pixels",
+    "refuse-mode",
+    "refuse-priorgate",
+    "boundedASCII-design-summary",
+    "actual-counter-corruption-rejected"
+  ],
+  "actual_stage_cases": [
+    "good",
+    "failed_worker",
+    "missing_result",
+    "timeout",
+    "deadline"
+  ],
+  "real_owned_process_controls": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "actual_strictbyte_readers": [
+    "COMPLETE",
+    "PARTIAL",
+    "TRUNCATED",
+    "BAD_UTF8",
+    "BAD_SCALAR"
+  ],
+  "actual_control_design_compilation_from_registered_source_inputs": false,
+  "pixel_decode_views_network_weights_install_model_native": 0
+}

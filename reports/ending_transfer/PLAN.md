@@ -1,0 +1,22 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../../EDITION.md)._
+
+# Predicting unseen endings · 21 December 2026
+
+
+* E1165 tested independently recombined parts over all cuts. E1463–64 and E2144 assigned two supplied endings or counted distant sign reuse, E2146 exchanged splices. E1575, E1620 examined reuse and page splicing. E1804 stopped on a technical fault testing completion at two changed sites and stays closed.
+* E2085–89 compared spelling and stop laws on complete words. E2286 supplied adjacent context and alternatives. E2421 tested indirect neighbors between different whole words. The [historical comparison](../SPELLING_TRAIN_DECISION.md) used known grammatical relationships or selected pairs. No equivalent all-ending forecast conditional on a supplied base, exact prior inventory and novelty was located.
+
+## Admission
+
+Guard the 74 development groups. Verify the unchanged E2412 reader, all 169 panels, exposure including original ordinal masks and source lines and the same five physical-sheet folds. In each transcription separately use locally intact P0/P1 interior tokens with at least five signs. E2412 excludes both words touching a doubtful division. Give no edge or slot a new index. Remove the last two characters mechanically. Hold out every occurrence with a known base and an unfamiliar complete spelling against the other four folds. The selection process sees spelling. The prediction function receives only the fitting table and query base. Use a sorted distinct base table per fold, an ordinal map and no assessment token frequencies in prediction. Join grades only after forecast checksums and artificial sensitivity. Report original split, rule and common address, kind, original ordinal, sheet, split and fold. These witnesses are dependent.
+
+The [laws](../../tools/ending_laws.py) and [frame](../../tools/ending_frame.py) implement §§1–3 exactly. Use all 625 ordered literal pairs from the pinned alphabet. Form F with add-one token counts, then suffix lengths 1, 2 and 3, then joint (length, first, final two) context, 16 prior observations each step. Mask known endings S only after smoothing. Each distinct other fitting base with matching final two signs and remaining options A casts one uniform vote. Double its vote if its full set T intersects S. Mix each vote law half with F for p and q respectively, default both to F with no donors. Count total variation above 10⁻¹² as changed. Require ≥150 tokens, ≥75 changed on ≥25 distinct bases and ≥10 sheets, ≥10 changed bases with a movable cell per family in each view. Breadth deduplicates base spellings across folds, requiring motion and change in the same fold. Retain every offer if admitted.
+
+
+## Inventions fixed before execution
+
+Before grading use independent or identical-within-key draws from each of p and q. For each combination and replicate 0–99 use Python Random ends/sim/VIEW/LAW/MODE/REPLICATE with lower-case law p or q, mode single or shared. Generate uniforms in query index order and within key in event order, invert CDF in alphabet order. Compute conditional moments and the full screen for each view. If thin use instead two artificial frames, each five sheets with distinct fold indices. Use a single donor with disjoint inventory in sparse and a 40-base class stock in dense, five query bases per sheet each repeated three times. Same masks and controls. No grading of native offers on failure.
+
+Class simulation uses only spellings. Each of 20 replicates per law has 40 unique six-character bases sharing first and final three signs, varying only two middle signs. Alternate latent classes by index. Ending universe first twenty literal pairs, ten disjoint per class or all twenty for both classes under the rival. Independently sample without replacement 2 + floor(index/2) mod 3 fitting endings and one further unseen held ending per base. Use Python Random ends/classes/LAW/J with law class or uniform and j=0–19. Every test spelling is disjoint from fitting. Evaluate each base once with no sequence, same predictor and both controls, key CLASS/LAW/J/INDEX. Report equal-base gains, control ranks, depletion and exact small cases. No native decision from these inventions.
+
+Visual planning alone uses the 80-side roster and pinned local counts. One side per sheet, within gathering match face, both hands, Currier variety, split and floor(minimum IT,ZL /44) ≥1. Unknowns do not certify an edge. Maximize disjoint pairs and check independently including every gathering omission. No labels or images.

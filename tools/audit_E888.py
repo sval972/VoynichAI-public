@@ -1,0 +1,11 @@
+from pathlib import Path
+import sys,json
+R=Path(__file__).resolve().parents[1];prefix=R/'cache/E888/final_child_source_cache';assert not prefix.exists();prefix.mkdir(parents=True);sys.pycache_prefix=str(prefix);assert sys.flags.isolated and sys.flags.no_site and sys.dont_write_bytecode;sys.path.insert(0,str(R))
+from tools import E888_io as io
+from tools.E888_verify import check
+io.verify();io.assert_permit();a=check(io.BASE+'/run',io.REG);start=io.read(io.BASE+'/run/start.json');end=io.read(io.BASE+'/run/summary.json');g=io.read('logs/storage_resume_2026_10_03/E888_pipeline_v1_guard.json');f=io.read('data/metadata/E888_code_freeze.json');permit=io.read(io.BASE+'/launch_permit.json');assert g['worker_returncode']==0 and not g['storage_events'] and not g['stop_reason'] and g['worker_pid']==start['parent_pid'] and f['utc']<permit['utc']<start['utc'] and g['started_utc']<=start['utc']<=end['utc']<=g['finished_utc']
+reg=io.read(io.REG);paths=list(reg['bindings'])+list(f['bindings'])+[io.REG,'data/metadata/E888_code_freeze.json',io.BASE+'/launch_permit.json',reg['weight_source']['path']]+[p.relative_to(R).as_posix() for p in io.local(io.BASE+'/run').rglob('*') if p.is_file()]
+for tag in [f['completed_freeze_guard_tag'],'OP_E888_launch_gate_v1','E888_pipeline_v1']:
+ gg=io.read('logs/storage_resume_2026_10_03/'+tag+'_guard.json');assert gg['worker_returncode']==0 and not gg['storage_events'] and not gg['stop_reason'];paths+=['logs/storage_resume_2026_10_03/'+tag+s for s in ['.log','_guard.json']]
+assert sum(p.stat().st_size for base in [io.local(io.BASE),R/'cache/E888'] for p in base.rglob('*') if p.is_file())<reg['new_output_cache_cap'];assert not any(n in sys.modules for n in ['torch','open_clip','numpy','PIL','safetensors'])
+a.update(utc=io.now(),bindings={p:io.sha(p) for p in sorted(set(paths))},original_independent_final_once=True,total_original_P0_partial_scopes=15,no_target_imports_or_weightload_in_final=True,no_forward_control_native_holdout_use=True,shared_deserializer_model_backend_not_external_witness=True,final_source_cache_prefix=str(prefix));a['checked_bindings']=len(a['bindings']);io.write(io.BASE+'/independent_audit.json',a);print(json.dumps({k:a[k] for k in ['P0','P1','checked_bindings']}))

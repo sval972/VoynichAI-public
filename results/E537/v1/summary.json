@@ -1,0 +1,135 @@
+{
+  "status": "execution_complete_with_caps_preserved",
+  "toy_cases": 15332,
+  "cases": [
+    {
+      "identity": "ORACLE_PLUS_000_HASH_00",
+      "status": "COMPLETE",
+      "keys": 2,
+      "nodes": 3,
+      "propagation_passes": 6,
+      "same_as_frozen_producer": true,
+      "seconds": 0.4514574999921024
+    },
+    {
+      "identity": "ORACLE_PLUS_000_HASH_01",
+      "status": "COMPLETE",
+      "keys": 2,
+      "nodes": 3,
+      "propagation_passes": 6,
+      "same_as_frozen_producer": true,
+      "seconds": 0.4171062000095844
+    },
+    {
+      "identity": "ORACLE_PLUS_010_HASH_00",
+      "status": "COMPLETE",
+      "keys": 2,
+      "nodes": 3,
+      "propagation_passes": 7,
+      "same_as_frozen_producer": true,
+      "seconds": 0.5179405999369919
+    },
+    {
+      "identity": "ORACLE_PLUS_010_HASH_01",
+      "status": "COMPLETE",
+      "keys": 2,
+      "nodes": 3,
+      "propagation_passes": 7,
+      "same_as_frozen_producer": true,
+      "seconds": 0.5749853999586776
+    },
+    {
+      "identity": "ORACLE_PLUS_025_HASH_00",
+      "status": "COMPLETE",
+      "keys": 2,
+      "nodes": 3,
+      "propagation_passes": 7,
+      "same_as_frozen_producer": true,
+      "seconds": 0.636197799933143
+    },
+    {
+      "identity": "ORACLE_PLUS_025_HASH_01",
+      "status": "COMPLETE",
+      "keys": 2,
+      "nodes": 3,
+      "propagation_passes": 7,
+      "same_as_frozen_producer": true,
+      "seconds": 0.6236219999846071
+    },
+    {
+      "identity": "ORACLE_PLUS_050_HASH_00",
+      "status": "COMPLETE",
+      "keys": 2,
+      "nodes": 3,
+      "propagation_passes": 7,
+      "same_as_frozen_producer": true,
+      "seconds": 0.8721736000152305
+    },
+    {
+      "identity": "ORACLE_PLUS_050_HASH_01",
+      "status": "COMPLETE",
+      "keys": 2,
+      "nodes": 3,
+      "propagation_passes": 7,
+      "same_as_frozen_producer": true,
+      "seconds": 0.856909399968572
+    },
+    {
+      "identity": "ORACLE_PLUS_100_HASH_00",
+      "status": "COMPLETE",
+      "keys": 16,
+      "nodes": 31,
+      "propagation_passes": 35,
+      "same_as_frozen_producer": true,
+      "seconds": 1.91511519998312
+    },
+    {
+      "identity": "ORACLE_PLUS_100_HASH_01",
+      "status": "COMPLETE",
+      "keys": 16,
+      "nodes": 31,
+      "propagation_passes": 35,
+      "same_as_frozen_producer": true,
+      "seconds": 1.976135200005956
+    },
+    {
+      "identity": "ORACLE_PLUS_100_OMIT_FIRST_HASH_00",
+      "status": "COMPLETE",
+      "keys": 0,
+      "nodes": 1,
+      "propagation_passes": 2,
+      "same_as_frozen_producer": true,
+      "seconds": 1.0579957000445575
+    },
+    {
+      "identity": "ORACLE_PLUS_100_OMIT_FIRST_HASH_01",
+      "status": "COMPLETE",
+      "keys": 0,
+      "nodes": 1,
+      "propagation_passes": 2,
+      "same_as_frozen_producer": true,
+      "seconds": 1.1424445000011474
+    },
+    {
+      "identity": "EXTERNAL_ONLY_HASH_00",
+      "status": "COMPLETE",
+      "keys": 0,
+      "nodes": 1,
+      "propagation_passes": 1,
+      "same_as_frozen_producer": true,
+      "seconds": 0.7881430999841541
+    },
+    {
+      "identity": "EXTERNAL_ONLY_HASH_01",
+      "status": "COMPLETE",
+      "keys": 0,
+      "nodes": 1,
+      "propagation_passes": 1,
+      "same_as_frozen_producer": true,
+      "seconds": 0.7594693000428379
+    }
+  ],
+  "P1_all_complete_equal": true,
+  "seconds": 13.88324710004963,
+  "no_new_source_or_native_inference": true
+}

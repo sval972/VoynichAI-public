@@ -1,0 +1,5 @@
+# E080 - Decoder-control evidence synthesis and publication readiness, proposed
+
+E063-E079 now separate letter-key recovery, repeated-word objective failures, dictionary coverage, key ties and contextual ordering. Prepare a versioned internal methods manuscript grounded only in frozen evidence. Do not claim decipherment, source-language identification, a new algorithm or publication readiness. Update primary-source prior-art comparison and identify what remains new only as a candidate contribution.
+
+Use exact machine-checkable selectors for quantitative claims, preserve source acquisition outcomes and distinguish the repeated modern Bible controls from independent historical evidence. Include plain-language explanation, negative outcomes, fresh-interval exposure chronology, limitations and a readiness checklist. Render and visually review any PDF edition. The next research decision should address a remaining explanatory gap, not continue tuning solved control cases. Register the synthesis scope before adding documentary findings.

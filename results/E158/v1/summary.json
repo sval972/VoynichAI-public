@@ -1,0 +1,43 @@
+{
+  "catalogue_rows": 202,
+  "complete_identity_rows": 202,
+  "incomplete_identity_rows": 0,
+  "unique_pair_rows": 132,
+  "documentary_groups": 94,
+  "cross_author_role_groups": 16,
+  "eligible_additional_author_train_groups": 67,
+  "author_role_row_counts": {
+    "test": 19,
+    "train": 183
+  },
+  "library_row_counts": {
+    "BAV": 70,
+    "BnF": 132
+  },
+  "script_label_row_counts": {
+    "Ashkenazi": 56,
+    "Italian": 83,
+    "Sephardi": 63
+  },
+  "date_missing_rows": 82,
+  "primary_structural_data_gate_pass": true,
+  "selected_roster": 4,
+  "metadata_only": true,
+  "no_normalization_or_alias_merge": true,
+  "new_source_acquisition": false,
+  "exposed_documentary_groups": [
+    [
+      "BnF",
+      "BnF héb. 1349"
+    ],
+    [
+      "BnF",
+      "BnF héb. 34"
+    ]
+  ],
+  "selected_image_recipe_ready": 4,
+  "selected_candidate_images_total_bytes": 10185118,
+  "selected_candidate_XML_total_bytes": 190257,
+  "future_role_assignment_frozen": false,
+  "independent_scribe_or_rights_certified": false
+}

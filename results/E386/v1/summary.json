@@ -1,0 +1,13 @@
+{
+  "cases": 63145,
+  "reason_counts": {
+    "NO_PATH": 2640,
+    "UNIQUE_ROUTE": 10294,
+    "SEQUENCE_AMBIGUITY": 49402,
+    "PARTITION_AMBIGUITY": 601,
+    "BLANK": 208
+  },
+  "cap_controls": 18,
+  "seconds": 3.7764919999754056,
+  "case_sha256": "f8374145347b2cfdb73a3e2ee0943e878ffa35473377109efd4e6e93d0ea89c1"
+}

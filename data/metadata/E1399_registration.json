@@ -1,0 +1,29 @@
+{
+  "bindings": {
+    "data/metadata/E1397_exposure_and_closure.json": "561b667ac9d04f3b2ee26a8ef4a831a5d4391a57a48af4dc27034e730c21742a",
+    "data/metadata/E1398_exposure_and_closure.json": "25b0f7ecc87cc550bda22316f121b3b43cd0fdffda3565ebc62589b85015d8b0",
+    "experiments/E1399_CONDITIONAL_LENGTH_ORDER_PROTOCOL.md": "4ff8c1d55da7a2639202bf0aec00a1b737483305b0144318bc394a62db8bc251",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1255.py": "c32a581c8bf830c80f90cda8180bbe299f6db60a0fe9f0cc1d84ad976e95eb80",
+    "tools/E1397.py": "4281f7f4c5c5fea4e3f40a1c7dea531a5aa57b10a7676af283a30f016ad23f43",
+    "tools/E1398.py": "e2f1bd0183dc83e0fe2b911f57662ca5f0c405a1a4015f3e545f5acf47abb2fc",
+    "tools/E1399.py": "381a16d02edd5a5e9180f8ce1544bb6e21b5d5857ffef8448585aa5d99fcde24"
+  },
+  "lane": "TRAIN full order prediction at fixed length transitions",
+  "passes_per_phase": 2,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1397/auditor.json.gz": "8e3eafccf00eb8f0caa58e0a4a9c7a7b361e330ff7bb0413e240f903d70d553f",
+      "results/E1398/auditor.json.gz": "4f2dd077154c743a2c3c625037634e17e34cfa652106f245fe5492e66c5391c2"
+    },
+    "producer": {
+      "results/E1397/producer.json.gz": "8d484338f38d0dd6d5f1b5b5fe1015e219541a177389c56430cea83f45a5c97e",
+      "results/E1398/producer.json.gz": "23a187d6e9e46f9ae9f138ffcc94225e076891dd925b284ca7ca77e3c9453e55"
+    }
+  },
+  "study": "E1399",
+  "wall_seconds_per_phase": 90
+}

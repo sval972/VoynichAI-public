@@ -1,0 +1,15 @@
+{
+  "utc": "2026-10-17T06:59:45.262332+00:00",
+  "status": "PASS",
+  "P0": "PASS_SCOPED_RECORD_AND_BYTE_CHECKS",
+  "P1": "PASS_VISUAL_EDITION_IDENTITY_ONLY",
+  "P2": "LIMITED_OBSERVED_MAPPING_UNNUMBERED_PAGES_ONLY",
+  "P3": "PARTIAL_EDITORIAL_SIGLA_ONLY_NO_NUMBERED_TABLE_LOCATOR",
+  "checked_bindings": 34,
+  "view_attempts": 10,
+  "observations": 20,
+  "scope_closed": true,
+  "producer_imports": false,
+  "external_peer_review": false,
+  "limits": "Recorded identity/readability/omissions/source/render consistency, not independent paleographic reading, complete edition, original rules or physical collation; small marks/Greek/sigla uncertainties preserved."
+}

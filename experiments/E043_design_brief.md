@@ -1,0 +1,9 @@
+# E043 design — Evidence synthesis and next discriminating question
+
+E039–E042 establish explicit terminal rules, unchanged-output attribution and controlled implementation dependence. Stop adding generator variants merely to accumulate matches. Revisit the project charter, E021 prior-art/evidence synthesis, E030–E042 manuscript-layout findings and LR001 clues. Identify the strongest unresolved question and what evidence would separate explanations.
+
+Before new external review, freeze a bounded primary-source set: preferably the published generator's paper and at most two directly relevant prior studies already in the bibliography; document exact versions, publicly exposed examples and overlap with previous reviews. Source acquisition should obey project caching/checksum and resource limits. No new native counts, training, model tuning or heldout text processing. This is a strategy and claim audit, not a statistical experiment.
+
+Outputs: a claim/evidence/alternative-explanation matrix separating manuscript observation, predictor, source-image judgment, implementation behavior and historical/language inference; a publication-readiness assessment that distinguishes replication from potentially new contribution; and one concrete next registered study, selected for discriminatory value and feasible provenance. Keep all negative readiness results and adaptive limitations visible. Do not call a methods result decipherment progress in percent.
+
+Potential next directions should be compared, not automatically executed: historical final-form corpus readiness repair, bounded source-image evidence about compression/elevation, a structural discriminator between general layout convention and same-letter forms, or return to the separate prefix lineage question. Prefer evidence independent of the generator's hand-coded target properties. Every report includes plain-language explanation; no publication or researcher contact.

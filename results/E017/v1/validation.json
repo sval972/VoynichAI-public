@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T22:53:36.311226+00:00",
+  "result_sha256": "922c4fbee4bc996c7d5a23aa82f556b36b381ecf44ef2852729eb65dd1782605",
+  "verification_script_sha256": "9bc747df366de60b71d20bf16b378590210afa12532d2e8681633195f364812e",
+  "test_output_sha256": "3368b5a85aedc6d42714a43abcd3ce581837190be14a0ec9cdfb244aaecd0828",
+  "real_fits_verified": 2560,
+  "real_boundary_predictions_verified": 491520,
+  "synthetic_fits_verified": 256,
+  "synthetic_boundary_predictions_verified": 49152,
+  "cross_source_rows_verified": 7680,
+  "paired_rows_verified": 1600,
+  "learning_rows_verified": 1280,
+  "checks": [
+    "All previous source/data/code/report hashes preserved",
+    "Independent group folds, gates, nested fitting draws and evaluation separation agree",
+    "All vocabulary/count snapshots and scalar probabilities match independent integer-rational formulae",
+    "Every score, known-outcome denominator, capacity/coverage and contrast independently reconstructs",
+    "All 128 synthetic streams, exact population-MI labels and calibration fits replay",
+    "Accepted historical records have no repeated printed page labels across event groups; IT policies identical",
+    "148 scientific tests pass; no main-holdout use"
+  ]
+}

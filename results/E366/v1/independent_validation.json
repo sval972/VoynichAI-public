@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "selected_rows": 5464,
+  "candidate_hits": 43,
+  "paired_positions": 30,
+  "final_predictions": {
+    "G1": "PASS",
+    "G2": "FAIL",
+    "G3": "FAIL",
+    "G4": "PASS"
+  },
+  "seconds": 1.0869224999914877,
+  "shared_IVTFF_parser_disclosed": true,
+  "no_production_matcher_import": true,
+  "no_independent_paleography_or_semantics": true,
+  "all_sources_unchanged": true
+}

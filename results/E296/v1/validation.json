@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "records": 36,
+  "exact_tiny_comparisons": 8,
+  "tiny_original_terms": 152,
+  "tiny_labelled_paths": 256,
+  "predictions": {
+    "all36_classified_and_four_tiny_moment_cases_complete": true,
+    "small_alphabets_all_complete": false,
+    "large_alphabet_bound8_all_complete": false,
+    "all32_evidence_complete_within_worker_memory_time": false
+  },
+  "joint_resource_pass": false,
+  "qualified_kernel_hash_preserved": true,
+  "larger_case_arithmetic_not_independently_enumerated": true,
+  "prior_unique_hash_checks": 34524
+}

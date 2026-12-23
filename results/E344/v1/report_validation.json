@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "report_sha256": "9a091dc2a5d0927d2d9c34094d1a55ba25db6484ec39ec6d49b066c8f3256959",
+  "scientific_joint_pass": true,
+  "plain_language_complete": true,
+  "all_arms_worlds_and_support_retained": true,
+  "fixed_objective_projection_and_population_limits_explicit": true,
+  "no_native_or_decipherment_claim": true,
+  "workers_closed_before_seal": true
+}

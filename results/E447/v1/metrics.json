@@ -1,0 +1,37 @@
+{
+  "status": "REFUSE_FIXED_AFFINE",
+  "gates": {
+    "finite_matrix": false,
+    "positive_plausible_determinant": false,
+    "at_least30_fit_inliers": false,
+    "at_least20_check_pairs": false,
+    "at_least6_fit_inlier_cells": false,
+    "at_least6_check_cells": false,
+    "check_median_at_most2": false,
+    "check_p95_at_most5": false
+  },
+  "source_keypoints": 2584,
+  "target_keypoints": 3000,
+  "mutual_ratio_matches": 4,
+  "fit_pairs": 1,
+  "fit_inliers": 0,
+  "check_pairs": 3,
+  "fit_inlier_cells": 0,
+  "check_cells": 1,
+  "check_median_pixels": null,
+  "check_p95_pixels": null,
+  "check_max_pixels": null,
+  "determinant": null,
+  "comparison": {
+    "status": "UNKNOWN",
+    "cyclic_offset": 1,
+    "pair_order": "source_query_index_ascending",
+    "mismatch_check_median_pixels": null,
+    "mismatch_check_p95_pixels": null,
+    "paired_median_gap_pixels": null,
+    "dimension_baseline_check_median_pixels": null,
+    "dimension_baseline_check_p95_pixels": null
+  },
+  "N2": "FAIL_OR_UNKNOWN",
+  "registered_prediction_met": false
+}

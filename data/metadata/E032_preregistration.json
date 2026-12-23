@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-09-20T23:23:01.021868+00:00",
+  "protocol": "experiments/E032_prediction_protocol_v1.md",
+  "sha256": "391f37090760fedf8fd1ec9c16bad72aed557ab3aa195fb5e24d47683e19f73a",
+  "new_prediction_outcomes_inspected": false,
+  "prior_seal": "results/E031/report_artifact_manifest.json",
+  "prior_seal_sha256": "0bc03a1a1077b6c7ee6f9bd358bfe59d6d03f2c4d7b9c3052e99b3a0b466b677"
+}

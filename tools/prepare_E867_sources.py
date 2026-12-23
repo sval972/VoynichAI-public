@@ -1,0 +1,11 @@
+from pathlib import Path
+import sys,json,subprocess
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E844_io import read,write,sha,now
+a=read('results/E865/v1/independent_audit.json');b=read('results/E866/v1/independent_audit.json');old=read('results/LR162/v1/independent_audit.json');profiles=[];lookups=[]
+for i in range(6):
+ source=b['byte_edition'] if i==5 else a['items'][i]['result']['byte_edition'];assert source is not None
+ expected=read('data/metadata/E865_preregistration.json')['assets'][i];assert sha(source)==expected['expected_SHA256'];metadata=old['analyses'][i]['projection']['metadata'];filename=expected['filename'];tokens=filename[:-4].split('-');assert len(tokens)==5
+ profiles.append(dict(index=i,source_path=source,filename=filename,expected_size=expected['expected_size'],expected_SHA256=expected['expected_SHA256'],distribution_directory=tokens[0]+'-'+tokens[1]+'.dist-info',expected_name=metadata['name'],expected_version=metadata['version'],filename_tag_components=tokens[2:],source_requires_python=metadata['requires_python'],source_requires_dist=metadata['requires_dist'],source_license_fields=metadata['license_fields'],source_license_classifiers=metadata['license_classifiers']))
+ path=f'data/metadata/E867_source_history_{i:02}.json';s=subprocess.run([sys.executable,'-B','-X','utf8','tools/lookup_source_history.py','--sha256',expected['expected_SHA256'],'--output',path],cwd=R,capture_output=True,check=True);lookups.append(dict(path=path,SHA256=sha(path),summary=s.stdout.decode('utf8').strip()))
+write('data/metadata/E867_source_preparation.json',dict(utc=now(),before_registration_and_ZIPparse=True,profiles=profiles,lookups=lookups,manual_known_priors='E865 firstfive verified namededitions plus E866 retained wcwidth offlineedition. LR162 release metadata/presence-null/licenseclaims known. E865all-six-negative and E866explanation remain separate. Only nominalZIPsignatures/bytes/hashes checked; archive directories/members/embedded metadata/code/license bodies not yet parsed or human-read.',no_requests_or_archive_parse=True,index_UNKNOWN_not_firstuse_pristine_or_independence=True));print(json.dumps(dict(profiles=len(profiles),history_summaries=[x['summary'] for x in lookups])))

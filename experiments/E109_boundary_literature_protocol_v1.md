@@ -1,0 +1,13 @@
+# E109 primary literature and local-boundary claim audit v1
+
+2026-09-30. Documentary work before a restrained manuscript synthesis; no corpus experiment or external code execution.
+
+Targets: (1) Timm-Schinner, A possible generating algorithm of the Voynich manuscript, DOI10.1080/01611194.2019.1596999, online2019/volume2020; (2) arXiv2608.17096v1, existing E069 source archive and selected reproduction files; (3) Reddy-Knight2011 W11-1511, retained PDF; (4) Bowern-Lindemann September8,2020 author preprint, retained PDF. At most two directly cited prior sources may be followed if needed to attribute a specific boundary observation.
+
+Questions: Who previously reported neighboring ending/beginning relations, which units and corpus subsets were used, what y/qo versus internal dy/q versus literal y/q means, whether observed dependence was separated from predictive model loss, and how original-Java and calibrated simplified generators differ. Do not assume our method or observations are novel. Separate source claims, inspected code facts, our verified findings and tentative interpretations.
+
+Prefer retained sources; selectively extract only article .tex/.bib from the pinned arXiv archive after safe member validation, no corpus/data/analysis outputs. Search legitimate public author/publisher repositories for the previously inaccessible original copying article. No access-control bypass. Limits:12 search queries,16 page opens,12 direct HTTP attempts; maximum25MiB/file,80MiB aggregate new bytes. Log every search/open/download and failure with URLs, times, versions, checksums, response types and local paths. Stop acquisition at caps; unknown access or wording remains a gap. Existing archived content does not count as a new download but retain extraction selectors/hashes.
+
+Read complete relevant passages, tables and footnotes; render and visually inspect pages that support a glyph-specific, table or layout-sensitive assertion. Text extraction alone is not a glyph reading. Register any manuscript examples encountered as public discovery exposure. Do not extract or analyze native corpus datasets, open main heldout corpus statistics, or propose character readings from paper illustrations. No quoted source exceeds25 words in the new report; use attributed paraphrases and avoid close copying.
+
+Deliver a matrix with exact source/page/code anchors, definitions and comparability limits, a bounded novelty/readiness judgment and a plain-language report. Validate anchors and hashes independently. A literature search cannot prove universal novelty. No new model, submission, publication, contact or authorship assignment. Next manuscript synthesis only if claims can be kept appropriately narrow. Short CPU/network tasks, no GPU/Azure.

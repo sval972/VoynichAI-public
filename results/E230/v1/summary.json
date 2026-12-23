@@ -1,0 +1,22 @@
+{
+  "gates": {
+    "all_short_dense_fields_exact": true,
+    "all_long_dense_fields_exact": true,
+    "all_source_fields_truthmetrics_exact": true,
+    "independent_reachable_topology_exact": true,
+    "no_possible_state_pruned": true,
+    "strict_reduction_and_fixtures": true
+  },
+  "joint_sparse_qualification": true,
+  "short": 7752,
+  "long": 12,
+  "source": 64,
+  "short_nonempty_strict_reductions": 7728,
+  "source_strict_reductions": 64,
+  "source_reachable_states": 25458,
+  "source_full_history_states": 17441620,
+  "source_state_fraction": 0.001459612123185805,
+  "source_cache_entries": 19490,
+  "same_predictions_scores_uncertainty": true,
+  "no_new_source_or_keyrecovery_claim": true
+}

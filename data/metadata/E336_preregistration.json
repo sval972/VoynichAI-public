@@ -1,0 +1,36 @@
+{
+  "frozen_utc": "2026-10-08T16:39:48.669074+00:00",
+  "protocol": "experiments/E336_causal_token_edit_qualification_protocol.md",
+  "sha256": "e4182895072828dfe18708bfb8324c8e05e6d7f8aafdd4398d7d233571765865",
+  "code": {
+    "src/statistics/causal_token_edit_probability.py": "1cc811832fd0ba9d471d35fa0f3a02353ce18390a213df106603f46a937c26ac",
+    "tests/test_E336_causal_token_edit_probability.py": "9397fca35d06e5376b54d52bc357c181d98612fe09344de1119b096aa5d15b07",
+    "tools/E336_edit_control_spec.py": "299add8ca9fc208b30d902dd65ac4794405e379b102bf14efbe8ddfebf8e7c46",
+    "tools/run_E336_causal_token_edit_qualification.py": "f54805c6d6e0a12f1b82406a4db472b7cd5aaa964b69497535a51e51b3d10994",
+    "tools/verify_E336_causal_token_edit_qualification.py": "da415f115784b17078a6225d431d6a20c10bc047e1e1583d070ed985f42ebfa8",
+    "tools/register_E336_causal_token_edit_qualification.py": "cda32286d839c62d3c4ce9b1dbe53b50472a70f76fbe9c434fa6f9a20ec6743e"
+  },
+  "inputs": {
+    "experiments/E336_causal_whole_token_edit_design.md": "aaca47714ead39f0124a61382deb26b122c2d0862c978963c987f5e6fb3e26b1",
+    "results/E328/report_artifact_manifest.json": "6338cb0ea816d2940a3c70c19361fdddbae38f79126dcf5d7abf8b31468c8744",
+    "src/statistics/backoff_canonical_surface_probability.py": "360ca83ed45f89a46a11300d7f4a44a1e804d85eaf0e59234d559b7cb70681a8",
+    "src/statistics/canonical_surface_probability.py": "ce00cf14dff9525b5c0916889be06c17598dd9b382208c6296acfc2b0485d0c4",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_math_outcomes": true,
+  "source_free_parallel_preparation_not_native": true,
+  "cases": 1395,
+  "word_probabilities": 5580,
+  "prefix_probabilities": 5580,
+  "effective_rows": 147,
+  "mass_identities": 180,
+  "scientific_fixtures": 32,
+  "producer_seconds": 300,
+  "independent_seconds": 900,
+  "peak_memory_bytes": 1073741824,
+  "independent_auditor_frozen_before_outcomes": true
+}

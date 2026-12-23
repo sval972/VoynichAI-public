@@ -1,0 +1,41 @@
+{
+  "status": "pass",
+  "cases": 147456,
+  "all_renderings": 94872,
+  "zero_equivalence_cases": 49152,
+  "nested_budget_cases": 49152,
+  "full_graph_states": 380295,
+  "admissible_placements": 421104,
+  "decision_counts_by_budget": {
+    "0": {
+      "BLANK": 192,
+      "NO_RENDERING": 45926,
+      "SEQUENCE_AMBIGUITY": 562,
+      "SUPPORTED_UNIQUE_SPELLING": 2472
+    },
+    "1": {
+      "BLANK": 192,
+      "NO_RENDERING": 36652,
+      "SEQUENCE_AMBIGUITY": 5284,
+      "SUPPORTED_UNIQUE_SPELLING": 7024
+    },
+    "2": {
+      "BLANK": 192,
+      "NO_RENDERING": 23957,
+      "SEQUENCE_AMBIGUITY": 17171,
+      "SUPPORTED_UNIQUE_SPELLING": 7832
+    }
+  },
+  "cap_controls": 27,
+  "censored_controls": 14,
+  "missing_key_wrong_unique_counterexample_preserved": true,
+  "final_predictions": {
+    "Q1": "PASS",
+    "Q2": "PASS",
+    "Q3": "PASS",
+    "Q4": "PASS"
+  },
+  "no_production_decoder_import": true,
+  "independent_full_point_unions_candidates_transitions_counts_and_error_sets": true,
+  "seconds": 22.672344699967653
+}

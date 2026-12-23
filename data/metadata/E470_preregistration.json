@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-10-12T23:56:39.727060+00:00",
+  "bindings": {
+    "experiments/E470_NUMERIC_WORD_VECTOR_LINKAGE_PROTOCOL.md": "2930d1202d209710114fb53fe18fcaa57298966b048479800d9ac43cda5e3077",
+    "tools/E470_numeric_links.py": "56a6bd6581846ffeb0f721afd18c4073a5bf71db5447b6e0f27d27d43d816019",
+    "tests/test_E470_numeric_links.py": "8e1b5019b03e4ab626876f55b02fcb7dbacebba6fb2999794af0dba0745842aa",
+    "tools/run_E470_word_vector_links.py": "ced17bb7e4d41d1bad2a7614fcd1ce3b8cfdb7894a0c7fc0fcd5611800e20e74",
+    "tools/verify_E470_word_vector_links.py": "0b5df7111164abd2184fbc200be28960a27c61b3370d6c9f5614af2e4610b4b2",
+    "tools/freeze_E470_outputs.py": "7c6eac5708b0451deb0641207f8f17ee776cc225ad2134d22f9c182214fca35e",
+    "tools/register_E470_word_vector_links.py": "8e5cbd4c9971879085568f0056f23515c7c23127897dd7a5aee9df06dae3d45b",
+    "tools/E456_exact_frame_chain.py": "2ac3ed7b682bedee89d7f02c9676784f1dd8088304ce5bb04d195996a2a2d74e",
+    "tools/E443_fixed_projection.py": "2ef145b38cf600ec3d9f0b3586f63727d2ce90e60e28037b2d3d5988363d821a",
+    "tests/test_E456_exact_frame_chain.py": "7f84adae862e0929eba0a40434fa116e1a3192a2eb8199fa98d5cddca719a738",
+    "tests/test_E443_fixed_projection.py": "7105396330315ae1407ad09b054a9ee26c6b70f0c7eb5c8814a28cebfffe7510",
+    "data/raw/E437_tracing_metadata/rosettes/gallows/f85v_86r_P1.json": "92b65661c07a09b8a6983f11ccccac094ff1354b14a70cdbcfcf66e7f5cad660",
+    "results/E438/v1/mapped_records.json": "24738923d630e749828856785999127865f3841148df6413897cf2a0be310fd4",
+    "results/E437/v1/structural_inventory.json": "32d69e59c677cf4ed3f94bfefde30870f1d6c1a943a2076b5637b5a6cf18f1c9",
+    "data/raw/E433_annotation_docs/scripts/rebuild_overlay_defaults.py": "350c70b814964d4e10742b1a8896790f115950e4b7759d0e53bfa1e7e2577a3a",
+    "results/E463/retention_validation.json": "d42789849a240fe3e04bb011c8ec7de55f678109d11b082838519c555a8d8164",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E456/v1/original_frame_candidate.json": "c5c0d28becc8478d4035c483859959d684ff6b6de76378847b64f45ceff409ac",
+    "results/E455/v1/original_frame_candidate.json": "c0097f74f2dc760a7dfe331b2eff71c3d3a09dcc7106ea10f19b8b25ed7243b2",
+    "results/E442/v1/original_frame_candidate.json": "affd8bfc5c9039d961997ceffba7167abb31b4606a724861b98ed813807b4a10"
+  },
+  "source_path": "data/raw/E437_tracing_metadata/rosettes/gallows/f85v_86r_P1.json",
+  "matrix_paths": [
+    "results/E456/v1/original_frame_candidate.json",
+    "results/E455/v1/original_frame_candidate.json",
+    "results/E442/v1/original_frame_candidate.json"
+  ],
+  "maximum_seconds": 300,
+  "maximum_views": 0,
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "numeric_only": true
+}

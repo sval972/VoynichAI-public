@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-16T18:41:30.859755+00:00",
+  "before_new_support_counts": true,
+  "min_events": 30,
+  "min_physical_groups": 5,
+  "min_adjacent_corridor_tokens": 3,
+  "min_ordinary_tokens": 6,
+  "no_effect_measurement": true,
+  "bindings": {
+    "experiments/E741_TRAIN_GRAPHIC_GAP_SUPPORT_PROTOCOL.md": "8a3d540bf252c1ec4c53063709442ce5a846b1316084108625c84b07493e7aea",
+    "tools/register_E741_graphic_support.py": "8210ac41b257d45ca2f535a31f808b5de32c4bc770b3f3318fc6776c0e2d83dd",
+    "results/E719/v1/TRAIN_source_rows.jsonl.gz": "2e80d5f8a2e3cd58b8905b12b94862f2dae89b086c7aae8e3d95910931cd7cdc",
+    "results/E719/v1/independent_audit.json": "b9970b9943117941c12c99c01e5dfbe08f43ef074b0bfb04b47c7d4ca7d1d88a",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "src/corpus/ivtff.py": "9400fa662fc5b4c7ac64393cade84f4bc5dbf0b02203ef61aa4e847543ec87d1",
+    "results/E740/v1/independent_audit.json": "d6c229034e3270ff4114e38644c7166868a5afab499b7a439cfeac515bc0ba5c"
+  }
+}

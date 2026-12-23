@@ -1,0 +1,24 @@
+{
+  "status": "COMPLETE_METADATA_GEOMETRY_ONLY",
+  "P1": true,
+  "P2": true,
+  "selected_original_rings": 23,
+  "seed_pixel_records": 33,
+  "exact_rectangles": 23,
+  "rational_box_agreements": 23,
+  "R1607": {
+    "annotation_id": "1607",
+    "seed_name": "R",
+    "core_relative_point": [
+      66,
+      59
+    ],
+    "absolute_pixel_corner": [
+      1230,
+      808
+    ],
+    "source_path_artifact": "results/E554/v1/native_paths.json",
+    "membership": "FULL_PIXEL_CONTAINMENT"
+  },
+  "no_native_pixel_decode_or_view_or_mask": true
+}

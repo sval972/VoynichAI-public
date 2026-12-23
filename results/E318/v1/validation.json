@@ -1,0 +1,79 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all_four_historical_word_searches_complete": true,
+    "at_least_one_rescued_zero_lost": true,
+    "both_longer_queries_complete": true,
+    "all_complete_partial_certificates_and_E311_comparisons_valid": true,
+    "source_preserved_and_all_limits_honest": true,
+    "operational_900seconds_peak1GiB": true
+  },
+  "joint_resource_pass": true,
+  "cases": 4,
+  "complete": 4,
+  "limited": 0,
+  "case_statuses": [
+    "COMPLETE",
+    "COMPLETE",
+    "COMPLETE",
+    "COMPLETE"
+  ],
+  "certificates": [
+    {
+      "index": 0,
+      "status": "COMPLETE",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 1,
+        "scored_path_checks": 1,
+        "prefix_bound_checks": 0,
+        "complete": true
+      }
+    },
+    {
+      "index": 1,
+      "status": "COMPLETE",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 22,
+        "scored_path_checks": 22,
+        "prefix_bound_checks": 781,
+        "complete": true
+      }
+    },
+    {
+      "index": 2,
+      "status": "COMPLETE",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 31,
+        "scored_path_checks": 90,
+        "prefix_bound_checks": 781,
+        "complete": true
+      }
+    },
+    {
+      "index": 3,
+      "status": "COMPLETE",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 63,
+        "scored_path_checks": 1,
+        "prefix_bound_checks": 911,
+        "complete": true
+      }
+    }
+  ],
+  "rescued": 2,
+  "lost": 0,
+  "common_complete": 2,
+  "independent_no_search_max_or_source_producer_import": true,
+  "no_evidence_posterior_or_native_claim": true,
+  "numerical_seconds": 64.17943040000682,
+  "prior_unique_hash_checks": 35297,
+  "total_seconds": 104.68933069999912
+}

@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-22T23:41:17.573391+00:00",
+  "prior_unique_hash_checks": 1419,
+  "normalizers": 10,
+  "probability_vectors_recomputed": 11349,
+  "new_scores": 11349,
+  "numeric_checks": 413860,
+  "scientific_tests": 24,
+  "maximum_forward_survival": 9.195203852158468e-14,
+  "maximum_forward_iterations": 63,
+  "verifier_sha256": "061e554e94b507b8a3eed833a7218a6e2a12794ee807f05f93d250fb39cbd84a"
+}

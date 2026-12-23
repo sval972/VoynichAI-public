@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-17T07:51:38.304687+00:00",
+  "status": "PASS_SCOPED_RECORD_AND_PIXEL_AUDIT",
+  "P0": "PARTIAL_DELAYED_FULL_VIEW_CHECKPOINT_AND_POST_EXPOSURE_OPERATIONAL_AUDIT_ADDENDUM",
+  "P1": "NOT_READY",
+  "checked_bindings": 21,
+  "exact_crop_channel_values": 223560,
+  "views": 8,
+  "regions": 7,
+  "no_component_measurements": true,
+  "scope_closed": true,
+  "external_peer_review": false,
+  "producer_imports": false
+}

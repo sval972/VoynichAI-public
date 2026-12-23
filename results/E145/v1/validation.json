@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T05:39:06.186995+00:00",
+  "verifier_sha256": "0597fa65764209c5587a51ffa721c43ced88fe36d8ad8e9003d8976690e4007a",
+  "fixture_tests": 36,
+  "independent_preprocessed_views": 42,
+  "balanced_epochs_replayed": 60,
+  "weight_updates_replayed": 2280,
+  "checkpoint_states_checked": 13,
+  "outputs_recomputed": 172,
+  "source_targets_unchanged": true,
+  "prior_unique_hash_checks": 9333,
+  "native_test_used": false
+}

@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-10-14T09:13:44.340667+00:00",
+  "bindings": {
+    "experiments/E542_PUBLISHED_FILE_ROUTE_PROBE_PROTOCOL.md": "c624ae782e71975cc802451a7a6cb92dc4565906c04fe8bea48b3e8ce629770b",
+    "tools/register_E542_route_probe.py": "c07144baf4a45f23417bd275bd681df2d7c7cec2067cd5aa1dbec7b570177ade",
+    "tools/run_E542_route_probe.py": "2ca0e8980e3c4622e25217e86b73b39a93d40765db9865c10309d004be23c4b5",
+    "tools/verify_E542_route_probe.py": "1437188d9aa82af27db4c6170b2afd73098aaa7f2e6b96c21356f1a7fcef11a4",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "src/corpus/range_chunk_integrity.py": "ff77d3ebb525c96429da8fd50ddf3d48cfb8d3655e0a70c7aacaf6b8dd80851c",
+    "data/metadata/E532_preregistration.json": "6d5d74fddf0b37793ae58a8f52fb64d1d0457e89c06e78e61df6e2c6feee0e8a",
+    "results/E532/v1/chunk_receipts/chunk_0067.json": "ab010bd7ef1b9db0b809353b64c76da5ba327f4ffa542f9ed346d84700ade43e",
+    "data/raw/E532_image_bundle/chunks/chunk_0067_0281018368_0285212671.bin": "31f12b4af09145e69d463d4c0a14ba0f27e4e1eb85bbab887b7c9629cbc7d04b",
+    "data/raw/E531_image_archive_probe/bytes_0_1048575.bin": "a31b039b75a7f9485c3ab1014a9927f0bf945fc5d8f134aa3622af0deff55efe"
+  },
+  "source_size": 1900695910,
+  "published_md5": "58dd223e0684f2144c20212effcf0f13",
+  "record_URL": "https://zenodo.org/records/18827108",
+  "allowed_direct_path": "/records/18827108/files/archetype-voynich-palaeography-images.tar.gz",
+  "API_URL": "https://zenodo.org/api/records/18827108/files/archetype-voynich-palaeography-images.tar.gz/content",
+  "last_modified": "Sun, 01 Mar 2026 20:35:40 GMT",
+  "ranges": [
+    [
+      0,
+      1048575
+    ],
+    [
+      284164096,
+      285212671
+    ]
+  ],
+  "expected_range_sha256": {
+    "0": "a31b039b75a7f9485c3ab1014a9927f0bf945fc5d8f134aa3622af0deff55efe",
+    "284164096": "a8f0c4213eb04e79316573ec7edcbb337324a50dba3306da5244325101ddaaea"
+  },
+  "preliminary_primary_record_web_opens": 1,
+  "no_archive_or_pixel_decode": true
+}

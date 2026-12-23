@@ -1,0 +1,20 @@
+from pathlib import Path
+from fractions import Fraction as F
+import sys,json,cmath,math
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings,check_guard
+p=load('data/metadata/E470_preregistration.json');f=load('data/metadata/E470_completed_outputs_binding_v1.json');verify_bindings(p['bindings']);verify_bindings(f['bindings']);check_guard('E470_WORD_VECTOR_LINKS');o=Path('results/E470/v1');assert not (o/'independent_word_vector_audit.json').exists();raw=json.loads(Path(p['source_path']).read_text(encoding='utf8'),parse_float=str);vectors=load(o/'all_numeric_vector_ledger.json');rows=load(o/'linked_gallow_word_vectors.json');assert len(raw['tokenVecs'])==len(vectors)==47 and len(raw['gallows'])==len(rows)==19
+def full(m):return [[F(v) for v in r] for r in m]+[[F(0),F(0),F(1)]]
+def mul(a,b):return [[sum((a[i][k]*b[k][j] for k in range(3)),F(0)) for j in range(3)] for i in range(3)]
+ms=[full(json.loads(Path(v).read_text(encoding='utf8'),parse_float=str)['original_source_to_target_affine_matrix']) for v in p['matrix_paths']];c=mul(mul(ms[2],ms[1]),ms[0]);e=mul(mul(full([[1,0,'1/2'],[0,1,'1/2']]),c),full([[1,0,'-1/2'],[0,1,'-1/2']]))
+def project(v):return [sum((e[i][j]*v[j] for j in range(2)),e[i][2]) for i in range(2)]
+for i,(v,actual) in enumerate(zip(raw['tokenVecs'],vectors)):
+    ep=list(map(F,v['a']+v['e']));assert actual==dict(source_index=i,token_index=v['tokenIdx'],gallow_id=v.get('gallowId'),endpoints_fraction=list(map(str,ep)))
+supported=0;old=load('results/E438/v1/mapped_records.json')
+for i,(g,r) in enumerate(zip(raw['gallows'],rows)):
+    assert r['id']==g['id']==old[i]['id'] and r['gallow_source_index']==i==old[i]['source_index'] and r['token_index']==g['tokenIdx'];word=list(map(F,g['wordVec']));assert r['word_vector_fraction']==list(map(str,word));possible=[j for j,v in enumerate(raw['tokenVecs']) if type(v.get('tokenIdx')) is int and v['tokenIdx']==g['tokenIdx']];matched=[j for j in possible if type(raw['tokenVecs'][j].get('gallowId')) is int and raw['tokenVecs'][j]['gallowId']==g['id']];assert possible==r['token_index_candidate_source_indices'] and matched==r['joint_id_candidate_source_indices'];point=None if len(matched)!=1 else list(map(F,raw['tokenVecs'][matched[0]]['a']+raw['tokenVecs'][matched[0]]['e']));equal=point is not None and point==word;nonzero=point is not None and point[:2]!=point[2:];ok=len(matched)==1 and equal and nonzero;assert r['exact_endpoint_equality']==equal and r['nonzero_vector']==nonzero and r['status']==('SUPPORTED_SOURCE_NUMERIC_LINK' if ok else 'UNKNOWN_OR_REFUSED_LINK');assert r['matched_endpoints_fraction']==(None if point is None else list(map(str,point)))
+    if ok:
+        supported+=1;angle=cmath.phase(complex(float(point[2]-point[0]),float(point[3]-point[1])))*180/math.pi;assert abs(r['direction_degrees']-angle)<=1e-10;ps=[project(point[:2]),project(point[2:])];assert r['projected_institutional_edge_endpoints_fraction']==[[str(v) for v in pair] for pair in ps];angle=cmath.phase(complex(float(ps[1][0]-ps[0][0]),float(ps[1][1]-ps[0][1])))*180/math.pi;assert abs(r['projected_direction_degrees']-angle)<=1e-10
+    else:assert r['direction_degrees'] is None and r['projected_institutional_edge_endpoints_fraction'] is None and r['projected_direction_degrees'] is None
+s=load(o/'summary.json');assert s['supported_exact_links']==supported and s['P2']==('SUPPORTED_DOCUMENTED_VECTOR_REPRESENTATION_LINK' if supported>=17 else 'NOT_READY');assert 'Ran 16 tests' in (o/'fixtures.stderr.txt').read_text(encoding='utf8');assert load('data/metadata/folio_split.json')['f85_f86']['split']=='train';verify_bindings(f['bindings']);dump(o/'independent_word_vector_audit.json',dict(status='pass',gallows=19,vectors=47,supported_exact_links=supported,independent_source_numeric_link_and_3by3_chain_and_complex_angles=True,no_labels_pixels_or_physical_direction_truth=True));print(load(o/'independent_word_vector_audit.json'))

@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('tools/run_balanced_budget_continuation.py');s=p.read_text(encoding='utf-8-sig');s=s.replace('from src.imaging.nonlinear_ctc import initialize,objective_gradients,JointAdam','from src.imaging.nonlinear_ctc import objective_gradients');s=s.replace("dump(O/'training_manifest.json',manifest);dump", "assert manifest==load('results/E161/v1/training_manifest.json') and donors==load('results/E161/v1/preflight.json')['cyclic_donors'];dump(O/'training_manifest.json',manifest);dump");p.write_text(s,encoding='utf-8')

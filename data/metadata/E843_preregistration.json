@@ -1,0 +1,95 @@
+{
+  "utc": "2026-10-19T07:23:01.411565+00:00",
+  "before_implementation_qualification_or_actual_grid": true,
+  "alphabet_sizes": [
+    26,
+    47
+  ],
+  "run_length": 8,
+  "stream_lengths": [
+    8,
+    20,
+    100,
+    1000,
+    10000,
+    40000,
+    50000
+  ],
+  "expected_cells": 14,
+  "event": "ANY_LETTER_CONTIGUOUS_RUN_AT_LEAST8_IN_ONE_CONTINUOUS_STREAM",
+  "producer_precision": 100,
+  "reference_interval_precision": 90,
+  "max_absolute_interval_width": "1e-70",
+  "relative_error_tolerance": "0.10",
+  "order_of_magnitude_factor": "10",
+  "specification_ratio_prediction_lower": "10",
+  "published_table13": [
+    {
+      "n": 8,
+      "printed": "1.245e-10"
+    },
+    {
+      "n": 20,
+      "printed": "1.62e-9"
+    },
+    {
+      "n": 100,
+      "printed": "1.16e-8"
+    },
+    {
+      "n": 1000,
+      "printed": "1.24e-7"
+    },
+    {
+      "n": 10000,
+      "printed": "1.24e-6"
+    },
+    {
+      "n": 50000,
+      "printed": "6.2e-6"
+    }
+  ],
+  "qualification_enumeration": [
+    {
+      "m": 2,
+      "max_n": 12
+    },
+    {
+      "m": 3,
+      "max_n": 9
+    },
+    {
+      "m": 4,
+      "max_n": 7
+    }
+  ],
+  "qualification_run_lengths": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "actual_grid_not_computed": true,
+  "no_native_or_nonuniform_vector_invention": true,
+  "bindings": {
+    "experiments/E843_UNIFORM_RARE_RUN_AUDIT_PROTOCOL.md": "04dfb8e61d74b08a79d66deaa31ca71b5e48fc8e1068fd920f182937ddd1feef",
+    "tools/register_E843.py": "29cd096a02e58f00149d071ee08ea8ed73507bce846a36fc20d5ecb3227f1c39",
+    "reports/E842_UTF8_ANNOTATION_ENCODING_REPORT.md": "f3e4954481411f91739e5b7bfcbc1a4c638aca1b5793142ed99c985f00bf75be",
+    "results/E842/v1/independent_audit.json": "6199f2144e9568652f3ed19265d1e4379e372adbcf2cbedfddc1fa2e48b74741",
+    "results/E842/report_artifact_manifest.json": "b4d686ef57f2db2b92c9a2aee890386197a3ac8bf815e271007816b876633dc9",
+    "results/E842/v1/editions/E841_27_annotation_v2.json": "c163b004aad950564c2cb80ebc9c81a7bc96a925a3788e71b80af74b099a81db",
+    "results/E842/v1/editions/E841_26_annotation_v2.json": "0178c35f4ebbff21e802889e45df1d88ee3796721f12058ccbde68d7729e9c72",
+    "results/E842/v1/editions/E841_28_annotation_v2.json": "f493c043a6a5d9c04d4bceba2fe4df712716236072ee801889113e92f6ee9801",
+    "results/E842/v1/editions/E841_29_annotation_v2.json": "1b1740cf2564ceb5c16cfbd306681a0e97ed61c796e65ce005449015f7f676d3",
+    "results/E842/v1/editions/E841_30_annotation_v2.json": "2a68d985caa376d98b3a0a7053b8f0c2a89ba0d1cae4123bc6f4551708b9a082",
+    "reports/E841_PASTICHE_RARE_EVENT_REVIEW_REPORT.md": "9201827f00867cd13bd01befbea6f67b1986549ebafdcfa0282de9b1ac2eae84",
+    "results/E841/v1/independent_audit.json": "b3a3d0e0f03f32f481ff2542e5b96c5a7941076a9b6416adcef4850f29d13178",
+    "results/E841/report_artifact_manifest.json": "3231e1cbebdf559ca8aac15146444ab95c02aec099a4132499f580f1386ebb15",
+    "data/metadata/E841_exposure_log.json": "8c30ee4be812e9b87b0c38e0a925d531d75ae724da1217d78715abb824ccc490",
+    "data/metadata/E842_exposure_log.json": "e720f8151113c3e390a1bc525a25a68d61edc924f87cd508211cbd1145722efd",
+    "data/metadata/E843_source_interpretation.json": "f2e0dd58f8d3f642f586c2eba9cc7d18357b61fa756107428fcaff5982c63b63"
+  }
+}

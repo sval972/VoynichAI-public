@@ -1,0 +1,14 @@
+{
+  "Kessler": {
+    "conditional": false,
+    "end_to_end": false,
+    "identity": true,
+    "refusals": true
+  },
+  "SEABOR": {
+    "conditional": true,
+    "end_to_end": true,
+    "identity": true,
+    "refusals": true
+  }
+}

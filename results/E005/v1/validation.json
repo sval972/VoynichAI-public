@@ -1,0 +1,48 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T19:00:01.527408+00:00",
+  "checks": [
+    "Prior frozen code, protocols, result and report manifests preserved",
+    "Every saved fitting count reconstructed from fitting folios only; main holdouts excluded",
+    "Every character probability, token loss, aggregate, fold support and paired range reconstructs",
+    "Every generated token exactly replays; lengths, fit-only novelty and lexical fallback verified",
+    "All 18,240 metric rows satisfy budgets; all summaries reconstruct; replicate zero replays for every pool",
+    "All three identical IT policy views reproduce identical predictions and generations",
+    "Scientific test suite passes; older test/validation artifacts untouched"
+  ],
+  "views": {
+    "IT|strict-v1": {
+      "predicted_tokens_across_models": 71255,
+      "generated_loci": 28350,
+      "metric_rows": 3040
+    },
+    "IT|uncertain-join-v1": {
+      "predicted_tokens_across_models": 71255,
+      "generated_loci": 28350,
+      "metric_rows": 3040
+    },
+    "IT|uncertain-split-v1": {
+      "predicted_tokens_across_models": 71255,
+      "generated_loci": 28350,
+      "metric_rows": 3040
+    },
+    "ZL|strict-v1": {
+      "predicted_tokens_across_models": 28410,
+      "generated_loci": 12276,
+      "metric_rows": 3040
+    },
+    "ZL|uncertain-join-v1": {
+      "predicted_tokens_across_models": 51185,
+      "generated_loci": 21798,
+      "metric_rows": 3040
+    },
+    "ZL|uncertain-split-v1": {
+      "predicted_tokens_across_models": 55220,
+      "generated_loci": 21888,
+      "metric_rows": 3040
+    }
+  },
+  "result_sha256": "3583c8d454a4cfe574b97bb5953b0e76f7ca8b20bc7e0606d20cbc21e5f4cf45",
+  "test_output_sha256": "31affbb3c217898a16f9a2321cd6bd376dbac377b7c3b5acd71390571d0ccd2c",
+  "verification_script_sha256": "7804091010b2bb406430aad4d52e803e80e5df7b21c75a19dc872f8696994084"
+}

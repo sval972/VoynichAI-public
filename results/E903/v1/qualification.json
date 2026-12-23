@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "name": "owned_locator",
+      "ready": true,
+      "selected": "https://library.si.edu/digital-library/book/owned-volume1"
+    },
+    {
+      "name": "first_order",
+      "ready": true,
+      "selected": "https://library.si.edu/digital-library/book/owned-volume1"
+    },
+    {
+      "name": "deduplicate",
+      "ready": true,
+      "selected": "https://library.si.edu/digital-library/book/owned-volume1"
+    },
+    {
+      "name": "empty",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "normal_error_return",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "raised_exception",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "content_order",
+      "ready": true,
+      "selected": "https://library.si.edu/digital-library/book/owned-volume1"
+    },
+    {
+      "name": "canonical_json",
+      "ready": true,
+      "selected": "https://library.si.edu/digital-library/book/owned-volume1"
+    },
+    {
+      "name": "wrong_domain",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "http",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "extra_path",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "query_suffix",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "fragment_suffix",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "percent_encoded_slug",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "too_long_slug",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "bad_leading_slug",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "bad_prefix_boundary",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "encoded_slashes_not_repaired",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "window_remainder",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "cut_locator",
+      "ready": true,
+      "selected": null
+    },
+    {
+      "name": "complete_at_full_end",
+      "ready": true,
+      "selected": "https://library.si.edu/digital-library/book/owned-volume1"
+    },
+    {
+      "name": "twentyone_occurrences",
+      "ready": false,
+      "selected": null
+    },
+    {
+      "name": "wrong_index",
+      "ready": false,
+      "selected": null
+    },
+    {
+      "name": "boolean_index",
+      "ready": false,
+      "selected": null
+    },
+    {
+      "name": "wrong_arguments",
+      "ready": false,
+      "selected": null
+    },
+    {
+      "name": "wrong_exception_type",
+      "ready": false,
+      "selected": null
+    },
+    {
+      "name": "backwards_time",
+      "ready": false,
+      "selected": null
+    },
+    {
+      "name": "nonUTC_time",
+      "ready": false,
+      "selected": null
+    },
+    {
+      "name": "return_cap",
+      "ready": false,
+      "selected": null
+    }
+  ],
+  "full_fresh_process_workers": [
+    {
+      "role": "producer",
+      "pid": 75812,
+      "returncode": 0,
+      "reaped": true
+    },
+    {
+      "role": "reference",
+      "pid": 76260,
+      "returncode": 0,
+      "reaped": true
+    }
+  ],
+  "owned_synthetic_only": true,
+  "network_requests": 0
+}

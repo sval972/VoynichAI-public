@@ -1,0 +1,3 @@
+# E083 - Fixed sample image source
+
+The first selected annotation names btv1b10539358v.jpg, present in the already pinned public Zenodo directory. The linked Gallica IIIF manifest returned 403, preserved without retry or bypass. Acquire only that corresponding image from the authors' public licensed deposit using the same bounded range method. This is the source already listed in the dataset, not a replacement image or an attempt to access the blocked endpoint. It counts as the first of the original maximum two images, with a ten-MB cap. Preserve member CRC and bytes; verify only source-guided geometry/localization, not independent glyph identity. No change to sample order, gate definitions or native exposure.

@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "selected_rows": 5464,
+  "paired_loci": 2817,
+  "all_graph_nodes": 7471,
+  "all_incidence_entries": 24462,
+  "final_predictions": {
+    "G1": "PASS",
+    "G2": "FAIL",
+    "G3": "FAIL"
+  },
+  "seconds": 0.8916271000052802,
+  "no_production_graph_import": true,
+  "shared_audited_TRAIN_ledger_provenance_disclosed": true,
+  "all_sources_unchanged": true,
+  "no_independent_transcription_or_semantics": true
+}

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-16T04:22:33.761748+00:00",
+  "bindings": {
+    "experiments/E710_ISOLATED_BENCHMARK_FUNCTIONS_PROTOCOL.md": "b2190633df53f1fe80a280ee608444270e06b19a8cc1c38cd4dfdf3f092cc25c",
+    "tools/register_E710_isolated_functions.py": "c3856ad8e6250d77b793e4917f42dfb593d12ac6f08aa02f173bce80acfaf890",
+    "data/raw/external_methods/LR092/files/signatures_v27.py/body.bin": "af580d8de387281853b2d7d48ad23de7ca9b2b821a17ffddd825ca230c3a4f16",
+    "data/raw/external_methods/LR092/files/verifier.py/body.bin": "cc636403279b6415db440b802027d1973bf0e1fe212a7724dd06aadea9d9a471",
+    "results/LR092/v1/selected_source_witnesses.json": "268dae443effc1bde8541565290ed0f8f08c3df5fe87ba263bca416eebc8ec01",
+    "results/LR092/retention_validation.json": "a1e991dddb4aff5747bcc4cf7c46c65c2ca5b258381863561682fe2050f01d09",
+    "data/metadata/LR092_public_documentary_exposure.json": "8d71c79fe977530e453ac458fc3e09c0183ae2f9c5b54367341e2986f921eac8"
+  },
+  "source_commit": "5d50101b57957bc7feaa002cec01d1ce5b2b11d9",
+  "seed": 710,
+  "tokenizer_cases": 512,
+  "metric_cases": 512,
+  "shape_cases": 1728,
+  "gate_cases": 2400,
+  "mi_tolerance": 1e-11,
+  "shape_tolerance": 1e-10,
+  "phase_seconds": 600,
+  "output_byte_cap": 134217728,
+  "before_extraction_code_and_results": true,
+  "no_native_inputs": true
+}

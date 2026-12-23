@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-16T16:32:25.679235+00:00",
+  "bindings": {
+    "experiments/E725_END_REWRITE_FORECAST_PROTOCOL.md": "9d62bc23ec3df125a80921fe596644edd227f6e3c7a67c4dd974fc38f3abca15",
+    "tools/register_E725_end_forecast.py": "06796903e9019b6802a6b615dab8e10def8820b51d5de218e8bbfa4a8fed83c6",
+    "results/E723/v1/outer_token_pairs.jsonl.gz": "98dbae74d0ebc51754de023d3ab77a9b94007c92898c9c486b179e215d13f880",
+    "results/E723/v1/block_dispositions.json": "a5c887470f699fa4823100f9256111f825a7b623348e197c47fe90cf6678edae",
+    "results/E723/v1/summary.json": "ad9f1eca0f944638304788be15236c94d032fa369a844cdf97e7f1faec28ce07",
+    "results/E724/v1/summary.json": "606536d9e00893eb0cce00c215c95d51a156fa7563c94277c962e2b5f11bf149",
+    "results/E724/v1/independent_audit.json": "c2b0d70fc4e832dff749d4026e0b5284d1a46d92d2556626d5ae1020351f2172",
+    "reports/E724_JUNCTION_LOCAL_SHAPE_REPORT.md": "7f5559b7ed6ba658cbebb0efe5215ddd2137272fe43398618ddba02b8c5e0a9d"
+  },
+  "after_E724_shape_results": true,
+  "before_new_features_rules_or_fit": true,
+  "targets": 356,
+  "models": [
+    "ID",
+    "END_GLOBAL",
+    "END_CONTEXT"
+  ],
+  "maximum_emission_codepoints": 3,
+  "minimum_context_occurrences": 2,
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864,
+  "all_sources_external_TRAIN": true
+}

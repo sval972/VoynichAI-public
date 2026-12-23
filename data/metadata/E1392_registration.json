@@ -1,0 +1,27 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1317_registration.json": "f456a7b4e9e692c4a7d2e1e6095af567371f1e1c32147e1e8a74c4c1f54cf616",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1392_CURRIER_EQUALITY_PATTERNS_PROTOCOL.md": "ef5232fc93c122ac5586c61772ccf36c37530f5557b11efa823e661ae2803ed4",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "src/statistics/observed_crib_recovery.py": "73a228da1aafc1a2c92c4f6813d616842049bd6ca4b58d57b8344020a41ae75b",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1386.py": "bb62f3ff2d3c82de4bb851bf007219c9b746e8bb02c3b7d4e7566650dd459526",
+    "tools/E1387.py": "2f7ea3fa5891309efa5383aae8cbaa42a464afa83ea7b3631fce70a031f87e6c",
+    "tools/E1392.py": "3ea24053bb3eb3aa9c7845c1943100deff63c0f68f07ac378b2fb7dad7346b2e"
+  },
+  "lane": "TRAIN renaming-invariant Currier equality patterns",
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "study": "E1392",
+  "wall_seconds_per_phase": 90
+}

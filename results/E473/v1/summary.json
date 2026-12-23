@@ -1,0 +1,11 @@
+{
+  "status": "pass_execution",
+  "vectors": 47,
+  "gallows": 19,
+  "available_vector_tokens": 47,
+  "exact_nonempty_agreements": 19,
+  "P2": "SUPPORTED",
+  "manual_views": 0,
+  "physical_word_truth": false,
+  "body_seconds": 0.19056730007287115
+}

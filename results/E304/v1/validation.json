@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "cases": 12,
+  "common_complete_cases": 4,
+  "rescued_cases": 0,
+  "lost_complete_cases": 0,
+  "reference_conditional_probability_checks": 10540,
+  "source_snapshot_reconstruction_exact": true,
+  "source_word_probability_checks": 4,
+  "partial_mass_checks": 4,
+  "empty_evidence_checks": 4,
+  "completed_moment_conservation_checks": 2,
+  "predictions": {
+    "all12_classified_four_empty_complete_reference10540_pass": true,
+    "all8_evidence_complete_positive_within_limits": false,
+    "all4_full_moments_complete_conserve": false,
+    "completed_empty_source_partial_checks_and_resources": true,
+    "all_four_old_complete_equal_zero_lost_and_empty_constructor_half": true
+  },
+  "joint_resource_pass": false,
+  "open_historical_sum_not_exhaustively_enumerated": true,
+  "no_reverse_producer_source_potential_imports": true,
+  "no_targets_native_fitting_or_word_mode": true,
+  "known_language_supervision": true,
+  "prior_unique_hash_checks": 34844,
+  "seconds": 42.17541749999509
+}

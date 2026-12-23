@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "a7a0c00e80d50b4104b73b9c8d3198331fc0a3737fb5eb9683dada1b0d2c104e",
+  "writer_sha256": "3307a4469463e706db4add48ca051dc254dd13f9248a9e6cd137758613052c31",
+  "joint_prediction_failed": true,
+  "original_audit_failure_preserved": true,
+  "post_primary_verifier_correction_explicit": true,
+  "no_native_or_calibrated_confidence_claim": true
+}

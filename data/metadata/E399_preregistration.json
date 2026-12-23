@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-10-09T04:42:51.378784+00:00",
+  "bindings": {
+    "experiments/E399_CATMUS_ACQUISITION_METADATA_PROTOCOL.md": "e058c236c22666fc908d6b41498c74b88ca38544f86a76953c17c96bb20ff8ad",
+    "tools/register_E399_catmus_metadata.py": "e3d4e113c0eb77f828d000326b1ecb890067aa326306f6f5672915504d4423ec",
+    "reports/LR046_OPEN_MEDIEVAL_BENCHMARK_READINESS_REPORT.md": "d60bd23b55f868c6a4d1d527b4218bb55e5a9d18c747fc6262ef02b30b00bc88",
+    "results/LR046/retention_validation.json": "336f8f248b6d11170badec5fb02c7cd9e2445f98f0b26b794781acee08469b6c",
+    "literature/raw/LR046_web_call3.json": "7b4ee0597f90b257a82bd2b4d80125eee8e19fe2d767bbc2391d930bebbf2e9d"
+  },
+  "source_file": "L-Cas.C-13.S-Sem.Paris__BnF__esp__480.H-84129.Part-0.parquet",
+  "readme_url": "https://huggingface.co/datasets/CATMuS/medieval/resolve/main/README.md",
+  "maximum_web_clicks": 1,
+  "maximum_web_opens": 2,
+  "maximum_metadata_GETs": 2,
+  "timeout_seconds": 30,
+  "metadata_body_cap": 2097152,
+  "dataset_downloads": 0,
+  "image_views": 0,
+  "label_reads": 0,
+  "pinned_candidate_package": "pyarrow==20.0.0"
+}

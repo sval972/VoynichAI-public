@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-16T17:18:01.295835+00:00",
+  "before_implementation_and_new_outputs": true,
+  "bindings": {
+    "experiments/E730_SOURCE_RULE_COMPILER_PROTOCOL.md": "c685b95d5edfad522ed58b168fea46b6ad086ea17d56e806aeb6a6b4565c6def",
+    "tools/register_E730_compiler.py": "a0282d931be8ebf57d5060cac223ba80ed2847ee6fd36d21739b2bfb9402b72a",
+    "tools/commit_E730_registration.py": "7cd55e927cd7644e3e4273f57fe69572012b47d233174e7676ac36d12939f68b",
+    "results/E728/report_artifact_manifest.json": "f6392009f71fd9559e41df721602059eafbc69aef4141c4c13d92fbccf645275",
+    "results/E729/report_artifact_manifest.json": "a9131982c1650a3d09cf121b27d21b075bde9ec80b897633d93a5a035951f135",
+    "reports/E728_PINNED_RULE_SOURCE_REPORT.md": "3a653953694371f26e02abb3b2534c5af3786a68e5d517629befaa9519fac07f",
+    "reports/E729_PINNED_UNIT_MAPPING_REPORT.md": "b7ef58501cf725a32d3e99a7b780e9319205a254964d844af242f2fc68b5cb60",
+    "literature/raw/E728/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/Cargo.toml": "181e4414e3d0a918cc4093dfefcd1fe5dff503e798cb9b41e51dbcb19a2e710b",
+    "literature/raw/E728/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/README.md": "c9428318bfd0464a0131e70a87623da1ae18ed61ff664c64d5885390db43f37e",
+    "literature/raw/E728/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-sandhi/Cargo.toml": "85bafd179953278ad602b15892a92d3427085aa4190f25c6a70e13970bc714fb",
+    "literature/raw/E728/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-sandhi/README.md": "bbf332a30bbd353d892f531dea489e4d1fe471ac5d68b6320eb53451056a6e0f",
+    "literature/raw/E728/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-sandhi/src/errors.rs": "44173bf22d147cdbfcb85f48ce837c458cc8671e7d70d1499eb72a2ffe657ace",
+    "literature/raw/E728/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-sandhi/src/generator.rs": "14a8bfd86ba99efd679805866b8234530bbe5ff7b949499d61640e95868f7780",
+    "literature/raw/E728/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-sandhi/src/lib.rs": "c9685a57b1993153eb35bbf885eea96640cd64c1ec6b21e684caeb6cf6971e28",
+    "literature/raw/E728/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-sandhi/src/sounds.rs": "5b017ac9cb1a759ae53a23b1ba62696078b2760596f28baa0f43252a29ae4432",
+    "literature/raw/E728/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-sandhi/src/splitter.rs": "dec04fd4a4943c03d89bfc1133d8bc7afd4d7f81315bba026f741f584e8ae89a",
+    "literature/raw/E728/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-akshara/src/lib.rs": "bddfa322679191b519b4f9eae36c90b4e29acb4432b745da22fcff82f88b5e05",
+    "literature/raw/E729/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/bindings-python/LICENSE.md": "0ea49b01ea06d7a4bdf2cb6166d2af916c356b7ed7db39e97f5d7fbfe4a2731d",
+    "literature/raw/E729/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-lipi/src/autogen_schemes.rs": "cd66a1e81a1ffe31c60bc81f0fffa12fc918c6698189c768ccf7a011653e8305",
+    "literature/raw/E729/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-lipi/src/scheme.rs": "4ae07719502f88941923acd1e63751e664290d7d0144ec2ab281c77fbe4c8985"
+  },
+  "source_commit": "8da2f90bee3ce1c07505fa432fc3729e3f7e02ea",
+  "no_corpus": true,
+  "original_Rust_parity_claimed": false,
+  "normalization": "NONE_LITERAL_ONLY",
+  "spacing_policy": "LITERAL_AND_SEPARATE_ASCII_SPACELESS_DERIVATIVE",
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864
+}

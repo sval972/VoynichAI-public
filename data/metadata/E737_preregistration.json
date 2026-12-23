@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-16T18:28:47.979663+00:00",
+  "before_acquisition_inventory": true,
+  "url": "https://zenodo.org/records/22023334/files/Reproducibility.zip?download=1",
+  "published_md5": "7434a89a2dbc5f87ad554f4e48f67983",
+  "GET_cap": 1,
+  "body_cap": 8388608,
+  "member_contents_authorized": false,
+  "bindings": {
+    "experiments/E737_CORRIDOR_ARCHIVE_PROTOCOL.md": "1c0431bb9b85d1aa3c8c7906445accb425be70f92881a4f2eef0bf999242aa43",
+    "tools/register_E737_corridor_archive.py": "7774f644290f0aa5bdb3703017f8b9c356958a5380aa00fd018f875ca32edd13",
+    "literature/raw/LR106/managed_call_01.json": "787cc49ebc2ff6a36d6032a62edc0ca8a4622c8369feb5bcc716f5613f6e4064",
+    "results/LR106/v1/independent_audit.json": "52b73ce48a19872f08cf0b170336b1dc3f5067000775b11c9fbbc18d5fc4df6c",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29"
+  }
+}

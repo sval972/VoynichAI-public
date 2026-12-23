@@ -1,0 +1,733 @@
+{
+  "overall": {
+    "ID": {
+      "targets": 356,
+      "correct": 324,
+      "changed_targets": 32,
+      "changed_correct": 0,
+      "unchanged_targets": 324,
+      "unchanged_correct": 324,
+      "unseen_inputs": 291,
+      "unseen_correct": 272,
+      "unseen_changed_correct": 0,
+      "correct_rewrites": 0,
+      "wrong_rewrites": 0,
+      "improvements_over_ID": 0,
+      "losses_vs_ID": 0,
+      "fallback_reasons": {
+        "IDENTITY_BASELINE": 356
+      },
+      "edge_tiers": {}
+    },
+    "END_GLOBAL": {
+      "targets": 356,
+      "correct": 324,
+      "changed_targets": 32,
+      "changed_correct": 0,
+      "unchanged_targets": 324,
+      "unchanged_correct": 324,
+      "unseen_inputs": 291,
+      "unseen_correct": 272,
+      "unseen_changed_correct": 0,
+      "correct_rewrites": 0,
+      "wrong_rewrites": 0,
+      "improvements_over_ID": 0,
+      "losses_vs_ID": 0,
+      "fallback_reasons": {
+        "EDGE_EMISSIONS": 338,
+        "SHORT_INPUT": 18
+      },
+      "edge_tiers": {
+        "GLOBAL": 650,
+        "IDENTITY_FALLBACK": 26
+      }
+    },
+    "END_CONTEXT": {
+      "targets": 356,
+      "correct": 320,
+      "changed_targets": 32,
+      "changed_correct": 0,
+      "unchanged_targets": 324,
+      "unchanged_correct": 320,
+      "unseen_inputs": 291,
+      "unseen_correct": 270,
+      "unseen_changed_correct": 0,
+      "correct_rewrites": 0,
+      "wrong_rewrites": 5,
+      "improvements_over_ID": 0,
+      "losses_vs_ID": 4,
+      "fallback_reasons": {
+        "EDGE_EMISSIONS": 338,
+        "SHORT_INPUT": 18
+      },
+      "edge_tiers": {
+        "CONTEXT": 341,
+        "GLOBAL": 309,
+        "IDENTITY_FALLBACK": 26
+      }
+    }
+  },
+  "by_held_group": {
+    "0ed7cce6746cf150b59fd351ffe60aff4f525e5b2f063adb9de98a79dca6d2a5": {
+      "ID": {
+        "targets": 49,
+        "correct": 47,
+        "changed_targets": 2,
+        "changed_correct": 0,
+        "unchanged_targets": 47,
+        "unchanged_correct": 47,
+        "unseen_inputs": 38,
+        "unseen_correct": 38,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "IDENTITY_BASELINE": 49
+        },
+        "edge_tiers": {}
+      },
+      "END_GLOBAL": {
+        "targets": 49,
+        "correct": 47,
+        "changed_targets": 2,
+        "changed_correct": 0,
+        "unchanged_targets": 47,
+        "unchanged_correct": 47,
+        "unseen_inputs": 38,
+        "unseen_correct": 38,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 49
+        },
+        "edge_tiers": {
+          "GLOBAL": 98
+        }
+      },
+      "END_CONTEXT": {
+        "targets": 49,
+        "correct": 47,
+        "changed_targets": 2,
+        "changed_correct": 0,
+        "unchanged_targets": 47,
+        "unchanged_correct": 47,
+        "unseen_inputs": 38,
+        "unseen_correct": 38,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 49
+        },
+        "edge_tiers": {
+          "CONTEXT": 94,
+          "GLOBAL": 4
+        }
+      }
+    },
+    "2bdbb155dd01c4ebc089a2ac163b844897feb7ff4917fe9e7c0c511103f6e650": {
+      "ID": {
+        "targets": 22,
+        "correct": 20,
+        "changed_targets": 2,
+        "changed_correct": 0,
+        "unchanged_targets": 20,
+        "unchanged_correct": 20,
+        "unseen_inputs": 17,
+        "unseen_correct": 16,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "IDENTITY_BASELINE": 22
+        },
+        "edge_tiers": {}
+      },
+      "END_GLOBAL": {
+        "targets": 22,
+        "correct": 20,
+        "changed_targets": 2,
+        "changed_correct": 0,
+        "unchanged_targets": 20,
+        "unchanged_correct": 20,
+        "unseen_inputs": 17,
+        "unseen_correct": 16,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 22
+        },
+        "edge_tiers": {
+          "GLOBAL": 43,
+          "IDENTITY_FALLBACK": 1
+        }
+      },
+      "END_CONTEXT": {
+        "targets": 22,
+        "correct": 19,
+        "changed_targets": 2,
+        "changed_correct": 0,
+        "unchanged_targets": 20,
+        "unchanged_correct": 19,
+        "unseen_inputs": 17,
+        "unseen_correct": 15,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 1,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 1,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 22
+        },
+        "edge_tiers": {
+          "CONTEXT": 33,
+          "GLOBAL": 10,
+          "IDENTITY_FALLBACK": 1
+        }
+      }
+    },
+    "406a2a201a68c1822dde54232b2e43cd980e21ac83396bc02cccb9e14bd00756": {
+      "ID": {
+        "targets": 2,
+        "correct": 2,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 2,
+        "unchanged_correct": 2,
+        "unseen_inputs": 1,
+        "unseen_correct": 1,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "IDENTITY_BASELINE": 2
+        },
+        "edge_tiers": {}
+      },
+      "END_GLOBAL": {
+        "targets": 2,
+        "correct": 2,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 2,
+        "unchanged_correct": 2,
+        "unseen_inputs": 1,
+        "unseen_correct": 1,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 2
+        },
+        "edge_tiers": {
+          "GLOBAL": 4
+        }
+      },
+      "END_CONTEXT": {
+        "targets": 2,
+        "correct": 2,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 2,
+        "unchanged_correct": 2,
+        "unseen_inputs": 1,
+        "unseen_correct": 1,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 2
+        },
+        "edge_tiers": {
+          "CONTEXT": 4
+        }
+      }
+    },
+    "4123cd5cb4aa7cc297722a64be1032a06db5abe9584ec1f1581393777203e73d": {
+      "ID": {
+        "targets": 51,
+        "correct": 40,
+        "changed_targets": 11,
+        "changed_correct": 0,
+        "unchanged_targets": 40,
+        "unchanged_correct": 40,
+        "unseen_inputs": 44,
+        "unseen_correct": 34,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "IDENTITY_BASELINE": 51
+        },
+        "edge_tiers": {}
+      },
+      "END_GLOBAL": {
+        "targets": 51,
+        "correct": 40,
+        "changed_targets": 11,
+        "changed_correct": 0,
+        "unchanged_targets": 40,
+        "unchanged_correct": 40,
+        "unseen_inputs": 44,
+        "unseen_correct": 34,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 50,
+          "SHORT_INPUT": 1
+        },
+        "edge_tiers": {
+          "GLOBAL": 100
+        }
+      },
+      "END_CONTEXT": {
+        "targets": 51,
+        "correct": 38,
+        "changed_targets": 11,
+        "changed_correct": 0,
+        "unchanged_targets": 40,
+        "unchanged_correct": 38,
+        "unseen_inputs": 44,
+        "unseen_correct": 34,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 3,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 2,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 50,
+          "SHORT_INPUT": 1
+        },
+        "edge_tiers": {
+          "CONTEXT": 69,
+          "GLOBAL": 31
+        }
+      }
+    },
+    "b510e1221b70de4ef9155f5ee3e18ebdcb93d0351daad82bd5ba2e0bd10a2d9f": {
+      "ID": {
+        "targets": 49,
+        "correct": 32,
+        "changed_targets": 17,
+        "changed_correct": 0,
+        "unchanged_targets": 32,
+        "unchanged_correct": 32,
+        "unseen_inputs": 32,
+        "unseen_correct": 24,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "IDENTITY_BASELINE": 49
+        },
+        "edge_tiers": {}
+      },
+      "END_GLOBAL": {
+        "targets": 49,
+        "correct": 32,
+        "changed_targets": 17,
+        "changed_correct": 0,
+        "unchanged_targets": 32,
+        "unchanged_correct": 32,
+        "unseen_inputs": 32,
+        "unseen_correct": 24,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 49
+        },
+        "edge_tiers": {
+          "GLOBAL": 98
+        }
+      },
+      "END_CONTEXT": {
+        "targets": 49,
+        "correct": 32,
+        "changed_targets": 17,
+        "changed_correct": 0,
+        "unchanged_targets": 32,
+        "unchanged_correct": 32,
+        "unseen_inputs": 32,
+        "unseen_correct": 24,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 49
+        },
+        "edge_tiers": {
+          "CONTEXT": 91,
+          "GLOBAL": 7
+        }
+      }
+    },
+    "bb1d8d6b5a6e55f1ae556c26fa02ff06dff96c075d45b717663f863f6a1a65d1": {
+      "ID": {
+        "targets": 183,
+        "correct": 183,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 183,
+        "unchanged_correct": 183,
+        "unseen_inputs": 159,
+        "unseen_correct": 159,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "IDENTITY_BASELINE": 183
+        },
+        "edge_tiers": {}
+      },
+      "END_GLOBAL": {
+        "targets": 183,
+        "correct": 183,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 183,
+        "unchanged_correct": 183,
+        "unseen_inputs": 159,
+        "unseen_correct": 159,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 166,
+          "SHORT_INPUT": 17
+        },
+        "edge_tiers": {
+          "GLOBAL": 307,
+          "IDENTITY_FALLBACK": 25
+        }
+      },
+      "END_CONTEXT": {
+        "targets": 183,
+        "correct": 182,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 183,
+        "unchanged_correct": 182,
+        "unseen_inputs": 159,
+        "unseen_correct": 158,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 1,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 1,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 166,
+          "SHORT_INPUT": 17
+        },
+        "edge_tiers": {
+          "CONTEXT": 50,
+          "GLOBAL": 257,
+          "IDENTITY_FALLBACK": 25
+        }
+      }
+    }
+  },
+  "strata": {
+    "ID": {
+      "UNCHANGED_UNSEEN": {
+        "targets": 272,
+        "correct": 272,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 272,
+        "unchanged_correct": 272,
+        "unseen_inputs": 272,
+        "unseen_correct": 272,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "IDENTITY_BASELINE": 272
+        },
+        "edge_tiers": {}
+      },
+      "UNCHANGED_SEEN": {
+        "targets": 52,
+        "correct": 52,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 52,
+        "unchanged_correct": 52,
+        "unseen_inputs": 0,
+        "unseen_correct": 0,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "IDENTITY_BASELINE": 52
+        },
+        "edge_tiers": {}
+      },
+      "CHANGED_UNSEEN": {
+        "targets": 19,
+        "correct": 0,
+        "changed_targets": 19,
+        "changed_correct": 0,
+        "unchanged_targets": 0,
+        "unchanged_correct": 0,
+        "unseen_inputs": 19,
+        "unseen_correct": 0,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "IDENTITY_BASELINE": 19
+        },
+        "edge_tiers": {}
+      },
+      "CHANGED_SEEN": {
+        "targets": 13,
+        "correct": 0,
+        "changed_targets": 13,
+        "changed_correct": 0,
+        "unchanged_targets": 0,
+        "unchanged_correct": 0,
+        "unseen_inputs": 0,
+        "unseen_correct": 0,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "IDENTITY_BASELINE": 13
+        },
+        "edge_tiers": {}
+      }
+    },
+    "END_GLOBAL": {
+      "UNCHANGED_UNSEEN": {
+        "targets": 272,
+        "correct": 272,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 272,
+        "unchanged_correct": 272,
+        "unseen_inputs": 272,
+        "unseen_correct": 272,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 256,
+          "SHORT_INPUT": 16
+        },
+        "edge_tiers": {
+          "GLOBAL": 486,
+          "IDENTITY_FALLBACK": 26
+        }
+      },
+      "UNCHANGED_SEEN": {
+        "targets": 52,
+        "correct": 52,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 52,
+        "unchanged_correct": 52,
+        "unseen_inputs": 0,
+        "unseen_correct": 0,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 51,
+          "SHORT_INPUT": 1
+        },
+        "edge_tiers": {
+          "GLOBAL": 102
+        }
+      },
+      "CHANGED_UNSEEN": {
+        "targets": 19,
+        "correct": 0,
+        "changed_targets": 19,
+        "changed_correct": 0,
+        "unchanged_targets": 0,
+        "unchanged_correct": 0,
+        "unseen_inputs": 19,
+        "unseen_correct": 0,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 19
+        },
+        "edge_tiers": {
+          "GLOBAL": 38
+        }
+      },
+      "CHANGED_SEEN": {
+        "targets": 13,
+        "correct": 0,
+        "changed_targets": 13,
+        "changed_correct": 0,
+        "unchanged_targets": 0,
+        "unchanged_correct": 0,
+        "unseen_inputs": 0,
+        "unseen_correct": 0,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 12,
+          "SHORT_INPUT": 1
+        },
+        "edge_tiers": {
+          "GLOBAL": 24
+        }
+      }
+    },
+    "END_CONTEXT": {
+      "UNCHANGED_UNSEEN": {
+        "targets": 272,
+        "correct": 270,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 272,
+        "unchanged_correct": 270,
+        "unseen_inputs": 272,
+        "unseen_correct": 270,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 2,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 2,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 256,
+          "SHORT_INPUT": 16
+        },
+        "edge_tiers": {
+          "CONTEXT": 239,
+          "GLOBAL": 247,
+          "IDENTITY_FALLBACK": 26
+        }
+      },
+      "UNCHANGED_SEEN": {
+        "targets": 52,
+        "correct": 50,
+        "changed_targets": 0,
+        "changed_correct": 0,
+        "unchanged_targets": 52,
+        "unchanged_correct": 50,
+        "unseen_inputs": 0,
+        "unseen_correct": 0,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 2,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 2,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 51,
+          "SHORT_INPUT": 1
+        },
+        "edge_tiers": {
+          "CONTEXT": 51,
+          "GLOBAL": 51
+        }
+      },
+      "CHANGED_UNSEEN": {
+        "targets": 19,
+        "correct": 0,
+        "changed_targets": 19,
+        "changed_correct": 0,
+        "unchanged_targets": 0,
+        "unchanged_correct": 0,
+        "unseen_inputs": 19,
+        "unseen_correct": 0,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 1,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 19
+        },
+        "edge_tiers": {
+          "CONTEXT": 29,
+          "GLOBAL": 9
+        }
+      },
+      "CHANGED_SEEN": {
+        "targets": 13,
+        "correct": 0,
+        "changed_targets": 13,
+        "changed_correct": 0,
+        "unchanged_targets": 0,
+        "unchanged_correct": 0,
+        "unseen_inputs": 0,
+        "unseen_correct": 0,
+        "unseen_changed_correct": 0,
+        "correct_rewrites": 0,
+        "wrong_rewrites": 0,
+        "improvements_over_ID": 0,
+        "losses_vs_ID": 0,
+        "fallback_reasons": {
+          "EDGE_EMISSIONS": 12,
+          "SHORT_INPUT": 1
+        },
+        "edge_tiers": {
+          "CONTEXT": 22,
+          "GLOBAL": 2
+        }
+      }
+    }
+  },
+  "P1_context_beats_identity": false,
+  "P2_unseen_changed_correct": false,
+  "forecast_gate": false,
+  "adaptive_external_TRAIN": true,
+  "oracle_input_words_and_contexts": true,
+  "no_native_or_language_claim": true
+}

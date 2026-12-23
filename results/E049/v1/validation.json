@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-23T00:11:04.342952+00:00",
+  "prior_unique_hash_checks": 1551,
+  "occurrences": 22698,
+  "edge_rows": 1873,
+  "folio_rows": 172,
+  "transitive_closure_updates": 242946,
+  "tests": 22,
+  "verifier_sha256": "8422271c89885161694f9fc8e0ef32fd761640e01f5071a3315dc7cda47e02b2",
+  "algorithm": "Independent exhaustive ABA triples and Floyd-Warshall reachability/shortest lengths; source units checked against pinned mapping",
+  "main_holdout_used": false
+}

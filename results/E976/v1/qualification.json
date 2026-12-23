@@ -1,0 +1,673 @@
+{
+  "status": "PASS",
+  "owned_synthetic_only": true,
+  "network_requests": 0,
+  "cases": [
+    {
+      "name": "positive",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "ASCII case",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "name prefix",
+      "expected": [
+        false,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "name suffix",
+      "expected": [
+        false,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "other prefix",
+      "expected": [
+        true,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "other suffix",
+      "expected": [
+        true,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "nonBMP",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "cutoff tail",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "cutoff EOF",
+      "expected": [
+        true,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "65 names",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "64 names",
+      "expected": [
+        true,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "empty",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "error",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "ASCII underscore",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "Unicode boundary",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter ' '",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '\\n'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '\\t'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '\"'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter \"'\"",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '['",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter ']'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '('",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter ')'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '{'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '}'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '<'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '>'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter ','",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '`'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '.'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '?'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '/'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "delimiter '-'",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "blocks",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "canonical",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "tool exception",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "bool index",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "wrong index",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "bool time",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "naive time",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "reverse time",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "flag int",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "bool line",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "float line",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "oversized",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "surrogate",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "NaN",
+      "expected": "REFUSED",
+      "pass_check": true
+    }
+  ],
+  "claim_cases": [
+    {
+      "name": "positive",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "unassessed",
+      "expected": [
+        null,
+        null
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "quarantine",
+      "expected": [
+        null,
+        null
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "negative",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "missing PRIMARY_IDENTITY",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "missing PRODUCTION_PROTOCOL",
+      "expected": [
+        false,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "missing INPUT_CONTRACT",
+      "expected": [
+        false,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "missing ARTIFACT_LOCATOR",
+      "expected": [
+        true,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "missing INDEPENDENT_CONTROL",
+      "expected": [
+        true,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "missing SEMANTIC_EVIDENCE",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "scope OTHER_RESOURCE",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "scope GENERAL",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "scope UNRESOLVED",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "confidence MEDIUM",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "confidence LOW",
+      "expected": [
+        false,
+        false
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "old enum",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "missing literal",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "bool span",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "wrong span",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "bad note",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "surrogate note",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "duplicate",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "unknown schema",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "identity refusal",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "different common body",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "ambiguous literal",
+      "expected": "REFUSED",
+      "pass_check": true
+    },
+    {
+      "name": "explicit ambiguous literal",
+      "expected": [
+        true,
+        true
+      ],
+      "pass_check": true
+    },
+    {
+      "name": "global words 25",
+      "pass_check": true
+    },
+    {
+      "name": "global words 26",
+      "pass_check": true
+    },
+    {
+      "name": "readiness disagreement",
+      "pass_check": true
+    }
+  ],
+  "fresh_full_outer_flows": [
+    {
+      "kind": "positive",
+      "final": "results/E976/v1/qualification/core/full_positive/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "HUMAN_SAMPLE_PROTOCOL_DOCUMENTED_ONLY"
+    },
+    {
+      "kind": "negative",
+      "final": "results/E976/v1/qualification/core/full_negative/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "HUMAN_SAMPLE_PROTOCOL_NOT_ESTABLISHED"
+    },
+    {
+      "kind": "unassessed",
+      "final": "results/E976/v1/qualification/core/full_unassessed/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "UNASSESSED_SOURCE_IDENTITY_OR_CONTEXT"
+    },
+    {
+      "kind": "quarantine",
+      "final": "results/E976/v1/qualification/core/full_quarantine/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "QUARANTINED_PUBLIC_NATIVE_TEXT"
+    },
+    {
+      "kind": "refusal",
+      "final": "results/E976/v1/qualification/core/full_refusal/conditional_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "UNASSESSED_RECORD_WINDOW_UNAVAILABLE"
+    },
+    {
+      "kind": "tool_exception",
+      "final": "results/E976/v1/qualification/core/full_tool_exception/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "UNASSESSED_SOURCE_IDENTITY_OR_CONTEXT"
+    }
+  ],
+  "injected_real_owned_actor_partial_controls": [
+    {
+      "phase": "window",
+      "role": "A",
+      "fault": "failure",
+      "final": "results/E976/v1/qualification/core/partial_window_A_failure/window_audit.json"
+    },
+    {
+      "phase": "window",
+      "role": "A",
+      "fault": "missing",
+      "final": "results/E976/v1/qualification/core/partial_window_A_missing/window_audit.json"
+    },
+    {
+      "phase": "window",
+      "role": "A",
+      "fault": "deadline",
+      "final": "results/E976/v1/qualification/core/partial_window_A_deadline/window_audit.json"
+    },
+    {
+      "phase": "window",
+      "role": "B",
+      "fault": "failure",
+      "final": "results/E976/v1/qualification/core/partial_window_B_failure/window_audit.json"
+    },
+    {
+      "phase": "window",
+      "role": "B",
+      "fault": "missing",
+      "final": "results/E976/v1/qualification/core/partial_window_B_missing/window_audit.json"
+    },
+    {
+      "phase": "window",
+      "role": "B",
+      "fault": "deadline",
+      "final": "results/E976/v1/qualification/core/partial_window_B_deadline/window_audit.json"
+    },
+    {
+      "phase": "claims",
+      "role": "A",
+      "fault": "failure",
+      "final": "results/E976/v1/qualification/core/partial_claims_A_failure/final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "A",
+      "fault": "missing",
+      "final": "results/E976/v1/qualification/core/partial_claims_A_missing/final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "A",
+      "fault": "deadline",
+      "final": "results/E976/v1/qualification/core/partial_claims_A_deadline/final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "B",
+      "fault": "failure",
+      "final": "results/E976/v1/qualification/core/partial_claims_B_failure/final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "B",
+      "fault": "missing",
+      "final": "results/E976/v1/qualification/core/partial_claims_B_missing/final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "B",
+      "fault": "deadline",
+      "final": "results/E976/v1/qualification/core/partial_claims_B_deadline/final.json"
+    }
+  ],
+  "strict_JSON_refusals": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "duplicate_final_key_refused": true,
+  "all_owned_children_ended": true,
+  "actual_source_paths_not_created": true
+}

@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "predictions": {
+    "C1": "SUPPORTED",
+    "C2": "PASS",
+    "C3": "PASS",
+    "C4": "PASS"
+  },
+  "nine_chains_six_comparisons_and_same_input_diagnostics_recomputed": true,
+  "old_CPU64_baselines_rechecked": true,
+  "maximum_CTC_difference": 2.9765736875297932e-08,
+  "old_E403_failure_not_regraded": true,
+  "no_reading_key_or_language_claim": true
+}

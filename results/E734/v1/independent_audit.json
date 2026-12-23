@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-16T18:02:57.839195+00:00",
+  "all_complete": true,
+  "P0": "PASS",
+  "inverse_queries": 2104,
+  "compiler_receipts": 527,
+  "primary_witnesses_checked": 504,
+  "alternative_witnesses_checked": 209,
+  "largest_labelled_analysis_count": "216",
+  "global_word_types": 2257,
+  "all_vocabulary_origins_replayed": true,
+  "all_local_global_monotonicity_checks_pass": true,
+  "censored_queries": 0,
+  "censored_provider_diagnostics": 0,
+  "producer_helpers_imported": false,
+  "method": "Independent flat emission dictionary/backward memoisation, literal source-rule fixed-sequence comparison, vocabulary-origin replay",
+  "limits": "Known units and transductive vocabulary oracles; counts are labelled analyses, not distinct meanings or verified translations."
+}

@@ -1,0 +1,159 @@
+{
+  "status": "COMPLETE",
+  "rows": 15,
+  "route_means": {
+    "H_MINUS_Y": 0.41192944187828856,
+    "UNFLIPPED_Y": -0.564253967509895,
+    "MIRROR_X": -0.3181821780126143,
+    "MIRROR_X_UNFLIPPED_Y": -0.555129648237721
+  },
+  "H_minus_y_strict_paired_wins": 8,
+  "P1": true,
+  "P2": false,
+  "source_trace": {
+    "status": "EXACT_FIXED_FRAME_ZERO_CROP_CANDIDATE",
+    "header": {
+      "status": "QUALIFIED_FIXED_FRAME_ZERO_CANDIDATE",
+      "selected_frame": 0,
+      "main_IFDs": 7,
+      "missing_reduced_flags": [],
+      "SubIFDs_not_followed_or_decoded": true,
+      "physical_folio_frame_glyph_roles_unverified": true,
+      "frames": [
+        {
+          "frame": 0,
+          "width": 2972,
+          "height": 3766,
+          "reported_width": 2972,
+          "reported_height": 3766,
+          "mode": "RGB",
+          "bits": [
+            8,
+            8,
+            8
+          ],
+          "orientation": 1,
+          "subfile_type": null,
+          "subifds": []
+        },
+        {
+          "frame": 1,
+          "width": 1486,
+          "height": 1883,
+          "reported_width": 1486,
+          "reported_height": 1883,
+          "mode": "RGB",
+          "bits": [
+            8,
+            8,
+            8
+          ],
+          "orientation": 1,
+          "subfile_type": 1,
+          "subifds": []
+        },
+        {
+          "frame": 2,
+          "width": 743,
+          "height": 941,
+          "reported_width": 743,
+          "reported_height": 941,
+          "mode": "RGB",
+          "bits": [
+            8,
+            8,
+            8
+          ],
+          "orientation": 1,
+          "subfile_type": 1,
+          "subifds": []
+        },
+        {
+          "frame": 3,
+          "width": 371,
+          "height": 470,
+          "reported_width": 371,
+          "reported_height": 470,
+          "mode": "RGB",
+          "bits": [
+            8,
+            8,
+            8
+          ],
+          "orientation": 1,
+          "subfile_type": 1,
+          "subifds": []
+        },
+        {
+          "frame": 4,
+          "width": 185,
+          "height": 235,
+          "reported_width": 185,
+          "reported_height": 235,
+          "mode": "RGB",
+          "bits": [
+            8,
+            8,
+            8
+          ],
+          "orientation": 1,
+          "subfile_type": 1,
+          "subifds": []
+        },
+        {
+          "frame": 5,
+          "width": 92,
+          "height": 117,
+          "reported_width": 92,
+          "reported_height": 117,
+          "mode": "RGB",
+          "bits": [
+            8,
+            8,
+            8
+          ],
+          "orientation": 1,
+          "subfile_type": 1,
+          "subifds": []
+        },
+        {
+          "frame": 6,
+          "width": 46,
+          "height": 58,
+          "reported_width": 46,
+          "reported_height": 58,
+          "mode": "RGB",
+          "bits": [
+            8,
+            8,
+            8
+          ],
+          "orientation": 1,
+          "subfile_type": 1,
+          "subifds": []
+        }
+      ],
+      "pixels_loaded": false
+    },
+    "selected_frame": 0,
+    "box": [
+      0,
+      0,
+      2972,
+      3766
+    ],
+    "output_size": [
+      2972,
+      3766
+    ],
+    "mode": "RGB",
+    "decoded_SHA256": "f8f275d7ed3ac51e1757a82756884cbb9604a5e8bec246e7976f3a7367ce51ec",
+    "pixels_loaded": true,
+    "other_main_IFD_pixels_loaded": false,
+    "SubIFDs_loaded": false,
+    "no_scale_rotate_clip": true,
+    "physical_frame_unverified": true
+  },
+  "new_manual_views": 0,
+  "not_ink_segmentation_or_coordinate_truth": true
+}

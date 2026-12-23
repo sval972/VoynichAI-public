@@ -1,0 +1,41 @@
+{
+  "frozen_utc": "2026-10-05T01:00:04.228453+00:00",
+  "protocol": "experiments/E286_historical_sparse_rule_protocol.md",
+  "sha256": "0835d8e5bc6e3dff6bd31ef3da347e7ca70694aa67b584511e87654c00ecc356",
+  "code": {
+    "tools/E286_control_spec.py": "0d1312290c0ca2a8c998f824e212d39397d16b55f74322e0e58845bd629f35f9",
+    "tools/run_E286_historical_sparse_rules.py": "c21aaf8bfcce63211ccd70cb0d9c0b441ca868d0b84c36d2176cb82f3c0f01b6",
+    "tools/register_E286_historical_sparse_rules.py": "4be76ae93c93f43dcc096803c8265ee671862e763d881662d46720db4ee49ea6"
+  },
+  "inputs": {
+    "src/statistics/sparse_spelling_rule_channel.py": "bb19adf22eb3cb2d818f4c89f78a5e8cb9fd04c8dea0cf15c72fdedda796f28c",
+    "tests/test_sparse_spelling_rule_channel.py": "7a5c9b5145ef5e66990e1a1b35e2bb3c6f88aebff24b88b384c0eff92a5375f4",
+    "tests/test_E283_density_and_ties.py": "35b15f93fc084225e0f997baa74d3397047ab69cef43e439c013609eba8e83b6",
+    "src/statistics/wildcard_abbreviation_channel.py": "6deb5148d9893a7fac1de9e4ca218fccb4d7bc8901d263bc02e5b8113c99168b",
+    "tools/E283_control_spec.py": "c480acf39f639a9eab867bf21c677216517eb3ea8a8930d7a19e03e72b490bd6",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E280/v1/fold_lexicons.jsonl.gz": "832799ad8444a14261f653dd404a05752cf656e841d3b5894e023aef64a0ec75",
+    "results/E280/v1/candidate_rows.jsonl.gz": "0b5093afae28a3e641f6afcda1be69077c16ba3c2bb899fbf27f07989d6da250",
+    "results/E284/v1/proposals.jsonl.gz": "3da9a4b7ab0f83d2e6eea569889104a28cbd2bf60d25cb497a69d2a114ea3d09",
+    "results/E284/report_artifact_manifest.json": "97ed1ad79f286aef0152a9c25214b79fd9f6736c857e06a8931b9f2d1f8ddfdb",
+    "results/E285/report_artifact_manifest.json": "730869ef5f8babb519572ee35747ba4441151c2e246b40b5df6c873fbacca6d1",
+    "results/E272/v1/observation_vectors.jsonl.gz": "e2aabf5e8557a44b2a890934e250ab0778522411ddad25c5c3ac326e3bc21fea",
+    "results/E272/v1/case_records.jsonl.gz": "907fb709fc8a9ea69ca0afb1a0b76d19d163d00a36683c5aa74e7f6af0eeeaa6"
+  },
+  "before_new_fits_target_preimages_or_outcomes": true,
+  "all52_eligible_proposals_used": true,
+  "background_per_marker_length": [
+    1,
+    1000
+  ],
+  "EM_updates": 60,
+  "folds": 5,
+  "training_groups": 400,
+  "training_occurrences": 500,
+  "evaluation_cases": 500,
+  "evaluation_queries": 427,
+  "no_annotation_match_based_selection": true,
+  "repeated_development": true
+}

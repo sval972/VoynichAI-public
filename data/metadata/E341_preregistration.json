@@ -1,0 +1,39 @@
+{
+  "frozen_utc": "2026-10-08T17:39:26.155097+00:00",
+  "protocol": "experiments/E341_fixed_IID_detection_ceiling_protocol.md",
+  "sha256": "ace35258780b9b2e24109a443ef77c1b5c4a091a198be93a9e9527ca9aaefc01",
+  "code": {
+    "src/statistics/iid_detection_ceiling.py": "b6863158814606050e4bfa83cc21d860847ed4dbe4321c319e466de6b169f869",
+    "tests/test_E341_iid_detection_ceiling.py": "18b36befc3de03a08369120d6fbe0120319bf7cb8c48e76c4143519377f3379b",
+    "tools/E341_detection_ceiling_spec.py": "2f193988f18fdf5067d3ad9fc86249c222b7202df19fd3f1b2253d57de95f391",
+    "tools/run_E341_fixed_IID_detection_ceiling.py": "3e4d75bde5c576d77d94033f302ef4899ca0a1bfd7bf48e0c551797c063e934d",
+    "tools/verify_E341_fixed_IID_detection_ceiling.py": "17087c637fefbdf3f3608d7fca721ec0a5b51b5119e5426a0ea9f21f9c417029",
+    "tools/register_E341_fixed_IID_detection_ceiling.py": "ea4614635c0d40357a37b6e58acecd88b656382ae0634df9e37963012fa468ba"
+  },
+  "inputs": {
+    "results/E324/report_artifact_manifest.json": "9c85ad4a31c1288404d43acd7e10ef6c579bb5fcfc17fb78e8e851d5446b751c",
+    "results/E334/report_artifact_manifest.json": "da1dceb971846dd3098c77ab57e6d362464487ba7497875e5c0a743f089a9094",
+    "results/E324/v1/candidate_profiles.jsonl.gz": "4ae76328aea646d95de1f66e3335e514223850a66fbc0ada2216d71ccacb7060",
+    "results/E334/v1/outside_profiles.jsonl.gz": "710af36b34d2c8714c3fb6e41d92f6d89b9c6e13a4e0ec4a6f9dc84a51cf2ae0",
+    "tools/E324_four_letter_control_spec.py": "68667934a588d6e7ec55925bf7e77a66ecd8beff4faa786e8eeef4e2b7d60d43",
+    "tools/E334_fresh_control_spec.py": "32e464d226b682d781897b8198c76d33c24b332b5ac6c24881d6ed7662a4a4a0",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_new_chi_square_ceiling_results": true,
+  "retrospective_explanation_of_fixed_close_profiles_not_new_sampling": true,
+  "profiles": 24,
+  "records": 120,
+  "toy_nodes": 247,
+  "toy_moments": 17,
+  "toy_event_comparisons": 2156,
+  "scientific_fixtures": 8,
+  "producer_seconds": 300,
+  "independent_seconds": 300,
+  "peak_memory_bytes": 1073741824,
+  "independent_auditor_frozen_before_outcomes": true,
+  "no_native_or_power_retuning": true
+}

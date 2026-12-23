@@ -1,0 +1,25 @@
+{
+  "bindings": {
+    "data/metadata/E1397_exposure_and_closure.json": "561b667ac9d04f3b2ee26a8ef4a831a5d4391a57a48af4dc27034e730c21742a",
+    "experiments/E1398_WORD_LENGTH_RETURN_PROTOCOL.md": "a7e24ed1721a8adf181d7581e022b485f3fc9b9fbfcd72432b42c9b8665a15fe",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1255.py": "c32a581c8bf830c80f90cda8180bbe299f6db60a0fe9f0cc1d84ad976e95eb80",
+    "tools/E1397.py": "4281f7f4c5c5fea4e3f40a1c7dea531a5aa57b10a7676af283a30f016ad23f43",
+    "tools/E1398.py": "e2f1bd0183dc83e0fe2b911f57662ca5f0c405a1a4015f3e545f5acf47abb2fc"
+  },
+  "lane": "TRAIN word-length returns at fixed transitions",
+  "passes_per_phase": 1,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1397/auditor.json.gz": "8e3eafccf00eb8f0caa58e0a4a9c7a7b361e330ff7bb0413e240f903d70d553f"
+    },
+    "producer": {
+      "results/E1397/producer.json.gz": "8d484338f38d0dd6d5f1b5b5fe1015e219541a177389c56430cea83f45a5c97e"
+    }
+  },
+  "study": "E1398",
+  "wall_seconds_per_phase": 90
+}

@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "e610b94c2bd1fe2391dcb29351657ab0ed583cee8e7e6dd9149dbd1d52e963f8",
+  "prior_unique_hash_checks": 6229,
+  "fits": 3000,
+  "boundary_predictions": 576000,
+  "probabilities": 1728000,
+  "fold_ranks": 30,
+  "aggregate_ranks": 6,
+  "tests": 20,
+  "main_holdout_used": false
+}

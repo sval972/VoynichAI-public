@@ -1,0 +1,77 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1487/IT_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1487/ZL_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/E1487/metadata_history.json": "cfadd7eb26180ba033f9e654af5acdd22fe6e6826b94823f6ba3e2d25e76745d",
+    "data/metadata/E1495_exposure_and_closure.json": "0605163bf709e1537531336c063248bc1a46d767454d37f03b5bdcfe192722d5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1496_ALPHABET_CONTROL_PROTOCOL.md": "1ca25fa8e49ff05b368cbde7ad182cb526e40f1517de2d30ff3f3de626985f24",
+    "logs/E1496/owned_auditor_qualification.json": "e761eaa29fd3259e3608bb83c7f388a9be6f67916f3723f719336c9aff4441eb",
+    "logs/E1496/owned_producer_qualification.json": "e761eaa29fd3259e3608bb83c7f388a9be6f67916f3723f719336c9aff4441eb",
+    "reports/E1495_COMPLETE_NORMAL_GRAMMAR_REPORT.md": "cba67a699352613d67c656488e1d7406ef3e57da9a58652a05c58ba8009b4e81",
+    "reports/RESEARCH_CYCLE84_SYNTHESIS_20261105.md": "bdf9424b9854f91ee97a078e3fe9cdbd0254db2b4245fce8c6f8192e0d6468d1",
+    "results/E1495/compile_complete.json": "e346dce23cfa3d8941d6765ea576bdb149bb62372e89161eab22798e94b18948",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1491.py": "95fdd32d69ced9f9495f1091c69d738575726011962ec0a45ad4748f8d018eae",
+    "tools/E1495.py": "638bd8b4e82b02d38c965363a52c5bba34c1c5e21865927e2e5f55fd30c2912d",
+    "tools/E1495_grammar.py": "56c0f71334f59abf018f122665ca7b56bc5a5852db5a0c6d9b2eaab8c3729abe",
+    "tools/E1496.py": "ab8f2d7cc24e8f918a83466cb166d723f776f2fee5143dec98df8ee236d2b3ff",
+    "tools/E1496_alphabet.py": "e7401cfb2ea759b0982a6256f2a9bdc094b4df974bd223d1ccb4b855fc2554ef"
+  },
+  "block": 1,
+  "budgets": {
+    "BLAS_threads": 1,
+    "DFA_configuration_reads": 2,
+    "native_auditor_passes": 3,
+    "native_producer_passes": 3,
+    "output_cap": 67108864,
+    "progress_cap": 16777216,
+    "protected_access": 0,
+    "seconds_per_phase": 600,
+    "source_requests": 0
+  },
+  "cycle": 85,
+  "date": "2026-11-05",
+  "runtime_reuse": "Own native entrypoint copied from E1495 runtime with own filenames/registration/guard; pure parent fit/prefix/statistic helpers only. Never launch old native phase.",
+  "scientific_checks": {
+    "alphabet_checks": {
+      "analytic_infinite_absorption": true,
+      "escape_membership_and_boundary": true,
+      "full_size_rare_stop_supersolution_bound": true,
+      "independent_LU_SVD": true,
+      "independent_conditional_sampling": true,
+      "positive_stopping": true,
+      "residual_inverse_bound": true,
+      "transformed_word_factors": true
+    },
+    "parent_checks": {
+      "ambiguous_surface_deduplicated": true,
+      "complete_prefix_densities": true,
+      "conditional_sampling": true,
+      "conditioned_word_probabilities": true,
+      "direct_language_enumeration": true,
+      "epsilon_nonempty_interface": true,
+      "escape_interior_and_boundary": true,
+      "exact_weighted_acceptance": true,
+      "first_word_marginal_charged": true,
+      "forward_backward": true
+    }
+  },
+  "source_history": "Same adaptively reused TRAIN identities and completed-history reconciliation as E1495; committed DFA character set is external manuscript-fitted prior. No new source, old native phase, protected material or word-example/frequency fitting.",
+  "sources": {
+    "auditor": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1495/dfa.json": "2cb2a208c65ddd1b6a66910a95ebcd79952b721e64cc7f006709fb8d7e4cfe34"
+    },
+    "producer": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1495/dfa.json": "2cb2a208c65ddd1b6a66910a95ebcd79952b721e64cc7f006709fb8d7e4cfe34"
+    }
+  },
+  "status": "REGISTERED_BEFORE_NATIVE"
+}

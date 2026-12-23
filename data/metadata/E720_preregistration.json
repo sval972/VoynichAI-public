@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-16T16:05:21.920518+00:00",
+  "bindings": {
+    "experiments/E720_FIXED_LABEL_RECURRENCE_PROTOCOL.md": "560754b68f576fdd13cd121bf02464858a4922416a7ee515b46c7c2275af12f4",
+    "tools/register_E720_label_recurrence.py": "e7626f12978fbb97e5d058d57aafbb5b7df8dfdb20553b1535a7fe199cc45099",
+    "results/E719/v1/TRAIN_source_rows.jsonl.gz": "2e80d5f8a2e3cd58b8905b12b94862f2dae89b086c7aae8e3d95910931cd7cdc",
+    "results/E719/v1/readiness.json": "a4dc4eddab0b41026e7b49b9f593cd9a8128fa84ef07dc37098d074a22821b14",
+    "results/E719/v1/pairs.json": "6df0a7d4fb1314dc9234751b415007008463b3cac4e6dd2d599012ad2a764ad1",
+    "results/E719/v1/candidates.json": "8667f7b8eb0b97b62d719b7aa6cb11e981653a9ef79c603741236268ab515a8c",
+    "results/E719/v1/summary.json": "2def1cc97ad0667724aaa9c5a772bfc6fbbf681dc282811af8e69fd22933a866",
+    "results/E719/v1/independent_audit.json": "b9970b9943117941c12c99c01e5dfbe08f43ef074b0bfb04b47c7d4ca7d1d88a",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "after_E719_readiness": true,
+  "before_new_recurrence_measurements": true,
+  "candidate_rows": 17,
+  "candidate_groups": [
+    "f88"
+  ],
+  "views": [
+    "PAIRED_EQUAL",
+    "ZL_PLAIN",
+    "IT_PLAIN"
+  ],
+  "regions": [
+    "OWN_PAGE",
+    "OTHER_FACE",
+    "OTHER_TRAIN"
+  ],
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864,
+  "protected_text": false
+}

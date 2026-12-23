@@ -1,0 +1,46 @@
+{
+  "utc": "2026-10-22T07:08:02.283048+00:00",
+  "protocol_path": "experiments/E1001_FIXED_LENGTH_KEY_OVERLAP_PROTOCOL.md",
+  "source_spec_path": "data/metadata/E998_source_spec.json",
+  "before_implementation_and_actual_counting": true,
+  "primary_prediction": true,
+  "primary": "Both one-sided exact distinct-string counts positive at original length41",
+  "length": 41,
+  "actor_seconds": 90,
+  "counting_seconds": 75,
+  "caps": {
+    "NFA_state_cap": 200000,
+    "NFA_arc_cap": 2000000,
+    "product_state_cap": 12000,
+    "subset_move_cap": 2000000,
+    "subset_volume_cap": 1000000,
+    "ledger_cap": 1048576
+  },
+  "scope_storage_cap": 67108864,
+  "reserve": 16777216,
+  "local_input_hash_bindings": {
+    "data/processed/E749/search_input.json": "19cd4f3dc7d405da03a0b050046be99fe4716a591361372c98cdeea8cd1a7b61",
+    "results/E749/v1/known/accepted_keys.jsonl.gz": "01eeee8055f9ee121c5db997184a7af6fa314b20baf4ff8cc374dea4ee8f6429",
+    "results/E749/v1/unknown/accepted_key.jsonl.gz": "c7406c5a7cfab7dc68aed0c275dd32e5487ea6966231e35a4c6b8ab4bb7fbdc8",
+    "results/E997/v1/run/producer_ledger.jsonl.gz": "5f3d5c108ce1bfbbeae919696cf3e6502ebc7f491677954e7a0a5692c67d219e",
+    "results/E997/v1/run/reference_ledger.jsonl.gz": "5f3d5c108ce1bfbbeae919696cf3e6502ebc7f491677954e7a0a5692c67d219e"
+  },
+  "bindings": {
+    "experiments/E1001_FIXED_LENGTH_KEY_OVERLAP_PROTOCOL.md": "56e0e0c5a9f7cbb64734d80a4762a8e75cbaff56665caaf50e328b980095bdc0",
+    "reports/RESEARCH_DECISION_AFTER_E1000.md": "d799a7469260ae9a41741135b0b0b630ce65e6eb5bdc481cc18c40a96c9e4d89",
+    "tools/register_E1001.py": "ef5fe19fbdaa12bda481e245e33f280192308f5439f6d8837616d04a883fb2ce",
+    "data/metadata/E998_source_spec.json": "d2a46d5ce3d2021fa2cc39432dd02b201c8bec2656d78e7eeb6dc688fe5c4719",
+    "data/metadata/E998_code_freeze.json": "bf92e217a700532041d4e6285eb6f60ca14450c42e6297d052d158247c494110",
+    "data/metadata/E1000_exposure_log.json": "c04d737e994845da26bbdedc2d4b84226a33d4f2658e300e8a8e2e571b7035c1",
+    "logs/resume_20261019_checkpoint_216.json": "81dde685d06afa803faff06ad63d61753b0e88ecc0439aaec08a1b0f1a825cbd",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "reports/E751_FROZEN_KEY_PAIR_REPORT.md": "cf70315f743c82f0f4640ccefcd2c89e3e49bd8c315b55e3d13e9321ab47e71a",
+    "reports/E997_DIRECTION_AND_PREDICTION_ADDENDUM.md": "e23194b0f2aab36e35107e3ffa3a1f92afb60f43b4728e18c3e7fd1649715254",
+    "reports/E998_REFERENCE_ONLY_LANGUAGE_REPORT.md": "bbb77e94f62b0e2799a578664d1aa1a98219c38978d692cf079b10c8903ef1ec",
+    "reports/E998_PREDICTIVE_LIMITS_ADDENDUM.md": "8f7d1150a2ddc7d7700e06eddb3059fc059498e46daf44c15075f69eef0a25f0",
+    "reports/E999_ANNOTATION_LOCATOR_REPORT.md": "c2d1e0d2c4feae0601e70214a3b5e3357b20a3ec9ce732e3cc2981e5788ff3e7",
+    "reports/E1000_CACHED_FRAME_DIAGNOSTIC_REPORT.md": "945bd21eb82395d96b313068e4076be12b2d177a15a7df26bcf36381503ce4bd"
+  },
+  "no_key_search_native_or_new_message_examples": true
+}

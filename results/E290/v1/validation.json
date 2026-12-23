@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/verify_E290_expanded_training.py": "6d9cdb1a52979304b9a07668c753434bc9002a539e44ea8154357a94e14577a7",
+    "tools/register_E290_audit.py": "6fa45ab9b5ea16ad6752bb90688393c63cf36a5c9e2a79d73ed54969c32244c6"
+  },
+  "source_selection_occurrences": 5000,
+  "complete_candidate_sets": 3095,
+  "full_lexicon_membership_checks": 36936361,
+  "candidate_prior_checks": 245028,
+  "all_fold_unit_coverage_entries": 148,
+  "independent_recognizer_fixture_checks": 4584,
+  "fixtures": 24,
+  "predictions": {
+    "complete_inverses_support_selection_and_held_page_separation": true,
+    "positive_unit_entries_ge100": false,
+    "positive_units_ge15_every_fold": true,
+    "resource_bindings_le3million_ram_lt1GiB_seconds_lt300": true
+  },
+  "joint_operational_pass": false,
+  "prior_unique_hash_checks": 33979,
+  "no_producer_inverse_or_selection_kernel_in_reference": true,
+  "seconds": 291.86336600000504
+}

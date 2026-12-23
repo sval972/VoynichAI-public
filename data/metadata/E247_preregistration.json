@@ -1,0 +1,30 @@
+{
+  "experiment": "E247",
+  "frozen_utc": "2026-10-04T17:16:03.095551+00:00",
+  "protocol": "experiments/E247_finite_posterior_protocol_v1.md",
+  "sha256": "1d01c6747a9006081a112ad1ca47100b1403743275fba8ba3e6a7d353c8a43a1",
+  "code": {
+    "src/statistics/finite_cipher_posterior.py": "d7b4531aea40b62acbd9a0618eacf46ee96dbb0c633396db2974647855a01a26",
+    "tests/test_finite_cipher_posterior.py": "096dc592efe05d14703634060cab6ac9fa4f0a8cfb579290abc2376625300046",
+    "tools/run_E247_finite_posterior.py": "b7e07573eef67d3e01efc1847835b5d4be1272f069ac17bd8fb80f4b5c930695",
+    "tools/verify_E247_finite_posterior.py": "b23cf94ba0b6bfcb5ddfba935ce3b527890117e60677fefd4a08769b9853dba2",
+    "tools/register_E247_finite_posterior.py": "b06bfb692ecef0223ec10f28d9040dd823b276acbc16d2da8983e9012b0786c9"
+  },
+  "inputs": {
+    "results/E229/report_artifact_manifest.json": "73d934727d9d9081bb34cc78d29f893b919ead48e51ba5d912baf8d2c75c56cf",
+    "results/E237/report_artifact_manifest.json": "427b278bb98972923c8e999d59cd4ea3f7c4f93888e99192baf43c9bd1543603",
+    "results/E246/report_artifact_manifest.json": "737997d8b8892f63a159a2fc14253f2b1c6b3ae50e75855fe8ca571d6a29fa04",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "tools/run_with_storage_base_guard_v2.py": "bf95a6ae0d396540ee5db552b5b225950dc97b16883a07a7230bd5520cf9b54f",
+    "results/OP001/v1/runtime_validation.json": "ea293f50cf880e35209837319dc6cd07360b6bdf69ade13725ce2c372505211b",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f",
+    "data/metadata/E247_model_contract_v1.json": "47790c070c8c70c0856bd20da8dbb7dd1e6d30a1ca7bff13105fd28476b7e81c"
+  },
+  "before_exhaustive_finite_outputs": true,
+  "fixtures": 26,
+  "cases": 12,
+  "generations": 72,
+  "posterior_rows": 139800,
+  "no_source_or_native": true,
+  "prior_unique_hash_checks": 29810
+}

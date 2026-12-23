@@ -1,0 +1,21 @@
+# E204 — Exact variable-length reading-graph qualification
+
+2026-10-04. Preregister before exhaustive/generated reading outcomes. Implements E204 design brief, not native decoding. Generated opaque strings and already qualified E203 witnesses only; no manuscript, corpus, CAL/FINAL, unselected or author-test text. OriginalNaibbe source attribution: Greshko2025 DOI10.1080/01611194.2025.2566408.
+
+## Mathematical contract
+
+Codebook: nonempty literal ciphertext Unicode string -> finite nonempty set of nonempty literal plaintext Unicode strings; duplicate equivalent labels consolidate, original source-code variants retained separately by callers. No normalization. Build every position edge (i,j,plaintext) where exact query substring is a codeword. Backward arbitrary-precision integer DP returns labeled segmentation path count, min/max component count, min/max plaintext codepoint length and lexical minimum/maximum complete plaintext streams. Min==max means unique plaintext stream, not unique segmentation. Retain all matching edges, node arrays and active-edge flags from forward/backward reachability. Unknown query has0paths/None bounds; empty query has1empty mathematical path but readable_nonempty=False, never a translation. Empty keys/values/plaintext or malformed mapping types are rejected.
+
+Every fixed prefix preserves lexical order of suffix strings, so each edge can combine its fixed label with the child's lexical extremum; take minimum/maximum across viable edges. This avoids enumerating exponentially many output strings and doesnotcount DISTINCTplaintext streams from path count. Rawcode multiplicity is separate from consolidated labeled segmentation paths.
+
+## Fixed generated cases and predictions
+
+Invented codebook: x->a, xx->b, y->c, xy->ab, yy->cc, yx->d. Enumerate every binary ciphertext length0..8 in length/lexical order:511queries. An independent complete recursive enumerator must match every path count/bound/extremal string/active edge; this is an exact algorithm qualification prediction, not a linguistic discovery. Repeat with fixed bijection a<->d,b<->c:1022total queries. Coverage, labeled path count, component bounds, plaintext lengths and plaintext uniqueness must be identical between bijective-label versions; actual strings remain different and extremal strings are recomputed, not mapped from earlier extrema.
+
+Additional long x-only queries at lengths100 and500 under x->a/xx->b must match independently calculated Fibonacci path counts beyond64bits, without path enumeration. Twenty E203 fixed witness glyph strings are parsed under the full E201 canonical v2 dictionary. Each already known one/two-token stream must be traced through its saved source plan; the unrestricted graph may include more streams. Do not claim full finite-deck reachability or a frequency model for those additional paths.
+
+## Correctness and operations
+
+At least16source-free fixtures before exhaustive outputs: empty/unknown cases, malformed dictionary types/emptyfields, duplicate labels, same-stream alternative segmentation, different-stream ambiguity, Unicode literal distinctions, prefix codewords, deterministic edge ordering, exact long counts and forward/backward agreement. Independent verifier builds substring edges by direct dictionary comparison, recursively enumerates all short paths, independently derives long recurrence counts and reconstructs full source dictionary/witness edges. Production trie/DP helpers cannot be used for verifier expected values. Save every query and expected observations, all witness paths, long integers, bijection comparisons and source hashes.
+
+CPU under2minutes perworker/under30MB, storageguard20seconds stops newerrors; noGPU/Azure/reset/contact/publication. E198GPU reader audit remains separate. Original source/witness/token/role bytes unchanged. Report includes plain-language question/approach/findings/limits/nextstep and a local seal/commit. Only after this qualification may a separately preregistered E205 literal TRAIN-archive fixed-codebook compatibility branch run; codebook overlap is discovery fit and overapproximate syntax, never a key/language/translation claim. Continue toward5%allowance remaining.

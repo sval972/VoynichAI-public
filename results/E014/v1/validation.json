@@ -1,0 +1,36 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T22:11:16.195134+00:00",
+  "result_sha256": "adad891531d1aeb8d3e84e40981d0252223ef3d059c6e8ba5922e22f2d6b6642",
+  "verification_script_sha256": "df0ab8ad456ade067d84fe5adf8763e6d31e0206017620104a6f862e4a6a7bd3",
+  "test_output_sha256": "f0adaf31f723f6ad64474e33f9567a6246789d3d0e7397bbce0bf3c7d0924797",
+  "references_verified": 400,
+  "mutable_donor_indices_verified": 5156800,
+  "support": {
+    "W": {
+      "cells": 13957,
+      "full_variant_mutable_cells": 557,
+      "full_variant_mutable_occurrences": 19655,
+      "endpoint_mutable_cells": 346,
+      "endpoint_mutable_occurrences": 16895,
+      "affected_pairs": 18655,
+      "pass": true
+    },
+    "WP": {
+      "cells": 35148,
+      "full_variant_mutable_cells": 803,
+      "full_variant_mutable_occurrences": 6129,
+      "endpoint_mutable_cells": 687,
+      "endpoint_mutable_occurrences": 5613,
+      "affected_pairs": 5190,
+      "pass": true
+    }
+  },
+  "checks": [
+    "All earlier/source/result/report hashes preserved",
+    "Independent exact-word/page grouping and relevant-endpoint support agree",
+    "Every binary donor assignment exactly replays; word identity, cell/page multisets and full token structure preserved",
+    "Every edge joint table and independent entropy identity agrees; observed E013 endpoints reproduce",
+    "118 scientific tests pass; no main holdout access"
+  ]
+}

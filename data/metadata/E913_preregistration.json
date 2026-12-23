@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-21T00:53:44.292330+00:00",
+  "protocol_path": "experiments/E913_ANNOTATION_ROUTE_PROTOCOL.md",
+  "URL": "https://diuf.unifr.ch/main/hisdoc/diva-hisdb",
+  "before_implementation_request_or_metadata_parsing": true,
+  "max_requests": 1,
+  "redirects_allowed": 0,
+  "source_byte_cap": 2097152,
+  "request_timeout": 30,
+  "parser_timeout": 20,
+  "total_deadline": 100,
+  "scope_storage_cap": 33554432,
+  "summary_scalar_cap": 12000,
+  "prediction": "Qualified HTML identifies named dataset, annotation claims and a static release locator",
+  "no_dataset_facts_assumed_or_assets_authorized": true,
+  "bindings": {
+    "experiments/E913_ANNOTATION_ROUTE_PROTOCOL.md": "eee06b8c45d093c65785f995157f602cd906f16bb6d09e07c36ace0e4c5eb52f",
+    "tools/register_E913.py": "52ad2afd9394c345fbc0c41bf62ed4da174da785d8cd3c460b2623eae6aeabeb",
+    "tools/prepare_E913_ink_grounding_OP.py": "fa32a8ed39150049527bc89b26a8979c56410a756c62ceb4f69174f65bdf9e6b",
+    "experiments/E913_design_brief.md": "124978e5bdf2cbb740f856a8c1269de3f7f5fd32fa9dd3a91203e2fdeea13afb",
+    "data/metadata/E913_ink_grounding_preparation.json": "7f63f5c0fc377d9ce54ea9fc1ba08f54e2ef633f070a9c66316819f31d21d637",
+    "data/metadata/E913_proposed_official_route_history.json": "1927eca5c5b0bb89a7d90a991ba4b7b07886c93d814343a94dac4791a48abc88",
+    "results/E912/v1/independent_audit.json": "582d565ebb632aa0d04f8d29efa72b24166997e8a453c9f958d7882f599975a1",
+    "results/E912/report_artifact_manifest.json": "a3fddf4a78e35e7367f4df9fdedaac4c62fc2eac9dfa907abac3468092d72e41",
+    "reports/E912_JOINING_UNCERTAINTY_REPORT.md": "871880a824c27ac91501696a9107bb84763472b5375641e1ce0ff32bc23ec4c5",
+    "logs/resume_20261019_checkpoint_128.json": "1e480f64bdd532e434bccdc6eaede6f1fda4a6b4038634bb6528b4dea15d71a5",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

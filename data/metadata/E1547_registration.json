@@ -1,0 +1,51 @@
+{
+  "study": "E1547",
+  "stage": "FROZEN_NATIVE",
+  "sources": {
+    "producer": {
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1533/producer.json.gz": "f4838aebabd043cf5d78c6cb1a416a0ec4fd92ffc0ffb55204e2b96e00a527dd",
+      "results/E1491/producer.json.gz": "28976836c49ea4792e9c78048042d50eb4c54a01efc3c3d7ac2c758afe5378fc"
+    },
+    "auditor": {
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1533/auditor.json.gz": "be40453f921a91e0b88b296a877140d9694106b23d662913f98a365cd35cd815",
+      "results/E1491/producer.json.gz": "28976836c49ea4792e9c78048042d50eb4c54a01efc3c3d7ac2c758afe5378fc"
+    }
+  },
+  "passes_per_phase": 4,
+  "passes_total": 8,
+  "authority": "New documented derived/owned TRAINpasses under routine research, no oldworker/pass/calibrator reopened",
+  "bindings": {
+    "experiments/E1547_LEXICAL_POLICY_ENVELOPE_PROTOCOL.md": "705f439ece1f396a3fdfbaa54d18c3652d684b33e973863fa60386a5bd10ea1c",
+    "tools/E1547.py": "2266d4b221c8368ea5b681913b34711c95f9e216ecca004511cc3e84a093e14d",
+    "tools/E1547_core.py": "176285e79f83a36aa12475f9bea1bd192db72f4f8b6b5f805a44616164e02ea9",
+    "tools/E1545.py": "3f0d02282c2ce45a787d01d5e27b975169f2b9ffa5d280aa579da4b436bb58b7",
+    "tools/E1539.py": "55199f20fec4ff73fe7e8a173d499b8a52206b9c00aecf86ef341f3452008054",
+    "tools/E1539_interval.py": "ddf2006d19c1034c9e99618e9d5e3309b4e07b88f8a6451fa5b49d215043aab7",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1479.py": "d4ced29695e3417fcd22400d751313a79b147e4dfdde7c5d324bb72a0b25e4f4",
+    "tools/E1519_cost.py": "ae98ba83ff23596796b24edc28ba265d97b9c684175fa8a909dda5886a700260",
+    "tools/E1448.py": "0dd00058d322dc5ee7a0ad1efeea610acf35156064bcbd9339a9e60210093331",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "results/E1547/owned_qualification.json": "37cf4d3fbdae026282aaf7ccf2795806e15dd171057acce9a15fc3178df72205",
+    "data/metadata/E1547_producer_lexical_history.json": "edd37b9618c3967f363cec547ccbe169050cb7f8b005d9498bc8996a029dfdaa",
+    "data/metadata/E1547_auditor_lexical_history.json": "871ab9bc4427d0957abf3564241d6e593dc40af7217bfdca22960dc0e6a07002",
+    "data/metadata/E1539_registration.json": "f5cb8a112271e9fcbffc40cb1c2abab1e06e025ab21b0a4f2e15d44352f5f942"
+  },
+  "hard_seconds": 180,
+  "memory_bytes": 536870912,
+  "result_bytes": 33554432,
+  "failure": "Preserve originals and retire unused; no rerun/retime/optimization/cohort/cap/source rescue",
+  "source_history": "Known E1165/E1533fit lineage and E1491producer viaE1536, boundedUNKNOWN notfirstuse",
+  "canonical_gate_source": "SAME E1491producer certificate perphase, exactstoredgate realization, auditor E1491payload not registered",
+  "unused_fields": "All oldtarget scores/generation/other decoded fields UNUSED; only memberships/prior/count/class digests and frozen lexicalcertificate",
+  "conditioning": "Initialtailword/currentq given, arbitraryhistory policy choosing4fixedcomponents; sameQ partition, policy marginals not fixed"
+}

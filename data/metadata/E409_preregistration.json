@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-10-09T06:14:26.472763+00:00",
+  "bindings": {
+    "experiments/E409_BOUNDED_BITSET_BLOCK_QUALIFICATION_PROTOCOL.md": "547ee8ea3824acd668920810aadbe699ffd97b3e14bb29494fe6144b0ad14cf5",
+    "tools/E409_bounded_bitset_blocks.py": "1c053c545b1517e3cf4c8cb4f2ded2e15e07a63d9b189a368fd6203f81515739",
+    "tests/test_E409_bounded_bitset_blocks.py": "a4b82759d8ee86929b21df44a4f31c9ddf4ded73e69d2725d45e63093edc9b5a",
+    "tools/run_E409_bitset_qualification.py": "f900e78b7c18ce3e78e42404d946ec0e2cd443b0498729abb70db8ace65794b9",
+    "tools/register_E409_bitset_qualification.py": "1f0e3275ecb3c4ffe39220c99dc3ceac60a028bca6c03e8b2debcefaa6f9cd04",
+    "tools/E406_prefix_free_blocks.py": "e319386656acc67736e1d4ef57b9ff8e67ade7e9418ca67e6df7eb29a23ac162",
+    "tools/E407_indexed_block_solver.py": "b5cb437355a5d1ab91c87e722ec4e45798450d193198b23442f1be7145af5834",
+    "tools/E406_forward_oracle.py": "ea904507e98473942ead00473ff91c20b8e30888889330c9b269478d9f294cbd",
+    "results/E406/v1/all_cases.jsonl.gz": "983bc866b48ae1f22277307b855fc7101d7ac777a1ac203ff54913ec46ceac93",
+    "results/E406/v1/independent_validation.json": "8731dad010d3f51c29ea9223040a2131c7f658f726766f62d44e2b704c0d2ba6",
+    "results/E407/retention_validation.json": "a59a8680a5e35ef1cfe6b3abb2f9f7e987033d33d905f48b96143e56b95adea5",
+    "reports/E407_KNOWN_BLOCK_SEARCH_INCOMPLETE_REPORT.md": "3486c6733e9e75032c2c6ea90e637d59e4418a0c0cd3e469bf6a5e3eb018e55b"
+  },
+  "cases": 17199,
+  "cap_controls": 160,
+  "maximum_seconds": 180,
+  "artifact_cap_bytes": 104857600,
+  "no_native_or_known_source_fitting": true
+}

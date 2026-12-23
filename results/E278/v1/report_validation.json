@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "writer_sha256": "9c6d8e9a05259e2863acbceab83f2b10f518b4c14f175cd8290f485b2637f83e",
+  "report_sha256": "e6112a142e44e083de7576a89bbe4e32298cbfc438dab82c588b4e3404c8fd15",
+  "plain_language_complete": true,
+  "all_workers_closed_before_seal": true,
+  "guard_seconds": [
+    622.6094623999961,
+    598.8976705000096
+  ],
+  "full_loss_infinities_and_known_prior_supervision_explicit": true,
+  "no_native_or_calibrated_confidence_claim": true
+}

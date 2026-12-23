@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-22T23:23:31.886095+00:00",
+  "before_implementation_or_external_call": true,
+  "primary_forecast": true,
+  "source_followups": 0,
+  "no_page_data_or_native_admission": true,
+  "bindings": {
+    "experiments/E1055_READER_AGREEMENT_LOCATOR_PROTOCOL.md": "5b45afea97c4ee8de478bca0d5ece1fcfade279d1a7f4e54fbc44cf2d0462ccf",
+    "tools/register_E1055_OP.py": "a161d0df6cc9d1c491138cc45285ba3e091c65bde357c9711b276c264d8f47a2",
+    "data/metadata/E1055_input_spec.json": "04caec706d75e6595aaabc0fb7dbbaf2b8d4231cdedf4f5b1a93f7f99139b62a",
+    "data/metadata/E1055_prior_source_review.json": "b9a8b1bae33e99416d835d8ead2140e2d62ebb9b9256f702e18d10e9377b1552",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E1054_INDEPENDENT_POSITION_MIXTURE_REPORT.md": "4239784e1a5690dd6846709ebf815b3f76338edf9186ad7eb50e6d5ead5783d1",
+    "reports/OP009_REGISTRY_STATUS_INVENTORY_REPORT.md": "1fb81240f78b09d605db0f7432fe84e5134f92d897d16aec7b84ce546e4a2813",
+    "reports/LR060_PUBLIC_PALEOGRAPHY_METADATA_READINESS_REPORT.md": "7d1106e7d2828d14a3f4e143c0013f2a20d916e7c46896e00e9c0664e83029fd",
+    "reports/E526_ANNOTATION_ARCHIVE_SCHEMA_READINESS_REPORT.md": "4ebe63862f90d047fa9f8266a133abf6e2aca1bc62ce72faa38fe783f80edda6",
+    "reports/E528_TRAIN_ANNOTATION_GEOMETRY_READINESS_REPORT.md": "a75768fdc8877ba663ba72ffe3f31f5c3930e4cf944127490fd98bdb65b948fe",
+    "reports/E949_TRAIN_MASK_LOCATOR_NEGATIVE_REPORT.md": "2dbc50e8fc29c3b9ce9276a5a627f0e7cf96f946c837358cdd945f8b5c5536fa",
+    "reports/E956_HORAE_LOCATOR_REPORT.md": "a8829b77b234e2d73412190bd84f86e7ed367e74aeec3db5de3cf7a8a66c62ce",
+    "reports/E957_HORAE_RECORD_READINESS_REPORT.md": "83061040920821fa980cfb6f58ce8ad1ce11aa3951393d393fc764c865acb3d9",
+    "data/metadata/E1055_proposed_namespace_history.json": "132eb9316ee44c336ccab26e5075098c312b0e237293c2871f37cfdab52c1bae",
+    "data/metadata/E1055_proposed_root_history.json": "311776fe7e7fda6895b2fc93cfaf7c3cd9b12fa5c15c563322b6b31fcc151f1a"
+  }
+}

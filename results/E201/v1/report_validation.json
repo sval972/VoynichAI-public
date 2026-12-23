@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "1d36b4f5a30953554f53e74bc9d424dfa547e9f60c034de39e02b3acad6bb245",
+  "writer_sha256": "7e4af6ae5100f37f4c7da78bf4b8181e18a996e768c8da1445d638699fcef1da",
+  "domain_rows": 2,
+  "numeric_table_cells": 24,
+  "registered_predicates": 6,
+  "all_source_counterexamples_retained": true
+}

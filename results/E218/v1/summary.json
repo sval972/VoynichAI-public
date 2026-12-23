@@ -1,0 +1,22 @@
+{
+  "gates": {
+    "matching_ninety_percent_each": false,
+    "matching_above_other_each": true,
+    "one_exact_each": false,
+    "all_restarts_converged": true
+  },
+  "joint_source_key_gate": false,
+  "requests": 16,
+  "natural_messages": 8,
+  "shuffled_messages": 8,
+  "arm_results": 32,
+  "restarts": 128,
+  "proposal_evaluations": 534842,
+  "objective_categories": {
+    "truth_above_selected": 5,
+    "wrong_selected_above_truth": 27
+  },
+  "supplied_family_structure_and_language": true,
+  "prior_exposed_FIT": true,
+  "not_native_or_unknown_language_decipherment": true
+}

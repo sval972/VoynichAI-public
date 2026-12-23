@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "report_sha256": "3b933f56b0a55e317067383ae74753dceb29329aeaa7c076f6bf7c24265ae813",
+  "writer_sha256": "cb23ad6c2bd94f2707a843fb7212520252b6e30ff6d4bdeebb11116052e1345a",
+  "plain_language": true,
+  "matching_natural_loss_key_certificates": {
+    "key_objective_tie": 5,
+    "truth_key_above_selected": 3
+  },
+  "joint_failure_preserved": true,
+  "no_native_or_global_claim": true
+}

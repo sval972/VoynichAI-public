@@ -1,0 +1,192 @@
+{
+  "utc": "2026-10-19T06:09:48.821280+00:00",
+  "status": "PASS",
+  "checks": [
+    "positive-value",
+    "entity-statusTrue",
+    "entity-status403",
+    "entity-status302",
+    "entity-resolved_urlhttps://zenodo.org/api/records/23113674/",
+    "entity-content_typetext/html",
+    "entity-content_encodinggzip",
+    "entity-errorouter-error",
+    "stream-complete",
+    "stream-eof_seen",
+    "stream-termination",
+    "stream-declared_length_matches",
+    "stream-declared_length_matches",
+    "stream-exception",
+    "body-14",
+    "body-15",
+    "body-16",
+    "body-17",
+    "body-18",
+    "strict-19",
+    "strict-20",
+    "strict-21",
+    "strict-22",
+    "strict-23",
+    "strict-24",
+    "strict-25",
+    "strict-26",
+    "schema-map",
+    "schema-string_id",
+    "schema-wrong_id",
+    "schema-bool_id",
+    "schema-padded_id",
+    "schema-wrong_title",
+    "schema-metadata_missing",
+    "schema-files_missing",
+    "schema-files_too_many",
+    "schema-bad_size",
+    "schema-bool_size",
+    "schema-checksum_missing",
+    "schema-name_missing",
+    "schema-map_key_mismatch",
+    "schema-typed_unknowns",
+    "schema-provider_error",
+    "plan-good",
+    "plan-bool_count",
+    "plan-bool_cap",
+    "plan-false_redirect",
+    "plan-extra",
+    "plan-wrong_URL",
+    "reader-whitelist",
+    "reader-partial-closed",
+    "reader-negative-closed",
+    "reader-cap-reject",
+    "prospective-clean-guards",
+    "prospective-reject-script",
+    "prospective-reject-worker_returncode",
+    "prospective-reject-storage_events",
+    "prospective-reject-stop_reason",
+    "prospective-reject-started_utc"
+  ],
+  "actual_stage_driver_cases": [
+    {
+      "case": "legacy",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "map",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "wrong_identity",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "bad_JSON",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "bad_schema",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "denial",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "redirect",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "HTML",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "cap",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "length",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "outer_error",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "worker_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_UNRUN",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "checker_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_UNRUN",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_UNRUN",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    }
+  ],
+  "actual_reader_cases": [
+    {
+      "case": "complete",
+      "chunks": 1,
+      "actual_reader_functions": true
+    },
+    {
+      "case": "negative",
+      "chunks": 0,
+      "actual_reader_functions": true
+    },
+    {
+      "case": "partial_stop",
+      "chunks": 1,
+      "actual_reader_functions": true
+    }
+  ],
+  "actual_owned_process_controls": [
+    {
+      "case": "success",
+      "returncode": 0,
+      "timeout": false,
+      "child_ended": true
+    },
+    {
+      "case": "failure",
+      "returncode": 7,
+      "timeout": false,
+      "child_ended": true
+    },
+    {
+      "case": "timeout",
+      "returncode": 1,
+      "timeout": true,
+      "child_ended": true
+    }
+  ],
+  "negative_final_branches_qualified": true,
+  "no_network": true,
+  "no_source_or_native_data": true,
+  "shared_stdlib_and_injected_process_limits": true
+}

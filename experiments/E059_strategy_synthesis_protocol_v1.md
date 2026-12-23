@@ -1,0 +1,9 @@
+# E059 - Evidence-linked strategy refresh
+
+Documentary synthesis only. No new corpus statistic, classifier, threshold, source download or native holdout. Freeze prior seal and input result/report/code hashes; copy exact numerical selectors into an evidence manifest and verify each against the immutable source. Distinguish observations, narrow inferences, open hypotheses and speculation. No new paper/publication claim.
+
+Retain E048 frozen internal manuscript and its publication gaps. Consolidate E041-E058 progress without treating representation choices, dependent witnesses or related-language blocks as independent confirmation. Explain that our length-conditioned total-variation pilots differ from the published Hauer-Kondrak joint-pattern Bhattacharyya implementation; negative proxy results are not a numerical replication/refutation.
+
+Rank next lanes by discrimination and readiness. Choose E060 source-faithful functional verification of the already pinned Hauer-Kondrak module with synthetic fixtures only: clarify exact length/repetition combination before any further language outcome. This is methodological fidelity, not an outcome-selected fingerprint variant. E029 prefix-event lineage remains the next executable alternative; historical-glyph and botanical anchors need independent source/annotation readiness. No native language rank authorized by this synthesis.
+
+Archive all five live indexes before refresh. Make PROJECT_STATE concise and update ROADMAP to remove conflicting obsolete priorities; preserve complete prior sessions through archive links. Create a new checkpoint-helper version if correcting display text, never edit sealed code. Verify result selectors, documentary code anchors, archive integrity, all local links and state length; report documentary checks separately from scientific tests. Continue under latest user allowance instruction with no reset redemption.

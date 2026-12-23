@@ -1,0 +1,74 @@
+{
+  "utc": "2026-10-21T04:43:05.110938+00:00",
+  "protocol_path": "experiments/E930_CONTINUITY_JOIN_CREATION_PROTOCOL.md",
+  "before_implementation_or_actual_energy_enumeration": true,
+  "width": 3,
+  "height": 3,
+  "latent_mask": 365,
+  "bridge_mask": 367,
+  "weights": [
+    0,
+    1,
+    2
+  ],
+  "wrong_cost": 100,
+  "top_middle_wrong_foreground_cost": 1,
+  "feature_depth": 2,
+  "feature_connectivity": 4,
+  "expected_minima": [
+    {
+      "weight": 0,
+      "energy": 0,
+      "masks": [
+        365
+      ]
+    },
+    {
+      "weight": 1,
+      "energy": 6,
+      "masks": [
+        365,
+        367
+      ]
+    },
+    {
+      "weight": 2,
+      "energy": 11,
+      "masks": [
+        367
+      ]
+    }
+  ],
+  "source_free": true,
+  "no_full_HBA_or_native_claim": true,
+  "worker_timeout": 20,
+  "controller_deadline": 60,
+  "scope_storage_cap": 67108864,
+  "prediction": "Exact all-mask optimum sets create one local upper-bar/two-branch feature with c2 unique bridge and c1 tie; no topology-preservation in this model",
+  "bindings": {
+    "experiments/E930_design_brief.md": "fcdcdbac8977eb96ef43480aab11ff086391c6ff3a3cf86881966038524474f4",
+    "tools/prepare_E930_continuity_OP.py": "e596474b2950a644918949950a1b383e9c22b8e70e75033dd849f9432490a9c1",
+    "logs/resume_20261019_checkpoint_145.json": "4fc827865f783085886e843b7c6982421f6c203f44a6bbb21946feeccca790b2",
+    "reports/E929_ORIGINAL_RECORD_UNAVAILABLE_REPORT.md": "91a2d52664b7b8978e62f466829793f5f064612b4508ecc214efcaddbb1845f2",
+    "results/E929/v1/independent_audit.json": "73e130bb2d98d6cdd46ec58633e4e53560b8eda21380d404157d5b2fe1c0f518",
+    "results/E929/report_artifact_manifest.json": "96bf9ca7bca21f9da512d7e9ab211fc76cf368628474397648a6c507de17a140",
+    "reports/E926_CITING_WORK_GT_NEGATIVE_REPORT.md": "b25634d2758ffca8fd231cae48da0127d5449f9a407c5a0fdb0e29a4f607b60d",
+    "reports/E912_JOINING_UNCERTAINTY_REPORT.md": "871880a824c27ac91501696a9107bb84763472b5375641e1ce0ff32bc23ec4c5",
+    "experiments/E912_JOINING_UNCERTAINTY_PROTOCOL.md": "0c73e9f31859f37fda5d4d419eab3def110538826278ff47848fd8346b75c68d",
+    "tools/E912_connector.py": "cd20813b6fded8320f0c932d1e9a40bb7964912989df97211bad88dea9d6814f",
+    "tools/E912_connector_reference.py": "448d81e65ac5060cf05ade66a0743328ce71d21b2303df7087955d9a28b5baaf",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "data/metadata/E930_continuity_preparation.json": "60e58be903182a295ee23795137a21750da551bc81b380281e5b7cff05a9c6e7",
+    "experiments/E930_CONTINUITY_JOIN_CREATION_PROTOCOL.md": "be9bab69ce521afd67b6ec8144970eb40fcb25f1f0f4491abf9f2ff8375650d5",
+    "tools/register_E930.py": "65760f2107e0eefafdf81e9d5e8cf1eac3241c33df41d81831c8a8dd15f1fe1f",
+    "tools/E844_io.py": "7834f458fdb92d078b1ad421e5942ecd79319683946e6ca56e68beb8d21c0e55",
+    "tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "tools/E918_controller.py": "f858d105a0c61f97f6e73f27347b460804a19f2ea52cb467a01094e9cb083c8c",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "data/metadata/E930_H012_pre_registration_excerpt.json": "b54b44eb674d4412b6e0157bd004f0168e5c569dc1bc3556688e09f3f1aaacc4"
+  }
+}

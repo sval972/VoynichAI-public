@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-23T00:36:51.571159+00:00",
+  "prior_unique_hash_checks": 1663,
+  "payloads": 20,
+  "downloaded_bytes": 12836344,
+  "git_trees": 17,
+  "git_blobs": 7,
+  "archive_members": 140,
+  "extracted_members": 13,
+  "books": 20,
+  "samples": 40,
+  "documentary_anchor_checks": 18,
+  "readiness_arithmetic_verified": true,
+  "documentary_judgments_independently_proven": false,
+  "verifier_sha256": "57756bbaca97e5a441814051305e96b3431a1e6edd00058131f2fde360e2873e"
+}

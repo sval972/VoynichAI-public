@@ -1,0 +1,39 @@
+{
+  "created_utc": "2026-10-15T11:21:55.651930+00:00",
+  "before_implementation_and_outcomes": true,
+  "bindings": {
+    "experiments/E637_SPARSE_EXPANSION_QUALIFICATION_PROTOCOL.md": "c80e7f21c273582082adf5a23a63a27a15dea1616a340e4c6217cadf7a90cd69",
+    "tools/register_E637_sparse_qualification.py": "505ec3c95a574fa31b46d44dd5d9fb702975df41bc8ad22082b7ff59d78d97d9",
+    "src/statistics/native_inverse_casepack.py": "26687fc8566e9b2076d271156e8cc4ca2f8927e73d49340e3290f3418a5fd1b4",
+    "src/statistics/finite_support_table_bitset_decision.py": "3dc3c0fd0cc3e724ded48a46eaf770e34148362acac76667adbc93f084907ca0",
+    "src/statistics/word_pattern_support.py": "3c1860b2461a2bf644c80999b984e6c23264853eb6fbef2ae251853dde029d60",
+    "tests/test_finite_support_table_decision.py": "f13d7feb07255bf0c888ddd70d7d2b9fdccf47357787691b4705fdd807bd3087",
+    "tests/test_finite_support_table_bitset_decision.py": "8e774ab9e9e6315bce03386fc954e5d1da1d0e866e4126976ed412a8b2e04d61",
+    "results/E598/v1/models.json": "74bbf5ef140a3ac05221fc7237690e4289a81abf6196176fdb67459cc23d68c6",
+    "results/E624/retention_validation.json": "deb5bbfce31c9db9428a420f1954640feca256e9004e2795fde78e9f8436eaa4",
+    "results/E627/retention_validation.json": "72fa327a04153a16ccd5fa033cdee2125438805022503c221b2b3c44a2074294",
+    "results/E636/retention_validation.json": "d536173aec89915b8261170665e6279e0872e2b9857b0f94745ef705cef60b4c",
+    "results/E610/v1/models.json": "227c0d2621f87963d0b06dfc4e0017fd85e380c1ce7f271c22a863ea6385f6b4",
+    "results/E610/v1/control_truth_AUDIT_ONLY.json": "5b141fa66d0aa630044e265ebc20636b45009113fb5974ab84e9a1f8c3852a8b",
+    "results/E631/v1/models.json": "3083c22dddd303728007d9a00f747712aba671dc5b5c1590f58aab60f8e33588",
+    "results/E631/v1/control_truth_AUDIT_ONLY.json": "ce9b1e0ad332d0869e1bcf2baea73caaa504aea024255992248b08ecf5d7e9c5"
+  },
+  "supported_questions": 21392,
+  "derived_small_models": 8696,
+  "scale_models": 2000,
+  "seed": 637,
+  "K_values": [
+    0,
+    1
+  ],
+  "phase_seconds": 1200,
+  "max_artifact_bytes": 104857600,
+  "seconds_per_question": 15,
+  "nodes_per_question": 100000,
+  "states_per_question": 100000,
+  "stop_marker": "cache/E637_STOP_AFTER_CURRENT_CASE",
+  "no_real_table_search": true,
+  "primary_prediction": "Exact complete source-free sparse decisions and all certificates agree",
+  "generator_prediction": "At each sample size 8unary and8exactly-one-double controls",
+  "no_child_negative_to_parent_transfer": true
+}

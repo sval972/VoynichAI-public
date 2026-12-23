@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-23T01:16:13.692272+00:00",
+  "prior_unique_hash_checks": 1894,
+  "original_git_blobs": 3,
+  "synthetic_files": 13,
+  "numeric_checks": 109,
+  "joint_decompositions": 4,
+  "cli_tie_runs": 4,
+  "processes": 12,
+  "tests": 14,
+  "verifier_sha256": "fc53d043e0e2dc7204b4ccb1cdb9a4f27ef9f75ebf42e95a8029fc76be905478",
+  "native_text_accessed": false,
+  "original_dataset_replication": false
+}

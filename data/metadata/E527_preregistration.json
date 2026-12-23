@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-10-14T06:37:58.701792+00:00",
+  "bindings": {
+    "experiments/E527_IMAGE_METADATA_SPLIT_GATE_PROTOCOL.md": "5c96a18f32e8819d81a64c6ffcac49d7f1727616e7fb411f2f1f93aad7ca1716",
+    "tools/register_E527_gate.py": "7213ea225899c264aceafebe045ad88951cb8e6ff15e575a90aaca6f5f1e62f8",
+    "tools/run_E527_gate.py": "0c75410aca9091a760e2e50dad570d5ed88e5e254cb791de721a2fa68e02f7bb",
+    "tools/verify_E527_gate.py": "582ba18bda1d9824bbb189da656ecddecbcf08a9c37b8e4b23baab964f7e0d9e",
+    "src/corpus/copy_text_projection.py": "442a6c2d249d3dc2b4bf793bf863bc53f654a46c6358c8dadc3f10f226e019ba",
+    "src/corpus/annotation_folio_gate.py": "4b06d9004b169215a7c44e1218b87a4c0e4f3b3939a29b82c0d73ec5d0329050",
+    "tests/test_copy_projection_and_gate.py": "3880adb7fe3c87b91c04a77094f4eef91781273a48305d63754adf90aefd89b0",
+    "data/raw/E526_annotation_package/project.tar.gz": "1e79c1ebcce4aa18a8fa5ad83743e9204eb1b08ea52627264bc08bf036485ba4",
+    "results/E526/v1/schema_prefix_metadata.json": "504f2406928cb4fd1b704cd581025d33cc90b177805c8ecfb8b7e49c47d60763",
+    "results/E526/retention_validation.json": "05c7d1e833c9c25285d1ef57513d1a35f3532e31151a20fd09d0d401e362ed3d",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "projected_columns": [
+    "id",
+    "locus",
+    "folio_side",
+    "folio_number",
+    "width",
+    "height",
+    "size",
+    "image",
+    "iipimage"
+  ],
+  "maximum_seconds": 120,
+  "no_native_geometry_text_or_pixels": true
+}

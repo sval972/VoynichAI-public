@@ -1,0 +1,52 @@
+{
+  "frozen_utc": "2026-10-09T07:48:05.387973+00:00",
+  "bindings": {
+    "experiments/E414_CANONICAL_SOURCE_UNIT_LEXICAL_PROTOCOL.md": "b1a62c44ca237f3f5cb538019473d0764e5c685d97e162eebb96c67169855398",
+    "tools/E414_atomic_unit_lexical.py": "9afd0d310097be23074507943e47abfe54c42735bc9d18eaf2264413fa91d2a2",
+    "tests/test_E414_atomic_unit_lexical.py": "ffde0febf4f03811c2c6ca892743e09c0f873cc6863d4df5df57bc3ac9fdedef",
+    "tools/run_E414_canonical_unit_lexical.py": "ac511fbf493fa0d77523dd6f8ca8d2a29df1ed3852bc37c8d0371d7d6b3e3506",
+    "tools/register_E414_canonical_unit_lexical.py": "759ea0332f40a18f476c0399a44e44748f4dcdd97eee0a27240f1cf4380b15c2",
+    "tools/E376_joint_lexical_constraints.py": "d9ee5b3b5424c51174d78ed9820db8562bb778ffe81a205fd8c657370910b8a1",
+    "src/corpus/atomic_units.py": "cff42d936f74730dfb0bf36a1d5d42741e26cb0069d1bc7247a04c52dc626a79",
+    "results/E376/retention_validation.json": "1a035fa07bb157f93bb4cc90b789f0b36cb9640859245d734ca64edecdd48038",
+    "results/E377/v1/fitting_vocabularies.json": "482241048ddb9cc904cfa1c4c16dc225d1aa1204a33c592b6ea716a15674e8c2",
+    "results/E377/v1/false_unique_source_omission_example.json": "ba7c6b97dcc6dd167bcd919134a1a096b22af5ccd7475d466b8b40b2c60c4289",
+    "data/metadata/E378_preregistration.json": "c61e9e07841675271d83459debde475463d6d545b6735969889f627821a0dcb0",
+    "results/E378/v1/selected_source_nodes.json": "e4471cd00b2e0a642bac080da0df673b816de3840042f4dc408620c34fa0b017",
+    "results/E378/v1/source_witness_references.json": "6f4f7a0685a5668955581528876249df2f876f8354820a441952658ae4979a5f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "results/E413/retention_validation.json": "b98631119491a79af2a7175c912605b13148745eca4e23dd39900f00232a8369",
+    "results/E413/v1/source_relations.json": "096eafc0a54885b1e2f287b995151c3fa7df9b35b60aa4b9b2af4e9d8cd75971",
+    "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+    "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c"
+  },
+  "sources": [
+    "data/raw/E008_sources/STA-Eva_def.bit",
+    "data/raw/E008_sources/STA-EvaT_def.bit"
+  ],
+  "queries": [
+    "okaiin",
+    "otol",
+    "otaiin",
+    "okol",
+    "okaly",
+    "otaldy"
+  ],
+  "views": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED"
+  ],
+  "source_types": [
+    3211,
+    1112,
+    2938,
+    2554
+  ],
+  "all6_required": true,
+  "canonical_convention_not_intrinsic_glyph_truth": true,
+  "maximum_phase_seconds": 300,
+  "artifact_cap_bytes": 268435456,
+  "no_new_native_or_protected_values": true
+}

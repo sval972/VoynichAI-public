@@ -1,0 +1,34 @@
+{
+  "id": "E2256",
+  "owned": false,
+  "status": "FROZEN_READY",
+  "sources": {
+    "data/processed/E013/v1/aligned_records.jsonl.gz": "3d3d6105a13b3292b78e3bbbcc7cbc29cf49b2fe352dd9365ed57cad0a8f1d8d",
+    "results/E013/v1/runs.jsonl.gz": "654a1961b45e8bf9e6caf771cde5350b5d2da0642bb71712d09841ffa382057f"
+  },
+  "out": "results/E2256",
+  "bindings": {
+    "tools/run_expansion_endpoint_codes.py": "9d75950c809571a0c7093fea184fbf1c8c42db5385ecf16ac4575b27eb6ad9d5",
+    "tools/prepare_expansion_endpoint_codes.py": "1260f7ca1f35de144ed58cdc77f3b2ded31558f7b95680066e3a381462930dfa",
+    "src/statistics/expansion_endpoint_codes.py": "2ee716233bf6f4d286123f4a6aea6663b3da1d295f95d4d20e694e3acf503f22",
+    "src/statistics/abbreviation_near_pairs.py": "897350ded68ee8254b188b1711faa056f7becfe20ed64fee8a405a2bb3e3d492",
+    "tools/E1265.py": "44b9576d4a9cdb22cd5326b42f15439ac283e0e295dab452f5d0bbd49d6d5db9",
+    "tools/E1200.py": "ba66a1f85f8e9a26a9c93f521c07fd85e0f154e71033a17561f8d0ee1ed7d847",
+    "tools/E267_control_spec.py": "2568d9d5402d1d3b601913b9d5477d93639e90e2c93532c3f0392f8c54c3ab79",
+    "tools/profile_cell_runner.py": "a3de4977086eb8716ac90f8be34259e4e7fdd4f84bff4880962f90854aa2dcf4",
+    "tests/test_expansion_endpoint_codes.py": "1cccb209f5d58ecc744c53d49c8f9342637e26b55ccd879397e2df014ced8e5f",
+    "experiments/20261123_EXPANSION_ENDPOINT_CODES_DECISION.md": "530947fd6269a5ab328afb27635dc179f86735bda29e2ad58801eb0b089376c9",
+    "experiments/E2256_EXPANSION_ENDPOINT_CODES_PROTOCOL.md": "a67bc24b9606689557adef51603a858314735d38b255e191aafe1d905675d18c",
+    "data/metadata/20261123_EXPANSION_CODES_E013_history.json": "fdd43cf5170388588adca10eaf08366228576595bf3589eaa7904a8d4080c4f3",
+    "data/metadata/20261123_EXPANSION_CODES_RUNS_history.json": "f192d319ab32b3ca3979ad34737510c518848e38fc724c5b9fb1857def82db26",
+    "data/metadata/E1602_closure.json": "9af32ad4d2b88625b29a969b419314d1946ab4d54ddd56e22b25a0e45490fb86",
+    "data/metadata/E2168_closure.json": "33a6f56a10862122b1256ae0564817721b52b180cb26d9ade584e79565e8794e",
+    "results/preparation/20261123_expansion_codes/crowded/output/auditor_receipt.json": "bdc772af3d760209d4a4d6c2fe57c9659dbf36a1e40e0d2425924d3838631373",
+    "results/preparation/20261123_expansion_codes/literal/output/auditor_receipt.json": "8ed01eab9718d943db21306bfa80106ab9631a63778ffa66392306767a4057df",
+    "results/preparation/20261123_expansion_codes/surrogate/output/auditor_receipt.json": "c27a49b4684d9a8c0cac18497addfcdbaf39891299c68e4c68dfdc1f60598b65"
+  },
+  "passes_per_archive": {
+    "producer": 1,
+    "auditor": 1
+  }
+}

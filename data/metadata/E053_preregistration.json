@@ -1,0 +1,13 @@
+{
+  "protocol": "experiments/E053_language_corpus_readiness_protocol_v1.md",
+  "sha256": "95c6706ccdbffd80d8375edbc29c64844bd0773af6936d1776739d0ec4f687ce",
+  "frozen_utc": "2026-09-23T00:28:31.349094+00:00",
+  "prior_seal": "results/E052/report_artifact_manifest.json",
+  "prior_seal_sha256": "5ddb9ac44c54d3b080a003d870a00f71711de16ad4ee6f427459c212ec7f06c8",
+  "queries": [
+    "Hebrew Bible WLC XML Open Scriptures license",
+    "Arabic Van Dyck Bible USFM public domain",
+    "Latin Vulgate Clementine USFM public domain",
+    "World English Bible USFM public domain"
+  ]
+}

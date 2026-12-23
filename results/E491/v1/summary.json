@@ -1,0 +1,10 @@
+{
+  "status": "pass_execution",
+  "cases": 12,
+  "complete": 9,
+  "censored": 3,
+  "keys": 24,
+  "nodes": 332,
+  "word_checks": 103,
+  "body_seconds": 0.18492729996796697
+}

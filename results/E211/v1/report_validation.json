@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "3394c31e9d9de7e490bb526f2aef25dd3137c9530bcf74e58f30129726814799",
+  "sealer_sha256": "2eb6333c7182791a0341a02645637ce78d0d4bbe9586f0a4a46f8218db100de6",
+  "numeric_facts_checked": 6,
+  "plain_language": true,
+  "model_scope_explicit": true
+}

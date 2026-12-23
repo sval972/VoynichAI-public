@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "math_graphs": 63145,
+  "all_positive_decisions": 207,
+  "omission_cases": 92,
+  "omission_pattern_rows": 115591,
+  "all_omission_graph_routes": 0,
+  "alias_cases": 23,
+  "wrong_key_cases": 69,
+  "final_predictions": {
+    "S1": "PASS",
+    "S2": "PASS",
+    "S3": "PASS",
+    "S4": "PASS",
+    "S5": "PASS"
+  },
+  "independent_exact_key_omission_scores_and_forward_graphs": true,
+  "independent_route_emission_spelling_sets": true,
+  "no_production_decider_graph_or_spelling_import": true,
+  "seconds": 24.753210599999875
+}

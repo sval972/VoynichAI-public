@@ -1,0 +1,32 @@
+{
+  "status": "COMPLETE",
+  "cases": 1536,
+  "case_batches": [
+    "results/E570/v1/case_batches/batch_000.json",
+    "results/E570/v1/case_batches/batch_001.json",
+    "results/E570/v1/case_batches/batch_002.json",
+    "results/E570/v1/case_batches/batch_003.json",
+    "results/E570/v1/case_batches/batch_004.json",
+    "results/E570/v1/case_batches/batch_005.json",
+    "results/E570/v1/case_batches/batch_006.json",
+    "results/E570/v1/case_batches/batch_007.json",
+    "results/E570/v1/case_batches/batch_008.json",
+    "results/E570/v1/case_batches/batch_009.json",
+    "results/E570/v1/case_batches/batch_010.json",
+    "results/E570/v1/case_batches/batch_011.json",
+    "results/E570/v1/case_batches/batch_012.json",
+    "results/E570/v1/case_batches/batch_013.json",
+    "results/E570/v1/case_batches/batch_014.json",
+    "results/E570/v1/case_batches/batch_015.json"
+  ],
+  "P1": "PASS_27_FIXTURES",
+  "P3_edges": true,
+  "complete_zero": 468,
+  "complete_unique": 0,
+  "complete_multiple": 1068,
+  "censored": 0,
+  "maximum_nodes": 157,
+  "maximum_gate_calls": 2041,
+  "seconds": 4.560957800014876,
+  "source_free_only": true
+}

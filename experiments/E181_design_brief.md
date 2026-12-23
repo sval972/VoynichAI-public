@@ -1,0 +1,7 @@
+# E181 proposal: source-free page-allocation and exchangeability controls
+
+Qualify a separately declared allocation test before a native E182 study. E180's small primary gains and failed all-view lexical comparison remain unchanged; no model tuning or semantic rescue.
+
+For fixed base probabilities within a stratum, a whole-page count-cache score is computable from word-count rising factors. A redistribution keeps every slot's page/physical-group/fold/length and preserves each stratum-length token multiset; only words move between slots. Compare two scopes: within physical group versus within development fold. Neither tests adjacency or identifies a causal writer/category mechanism. Pages without eligible alternatives remain in the denominator and are reported as immobile; no selective deletion.
+
+Source-free qualification will enumerate all small unique allocations, check exact conditional probabilities and normalizations, compare count-product with pre-update sequential scores, preserve shuffling payloads/indices, and show a deliberate counterexample where global shuffling detects folio differences but within-folio shuffling cannot change the page score. This guards against describing a broader mixture contrast as page-local evidence. A separate native protocol must fix strata, permutation number/seed, tail statistic, support/denominators and all six view comparisons before outcomes. No native corpus or cache output should enter this generated-data mathematical check.

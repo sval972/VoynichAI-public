@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('tools/report_E164_singleton.py');s=p.read_text(encoding='utf-8-sig');needle='Every multiple-label case is retained rather than reduced to a singleton comparison.';s=s.replace(needle,needle+' Across this finite grid, every nonempty beam result also has at least one positive singleton certificate, including cases whose selected transcript has multiple labels. This observation does not establish a complete algorithm for arbitrary scores.');p.write_text(s,encoding='utf-8')

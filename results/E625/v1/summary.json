@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "processed": 16,
+  "counts": {
+    "POSSIBLE": 12,
+    "UNKNOWN_CENSORED": 4
+  },
+  "table_counts": {
+    "COMPLETE": 16
+  },
+  "case_paths": [
+    "results/E625/v1/cases/K0000.jsonl.gz",
+    "results/E625/v1/cases/K0001.jsonl.gz",
+    "results/E625/v1/cases/K0002.jsonl.gz",
+    "results/E625/v1/cases/K0003.jsonl.gz",
+    "results/E625/v1/cases/K0004.jsonl.gz",
+    "results/E625/v1/cases/K0005.jsonl.gz",
+    "results/E625/v1/cases/K0006.jsonl.gz",
+    "results/E625/v1/cases/K0007.jsonl.gz",
+    "results/E625/v1/cases/K0008.jsonl.gz",
+    "results/E625/v1/cases/K0009.jsonl.gz",
+    "results/E625/v1/cases/K0010.jsonl.gz",
+    "results/E625/v1/cases/K0011.jsonl.gz",
+    "results/E625/v1/cases/K0012.jsonl.gz",
+    "results/E625/v1/cases/K0013.jsonl.gz",
+    "results/E625/v1/cases/K0014.jsonl.gz",
+    "results/E625/v1/cases/K0015.jsonl.gz"
+  ],
+  "cache_entries": 10528,
+  "cache_hits": 419382,
+  "artifact_bytes": 5585829,
+  "fixtures": 27,
+  "seconds": 107.58897299999808,
+  "halt": null,
+  "no_native_search": true,
+  "no_old_or_teacher_search_seed": true
+}

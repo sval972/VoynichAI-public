@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "verifier_sha256": "6a10d9e6f1bd5cde166aa85d3536e6bf378223985d70addc567c24427d09ad17",
+  "prior_unique_hash_checks": 6182,
+  "fits": 320,
+  "boundary_predictions": 61440,
+  "model_probabilities": 184320,
+  "contrasts": 48,
+  "tests": 26,
+  "main_holdout_used": false
+}

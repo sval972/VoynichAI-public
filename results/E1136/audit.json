@@ -1,0 +1,17 @@
+{
+  "audit": "PASS",
+  "outcomes": {
+    "GAP4_CUT": "NO_SAME_DIRECTION_MISMATCH",
+    "CONT_CUT": "NO_SAME_DIRECTION_MISMATCH"
+  },
+  "seconds": 71.05325849994551,
+  "completed_lines": 176046,
+  "checkpoints": 780,
+  "group_statistics": 6864,
+  "exact_group_glyph_count_opportunity_checks": 6864,
+  "max_independent_density_residual": 2.842170943040401e-14,
+  "max_direct_CONT_residual": 5.684341886080802e-14,
+  "provided_glyphs_and_word_counts": true,
+  "complete_free_generation": false,
+  "no_production_bridge_import": true
+}

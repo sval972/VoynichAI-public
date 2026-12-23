@@ -1,0 +1,44 @@
+{
+  "status": "pass_execution",
+  "source_words": 718,
+  "original_cribs": 12,
+  "additional_anchors": 4,
+  "arms": {
+    "correct": {
+      "keys": 2,
+      "non_anchor_queries": 702,
+      "non_anchor_covered": 78,
+      "non_anchor_abstentions": 624,
+      "non_anchor_classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 624,
+        "MODEL_UNIQUE_READING": 78
+      },
+      "non_anchor_true_not_in_candidates": 0,
+      "covered_outside_prior_length_scope": 1,
+      "full_covered_source_key_fits": [
+        true,
+        true
+      ]
+    },
+    "wrong_first_coherent_false": {
+      "keys": 1,
+      "non_anchor_queries": 702,
+      "non_anchor_covered": 78,
+      "non_anchor_abstentions": 624,
+      "non_anchor_classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 624,
+        "MODEL_UNIQUE_READING": 78
+      },
+      "non_anchor_true_not_in_candidates": 0,
+      "covered_outside_prior_length_scope": 1,
+      "full_covered_source_key_fits": [
+        false
+      ]
+    }
+  },
+  "P2": "SUPPORTED_TRUE_KEY_FEASIBLE",
+  "P3": "FAIL_NO_NON_ANCHOR_COUNTEREXAMPLE",
+  "source_TRAIN_already_exposed": true,
+  "no_new_inference_or_native_values": true,
+  "body_seconds": 0.22733460005838424
+}

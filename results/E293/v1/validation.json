@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/verify_E293_sparse_resume.py": "c94f91e12880ae6c47dd7222a69dd30ac2c6b7af81d774b9906c0a571ba9a558",
+    "tools/register_E293_audit.py": "126de77f222439413992171d507d1dba600e54d4bfda16c4c4bb55f30290b26f"
+  },
+  "scientific_fixtures": 10,
+  "cases": 4,
+  "training_likelihood_checks": 244,
+  "Mstep_gradient_checks": 240,
+  "checkpoint_prefix_checks": 12,
+  "final_word_probability_posterior_checks": 172,
+  "predictions": {
+    "exact_original_uninterrupted_segmented_agreement": true,
+    "independent_likelihood_and_Mstep_gradients": true,
+    "checkpoints_roundtrip_rejection_and_interruption_fixtures": true
+  },
+  "joint_qualification_pass": true,
+  "prior_unique_hash_checks": 34109,
+  "no_producer_expectation_or_optimizer_kernel_in_reference": true,
+  "exact_replay_not_physical_torn_write_guarantee": true,
+  "source_free_only": true,
+  "seconds": 39.20874190000177
+}

@@ -1,0 +1,1 @@
+Internal exact new-claim, inherited-definition, figure-data, display and link audit PASS. Scoped fresh inputs only; prior archive audit remains separately dated. Not external replication or peer review. Unsubmitted and unpublished.

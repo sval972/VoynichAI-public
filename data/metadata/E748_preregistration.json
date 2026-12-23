@@ -1,0 +1,65 @@
+{
+  "utc": "2026-10-16T19:41:48.296517+00:00",
+  "before_implementation_runs": true,
+  "bindings": {
+    "experiments/E748_SAT_SHUTDOWN_ATTRIBUTION_PROTOCOL.md": "30221e508fc95330407732dc65692e4c1c95655304fd0e11564489fc326f3c6a",
+    "tools/register_E748_shutdown.py": "6fce775da0265aa6d9e6feecf2dbff78da620fbd59f53a1bbcdbd3f570ee23d4",
+    "src/statistics/pinned_sat_adapter.py": "56e03fc6ee2288415ab363a89ecd4b2102feb548f4a0dfe3f68551b527f10502",
+    "data/metadata/E747_installation_freeze_v2.json": "aeda13037931dd4df739d709da6cd941a90a6b125c4247b19a53277d701f9dac",
+    "results/E747/v1/qualification_gate.json": "f7a5a1e9dfff12d10bb9b9ee654449dd0674f93c6b46774eea65e39af9bb5fba",
+    "results/E747/v1/independent_audit.json": "9ee010a1c4f0e88da9038738b6004bb83b51667d25c20d1e69868aa23ecfd35a",
+    "results/E746/v1/A.jsonl.gz": "36245fda5c70db1694c3461a170dcc2470acfbdd7a471396f277027713627d96",
+    "results/E746/v1/B.jsonl.gz": "0ce95370316101882137a2906a1ee6c67e404f66d07c421cced293475e7c5fd0",
+    "results/E746/v1/C.jsonl.gz": "7270106ac8e44652cf700ccd75272be4e75ffe5c693074b457685920416a6cca",
+    "results/E746/v1/D.jsonl.gz": "8db61e1c53894a54ed1481fc4f72abd65720f8c1a84433a4c819ac342b4195ba",
+    "results/E746/v1/E.jsonl.gz": "0865951dfa1281066885285a7e9ac02a65c3042bbbc8cda1ecda2edc2e15e77e",
+    "results/E746/v1/F.jsonl.gz": "1d95842aa5660819a8579b8acba625526d244ed845875006595f26a8f6ec497d",
+    "results/E746/v1/G.jsonl.gz": "305fb9e34e540a015d3f044adb8d020bd0c1e6f5d4d1f88d38fa5d303fd08fb2",
+    "results/E746/v1/H.jsonl.gz": "77ee4b7d569689704f7692dd50f8bbe9966cc6411683d004885b3fce4d00300c",
+    "results/E746/v1/I.jsonl.gz": "f7859b11835e91e65a311ea1d3cb939e2c76e3133138943c2ac0b805c80eda55"
+  },
+  "matrix": [
+    {
+      "proof": false,
+      "probe": false,
+      "replicate": 1
+    },
+    {
+      "proof": false,
+      "probe": false,
+      "replicate": 2
+    },
+    {
+      "proof": false,
+      "probe": true,
+      "replicate": 1
+    },
+    {
+      "proof": false,
+      "probe": true,
+      "replicate": 2
+    },
+    {
+      "proof": true,
+      "probe": false,
+      "replicate": 1
+    },
+    {
+      "proof": true,
+      "probe": false,
+      "replicate": 2
+    },
+    {
+      "proof": true,
+      "probe": true,
+      "replicate": 1
+    },
+    {
+      "proof": true,
+      "probe": true,
+      "replicate": 2
+    }
+  ],
+  "max_worker_seconds": 120,
+  "no_natural_or_native_run": true
+}

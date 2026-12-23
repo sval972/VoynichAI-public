@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "report_sha256": "9685277ad9531e3f0563f0fb95a1d47fa1d23f83852c445f673cf7245f17df89",
+  "writer_sha256": "4a8ca9e386d82e7eb7da732f00537daf06995ed5a942a25f8a564b66f1cd8375",
+  "plain_language": true,
+  "joint_failure_and_English_regressions_preserved": true,
+  "key_reading_and_profile_separated": true,
+  "matching_certificates": {
+    "key_objective_tie": 5,
+    "truth_key_above_selected": 3
+  },
+  "no_native_or_global_claim": true
+}

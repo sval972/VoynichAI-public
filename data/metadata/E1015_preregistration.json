@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-22T12:31:25.490786+00:00",
+  "primary_forecast": true,
+  "metadata_selection_only": true,
+  "all_new_payload_permissions": "CLOSED",
+  "later_model_forecasts_registered_but_not_executed": true,
+  "bindings": {
+    "experiments/E1015_FROZEN_MODEL_REPLICATION_COHORT_PROTOCOL.md": "176ea87a19d3e8325d720a3457314670f901f8e20970e1aa028f65655723f265",
+    "data/metadata/E1015_input_spec.json": "33686ce595bfb679d7e4e721129d6021245092020e88e724da5b07f55878c642",
+    "data/metadata/E1015_image_archive_history.json": "0d9f5a15ef536263f0da9af3ed4483e6e4ca9b1afb43bc6dea5b81d7d11c6814",
+    "data/metadata/E1015_stroke_archive_history.json": "c6dc0eaee90c7a5d62fee659cfce2ae76de1d12e513815f4c27141ea2310a9e0",
+    "results/E1008/v1/independent_audit.json": "cdb90c37d8eab83ba54b9cfe2fdc6fbd3baecac13ab0ef0a9ba827bf4c936b21",
+    "data/metadata/E1008_exposure_log.json": "3c62b5bf4be05efbe129c2c39d90853d00d3f1e1df63c65bff883c6e69f4f5be",
+    "results/E1009/v1/independent_audit.json": "c08fa8a8f5543dd24de5844fd96eefb0a0eae889c432314dc08db6f5b34d9f00",
+    "data/metadata/E1009_exposure_log.json": "c791dffa6d480285960780871636949a736ca81db6995701b4a17720b7c71e39",
+    "results/E1013/v1/independent_audit.json": "0ebe2b3c1427c6f4527c5e79bbf5fb586cdd5b09b46c1df40426bc4b33cbde97",
+    "data/metadata/E1013_exposure_log.json": "36685bc7ffdc6935ebca06944d9fdbbb02f85a99c1c0574b9e3b933e44973053",
+    "data/metadata/E1009_input_spec.json": "332246aae7c2b634380df85bff87306267bd07e24fb836af4f1820b70b861a93",
+    "data/metadata/E1010_input_spec.json": "d4b622fdf54fca466771513e54dc6e8542f666f8a07e1b42b4a12cd2f1fefd2f",
+    "data/metadata/E1014_process_outcome.json": "0df7a159b0622b4d1de927582f5b9985014c4c1db60935a7d1061787696ee46e",
+    "results/E1008/v1/run/A_pairing.jsonl.gz": "b8f94aaf8eed52037f3136bee5cf89cfca60dac44a84f89a448a5fcbfb2b8a8d",
+    "results/E1008/v1/run/A_receipt.json": "9277deb14ec756c1dae353382d5902c0146ae3e8da5475c9cc89b7f3eabc5a6d",
+    "results/E1008/v1/run/B_pairing.jsonl.gz": "b8f94aaf8eed52037f3136bee5cf89cfca60dac44a84f89a448a5fcbfb2b8a8d",
+    "results/E1008/v1/run/B_receipt.json": "9277deb14ec756c1dae353382d5902c0146ae3e8da5475c9cc89b7f3eabc5a6d",
+    "results/E1009/v1/run/A_selection.jsonl.gz": "2f51f8fe80f5f6619d4a7bf70e631d693cd4d051ca4c480b7a07d6e44936ff85",
+    "results/E1009/v1/run/A_receipt.json": "79e18e1fea4abd71e1373b7894ff1898e1cdcc11ed945a490800a749d49feb23",
+    "results/E1009/v1/run/B_selection.jsonl.gz": "2f51f8fe80f5f6619d4a7bf70e631d693cd4d051ca4c480b7a07d6e44936ff85",
+    "results/E1009/v1/run/B_receipt.json": "79e18e1fea4abd71e1373b7894ff1898e1cdcc11ed945a490800a749d49feb23"
+  },
+  "prior_archive_history": "UNKNOWN_IN_INDEX_COVERAGE; manual cache/old8exposure review; no pristine/source independence assertion"
+}

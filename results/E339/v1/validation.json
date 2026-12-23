@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all8_fixed_source_groups_ge25": true,
+    "all_original_references_fit_counts_released_probabilities_10_fixtures_exact": true,
+    "all_target_rows_common_fallback_positive_EOS_retained": true,
+    "supported_ge25_in_ge3groups_each_language": true,
+    "operational_producer1200_independent1800_peak1GiB": true
+  },
+  "joint_contrast_readiness_pass": true,
+  "source_readiness_pass": true,
+  "support_ready": true,
+  "models": 8,
+  "evaluation_pairs": 1024,
+  "word_probabilities": 5120,
+  "scientific_fixtures": 10,
+  "source_groups_fixed_no_replacement": true,
+  "independent_original_triples_counts_backwards_edit_no_extractor_or_probability_import": true,
+  "numerical_seconds": 23.38621960004093,
+  "prior_unique_hash_checks": 37019,
+  "total_seconds": 68.06232350005303
+}

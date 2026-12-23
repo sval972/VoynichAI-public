@@ -1,0 +1,625 @@
+{
+  "status": "pass_execution",
+  "cases": 12,
+  "case_rows": [
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "crib_nodes": 371014,
+      "crib_calls": 1499,
+      "local_status": [
+        "CENSORED",
+        "CENSORED",
+        "CENSORED",
+        "CENSORED",
+        "CENSORED",
+        "CENSORED"
+      ],
+      "join_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "join_nodes": 29,
+      "join_checks": 250000,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 473,
+      "historical_truth_not_certified": true,
+      "case": 0,
+      "source": "udhr-san.txt",
+      "arm": "FULL_SOURCE_DICTIONARY",
+      "local_rows": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": true,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "crib_nodes": 371910,
+      "crib_calls": 1506,
+      "local_status": [
+        "CENSORED",
+        "CENSORED",
+        "CENSORED",
+        "CENSORED",
+        "CENSORED",
+        "CENSORED"
+      ],
+      "join_order": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "join_nodes": 29,
+      "join_checks": 250000,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 472,
+      "historical_truth_not_certified": true,
+      "case": 1,
+      "source": "udhr-san.txt",
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "local_rows": [
+        10000,
+        10000,
+        10000,
+        10000,
+        10000,
+        10000
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": false,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "crib_nodes": 160562,
+      "crib_calls": 1865,
+      "local_status": [
+        "CENSORED",
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE",
+        "COMPLETE",
+        "CENSORED"
+      ],
+      "join_order": [
+        5,
+        1,
+        2,
+        3,
+        4,
+        0
+      ],
+      "join_nodes": 51,
+      "join_checks": 250000,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 399,
+      "historical_truth_not_certified": true,
+      "case": 2,
+      "source": "udhr-san.txt",
+      "arm": "NEXT_SOURCE_DICTIONARY",
+      "local_rows": [
+        6835,
+        5415,
+        5415,
+        5415,
+        5415,
+        2526
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": false,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "crib_nodes": 173950,
+      "crib_calls": 2188,
+      "local_status": [
+        "CENSORED",
+        "COMPLETE",
+        "CENSORED",
+        "CENSORED",
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "join_order": [
+        1,
+        4,
+        5,
+        2,
+        3,
+        0
+      ],
+      "join_nodes": 34,
+      "join_checks": 250000,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 399,
+      "historical_truth_not_certified": true,
+      "case": 3,
+      "source": "udhr-nep.txt",
+      "arm": "FULL_SOURCE_DICTIONARY",
+      "local_rows": [
+        8899,
+        399,
+        8884,
+        8884,
+        2062,
+        5415
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": true,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "crib_nodes": 173317,
+      "crib_calls": 2182,
+      "local_status": [
+        "CENSORED",
+        "COMPLETE",
+        "CENSORED",
+        "CENSORED",
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "join_order": [
+        1,
+        4,
+        5,
+        2,
+        3,
+        0
+      ],
+      "join_nodes": 34,
+      "join_checks": 250000,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 398,
+      "historical_truth_not_certified": true,
+      "case": 4,
+      "source": "udhr-nep.txt",
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "local_rows": [
+        8865,
+        398,
+        8849,
+        8849,
+        2055,
+        5394
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": false,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "crib_nodes": 120473,
+      "crib_calls": 2139,
+      "local_status": [
+        "CENSORED",
+        "COMPLETE",
+        "CENSORED",
+        "CENSORED",
+        "COMPLETE",
+        "COMPLETE"
+      ],
+      "join_order": [
+        1,
+        4,
+        5,
+        0,
+        2,
+        3
+      ],
+      "join_nodes": 48,
+      "join_checks": 250000,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 418,
+      "historical_truth_not_certified": true,
+      "case": 5,
+      "source": "udhr-nep.txt",
+      "arm": "NEXT_SOURCE_DICTIONARY",
+      "local_rows": [
+        5591,
+        417,
+        5999,
+        5999,
+        1842,
+        4209
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": false,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        true,
+        false,
+        false,
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "crib_nodes": 103247,
+      "crib_calls": 2304,
+      "local_status": [
+        "COMPLETE",
+        "COMPLETE",
+        "CENSORED",
+        "COMPLETE",
+        "COMPLETE",
+        "CENSORED"
+      ],
+      "join_order": [
+        3,
+        0,
+        4,
+        1,
+        2,
+        5
+      ],
+      "join_nodes": 47,
+      "join_checks": 250000,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 418,
+      "historical_truth_not_certified": true,
+      "case": 6,
+      "source": "udhr-hin.txt",
+      "arm": "FULL_SOURCE_DICTIONARY",
+      "local_rows": [
+        1842,
+        4209,
+        5999,
+        417,
+        1842,
+        5999
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": true,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "crib_nodes": 103138,
+      "crib_calls": 2298,
+      "local_status": [
+        "COMPLETE",
+        "COMPLETE",
+        "CENSORED",
+        "COMPLETE",
+        "COMPLETE",
+        "CENSORED"
+      ],
+      "join_order": [
+        3,
+        0,
+        4,
+        1,
+        2,
+        5
+      ],
+      "join_nodes": 47,
+      "join_checks": 250000,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 417,
+      "historical_truth_not_certified": true,
+      "case": 7,
+      "source": "udhr-hin.txt",
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "local_rows": [
+        1838,
+        4203,
+        5995,
+        416,
+        1838,
+        5995
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": false,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 48,
+      "model_unique_key": false,
+      "crib_nodes": 200241,
+      "crib_calls": 2420,
+      "local_status": [
+        "COMPLETE",
+        "CENSORED",
+        "CENSORED",
+        "COMPLETE",
+        "COMPLETE",
+        "CENSORED"
+      ],
+      "join_order": [
+        3,
+        0,
+        4,
+        1,
+        2,
+        5
+      ],
+      "join_nodes": 78,
+      "join_checks": 250000,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 472,
+      "historical_truth_not_certified": true,
+      "case": 8,
+      "source": "udhr-hin.txt",
+      "arm": "NEXT_SOURCE_DICTIONARY",
+      "local_rows": [
+        2827,
+        9443,
+        10000,
+        467,
+        2827,
+        10000
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": false,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 128,
+      "model_unique_key": false,
+      "crib_nodes": 234043,
+      "crib_calls": 2280,
+      "local_status": [
+        "COMPLETE",
+        "CENSORED",
+        "CENSORED",
+        "COMPLETE",
+        "CENSORED",
+        "CENSORED"
+      ],
+      "join_order": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "join_nodes": 134,
+      "join_checks": 823,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 472,
+      "historical_truth_not_certified": true,
+      "case": 9,
+      "source": "udhr-mar.txt",
+      "arm": "FULL_SOURCE_DICTIONARY",
+      "local_rows": [
+        2827,
+        9443,
+        9443,
+        467,
+        10000,
+        10000
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": true,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 128,
+      "model_unique_key": false,
+      "crib_nodes": 233998,
+      "crib_calls": 2276,
+      "local_status": [
+        "COMPLETE",
+        "CENSORED",
+        "CENSORED",
+        "COMPLETE",
+        "CENSORED",
+        "CENSORED"
+      ],
+      "join_order": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "join_nodes": 134,
+      "join_checks": 823,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 471,
+      "historical_truth_not_certified": true,
+      "case": 10,
+      "source": "udhr-mar.txt",
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "local_rows": [
+        2824,
+        9440,
+        9440,
+        466,
+        10000,
+        10000
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": false,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 128,
+      "model_unique_key": false,
+      "crib_nodes": 274163,
+      "crib_calls": 1819,
+      "local_status": [
+        "COMPLETE",
+        "CENSORED",
+        "CENSORED",
+        "COMPLETE",
+        "CENSORED",
+        "CENSORED"
+      ],
+      "join_order": [
+        3,
+        0,
+        1,
+        2,
+        4,
+        5
+      ],
+      "join_nodes": 134,
+      "join_checks": 544,
+      "join_censored": true,
+      "all_local_complete": false,
+      "vocabulary_distinct": 473,
+      "historical_truth_not_certified": true,
+      "case": 11,
+      "source": "udhr-mar.txt",
+      "arm": "NEXT_SOURCE_DICTIONARY",
+      "local_rows": [
+        3750,
+        10000,
+        10000,
+        448,
+        10000,
+        10000
+      ],
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": false,
+      "actual_key_returned": false,
+      "actual_local_key_present_by_word": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    }
+  ],
+  "status_counts": {
+    "CENSORED": 12
+  },
+  "keys": 432,
+  "body_seconds": 13.684273599996231,
+  "known_TRAIN_already_exposed": true,
+  "native_values": false
+}

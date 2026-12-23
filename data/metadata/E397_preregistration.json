@@ -1,0 +1,51 @@
+{
+  "frozen_utc": "2026-10-09T03:50:47.300623+00:00",
+  "bindings": {
+    "experiments/E397_BUDGET_ONE_PRINTED_CONTROL_PROTOCOL.md": "12121e32ec8d664877a7558cfc0a9078e590c9ee6578a0e216583069ee9f002c",
+    "tools/E397_source_frame.py": "cc8e45066bd1f763744a126b051505bb091c9c8691653f409b7ee9302c5f9dd6",
+    "tools/E397_independent_graph_audit.py": "90ded4026c6f3a54b59e63ea537ce7e6ef76bb1a4785c4400a28ce88e3259297",
+    "tests/test_E397_source_frame.py": "bb52915032bdb16d9054cd76df012796496866ce83803b1f1032400ac073834a",
+    "tests/test_E396_bounded_layered_rendering.py": "8bf1259818fc0a9acaf88785c2cc19e4a7ddab54c056c7c92b1597c0e6bea1d5",
+    "tools/E396_bounded_layered_rendering.py": "0a8659137aaba436e28a5bb3bb63e3ff32b2f960c95320d9757d4aa5be6fb8d0",
+    "tools/E394_layered_rendering.py": "c0495115c45e05a680db96d4a26d19a4a774c8a1cf632c3a263b881bd0e4f10e",
+    "tools/E396_bounded_rendering_oracle.py": "0d447f3b961696971b7e73bb542e7927a42582783db79fd242da53a384ab065f",
+    "tools/register_E397_budget_one.py": "f8cb1e831a3baf2a9293eed69ab253d020e67b82e46b4e8c4dffd91963faf969",
+    "tools/run_E397_budget_one.py": "b504bb224cc0ef41683e2d65f903512e37238da329eb150acbe47a02552b18ce",
+    "tools/verify_E397_budget_one.py": "b9b650988c503e418d6dcfdb8b0e8bb291aece9134400a921fab1a65d400c0cc",
+    "results/E396/v1/independent_validation.json": "9abf73bebddbd6c98dd3f71572eb5dd03d499b2ef41ac824dd9b6c926f02b0b3",
+    "results/E393/cases/cases.jsonl.gz": "45c8b82d01dfa4e2d27320008a40e233338f5f89688e68088b08ca18e7619a2d",
+    "results/E395/v1/source_key.json": "8d80b6f41baea5b55d791008c6ccc20931d2c8d9dcdf2ddafb04236625199e24",
+    "results/E395/v1/pixel_variants.json": "c8e97a70235e8451a19fedc890e0ed3d3b35826fedb9c68ef2d5fe3a00f98b1d",
+    "results/E395/v1/independent_validation.json": "1c6c9e245b1a0c3e46cd061bc00e98ccc09f092532357620d73db82e74273236",
+    "tests/test_E397_independent_graph_audit.py": "1ed1dfefe170689053d486e4e8f2c3f286b0972748f592cfbdb958d88402a1db"
+  },
+  "budget": 1,
+  "gaps": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "route_cap": 10000,
+  "state_cap": 200000,
+  "seconds_cap": 1200,
+  "artifact_bytes_cap": 104857600,
+  "fixtures": 28,
+  "positive_gate": 63,
+  "edited_gate": 126,
+  "predictions": [
+    "B1",
+    "B2",
+    "B3",
+    "B4",
+    "B5",
+    "B6",
+    "B7"
+  ],
+  "geometry_eligibility_independent_of_outcome": true,
+  "no_expected_pair_or_count_in_decoder": true
+}

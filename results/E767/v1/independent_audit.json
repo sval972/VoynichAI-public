@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-17T06:08:46.720581+00:00",
+  "status": "PASS",
+  "P0": "PASS_SCOPED_CORRECTNESS_AND_PROVENANCE",
+  "P1": "NOT_READY",
+  "P2": "NOT_READY",
+  "checked_bindings": 20,
+  "ordinary_GET_attempts": 1,
+  "retained_bytes": 5735,
+  "HTTP_status": 403,
+  "source_URL_exact": true,
+  "producer_imports": false,
+  "no_native_or_protected_body": true,
+  "views": 0,
+  "shared_assumptions": "Qualified HTTP adapter/installed pypdf and Poppler/runtime; not physical edition or completeness proof",
+  "scope_closed": true
+}

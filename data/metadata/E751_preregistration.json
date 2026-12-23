@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-16T19:55:51.158363+00:00",
+  "before_diagnostic_counts": true,
+  "bindings": {
+    "experiments/E751_FROZEN_KEY_PAIR_PROTOCOL.md": "37b76dd60c5ea1f721b9ab87f49a4bff94c2b0f2eb2339bfc6f4bde168d206ae",
+    "tools/register_E751_pair.py": "b0fc76aafa265379867faa0aa082c74efd66b8cd75e1d4353a58afb18b284987",
+    "data/processed/E749/search_input.json": "19cd4f3dc7d405da03a0b050046be99fe4716a591361372c98cdeea8cd1a7b61",
+    "results/E749/v1/known/accepted_keys.jsonl.gz": "01eeee8055f9ee121c5db997184a7af6fa314b20baf4ff8cc374dea4ee8f6429",
+    "results/E749/v1/unknown/accepted_key.jsonl.gz": "c7406c5a7cfab7dc68aed0c275dd32e5487ea6966231e35a4c6b8ab4bb7fbdc8",
+    "results/E749/v1/independent_audit.json": "f0d5348c81ed96869064950de8e8659fc1c61ae110b166d3515b3eca921ac803",
+    "results/E743/v1/unit_profiles.jsonl.gz": "2566ca88f38843f415ab49e6c4f825fdad455d167ce4d8dab4a75b6246fe9e03",
+    "results/E743/v1/independent_audit.json": "8579f130c675ca5b45c0aabb09135533e192bfc8f1b0abf435c2339c2dffe8ef"
+  },
+  "no_new_search_or_corpus": true,
+  "P1": "MORE_THAN_HALF_LABELS_AND_POSITIONS_DIFFER",
+  "P2": "ALL_DIFFERING_UNIT_IMAGES_HAVE_DIFFERENT_GLOBAL_PROFILES"
+}

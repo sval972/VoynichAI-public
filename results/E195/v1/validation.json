@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "verifier_sha256": "1cae71250b8ec26202ddcc822c6c10c406899960ee0909c11d1e670206d4295f",
+  "fixture_tests": 18,
+  "exhaustively_qualified_pairs": 225,
+  "complete_small_alignment_paths_examined": 6185,
+  "endpoint_successor_graphs_verified": 2048,
+  "exact_edge_attributions_verified": 70068,
+  "group_rows_verified": 80,
+  "class_rows_verified": 2560,
+  "position_rows_verified": 2776,
+  "substitution_rows_verified": 6866,
+  "all_rational_coverage_and_error_identities_exact": true,
+  "CAL_FINAL_native_exposed": false,
+  "prior_unique_hash_checks": 16066,
+  "seconds": 27.055801799997425
+}

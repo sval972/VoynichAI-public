@@ -1,0 +1,13 @@
+{
+  "status": "RANGE_PROBE_READY",
+  "source_object_bytes": 1900695910,
+  "probe_bytes": 1048576,
+  "full_source_checksum_verified": false,
+  "body_seconds": 3.45602639997378,
+  "headers_seconds": 1.232033499982208,
+  "payload_only_full_duration_seconds": 6264.548533708751,
+  "timing_from_small_sample_only": true,
+  "long_run_not_started": true,
+  "no_archive_or_native_pixels_decoded": true,
+  "body_total_seconds": 6.09672979998868
+}

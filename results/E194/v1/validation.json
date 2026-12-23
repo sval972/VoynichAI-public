@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "verifier_sha256": "488e6ded3909684ea39804f17ef23659ea7c99a4e7aa622d5cb858c16e02a5a9",
+  "fixture_tests": 37,
+  "member_rows_verified": 388,
+  "feature_cases_verified": 1552,
+  "serialized_inputs_verified": 1552,
+  "independent_scalar_score_values": 903264,
+  "max_distance_difference": 2.8449465006019636e-15,
+  "all_tie_eligibility_summary_predicates_verified": true,
+  "FINAL_or_native_exposed": false,
+  "seconds": 45.83370179999838,
+  "prior_unique_hash_checks": 14385
+}

@@ -1,0 +1,14 @@
+{
+  "frozen_utc": "2026-10-02T05:31:31.138485+00:00",
+  "protocol": "experiments/E144_ctc_core_protocol_v1.md",
+  "sha256": "fbe680df8bade5f3e1b36d824f433b33d5185a1d1223bbdb8963da79a0dc8e52",
+  "code": {
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "tests/test_ctc_numpy.py": "3fae0a4aa0c80832fa110f7e6c700707ee2755f3969c11f312dd0bca1fb6590f",
+    "tools/run_ctc_core_controls.py": "a15605d29d8cb6cbc909d8792bd43f2b8771c0e5c28f96ea3ebe07e206e333af"
+  },
+  "prior_unique_hash_checks": 9308,
+  "primary": "loss and gradient errors below frozen numerical tolerances",
+  "source_data_used": false,
+  "model_fitted": false
+}

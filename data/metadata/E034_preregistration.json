@@ -1,0 +1,9 @@
+{
+  "frozen_utc": "2026-09-21T19:43:33.762657+00:00",
+  "protocol": "experiments/E034_mapping_protocol_v1.md",
+  "sha256": "6e39aa214fd361636ccb2461a2d682b2a69fa1b6fe15e7836ce74761621063f0",
+  "prior_seal": "results/E033/report_artifact_manifest.json",
+  "prior_seal_sha256": "4d7a9b4731b60f62aedc380eeeff61aa16bf205a2cbfef12926b8b60db13626b",
+  "new_target_pixels_viewed": false,
+  "source_manifest_sha256": "8fc431dac2c3caa3f15d127a1a73d442650fd2383363014b290b58ef02a4a508"
+}

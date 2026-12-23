@@ -1,0 +1,19 @@
+# E1857 — Could unfamiliar endings be familiar words joined without spaces?
+
+## Bounded decision
+
+1. Select a generous capacity bound on missing spaces. E1839 and E1840 constrain short substitutions from observed words, and E1843 constrains choosing between those routes. None permits making one final word from multiple complete words. E1852 bounds the existing recorded whole-line spacing options. E1165 fits an independent part-recombination generator with hidden cuts, rather than asking whether each final can be decomposed into separately familiar whole words. A missing-space process using two or three familiar tokens must admit at least one exact decomposition. A distinct rare word need not.
+2. Park further covariance variants. E1855 and E1856 leave within-line and next-opening dependence unresolved at their scopes.
+3. Park new external or reused sources. Test this exact necessary condition using eligible TRAIN only.
+
+One exact E008 derived TRAIN pass per phase. Literal SHA history UNKNOWN within coverage, manually reconciled with E008, E1165, E1640, E1843 and E1852. Preserve separate witnesses and original literal and observed-unit readings. No raw, protected, images, historical payload, outside access or native retry.
+
+## Capacity and placement
+
+Keep the same complete literal novelty definition as E1839. A noninitial word is novel if absent from all strict words in the other four physical folds in its witness. The donor stock includes every strict word in those other folds, in all roles, including first and final words. The target's first word is never scored. Analyze each active map separately. A valid decomposition cuts the actual active sign sequence into exactly two or three nonempty complete sequences, each found independently in that map's fitting stock. Try every cut, allowing arbitrary donors and their order. This is the generous stock bound. Also report stricter availability from actual contiguous two- and three-word sequences in the fitting lines. Keep the two lengths and original roles. The literal bound allows atomic reinterpretation at a restored break. The STA1 version tests a stricter model that preserves observed unit boundaries.
+
+For all unfamiliar finals report pooled and group-balanced fractions with a compatible decomposition, every group deletion and 2,000 group resamples. Majority capacity is excluded if the pooled upper, full and deletion group fractions and resample upper endpoint are below .5 in all four views. Support must include at least 20 physical groups and 150 novel finals per witness. Coincidental decompositions count toward the upper bound. It leaves novel component words, more than three components and sign changes outside the tested family.
+
+For specificity compare novel final and nonfinal occurrences within the same physical group and exact paired widths. Use shared strata with weight equal to the smaller role count, then groups equally. The hypothesized final-specific missing spaces predict greater capacity at final positions. Chance decompositions or ordinary compounding can also differ by role. Require 15 groups, 100 total shared weights per role, and at least 20 compatible occurrences in each role in the shared strata. A common direction needs .05 magnitude through full and every deletion and a same-signed 2,000-draw central range. Use seeds 1857000–07 in witness order, literal before observed units, capacity before specificity. Report the specificity decision separately from absolute capacity.
+
+Qualify all cut positions including a one-sign component, two and three parts, independently observed adjacent sequences, the held novelty veto, paired-width matching, signed controls and both full invented phases. CPU expected under one minute per phase, hard 180 seconds, 512 MiB and 16 MiB output. Checkpoint every fold and map. Preserve partials and retire unused passes on failure.

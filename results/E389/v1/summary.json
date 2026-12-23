@@ -1,0 +1,43 @@
+{
+  "transfer": [
+    {
+      "threshold": 100,
+      "cases": 69,
+      "all_graph_routes": 110,
+      "all_target_routes": 110,
+      "unique_supported_true_spelling": 61,
+      "ambiguous_cases": 30,
+      "ambiguous_with_nontruth_ownership": 30,
+      "nontruth_maximum_tie_cases": 0,
+      "all_distinct_ownership_vectors": 110,
+      "nontruth_routes": 49
+    },
+    {
+      "threshold": 130,
+      "cases": 69,
+      "all_graph_routes": 133,
+      "all_target_routes": 133,
+      "unique_supported_true_spelling": 69,
+      "ambiguous_cases": 35,
+      "ambiguous_with_nontruth_ownership": 35,
+      "nontruth_maximum_tie_cases": 0,
+      "all_distinct_ownership_vectors": 133,
+      "nontruth_routes": 64
+    },
+    {
+      "threshold": 160,
+      "cases": 69,
+      "all_graph_routes": 137,
+      "all_target_routes": 137,
+      "unique_supported_true_spelling": 69,
+      "ambiguous_cases": 34,
+      "ambiguous_with_nontruth_ownership": 34,
+      "nontruth_maximum_tie_cases": 0,
+      "all_distinct_ownership_vectors": 137,
+      "nontruth_routes": 68
+    }
+  ],
+  "selective_patterns": 386,
+  "all_routes": 380,
+  "seconds": 5.419154099945445
+}

@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-10-13T01:08:42.540434+00:00",
+  "bindings": {
+    "experiments/E483_PARTIAL_KEY_UNKNOWN_UNIT_CONSTRAINT_PROTOCOL.md": "f396b8e562d6c4ac38377478d7ff74dca898a93868332b2436e798645cd30143",
+    "src/statistics/partial_unit_expansion_feasibility.py": "2be1bca010b7fd9e4d0d5c066594e94bd3a41d7303510e3fbb7215140545090c",
+    "tests/test_partial_unit_expansion_feasibility.py": "647b2256a1c9d93dc9903d66edab93ed018df9ff52c9345f3e4f3826a5283e50",
+    "tools/register_E483_partial.py": "a6458ac41a6c20e5a92c3ed46ac0846ae3940cfbf7bfc8334a3cc77383414681",
+    "tools/run_E483_partial.py": "41ea90789216858c3e52531a047f79d930c71867c14c1242e010beebc2c0cd11",
+    "tools/verify_E483_partial.py": "0b56e072099781555cbf722d9a2d3ede274d28ec1911af70026c5a65ae81684d",
+    "tools/freeze_E483_outputs.py": "97370d34f8368e27746fec304b3fb6567a3a9c10a50962b28cce9cae1716d883",
+    "results/E481/v1/complete_source_word_ledger.json": "6262ddbbdb2590334ee9e98016f5105e909d27cc81ccef10201373ea342f6692",
+    "results/E482/v1/complete_boundary_diagnostic.json": "0e3b253230f49d56f355eedba001fbea606952c553e01426cc55f0e905238172",
+    "results/E475/v1/selected_systems.json": "38c66c0fb801df0858b81632b48f1fed50a6b46f210061c07f149184f7dec541",
+    "results/E475/v1/system_01.json": "4581ee62a857659b36eba0034d0329029dcaa7b26de4bc0158dd27c5ed220ebc",
+    "results/E468/v1/document_058.json.gz": "194c1df09cbaa1b8f49d7f134b11605b6ef1c9a343ecd17756341de03ae02e95",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source": "results/E468/v1/document_058.json.gz",
+  "max_expansion": 16,
+  "max_nodes": 5000,
+  "maximum_seconds": 300,
+  "local_completions_not_shared_global_key": true,
+  "diagnostic_after_exposed_E482": true
+}

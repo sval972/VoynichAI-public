@@ -1,0 +1,18 @@
+{
+  "predicates": {
+    "exhaustive969_all_fields_exact": true,
+    "uniform_total_equals_paths": true,
+    "positive_selected_mass": true,
+    "barrier_blocks_cross_token_code": true,
+    "maximum_path_not_plaintext_mode": true,
+    "long_recurrences_exact": true
+  },
+  "joint_necessary_qualification": true,
+  "grid_cases": 969,
+  "oracle_complete_paths": 20811,
+  "long_cases": 2,
+  "fixtures": 26,
+  "generated_only": true,
+  "maximum_path_not_maximum_stream": true,
+  "prior_hashes_preserved": true
+}

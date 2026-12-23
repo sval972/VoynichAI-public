@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T03:25:04.428382+00:00",
+  "verifier_sha256": "a26100766b9a7b254499ddef23c41d2a0739cdcbe6d2277d4061846de5f7145c",
+  "literal_anchors": 8,
+  "trait_records": 5,
+  "source_families": 3,
+  "query_and_access_budget_verified": true,
+  "failed_verified_TLS_download_attempts": 2,
+  "prior_unique_hash_checks": 7435,
+  "verification_scope": "Source/record/budget consistency, not independent botanical truth certification",
+  "main_holdout_used": false
+}

@@ -1,0 +1,17 @@
+{
+  "status": "pass_execution_arithmetic_only",
+  "finite_cases": 1556,
+  "TRAIN_cases": 640,
+  "source_domain_statuses": {
+    "SUPPORTED_CANDIDATE_ONLY": 640
+  },
+  "first_future_raster_candidate": [
+    {
+      "page": "f1r",
+      "image_id": "210",
+      "annotation_id": "1421"
+    }
+  ],
+  "body_seconds": 0.213379800086841,
+  "no_raster_or_frame_verification": true
+}

@@ -1,0 +1,38 @@
+{
+  "cost": {
+    "auditor": {
+      "K": 8,
+      "cost_admitted": false,
+      "forecast_native_score_seconds": 307.05436849059305,
+      "input_fixture_sha256": "ece4dedbf45f23fd4af33073b58e71b9b324feab10313f315975788bc5a602d6",
+      "invented_strings": 50,
+      "literal_length": 48,
+      "maximum_replay_delta": [
+        7.327471962526033e-14,
+        "root.30.values.BASE.expected_recorded_boundaries"
+      ],
+      "peak_working_set_bytes": 45768704,
+      "phase": "auditor",
+      "seconds": 6.802267799968831,
+      "sourcepayload_reads": 0
+    },
+    "producer": {
+      "K": 8,
+      "cost_admitted": true,
+      "forecast_native_score_seconds": 190.0756970754429,
+      "input_fixture_sha256": "ece4dedbf45f23fd4af33073b58e71b9b324feab10313f315975788bc5a602d6",
+      "invented_strings": 50,
+      "literal_length": 48,
+      "peak_working_set_bytes": 45617152,
+      "phase": "producer",
+      "seconds": 4.2108041000319645,
+      "sourcepayload_reads": 0
+    }
+  },
+  "native_passes_consumed": 0,
+  "outcome": "PARKED_COST",
+  "owned_cost_passes_remaining": 0,
+  "planned_E1522_grammar_stage": "RETIRED_UNREGISTERED_UNEXECUTED",
+  "sourcepayload_reads": 0,
+  "study": "E1521"
+}

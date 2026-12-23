@@ -1,0 +1,5 @@
+# E530 v2 — Correct the declared count, preserve the exact test domain
+
+14October2026. Original v1 has eight passing fixtures but stops at its expected-case assertion before writing the finite matrix or applying native TRAIN geometry. The preregistered count was arithmetically wrong: integer rectangles for W,H1..4 give (1+3+6+10)^2=400, not1225. Half-step rectangles for W,H1..3 give (3+10+21)^2=1156. Total1556, not2381. The original count prediction failed; original protocol, code, logs and guard return1/no physical events remain.
+
+Freeze v2 producer/auditor before rerun: change only expected/displayed counts and output/preregistration paths. Retain EXACT original dimensions, lattices, conversion function, eight fixtures, pixel-unit-square oracle, all640TRAINdomain inputs and fixed future-selection rule. Do not expand the grid to make the old count true. Source geometry and all pixels were untouched by v1 after the count stop. Independent v2 audit also checks the analytical400+1156count. Same budgets, no new data/pixels, no model or coordinate convention rescue. Final report must retain this planning/count error and not claim v1 completed.

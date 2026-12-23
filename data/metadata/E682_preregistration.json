@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-15T20:26:25.346947+00:00",
+  "bindings": {
+    "experiments/E682_BLACK_CAPTION_CHANNEL_PROTOCOL.md": "e0fcad3e3a007af0cc35c02c5329b7501ed6d1d8bc6082e59e743bc474e7f3ef",
+    "tools/register_E682_caption_channel.py": "8abded6d9cb0047f53e48d3b21292f11eff4a4bd101debeb7354e575d5f01cb8",
+    "results/E681/v1/SOURCE_V2/all_page7_text_paint_states.jsonl.gz": "b6605b4c9cee7f19e8b468721686d1a1da70dae68a6b9274e4a3c79c9c417976",
+    "results/E681/report_artifact_manifest.json": "7c885e298e836c743ee429fa58121c17d1af0de3bbc78395cca6fa9a7f06e58d",
+    "results/E676/v1/ASSOCIATION_V2/all_table_cells.jsonl.gz": "b5d49eefa6d2b05df4579b30d37daec799a4a8acf78889c9426f69d9dbf47b6d",
+    "results/E676/v1/ASSOCIATION_V2/source_key_rows.json": "fa84ea2da2dcc4088357ac679beb2b96d59521a69acd1df701c0fad1847be0d8",
+    "data/metadata/E676_table_cell_annotations.json": "af4159fb47046f358915ce3e263f9cba39bd2678570fc0315ed19b6c37034504",
+    "results/E679/v1/COMPARISON_V2/qualified_program_aliases.json": "2d3e98caacf7708d36eceae85d0e5a7ef2307e264fe031285ed20500faac8ddc",
+    "results/E679/v1/FONTS_V2/all_used_units.jsonl.gz": "c563b8577fb6ca9cf65ce9beb3ab20b4d1087edfb025c9532a5f466c2be17cc0",
+    "src/corpus/published_table_bridge.py": "5d73632d58c5549cfd2f675628be57f52db655a5c543f01ba71f462d832b90f3",
+    "src/corpus/supplied_alias_extension.py": "f99baf4b38f1648b5ea7e3d0e80a58282274e2bd8e00b07e551da3acc6293b34",
+    "src/corpus/font_outline_identity.py": "0ea10338245ebb6192592148d8531857ab6adac9c8fb0bc628cf8116d9f8950d"
+  },
+  "before_caption_channel_implementation_or_join": true,
+  "qualification_cases": 2048,
+  "seed": 682,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 33554432,
+  "stop_marker": "cache/E682_STOP_AFTER_CURRENT_STAGE",
+  "no_body_or_answer_scoring": true,
+  "no_invisible_white_claim": true
+}

@@ -1,0 +1,51 @@
+{
+  "experiment": "E212",
+  "frozen_utc": "2026-10-04T10:08:06.825599+00:00",
+  "protocol": "experiments/E212_known_key_context_protocol_v1.md",
+  "sha256": "fa90722335d9c775e22ed96b1e6fa4f9485363cf91fdf46fb5d4b6285372b630",
+  "code": {
+    "tools/E212_context_helpers.py": "f46e31a30727593ab53f7467564e188fc0c7a0172deb0e1669548edfa2362f23",
+    "tests/test_E212_context_helpers.py": "ca3aab2e5bd31803b016571083d5fd02cce76a746b879dc5aebc3e59fcceeaff",
+    "tools/run_E212_known_key_context.py": "c49f31919fcdb2250263a0c2197c23a6640e8b9a81efccd5e271dfdc751554a9",
+    "tools/verify_E212_known_key_context.py": "28232bb9ec43c7d92ec664fa9b6f16f2a181b9f91c899af764a438e59c677f32",
+    "tools/register_E212_known_key_context.py": "0e9ce7612a1b5efd42feed76de84cb2dbd7b00025ac0593e24ff06c229888b94"
+  },
+  "inputs": {
+    "results/E211/report_artifact_manifest.json": "fb37675fe20afdef3bce20f39426f957eeb304fd63ecacc3e0a0dc92752bf06b",
+    "results/E211/v1/validation.json": "737496778919b9b7a4be61ae74c78010928c5588e4f180986d59651f1de8c645",
+    "src/statistics/context_reading_graph.py": "5c6e2739a301eb26420a54ed8c2921f86f49e1cb8565614c1c2b0278adcfbb02",
+    "src/statistics/reading_graph.py": "9112bdbdcfa90056393215fe88e5850cf021b20b9c6a4999b04da19fa9ac2e1f",
+    "src/statistics/naibbe_source_paths.py": "090eb14261c9b5ba22fa59196d3fe60a115f44b8635cb44747626307e8589c50",
+    "src/statistics/naibbe_table_audit.py": "72bbe63d4bfdb11f07094ede3c86ce7c1c6ebf8e77688636c7c1f055ee36eaa0",
+    "tools/E205_codebook_helpers.py": "64b0653141072d957d3f5e2d8903d7312503044ccd4c2ed38b9f7b6bcc335151",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "results/E087/report_artifact_manifest.json": "9f0654cd559f0ae2b282ceff494ed5c0a74ac5d2b7e545f7ffe1b06230edf9e0",
+    "results/E087/v1/groups.json": "ee1a48758a696b0cf6cfbe0186783ece4f3fb98b6eeafc3fbd51eddfc15f1a3f",
+    "results/E087/v1/LA/paragraph_spans.jsonl.gz": "a3e1faade917b2b7037bfdce5e8f17b49daa8b5aca14fe1c47b8160d9f04f203",
+    "results/E087/v1/EN/paragraph_spans.jsonl.gz": "db537b0033dd2c04eabde24e96886e4ed6885740c2a561f04ceb0266785f727f",
+    "results/E201/report_artifact_manifest.json": "edeb62935fee1e3ceb27a9ab0d19281d6ae367fe56b7e8a3200d2bdd48017a74",
+    "results/E201/v1/table_rows.json": "1bf61e71500e8b4120f2127843d157f2fe05261837f952fafbb1913fc71b1d8c",
+    "results/E201/v1/unigrams.jsonl": "16704e252613a58ca7af392b5cb90c7d12e99e8a21ba0da370a798036e6002f8",
+    "results/E201/v1/bigrams.jsonl": "2ff5265054b58127c6a852b9e624443642ec5c51fdec533aa09e1695f0a2cb8f",
+    "data/raw/LR007_naibbe/v2_sources/06_naibbe.py": "3f5e353d2c50f4e6a6b81567ca31cee4f0537a490b6346d054d26661648a6003",
+    "data/raw/LR007_naibbe/v2_sources/07_naibbe_v2.py": "8a28fc7677a9a117ad79e8060b42059eb17069bea58d82ccf7ef1f0747ea06b7",
+    "results/LR007/report_artifact_manifest.json": "c065ff62684b6324f838ae2b844b1e813c8f5343ca2e671ebf8663a99d291e4f",
+    "results/LR010/report_artifact_manifest.json": "2d92d6509ccf1eec745cbdb5464c2c1df011baab2babf4ef597ff4832cc29cdb"
+  },
+  "roles_frozen_sha256": "6b4143bef6e0dcc51e66e876c67d2b4981260274c16f600748a0f364c4ccb727",
+  "before_context_features_message_selection_and_outputs": true,
+  "fixture_tests": 42,
+  "context_characters_per_language": 100000,
+  "message_prefix_characters": 120,
+  "source_versions": [
+    "v1",
+    "v2"
+  ],
+  "rates": [
+    0,
+    0.03
+  ],
+  "prior_exposed_E087_FIT_only": true,
+  "no_native_CAL_FINAL": true,
+  "prior_unique_hash_checks": 16767
+}

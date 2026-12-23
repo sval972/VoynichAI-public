@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-22T20:42:24.082409+00:00",
+  "primary_forecast": true,
+  "secondary_forecast": true,
+  "before_implementation_or_grouping": true,
+  "no_new_feature_model_or_prediction": true,
+  "oracle_fit_not_generalization": true,
+  "writer_conditioning_not_ignored": true,
+  "bindings": {
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1026_no_body_preservation_note.json": "aae5ccc2dac89b86b0f6970237237452ae68d326c6cf017aca0281874b0cfa06",
+    "data/metadata/E1032_no_body_preservation_note.json": "18273a18ec56c8e1e8729214d32c98da3ee966563fd9cc13b90f5cb3a450bd51",
+    "data/metadata/E1046_input_spec.json": "b19c7f531f32feda5839e51adf634032678abe56aeff64ceb3a54c7af14b4c16",
+    "data/metadata/E1046_saved_plane_history.json": "7e8baefce32ed15365761a9e4b5d22f78fabde29a6670b495350f3a0d6614c3a",
+    "data/metadata/E1046_saved_plane_review.json": "ede6759dc51c3856b1658ad97491e56b3e6df04601b1f127d04b607806d87da6",
+    "experiments/E1046_SAVED_FEATURE_INFORMATION_PROTOCOL.md": "7316cadbe2b94fdcc6398d80cabef00f776246cf404759debc8458ea5376b587",
+    "reports/E1045_FAILED_FORECAST_PLAIN_LANGUAGE_ADDENDUM.md": "d27af455ad49235681591e840eb67b0068ecee5146ea2018889a5e9fda595c9d",
+    "results/E1045/report_artifact_manifest.json": "1b1ec8902ed8fa4b1c6e30a6276c3737b90eee43c0d92c194d1af7916279b12d",
+    "results/E1045/v1/independent_audit.json": "4f3234ceb792ca88adee5ca26d5cb6337bbd23670adaa3a4078356b19b07939e",
+    "results/E1045/v1/run/A_features.jsonl.gz": "1fed00828a78a2a00deaea4dde956f6c69821f8a9767d43ad9f53506a7b95835",
+    "results/E1045/v1/run/A_features_receipt.json": "0f84db1ff3e76f815327b7bf9cf8198ed85fce953bfdfe2cd35758406357e555",
+    "results/E1045/v1/run/A_predictions.jsonl.gz": "093a6ec7b145d591b6565f1569add264811e6b643b457b470332eb36fe68d559",
+    "results/E1045/v1/run/A_predictions_receipt.json": "9e41bc9059baf54f1fbc06deed3328621daceeb0af0951297260d0ef8d1200ca",
+    "results/E1045/v1/run/B_features.jsonl.gz": "1fed00828a78a2a00deaea4dde956f6c69821f8a9767d43ad9f53506a7b95835",
+    "results/E1045/v1/run/B_features_receipt.json": "0f84db1ff3e76f815327b7bf9cf8198ed85fce953bfdfe2cd35758406357e555",
+    "results/E1045/v1/run/B_predictions.jsonl.gz": "093a6ec7b145d591b6565f1569add264811e6b643b457b470332eb36fe68d559",
+    "results/E1045/v1/run/B_predictions_receipt.json": "9e41bc9059baf54f1fbc06deed3328621daceeb0af0951297260d0ef8d1200ca"
+  }
+}

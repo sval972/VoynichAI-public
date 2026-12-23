@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-14T04:42:39.632655+00:00",
+  "bindings": {
+    "experiments/E515_FIXED_TRAIN_SURFACE_APPLICATION_PROTOCOL.md": "44b3f0d416f3cc08422d0c161e38e7aa8ef80f79ed52ad7d61bb35e5e713a29a",
+    "src/corpus/conllu_surface_preserving.py": "3be27ff4ef38f66437737bca7ccf15d51708a8f688278e404eb0b976307dcd05",
+    "tests/test_conllu_surface_preserving.py": "876987e34a856edc83b3d6f7415a1f0e88fa7cc9e1ea4f1267d514a6433439b9",
+    "tools/register_E515_surface.py": "ab3ea75040bde30435231d69240a0d2a0c8ab27d4310acc1f848b837eed2c290",
+    "tools/run_E515_surface.py": "9d421de68cd2f38764529f0e25f49fbfdee85f7d942c21499529f9435367a7e8",
+    "tools/verify_E515_surface.py": "bfbfb311dea69c054615bfd18f6c01a93ab0e97e242c5435fa8fbc87d9f2ecdb",
+    "results/E514/retention_validation.json": "25b5c0c7561895546b7f096a50c676e5686552150269c1a45f01732df7133fe5",
+    "results/E513/retention_validation.json": "fd80cbe7a627664301dc031e182c71cb273ccebc722db9cfbe8ada865a030c7b",
+    "results/E511/v1/cases.json": "9902d168ba1484d3686690ed772e51d1ceb34912c79709817e1f50a1d30709ef",
+    "results/E510/v1/document_role_ledger.json": "2393a7f478e30bcdd61cad29d1d4e57c4e0416f41efb55d8b4c1b3d7df8eb01b",
+    "results/E512/v1/cases.json": "0a21f99007ca5de58c93b22aebbd6e36ac9f37eaf93d6259e6e164c681eb44cd",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "data/raw/E511_DCS_TRAIN_chapters/case_0_chapter.conllu": "8a7155464401b971c50518ceff0b65c34ed7fd48b029f6eb1589cff324a8e650",
+    "data/raw/E511_DCS_TRAIN_chapters/case_1_chapter.conllu": "58f84bb2871a724648cdd88afdcad3f7636eae603794dde4e720beef0a2c302b",
+    "data/raw/E511_DCS_TRAIN_chapters/case_2_chapter.conllu": "8421317b207400a0abb4156d6d921ae5c9b4017c9d9a14943cd28fb6cb3dc1e1",
+    "data/raw/E511_DCS_TRAIN_chapters/case_3_chapter.conllu": "f455f8114334ce30b900a30d45e7b14384c7b7960f82000d870037810ca644ac",
+    "data/raw/E511_DCS_TRAIN_chapters/case_4_chapter.conllu": "ddcb4402ca8445baeb7198e54e3d055d16a3f79019b31d704e51cacf774b7835",
+    "data/raw/E511_DCS_TRAIN_chapters/case_5_chapter.conllu": "f4f8e27469a707d05a9dbc4a95286b75aa4ed6e4503824c5da942d2dccc6410c",
+    "data/raw/E511_DCS_TRAIN_chapters/case_6_chapter.conllu": "c1fc91db0c99d19ed7cf810d9888a77d81eb352f14361a2fe0f2cc3950246684",
+    "data/raw/E511_DCS_TRAIN_chapters/case_7_chapter.conllu": "83975cac26fc91211c74b2e7485ad8e2ab5f57dae7b5d314a8ed146770d1ce48"
+  },
+  "maximum_seconds": 120,
+  "files": 8,
+  "training_only": true,
+  "derived_surface_view_not_adopted_for_prior": true
+}

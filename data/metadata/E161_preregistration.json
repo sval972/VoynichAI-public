@@ -1,0 +1,41 @@
+{
+  "frozen_utc": "2026-10-03T05:57:11.482743+00:00",
+  "protocol": "experiments/E161_balanced_fit_protocol_v1.md",
+  "sha256": "6728ca20ea2988a474a492ed4b2b85aa636d04a18aefb387b52e96c75adca23b",
+  "inputs": {
+    "results/E160/report_artifact_manifest.json": "83e587ade2ebc786a873e29bcc6757d14e8b354630f35801f7586d1d14b72eaa",
+    "results/E160/v1/summary.json": "527239088d517f7f630e017e90dd181955cc026af5f8f5ee86bbe525b034ffea",
+    "data/metadata/E159_cohort_closure.json": "196ff1d5d1f0fd572431a8dc80de18b795e80fe2b0ed1626cd97907244d12f9a",
+    "data/metadata/E160_exposure.json": "bd4c07fc328ac2ae214b7a31f7f580f281bf91d68163ed9a72e00649751fb7f5",
+    "results/E160/v1/fit01/line_contract.json": "66e76163a6a447ba70f01d0517b05f24fc4507e47366e97cb32c2f1ac7629a75",
+    "results/E160/v1/fit01/features.npz": "eca0d90d223c87e89683f5c7dfc2f7a30e38e9fa7f5d8b31521094fb41ce3a6d",
+    "results/E160/v1/fit02/line_contract.json": "565f371fc914f2510c60292fdb0add4dcfcf41a75b1e7340940764232a26dec9",
+    "results/E160/v1/fit02/features.npz": "c5ec7360dfdcd9471d413cd6968d8b5ee72cc1ae389a6250f66e9ac3021e78a8",
+    "results/E160/v1/fit03/line_contract.json": "67c586fe18f3f14b7fcb98674cfae87ca9fa55c0904a49f7ab62ff649bea1e90",
+    "results/E160/v1/fit03/features.npz": "614faba30f26be94e5c1897ab116d52f346f92e5c6cfa980fe16dc6284549232",
+    "results/E160/v1/fit04/line_contract.json": "2d5febc9d0fa82518a8648d276268701934fc272123a9bd20f2cc93b312d7c9f",
+    "results/E160/v1/fit04/features.npz": "fadb675fc13fb36f38078d89a6b719c01dff68b6afdbd0ed2077407af43fde84"
+  },
+  "code": {
+    "src/imaging/balanced_fit.py": "9487055127573fb91e63efd695bcd069ff32bd0aecfd5a6e3dd851c435b7d3ad",
+    "src/imaging/nonlinear_ctc.py": "45690d614e1f9b6535e58495fbf63706aadbedb7863261c50a852e9a57a02b24",
+    "src/imaging/nonlinear_scores.py": "e150e15ca6ce9b825c877a3a4d44269d18584c7385fedcc1aee3f9f780eeb9cd",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/ctc_prefix_beam.py": "ff5a8dd1f0a740ce0cd231e9f8146a0f341859e47cc35f3b97db6d15025d75b3",
+    "src/imaging/line_ctc_control.py": "29c58abc10529bd83312aa3bb0032c6b06fc73b1f4f47b5bad394219b0cbdec2",
+    "src/imaging/qualified_lines.py": "22e323d8347a6fe5c5b8f8ced3037dc32d657cff445e3a5dba7c330ac0dbacae",
+    "src/imaging/background_controls.py": "64e54fb17f1895f901329a672d52523998c6b03997b7ea24ede2e2d1e54b0957",
+    "tests/test_balanced_fit.py": "ae5eef55cc65d75b04e508f754f89fed01b68a6921a7f78506136a96260896b9",
+    "tools/run_balanced_multisource_fit.py": "e0042bb5f30da1e727c150c2d4d8ee01be58c89a42a96907c924a98d9f1b3ece"
+  },
+  "prior_unique_hash_checks": 10254,
+  "adaptive_after_failed_E160_gate": true,
+  "training_rounds": 200,
+  "planned_updates_per_arm": 12800,
+  "planned_final_outputs": 1248,
+  "training_wall_cap_seconds": 600,
+  "evaluation_wall_cap_seconds": 600,
+  "primary": "allsource paired_varied beam32CER<=.5andbeatsmispaired; all64backgrounds empty bothdecoders",
+  "CPU_only": true,
+  "CAL_FINAL_author_test_native_exposed": false
+}

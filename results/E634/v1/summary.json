@@ -1,0 +1,79 @@
+{
+  "status": "CONTROL_GATE_NOT_MET",
+  "halt": null,
+  "processed_classes": 16,
+  "registered_classes": 32,
+  "processed_cases": 32,
+  "registered_cases": 64,
+  "not_run_case_ids": [
+    "S18_U0000",
+    "S18_U0001",
+    "S18_U0002",
+    "S18_U0003",
+    "S18_U0004",
+    "S18_U0005",
+    "S18_U0006",
+    "S18_U0007",
+    "S18_U0008",
+    "S18_U0009",
+    "S18_U0010",
+    "S18_U0011",
+    "S18_U0012",
+    "S18_U0013",
+    "S18_U0014",
+    "S18_U0015",
+    "S42_U0000_42",
+    "S42_U0001_42",
+    "S42_U0002_42",
+    "S42_U0003_42",
+    "S42_U0004_42",
+    "S42_U0005_42",
+    "S42_U0006_42",
+    "S42_U0007_42",
+    "S42_U0008_42",
+    "S42_U0009_42",
+    "S42_U0010_42",
+    "S42_U0011_42",
+    "S42_U0012_42",
+    "S42_U0013_42",
+    "S42_U0014_42",
+    "S42_U0015_42"
+  ],
+  "counts": {
+    "POSSIBLE": 16,
+    "UNKNOWN_CENSORED": 16
+  },
+  "counts_by_kind_sample": {
+    "KNOWN_BLIND_BASE": {
+      "18": {
+        "POSSIBLE": 8,
+        "UNKNOWN_CENSORED": 8
+      },
+      "42": {
+        "POSSIBLE": 8,
+        "UNKNOWN_CENSORED": 8
+      }
+    }
+  },
+  "control_gate": false,
+  "decision_paths": [
+    "results/E634/v1/decisions/C000.json",
+    "results/E634/v1/decisions/C001.json",
+    "results/E634/v1/decisions/C002.json",
+    "results/E634/v1/decisions/C003.json",
+    "results/E634/v1/decisions/C004.json",
+    "results/E634/v1/decisions/C005.json",
+    "results/E634/v1/decisions/C006.json",
+    "results/E634/v1/decisions/C007.json",
+    "results/E634/v1/decisions/C008.json",
+    "results/E634/v1/decisions/C009.json",
+    "results/E634/v1/decisions/C010.json",
+    "results/E634/v1/decisions/C011.json",
+    "results/E634/v1/decisions/C012.json",
+    "results/E634/v1/decisions/C013.json",
+    "results/E634/v1/decisions/C014.json",
+    "results/E634/v1/decisions/C015.json"
+  ],
+  "seconds": 258.663509900005,
+  "no_old_supplied_word_or_teacher_seed": true
+}

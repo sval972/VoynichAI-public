@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-10-14T07:05:23.356487+00:00",
+  "bindings": {
+    "experiments/E529_ARCHETYPE_COORDINATE_SOURCE_PROTOCOL.md": "0d98eba3ee7b15e03f278fc724de0d307ec8947e10841e2ba11e92043f7c4981",
+    "tools/register_E529_source.py": "99ccdf0967b8e7e8d3ca06209e01c2bf47e2253f11ec7ab3aee79b61df35521d",
+    "tools/acquire_E529_source.py": "cf2c4e3ccde4470643fc518ef4165504075e9d34ec934cfa41e2c6f637d405b1",
+    "tools/verify_E529_source.py": "b353b8b357ffdf9f4f10a3532e274f7f326c3f5ab675d2c69f607ba486113036",
+    "literature/raw/LR060/README.md": "ca3b016fa251971945cd78833339d85c2549debb22bdfd2c224e7dd41ee73af3",
+    "data/raw/E526_annotation_package/project.tar.gz": "1e79c1ebcce4aa18a8fa5ad83743e9204eb1b08ea52627264bc08bf036485ba4",
+    "results/E526/v1/member_header_inventory.json": "6546a9390f98163082ee76d556a8b7341ecc8eecbcf962b68c6e84c86c188d67",
+    "results/E528/retention_validation.json": "a52d946b9f9e5908b8f16d6f821279c6ec99e299d8d0454db2fc2ea5de9deeea",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "repository": "kcl-ddh/digipal",
+  "preliminary_creator_webpage_open": 1,
+  "max_requests": 8,
+  "maximum_seconds": 120,
+  "source_only": true,
+  "exact_runtime_unestablished": true
+}

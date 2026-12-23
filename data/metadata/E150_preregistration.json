@@ -1,0 +1,33 @@
+{
+  "frozen_utc": "2026-10-02T06:05:22.482593+00:00",
+  "protocol": "experiments/E150_frozen_decoder_protocol_v1.md",
+  "sha256": "6322a6eae893bcc13a53f7e03d5636a0906f3103072335b872a4b70c9841d04b",
+  "inputs": {
+    "results/E149/report_artifact_manifest.json": "49b41074f57967a6f538496ee8725b7c1b37f9fa0decc6033d20d1b8f4a0c6da",
+    "results/E145/v1/features.npz": "c73984991d7283e5d6d3679be9b2ab30e2bad8143275ac5ccf37e6a9eeb61f1e",
+    "results/E145/v1/checkpoints/epoch_060.npz": "0614060503cbcfb6feef6ba267aa8bdbb59acc69b2e8a15f6a8cd311924376ac",
+    "results/E145/v1/summary.json": "b9e135a9df9dc3660249ea18a2a38a9a47201fd4f226087dcd51ed98ef28f3da",
+    "results/E143/v1/line_contract.json": "2326fd7f78a07733cc14fa81c156ba4852538608465e5e0dee85e3cabd4b4c75"
+  },
+  "code": {
+    "src/imaging/frozen_decoder_audit.py": "ef39c323a4ecec81739239baac187e3b43068abcb2cb973076c5bf1911cfe518",
+    "tests/test_frozen_decoder_audit.py": "6e98ea30303b67e1ecd48d1a1518cefb807760a5ba49d73ad3d72c28ff650039",
+    "src/imaging/ctc_prefix_beam.py": "ff5a8dd1f0a740ce0cd231e9f8146a0f341859e47cc35f3b97db6d15025d75b3",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/line_ctc_control.py": "29c58abc10529bd83312aa3bb0032c6b06fc73b1f4f47b5bad394219b0cbdec2",
+    "tools/run_frozen_decoder_audit.py": "8811d5372f33cb465a5ae5438872240e58b352629050a2e794b633e8874c0615"
+  },
+  "prior_unique_hash_checks": 9534,
+  "primary": "probability improvement and lower edits/longer output under fixed beam32 diagnostic",
+  "beam_sizes": [
+    1,
+    8,
+    32
+  ],
+  "tasks": 321,
+  "wall_cap_seconds": 600,
+  "branch_cap": 40000000,
+  "model_fitted": false,
+  "new_native_data": false,
+  "exploratory": true
+}

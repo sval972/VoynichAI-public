@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/verify_E295_reverse_open_qualification.py": "0330dd66ae297b73d7fb38d4c27d102d9916219344c27f9ee2e8f1b781f72ce9",
+    "tools/register_E295_audit.py": "31ef55d13280434d8ff2773adc98bd1120353327130a516f65473c3c2781a370"
+  },
+  "complete_observations": 692,
+  "original_probability_path_terms": 70048,
+  "labelled_writing_paths": 8312,
+  "exact_moment_entries": 6386,
+  "source_boundary_words": 254,
+  "source_models": 2,
+  "supported_score_checks": 52,
+  "unsupported_score_cases": 18,
+  "maximum_score_error": 6.754688475218984e-11,
+  "predictions": {
+    "all692_exact_evidence_and_moment_comparisons_complete": true,
+    "source_boundaries_tail_and_action_conservation": true,
+    "evidence_only_equality_and_supported_scores_within_1e_minus6": true,
+    "operational_within_300seconds_1GiB_and_state_caps": true
+  },
+  "joint_qualification_pass": true,
+  "scientific_fixtures": 16,
+  "no_reverse_producer_automaton_probability_source_potential_imports": true,
+  "prior_unique_hash_checks": 34485,
+  "seconds": 44.77838139999949
+}

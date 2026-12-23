@@ -1,0 +1,51 @@
+{
+  "frozen_utc": "2026-10-14T17:31:08.529280+00:00",
+  "before_sixteen_word_selection_generation_or_either_engine": true,
+  "bindings": {
+    "experiments/E585_LARGER_KNOWN_EVIDENCE_LADDER_PROTOCOL.md": "b520637e4db9591a629f587bde61de5bbc24b2917784a87d26294ff5524e96a7",
+    "tools/E585_larger_known_design.py": "307f139ece3dd82757db03a3cf7fdf7792c783f9e0010e78871b711fd77dd5ce",
+    "tests/test_larger_known_design.py": "6f96ecbe8f2b09e473a8d3fd6679c745fa9defa731eed68bd007fe335e623f77",
+    "src/statistics/exact_decision_consensus.py": "079f986f5a56b0782cd02d193007aa4a585d4f4ea169e5d6303b534de563eaa7",
+    "tests/test_exact_decision_consensus.py": "deb72a09f72fd8de1d5a5194fa5f1e4743d01607b0f5bfe7b3c16388c21e0fb9",
+    "src/statistics/known_word_structure.py": "05b1659bf991625e4b75689a59784e863c15867ba1a63ff0a50d64c9f399982a",
+    "src/statistics/lazy_inverse_reading_decision.py": "e789ca74c9e5d4267e42912f44af95b8fbc4f4f8e4def739597ce64d2b96229f",
+    "src/statistics/smt_inverse_strings.py": "db40171c6f7b635fc41d8092e1ee86e77116c635563c9b719850fb2f13b862e4",
+    "tools/E585_independent_design_audit.py": "9f1874d96a816682bdc160e00f63d72bc83b70667f1dc681fee3903025d5509a",
+    "tools/register_E585_larger_known.py": "8475da5dea5f37fb2af6a9f4c6ed0a3ddb7964c3f64dd46d5c0dfa66f7426976",
+    "tools/prepare_E585_larger_known.py": "c0e54611702ee5a7b8a0a0c1b8820e83eaaae8d18d0884d94933a7942867b34d",
+    "tools/E585_run_engine_core.py": "eac5f1c4580c0d7bea4e377808f4efaf131810caa961ec0b0ea593489a46e9af",
+    "tools/run_E585_lazy.py": "71fff037892a72cc509a8ea7bc53ccb27261f45d87d15ca75dd3d25178d8d57a",
+    "tools/run_E585_smt.py": "f095a694de4e86fd912daee89ea3ea4916ed2c94de42c4d34d50c1446418187f",
+    "tools/freeze_E585_outputs.py": "b8d017ac34077b516e10a47e4b0677b9a6f32c4d85a21993de13903859c1fd1d",
+    "tools/verify_E585_larger_known.py": "d3651e61c5b0d4de1f566ba4ab8611f9b073a20b57356b863a76f5772c5a1c65",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f",
+    "results/E577/v1/literal_training_rows.json": "f3b0aaa90b5898f5b2a78f8ac8f380bd7bc2306a6d102bada7774c664488de4d",
+    "results/E577/v1/prospective_candidate.json": "ac3e992d400d28f061d4bd3d402df8ac8ac68d6007cd274301e53b1ff9f0a33f",
+    "results/E577/retention_validation.json": "8dc3a03c90b4bb6193cad13590aa0b27bdcbafce79b4dec633e0c92004ef3c8d",
+    "results/E582/v1/installed_files.json": "2b75d8cf05a03f50a254624bfc069969087e7d74e1dbb5a15712a62b44dda3e5",
+    "results/E582/v1/loaded_native_paths.json": "729fda5d60fc66194fa0f2e7251ecf92220186e726a575558be211141f07ac0d",
+    "results/E584/retention_validation.json": "42e4def4743c093c56996e0265e004a6e032ba8bfa27453d96d18cdf8b102bd5"
+  },
+  "fixtures": 18,
+  "maximum_queries": 1928,
+  "models": 8,
+  "max_seconds_per_engine": 600,
+  "checkpoint_queries": 8,
+  "lazy_limits": {
+    "max_nodes": 100000,
+    "max_states": 100000
+  },
+  "smt_limits": {
+    "timeout_ms": 500,
+    "resource_limit": 1000000
+  },
+  "fixed_dictionary_types": 16,
+  "fixed_inventory": 32,
+  "fixed_domain": 510,
+  "observation_levels": [
+    4,
+    8,
+    16
+  ],
+  "no_new_or_protected_text": true
+}

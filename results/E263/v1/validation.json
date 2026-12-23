@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "verifier_sha256": "df7e9b3a8b44ea437efa7b863a5d0ea90a9ff85b9e59e394730fe3ede0521f98",
+  "fixtures": 52,
+  "independent_sourcefree_channel_cases": 2728,
+  "independent_emitted_variants": 8056,
+  "original_reference_rows": 19933,
+  "eligible_prediction_records": 11290,
+  "independently_fitted_models": 50,
+  "exact_conditional_context_normalizations": 14319,
+  "exact_probability_fractions": 169350,
+  "all_native_counts_roles_exclusions_probabilities_metrics_and_predictions_exact": true,
+  "no_protected_split_or_representation_adoption": true,
+  "prior_unique_hash_checks": 32883,
+  "seconds": 46.38296009998885
+}

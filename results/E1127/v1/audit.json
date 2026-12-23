@@ -1,0 +1,14 @@
+{
+  "independent_exact_word_audit": true,
+  "outcome": "FULL_LINE_CRITERION_NOT_MET",
+  "line_identities": 2257,
+  "word_density_pairs": 19933,
+  "bootstrap_draws": 4000,
+  "max_word_log_difference": 4.263256414560601e-14,
+  "max_gain_bits_difference": 2.984279490192421e-13,
+  "max_stopping_cancellation_residual": 3.348432642269472e-13,
+  "seconds": 21.487875499995425,
+  "new_fit": false,
+  "new_raw_source": false,
+  "protected_scope": false
+}

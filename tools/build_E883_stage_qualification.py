@@ -1,0 +1,8 @@
+from pathlib import Path
+import ast
+R=Path(__file__).resolve().parents[1];s=(R/'tools/qualify_E880_stages.py').read_text(encoding='utf8').replace('E880','E883')
+s=s.replace("assert not good['evaluation']['full_runtime_readiness'] and not good['evaluation']['original_runtime_evaluation']['gates']['zero_denied_audit'] and not good['reference_record']['value']['verification_positive'];cases.append('diagnosis_PASS_keeps_full_runtime_NOT_READY')","assert good['evaluation']['original_runtime_evaluation']['positive'] and good['evaluation']['original_runtime_evaluation']['gates']['zero_denied_audit'] and good['reference_record']['value']['verification_positive'];cases.append('all_old_limited_runtime_gates_remain_required')")
+a=s.index("for label,alter in [('observer_invalid'");b=s.index("base=[dict(path=",a)
+s=s[:a]+"for label,alter in [('adapter_invalid',lambda q:q['adapter_verification'].__setitem__('valid',False)),('reference_API_query',lambda q:q['adapter_verification'].__setitem__('API_query_calls',1)),('reference_target_import',lambda q:q.__setitem__('no_target_imports',False))]:\n p=copy.deepcopy(good['producer_record']['value']);q=copy.deepcopy(good['reference_record']['value']);alter(q);assert not diagnose(p,q,good_inputs['reg'],good_inputs['inventory'])['positive'];cases.append(label+'_scope_refuses')\n"+s[b:]
+s=s.replace('fake_process_observations_manual_callback_not_actual_target_imports=True','owned_synthetic_adapter_modules_and_fake_API_only=True')
+ast.parse(s);(R/'tools/qualify_E883_stages.py').open('x',encoding='utf8').write(s);print('E883 staged qualification created')

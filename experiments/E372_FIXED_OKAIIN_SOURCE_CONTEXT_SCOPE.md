@@ -1,0 +1,9 @@
+# E372 — Fixed leading okaiin source contexts
+
+Freeze before projecting the complete original contexts. Selection is rank1 of E371's PAIR candidate table, exact spelling okaiin; all incidences in that node are retained. Its two illustration occurrences, Lf/Lz, and26prose occurrences are already observed, not prospective statistical predictions. No candidate substitution, spelling expansion, dictionary or image-based selection.
+
+Project both complete original witness rows for every incidence from E366's immutable TRAIN ledger. For the illustration incidences only, retain numeric predecessor/successor rows within the same page and witness when present. Numeric adjacency is source order, not a linguistic join or a physical drawing association. Preserve missing neighbours as null and every annotation, boundary, flag and original physical source coordinate.
+
+Readiness questions: Do exact source rows replay all incidences? Which source page identifiers and illustration subtypes are actually supplied? Do comments/locators support any physical location? What exact cached Yale canvas labels could cover those page identifiers? Source planning precedes a separately frozen physical/image protocol. A compound canvas is allowed only with a documented label binding, never a guessed panel or ordinal offset. No images in E372; no source-role code becomes an object name.
+
+Validation: source-bound synthetic fixtures for protected input refusal, duplicate identities, missing witnesses, wrong target positions, missing neighbours, page-local adjacency and multiple incidences. Independent replay must not import the production projection. Bind all scientific code/test sources before execution. Retain outputs and software failures. CPU <5minutes, <20MiB, guarded; no GPU/Azure/new native source/protected text. Scoped seal verifies frozen inputs/new artifacts and links prior manifests without claiming fresh full historical byte revalidation.

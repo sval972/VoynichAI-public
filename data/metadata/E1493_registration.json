@@ -1,0 +1,72 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1487/IT_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1487/ZL_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/E1487/metadata_history.json": "cfadd7eb26180ba033f9e654af5acdd22fe6e6826b94823f6ba3e2d25e76745d",
+    "data/metadata/E1491_exposure_and_closure.json": "20505f24161a66475f09b1172140769095bd1ac2256e4444caf4ebc361c01022",
+    "data/metadata/E1492_exposure_and_closure.json": "fe656d62a4582155ba2b0a4446780fa002bdb5dab4ac655344ee798d59318d8a",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/20261105_CYCLE84_RESIDUAL_IDENTITY_DECISION.md": "ded57ac48288b082fd1b52a3101cd00f0d5fb06fcbfc24ce48908d93cf827784",
+    "experiments/E1493_KNOWN_WORD_EXCEPTIONS_PROTOCOL.md": "831cb95ab51fad7e3bc986d491425dcad342ad021e3482936fe02169bfde11a5",
+    "logs/E1493/owned_auditor_qualification.json": "8b14b60bcbe2e7c52bb911b822302a1f9d6a7d55db2f30e6f1c4b9f00d75d70d",
+    "logs/E1493/owned_producer_qualification.json": "8b14b60bcbe2e7c52bb911b822302a1f9d6a7d55db2f30e6f1c4b9f00d75d70d",
+    "reports/E1176_EXACT_PRIOR_SUCCESSOR_REPORT.md": "be86da26782e36b50bad97101f1e80b2bbe61154c5a1cf3bf691c0ff3152f477",
+    "reports/E1347_GROUP_INVENTORY_REPORT.md": "bec0b248b65c21124aa5a967508ce37526ffad207e9fe3c6d5057505568287e5",
+    "tools/E1377.py": "cf1645038729f3fce5630baaf5fa7375717a952a2119450962b8bb6ef84c3c21",
+    "tools/E1479.py": "d4ced29695e3417fcd22400d751313a79b147e4dfdde7c5d324bb72a0b25e4f4",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1491.py": "95fdd32d69ced9f9495f1091c69d738575726011962ec0a45ad4748f8d018eae",
+    "tools/E1493.py": "f0d98f70e8db2a6169d10eb53faa5f6ab9806934e4df5ad325bc8ad4f5ce1381"
+  },
+  "block": 2,
+  "budgets": {
+    "auditor_passes": 3,
+    "output_cap": 67108864,
+    "producer_passes": 3,
+    "progress_cap": 16777216,
+    "protected_access": 0,
+    "seconds_per_phase": 600,
+    "source_requests": 0
+  },
+  "cycle": 84,
+  "date": "2026-11-05",
+  "scientific_checks": {
+    "common_Q": true,
+    "exact_unfamiliar_component_density": true,
+    "exception_normalizers": true,
+    "identity_blind_negative": true,
+    "independent_prefixes": true,
+    "independent_rejection": true,
+    "label_swap": true,
+    "same_known_class_mass": true,
+    "unchanged_base_checks": {
+      "asymmetric_positive": true,
+      "calibrated_prior": true,
+      "finite_component_normalizers": true,
+      "identity_blind_negative": true,
+      "independent_rejection_replay": true,
+      "label_swap_invariance": true,
+      "pointwise_common_Q": true,
+      "sequential_direct_joint": true,
+      "strict_float_comparison": true,
+      "unseen_gate_constancy": true
+    },
+    "unfamiliar_forecast_changes_only_after_prefix": true
+  },
+  "source_history": "Same reused derived TRAIN frames and known histories as E1491; manual E1127/E1133/E1176/E1347/E1491 review. No old native phase, source-body or protected access.",
+  "sources": {
+    "auditor": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+    },
+    "producer": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+    }
+  },
+  "status": "REGISTERED_BEFORE_NATIVE",
+  "wrapper": "Temporarily replace E1491 gate constructor only, supply matching pooled vocabulary via class-count digest, restore in finally; rename model/metric labels; all other pure scoring/generation code unchanged."
+}

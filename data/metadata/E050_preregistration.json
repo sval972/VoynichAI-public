@@ -1,0 +1,13 @@
+{
+  "protocol": "experiments/E050_exception_bounds_protocol_v1.md",
+  "sha256": "d4cbc1d3bc3fa14f68a16433a5e1c2f44019afd5eafdb4c5fab48429279aec65",
+  "frozen_utc": "2026-09-23T00:13:16.466353+00:00",
+  "prior_seal": "results/E049/report_artifact_manifest.json",
+  "prior_seal_sha256": "388b57cc48fc367bb0aeb8c3deda6af599d548f79841f7e151e88d4e9f4b25ce",
+  "input_hashes": {
+    "results/E049/v1/occurrences.jsonl.gz": "64abfd057197385421782202b5e1ac8cae153a7b0720f883bbfa32badf4e166d",
+    "results/E049/v1/results.json": "90b92dc16dec6cd1c769849fc8fd55e8c95dbc051f9210ba1d57a38a421b6493",
+    "results/E049/v1/validation.json": "c7ace5406678c78dffffcff5e1c1cb9ed67fa54b6dd8178da9f0400440cae1dd",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  }
+}

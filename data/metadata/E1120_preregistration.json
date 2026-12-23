@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-27T13:45:31.424278+00:00",
+  "before_new_analysis_code": true,
+  "TRAIN_only": true,
+  "views": [
+    "ZL|strict-v1",
+    "IT|strict-v1"
+  ],
+  "phase_seconds": 900,
+  "output_cap_bytes": 268435456,
+  "bindings": {
+    "experiments/E1120_BOUNDARY_MASK_PROTOCOL.md": "a777793bd45fac8a45c9eea0690da97a7fc6eab00f178da62af24956c39cbe9c",
+    "tools/prepare_E1120.py": "9d687c961d70dc67d2030fa90d9b64d31065c930dc891ae850a0d1c8f4ec8ef0",
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "results/E030/v1/memberships.json": "46bdd081fd23cf2da49cac97453ccf6733d4deef817e2f6531dc5b91e722519b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be",
+    "tools/audit_E1112.py": "6a34af1a02f910b3399389383c2b7060554a424394a555b67340644527ca749d"
+  }
+}

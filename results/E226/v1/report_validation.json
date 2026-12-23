@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "report_sha256": "788813568b446843af2c48f2f234fbd8ba04b706a79630d865e13e5f7414336a",
+  "writer_sha256": "c48376b4ede4defad0862b9dbf57285fe056c4f337d9b981605345bc9facc1af",
+  "numeric_facts": {
+    "gates": {
+      "all_natural_models_correct": true,
+      "natural_ninety_percent_each": true,
+      "one_exact_natural_each": true,
+      "all_restarts_converged": true,
+      "interface_start_score_selection_exact": true
+    },
+    "joint_unknown_language_gate": true,
+    "requests": 16,
+    "restarts": 128,
+    "proposal_evaluations": 524975,
+    "source_language_not_solver_input": true,
+    "true_profile_E223_baseline_trials_exact": 64,
+    "closed_two_profiles_not_arbitrary_language_or_semantic_refusal": true,
+    "prior_exposed_FIT": true,
+    "no_native_or_translation_claim": true
+  },
+  "plain_language": true,
+  "closed_two_profiles_and_source_dependence_retained": true
+}

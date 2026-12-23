@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-10-02T03:24:28.521064+00:00",
+  "prediction_pass": true,
+  "missing_diagnostic_character": "T5",
+  "unblinded": true,
+  "exact_species_gate_open": true,
+  "botanical_identification": false,
+  "independent_assessment": false,
+  "phonetic_mapping": false,
+  "main_holdout_used": false,
+  "Greek_or_Hebrew_language_inference": false,
+  "closed_branch": "No further discovery-word rule or plant-name tuning; independent reviewers/source fidelity and fresh predictions required.",
+  "next": "Prepare fully frozen prospective structural validation; no validation text before design/model lock."
+}

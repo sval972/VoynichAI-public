@@ -1,0 +1,11 @@
+# E447 — Frozen reference-to-institutional partial-image comparison
+
+Registered after E446 joint controls pass, before any native fit. E443/E445 generated a TRAIN source-frame hypothesis; old results remain intact. Current processed reference is a candidate, not dated annotation/physical UV proof.
+
+Source fixed E444 P1_uv_reference.jpg RGB3600×3551. Target fixed E440 institutional foldout RGB7925×7268, physical groupf85_f86 TRAIN. Define target context mechanically: reference edge corners(0,0),(3600,0),(3600,3551),(0,3551), published E438 region1 map, accepted E442 viewer→Yale map converted center→edge, outward bounding box plus200Yale pixels. Require unclipped. This margin is exploratory design after TRAIN views, explicitly frozen; no manually chosen new image view or target sweep. Freeze exact rational corners/box in preregistration.
+
+Source RGB→L→255−L; target context RGB→L. Independently reduce each longest side to1536, integer floor/proportional/Lanczos, no upsampling. Original sources unchanged. Unchanged E441/E446 feature/mutual ratio/checkerboard fit/general-affine settings and gates. Fit arrays saved before checks. All check pairs retained. Secondary fixed cyclic-offset1 mismatch median gap>=20working pixels. Joint native acceptance requires primary gates and gap. A refusal is limited method failure, not no image relationship.
+
+N1: eight estimator plus five regional/preprocessing fixtures pass, raw/decoded/working bytes and physical TRAIN role exact. N2: fixed primary gates and cyclic gap pass. N3: exact arrays/pixels replay and independent scalar geometry/grid/quantiles/original pixel-center frame composition agree<=1e-10. Fitted global matrix adds target-crop origin after unresizing. No annotation transferred, script/word/class/semantic features, protected values, model changes, manual views or original source edits. Global residuals are not calibrated local uncertainty or glyph-boundary truth.
+
+CPU one thread; expected<2minutes producer and<2minutes audit, each guard maximum300seconds, <25MBoutputs/<1GBRAM. Freeze completed outputs before audit, retain failures/partials. Stop/report physical Disk154/NTFS140. No GPU, Azure, publication, contact or reset. Only if accepted/audited may a separately registered same-ID1 original-image projection proceed; no best-looking transform rescue.

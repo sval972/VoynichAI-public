@@ -1,0 +1,32 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1153_exposure_log.json": "8b39ba8af54ed9c500f4de855279088275a5ef8c048b7643918f5795a2fadbc2",
+    "data/metadata/E1153_preregistration.json": "46462d201831e42026e93b61091fd0bd44f6887691787d7ece7e32b752d0a8ef",
+    "data/metadata/E1189_IT_source_history.json": "172e84581d10886627bc8d0e6bcf656f10685e25b42e7321705f6998963a4129",
+    "data/metadata/E1189_ZL_source_history.json": "73469847ee96eca4940988d7a2be4eb0f5810f83324d64aa22727b66e7477255",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1189_ADJACENT_COUNT_ALLOCATION_PROTOCOL.md": "63c652955db049477c2270675ac092c1bc6968e3c8a07201459e4233cbdf196b",
+    "logs/research_run_20261026/E1189_scientific_checks.txt": "c627d0eccf51d64b93792eef6f1e36a6b282b6ad8885a3c89bf52c0507d18cf3",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tests/test_adjacent_count_allocation.py": "93275a887ae2b0117d0770c184162261c623ebfa85dfeef6abaaef9a0ef81af8",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1180_io.py": "e5cf4b636d1992d1c569c00a39e5e57da700ff9e2f03bb3dd7a4efddd8a693b3",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1189.py": "de0a11c1f6752877d2fe07a9ff968ecc5de34a05f189cc7e3cca2ab4ab610422"
+  },
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "role": "Count and geometry only in the two E1134 TRAIN frames; no token field access",
+  "scientific_checks": 4,
+  "sources": {
+    "results/E1134/v1/IT_EVA/frame.json.gz": "d1c9b1837828eb030435210365b3f1c790ab2189ef52db27fa312a7039eabce9",
+    "results/E1134/v1/ZL_EVA/frame.json.gz": "18de378871ad74f9f274e68d223a9b99cce06d2fe992a2aabb804382dfd8f648"
+  },
+  "status": "FROZEN_BEFORE_NEW_SOURCE_BODY_HASH",
+  "study": "E1189"
+}

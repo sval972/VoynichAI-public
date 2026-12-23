@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "verifier_sha256": "cee92774023fe0bfa8266f782cbebd09facb9cfa1f69f6810102210730a13da5",
+  "fixture_tests": 18,
+  "views_verified": 6,
+  "unique_calculations": 4,
+  "donor_allocations_verified": 7992,
+  "integer_scores_verified": 15984,
+  "exact_rational_means_verified": 16,
+  "Holm_family_tests_verified": 12,
+  "prior_unique_hash_checks": 14073,
+  "TRAIN_archive_only": true,
+  "adaptive_exploratory": true,
+  "seconds": 210.97305340000094
+}

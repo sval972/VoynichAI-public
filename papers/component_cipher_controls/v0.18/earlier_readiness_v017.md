@@ -1,0 +1,1 @@
+Internal v0.17selected-claim/context/preservation/local-link audit passes. Prior v0.16unchanged. No new experiment, source payload, corpus or private-coordinate read. Unsubmitted/unpublished; novelty, rights, human responsibility and external review unresolved. No native decipherment.

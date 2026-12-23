@@ -1,0 +1,5 @@
+# E077 - Tied-key uncertainty and abstention, proposed
+
+E076 may recover strong known-control keys while integer-score ties and incomplete dictionaries still permit wrong readings. Audit all found maximum-estimation-score keys separately for each U view and the C Hebrew arm; deduplicate mappings while retaining source run labels. Do not treat this finite search pool as all possible keys or a posterior distribution.
+
+On existing estimation/evaluation intervals, compare three fixed output policies: the E076 selected-key frequency decoder; agreement on the same non-unknown frequency prediction across every tied key; and agreement on one identical singleton dictionary candidate under every tied key. Report emitted/correct/wrong/abstained counts, coverage, observed precision and residual wrong-word categories. Ground truth is evaluation-only. Also record symbol-mapping ambiguity and whether the true key is included in the finite pool. No new search, model tuning, language inference or native text. A new protocol must precede computation; results are adaptive diagnostics, not prospective confidence calibration.

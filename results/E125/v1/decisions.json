@@ -1,0 +1,2642 @@
+[
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "poror",
+    "compared_observed": "poror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "poror",
+    "compared_observed": "rorop",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "poror",
+    "compared_observed": "poror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "poror",
+    "compared_observed": "rorop",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "poror",
+    "compared_observed": "poror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "poror",
+    "compared_observed": "rorop",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "poror",
+    "compared_observed": "poror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "poror",
+    "compared_observed": "rorop",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "poror",
+    "compared_observed": "poror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "poror",
+    "compared_observed": "rorop",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "toror",
+    "compared_observed": "toror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "toror",
+    "compared_observed": "rorot",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "toror",
+    "compared_observed": "toror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "toror",
+    "compared_observed": "rorot",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "toror",
+    "compared_observed": "toror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "toror",
+    "compared_observed": "rorot",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "toror",
+    "compared_observed": "toror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "toror",
+    "compared_observed": "rorot",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "toror",
+    "compared_observed": "toror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "toror",
+    "compared_observed": "rorot",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "ZL",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "poror",
+    "compared_observed": "poror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "poror",
+    "compared_observed": "rorop",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "poror",
+    "compared_observed": "poror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "poror",
+    "compared_observed": "rorop",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "poror",
+    "compared_observed": "poror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "poror",
+    "compared_observed": "rorop",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "poror",
+    "compared_observed": "poror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "poror",
+    "compared_observed": "rorop",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "poror",
+    "compared_observed": "poror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "poror",
+    "compared_observed": "rorop",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_POROR",
+    "full_original": "poror",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "p"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "orom",
+    "compared_observed": "orom",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "orom",
+    "compared_observed": "moro",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_OROM",
+    "full_original": "orom",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "assume_final_m_coalesces_to_r"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "toror",
+    "compared_observed": "toror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "toror",
+    "compared_observed": "rorot",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ABAB",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "toror",
+    "compared_observed": "toror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "toror",
+    "compared_observed": "rorot",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "CDCD",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "toror",
+    "compared_observed": "toror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "toror",
+    "compared_observed": "rorot",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "xyxy",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "toror",
+    "compared_observed": "toror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "toror",
+    "compared_observed": "rorot",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "ערער",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "forward",
+    "transformed": "toror",
+    "compared_observed": "toror",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L0",
+    "direction": "reverse",
+    "transformed": "toror",
+    "compared_observed": "rorot",
+    "assumed_steps": [],
+    "compatible": false
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L1",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "forward",
+    "transformed": "oror",
+    "compared_observed": "oror",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  },
+  {
+    "source": "IT",
+    "target": "BAX_TOROR",
+    "full_original": "toror",
+    "candidate": "عرعر",
+    "level": "L2",
+    "direction": "reverse",
+    "transformed": "oror",
+    "compared_observed": "roro",
+    "assumed_steps": [
+      {
+        "rule": "discard_predeclared_first_unit",
+        "discarded": "t"
+      }
+    ],
+    "compatible": true
+  }
+]

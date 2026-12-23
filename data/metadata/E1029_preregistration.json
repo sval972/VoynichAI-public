@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-22T16:14:39.884122+00:00",
+  "primary_forecast": false,
+  "before_implementation_or_external_call": true,
+  "candidate_identity_UNVERIFIED": true,
+  "semantic_observers": 1,
+  "bindings": {
+    "experiments/E1029_IAM_ONLINE_MEASUREMENT_DOCUMENTARY_PROTOCOL.md": "6c2109626613bf85dcdd7e8b88b71162a18dfa6d5282badf87408cfcf8ccaad8",
+    "data/metadata/E1029_input_spec.json": "1b8d847aedaae525dc992a3753e40bd35c54f922ebef85de11c9343615f37954",
+    "data/metadata/E1029_proposed_literal_history.json": "337c7325efe2f1846a4f39dce9c83b834082facdaeda26d71a5ba41bca201047",
+    "reports/LR045_HISTORICAL_BENCHMARK_READINESS_REPORT.md": "c62182728a7ea666ffbb3f23623bf62f3c30d1b39d0bdfa1cbc93299e3a9a28d",
+    "reports/E1027_CENTERED_ISOTROPIC_DOMAIN_REPORT.md": "18c4fea05b2a31cf356b7b9ebf5c9854188ea86ca168dc82d6e3673d68b0f352",
+    "reports/E1028_CENTERED_CANVAS_DEVELOPMENT_REPORT.md": "c256be6fb626c26ada4a492694f0148b27890d036f1cfacf11ea0a600399495d",
+    "results/E1028/v1/independent_audit.json": "315441d542a0613133be58f9e3a5334dc368445699213cef64a1c84a06e52940",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1022_postseal_additional_exposure_note.json": "1b76ccf1d2ff020518a527452a4e875f4f13fc67ac25fe7416b67adc06315b42"
+  }
+}

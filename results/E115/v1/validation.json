@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T02:20:16.753844+00:00",
+  "verifier_sha256": "e5faa49af827d8651cb964a51c820a788a628b3c8fcf469bfdbfea02d6206493",
+  "fit_paragraphs": 1644,
+  "fit_chunks": 535554,
+  "windows": {
+    "INCLUSIVE": 132975,
+    "UNMARKED_PARAGRAPHS": 24445
+  },
+  "tests": 14,
+  "prior_unique_hash_checks": 6911,
+  "main_holdout_used": false,
+  "calibration_evaluation_lexical_stats": false
+}

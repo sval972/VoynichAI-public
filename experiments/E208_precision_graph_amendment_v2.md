@@ -1,0 +1,7 @@
+# E208 v2 — Explicit replay precision graph correction
+
+Original independent replay failed at the first length-arm update: identicalloss28.389300204252663, norm8.511165486022987 vs8.511165570907897 (difference8.48849e-8). All16 independent NumPy complete-parameter gradient points met original2e-6bounds beforehand. Preserve originalprotocol/prereg/mainresults/source/replay/verifier/failure/guards unchanged; originalexactgateFAIL.
+
+Diagnosis: production's count and CTC branches each transfer GPUfloat32 logits to CPUdouble separately. Backprop casts the branch gradients to float32 before their addition at shared GPUlogits. The first replay shared one CPUdouble transfer, adding gradients in double before casting. Both correspond to the same mathematical objective, but the two finite-precision computational graphs can differ. A deterministic new source-free fixture demonstrates this non-associativity (two branches100000001 and-100000000).
+
+Versioned replayv2 reproduces ONLYthe production's two-transfer graph; no production/optimizer/RNG/data/budget/threshold/target/loss/coefficient change. New threefixtures plusold23; same16freshpoint numericbounds/same320replayupdates/fivestates/160oldzero/16emissions, all exact checks unchanged. Full new audit writesvalidation_v2separately. No new model training/native/heldout/corpus. Failedoriginalgate remains; v2qualifies explicitprecisioncontract onlyifallchecksPASS. Register/localcommit before v2audit; plainreport preserves distinction.

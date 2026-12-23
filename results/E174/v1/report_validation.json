@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "806d47e442842ef190ca5170ea8eb1388f66dfa068fd74cab39b3c3d581e1cac",
+  "qualification_numeric_cells": 10,
+  "conditional_numeric_cells": 28,
+  "conditional_prediction_flags_explained": true,
+  "table_rows": 14
+}

@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-17T14:10:31.732184+00:00",
+  "before_implementation_or_request": true,
+  "URL": "https://archive.org/advancedsearch.php?q=title%3Astenographie+AND+creator%3Awillis+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=date&fl%5B%5D=year&fl%5B%5D=mediatype&sort%5B%5D=identifier+asc&rows=50&page=1&output=json",
+  "URL_role": "CONSTRUCTED_DOCUMENTED_INTERFACE_QUERY_HYPOTHESIS",
+  "max_network_starts": 1,
+  "body_cap_bytes": 2097152,
+  "socket_seconds": 45,
+  "child_seconds": 120,
+  "parent_seconds": 180,
+  "later_metadata_or_file_or_original_body_requests_authorized": 0,
+  "exact_query_closed_after_one_attempt": true,
+  "bindings": {
+    "experiments/E803_WILLIS_DIRECT_CATALOGUE_PROTOCOL.md": "b9ac1c72f59f7f5602b268685805ed5e324b36d1b4eea21c0bb1c08f0471d9f5",
+    "tools/register_E803.py": "d177e7d23a1f6b93bb2e33d83688f0a75ab25a13d779d00a1d8222960b1ed485",
+    "logs/source_history_lookups/E803_planned_query_v1.json": "f2d0feb08bc6f46e180b7a5b2aa387a923e3a8ad949546d4947a0ede19e04939",
+    "logs/source_history_lookups/E803_archive_query_v1.json": "df5b3f59d2258bce98e89aee97b506c3cc47c4858c8457c404274a2a40ff8a65",
+    "reports/LR148_WILLIS_CONTROL_SOURCE_DISCOVERY_REPORT.md": "c2e96123c50f61a09e682c5b8d52210421b21a4fab75c8e1911cffcd66777b36",
+    "reports/LR149_FOLGER_WILLIS_EXHIBITION_REPORT.md": "083463f55cb0ae98b88a25d74019e7c25c7af9995dce2cbe2cb9e81d3096829d",
+    "experiments/E798_BANDINI_DIGITIZER_METADATA_PROTOCOL.md": "64440448eed76d43efbee5078fa24bbc38f26ac45c8e55bbc80a67c496cf2c91",
+    "tools/E798_contract.py": "936e15f3e3b72ce9ec960ae3728b222e2543be1be32824d9d5b25c090afeb294",
+    "results/E798/v1/independent_audit.json": "6885683ad3974f59cfa0486fb58dc2681a0205397614c7ea626998f40aa3a23a",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "logs/source_history_lookups/E802_proposal_rejected_v1.json": "31f588a8d97218cb7c646b181a452190ab9c614668cc413980929983b6d15823"
+  }
+}

@@ -1,0 +1,5 @@
+# E120: Independent premodern juniper-name evidence
+
+The LR001 clue preserves proposed ערער / عرعر with an alternating-letter template; modern Hebrew/Kew records do not establish medieval usage or species identity. Register a bounded primary documentary audit: at most8 search queries,6 source records,12 substantive page opens and2 scan downloads totaling at most80MiB. Prefer dated canonical text/lexical entries, author editions of medieval drug glossaries, and institutional facsimiles. No external contact. A digital text can attest its edited reading, not paleographic fidelity.
+
+Distinguish literal attestation, date/source transmission, botanical gloss, species uncertainty, language borrowing and manuscript applicability. A single name does not determine a language; Biblical ambiguous shrubs cannot automatically certify modern Juniperus. Preserve failed access and contradictory meanings. No reserved Canonbook2 or native text search, no new botanical assessment or sound assignment. Source/rights gates and exact anchors required before any later fixed-anchor test.

@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all13_alignments_1395_cases_5580_word_probabilities_exact": true,
+    "all5580_prefixes_147_rows_180_mass_identities_exact": true,
+    "all32_fixtures_typed_limits_underflow_retention_pass": true,
+    "operational_producer300_independent900_peak1GiB": true
+  },
+  "joint_qualification_pass": true,
+  "fits": 3,
+  "fit_pairs": 13,
+  "fit_alignment_paths_enumerated": 124,
+  "cases": 1395,
+  "word_probabilities": 5580,
+  "prefix_probabilities": 5580,
+  "labelled_complete_edit_paths": 160827,
+  "effective_rows": 147,
+  "mass_identities": 180,
+  "scientific_fixtures": 32,
+  "independent_explicit_alignment_edit_paths_source_counts_no_probability_import": true,
+  "numerical_seconds": 12.006803800002672,
+  "prior_unique_hash_checks": 36612,
+  "total_seconds": 56.35879189998377
+}

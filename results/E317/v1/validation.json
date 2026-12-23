@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all692_global_modes_support_jointmass_exact_E314": true,
+    "all70048_template_path_prefix_constraint_and_tree_proofs_valid": true,
+    "all24_fixtures_two_searchlimits_and_template_limit_valid": true,
+    "operational_900seconds_1GiB": true
+  },
+  "joint_qualification_pass": true,
+  "cases": 692,
+  "exact_original_terms": 70048,
+  "labelled_paths": 8312,
+  "labelled_templates": 1640,
+  "original_prefix_joint_bound_checks": 415604,
+  "guaranteed_rule_subset_checks": 117774,
+  "constrained_source_checks": 680,
+  "search_prefix_bound_checks": 2582,
+  "scientific_fixtures": 24,
+  "deliberate_searchlimits": 2,
+  "independent_no_producer_template_source_constraint_bound_search_import": true,
+  "all_templates_summed_no_producer_partialsum_shortcut": true,
+  "template_sum_not_evidence_or_wordmass": true,
+  "numerical_seconds": 20.06254899999476,
+  "prior_unique_hash_checks": 35260,
+  "total_seconds": 59.349851399994805
+}

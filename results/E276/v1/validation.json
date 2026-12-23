@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "verifier_sha256": "587cca6513b3ac93c37cb60bb41310c294f22f7d2c6e9ec72e01d09f46aae334",
+  "fixtures": 16,
+  "independent_matrix_entries": 72,
+  "independent_unordered_pairs": 30,
+  "order_records": 1440,
+  "adjacent_pair_terms": 7200,
+  "reversal_checks": 1440,
+  "all_profiles_order_scores_optimizer_ties_and_predictions_exact": true,
+  "not_published_curve_replication": true,
+  "no_native_or_chronology_or_semantics_claim": true,
+  "prior_unique_hash_checks": 33395,
+  "seconds": 36.591562300003716
+}

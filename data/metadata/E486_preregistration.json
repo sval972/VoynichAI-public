@@ -1,0 +1,114 @@
+{
+  "frozen_utc": "2026-10-13T02:20:08.908729+00:00",
+  "bindings": {
+    "experiments/E486_SUPPORTED_HISTORICAL_DERIVATIVES_PROTOCOL.md": "3da675fc1892d901bdd85b912d0523f7cbf5a44a8852e6bfb9eebb48cfa7bf3b",
+    "tools/E486_derivative_request.py": "5d120d16f8014dec5ab083dc8ac9617a21e1c3973a0487bbffcae189b1013817",
+    "tests/test_E486_derivative_request.py": "cb2b151ffa5d57352654b2047c15666898006c96cff7336a1fb55520900dd68a",
+    "tools/register_E486_derivatives.py": "aef963b14c30e266cc2e421393468743d4abf0086ee22876273090ea87d553cd",
+    "tools/acquire_E486_derivatives.py": "e6f9de03fa68250b0a056d3d1cb0057a6fbb40462fcf5ccbeb0bf417cbc9381a",
+    "tools/verify_E486_derivatives.py": "e7bdf7763cc2093a6cdbcd1ff8e07fb0fde8487a0586b87fb0e2273c95758e1c",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "tests/test_E464_capped_metadata.py": "04163b7ffa20dc5cfc8e87be59fa2734fb242a2c4f494acb53136f54b7248eac",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E484/v1/selections.json": "31f5fcb53dfebca4cf95cbd2bd94502d68f78b6e13767b4fca0d1655f02293c6",
+    "results/E485/retention_validation.json": "fc399bfa8cbe0c3ca0e4b41459bb09b3a1d637d72b53667add7d8f716454c724",
+    "data/raw/E485_Indic_leaves/case0_info.json": "ce9aa5dabbd36380dc22287ac6983543b880766ceb6da94da2ac40004a0e5ec4",
+    "data/raw/E485_Indic_leaves/case1_info.json": "966f84a2b9ed0c79b30085dc1f0a7167f49a2cb078e5a96b96eff23e1fb123c0"
+  },
+  "selected": [
+    {
+      "case": 0,
+      "selection": {
+        "version": 2,
+        "canvas_count": 134,
+        "canvas_ordinal": 10,
+        "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/12d7922f-ef8d-4f3b-86f9-2faf0bd2cb87.json",
+        "label": "fol. 2r",
+        "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/12d7922f-ef8d-4f3b-86f9-2faf0bd2cb87",
+        "canvas_dimensions": [
+          8213,
+          7400
+        ],
+        "image_dimensions": [
+          8213,
+          7400
+        ],
+        "format": "image/jpeg",
+        "service": {
+          "@id": "https://iiif.bodleian.ox.ac.uk/iiif/image/12d7922f-ef8d-4f3b-86f9-2faf0bd2cb87",
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "profile": "http://iiif.io/api/image/2/level1.json"
+        },
+        "license": null,
+        "attribution": "<span>Photo: © Bodleian Libraries, University of Oxford. Terms of use: <a href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>. For more information, please see <a href=\"https://digital.bodleian.ox.ac.uk/terms/\">https://digital.bodleian.ox.ac.uk/terms/</a></span>"
+      },
+      "info_path": "data/raw/E485_Indic_leaves/case0_info.json",
+      "request": {
+        "url": "https://iiif.bodleian.ox.ac.uk/iiif/image/12d7922f-ef8d-4f3b-86f9-2faf0bd2cb87/full/4000,/0/default.jpg",
+        "source_dimensions": [
+          8213,
+          7400
+        ],
+        "derived_width": 4000,
+        "allowed_heights": [
+          3604,
+          3605
+        ],
+        "source_scale_exact": {
+          "numerator": 4000,
+          "denominator": 8213
+        },
+        "server_resampled": true
+      }
+    },
+    {
+      "case": 1,
+      "selection": {
+        "version": 2,
+        "canvas_count": 232,
+        "canvas_ordinal": 0,
+        "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/f0c1a23b-1eb2-4b2f-a8b8-903f833c8dcb.json",
+        "label": "1r",
+        "image_url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f0c1a23b-1eb2-4b2f-a8b8-903f833c8dcb",
+        "canvas_dimensions": [
+          11096,
+          6756
+        ],
+        "image_dimensions": [
+          11096,
+          6756
+        ],
+        "format": "image/jpeg",
+        "service": {
+          "@id": "https://iiif.bodleian.ox.ac.uk/iiif/image/f0c1a23b-1eb2-4b2f-a8b8-903f833c8dcb",
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "profile": "http://iiif.io/api/image/2/level1.json"
+        },
+        "license": null,
+        "attribution": "<span>Photo: © Bodleian Libraries, University of Oxford. Terms of use: <a href=\"https://creativecommons.org/licenses/by-nc/4.0/\">CC BY-NC 4.0</a>. For more information, please see <a href=\"https://digital.bodleian.ox.ac.uk/terms/\">https://digital.bodleian.ox.ac.uk/terms/</a></span>"
+      },
+      "info_path": "data/raw/E485_Indic_leaves/case1_info.json",
+      "request": {
+        "url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f0c1a23b-1eb2-4b2f-a8b8-903f833c8dcb/full/4000,/0/default.jpg",
+        "source_dimensions": [
+          11096,
+          6756
+        ],
+        "derived_width": 4000,
+        "allowed_heights": [
+          2435,
+          2436
+        ],
+        "source_scale_exact": {
+          "numerator": 4000,
+          "denominator": 11096
+        },
+        "server_resampled": true
+      }
+    }
+  ],
+  "max_requests": 2,
+  "maximum_bytes": 33554432,
+  "maximum_seconds": 120,
+  "manual_views": 0
+}

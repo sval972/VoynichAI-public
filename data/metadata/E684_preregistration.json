@@ -1,0 +1,45 @@
+{
+  "utc": "2026-10-15T20:47:45.161973+00:00",
+  "bindings": {
+    "experiments/E684_EARLIER_ANSWER_PRIOR_RANKING_PROTOCOL.md": "675d2575cfcd2aea8d9cd0f041d8e39b631e021b47769fa118b57f9dfd5edddc",
+    "tools/register_E684_prior_ranking.py": "7d63918b7f841ece7c88add8bfe4a1d2f02466ecd1c0cf2f0bb38090cb6642bf",
+    "results/E683/report_artifact_manifest.json": "2ab09d407084a3ec276bd5b8f816e940f6ddc35460eca7097bd49db833daf56b",
+    "results/E683/v1/SOURCE/all_body_line_lattices.jsonl.gz": "5c5583f2d0d1755b2b409f9ce4f9af13dff1bc84f256ad01bc2757493260b395",
+    "results/E683/v1/SOURCE/supplied_code_relation.json": "895e16a07ac0130fae764d590aa5b5f95ba7c53a265b24a3ec3cc766e8a014a1",
+    "results/E683/v1/SOURCE/conditional_relation_manifest_copy.json": "3cf106efbd707aabfe47b328b1d6099b2bba4fccedfd4fb41ab51233e4d46846",
+    "results/E674/v1/SOURCE/source_alignment.jsonl.gz": "0e2d2e7c21b20377e8e64c11182295af5b360228af71c1054edcd8abf7db231c",
+    "results/E675/v1/INPUT/all_body_pair_count_ledger.jsonl.gz": "00ccca1d3ed2c05065e4b9526d54600662bf6ccc2cd6acd5f478a09abd1d293d",
+    "src/statistics/answer_count_projection.py": "680e0516455d73daf0bb1d9db77dd9d250d80978b85e08fffdc87504957e6da9",
+    "tools/E678_independent_supplied.py": "a7c679ec4ae81acd5d288297026387f9663e4b36149d7e971886f8a97b93af25"
+  },
+  "before_prior_implementation_or_training": true,
+  "model_train_page_ids": [
+    1,
+    73
+  ],
+  "model_probe_page_ids": [
+    74,
+    105
+  ],
+  "work_role": "AUTHENTIC_CIPHER_CONTROL_DEVELOPMENT_ENTIRE_WORK",
+  "designer_exposed_not_blind_validation": true,
+  "models": [
+    {
+      "model_id": "U0",
+      "order": 0
+    },
+    {
+      "model_id": "M2",
+      "order": 2
+    }
+  ],
+  "pseudocount_numerator": 1,
+  "pseudocount_denominator": 10,
+  "answer_view": "LETTER_LITERAL_FOLD_V1",
+  "qualification_cases": 1024,
+  "seed": 684,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E684_STOP_AFTER_CURRENT_LINE",
+  "no_rule_or_native_key_learning": true
+}

@@ -1,0 +1,22 @@
+{
+  "status": "complete_pending_independent_audit",
+  "exact_full_output_equivalences": 17199,
+  "cap_controls": 160,
+  "censored_by_budget": {
+    "root": 32,
+    "node": 18,
+    "time": 32,
+    "work": 5,
+    "solution": 5
+  },
+  "fixtures": 7,
+  "predictions": {
+    "B1": "PASS",
+    "B2": "PASS",
+    "B3": "PASS",
+    "B4": "PASS",
+    "B5": "PASS"
+  },
+  "no_native_or_comparative_values": true,
+  "seconds": 2.501673499995377
+}

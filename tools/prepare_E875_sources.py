@@ -1,0 +1,16 @@
+from pathlib import Path
+import sys,json,hashlib
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E844_io import read,write,sha,now
+a=read('results/E874/v1/independent_audit.json');assert a['P1']=='CURRENT_NONCACHE_PAYLOAD_INVENTORY_READY' and a['prediction_complete_overlay_and_known30'] and a['projection']['fixed_overlay_match'];old=read('data/metadata/E870_preregistration.json');v=a['projection'];index={Path(f['path']).as_posix().casefold():f for f in v['unique_files']};profiles=old['profiles'];primary=[]
+for target in old['primary_imports']:
+ matches=[p for p in profiles if p['name']==target['distribution']];assert len(matches)==1;p=matches[0];path=(Path(p['direct_site'])/target['module']/'__init__.py').resolve();entry=index[path.as_posix().casefold()];assert any(r['resolved_path']==path.as_posix() and not r['excluded_generated_bytecode'] for row in v['profiles'] if row['name']==p['name'] for r in row['rows']);assert hashlib.sha256(path.read_bytes()).hexdigest()==entry['SHA256']
+ primary.append(dict(**target,version=p['version'],expected_path=path.as_posix(),bytes=entry['bytes'],SHA256=entry['SHA256']))
+for p in profiles:
+ for label in ['METADATA','RECORD']:assert hashlib.sha256(Path(p[label+'_path']).read_bytes()).hexdigest()==p[label+'_SHA256']
+assets=[]
+for name,expected,n in [('open_clip/bpe_simple_vocab_16e6.txt.gz','924691ac288e54409236115652ad4aa250f48203de50a9e4722a6ecd48d6804a',1356917),('open_clip/model_configs/ViT-B-16.json','66d48767ab11591f4af2d2d1bf21845c3f2bea17ac70e0989991ff166a53ae52',294)]:
+ path=(R/old['ordered_direct_sites'][0]/name).resolve();entry=index[path.as_posix().casefold()];assert entry['bytes']==n and entry['SHA256']==expected and hashlib.sha256(path.read_bytes()).hexdigest()==expected;assets.append(dict(name=name,path=path.as_posix(),bytes=n,SHA256=expected))
+digest=hashlib.sha256(json.dumps(v['unique_files'],sort_keys=True,separators=(',',':'),ensure_ascii=True).encode('ascii')).hexdigest();assert digest=='680b34d1f5ea00544ccab819b403e5a8701b099fcbec1ce320570e78df92e95f'
+write('data/metadata/E875_source_preparation.json',dict(utc=now(),before_registration_implementation_or_target_imports=True,profiles=profiles,primary_imports=primary,ordered_direct_sites=old['ordered_direct_sites'],ordered_canonical_sites=[(R/p).resolve().as_posix() for p in old['ordered_direct_sites']],assets=assets,inventory_source='results/E874/v1/independent_audit.json',inventory_source_SHA256=sha('results/E874/v1/independent_audit.json'),canonical_unique_index_SHA256=digest,current_existing_byte_snapshot_not_publisher_integrity=True,all_41_declared_mismatch_rows_preserved_cause_UNKNOWN=True,known_priors='E874complete31profiles/15773paths/4784073126bytes/fixedE869overlay/known30retained; E861four numeric packages imported previously, not new seven overlay targets. E860static asset structure only; E870/E872originalpartials unchanged. E873draft condition NOTMET/unregistered; a new applicable runtime protocol required.',no_target_imports_gzip_expansion_prompt_encoding_or_model_construction=True))
+print(json.dumps(dict(status='SOURCES_PREPARED',primary_imports=len(primary),profiles=len(profiles),assets=len(assets),no_target_imports=True)))

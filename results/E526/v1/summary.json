@@ -1,0 +1,12 @@
+{
+  "status": "SCHEMA_PREFIX_ONLY_READY",
+  "members": 160,
+  "logical_bytes": 4807748,
+  "selected_member": "digipal_project/archetype.sql",
+  "no_native_rows_or_pixels_decoded": true,
+  "prefix_bytes": 146752,
+  "boundary": "STOP_BEFORE_SQL_DATA_WORD",
+  "boundary_keyword": "COPY",
+  "tables": 140,
+  "body_seconds": 27.95760500000324
+}

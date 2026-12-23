@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-01T02:41:12.642738+00:00",
+  "protocol": "experiments/E109_boundary_literature_protocol_v1.md",
+  "sha256": "13fbc1016d13dd41bc65c9dd435c906367ba8948d5cce011567d05ffd58e29c0",
+  "input_hashes": {
+    "results/E108/report_artifact_manifest.json": "f29a3646208e2864137f23d5f1879b5e3cb512b2d309453063fabafa86946a06",
+    "results/E069/report_artifact_manifest.json": "d4616bef152f66730ed24de7fe3984418784051ed738d5cd4361ff978ff29ecc",
+    "data/raw/E069_sources/units_v1_source.payload": "850ab5ba7ec7b8e2238a56bc3f55e984dad7ae3ded471a6ba5e9a0a4d481e29b",
+    "results/E069/v1/arxiv_inventory.json": "77b003a93f56a8200f28910261dea094a34e6d237323bfe18e2db42dc5e154c5",
+    "data/raw/L001_sources/ROOT_Bowern_Lindemann_2020_preprint.pdf": "93849ea2ad200c5dace77d076701e950f38730b0c86810d138559b0f1aedd8bc",
+    "data/raw/E080_sources/W11-1511.pdf": "842e285c544bffefc1eefa58704cbde6a5e93f0706542dc6a67d374f2c7da599",
+    "data/metadata/L001_root_source_manifest.json": "cb50b92ed776122d606c1c4421d40e0ac5eef903c2092352a737f6e98cfa5979",
+    "data/metadata/E069_source_manifest.json": "62e0fdede0695cc00dd32cb6416f94647cf8e26804911c6d2e19f74e11e0ea71",
+    "data/processed/E069/source_reading/analysis/reproduce_selfcitation_control.py": "005eef529b314aabb917273bdd906d1cc3aff42ab348ff1b73445d494f6e84d9",
+    "data/processed/E069/source_reading/analysis/reproduce_edge_order.py": "dc021e2ee1355faef77d9cceabc24687abdb7c44157ebdb25dfdfb21658da34c"
+  },
+  "prior_unique_hash_checks": 6724,
+  "limits": {
+    "search_queries": 12,
+    "page_opens": 16,
+    "http_attempts": 12,
+    "per_file_bytes": 26214400,
+    "total_bytes": 83886080
+  },
+  "main_holdout_used": false
+}

@@ -1,0 +1,42 @@
+{
+  "utc": "2026-10-17T16:28:01.012952+00:00",
+  "before_implementation_and_calculation": true,
+  "cases": [
+    {
+      "id": "M_e_r",
+      "initial": "M",
+      "vowel": "e",
+      "final": "r",
+      "mode": "GENERAL_CVC"
+    },
+    {
+      "id": "M_o_r",
+      "initial": "M",
+      "vowel": "o",
+      "final": "r",
+      "mode": "GENERAL_CVC"
+    }
+  ],
+  "source_cases_known": true,
+  "symbolic_input_not_spelling_parser": true,
+  "source_views": 0,
+  "full_encoder": "NOT_READY",
+  "bindings": {
+    "experiments/E811_WILLIS_TWO_CVC_DERIVATIONS_PROTOCOL.md": "a59bfacdf0172501a27cc62946c08c46f675c52d22f394aac61d0db1d9c91cfc",
+    "reports/E810_WILLIS_CVC_TRANSCRIPTION_REPORT.md": "5814e189f4c689dff223ade5c0b9950908c3b091e1253cd70372afec4a1fcad0",
+    "results/E810/v1/observations/transcription_decision.json": "7be778f1ac84adeab6ed5ddc5f04dd210f898d1dc2c7f63f038ed40c8d2a2dd4",
+    "results/E810/v1/independent_audit.json": "b0b59e7af3163991024ad3eeb42280e79fee93cf852fa9308dbe3e0dc045bc5a",
+    "data/metadata/E810_exposure_log.json": "cd63cd6a0b32e9b16e7ec0ea9291ed160c0adcaef071c67d4590fcdef5af0940",
+    "results/E810/report_artifact_manifest.json": "3526cf1d5a853a3c0799524d64f9d4c2967ba6c3a832233b9d94b16a11a2f93c",
+    "reports/E809_WILLIS_REMAINING_INSTRUCTIONS_REPORT.md": "b0a697c2980f87acd902e9b16654a5478766a061278df2f7b72fee4e786555aa",
+    "results/E810/v1/observations/09_observation.json": "a096b1465220b2b2e69595576b0e93fc945501a125098ec71a66756d7feb6226",
+    "results/E810/v1/observations/12_observation.json": "292eba3a1b227179302539b004eaa624e04acc14324a46a21d8d977263548590",
+    "results/E810/v1/observations/14_observation.json": "eb70a231a5c69678dee385de46b7feaa1f3a130002c509f3998ce973fd81196e",
+    "results/E810/v1/observations/15_observation.json": "b954d58d62f23fe7b28dd94bacdc6c831f0128532fb916de42665f999c826e0c",
+    "results/E810/v1/observations/16_observation.json": "49e3914f26dfff8baf3471a45c7b78b2c661a52d6c54061a5940d0b81e268a36",
+    "results/E807/v1/observations/12_observation.json": "337ce32ec72bbda7509872975e8f330fc8a0c7a6432f7f3185049896e9459d8f",
+    "results/E807/v1/observations/14_observation.json": "81d42d7e929dc49698dc243f1e67bbe8fb11a86f2abf07393a71aa0070744871",
+    "results/E807/v1/observations/15_observation.json": "bbd3dc32e84dc17b6be890a441ca43efceb8c60370cb351ed47a59ca30d9d23c",
+    "results/E807/v1/observations/16_observation.json": "d42c438dce4058cb0ea1529adc690bc19dbce844179b7f2373fff2519e7ed3d7"
+  }
+}

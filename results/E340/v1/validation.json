@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "predictions": {
+    "original_identity_and_prefit20pairs_in3groups_both_witnesses": true,
+    "all_original_references_fit_counts_exact_probabilities_10_fixtures": true,
+    "postfit20matched_pairs_in3groups_both_witnesses": true,
+    "LOCAL_gain_over_ENDING_and_POOL_gt005_both_weightings_witnesses": false,
+    "operational_producer900_independent1800_peak1GiB": true
+  },
+  "joint_native_contrast_pass": false,
+  "pre_fit_support_pass": true,
+  "post_fit_support_pass": true,
+  "threshold_ambiguous": false,
+  "original_pairs": 1602,
+  "models": 8,
+  "evaluation_pairs": 1602,
+  "word_probabilities": 8010,
+  "scientific_fixtures": 10,
+  "all_original_groups_retained": true,
+  "independent_sorted_locus_boundaries_and_backwards_probabilities_no_producer_pair_or_probability_import": true,
+  "no_fresh_generalization_or_copying_inference": true,
+  "numerical_seconds": 47.61553150002146,
+  "prior_unique_hash_checks": 37438,
+  "total_seconds": 91.95897159999004
+}

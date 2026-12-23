@@ -1,0 +1,93 @@
+{
+  "overall": {
+    "paragraphs": 2961,
+    "characters": 3896308,
+    "eligible_paragraphs": 1436,
+    "eligible_characters": 775679,
+    "eligible_paragraph_fraction": 0.4849712934819318,
+    "eligible_character_fraction": 0.19908051416879774,
+    "excluded_paragraphs": 1525,
+    "reasons": {
+      "literal_angle": 694,
+      "literal_square": 1265,
+      "explicit_annotation": 1
+    },
+    "empty_paragraphs": 0
+  },
+  "books": {
+    "/TEI[1]/text[1]/body[1]/div[1]": {
+      "paragraphs": 273,
+      "characters": 585422,
+      "eligible_paragraphs": 123,
+      "eligible_characters": 108045,
+      "eligible_paragraph_fraction": 0.45054945054945056,
+      "eligible_character_fraction": 0.18455917269935193,
+      "excluded_paragraphs": 150,
+      "reasons": {
+        "literal_angle": 50,
+        "literal_square": 132
+      },
+      "empty_paragraphs": 0
+    },
+    "/TEI[1]/text[1]/body[1]/div[2]": {
+      "paragraphs": 817,
+      "characters": 576990,
+      "eligible_paragraphs": 333,
+      "eligible_characters": 101133,
+      "eligible_paragraph_fraction": 0.40758873929008566,
+      "eligible_character_fraction": 0.17527686788332553,
+      "excluded_paragraphs": 484,
+      "reasons": {
+        "literal_square": 408,
+        "literal_angle": 201,
+        "explicit_annotation": 1
+      },
+      "empty_paragraphs": 0
+    },
+    "/TEI[1]/text[1]/body[1]/div[3]": {
+      "paragraphs": 835,
+      "characters": 1652894,
+      "eligible_paragraphs": 368,
+      "eligible_characters": 258987,
+      "eligible_paragraph_fraction": 0.4407185628742515,
+      "eligible_character_fraction": 0.15668699868231115,
+      "excluded_paragraphs": 467,
+      "reasons": {
+        "literal_square": 375,
+        "literal_angle": 277
+      },
+      "empty_paragraphs": 0
+    },
+    "/TEI[1]/text[1]/body[1]/div[4]": {
+      "paragraphs": 536,
+      "characters": 785339,
+      "eligible_paragraphs": 326,
+      "eligible_characters": 191056,
+      "eligible_paragraph_fraction": 0.6082089552238806,
+      "eligible_character_fraction": 0.24327838041915656,
+      "excluded_paragraphs": 210,
+      "reasons": {
+        "literal_square": 154,
+        "literal_angle": 128
+      },
+      "empty_paragraphs": 0
+    },
+    "/TEI[1]/text[1]/body[1]/div[5]": {
+      "paragraphs": 500,
+      "characters": 295663,
+      "eligible_paragraphs": 286,
+      "eligible_characters": 116458,
+      "eligible_paragraph_fraction": 0.572,
+      "eligible_character_fraction": 0.3938876355851087,
+      "excluded_paragraphs": 214,
+      "reasons": {
+        "literal_square": 196,
+        "literal_angle": 38
+      },
+      "empty_paragraphs": 0
+    }
+  },
+  "model_ready": false,
+  "main_holdout_used": false,
+  "scope": "Decoded characters including whitespace; structure-only diagnostic, not lexical eligibility or representative corpus coverage."
+}

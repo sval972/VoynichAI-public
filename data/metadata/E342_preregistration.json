@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-10-08T18:22:22.954127+00:00",
+  "protocol": "experiments/E342_conditional_edit_expected_counts_protocol.md",
+  "sha256": "89d562f55e65c43695624810ca26c07cfa3f93f88e6e76e5213298ef1ba1c44a",
+  "code": {
+    "src/statistics/conditional_edit_expected_counts.py": "d1596853de2c3b78619d784ea2c6c0cee9c106d1bfc15ef77ec0749d6efa0b34",
+    "tests/test_E342_conditional_edit_expected_counts.py": "c4652438ad4e2bdb0da95cd7911739dbd8ef355e58ec1797f546f8e0c9c29900",
+    "tools/E342_conditional_edit_spec.py": "31f03a7a7e8ce967e51f9bfddb4653a420e68b2e1ad5c541f5d14084729e3ddd",
+    "tools/E342_enumeration_reference.py": "7d09ad0681b07e876592ab6730f6346983feb14cb788d80da838fef6e20b214a",
+    "tools/run_E342_conditional_edit_expected_counts.py": "1c49654c38e6f2cccc346be9a334603c320354e267b9d6e8b49797006e533280",
+    "tools/verify_E342_conditional_edit_expected_counts.py": "e9951379519141e50ca9fc272c2f3eb1e6816eba8d2eae66c447a145c17a5141",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "inputs": {
+    "reports/E336_CAUSAL_TOKEN_EDIT_QUALIFICATION_REPORT.md": "ecc92e432641d0e77ee3b6e1949c47c7dfc48cc5cb9ba12cc09438fb31463fff",
+    "reports/E340_LIMITED_NATIVE_CAUSAL_CONTEXT_REPORT.md": "982148b9f686b6ea8dff9fe0e03580cb3a43deb0c66423bc100c4a1cdc0ff01d",
+    "reports/LR028_STOCHASTIC_EDIT_ESTIMATION_METHOD_REVIEW.md": "1a79b078eccef2c50452c76e45b977ae816731bfa8807e7c5bcea4f47f7e4f56",
+    "reports/LR030_MULTI_SYMBOL_UNIT_PREPRINT_REVIEW.md": "07458bfd70866e02ca7124f2e507061d861e0227f999f8836700a959efc20aea"
+  },
+  "python": "3.12.14",
+  "before_qualification_outcomes": true,
+  "no_corpus_native_or_language_access": true,
+  "qualification_only_no_global_optimum": true
+}

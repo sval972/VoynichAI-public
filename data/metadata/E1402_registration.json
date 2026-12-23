@@ -1,0 +1,30 @@
+{
+  "archive_cap_bytes": 4194304,
+  "bindings": {
+    "data/metadata/E1397_exposure_and_closure.json": "561b667ac9d04f3b2ee26a8ef4a831a5d4391a57a48af4dc27034e730c21742a",
+    "data/metadata/E1401_exposure_and_closure.json": "4e86ce137972ab418e57ea8ca97013d10ff2d38ed8ceab1e6312495362cc3037",
+    "experiments/E1402_MATCHED_LENGTH_UNITS_PROTOCOL.md": "d60c0f92a23f1795dfd7b51344c493f77506a8b397cdb100057341400275619a",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1386.py": "bb62f3ff2d3c82de4bb851bf007219c9b746e8bb02c3b7d4e7566650dd459526",
+    "tools/E1397.py": "4281f7f4c5c5fea4e3f40a1c7dea531a5aa57b10a7676af283a30f016ad23f43",
+    "tools/E1401.py": "6566d63147c0c93f7da833544056858ddf39f4859c22fa4c0f3610a93e24416b",
+    "tools/E1402.py": "9079d149e273cc6ae5561dd74ec6d2512d9acfb2caaa92f59813fb9d4c3a6bae"
+  },
+  "lane": "TRAIN matched length units",
+  "passes_per_phase": 2,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1397/auditor.json.gz": "8e3eafccf00eb8f0caa58e0a4a9c7a7b361e330ff7bb0413e240f903d70d553f",
+      "results/E1401/auditor.json.gz": "e99ea984645023e177e4bda2b321008bd0ab4589e781ebddd2b7f22d42614a33"
+    },
+    "producer": {
+      "results/E1397/producer.json.gz": "8d484338f38d0dd6d5f1b5b5fe1015e219541a177389c56430cea83f45a5c97e",
+      "results/E1401/producer.json.gz": "b5eae8bab35c360775c9e056a2bca33b4ef439ed643f753aa5860adeb47281ae"
+    }
+  },
+  "study": "E1402",
+  "wall_seconds_per_phase": 90
+}

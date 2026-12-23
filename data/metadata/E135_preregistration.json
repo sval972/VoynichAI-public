@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-10-02T04:27:41.582777+00:00",
+  "protocol": "experiments/E135_image_annotation_protocol_v1.md",
+  "sha256": "3c293ca0b2e3d6fabde53b4ec7dac1ff41b849e3f76f96b4b561c0bb5bf455ff",
+  "inputs": {
+    "results/E134/report_artifact_manifest.json": "8f8481a159a9a1b99898249cd41730b74e9d00d8bf29151fbdf6938a76812ea4",
+    "results/E134/v1/crop_manifest.json": "3aaf647ab45935f150d241f53305f1f48bd6fbdf0c140c13147c3dfc2965c668",
+    "results/E123/v1/page_line_ledger.json": "8dd3b6f677d3263cfe853f096c9d9a75be11e326142e6f6888e2500eed8a0e90"
+  },
+  "code": {
+    "src/imaging/annotation.py": "0dc421e6bf93f720f92293be6b722932cc397b0d9e56fbe05c44a5f67e9b53ab",
+    "tests/test_image_annotation.py": "be9383df85a412fc26c4a0f37688c3f70140d35db0a430c29cac8a78454443d9"
+  },
+  "prior_unique_hash_checks": 7733,
+  "prediction": "source-linked overlap and both witnesses can be retained without certified truth labels",
+  "training_only": true,
+  "actual_annotations_frozen_before_render": true
+}

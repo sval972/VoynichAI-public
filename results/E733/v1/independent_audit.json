@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-16T17:46:12.568541+00:00",
+  "all_complete": true,
+  "P0": "PASS",
+  "diagnosed_blocks": 526,
+  "arcs_checked": 6802,
+  "positions_checked": 23784,
+  "matching_witnesses": 207,
+  "all319failures_mandatory_core_absent": true,
+  "changed_match_negatives_explained_by_prefix": 146,
+  "producer_helpers_imported": false,
+  "method": "Forward exact pathcount/position-sum semiring independent of producer forward/backward arcproducts; all ordered embeddings separately checked",
+  "limits": "Invariants of fixed supplied-form/rule relation, not generic boundary locality or historical annotation truth."
+}

@@ -1,0 +1,1646 @@
+{
+  "cases": [
+    {
+      "case": "overlap1_a",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2619,
+      "intervals": 2850,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "a",
+          "b"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_a",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2545,
+      "intervals": 2775,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "a",
+          "b"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_a",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2474,
+      "intervals": 2701,
+      "graph_routes": 1,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "a",
+          "b"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": true,
+        "exact_graph_routes": 1,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_b",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1841,
+      "intervals": 2016,
+      "graph_routes": 4,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "b",
+          "c"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 4,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_b",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1784,
+      "intervals": 1953,
+      "graph_routes": 4,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "b",
+          "c"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 4,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_b",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1728,
+      "intervals": 1891,
+      "graph_routes": 4,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "b",
+          "c"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 4,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_c",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1552,
+      "intervals": 1653,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "c",
+          "d"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_c",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1497,
+      "intervals": 1596,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "c",
+          "d"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_c",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1442,
+      "intervals": 1540,
+      "graph_routes": 1,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "c",
+          "d"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": true,
+        "exact_graph_routes": 1,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_d",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 996,
+      "intervals": 1128,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "d",
+          "e"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_d",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 956,
+      "intervals": 1081,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "d",
+          "e"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_d",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 914,
+      "intervals": 1035,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "d",
+          "e"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_e",
+      "overlap": 1,
+      "true_shared_pixels": 1,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1004,
+      "intervals": 1176,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "e",
+          "f"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_e",
+      "overlap": 2,
+      "true_shared_pixels": 5,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 961,
+      "intervals": 1128,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "e",
+          "f"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_e",
+      "overlap": 3,
+      "true_shared_pixels": 12,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 923,
+      "intervals": 1081,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "e",
+          "f"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_f",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1097,
+      "intervals": 1326,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "f",
+          "g"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_f",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1052,
+      "intervals": 1275,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "f",
+          "g"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_f",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1007,
+      "intervals": 1225,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "f",
+          "g"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_g",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1759,
+      "intervals": 2016,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "g",
+          "h"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_g",
+      "overlap": 2,
+      "true_shared_pixels": 1,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1697,
+      "intervals": 1953,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "g",
+          "h"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_g",
+      "overlap": 3,
+      "true_shared_pixels": 4,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1640,
+      "intervals": 1891,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "g",
+          "h"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_h",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1710,
+      "intervals": 1830,
+      "graph_routes": 1,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "h",
+          "i"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": true,
+        "exact_graph_routes": 1,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_h",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1651,
+      "intervals": 1770,
+      "graph_routes": 0,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": null,
+        "refused": true,
+        "reason": "NO_PATH",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 0,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": false,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_h",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1594,
+      "intervals": 1711,
+      "graph_routes": 0,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": null,
+        "refused": true,
+        "reason": "NO_PATH",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 0,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": false,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_i",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1237,
+      "intervals": 1326,
+      "graph_routes": 1,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "i",
+          "k"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": true,
+        "exact_graph_routes": 1,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_i",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1183,
+      "intervals": 1275,
+      "graph_routes": 0,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": null,
+        "refused": true,
+        "reason": "NO_PATH",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 0,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": false,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_i",
+      "overlap": 3,
+      "true_shared_pixels": 9,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1134,
+      "intervals": 1225,
+      "graph_routes": 0,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": null,
+        "refused": true,
+        "reason": "NO_PATH",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 0,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": false,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_k",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1557,
+      "intervals": 1711,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "k",
+          "l"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_k",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1500,
+      "intervals": 1653,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "k",
+          "l"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_k",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1449,
+      "intervals": 1596,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "k",
+          "l"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_l",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2441,
+      "intervals": 2556,
+      "graph_routes": 4,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "l",
+          "m"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 4,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_l",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2368,
+      "intervals": 2485,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "l",
+          "m"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_l",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2296,
+      "intervals": 2415,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "l",
+          "m"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_m",
+      "overlap": 1,
+      "true_shared_pixels": 2,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1903,
+      "intervals": 2016,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "m",
+          "n"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_m",
+      "overlap": 2,
+      "true_shared_pixels": 7,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1837,
+      "intervals": 1953,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "m",
+          "n"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_m",
+      "overlap": 3,
+      "true_shared_pixels": 17,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1776,
+      "intervals": 1891,
+      "graph_routes": 1,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "m",
+          "n"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": true,
+        "exact_graph_routes": 1,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_n",
+      "overlap": 1,
+      "true_shared_pixels": 3,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1009,
+      "intervals": 1128,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "n",
+          "o"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_n",
+      "overlap": 2,
+      "true_shared_pixels": 10,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 966,
+      "intervals": 1081,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "n",
+          "o"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_n",
+      "overlap": 3,
+      "true_shared_pixels": 20,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 922,
+      "intervals": 1035,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "n",
+          "o"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_o",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1431,
+      "intervals": 1596,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "o",
+          "p"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_o",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1383,
+      "intervals": 1540,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "o",
+          "p"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_o",
+      "overlap": 3,
+      "true_shared_pixels": 3,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1330,
+      "intervals": 1485,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "o",
+          "p"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_p",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 1879,
+      "intervals": 2145,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "p",
+          "q"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_p",
+      "overlap": 2,
+      "true_shared_pixels": 1,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1824,
+      "intervals": 2080,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "p",
+          "q"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_p",
+      "overlap": 3,
+      "true_shared_pixels": 3,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1767,
+      "intervals": 2016,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "p",
+          "q"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_q",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2908,
+      "intervals": 3160,
+      "graph_routes": 5,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "q",
+          "r"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 5,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_q",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2841,
+      "intervals": 3081,
+      "graph_routes": 4,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "q",
+          "r"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 4,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_q",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2773,
+      "intervals": 3003,
+      "graph_routes": 4,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "q",
+          "r"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 4,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_r",
+      "overlap": 1,
+      "true_shared_pixels": 4,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 2055,
+      "intervals": 2278,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "r",
+          "s"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_r",
+      "overlap": 2,
+      "true_shared_pixels": 10,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1997,
+      "intervals": 2211,
+      "graph_routes": 1,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "r",
+          "s"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": true,
+        "exact_graph_routes": 1,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_r",
+      "overlap": 3,
+      "true_shared_pixels": 17,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1933,
+      "intervals": 2145,
+      "graph_routes": 0,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": null,
+        "refused": true,
+        "reason": "NO_PATH",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 0,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": false,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_s",
+      "overlap": 1,
+      "true_shared_pixels": 2,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1650,
+      "intervals": 1953,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "s",
+          "t"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_s",
+      "overlap": 2,
+      "true_shared_pixels": 5,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1585,
+      "intervals": 1891,
+      "graph_routes": 1,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "s",
+          "t"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": true,
+        "exact_graph_routes": 1,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_s",
+      "overlap": 3,
+      "true_shared_pixels": 10,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 1532,
+      "intervals": 1830,
+      "graph_routes": 0,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": null,
+        "refused": true,
+        "reason": "NO_PATH",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 0,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": false,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_t",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 3699,
+      "intervals": 3828,
+      "graph_routes": 4,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "t",
+          "u"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 4,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_t",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 3616,
+      "intervals": 3741,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "t",
+          "u"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_t",
+      "overlap": 3,
+      "true_shared_pixels": 1,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": false,
+      "patterns": 3536,
+      "intervals": 3655,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "t",
+          "u"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_u",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2946,
+      "intervals": 3081,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "u",
+          "x"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_u",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2870,
+      "intervals": 3003,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "u",
+          "x"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_u",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2799,
+      "intervals": 2926,
+      "graph_routes": 1,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "u",
+          "x"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": true,
+        "exact_graph_routes": 1,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_x",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2468,
+      "intervals": 2556,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "x",
+          "y"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_x",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2400,
+      "intervals": 2485,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "x",
+          "y"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_x",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 2334,
+      "intervals": 2415,
+      "graph_routes": 2,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "x",
+          "y"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 2,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_y",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 4453,
+      "intervals": 4560,
+      "graph_routes": 5,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "y",
+          "z"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 5,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_y",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 4359,
+      "intervals": 4465,
+      "graph_routes": 6,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "y",
+          "z"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 6,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_y",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 4270,
+      "intervals": 4371,
+      "graph_routes": 5,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "y",
+          "z"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 5,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap1_z",
+      "overlap": 1,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 5184,
+      "intervals": 5356,
+      "graph_routes": 4,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "z",
+          "a"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 4,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap2_z",
+      "overlap": 2,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 5087,
+      "intervals": 5253,
+      "graph_routes": 4,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "z",
+          "a"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 4,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    },
+    {
+      "case": "overlap3_z",
+      "overlap": 3,
+      "true_shared_pixels": 0,
+      "exclusive_column_split_possible": false,
+      "exclusive_pixel_ownership_possible": true,
+      "patterns": 4994,
+      "intervals": 5151,
+      "graph_routes": 3,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": [
+          "z",
+          "a"
+        ],
+        "refused": false,
+        "reason": "SUPPORTED_UNIQUE_SPELLING",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 3,
+        "not_physical_truth_or_translation": true
+      },
+      "correct_supported": true,
+      "wrong_supported": false
+    }
+  ],
+  "correct": 63,
+  "wrong": 0,
+  "refused": 6,
+  "seconds": 449.2640340999933
+}

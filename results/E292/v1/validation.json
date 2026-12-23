@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/verify_E292_inventory_resource.py": "3dbc6cb5648b7d3d1a4221079715b2df08a7559f59aad1ad49fee2778065d897",
+    "tools/register_E292_audit.py": "e4b971e5dc3da2d59c689408f1bdca65b7b6be695e655f45f437cd7a298bd455"
+  },
+  "independent_exact_reference_cases": 6086,
+  "scientific_fixtures": 31,
+  "cold_warm_complete_repeat_checks": 20,
+  "training_likelihood_checks": 20,
+  "complete_observation_probability_posterior_moment_checks": 6990,
+  "full_word_probability_posterior_checks": 749632,
+  "grouped_word_moment_checks": 259354,
+  "predictions": {
+    "all20_complete_exact_cold_warm_repeat": true,
+    "peak_working_set_lt1point5GiB": true,
+    "all_warm_fold_expectations_lt5seconds": true,
+    "producer_seconds_lt180": true
+  },
+  "joint_operational_pass": true,
+  "prior_unique_hash_checks": 34060,
+  "no_producer_probability_or_optimizer_kernel_in_reference": true,
+  "seconds": 118.60289289998764
+}

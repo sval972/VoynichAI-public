@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-16T17:42:01.210100+00:00",
+  "after_E732_outcomes": true,
+  "before_new_diagnostic_counts": true,
+  "not_prospective_prediction_or_refit": true,
+  "bindings": {
+    "experiments/E733_FROZEN_JUNCTION_INVARIANTS_PROTOCOL.md": "df7c001399a54210d5df99c9ed86d486154504ea10ab0c435fc7ce6a6c0d3bfe",
+    "tools/register_E733_invariants.py": "2968ea152c7c8a4bd1e39a4d4dbd6331560271df02dbeb1389b58d128638f9cb",
+    "results/E732/v1/block_consistency.jsonl.gz": "66def47b72246e4fd6f084a947d96f76563da9cfdd347f4afbd36664b7da7371",
+    "results/E732/v1/compiled_inventory.json": "1c9adca872aab41051faf076b609a27698452ffcac1634450d7c26bfe8a8b83c",
+    "results/E732/v1/summary.json": "a90af9f1bef3d479d07efc82b9de5cd56b58303fc29cc94c93bd224c94912476",
+    "results/E732/v1/independent_audit.json": "8d5bbac2526df7e7294ecf69518930dd7e9a31614c7ab5e2baff40a5b899b37e",
+    "results/E732/report_artifact_manifest.json": "8d982a580032ee0fcee55bd3c6e7cd14e3a49ba08126898bd4ad2b44ae21b18d",
+    "reports/E732_FIXED_RULE_ANNOTATION_CONSISTENCY_REPORT.md": "84f593e3d7b9649259292439f533ac1c73ac72b5e619c79d8a02d9443d3442df"
+  },
+  "ready_blocks": 526,
+  "changed_failures": 319,
+  "changed_matches": 147,
+  "max_nodes": 10000,
+  "max_arcs": 100000,
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864,
+  "no_old_predictions_changed": true
+}

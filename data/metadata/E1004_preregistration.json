@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-22T08:16:57.778024+00:00",
+  "protocol_path": "experiments/E1004_PINNED_COMMIT_TREE_REFERENCE_PROTOCOL.md",
+  "source_spec_path": "data/metadata/E1004_source_spec.json",
+  "before_implementation_and_request": true,
+  "primary_prediction": true,
+  "primary": "Reported pinned commit and same-repository tree-reference identity condition",
+  "bindings": {
+    "experiments/E1004_PINNED_COMMIT_TREE_REFERENCE_PROTOCOL.md": "93b9c473d8aa038332fa9cea6070dbb5d2f42a75af380f50680a31aa3ded3890",
+    "tools/register_E1004.py": "781f3440f760616a50bdd48e3dcb377ec1827d586924b8a7b9c4b33bb78879a9",
+    "data/metadata/E1004_commit_object_history.json": "8fac7998fecea428472ac5abbc5390bdd0ead129afbd365ff7a143238a538e18",
+    "data/metadata/E1004_pinned_tree_history.json": "367872046e5979dadbe108679269e1923d0df7084e26990a3976e22f6b2f8b8e",
+    "reports/RESEARCH_DECISION_AFTER_E1003.md": "220ef08e6040a543499f32092223640852faf0341599998eca187a8a3b9eec50",
+    "results/E1003/v1/independent_audit.json": "b481d87f19d0b3f9bf7da08c617c7d83e42613cbea81e8ed04dd9cdcac72fafd",
+    "data/metadata/E1003_code_freeze.json": "b917447e34923ce5fd23282182389a79b044d41b6c2a96335ebfa3727daec6be",
+    "data/metadata/E1003_exposure_log.json": "5c32cd1250fbd7ea7981ffcde3c3c292e404cbdb09dc143853ef980dc596078d",
+    "reports/E1003_CHARACTER_REPOSITORY_IDENTITY_REPORT.md": "444471b93aa04efb950332d36872ec9f26b85e7012e82996aa984901d85ec4dd",
+    "reports/E1002_CHARACTER_CONTROL_DOCUMENTARY_REPORT.md": "b1d50a2f181c564d040e7bfc99e0dc3c3efa6b9d64005a0a8757dcd64c62ba2c",
+    "data/metadata/E1002_exposure_log.json": "da36c9bef55afdfb27b44ca7de2de5e8765109febd1fbbe33461fb47ab7c0bc7",
+    "reports/E977_HUMAN_CONTROL_TREE_REPORT.md": "bf0b3334214a017da8f566dc9f6889f556336f42282bc869eafb106bfad2e1a6",
+    "logs/resume_20261019_checkpoint_219.json": "dc16ed61a93103cd09866faa5414ded6afaa1a82566e5aa58beb0a1e5f50e641",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "data/metadata/E1004_source_spec.json": "f6d60faf4eda78b2ba88834181d9d1164e453b0fd5f78bd6d0f7a86e0cdee4fa"
+  },
+  "local_input_hash_bindings": {},
+  "actor_seconds": 20,
+  "source_seconds": 50,
+  "scope_storage_cap": 67108864,
+  "reserve": 16777216,
+  "unused_tree_URI_history_not_a_registered_or_requested_scope": true,
+  "no_automatic_link_or_dataset_admission": true
+}

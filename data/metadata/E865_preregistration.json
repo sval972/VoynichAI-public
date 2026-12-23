@@ -1,0 +1,81 @@
+{
+  "utc": "2026-10-19T15:26:59.789760+00:00",
+  "before_implementation_or_GET": true,
+  "assets": [
+    {
+      "URL": "https://files.pythonhosted.org/packages/68/99/2018622d268f6017ddfa5ee71f070bad5d07590374793166baa102849d17/timm-0.9.16-py3-none-any.whl",
+      "filename": "timm-0.9.16-py3-none-any.whl",
+      "cap": 8388608,
+      "expected_size": 2249737,
+      "expected_SHA256": "bf5704014476ab011589d3c14172ee4c901fd18f9110a928019cac5be2945914"
+    },
+    {
+      "URL": "https://files.pythonhosted.org/packages/91/f8/dfa32d06cfcbdb76bc46e0f5d69c537de33f4cedb1a15cd4746ab45a6a26/ftfy-6.1.3-py3-none-any.whl",
+      "filename": "ftfy-6.1.3-py3-none-any.whl",
+      "cap": 8388608,
+      "expected_size": 53395,
+      "expected_SHA256": "e49c306c06a97f4986faa7a8740cfe3c13f3106e85bcec73eb629817e671557c"
+    },
+    {
+      "URL": "https://files.pythonhosted.org/packages/28/03/7d3c7153113ec59cfb31e3b8ee773f5f420a0dd7d26d40442542b96675c3/huggingface_hub-0.20.3-py3-none-any.whl",
+      "filename": "huggingface_hub-0.20.3-py3-none-any.whl",
+      "cap": 8388608,
+      "expected_size": 330096,
+      "expected_SHA256": "d988ae4f00d3e307b0c80c6a05ca6dbb7edba8bba3079f74cda7d9c2e562a7b6"
+    },
+    {
+      "URL": "https://files.pythonhosted.org/packages/c6/97/d159c32642306ee2b70732077632895438867b3b6df282354bd550cf2a67/sentencepiece-0.2.0-cp312-cp312-win_amd64.whl",
+      "filename": "sentencepiece-0.2.0-cp312-cp312-win_amd64.whl",
+      "cap": 8388608,
+      "expected_size": 991994,
+      "expected_SHA256": "7a673a72aab81fef5ebe755c6e0cc60087d1f3a4700835d40537183c1703a45f"
+    },
+    {
+      "URL": "https://files.pythonhosted.org/packages/7c/22/27ba66710dda4cdca147ad5d8666d9cf0e2035c0aecb5f4de4e6b0e1bc49/safetensors-0.4.2-cp312-none-win_amd64.whl",
+      "filename": "safetensors-0.4.2-cp312-none-win_amd64.whl",
+      "cap": 8388608,
+      "expected_size": 270711,
+      "expected_SHA256": "dcff0243e1737a21f83d664c63fed89d1f532c23fc6830d0427279fabd789ccb"
+    },
+    {
+      "URL": "https://files.pythonhosted.org/packages/fd/84/fd2ba7aafacbad3c4201d395674fc6348826569da3c0937e75505ead3528/wcwidth-0.2.13-py2.py3-none-any.whl",
+      "filename": "wcwidth-0.2.13-py2.py3-none-any.whl",
+      "cap": 8388608,
+      "expected_size": 34166,
+      "expected_SHA256": "3da69048e4540d84af32131829ff948f1e022c1c6bdb8d6102117aac784f6859"
+    }
+  ],
+  "max_GETs": 6,
+  "total_expected_entity_bytes": 3930099,
+  "total_deadline_seconds": 720,
+  "first_complete_source_refusal_terminal": true,
+  "remaining_on_refusal": "NOT_REQUESTED",
+  "prediction": "SIX_EXACT_EXPECTED_BYTES_AND_PYTHON_NATIVE_SHA256_AGREE",
+  "no_ZIP_parse_code_install_model_native": true,
+  "bindings": {
+    "experiments/E865_SIX_DEPENDENCY_WHEEL_BYTES_PROTOCOL.md": "71d04d76317ff3ab9c8279e622c69fdca3e3994b92799ba2d8094241abcb836f",
+    "tools/register_E865.py": "3f75f9389a5354c3e98db30c958d34a8bfb1cc2353e46da7cd43440467af85c7",
+    "tools/prepare_E865_source_history.py": "bc9fc490aa2dab209a4053a5c9aa165c9a3c572bb0ab35d6c06694b205d5a96b",
+    "data/metadata/E865_source_history_preparation.json": "315e0019ae04ea60ebe5fe9334befd5acbe56391ce54017e36e3a28112759657",
+    "logs/storage_resume_2026_10_03/OP_E865_history_v1.log": "59ba244dccbfe140ec18caf48ed917206fd4337341b88d4a8800a2cc65444386",
+    "logs/storage_resume_2026_10_03/OP_E865_history_v1_guard.json": "1400323ad84b0ff39d774b2b71dab47516fc2ab90089d08b406c963948ab9d8b",
+    "reports/LR162_PINNED_DEPENDENCY_METADATA_REPORT.md": "ec08bc80f40e38065aa518ee49d26e5a9184cf105b3fa0818b7527364310b195",
+    "results/LR162/v1/independent_audit.json": "7174db4190c10f26824526ace1fbc3f64c4fc42493f4fce61c6163e19530a8a5",
+    "reports/E864_STANDARD_TARGET_TAG_SELECTION_REPORT.md": "f3e37c49df2d408d8164457bd53b6548b4b1b4f96a6b2e51b84eafcf0366b56d",
+    "data/metadata/E864_exposure_log.json": "361028a526c327dc0bdb30968ef789247d2235428dc6338ef7d9ac62333ccef0",
+    "results/E864/v1/independent_audit.json": "43c64bdaaba002432de151746ca537bd4001aeb0766536a4cfdbb461e806b228",
+    "results/E864/report_artifact_manifest.json": "fac26f96bec7a37fccbc769570e22d266460bdc7f42eaaa5b4159ceaef1b6340",
+    "reports/E857_OPENCLIP_WHEEL_BYTE_ACQUISITION_REPORT.md": "56dfe85d2eb5e7fb69aac9e80e8735b2e7e4d9bca337e4c509718a4942c8a0ec",
+    "reports/E861_LOCAL_CPU_NUMERIC_READINESS_REPORT.md": "ade536000f1c8092b869c4ca2b1a1fd650e3721fc7adea0c6327d8bef4467c12",
+    "reports/E856_KNOWN_SOURCE_CONTROL_DESIGN_REPORT.md": "9cdfddcca3f6dd95431df5e977834fb4ab518f13984e15720c409be1b7bdc907",
+    "data/metadata/E855_process_partial.json": "02035a6c6a1c11698b0ba41d5c9dd52dc8bec072660d8fb79a7c272c057aa423",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "logs/resume_20261019_checkpoint_80.json": "172a940489e4790532ac0459343ef38e0d926be48c354a80fea5d48f530cf077",
+    "data/metadata/E865_source_history_00.json": "4ed93e35d639e92f46af8612d76b30976fab806fcb53a7aab5a8ffd4a9e76043",
+    "data/metadata/E865_source_history_01.json": "39bd8d9229caeb9a10f626132aefc22553c27fb67d12d7b456eb98ba5e88cdf4",
+    "data/metadata/E865_source_history_02.json": "37e40543a83430ba16a646ef5cd4804ddc6dcb8e3762f2ef75bbe664a10de98a",
+    "data/metadata/E865_source_history_03.json": "5e9d803b4dfa3e17040d9a069a52ae338672ffacb801a1d65afc29e9229a7f54",
+    "data/metadata/E865_source_history_04.json": "01cdb7ac81a53d80d184dd1c237add0e3a49c50704476b68fb36bfc827a5735d",
+    "data/metadata/E865_source_history_05.json": "56fb1911ac7234f1c43420d7554bc9cc2f5ec85f0696a85ca19d7a30af4454aa"
+  }
+}

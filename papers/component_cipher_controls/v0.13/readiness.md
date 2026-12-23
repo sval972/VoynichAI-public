@@ -1,0 +1,1 @@
+Internal unsubmitted/unpublished addendum. Source/number/scope audit pending. No external replication, novelty finding, source redistribution clearance or decipherment. Human authorship/responsibility and review remain unresolved.

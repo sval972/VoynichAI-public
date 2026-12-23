@@ -1,0 +1,1 @@
+PASS internal exact38newclaims/38displays,1001inheriteddefinitions unchanged, figure data/visual review and local links. Scoped selected inputs, not fresh global archive audit or external replication. Original pending draft/readiness preserved; unsubmitted/unpublished, no manuscript language or decipherment.

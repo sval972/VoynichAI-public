@@ -1,0 +1,35 @@
+{
+  "bindings": {
+    "data/metadata/E1172_IT_source_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1172_ZL_source_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/E1172_prefreeze_fixture_corrections.json": "f6c92b6fff331c4fded27145f9b5ec7158a3e234be2463aa54043bc174e0536f",
+    "data/metadata/E1172_qualification.json": "5b67ef37fbc494172640ae8ed1afcfd4a8924d5b9ea34d10be15caef35d2c576",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/20261031_CYCLE17_WORD_ANCHOR_DECISION.md": "4cefb93d921826385216503e49f4569fd9eebedc2cdc045df3b0d0f08707a524",
+    "experiments/E1172_WITHIN_WORD_ANCHOR_PROTOCOL.md": "772dbbf5904fbc07bbac4d01e8a87677b8656da232387213bacb83c1f473b21e",
+    "logs/research_run_20261026/E1172_scientific_checks.txt": "0761d716799b9b0e15585e3eacb6544482cce025facd106c7e6219df65fd6111",
+    "src/statistics/within_word_anchor.py": "028e4d04367a98cd1a87f32d6fc34e2d9d0ad776161504a369c8eb58af723aa2",
+    "tests/test_within_word_anchor.py": "d84ede91b871d07504d7a5362acc7aadf4c77ae8a67500ca90826187adb21f7f",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "tools/E1172.py": "741f9928811b27e12367fb5c9a2b5f8ea3093bd4da391d062264bcb341758389",
+    "tools/audit_E1141.py": "e84af606f07603f155f537e90b677bf5fd956393ed85656fd3c52ca0142c26b8",
+    "tools/prepare_E1172.py": "513862bf351daa1fff75940add1f9e28966d93124189aaaf5be27a6748925f1e"
+  },
+  "old_scopes_unchanged": true,
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "sources": {
+    "IT_EVA": [
+      "results/E1165/v1/IT_EVA/frame.json.gz",
+      "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b"
+    ],
+    "ZL_EVA": [
+      "results/E1165/v1/ZL_EVA/frame.json.gz",
+      "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+    ]
+  },
+  "status": "FROZEN_BEFORE_NEW_QUERY_ACCESS",
+  "study": "E1172"
+}

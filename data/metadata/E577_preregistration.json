@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-10-14T16:33:55.673971+00:00",
+  "before_census_or_candidate_selection": true,
+  "bindings": {
+    "experiments/E577_KNOWN_TRAIN_STRUCTURE_CENSUS_PROTOCOL.md": "f656a0f459e6239b144df2a9aebd46ed2c4ea8b5f0e9f5a29bc32d658351253d",
+    "src/statistics/known_word_structure.py": "05b1659bf991625e4b75689a59784e863c15867ba1a63ff0a50d64c9f399982a",
+    "tests/test_known_word_structure.py": "00ad14ad35350a91f131d54527cf3c64dfecc00aa0aa79a708a6aeb929a0a9c3",
+    "tools/register_E577_structure.py": "52cc576f9a5da94523da95a9a0a332f7e067c0ed7dc16e54760d2e1465014e5e",
+    "tools/run_E577_structure.py": "bf4a544b321d4dbb5a77437a40090627aee3d1d6b3accf235a05ea238e39b4a8",
+    "tools/freeze_E577_structure.py": "8c135c01cb3f982ebac4ccba861680967048981217a560d7b74cc3711bb54776",
+    "tools/verify_E577_structure.py": "41a3976abfdd291b186fd4399b68a9fa03c0f40759b94667dd0b3e46f981a8ce",
+    "tools/E468_unit_views.py": "0fa06a1b33fa8d98f784d09df1bc111692d829a9931395379e8a6f40a16c9913",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f",
+    "results/E576/v1/independent_refusal_audit.json": "f96e30699a8778bd97eec007d1f34895bf09b2a7061899e611683a4fbce332aa",
+    "results/E576/retention_validation.json": "84f6543ec7a9509163e1b4745f5091e5e850753b022ba93bff96d33cff18d641"
+  },
+  "max_unit_lengths": [
+    2,
+    3,
+    4,
+    6,
+    8
+  ],
+  "seed_index": 30,
+  "target_words": 4,
+  "active_cap": 8,
+  "max_seconds": 120,
+  "fixtures": 10,
+  "no_inference_or_new_text": true
+}

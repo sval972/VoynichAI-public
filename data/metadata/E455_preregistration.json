@@ -1,0 +1,44 @@
+{
+  "frozen_utc": "2026-10-09T14:46:02.145966+00:00",
+  "bindings": {
+    "experiments/E455_FIXED_WHOLE_PROCESSED_FRAME_PROTOCOL.md": "39b9e42d5a14388e62b1d4f3d234fceb47847e5bc943ca4eae6bf8387589ba31",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tests/test_affine_frame_registration.py": "fdde18f992086085677f8582c972f459697a4e9313e00210344d45cfacf2df04",
+    "tools/E447_reference_frames.py": "c2ae053462f39658f0eb8727ef81e87c7e3560d64519594d03df5eced6fdf053",
+    "tools/E442_image_frames.py": "d9385eb3bbd36dbc81909719a5373f1d46bc50e7a89e7fca8532331e8c1b035c",
+    "tests/test_E447_reference_frames.py": "4b179558312b51a8c17de18f090dd415e3e6fdb5401c19aa244dc760beeff596",
+    "tools/build_E455_entrypoints.py": "3fffb13979b4ae16246047d96200f63135ddd265983534663bc30395610266b8",
+    "tools/run_E455_whole_processed_frame.py": "1eba438ac3bb52af8f0f155171051b0e6a336d79dafbb789d50edb07c3c41dbe",
+    "tools/verify_E455_whole_processed_frame.py": "2c4929237a1b6d60ea0c5f31950214e7c45534e682bcef51a7bcb871a9add71f",
+    "tools/freeze_E455_outputs.py": "e116cdd7e915e110f39b4b2f272adde421e3086759c78afc7c3124f1fef15b9a",
+    "tools/register_E455_whole_processed_frame.py": "b6ac0b45ad066da2ef9c52007fe536c77ec658be25d13b2af884c031fbbdf977",
+    "data/raw/E454_TRAIN_whole_processed/whole_uv_candidate.jpg": "baa4f3a85bd1d12e04f58b2dbf38583dcbe18e463d487d2a146da437bbb41cad",
+    "data/raw/E436_TRAIN_frame/raw_candidate.jpg": "1a8d58339c9b0636ac8f471838caed1930eb85a693e6a475962d272755a17a6d",
+    "results/E454/v1/reference_binding.json": "d31ef2867d1cf5ee1eb86ff51b91cde5fa2e53464af36aaedc79372a0418e129",
+    "results/E454/retention_validation.json": "db6f85a86e6e2bec5a674e77ae7a5c83281515e54cf6ce288c28c1f4c077c82c",
+    "data/metadata/E441_OpenCV_runtime_v1.json": "4ff812889631d8d68103de1ffb6d71d5d5f33fe112dca402ca5677e1702a9e0e",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "source": {
+    "path": "data/raw/E454_TRAIN_whole_processed/whole_uv_candidate.jpg",
+    "size": [
+      2412,
+      2375
+    ]
+  },
+  "target": {
+    "path": "data/raw/E436_TRAIN_frame/raw_candidate.jpg",
+    "size": [
+      2412,
+      2375
+    ]
+  },
+  "maximum_working_side": 1536,
+  "minimum_cyclic_median_gap": 20,
+  "identity_probe_maximum_displacement": 2,
+  "maximum_views": 0,
+  "no_annotation_transfer": true
+}

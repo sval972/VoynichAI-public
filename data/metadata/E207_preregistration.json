@@ -1,0 +1,25 @@
+{
+  "experiment": "E207",
+  "frozen_utc": "2026-10-04T09:19:23.013757+00:00",
+  "protocol": "experiments/E207_collapsed_length_protocol_v1.md",
+  "sha256": "d01023943ff1de85e5d442090418b8d414c739bd68b9f4f76637b9f23bdb8bab",
+  "code": {
+    "src/imaging/ctc_expected_length.py": "7ad48402f19a929dfa3968872fc8c75bf94d2330ab2fb706daa570d2380b7714",
+    "tests/test_ctc_expected_length.py": "819a096f835449841a8bf2aa07b8a6714a8f836f9d48da9a7f1b5a6d15b44153",
+    "tools/run_E207_collapsed_length.py": "ef1376ef050dfae6408364dc666c12a06462a98851ad72649c15b8126d63d7a5",
+    "tools/verify_E207_collapsed_length.py": "392921ac9160b6b04961e3e44c8edd3b840840963b2d5c9a877aa2b5b373c076",
+    "tools/register_E207_collapsed_length.py": "745d66c2dfb5d3a1651c5a4893d5f1c6b67fd7fe9f009e2dde3675e5b7608ada"
+  },
+  "inputs": {
+    "results/E206/report_artifact_manifest.json": "c2eb6a1041a3b94dd1824acf5510169e62a312709debea062639debf361cc630",
+    "results/E206/v1/context_comparisons.json": "f797408ca2f9ec2e455dd58dbb273e705ce63068a5f3b2a40359edad6307cd5b",
+    "results/E198/v1/validation.json": "29d551598a7311820c534ef7d3699fcfb996d51d4b22b40fda423551dea58061"
+  },
+  "before_generated_numerical_outcomes": true,
+  "short_cases": 30,
+  "paths": 2178,
+  "finite_directions": 60,
+  "fixed_weight": 0.25,
+  "no_FIT_corpus_CAL_FINAL_native": true,
+  "prior_unique_hash_checks": 16619
+}

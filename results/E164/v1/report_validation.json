@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "b83dea44eb0dbe8458a3835028674512c09cf3bb74631f1f6e6dde5248cdeb53",
+  "numeric_table_cells": 40,
+  "table_rows": 8,
+  "toy_paths_enumerated": 16,
+  "figure_points_verified": 4
+}

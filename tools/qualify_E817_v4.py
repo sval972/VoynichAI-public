@@ -1,0 +1,7 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from tools import E817_io as io
+io.local(io.BASE+'/qualification_v4').mkdir(parents=True,exist_ok=False)
+x=io.owned([io.BUNDLED,'-X','utf8','tools/qualify_E817_driver_v4.py'],io.BASE+'/qualification_v4/driver',120);io.write(io.BASE+'/qualification_v4/driver_supervisor.json',x);assert x['child_ended'] and not x['timeout'] and x['returncode']==0
+print(x['stdout'])

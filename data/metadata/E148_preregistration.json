@@ -1,0 +1,35 @@
+{
+  "frozen_utc": "2026-10-02T05:50:16.200934+00:00",
+  "protocol": "experiments/E148_image_recognition_synthesis_protocol_v1.md",
+  "sha256": "0c56e611cfd0edb930d0367a779e9f3c25fbc141d17a9fe8dea2a176f486113c",
+  "inputs": {
+    "papers/image_controls/v0.1/manuscript.md": "b2c23a2d4df0740332ad531704af8247773c69d01f0664cf5fb8447ebd60f834",
+    "papers/decoder_controls/v0.2/manuscript.md": "42a6c6fe7fc38b3e62973d545245bc958f87ad5f3bea6b970e3fccfe2ef2f700",
+    "papers/boundary_prediction/v0.1/manuscript.md": "c60c0c9b3c7082a0ddcacf896cab81162c656b6b469ea20dde7786e1fdf3e800",
+    "results/E141/report_artifact_manifest.json": "78c7c795c0a3f291924ab7fe4b82778816ab1f261955085575f3ca69dcc22528",
+    "results/E142/report_artifact_manifest.json": "475ae7266e6844d98e53fdae3d05d50bfa80bbaa4310ee0b0db30d3be49fd1b1",
+    "results/E143/report_artifact_manifest.json": "fbb4a37995ef358b3a9fb4651b2f67c765aedba4fb962a7925ef3406f4838839",
+    "results/E144/report_artifact_manifest.json": "f02df18bb6655a64e25a182f62714a1423dc869935b3072edf3baf8bc3664c4a",
+    "results/E145/report_artifact_manifest.json": "f81e617363e64ed703a3a723011cc95dfeb6837838e4be546b78d704f6577e48",
+    "results/E146/report_artifact_manifest.json": "cb2f178aecc55ff21c55295de16f69c51734370bd6e199699198f9b0a1057f52",
+    "results/E147/report_artifact_manifest.json": "e9604973b66e64637a87ead4f1e04e733feb46a06853f0f66eff349bb2ec1848",
+    "results/E141/v1/summary.json": "9f2e07e4aca1dc8623327646aa50af4727d1a541c3a2cc82f66c637b41a5e72c",
+    "results/E142/v1/summary.json": "74be6672cdbb944174a5b60015737af49e0e73dedcfcca3869a305702b6251a2",
+    "results/E143/v1/summary.json": "5952a48a574fb36412760b2506380e37fb42f1e84ba63decc2e4c130be01aee5",
+    "results/E144/v1/summary.json": "5491bcfc9064bef97b72dc9a4ad48b7c70d0e1a7640f4b017ccf9ddc07fbbd51",
+    "results/E145/v1/summary.json": "b9e135a9df9dc3660249ea18a2a38a9a47201fd4f226087dcd51ed98ef28f3da",
+    "results/E146/v1/summary.json": "13d9d4092071640f8fc783dcca11c7ac5723bf1922649377b64677ec1de12c26",
+    "results/E147/v1/summary.json": "345b43387963644dce174345e541fc96a26d35baf30c723f2d543e1aaa0c3d02"
+  },
+  "prior_unique_hash_checks": 9473,
+  "primary": "new numeric cells source-verified and earlier manuscript bytes unchanged",
+  "source_budget": {
+    "queries": 4,
+    "opens": 4,
+    "PDFs": 1,
+    "max_PDF_bytes": 5000000
+  },
+  "new_native_data": false,
+  "model_fitted": false,
+  "internal_unpublished": true
+}

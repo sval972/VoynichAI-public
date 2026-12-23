@@ -1,0 +1,84 @@
+{
+  "frozen_utc": "2026-10-08T23:48:42.372932+00:00",
+  "bindings": {
+    "experiments/E370_TRAIN_f76r_left_margin_s_protocol.md": "9a6056f98e589bcb437976ede46b32399048ba7d2fb2a4a2aeb9ff0ea490bada",
+    "results/E369/v1/all_fixed_s_source_projection.json": "129d12ae9010f5ce9c1c44af74e4733685081692a123594bfad5085d02a05fd3",
+    "results/E369/v1/independent_validation.json": "1e09a382fab755d7e61dcdf8d4e0c3015c60c85ca06050318f7af363401623f0",
+    "results/E369/v1/documentary_findings.json": "b1cfe558fad4ddb0c77e123e85a4d326def9df3d6eac934c21ee9458514d8ae8",
+    "results/E366/v1/TRAIN_source_row_ledger.jsonl.gz": "8f113c1a4e3a525061a456cd9cc798af93b35b38b404439aed4e1974029d10f2",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/yale_canvases.json": "502adcf4c277b8269c779166290a34baf1376866f57e15165c08377aa3c518f5",
+    "tools/register_E370_left_margin_s.py": "55c8da6771919f72073622c6dbb480a850e4befd5148edfc3f39bccfdb877383",
+    "tools/E370_source_neighbors.py": "d86e80ddeb701f366508424496d42906ce126b65e9fcba6a51dfc91328d8eda6",
+    "tests/test_E370_source_neighbors.py": "849cfa1a08b058b062528b7151f380acde31713c90394168e95ac7d95f497808",
+    "tools/run_E370_source_neighbors.py": "4e6a184eca798ede0261be3aa91f34691d8a312e1d9cf4335325d46ab2f18652",
+    "tools/acquire_E370_original_image.py": "b0277869cace8419c46971b7704a84714d313dfeb8d74b0e51f7b28cfc8010be",
+    "tools/verify_E370_source_neighbors.py": "66e500fbc1c12f4e3fed63868f491bcadeb172bdd815895b45368d573c0ef637"
+  },
+  "TRAIN_ledger": "results/E366/v1/TRAIN_source_row_ledger.jsonl.gz",
+  "target_numbers": [
+    4,
+    14,
+    37
+  ],
+  "fixtures": 8,
+  "selected": {
+    "page": "f76r",
+    "physical_group": "f76",
+    "split": "train",
+    "canvas": {
+      "index": 136,
+      "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006210",
+      "label": {
+        "none": [
+          "76r"
+        ]
+      },
+      "width": 2793,
+      "height": 3769,
+      "images": [
+        {
+          "id": "https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg",
+          "type": "Image",
+          "format": "image/jpeg",
+          "height": 3769,
+          "width": 2793,
+          "service": [
+            {
+              "@id": "https://collections.library.yale.edu/iiif/2/1006210",
+              "@type": "ImageService2",
+              "profile": "http://iiif.io/api/image/2/level2.json"
+            }
+          ]
+        }
+      ]
+    },
+    "advertised_url": "https://collections.library.yale.edu/iiif/2/1006210/full/full/0/default.jpg",
+    "expected_size": [
+      2793,
+      3769
+    ],
+    "target_path": "data/images/E370/f76r_original.jpg"
+  },
+  "max_image_requests": 1,
+  "max_image_bytes": 20971520,
+  "timeout_seconds": 90,
+  "max_whole_views": 1,
+  "max_detail_views": 3,
+  "requiredStatement": {
+    "label": {
+      "en": [
+        "Provider"
+      ]
+    },
+    "value": {
+      "en": [
+        "Yale University Library"
+      ]
+    }
+  },
+  "rights": null,
+  "same_primed_nonexpert_observer": true,
+  "conditioned_on_previously_observed_linked_flags": true,
+  "no_protected_corpus_or_semantic_assignment": true
+}

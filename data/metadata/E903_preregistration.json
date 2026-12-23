@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-20T22:14:27.972446+00:00",
+  "protocol_path": "experiments/E903_INSTITUTIONAL_ILLUSTRATION_SOURCE_DISCOVERY_PROTOCOL.md",
+  "plan_path": "data/metadata/E903_tool_plan.json",
+  "window_scalars": 8000,
+  "summary_scalar_cap": 128000,
+  "scope_storage_cap": 16777216,
+  "worker_timeout": 20,
+  "prediction": "At least one qualified literal institutional book URI in registered window",
+  "candidate_is_locator_only": true,
+  "before_selector_implementation_and_actual_search": true,
+  "bindings": {
+    "experiments/E903_INSTITUTIONAL_ILLUSTRATION_SOURCE_DISCOVERY_PROTOCOL.md": "4b7fac240a9a4cc682bb59918abbdad36e62ddc27d5275c63f5463d5b3d44db9",
+    "experiments/E903_design_brief.md": "072d8f68d7ee8a630c3685663f9e61f82b84a5d923969613a26fbd747158407c",
+    "tools/register_E903.py": "08946aad7433fb929e2316c987d76c79202ec50d7a8ed268b3bbd699b6279eda",
+    "tools/prepare_E903_history_OP.py": "8958e0b2fb502eba57202f25943325b2c1fb8dc3e4f6cac6a6e9782fc4ba95e4",
+    "data/metadata/E903_tool_plan.json": "79d58dfb116864a65fc59b83332e1d3a19399cd84fc1a4ad72cf54fd44841956",
+    "data/metadata/E903_source_history.json": "440637769b85b92136541548024269ab73127984b1880d6e818af27e00e4a7c2",
+    "data/metadata/E903_history_review.json": "fbbaafb0adccab57763d6f4b86b7e1778bd63c48a7e510827baf03f5e1c18a68",
+    "logs/resume_20261019_checkpoint_118.json": "f58c280fa83abbff12bc9d06934f306040517fffa83f98eb836ae7e230e188b6",
+    "reports/E902_DISTINCT_PRINTED_BOTANICAL_CATALOGUE_REPORT.md": "a7b579119fd4705396149425ae3560e19dd7651fdc006df35ff6d52d29d15d54",
+    "results/E902/v1/independent_audit.json": "17d218b2f4281305d6f61f67c9f780a35fc8ff4cf4e93bfd63c9d64455f0bffe",
+    "results/E902/report_artifact_manifest.json": "e9a374260b81e617dbe9872fa398a62845a5406149235f2317dff8cbe534ed9c",
+    "reports/E895_RETAINED_CONTROL_SCHEMA_COMPLETION_REPORT.md": "cf8f56be68de678cad4b898fea7169872135d350bad9e2776d4724b7c1f261fc",
+    "reports/E900_ANONYMOUS_REORDERED_IMAGE_FEATURE_REPORT.md": "6426887b26ab498c6451b9b0d879e3d332b8aa9281550b28c58055a66d5b2091",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

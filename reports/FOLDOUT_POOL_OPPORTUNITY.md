@@ -1,0 +1,55 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# Can seven pictured plants identify a whole foldout?
+
+17 December 2026 • **Membership remains unassessable.** One receiver, no documented exhaustive negative list, unknown reserve-clean word counts and no independent historical membership calibration. At the most generous geometry there could be many alternative sets. Even a unique first place would be an observational rank. No words, drawings, grades or real passage similarities were read or computed.
+
+## What selected the pages
+
+[Stolfi's documented nominations](../literature/notes/DUPLICATE_PLANT_EVIDENCE_2026-11-26.md) used picture details such as pose and perspective. [E2381](../experiments/E2381_REPEATED_PLANT_PANELS.md) took the seven development pairs from nine strong visual nominations. Zandbergen's overlap need not be independent. The published order is f1v, f18v, f19r, f23r, f32v, f37v, f47v. They point in groups of 2, 4 and 1 to f102r1, f102r2 and f102v1. Pooling means those three panels only. There is **one receiving leaf**, no independently established second receiver. Nominations precede this score, but an unlisted plant is not a verified nonmatch. A complete census blinded to text and a fixed rule for omissions, uncertain matches and duplicate drawings are missing.
+
+The [earlier inventory with attribution correction](../literature/notes/BLIND_PLANT_CARD_ADMISSION_2026-11-26.md) records Simone's concentration analysis and Zhang and Sheng's 22 proposed label pairs. Whole-page and register overlaps had been discussed and computed publicly, and E2381 cites a combined-vocabulary proposal. Raw pooling would revisit prior work. A matched whole-sheet membership rank differs from [E2381's assignment among the same seven](E2381_REPEATED_PLANT_PANELS_DECISION.md). All 35 reassignments leave a fixed three-panel union and seven-donor union unchanged.
+
+[E2360](E2360_ATLAS_DECISION.md) established no transferable owner. The indexed-caption route [E2382](E2382_NUMBERED_FRAGMENT_NAMES_DECISION.md) failed its historical gate at 7/11. [E2352](E2352_HERBAL_TITLE_RECOVERY_REPORT.md) got 17 opening and nine ending titles from 189 entries using words alone. [E2377](E2377_FIXED_FLOWER_READING_DECISION.md) failed historical flower sensitivity. The [same-page opening test](SAME_PAGE_ENTRY_MEMBERSHIP_CONTROLS.md) missed its comparator margin. None tests independent donor-set membership. The seven do not establish plant family, species, caption ownership or names.
+
+## How many alternatives could exist?
+
+Retain E2381's first 60 qualifying P0 words per donor and 84 per panel **separately** in IT and ZL. Its published minima across witnesses are 71, 63, 68, 82, 65, 77, 75 and 91, 111, 98. These are pre-reservation capacities. The three panel endpoints are fixed. No inference that the witnesses mean the same physical words.
+
+
+* Upper screen uses at least 60 raw noninvalid P0 segments per reading, necessary but insufficient. It gives 60 sides on 21 sheets.
+* For a conditional lower screen use only the [common-line counts](PHASE1_HERBAL_WORD_FIELD_ADMISSION.md) whose [predicate](../tools/phase1_herbal_count_only.py) requires a narrower lowercase alphabet, valid ordinary rows, intact adjacent boundaries, nonempty neighbors and no interruption. Subtract **every** common P1 segment per witness, floored at zero. Remaining counted words are a subset under E2381's stated P0 rule. Missing opening lines can only increase the full count. Include the original seven by E2381's own published minima. This gives 14 sides on ten sheets. Neither the old 44-word threshold nor its 48 placements is used as a 60-word count.
+* Neither screen certifies present clearance, the nature of an illustration, or absence of another visual match. The [mask history](FIXED_SCOPE_PROVENANCE.md) includes earlier protected cohorts. Their overlap with qualifying P0 words is not documented in this field. We did not identify or release any reserved row. After these unknowns even the original seven may lack a clean common opportunity. Conditional on their availability, the unconditional lower count is **one identity and zero replacements**.
+
+Count unordered sets. Each original sheet is retained exactly or replaced by an outside sheet, at most one role per sheet. For an omission remove the entire named sheet from the universe and demand. “All replaced” requires no original sheet, even in another role. Ranges below compare the two **capacity screens before holds**, not actual permissions. Counts include the identity only in the set columns. The finest no-tie rank increment is 1 divided by the number of sets in the relevant column, or 1 divided by (1 + all replaced) if only complete outsiders contest the identity.
+
+| Removed donor numbers | Sets | All replaced | Sets matching represented size | All replaced matching size |
+|---|---:|---:|---:|---:|
+| None |21–99,524|0–19,732|11–18,831|0–2,424|
+| 1 |21–18,701|0–5,840|11–4,827|0–1,216|
+| 2 and 4 |21–41,776|0–15,706|11–8,529|0–2,428|
+| 3 |6–10,765|0–2,604|3–2,424|0–400|
+| 5 |21–18,701|0–5,840|11–4,827|0–1,216|
+| 6 |11–19,448|0–5,712|4–2,655|0–440|
+| 7 |11–19,448|0–5,712|11–6,277|0–2,038|
+
+On the tighter lower screen the only outside single-sheet replacements are three for donor 3 and two for donor 6. Even the looser lower screen offers no variation in the TRAIN portion. On the tighter upper screen the six single-sheet replacement counts are 8, 2, 9, 8, 8, 2 in table order. Allowing even the original sheets to change role or selected side gives an outer ceiling of 334,284 sets (61,104 matching size). Relabeling the same seven pages adds no score variation. Different sets may still tie. No upper screen falls below 20 overall, but the tighter lower screen has only 11 including identity. Resolution for a real rank remains unknown.
+
+[Reproduction](../tools/foldout_pool_bounds.py) uses pinned numerical tables only. Multiply one polynomial per sheet, with constant 1 for unused and one term per possible bundle, and take the coefficient of the demand. Independently count labelled assignments by inclusion-exclusion on partitions of slots that choose the same sheet, then divide by factorials for equivalent roles. Both agree, including adversarial same-leaf and repeated-role toys. Run `python -I -B tools/foldout_pool_bounds.py`. Minimal missing projection would certify all ten original thresholds after every hold and return only aggregate counts of eligible sheet configurations by split, side and conjoint structure, with exact per-witness E2381 predicates before clipping. Separate original roles from outside sheets. No new address or lexical extraction is authorized.
+
+## What can the historical totals identify?
+
+The numeric summary at 97989eb860 reports assigned panel sums and stronger and tied assignments, without the off-assignment cells. [Producer](../tools/repeated_plant_panels.py) and [independent checks](../tests/test_repeated_plant_panels.py) give the exact rule. Among ten unshifted groups the summed assigned points were 302 (range 22–40), best-tie ranks 1–16, seven tied at their own score, one recovery. Among sixty shifts they were 1,412 (7–44), best-tie ranks 1–35, 56 tied and zero recoveries. Rank here is one plus strictly stronger assignments. No inference from shifts as independent samples.
+
+Each donor sets a word present once. A word in one or two donors has weight two or one, otherwise zero. Each assigned intersection counts it separately. For assigned sum S the same weighted **deduplicated** union scores at least ceil(S/2), since at most two donors contribute any positive-weight word, and at most 504 from 252 receiver tokens at weight two. A score using new pool-wide weights has no such inherited scale. A non-assigned match can add to the union and several assigned hits can collapse into one. Even the full intersection matrix would lose cross-panel duplicates.
+
+**Counterexample.** Give one donor 16 exclusive tokens indexed by even subsets of five chapters, or instead the 16 odd subsets. Put each token in exactly those chapters' first 21 medicinal positions. Eight slots per chapter suffice. Pad with unrelated material. A receiver drawing from at most four chapters cannot distinguish the two models by intersection count. Toggling membership of an unused fifth chapter pairs the two parities without changing any hit. Every matrix, total, tie and rank agrees under all seven shifts. Yet the complete union hits 15 versus 16 tokens, or 30 versus 32 weighted points. Every shift uses the same seven chapters. A word only at position 22 of one chapter enters three of seven pools and at 43 only one, because the shares are 42, 42, 21, 21, 21, 21, 84. Even pooled variation across shifts would confound length with inclusion.
+
+E2381's 49 and 26 chapters in books II and III yielded 49 and 21 used chapters, leaving zero and five unused under the same length rule. There is no second seven from those tails even before exclusions. [Gerard allocations](PHASE1_FULL_INSTRUMENT_AND_DESCRIPTION_PAIRS.md) keep all 32 pairs untouched. [Role census](PHASE1_GERARD_CROSS_BOOK_ROLE_ADMISSION.md) leaves at most 1, 15, 4 chapters per book under the different 44/44 name filter, including exposed examples. Only 1, 0, 1 are known qualifying outside those pairs and the earlier exposure category. These figures certify neither seven fresh 60/84 chapters nor disjoint nonmembers. Book I under unscreened lengths is not an established replacement. No independent eligible positive and negative comparison follows from the summaries.
+
+## What a perfect rank could mean
+
+Hold the entire receiving leaf out of vocabulary selection and weight estimation. For example, on a fixed symmetric donor universe use log(number of sides / sides containing word), computed once including candidates symmetrically. Score each word in both unions only once, irrespective of repetitions. In the same six-donor background the gain on adding a seventh equals the loss on removing it. It is the weight of its receiver hits absent from all six. A replacement contrast subtracts the rival gain on that same background. For the conjoint sheet change both together. Retain all ties. Omitting an entire sheet and recomputing the comparable contest tests concentration, not independent replication.
+
+One copied heading repeated 60 times still counts only once. If unique to the observed set versus fully disjoint controls, or if only its sheet varies, that one term can give a perfect rank. With overlapping sets retaining its contributor it instead forces ties if it is the only signal. A formula common to everybody cannot discriminate. A shared scribal style alone can win strictly even against every overlapping set if its seven recurrent variants occur one per member and in the receiver, and none in the rivals. [Invented checks and numeric summary audit](../tools/foldout_pool_checks.py), `python -I -B tools/foldout_pool_checks.py`, verify these cases including all 3,432 seven-of-fourteen sets.
+

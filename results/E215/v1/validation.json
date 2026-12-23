@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "verifier_sha256": "3c02f4ec877322ea05b22eeacac35cd343ab6e2514d8387db3ed2d938aaf6c94",
+  "fixtures": 20,
+  "exact_generated_cases": 2907,
+  "disabled_E211_cases": 969,
+  "oracle_direct_literal_matches": true,
+  "shared_production_graph": false,
+  "long_recurrence": [
+    {
+      "length": 100,
+      "count_exact": true,
+      "total_mass_exact": true
+    },
+    {
+      "length": 500,
+      "count_exact": true,
+      "total_mass_exact": true
+    }
+  ],
+  "positive_paths_enumerated": 30951,
+  "prior_unique_hash_checks": 17517,
+  "seconds": 34.14697670000169
+}

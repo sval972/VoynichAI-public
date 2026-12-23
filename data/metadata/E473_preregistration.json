@@ -1,0 +1,20 @@
+{
+  "frozen_utc": "2026-10-13T00:25:12.248735+00:00",
+  "bindings": {
+    "experiments/E473_WEAK_ANNOTATION_LABEL_READINESS_PROTOCOL.md": "80e414a1a0872f4f588787ab07573e2f03d660b31bcad020fa48312f3b124bcc",
+    "tools/E473_annotation_labels.py": "b60aae45e9bc7346eb1907d6c3df4cc038e5c9e06e858717e5910a693d29765f",
+    "tests/test_E473_annotation_labels.py": "c8369465bfb68c09b91f7702de21b84cf9d3a7ccbc9130d2dade9ce6ac188d5b",
+    "tools/register_E473_labels.py": "5e569f221633c0ae8e652f54e316e9da5a070df8cc4741d382c7503a130dedd8",
+    "tools/run_E473_labels.py": "57cecff4b184fbf06caa62042fb76f4e3f069fb8aa7b8e83f2809a0fcb2ab8cc",
+    "tools/verify_E473_labels.py": "dad325012adf4b4c1cdfaf6c4d747e82334f46e33392fae2e1c02316b6e2be79",
+    "tools/freeze_E473_outputs.py": "a78fe0cde674d05ba618b6078831a7a1f4b8468eba60d4fc24756c69d046e9ca",
+    "data/raw/E437_tracing_metadata/rosettes/gallows/f85v_86r_P1.json": "92b65661c07a09b8a6983f11ccccac094ff1354b14a70cdbcfcf66e7f5cad660",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source": "data/raw/E437_tracing_metadata/rosettes/gallows/f85v_86r_P1.json",
+  "expected_vectors": 47,
+  "expected_gallows": 19,
+  "minimum_predicted_agreements": 17,
+  "maximum_seconds": 300
+}

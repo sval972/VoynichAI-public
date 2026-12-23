@@ -1,0 +1,19 @@
+{
+  "status": "pass_execution",
+  "sources": 8,
+  "sources_with_segments": 7,
+  "segments": 522,
+  "surface_FORM_tokens": 2614,
+  "literal_codepoints": 25332,
+  "dispositions": {
+    "SELECTED_EXACT_LAYER_AGREEMENT": 522,
+    "EXCLUDED_SEPARATOR": 535,
+    "EXCLUDED_REFUSED_SCHEMA": 1,
+    "EXCLUDED_LAYER_DIFFERENCE": 12,
+    "EXCLUDED_DOCUMENTARY_ONLY": 1
+  },
+  "source_family_groups": 6,
+  "not_independent_trials": true,
+  "prior_not_trained": true,
+  "no_known_control_or_protected_values_added": true
+}

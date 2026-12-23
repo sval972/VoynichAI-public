@@ -1,0 +1,31 @@
+{
+  "bindings": {
+    "data/metadata/20261123_ITTB_README_HISTORY.json": "04f646399ebea173cb017fa033661d1b2e0d4d86697256070ecb948eb382239e",
+    "data/metadata/20261123_ITTB_README_SHA_HISTORY.json": "9b90f768091715a880ae6d0f427a09dd4365f36c193dfad8878ba56c50e3ffd7",
+    "data/metadata/20261123_ITTB_TRAIN_HISTORY.json": "77932c6475afffe378c46c2cf266210117d7d9626f2dcc80a27250c37ef8935b",
+    "data/metadata/20261123_ITTB_TRAIN_SHA_HISTORY.json": "1ff717635408916490f6a1f0a2058af00a4d8fbb2a51cc54d7f679800c7945f2",
+    "experiments/20261123_ITTB_LEMMA_DECISION.md": "e9ffbcf10dcb02ee4df887f8a8caef1859e917903cf3f663e6e8566ce69b85e8",
+    "experiments/E2244_ANNOTATED_LEMMA_PROTOCOL.md": "bc4fc6b4b4835dacad58303bc65fa43e39b6febe6d5bac4959125ae572694fac",
+    "reports/20261123_ITTB_PREPARATION_REPORT.md": "aaf02655b953c518eaecff2308a50418901da4d484b88550195d11a1133e9255",
+    "reports/RESEARCH_CYCLE19_REVIEW_20261123.md": "b194bf693e40ee46fa251a62eb1ba808f836284e29477fcc8b4cba72260a6700",
+    "results/preparation/20261123_ittb/allowance_after_rehearsal.json": "44fd2716d6383770fa12688a7de0e67b4e76ca499ce7b1b21f9d2b755e7c0615",
+    "results/preparation/20261123_ittb/documentation_decision.json": "fb306f028d037a9fde89e41ba844d147b391713386212b182bf1d031d9026aeb",
+    "results/preparation/20261123_ittb/owned_spec.json": "ae6b2b6a3ad34c42f641e61744002340acf7cb7e990e59b2eef0d7911e1ee9aa",
+    "results/preparation/20261123_ittb/qualification/auditor_receipt.json": "0ae4642f96a12ad8d2757c52257a4d5e42ed950b8bab40dae09f1cb2ba5f7841",
+    "results/preparation/20261123_ittb/qualification/producer_receipt.json": "806fed4165b3bfa12439e61ee9ae9179235ea64783ae9945c65957559820c9b5",
+    "results/preparation/20261123_ittb/qualification/verify_receipt.json": "e448ca27687a7de7a51028c5da01254170e261987d9dae462e9ee8ba3f5214f9",
+    "results/preparation/20261123_ittb/train2/receipt.json": "acea634719e50eef1513466e93228431ce76071ad5a4cbc970f2a35e91473cea",
+    "src/statistics/lemma_control.py": "80fe591c693637efc486b4ecc2153b39e2aeeeafcc8bab5fdb294cadea1e6d76",
+    "tests/test_lemma_control.py": "7b199ab4c6276d42f4c30502405767de59b45cacde00419e5a96d7b6072a1e52",
+    "tools/prepare_lemma_challenge.py": "2075af075acf6ed0bbe6464ba11b2a34569e4b3860a2fc70cc1597036f03affa",
+    "tools/prepare_unit_edit_reference.py": "2501a2c4c697566e34adae8942b8af2b1eccab9de5eb3943e3cc8cbe58919802",
+    "tools/productive_profile_runner.py": "d2a1cb04bfe97dc7fa2f8671efb1c6ed2e9ed70b96e2fe717e314d9de287752b",
+    "tools/profile_cell_runner.py": "a3de4977086eb8716ac90f8be34259e4e7fdd4f84bff4880962f90854aa2dcf4",
+    "tools/run_lemma_control.py": "c627bbaede270f7e5eace362a30cecfb3e252b7f49e06de96e9ff437d0137407"
+  },
+  "out": "results/E2244",
+  "owned": false,
+  "role": "EXTERNAL_HISTORICAL_TRAIN_ANNOTATIONS",
+  "sha256": "219ab53807a4a02c97bc1851af2fd83ab514ddbfbc1274dfa75e6cc543cd4c7e",
+  "source": "results/preparation/20261123_ittb/train2/body.bin"
+}

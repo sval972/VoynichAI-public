@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "report_sha256": "8406c7608baaeebfcfeb1c7ceccfaae38dc497ed5fa412092296eeea1a49db50",
+  "writer_sha256": "9a536046a6e199dfdf2835108b6a57a8682243eb879f8bedcc166dc4c0785a89",
+  "plain_language": true,
+  "explicit_extra_key_length_information": true,
+  "shuffled_Latin_regression_preserved": true,
+  "no_language_or_native_claim": true,
+  "gates": {
+    "all_zero_exact": true,
+    "all_truth_retained": true,
+    "all_supplied_lengths_respected": true,
+    "matching_no_worse_each": true,
+    "strict_pooled_matching_improvement": true,
+    "all_eight_natural_matching_exact": true,
+    "matching_exact_count_no_worse_each": true
+  }
+}

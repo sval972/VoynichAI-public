@@ -1,0 +1,8 @@
+{
+  "protocol": "experiments/E046_word_termination_protocol_v1.md",
+  "sha256": "e93c4f641c989618f98073167dc03064eafcaa6a07c61cca62220fe2b2329844",
+  "prior_seal": "results/E045/report_artifact_manifest.json",
+  "prior_seal_sha256": "b2261a7bc7c3539cdcf7750cf894ae7204d1a3c4495794cc806b1b0ae735c16c",
+  "frozen_utc": "2026-09-22T23:27:57.358790+00:00",
+  "native_fit_started": false
+}

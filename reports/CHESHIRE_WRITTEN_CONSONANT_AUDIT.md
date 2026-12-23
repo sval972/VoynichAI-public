@@ -1,0 +1,24 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# Is Cheshire's single-consonant claim testable as written?
+
+
+**Source and observable.** Gerard Cheshire, *Romance Studies* 37 (2019), 30–67. The Bristol deposit supplied the accepted author manuscript, 6,861,837 bytes, SHA-256 `fcf34142de3eeb02dd3dd656b7d23834c4d279a0765dad2e2dd03ceb7959f74a`. The deposit identifies its licence as “Other” and refers to the publisher's terms. Local consultation only. The short file URL failed, and the repository's canonical download worked. The section *The Writing System*, immediately before Fig. 1, expressly discusses how consonants were written. Fig. 17 gives plain and extended versions of p, calling it single and allowing silent pronunciation in certain clusters. Figs. 18–20 distinguish one top loop (qu), two top loops (p) and an enclosing long-e structure (eque/epe). Modern eppe is one interpretation of the latter. The paper's argument about medieval linguistic history supplies no independent ground truth here. [Accepted author manuscript](https://research-information.bris.ac.uk/ws/portalfiles/portal/201563069/Full_text_PDF_accepted_author_manuscript_.pdf) · [Publication record](https://doi.org/10.1080/02639904.2019.1599566)
+
+I compared only the abstract glyph strip at the top of Fig. 17 (PDF p.11, upper edge of the figure at about 380 PDF points) with generated specimens from Landini's project-pinned EVA2.ttf (`80862a77e038d8d4359a4a677d340e9d97bb79772c64feb992a5ad4aaf9347e4`). The plain two-loop, one-descending-leg symbol matches the reference glyph rendered by EVA `p`. The references `f`, `k` and `t` differ in loop or leg structure. The shared letter name is incidental; this crosswalk was checked by shape. Cheshire supplies chart drawings and descriptions. He does not supply an IT or ZL transcription conversion. Crop replay at 144 dpi: page 11, x=144, y=760, width=902, height=110 pixels, PNG SHA-256 `d926c5a014db69267a51fd296af6e5d9fc333a43d53693248bf6bd16ad73aced`. This key diagram is sufficient for the limited comparison.
+
+| Generated input | All-parse result for written pp | Reason |
+|---|---|---|
+| Two distinct plain P shapes inside round vowel shapes | Forced | Each P contributes exactly one p; either possible flank reading leaves them adjacent. |
+| One plain P between the same flanks | Absent | One written p. |
+| Two framed P shapes | Absent | epe followed by epe separates the consonants. |
+| Plain P followed by a shape uncertain between plain and framed | Ambiguous | pp and pepe differ. |
+| P, definite space or punctuation, P | Absent within a group | Crossing a physical boundary would manufacture the double. |
+| P, undefined or missing shape, P | Unknown | Deleting the missing input would manufacture adjacency. |
+
+“Single” is the **hypothesis checked after parsing**. Using it to discard a pp reading or to collapse repetitions would make the claim true by construction. Punctuation can be sign-variant or spacing dependent (introduction to the tables, Figs. 22–24); isolated t may function as a full stop. Conjoined signs, uncertain boundaries, ambiguous loop numbers and undefined signs cannot be resolved by choosing whichever parse avoids a double. The result above is for a plain unframed pair with both units separately represented. It treats neither silence nor a modern translation as erasing a written unit. Explicit enumeration and an independent streaming checker agreed on all 1,554 strings of one to four control units. [Artificial checks and historical count](../tools/cheshire_written_pair.py) · Results
+
+**Can real historical spellings exercise it?** In the previously licensed Fontenay charters I took all admitted words with at least one plain p, identical diplomatic and expanded strings, and no abbreviation tag. Of 930 occurrences in 101 documents, 21 have adjacent plain pp (15 types, 20 documents); 909 have no such pair (398 types). Examples are *appono*, FRAD021 15 H 257/0014, word ID w_Fontenay_474, and *pro*, FRAD021 15 H 190/0022, w_Fontenay_2922. This establishes opportunities in a medieval written control. The counts concern the fixed letter p; other consonants were outside the test. Projecting those historical spellings into **artificial** plain-P controls preserves their one/two distinction. These are Latin charters from another place and period and cannot set a target frequency for the proposed language. [Historical edition](https://zenodo.org/records/6507963)
+
+
+**Exposure, 2 December.** Public search/reading included article prose, abstract chart figures, incidental illustration/caption metadata and the published Fig. 29 example readings. These examples and derivatives are excluded from future independent or FINAL credit. No example was used to choose a target word or read a target image. No search of the manuscript, transcription inventories or withheld material was performed.

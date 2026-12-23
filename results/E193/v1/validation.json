@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "verifier_sha256": "5c492b080e5195b1f412b21a3e41785f9d1338ba85a66b282a40265a118e6d2c",
+  "fixture_tests": 14,
+  "independent_member_rows": 388,
+  "independent_role_ranges": 1552,
+  "reference_tokens_verified": 765665,
+  "strict_reference_byte_roundtrips": true,
+  "closed_text_decoded": false,
+  "prior_unique_hash_checks": 14350
+}

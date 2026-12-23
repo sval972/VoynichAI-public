@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "4a71f8f0e476794eef5de89b9da098403341faaa4048ce8a56fef9e523c3d5ca",
+  "fixtures": 125,
+  "new_parser_or_production_search_imported_for_expected_fields": false,
+  "short_literal_expected_records": 130680,
+  "independent_conditional_and_full_searches": 37260,
+  "long_independent_numeric_records": 36,
+  "long_shared_qualified_lex_replay": 36,
+  "prior_unique_hash_checks": 27488,
+  "seconds": 119.26103980000335
+}

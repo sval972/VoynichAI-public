@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "compared_positions": 7,
+  "independent_exact_logic": true,
+  "not_independent_visual_replication": true,
+  "all_uncertainty_retained": true
+}

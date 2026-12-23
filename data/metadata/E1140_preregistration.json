@@ -1,0 +1,39 @@
+{
+  "utc": "2026-10-31T16:08:22.994281+00:00",
+  "before_new_code_fit_scores": true,
+  "TRAIN_only": true,
+  "roles": [
+    "FIRST",
+    "BODY"
+  ],
+  "first_space_charged_to": "FIRST",
+  "next_glyph_after_first_space_role": "BODY",
+  "global_initial_and_lowerorder_backoff_unchanged": true,
+  "strength": 20,
+  "common_count_law": "EXACT E1129SHAREDWORD",
+  "max_words": 64,
+  "new_role_fits_only_other_physical_folds": true,
+  "phase_seconds": 900,
+  "audit_seconds": 900,
+  "qualification_forecast_cap": 750,
+  "output_cap_bytes": 33554432,
+  "bindings": {
+    "experiments/20261031_CYCLE9_ONSET_DECISION.md": "e5295992a297df20c31b631c05529678968e91a672db91d8f90d56b3f8c431c7",
+    "experiments/E1140_CAUSAL_ONSET_PROTOCOL.md": "ef1218705112d9b87cc1734abef51d1dddbb11c9ea1fbf433daba6016ab15bf6",
+    "tools/prepare_E1140.py": "3861fa62f4b82f8e0becfd43a1db5451d08289b38e26ec871a6ae6fcd7cf60af",
+    "reports/RESEARCH_CYCLE8_SYNTHESIS_20261031.md": "fae5e557f1b42b7112bd03a952fe37887e06c09bb048190e4b9d84019b8c9d15",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1128/manifest.json": "63d3cbad7d7e7d1baf5a090a42063177e1e6b435ffbc0408beb9b10d8bbeb406",
+    "results/E1129/manifest.json": "492d9862aeb5fcb0076a71b6c2feb0c6fae8771b3932b7b60f0f7275e17328ce",
+    "src/statistics/word_budget_sampling.py": "eb06042ed9a8f05ed9e4f4566eeecc7027c8be534dc1875e88d2306e6ed83226",
+    "src/statistics/eligible_line.py": "1884d6007ec52b17f4b208608884bbb3b67629f508510dfc57cb152e72972dd6",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "tools/E1124_inputs.py": "56c762927b2005bd62acde3eeb2626887c884e294fed46a5dfda81d1968f8271",
+    "tools/E1124_line_oracle.py": "381a856c820f9a82af55b6f861187b4ac6eb0fd8accb2dba47d334d8ed8d269e",
+    "tools/E1128_count_oracle.py": "f12e7a787e0246921eff2a3e0474edba2c9921dc8b47a670f7728ca50c997571",
+    "tools/E1131_sampling_oracle.py": "8767abb1acf7a528daf02fd74a57ef67b89bd1e07e5732a1cbbc2f19262cb1cb",
+    "tools/E1133_inputs.py": "8ab71625a3ef97cbee1f82c82b93a98fb6fd8b4a8bf27795a2b4620a097a1399",
+    "src/statistics/wholeword_cache.py": "1b013a8a544e7319bebe2ea113b4f69585b86be0d462b68183072403b205b32f"
+  }
+}

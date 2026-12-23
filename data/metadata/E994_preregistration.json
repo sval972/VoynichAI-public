@@ -1,0 +1,539 @@
+{
+  "utc": "2026-10-22T04:32:15.695271+00:00",
+  "protocol_path": "experiments/E994_INTERNAL_V017_ALIGNMENT_SYNTHESIS_PROTOCOL.md",
+  "retrospective_completed_outcomes": true,
+  "no_new_empirical_experiment": true,
+  "registration_edition": 2,
+  "original_failed_registration_not_reexecuted": true,
+  "shared_planned_metadata_produced_only_by_separate_v2": true,
+  "no_new_corpus_source_coordinate_or_holdout_reads": true,
+  "inherited_claims": 1279,
+  "new_claims": 34,
+  "claims": [
+    {
+      "id": "C1280",
+      "label": "PAIR_DISTANCE",
+      "source": "results/E984/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "edit_distance"
+      ],
+      "expected": 1806,
+      "description": "Fixed raw-scalar unit edit distance",
+      "operation": "value"
+    },
+    {
+      "id": "C1281",
+      "label": "PAIR_COUNT_CAP",
+      "source": "results/E984/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "optimal_path_count_cap2"
+      ],
+      "expected": 2,
+      "description": "Saturated path count: at least two, not exactly two",
+      "operation": "value"
+    },
+    {
+      "id": "C1282",
+      "label": "PARTIAL_SOURCE_CONTROLLERS",
+      "source": "data/metadata/E988_process_partial.json",
+      "path": [
+        "actual_source_controllers_started"
+      ],
+      "expected": 0,
+      "description": "Original E988pre-source freeze partial, actual source controllers",
+      "operation": "value"
+    },
+    {
+      "id": "C1283",
+      "label": "FIXED_CORE",
+      "source": "results/E989/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "certificate",
+        "universal_match_count"
+      ],
+      "expected": 13608,
+      "description": "Exact matches shared by every optimal path",
+      "operation": "value"
+    },
+    {
+      "id": "C1284",
+      "label": "SHORTER_POSITIONS",
+      "source": "results/E989/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "certificate",
+        "shorter_scalar_count"
+      ],
+      "expected": 14647,
+      "description": "Original shorter-file scalar positions including final LF",
+      "operation": "value"
+    },
+    {
+      "id": "C1285",
+      "label": "XML_REFS",
+      "source": "results/E990/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "TEI_ref_count"
+      ],
+      "expected": 1,
+      "description": "Existing XMLreferences; the sole target is outside sourceDesc",
+      "operation": "value"
+    },
+    {
+      "id": "C1286",
+      "label": "CONTROL_RECORDS",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "records"
+      ],
+      "expected": 63226,
+      "description": "All original E013decisions",
+      "operation": "value"
+    },
+    {
+      "id": "C1287",
+      "label": "ACCEPTED",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "accepted"
+      ],
+      "expected": 59158,
+      "description": "Selected accepted editorial records",
+      "operation": "value"
+    },
+    {
+      "id": "C1288",
+      "label": "EXCLUDED",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "excluded"
+      ],
+      "expected": 4068,
+      "description": "Preserved excluded records",
+      "operation": "value"
+    },
+    {
+      "id": "C1289",
+      "label": "CHANGED",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "classes",
+        "marked_changed"
+      ],
+      "expected": 21275,
+      "description": "Changed accepted editorial occurrences",
+      "operation": "value"
+    },
+    {
+      "id": "C1290",
+      "label": "SPANS",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "marked_spans"
+      ],
+      "expected": 21615,
+      "description": "Ordered explicit marker span events",
+      "operation": "value"
+    },
+    {
+      "id": "C1291",
+      "label": "COMPATIBLE",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "changed_cost",
+        "compatible"
+      ],
+      "expected": 21275,
+      "description": "Changed records with annotation-compatible optimum",
+      "operation": "value"
+    },
+    {
+      "id": "C1292",
+      "label": "INCOMPATIBLE",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "changed_cost",
+        "incompatible"
+      ],
+      "expected": 0,
+      "description": "Changed cost-incompatible records",
+      "operation": "value"
+    },
+    {
+      "id": "C1293",
+      "label": "COST_CENSORED",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "changed_cost",
+        "censored"
+      ],
+      "expected": 0,
+      "description": "Changed original cost censors",
+      "operation": "value"
+    },
+    {
+      "id": "C1294",
+      "label": "COST_TOTAL",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "changed_cost",
+        "global_cost_sum"
+      ],
+      "expected": 41302,
+      "description": "Summed changed unrestricted minimum costs",
+      "operation": "value"
+    },
+    {
+      "id": "C1295",
+      "label": "OUTSIDE_TOTAL",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "outside_by_class",
+        "marked_changed",
+        "outside_total"
+      ],
+      "expected": 52578,
+      "description": "Explicit unchanged outside-character anchors in changed words",
+      "operation": "value"
+    },
+    {
+      "id": "C1296",
+      "label": "OUTSIDE_AGREE",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "outside_by_class",
+        "marked_changed",
+        "agree"
+      ],
+      "expected": 52142,
+      "description": "Universal exact matches agreeing with outside anchors",
+      "operation": "value"
+    },
+    {
+      "id": "C1297",
+      "label": "OUTSIDE_ABSTAIN",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "outside_by_class",
+        "marked_changed",
+        "abstain"
+      ],
+      "expected": 436,
+      "description": "Outside anchors without a universal exact match",
+      "operation": "value"
+    },
+    {
+      "id": "C1298",
+      "label": "OUTSIDE_CONTRADICT",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "outside_by_class",
+        "marked_changed",
+        "contradict"
+      ],
+      "expected": 0,
+      "description": "Universal outside matches contradicting anchors",
+      "operation": "value"
+    },
+    {
+      "id": "C1299",
+      "label": "INSIDE_UNSCORED",
+      "source": "results/E991/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "outside_by_class",
+        "marked_changed",
+        "inside_unscored"
+      ],
+      "expected": 10,
+      "description": "Universal matches starting inside marker spans; unscored",
+      "operation": "value"
+    },
+    {
+      "id": "C1300",
+      "label": "BOTH_ENDPOINTS",
+      "source": "results/E992/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "boundary_by_class",
+        "marked_changed",
+        "both_forced"
+      ],
+      "expected": 21177,
+      "description": "Changed span events with both endpoint vertices mandatory",
+      "operation": "value"
+    },
+    {
+      "id": "C1301",
+      "label": "ONE_ENDPOINT",
+      "source": "results/E992/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "boundary_by_class",
+        "marked_changed",
+        "one_forced"
+      ],
+      "expected": 437,
+      "description": "Changed span events with one mandatory endpoint",
+      "operation": "value"
+    },
+    {
+      "id": "C1302",
+      "label": "NO_ENDPOINT",
+      "source": "results/E992/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "boundary_by_class",
+        "marked_changed",
+        "neither_forced"
+      ],
+      "expected": 1,
+      "description": "Changed span events with neither endpoint mandatory",
+      "operation": "value"
+    },
+    {
+      "id": "C1303",
+      "label": "ENDPOINT_CENSORED",
+      "source": "results/E992/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "boundary_by_class",
+        "marked_changed",
+        "span_censored"
+      ],
+      "expected": 0,
+      "description": "Changed span events censored for endpoint necessity",
+      "operation": "value"
+    },
+    {
+      "id": "C1304",
+      "label": "AFFECTED_WORDS",
+      "source": "results/E992/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "boundary_by_class",
+        "marked_changed",
+        "affected_records"
+      ],
+      "expected": 435,
+      "description": "Changed records with at least one optional span endpoint",
+      "operation": "value"
+    },
+    {
+      "id": "C1305",
+      "label": "UNIQUE_PATH_WORDS",
+      "source": "results/E992/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "boundary_by_class",
+        "marked_changed",
+        "path_unique_records"
+      ],
+      "expected": 5905,
+      "description": "Changed records with exactly one optimal edit path",
+      "operation": "value"
+    },
+    {
+      "id": "C1306",
+      "label": "TIED_PATH_WORDS",
+      "source": "results/E992/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "boundary_by_class",
+        "marked_changed",
+        "path_tied_records"
+      ],
+      "expected": 15370,
+      "description": "Changed records with more than one optimal path",
+      "operation": "value"
+    },
+    {
+      "id": "C1307",
+      "label": "LENGTH_CERT",
+      "source": "results/E993/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "bound_by_class",
+        "marked_changed",
+        "length_sufficient"
+      ],
+      "expected": 7,
+      "description": "Changed cost equalities certified by length lower bound plus supplied path",
+      "operation": "value"
+    },
+    {
+      "id": "C1308",
+      "label": "COUNT_CERT",
+      "source": "results/E993/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "bound_by_class",
+        "marked_changed",
+        "histogram_only_sufficient"
+      ],
+      "expected": 21266,
+      "description": "Changed equalities needing count lower bound plus supplied path",
+      "operation": "value"
+    },
+    {
+      "id": "C1309",
+      "label": "NOT_CERTIFIED",
+      "source": "results/E993/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "bound_by_class",
+        "marked_changed",
+        "not_certified"
+      ],
+      "expected": 2,
+      "description": "Changed equalities not certified by these two bounds",
+      "operation": "value"
+    },
+    {
+      "id": "C1310",
+      "label": "BOUND_CENSORED",
+      "source": "results/E993/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "bound_by_class",
+        "marked_changed",
+        "censored"
+      ],
+      "expected": 0,
+      "description": "Original costs unassessed in count diagnostic",
+      "operation": "value"
+    },
+    {
+      "id": "C1311",
+      "label": "COUNT_BOUND_SUM",
+      "source": "results/E993/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "bound_by_class",
+        "marked_changed",
+        "count_lower_sum"
+      ],
+      "expected": 41300,
+      "description": "Summed changed scalar-count lower bounds",
+      "operation": "value"
+    },
+    {
+      "id": "C1312",
+      "label": "ORDER_GAP_SUM",
+      "source": "results/E993/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "bound_by_class",
+        "marked_changed",
+        "order_gap_sum"
+      ],
+      "expected": 2,
+      "description": "Summed original edit cost above scalar-count lower bound",
+      "operation": "value"
+    },
+    {
+      "id": "C1313",
+      "label": "ORDER_POSITIVE",
+      "source": "results/E993/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "bound_by_class",
+        "marked_changed",
+        "order_positive_records"
+      ],
+      "expected": 2,
+      "description": "Changed records with positive cost above scalar-count bound",
+      "operation": "value"
+    }
+  ],
+  "scope_storage_cap": 67108864,
+  "seal_reserve": 8388608,
+  "target_paper": "papers/component_cipher_controls/v0.17",
+  "bindings": {
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E988_process_partial.json": "e876cbc6e86e5cfb86ca7fd97aff6d7a5bafe945096e22dcf9ed66fb4ae30455",
+    "data/metadata/E992_E991_invariant_check.json": "3c6e2fd7903c55d0a4b2a96de8b9459c6ea09b840ecb6d22b491806b1e06d6f1",
+    "data/metadata/E993_E991_invariant_check.json": "e56ab10eceffff00b25b215547bac49edb7838a4f3465df77070f26068bb8b37",
+    "data/metadata/E994_registration_preparation_v2.json": "ad35ebd8cc32cc7a1cfdbbec7154cd6d191483068e47af09f953bd63790da0bb",
+    "experiments/E994_INTERNAL_V017_ALIGNMENT_SYNTHESIS_PROTOCOL.md": "162dd66486286df55571497600536d9c9e58fe5caaec0f944056f15cce08aaae",
+    "experiments/E994_REGISTRATION_CORRECTION_NOTE.md": "0d178dc986334a01c2145a270dc0659e04a3b2da9ff68bc9e7204dfcd86ab20d",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "logs/resume_20261019_checkpoint_209.json": "83d66a73f422763af08b18526ea0a4cacf3c45361c127f190aabc7ec9bb23618",
+    "logs/storage_resume_2026_10_03/OP_E994_registration_v1.log": "fccf37173c3a854976a51629e4e26a824c7001498a8bdf0d094b2c5d58f7e293",
+    "logs/storage_resume_2026_10_03/OP_E994_registration_v1_guard.json": "361d934a538d8c5766920cd1f7e0ef29c014dc254acd8c9702a1615b03f0661d",
+    "papers/component_cipher_controls/v0.16/claim_table.md": "a8c25236b5ecd28fef9faf0304a0e5e79966dc4a326c69c36e18eb4f47cc129e",
+    "papers/component_cipher_controls/v0.16/compatibility_counts.png": "65b94de91643242a244a457984b1b34e8e8520880607e7e61b76cb061aa464f2",
+    "papers/component_cipher_controls/v0.16/compatibility_counts.svg": "8852072a83a1b0544c1561f838a049fd4f3223d8d5d5780dd9d93ea75f2c39fb",
+    "papers/component_cipher_controls/v0.16/compatibility_plot_data.json": "c0a46e136c74bfb7044f1523f9d30863324d90344c3914541edc980fabab1db7",
+    "papers/component_cipher_controls/v0.16/derived_displays.json": "260953a318167be100a8a18615445cdc5dbcbe84865c92d03bf0a77e808dd0c0",
+    "papers/component_cipher_controls/v0.16/earlier_addendum_v014.md": "ed55f46051cc77dd5c4094072ae4f12b9696eabef4c198f0295d848bfe18a1a0",
+    "papers/component_cipher_controls/v0.16/earlier_addendum_v015.md": "77a81c513f3ce188f46e0778eaed3b47ffb6e6bb4f208ee68c669908ff1185ec",
+    "papers/component_cipher_controls/v0.16/inherited_claims_v014.json": "a2230fc18b2fb4a29188a272b69535e1e8f4a2380eb01174e9a396d2ec698f43",
+    "papers/component_cipher_controls/v0.16/inherited_claims_v015.json": "3273c824f724619d44de91993be595596cddcb93bc899ea7ff54a48c8e5026c4",
+    "papers/component_cipher_controls/v0.16/manuscript.md": "80b0a82d68d167d8d6f1c3475a2fdbb3c34c577f67450044849b8a451174ac47",
+    "papers/component_cipher_controls/v0.16/manuscript_pre_spacing.md": "d0555cdc8348365d2b1e5fa5891f3ee4d5c7d6d703204a41ad0a36cbb1a3086a",
+    "papers/component_cipher_controls/v0.16/readiness_audited.md": "513b8305c6c19804722f00adc60c5e97e52ca3fc9d5d0055f2fbd0eae5400adb",
+    "papers/component_cipher_controls/v0.16/readiness_pending.md": "7d2265f29a28c6128657fa6d5e99c8534084f493963d46ca41fbcb34d990ba6e",
+    "reports/E984_ALIGNMENT_INTERPRETATION_ADDENDUM.md": "638824a8b2645e1e8e79d6900114b1ac046fca5bfc9a71498a9d6289779baa72",
+    "reports/E984_LOCAL_PAIR_ALIGNMENT_REPORT.md": "800137fac73e2247cdc7252c6d1661c9e15aa138366f7e7ead4fdf66f7d3695f",
+    "reports/E985_LOCAL_CLEANING_DOCUMENTARY_REPORT.md": "95fd27c210f9ad42421d8ee5c06f2e278c496310c0c5c64d56eacdeb790bb6ec",
+    "reports/E986_CACHED_INPUT_OBJECT_INVENTORY_REPORT.md": "c62fa6ecfe03d3875f6f9dabf40fd080539f32dbebe745588688f1074eb95952",
+    "reports/E987_PINNED_CANDIDATE_PAIR_INTAKE_REPORT.md": "c2e439dff9789c51750d5d42c8a10ff3dfced3fe29794e04a606f088a32531a7",
+    "reports/E988_PRE_SOURCE_FREEZE_PARTIAL_REPORT.md": "4fab680135e2650cd0a01fae654137c288c0261af3b2c9b8fe796ddfb263c447",
+    "reports/E989_LITERAL_CERTIFICATE_INTERPRETATION_ADDENDUM.md": "623ce602b24e5ad571975408613c05b5ca3072cf4c41cd80378fa83fbdf21204",
+    "reports/E989_UNIVERSAL_LITERAL_MATCH_REPORT.md": "e7efeacde60940c9cc9288a8a59c964ffffcc46e8a827b9eaecaaf24f5b72379",
+    "reports/E990_CACHED_XML_REFERENCE_REPORT.md": "d677911891013a2133124f902ead63b8c8a6f6aa286f421487459803ffad75c1",
+    "reports/E990_REFERENCE_ROLE_ADDENDUM.md": "b94aba005181bcfe3ba6296cff7a763d07ed83acf1326566c32f84d07470eff0",
+    "reports/E991_EDITORIAL_ALIGNMENT_CALIBRATION_REPORT.md": "b52f8250c8f003215583c778e2ce00af32611cc461427eb58ad35330bdb7d891",
+    "reports/E991_EDITORIAL_CALIBRATION_INTERPRETATION_ADDENDUM.md": "5b76e120c45f50593fd0796ee1ee753404f5be654a65ab4ba48b4dc8c2b86d37",
+    "reports/E992_ENDPOINT_NECESSITY_INTERPRETATION_ADDENDUM.md": "c319f4e205b8131bfd5ec84c36db8591fc32499ae23cb0acb8e9b84bf5f827a0",
+    "reports/E992_UNIVERSAL_EDITORIAL_BOUNDARY_REPORT.md": "d6a44d206f5f2c093e737a106aeaec845386216191f9fff2447b42c8341dee8e",
+    "reports/E993_CHARACTER_COUNT_CERTIFICATE_REPORT.md": "8c0629f72cb958d09f65614ccf26df590d899cf3da345f570a3db67e5be82ad8",
+    "reports/E993_COUNT_CERTIFICATE_INTERPRETATION_ADDENDUM.md": "173b6e72bc7c3c4c31c3417d36cd360d5fa934da15e2d0fa714adb19ebaf9227",
+    "results/E750/v1/claims.json": "c18c9404212881293cfb4f1b8627a8ad1909da2c94c72b0550af444b672ce8aa",
+    "results/E750/v1/independent_audit.json": "869dad0a735c2095ac1549cdb65cf04729f9b76d0dc120431889f8231ef457d9",
+    "results/E984/report_artifact_manifest.json": "9a717e24809a07450d370baabeca8d428b48b5493e20735817441df8ab8217e0",
+    "results/E984/v1/independent_audit.json": "f16283aee5ce6800763796409a9bdfcafe317db9233bae8e398cdc7788e40009",
+    "results/E985/report_artifact_manifest.json": "e4f646f9bad06e011548d2d622e54faf98a360eca7f643bed36b89c0ed31d402",
+    "results/E986/report_artifact_manifest.json": "756058f1c46491ff51ae03319bc7c90d472c61e2e494d703488f0b8956c389e9",
+    "results/E987/report_artifact_manifest.json": "e477524c98b0bdca513461f898fa541ca247cd3d0982a618f67276ffb3b87230",
+    "results/E988/report_artifact_manifest.json": "7b233571af1f8428896a92b0dbc509fd16bf4b94c7dd3408e5c55e2d4560926b",
+    "results/E989/report_artifact_manifest.json": "21eb03727153813857b0eae0fe4f2ada5578f0863bc8136217b151bb9b74ea87",
+    "results/E989/v1/independent_audit.json": "34f1a0a208ddc30ab29444b4f197385f66860a69c6502db93ba7b32537b2f641",
+    "results/E989/v1/release_classification_qualification.json": "f80947a21774acfdaf7ecb6a0c0607a4458602d8380a67ce56265135fc94e80a",
+    "results/E990/report_artifact_manifest.json": "c6d7e90ab0f8ee4adb9b3c48e58a081d9e992048e0f2d5910bbe3613905704e0",
+    "results/E990/v1/independent_audit.json": "24543fe5dbc74088ded001fadbf65236af3c465647338372887e25a94bc75f13",
+    "results/E991/report_artifact_manifest.json": "75966afc66bdbfc47468c292109bc52356d9df59aecf321c99aba5f706d48d36",
+    "results/E991/v1/independent_audit.json": "1e448baa21144a0077d71dcfbba51847d86976b8dbd166320003aaa45f2f3141",
+    "results/E992/report_artifact_manifest.json": "8bdd5c662303b387336e054288f8ef9e44e5001784aad9d6c2b5b3acffd58e1c",
+    "results/E992/v1/independent_audit.json": "5815e0b4f3cc471fca837d1cbd4afdbb91dc085c5aa0dd7f742e5aef05fd316b",
+    "results/E993/report_artifact_manifest.json": "6983e490d2d09aeabe3e88b9e7d59f54780f9399bcd6a5158cb611c25a1386d3",
+    "results/E993/v1/independent_audit.json": "399b14dd18d9fbfac2a1570951e39ddcd6d8216f950bb75915a3c385777986cf",
+    "tools/E989_release_classification.py": "24656091df40bc621229418dc44c0f33502fb717cb5dabb3e6639ca39f9977ba",
+    "tools/E994_claim_specs.py": "1925f60224dbc625d81194f7403ad82684889ebd34bfbaaa228cfc8f54b11317",
+    "tools/E994_claim_specs_v2.py": "e450ff65a0b8ac9f2a198565e5392fe7981db26266e613b0a093c07b322a4242",
+    "tools/OP007_plan_A.py": "bdf85c2ecc36e2d318d09fab6d75333d87a2694a9116384d6cc55ae55567b741",
+    "tools/OP007_plan_B.py": "e9af2d3d12fcca5c6b2842f83325efa6e28e7241dd1dcbd0e4dee935fda36890",
+    "tools/prepare_E994_registration_v2_OP.py": "2646b3092738f6acaa0303d2d9b468e32344e376f54201b8b2e3f237128471da",
+    "tools/register_E994.py": "566e74af6bf2bdcf7a5469fb73defc48f94bd94081f6d92bb4ad19ef83baf61f",
+    "tools/register_E994_v2.py": "fb86754f4407737d5963bc59e1fac489183e2a505cd14799b591d2260b455b1f",
+    "tools/run_registered_stage_OP.py": "58034de085672e355286c381486a39e20b36bbdf9a2d911b1d17fa1e0e8332cd"
+  }
+}

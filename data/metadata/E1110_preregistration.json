@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-26T21:37:45.587105+00:00",
+  "bindings": {
+    "results/E1109/v1/ZL_EVA/occurrences.jsonl.gz": "5720d4b1bacc5a8481849cfd0b78c65585dfd40d6bfa71dc4c395b0f1d492331",
+    "results/E1109/v1/ZL_STA/occurrences.jsonl.gz": "903c8f3855e45423f68b5070933b7a665139cd4d350bd3d3fc5609d31444500b",
+    "results/E1109/v1/IT_EVA/occurrences.jsonl.gz": "778610c96d87a6c30158d7a070f477c4cf2fab06d7855357b788cf08e0b53db4",
+    "results/E1109/v1/IT_STA/occurrences.jsonl.gz": "67d45784ec375689738dd74e2b8aac96b700869e42229bbe203558170359108d",
+    "results/E1109/manifest.json": "368c6b13b03dd412d5deefb73841e4073afd4c7b4e8f237f35fd41e3472f67fd",
+    "results/E1109/v1/exposure.json": "8c4d9fbeeed870ee47685f0824c9629f13bdc0a00e6bc0cca54829770ff71218",
+    "data/metadata/E1109_preregistration.json": "2583a72290b195a503bc07c3e38eb4787b922fcf95546f6dee6b844ce20f07b4",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1110_LOCAL_Q_JOINT_PROTOCOL.md": "d4e853a225941932b1b849a3fcfa556ce7e50e2cd222fd31a892ab96b1407f86",
+    "tools/prepare_E1110.py": "ff3dbe7ff1d7b8325227973190e737ed2bdc4e954100f6212ee29752b6132116"
+  },
+  "before_analysis_code_and_scores": true,
+  "phase_seconds": 600,
+  "output_cap_bytes": 33554432,
+  "replicates": 1999,
+  "authorization": "continuous revised-plan research; reused TRAIN ledgers only"
+}

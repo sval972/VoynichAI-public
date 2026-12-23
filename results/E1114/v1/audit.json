@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "seconds": 1.709224499994889,
+  "occurrence_identities": 35352,
+  "strata": 34627,
+  "configurations": [
+    {
+      "total_strata": 4948,
+      "total_occurrences": 5000,
+      "variable_strata": 0,
+      "variable_occurrences": 0,
+      "variable_groups": 0,
+      "variable_group_counts": {},
+      "ready": false,
+      "configuration": "ZL_EVA",
+      "source_boundaries": 5000,
+      "excluded_empty_base": 0
+    },
+    {
+      "total_strata": 4927,
+      "total_occurrences": 5000,
+      "variable_strata": 0,
+      "variable_occurrences": 0,
+      "variable_groups": 0,
+      "variable_group_counts": {},
+      "ready": false,
+      "configuration": "ZL_STA",
+      "source_boundaries": 5000,
+      "excluded_empty_base": 0
+    },
+    {
+      "total_strata": 12418,
+      "total_occurrences": 12676,
+      "variable_strata": 6,
+      "variable_occurrences": 17,
+      "variable_groups": 4,
+      "variable_group_counts": {
+        "f108": 8,
+        "f116": 5,
+        "f76": 2,
+        "f77": 2
+      },
+      "ready": false,
+      "configuration": "IT_EVA",
+      "source_boundaries": 12676,
+      "excluded_empty_base": 0
+    },
+    {
+      "total_strata": 12334,
+      "total_occurrences": 12676,
+      "variable_strata": 6,
+      "variable_occurrences": 17,
+      "variable_groups": 4,
+      "variable_group_counts": {
+        "f108": 8,
+        "f116": 5,
+        "f76": 2,
+        "f77": 2
+      },
+      "ready": false,
+      "configuration": "IT_STA",
+      "source_boundaries": 12676,
+      "excluded_empty_base": 0
+    }
+  ],
+  "no_effects_computed_after_failed_gate": true,
+  "no_production_imports": true,
+  "protected_text": false
+}

@@ -1,0 +1,7 @@
+# E107 design brief: adjacent versus second-neighbor ending
+
+E106 establishes that a fixed y-ending/q-initial probability restriction predicts usefully in both strict witnesses and representations. Ask whether the effect is concentrated at the immediately preceding word or also present two words back.
+
+Reuse all E017 strict IT/ZL budget512 draws. Reconstruct the same four-token training/evaluation windows, check E015 fingerprints and E017 original model/evaluation records. Select only target token indices2 and3 (zero-based), giving two targets per window with both lags available. All competing models use exactly the same targets, context(length of adjacent previous token,length of target,position) and fitted vocabulary. The remote word's length is not a new feature. Keep the reduced1,024/128 training/evaluation boundary budget explicit; do not compare directly to E106's full1,536/192 totals.
+
+Compare CTX, q-event models conditioned on adjacent y-ending (A), remote y-ending (R), and their joint state (AR), all backoff to the same CTX q probability with strength20 and the same complement rescaling. Expect A to improve more than R on aggregate. Do not presume zero remote information or a positive AR increment; capacity and context limitations remain. Independent reconstruction and proper-distribution checks required. No new pair selection, fresh held-out evidence, semantics or causal claim.

@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-23T10:13:52.009378+00:00",
+  "before_implementation_or_source": true,
+  "outcome_informed_exploratory": true,
+  "primary_forecast": true,
+  "prior_E1083_primary_unchanged": false,
+  "index_not_promoted_to_rules_document": true,
+  "no_relative_resolution_or_document_followup": true,
+  "bindings": {
+    "experiments/E1084_EXACT_RULES_INDEX_HREF_PROTOCOL.md": "a327d06930b661e0f2127737a7636ebc10217a9db9cd487a84d36f6c490c429e",
+    "experiments/E1084_PREREGISTRATION_METHOD_NOTE.md": "2e98850069838c500ff582499d52a1b8bfc70fe157db8a026d556df663271090",
+    "tools/register_E1084_OP.py": "3b58bd9c2c80508c9e072f8e4572ed3496793a57978f1ba55af8922a5d6a23bb",
+    "tools/prepare_E1084_history_OP.py": "39d17ce0c5f9014f839c5c5077c78ff8ebb4289b1cf391f8d44feeea2099acb0",
+    "data/metadata/E1084_prior_source_review.json": "57da83e07b1027401c0acfe73ee96d6daa95d78c98dd5c94a84cc39e721541c8",
+    "data/metadata/E1084_exact_index_source_history.json": "1cbfc47052c8cae2436c2bad5021c0d189e81582bd41ef1187574e62579f6804",
+    "data/metadata/E1084_input_spec.json": "e0f32e1950103731e09cbc88eecabd3f5b499fd7bb411139aa47f1b63916d7c2",
+    "reports/RESEARCH_DECISION_AFTER_E1083.md": "ff52a9d962042e977516fcd93530f4604ab04073b2c77777575c50520630ca21",
+    "reports/E1083_BLISSYMBOLICS_RULE_DOCUMENT_LOCATOR_REPORT.md": "562d60f14abd405ecb7f1af3ed7cb4f545aaa4854c0563824489c0aeffc8b197",
+    "results/E1083/report_artifact_manifest.json": "4e83e96bdf278a23f59617affed054cc6b814d465cb81d2438273e0ef58a1a83",
+    "results/E1083/v1/reading/return.json": "64637c635548a1b704078a0485486ce0dc0b6ebb5150dbc8c1f93f6911329c6b",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "tools/E1067_transport.py": "4af5169b1cf6c5e435a724b6b7f9a0d54e4b5d79fb6ac057f36f912975ff7fbc",
+    "tools/E1067_context.py": "51ea6eede25c926b777a4a7f21c6e0529b65e583c71bd192cbaad803e2512be1",
+    "tools/E1074_partial_preservation.py": "687164c900373cc66363dd1603cb954eacd9538809886d213d93245cc65991d8"
+  }
+}

@@ -1,0 +1,1 @@
+Internal v0.15 selected-claim, population-join, SVG geometry and local-link audit passes. No submission/publication. Novelty, source redistribution rights, human authorship/responsibility and external review remain unresolved. This is not a decipherment.

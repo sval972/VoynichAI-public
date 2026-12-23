@@ -1,0 +1,12 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings,check_guard,seal
+reg=load('data/metadata/E394_preregistration.json');verify_bindings(reg['bindings']);freeze=load('data/metadata/E394_retention_replay_freeze.json');verify_bindings(freeze['bindings'])
+for t in ['E394_layered_rendering_producer_v1','E394_layered_rendering_independent_v1','E394_full_graph_retention_replay_v1','E394_full_graph_retention_independent_v1']:check_guard(t)
+v=load('results/E394/v1/independent_validation.json');r=load('results/E394/v1/full_graph_retention_validation.json');assert v['status']==r['status']=='pass' and v['cases']==r['cases']==49152 and v['all_renderings']==4200 and r['states']==64906 and r['admissible_placements']==48960 and all(x=='PASS' for x in v['final_predictions'].values())
+report='reports/E394_EXACT_LAYERED_RENDERING_QUALIFICATION_REPORT.md';text=Path(report).read_text(encoding='utf8');assert all('**'+k+'.**' in text for k in ['Question','Approach','Findings','Limitations','Next step'])
+dump(Path('results/E394/retention_validation.json'),dict(status='pass',original_incomplete_state_retention_preserved=True,separate_frozen_replay_retains_full_main_case_graphs=True,all_original_scientific_results_unchanged=True,no_source_or_native_claim=True));bindings=dict(reg['bindings']);bindings.update(freeze['bindings']);bindings['data/metadata/E394_preregistration.json']=sha('data/metadata/E394_preregistration.json');bindings['data/metadata/E394_retention_replay_freeze.json']=sha('data/metadata/E394_retention_replay_freeze.json')
+note='E394 exact layered renderer:Q1–Q3PASS. All49152tinycases/4200renderings/27capcontrols/14fixtures independently match;2^100exactaliascount refusescensoring. Full64906states/48960placements retainedina separatefrozenreplay afteroriginalretentiongap; scienceunchanged/guardsclean. Ourtopalignedexactunionlaw, nothistorical/Voynich key or reading. Next frozen printed shared-layer/required-key trials.'
+print(dict(status='sealed',paths=seal('E394',report,note,['tests/test_E394_layered_rendering.py','logs/E394_RETENTION_REPLAY_registration_commit.json','logs/E394_RETENTION_REPLAY_registration_pathspec.bin'],'Finite exact layered union search and independent full-state retention repair, no historical recognition or native translation',bindings)))

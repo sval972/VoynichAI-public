@@ -1,0 +1,15 @@
+{
+  "status": "complete_pending_manual_view_and_audit",
+  "emission_cases": 384,
+  "source_endpoint_gradients": 64,
+  "geometry_cases": 32,
+  "predictions": {
+    "D1": "PASS",
+    "D2": "SUPPORTED",
+    "D3": "SUPPORTED",
+    "D4": "PENDING_SINGLE_GRAPHIC_VIEW"
+  },
+  "no_source_layout_cause_or_reading_claim": true,
+  "seconds": 4.5646905999747105,
+  "artifact_bytes": 689643
+}

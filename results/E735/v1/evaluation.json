@@ -1,0 +1,16 @@
+{
+  "utc": "2026-10-16T18:17:43.951317+00:00",
+  "status": "SEARCH_INSUFFICIENT",
+  "P0": "PENDING_INDEPENDENT_AUDIT",
+  "P1": "NOT_ACHIEVED_WITHIN_CAP",
+  "P2": "NOT_ACHIEVED_WITHIN_CAP",
+  "reference_visible_key_found": false,
+  "exact_key_count": null,
+  "accepted_key_lower_bound": 0,
+  "unobserved_plaintext_units": 31,
+  "uniqueness_claim": false,
+  "unknown_outputs_frozen_before_this_comparison": true,
+  "unknown_output_freeze_sha256": "7d567a9e41b53ed488bc283f3c06f812de1fc913ef64e3b15c13a414ef25f5fc",
+  "evaluate_code_sha256": "28c165e30527b02e86c1ffae809cdf18ccd475423fba9e2415bce12dfe3ab0ab",
+  "native_key_or_language_claim": false
+}

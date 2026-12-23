@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T07:07:55.957321+00:00",
+  "verifier_sha256": "fbd95b9e0ef6951fabba02877c276420c1e6b2b8d04207f51085f562aae18cde",
+  "fixture_tests": 36,
+  "candidate_partition_checked": 67,
+  "selected_groups_checked": 8,
+  "roles_4FIT_2CAL_2FINAL": true,
+  "all_member_pins_and_bounds_checked": true,
+  "closure_ledger_verified": true,
+  "prior_unique_hash_checks": 9920,
+  "new_source_downloads": 0,
+  "new_CONTENT_or_pixels": false,
+  "new_native_data": false
+}

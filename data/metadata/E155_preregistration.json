@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-10-02T06:46:38.179069+00:00",
+  "protocol": "experiments/E155_nonlinear_order_protocol_v1.md",
+  "sha256": "e289a0631cff71c90d8b642ddf169b8008c128d3fb9c82c48aa4c6112428cb7e",
+  "inputs": {
+    "results/E154/report_artifact_manifest.json": "81cae1d27f851da2e22c119fab243edc294f0c7e64a38ecfbdb26d694550f344",
+    "results/E143/v1/line_contract.json": "2326fd7f78a07733cc14fa81c156ba4852538608465e5e0dee85e3cabd4b4c75",
+    "results/E145/v1/features.npz": "c73984991d7283e5d6d3679be9b2ab30e2bad8143275ac5ccf37e6a9eeb61f1e",
+    "results/E154/v1/line_contract.json": "a2ab6b87dc889f5c3f8f98902b5ac94ca5b5a4d3fd784338e98b86e5cc742482",
+    "results/E154/v1/features.npz": "a89c97b55e1e3cbb28e34621d0af92c777b45a2530e4bdaee39b524e7d620829",
+    "results/E153/v1/checkpoints/epoch_200.npz": "7892a5982bc2b39ce86ba2f89a583059130a36170b4cb6fa2c5a48054182eb19",
+    "results/E153/v1/final_outputs.jsonl": "3abb5fc2858934bca4f12039019874c5334506d0a64f404f65828ad1973dfae7",
+    "results/E154/v1/outputs.jsonl": "27fdc6c1846b4c33793dbffc27852c16a4bc0632e9315ca6d7165a14aeb2b0ba"
+  },
+  "code": {
+    "src/imaging/nonlinear_ctc.py": "45690d614e1f9b6535e58495fbf63706aadbedb7863261c50a852e9a57a02b24",
+    "src/imaging/feature_order_controls.py": "31463a417adb01358ee6244e0e156f49eae7d9794d076f21ec65b7e626064e63",
+    "src/imaging/path_diagnosis.py": "8b7889f1dd6a6966760620bba24f56820a605886c48a8f45f3f24cf5fb92a201",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/line_ctc_control.py": "29c58abc10529bd83312aa3bb0032c6b06fc73b1f4f47b5bad394219b0cbdec2",
+    "tools/run_nonlinear_order_diagnosis.py": "f51c55f4ac4749089c54683df42cd6b796bd94baf97cb8086e323d1de02f193f"
+  },
+  "model_path": "results/E153/v1/checkpoints/epoch_200.npz",
+  "primary": "paired original errors below20permutation median separately source1fit/source2exposed transport",
+  "outputs": 3648,
+  "CPU_cap_seconds": 180,
+  "exploratory": true,
+  "prior_unique_hash_checks": 9748,
+  "initial_preregistration": "results\\E155\\v1\\preregistration_amendment_001\\initial_preregistration.json",
+  "initial_preregistration_sha256": "986a10d9812255560492744aadf048d21dc45a94de921ad25ac01a38b386fd9b",
+  "before_execution_amendment": "Move progress flush to every200outputs as protocol requires; no views, labels, model, budget or predictions change."
+}

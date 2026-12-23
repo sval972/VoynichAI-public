@@ -1,0 +1,1 @@
+{"audit":"PASS","outcome":"NO_SAME_DIRECTION_MISMATCH","seconds":48.19896109995898,"exact_typeclass_and_support_checks":2257,"completed_lines":88023,"checkpoints":390,"exact_group_statistics_and_constraint_checks":3432,"max_direct_CONT_log_identity_residual":0.0,"no_production_sampler_import":true,"conditional_local_composition":true,"complete_free_generation":false}

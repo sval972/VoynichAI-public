@@ -1,0 +1,48 @@
+{
+  "created_utc": "2026-09-22T22:59:37.728769+00:00",
+  "protocol_sha256": "3eb2e396cc6b215507995c00e73ef3fab871840d83fbfe8e5112a094cf640d15",
+  "claims": 12,
+  "primary_source_families": 3,
+  "full_Timm_paper_access": false,
+  "selected_next_question": "Competing terminal correspondence support and ambiguity, before any new image or model test",
+  "fixed_relation_candidates": [
+    [
+      "r",
+      "m"
+    ],
+    [
+      "l",
+      "m"
+    ],
+    [
+      "iin",
+      "m"
+    ],
+    [
+      "iin",
+      "im"
+    ],
+    [
+      "iiin",
+      "im"
+    ],
+    [
+      "y",
+      "g"
+    ]
+  ],
+  "deferred": [
+    "More generator variants or deeper predictors",
+    "Historical corpus expansion without fidelity/folio policy",
+    "Main holdout confirmation before explanatory model freeze",
+    "Prefix lineage E029, separate question"
+  ],
+  "novelty_established": false,
+  "hashes": {
+    "data/raw/E043_sources/review-17.jpg": "90b0db56b57eef25feb7eb19c66b0686b8c5ba7c5de619a6354a9f248a173e50",
+    "data/raw/E043_sources/review-18.jpg": "69a11f6ec6d76fce744e9d55ab839cfcc8320e1ed0a7f28f155b677e39a386b8",
+    "data/raw/E043_sources/review_pages.json": "76b78e544ee2bf2737de5ded952898bc18517121ee50192dc4ace2185d1242ef",
+    "data/raw/E043_sources/units_sections.json": "69453230f84f2f3b4c18fe17694dff3cd9050f3ed37442000791257472aa7435",
+    "data/raw/E043_sources/units_text.txt": "93bcf532774ca056fcdd8a410ed2c541e57620de33062efb46372b33d27c71f4"
+  }
+}

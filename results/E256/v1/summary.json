@@ -1,0 +1,30 @@
+{
+  "predictions": {
+    "ZL_strict-v1": {
+      "v1": {
+        "some_failed_line_counterfactually_supported": true,
+        "some_line_unsupported_even_relaxed": true
+      },
+      "v2": {
+        "some_failed_line_counterfactually_supported": true,
+        "some_line_unsupported_even_relaxed": true
+      }
+    },
+    "IT_strict-v1": {
+      "v1": {
+        "some_failed_line_counterfactually_supported": true,
+        "some_line_unsupported_even_relaxed": true
+      },
+      "v2": {
+        "some_failed_line_counterfactually_supported": true,
+        "some_line_unsupported_even_relaxed": true
+      }
+    }
+  },
+  "joint_descriptive_pass": true,
+  "all_integrity_checks_pass": true,
+  "line_book_records": 4514,
+  "original_reference_rows": 19933,
+  "token_arrays_and_witnesses_unchanged": true,
+  "no_physical_boundary_or_family_adoption_or_translation_claim": true
+}

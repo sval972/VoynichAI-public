@@ -1,0 +1,28 @@
+{
+  "experiment": "E224",
+  "frozen_utc": "2026-10-04T12:21:36.677909+00:00",
+  "protocol": "experiments/E224_fixed_rule_drift_protocol_v1.md",
+  "sha256": "d11f87f075b4341dd22083471041c405646b23ddd69a16871a3c80c5450ce2c1",
+  "code": {
+    "src/statistics/fixed_rule_drift.py": "a73444cb43c50e9df2fe32e2e3d3c9f21618214aae2374037cee930406d85169",
+    "tests/test_fixed_rule_drift.py": "c613065d22b79727bd1db4e7582e1f46cea28ab0b2145e14e0babb2d78e788ca",
+    "tools/run_E224_fixed_rule_drift.py": "3402893419929a387fab7bd0c5092936d4b19c2303daebf78d96dfdcba431a6c",
+    "tools/verify_E224_fixed_rule_drift.py": "5268c7adca145c4614ed07c192f2be08e0ad79248bfd17657a7b6289ff092f0c",
+    "tools/register_E224_fixed_rule_drift.py": "f88637ab913f5abf845c3916ecdbd58c58d6d6f419cad20bf4c3c08b733874f3"
+  },
+  "inputs": {
+    "results/LR014/report_artifact_manifest.json": "5778515b002bcf6c9e4f6f46ec1e8e3972d5e4536b466c215cd818ae5a133388",
+    "results/LR014/v1/identity_scope.json": "2e6cc334c5c93d1c67452e9ad89f7a369fde7639e35b5f6b1e264b2dacc6ef91",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44"
+  },
+  "before_generated_grid": true,
+  "fixtures": 14,
+  "packets": 781,
+  "positions": 60,
+  "prefixes": 56,
+  "hidden_state_paths": 32764,
+  "source_free": true,
+  "no_paper_replication": true,
+  "prior_unique_hash_checks": 18223
+}

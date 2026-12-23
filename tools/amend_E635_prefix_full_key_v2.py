@@ -1,0 +1,21 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+verify_bindings(load('data/metadata/E635_matrix_audit_method_freeze.json')['bindings']);g=load('logs/storage_resume_2026_10_03/E635_INDEPENDENT_FAST_MATRIX_AUDIT_guard.json');assert g['worker_returncode']==1 and not g['storage_events'] and not g['stop_reason']
+old=Path('tools/verify_E635_fast_matrix.py');new=Path('tools/verify_E635_fast_matrix_v2.py');assert not new.exists();t=old.read_text(encoding='utf8');t=t.replace('import sys,time,collections,copy','import sys,time,collections,copy,io,unittest');t=t.replace('start=time.monotonic()',"from tools.E635_prefix_full_key_v2 import retain_formal_full_key\nstart=time.monotonic()",1);t=t.replace("'matrix_audit_method_freeze']","'matrix_audit_method_freeze','prefix_full_key_amendment_v2']")
+needle="out=Path('results/E635/v1/MATRIX');summary=load(out/'summary.json')";assert t.count(needle)==1;t=t.replace(needle,"inputroot=Path('results/E635/v1/MATRIX');out=inputroot/'AUDIT_V2';out.mkdir(exist_ok=False);summary=load(inputroot/'summary.json')");t=t.replace("(out/'fixtures.stderr.txt').read_text","(inputroot/'fixtures.stderr.txt').read_text")
+needle='def ids(s):';assert t.count(needle)==1;t=t.replace(needle,"stream=io.StringIO();tr=unittest.TextTestRunner(stream=stream,verbosity=2).run(unittest.defaultTestLoader.loadTestsFromName('tests.test_E635_prefix_full_key_v2'));(out/'prefix_full_key_fixtures.txt').write_text(stream.getvalue(),encoding='utf8');assert tr.wasSuccessful() and tr.testsRun==6\n"+needle)
+t=t.replace('def add(cid,w,ref):','def add(cid,w,ref,formal_source="OBSERVED_KEY"):')
+needle="    existing=next((e for e in proofs[cid] if e['ordinary_certificate']['bindings']==cert['bindings']),None)";assert t.count(needle)==1
+block="""    if formal_source=='OBSERVED_KEY':
+        observed={a for g in s['observed_option_groups'] for raw in g for a in raw};assert set(''.join(key.values()))<=observed;candidate_formal=formal_extension(key,s)
+    else:candidate_formal=retain_formal_full_key(key,s,formal_source)
+""";t=t.replace(needle,block+needle)
+needle="    if existing:existing['source_refs'].append(ref);return existing";assert t.count(needle)==1;t=t.replace(needle,"    if existing:\n        existing['source_refs'].append(ref)\n        if existing['formal_certificate'] is None and candidate_formal is not None:existing['formal_certificate']=candidate_formal\n        return existing")
+t=t.replace('formal_certificate=formal_extension(key,s),source_refs=[ref]','formal_certificate=candidate_formal,source_refs=[ref]')
+needle="source_proof_id=e['proof_id']));implications.append";assert t.count(needle)==1;t=t.replace(needle,"source_proof_id=e['proof_id']),formal_source=e['formal_certificate']);implications.append")
+t=t.replace('fixtures=24,fresh_control_counts=','fixtures=24,prefix_projection_fixtures=6,formal_prefix_retains_actual_full_key=True,fresh_control_counts=');new.write_text(t,encoding='utf8')
+paths=[old.as_posix(),new.as_posix(),'tools/E635_prefix_full_key_v2.py','tests/test_E635_prefix_full_key_v2.py','tools/amend_E635_prefix_full_key_v2.py','logs/storage_resume_2026_10_03/E635_INDEPENDENT_FAST_MATRIX_AUDIT_guard.json','logs/storage_resume_2026_10_03/E635_INDEPENDENT_FAST_MATRIX_AUDIT.log','results/E635/v1/MATRIX/positive_proofs_before_prefix_implications.json'];dump(Path('data/metadata/E635_prefix_full_key_amendment_v2.json'),dict(created_utc=datetime.now(timezone.utc).isoformat(),before_corrected_independent_audit=True,bindings={x:sha(x) for x in paths},reason='Original matrix audit reused observed-atom fresh-padding helper after projecting42group partial keys to18groups, where retained incidental key atoms can be unobserved. Assertion caught duplicate padding. V2 retains and checks actual source full UD key with lowerbound1, no repadding; adds observed-atom assertion on original helper use.',fresh_qualification_and_matrix_outputs_unchanged=True,original_failure_and_snapshot_preserved=True,new_output_directory='results/E635/v1/MATRIX/AUDIT_V2',scientific_fixtures=6,exhaustive_full_codebooks=120));print(dict(status='PREFIX_FULL_KEY_V2_REGISTERED'))

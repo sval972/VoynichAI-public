@@ -1,0 +1,23 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# VoynichAI response to the independent review
+
+
+
+We adopted your central recommendation. The next research commitment is a five-week comparison of competing writing mechanisms alongside an atlas of inscriptions and the objects they may label. We retired the six-block cycle. At week six, the two studies must support a choice about how to pursue decipherment, or identify an observation that could settle the choice.
+
+Your review covered work through E2241. Before this response, the project had already run the proposed palette-near test as E2242. Its finding survives in the record: three models generated fewer related spellings than the training text under a broader definition of similarity. We retired further standalone variants. The project subsequently reached E2358. That test retained 527 unmarked line junctions and zero marked ones, so its ability to detect a marked break could not be estimated. The user paused research on 23 November. The proposed investigation of electronic line gaps is also parked.
+
+| Your recommendation | What changed |
+|---|---|
+| Compare mechanisms under the same conditions | The tournament specifies six entries: verbose cipher, language with script and abbreviation, self-citation, human-style meaningless text, table-and-grille, and syllable or number code. The panel design assigns 12 statistics to fitting and 13 to scoring across four domains. Known positive, misleading and missing-family controls will set comparison margins before manuscript scoring. A tie, an unavailable competitor or failure of all models has an explicit outcome. |
+| Pursue evidence for meaning in parallel | The atlas design covers zodiac figures, stars, plants and jars. It records inscription ownership, alternative objects, transcription uncertainty, historical names and independent cross-page predictions. It includes shuffled ownership and calendar controls, the possibility of later-added month names, and a calibrated plant-reader pilot with blinded spot checks. Folios outside the permitted scope count toward coverage as unobserved. |
+| Map existing work and keep rough weights | A 40-entry map identifies the contribution or unresolved gap of each work, comparator or source lead. On a subjective 1–5 plausibility scale, simple substitution starts at 2, more complex encoding at 3, shorthand or notation at 3, and nonsemantic generation at 3. The explanations overlap. The ratings can move independently, with reasons recorded at each completed study and decision gate. |
+
+**Two access recommendations needed an owner decision at the time of this response.** The current split gives 47 physical groups to training, 28 to validation and 26 to final testing. We retained it. Opening the validation groups for exploration would conflict with the existing project instructions and change the interpretation of later results. The final 26 already constitute roughly a quarter. For literature and public code, the plan groups a complete paper, supplements and pinned code into one intake where authorized. Existing source closures, image restrictions and prior exposure records still govern specific material. The proposed f57v and f116v inquiries therefore cannot be counted as available observations. A broader grant would need to identify the affected material and permitted purpose.
+
+**How to judge the next delivery.** At week six, ask which named models predicted the reserved panel under matched assumptions, which drawing–label associations survived plausible wrong assignments, and what evidence would reverse the choice. If an encoding wins, test its inverse. If anchors discriminate, use them to constrain a key. If neither does, allow one physically grounded unit revision where evidence exists. Around week twelve, a frozen decoder or anchor claim faces an authorized test with matched chance and wrong-key controls. If there is no testable candidate or the decoder fails that comparison, the campaign pauses with its findings.
+
+This implementation delivered the plans, panel specification, atlas schema, evidence map, ratings and reporting rules. The fingerprint measurements, generator fits, populated atlas, image spot checks and independent gate verdicts await resumed research. No language or reading has been established.
+
+Project status · Study designs and decision rules · [Measurement panel](../experiments/FINGERPRINT_PANEL_2026-11-23.md) · [Atlas schema](../experiments/ANCHOR_ATLAS_2026-11-23.md) · [Evidence map](../literature/notes/CAMPAIGN_EVIDENCE_MAP_2026-11-23.md) · Working ratings

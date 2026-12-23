@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "cf69f90abb90dcca7d860a026c5bab3de6306222d2c07d67d68473715aab1701",
+  "source_table_numeric_cells": 24,
+  "outside_table_numeric_cells": 28,
+  "table_rows": 11,
+  "candidate_references_verified": 85
+}

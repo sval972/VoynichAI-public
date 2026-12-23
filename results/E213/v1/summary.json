@@ -1,0 +1,23 @@
+{
+  "gates": {
+    "all66_distributions_normalized_and_bounded": true,
+    "short_direct_oracle_exact": true,
+    "no_single_token_n3plus_without_loss": true,
+    "positive_single_token_with_loss": true,
+    "four_letter_single_probability_between_zero_and_one_percent": true,
+    "space_loss_reduces_expected_visible_count": true
+  },
+  "joint_qualification": true,
+  "distribution_cases": 66,
+  "short_joint_composition_mask_paths": 2019,
+  "original_source_function_calls": 8076,
+  "original_source_random_support_draws": 40206,
+  "long_cases": 4,
+  "fixtures": 12,
+  "four_letter_single_probability": [
+    46209439,
+    5184000000
+  ],
+  "ideal_uniform_model_not_PRNG_seed_ensemble": true,
+  "no_native_or_semantic_conclusion": true
+}

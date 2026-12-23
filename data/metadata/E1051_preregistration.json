@@ -1,0 +1,637 @@
+{
+  "utc": "2026-10-22T22:01:30.498700+00:00",
+  "protocol_path": "experiments/E1051_INTERNAL_V020_CONTROL_SYNTHESIS_PROTOCOL.md",
+  "template": "papers/templates/E1051_v020_template.md",
+  "retrospective_completed_outcomes": true,
+  "no_new_empirical_experiment": true,
+  "before_builder_or_auditor": true,
+  "inherited_claims": 1377,
+  "new_claims": 40,
+  "claims": [
+    {
+      "id": "C1378",
+      "label": "PRED_QUERIES",
+      "source": "results/E1045/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "predictions",
+        "queries"
+      ],
+      "expected": 7760,
+      "description": "Fixed retired classifier queries",
+      "operation": "value"
+    },
+    {
+      "id": "C1379",
+      "label": "PRED_CORRECT",
+      "source": "results/E1045/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "predictions",
+        "recorded_correct"
+      ],
+      "expected": 3434,
+      "description": "Fixed retired classifier recorded_correct",
+      "operation": "value"
+    },
+    {
+      "id": "C1380",
+      "label": "PRED_WRONG",
+      "source": "results/E1045/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "predictions",
+        "recorded_wrong"
+      ],
+      "expected": 3483,
+      "description": "Fixed retired classifier recorded_wrong",
+      "operation": "value"
+    },
+    {
+      "id": "C1381",
+      "label": "PRED_ABSTAINED",
+      "source": "results/E1045/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "predictions",
+        "recorded_abstained"
+      ],
+      "expected": 843,
+      "description": "Fixed retired classifier recorded_abstained",
+      "operation": "value"
+    },
+    {
+      "id": "C1382",
+      "label": "PRED_WRONG_LABEL_CORRECT",
+      "source": "results/E1045/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "predictions",
+        "wrong_correct"
+      ],
+      "expected": 75,
+      "description": "Fixed retired classifier wrong_correct",
+      "operation": "value"
+    },
+    {
+      "id": "C1383",
+      "label": "PRED_UNSUPPORTED",
+      "source": "results/E1045/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "predictions",
+        "unsupported_queries"
+      ],
+      "expected": 30,
+      "description": "Fixed retired classifier unsupported_queries",
+      "operation": "value"
+    },
+    {
+      "id": "C1384",
+      "label": "PRED_CELLS",
+      "source": "results/E1045/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "preflight",
+        "logical_cells"
+      ],
+      "expected": 112746240,
+      "description": "Complete classifier logical budget logical_cells",
+      "operation": "value"
+    },
+    {
+      "id": "C1385",
+      "label": "PRED_DISTANCES",
+      "source": "results/E1045/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "preflight",
+        "logical_distances"
+      ],
+      "expected": 60217600,
+      "description": "Complete classifier logical budget logical_distances",
+      "operation": "value"
+    },
+    {
+      "id": "C1386",
+      "label": "ORACLE_P_CONFLICTS",
+      "source": "results/E1046/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "partitions",
+        "PLANE",
+        "ambiguous_groups"
+      ],
+      "expected": 10,
+      "description": "All-answer PLANE oracle ambiguous_groups",
+      "operation": "value"
+    },
+    {
+      "id": "C1387",
+      "label": "ORACLE_P_ERRORS",
+      "source": "results/E1046/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "partitions",
+        "PLANE",
+        "unavoidable_supported_errors"
+      ],
+      "expected": 10,
+      "description": "All-answer PLANE oracle unavoidable_supported_errors",
+      "operation": "value"
+    },
+    {
+      "id": "C1388",
+      "label": "ORACLE_P_CEILING",
+      "source": "results/E1046/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "partitions",
+        "PLANE",
+        "oracle_correct_ceiling"
+      ],
+      "expected": 7720,
+      "description": "All-answer PLANE oracle oracle_correct_ceiling",
+      "operation": "value"
+    },
+    {
+      "id": "C1389",
+      "label": "ORACLE_W_CONFLICTS",
+      "source": "results/E1046/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "partitions",
+        "PLANE_WRITER",
+        "ambiguous_groups"
+      ],
+      "expected": 3,
+      "description": "All-answer PLANE_WRITER oracle ambiguous_groups",
+      "operation": "value"
+    },
+    {
+      "id": "C1390",
+      "label": "ORACLE_W_ERRORS",
+      "source": "results/E1046/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "partitions",
+        "PLANE_WRITER",
+        "unavoidable_supported_errors"
+      ],
+      "expected": 3,
+      "description": "All-answer PLANE_WRITER oracle unavoidable_supported_errors",
+      "operation": "value"
+    },
+    {
+      "id": "C1391",
+      "label": "ORACLE_W_CEILING",
+      "source": "results/E1046/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "partitions",
+        "PLANE_WRITER",
+        "oracle_correct_ceiling"
+      ],
+      "expected": 7727,
+      "description": "All-answer PLANE_WRITER oracle oracle_correct_ceiling",
+      "operation": "value"
+    },
+    {
+      "id": "C1392",
+      "label": "ORACLE_UNSUPPORTED",
+      "source": "results/E1046/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "source",
+        "unsupported"
+      ],
+      "expected": 30,
+      "description": "Saved policy unsupported queries",
+      "operation": "value"
+    },
+    {
+      "id": "C1393",
+      "label": "COMPANION_BYTES",
+      "source": "results/E1047/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "raw_bytes"
+      ],
+      "expected": 11793,
+      "description": "Unviewed example-refused companion raw bytes",
+      "operation": "value"
+    },
+    {
+      "id": "C1394",
+      "label": "COMPANION_OBSERVERS",
+      "source": "results/E1047/v1/independent_audit.json",
+      "path": [
+        "semantic_observers"
+      ],
+      "expected": 0,
+      "description": "No semantic observers for refused companion",
+      "operation": "value"
+    },
+    {
+      "id": "C1395",
+      "label": "COMPANION_VIEWS",
+      "source": "data/metadata/E1047_exposure_log.json",
+      "path": [
+        "source_human_views"
+      ],
+      "expected": 0,
+      "description": "No companion source human views",
+      "operation": "value"
+    },
+    {
+      "id": "C1396",
+      "label": "REPEAT_MATCHED",
+      "source": "results/E1048/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "matched_pairs"
+      ],
+      "expected": 3880,
+      "description": "Complete supplied TRAIN count comparison matched_pairs",
+      "operation": "value"
+    },
+    {
+      "id": "C1397",
+      "label": "REPEAT_EQUAL",
+      "source": "results/E1048/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "matched_equal"
+      ],
+      "expected": 3726,
+      "description": "Complete supplied TRAIN count comparison matched_equal",
+      "operation": "value"
+    },
+    {
+      "id": "C1398",
+      "label": "REPEAT_DIFFERENT",
+      "source": "results/E1048/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "matched_different"
+      ],
+      "expected": 154,
+      "description": "Complete supplied TRAIN count comparison matched_different",
+      "operation": "value"
+    },
+    {
+      "id": "C1399",
+      "label": "REPEAT_CONTROLS",
+      "source": "results/E1048/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "control_pairs"
+      ],
+      "expected": 372480,
+      "description": "Complete supplied TRAIN count comparison control_pairs",
+      "operation": "value"
+    },
+    {
+      "id": "C1400",
+      "label": "REPEAT_CONTROL_EQUAL",
+      "source": "results/E1048/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "control_equal"
+      ],
+      "expected": 156682,
+      "description": "Complete supplied TRAIN count comparison control_equal",
+      "operation": "value"
+    },
+    {
+      "id": "C1401",
+      "label": "REPEAT_GROUPS",
+      "source": "results/E1048/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "recorded_groups"
+      ],
+      "expected": 12382,
+      "description": "Complete supplied TRAIN count comparison recorded_groups",
+      "operation": "value"
+    },
+    {
+      "id": "C1402",
+      "label": "REPEAT_LOGICAL",
+      "source": "results/E1048/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "logical_pairs"
+      ],
+      "expected": 376360,
+      "description": "Complete supplied TRAIN count comparison logical_pairs",
+      "operation": "value"
+    },
+    {
+      "id": "C1403",
+      "label": "VAR_TOTAL",
+      "source": "results/E1049/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "scaled_sums_of_squares",
+        "total"
+      ],
+      "expected": 29434076,
+      "description": "Scaled descriptive squared variation total",
+      "operation": "value"
+    },
+    {
+      "id": "C1404",
+      "label": "VAR_WRITER",
+      "source": "results/E1049/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "scaled_sums_of_squares",
+        "writer"
+      ],
+      "expected": 272476,
+      "description": "Scaled descriptive squared variation writer",
+      "operation": "value"
+    },
+    {
+      "id": "C1405",
+      "label": "VAR_CHARACTER",
+      "source": "results/E1049/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "scaled_sums_of_squares",
+        "character"
+      ],
+      "expected": 22936434,
+      "description": "Scaled descriptive squared variation character",
+      "operation": "value"
+    },
+    {
+      "id": "C1406",
+      "label": "VAR_INTERACTION",
+      "source": "results/E1049/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "scaled_sums_of_squares",
+        "interaction"
+      ],
+      "expected": 5511246,
+      "description": "Scaled descriptive squared variation interaction",
+      "operation": "value"
+    },
+    {
+      "id": "C1407",
+      "label": "VAR_REPETITION",
+      "source": "results/E1049/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "scaled_sums_of_squares",
+        "repetition"
+      ],
+      "expected": 713920,
+      "description": "Scaled descriptive squared variation repetition",
+      "operation": "value"
+    },
+    {
+      "id": "C1408",
+      "label": "VAR_DENOMINATOR",
+      "source": "results/E1049/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "common_denominator"
+      ],
+      "expected": 7760,
+      "description": "Common denominator for scaled squared sums",
+      "operation": "value"
+    },
+    {
+      "id": "C1409",
+      "label": "VAR_TERMS",
+      "source": "results/E1049/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "logical_terms"
+      ],
+      "expected": 19537,
+      "description": "Complete rational contribution terms",
+      "operation": "value"
+    },
+    {
+      "id": "C1410",
+      "label": "RANK_SESSIONS",
+      "source": "results/E1050/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "sessions"
+      ],
+      "expected": 80,
+      "description": "Full label/serialization-rank design sessions",
+      "operation": "value"
+    },
+    {
+      "id": "C1411",
+      "label": "RANK_ASSIGNMENTS",
+      "source": "results/E1050/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "rank_assignments"
+      ],
+      "expected": 7760,
+      "description": "Full label/serialization-rank design rank_assignments",
+      "operation": "value"
+    },
+    {
+      "id": "C1412",
+      "label": "RANK_EDGES",
+      "source": "results/E1050/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "incidence_edges"
+      ],
+      "expected": 97,
+      "description": "Full label/serialization-rank design incidence_edges",
+      "operation": "value"
+    },
+    {
+      "id": "C1413",
+      "label": "RANK_COMPONENTS",
+      "source": "results/E1050/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "connected_components"
+      ],
+      "expected": 97,
+      "description": "Full label/serialization-rank design connected_components",
+      "operation": "value"
+    },
+    {
+      "id": "C1414",
+      "label": "RANK_VERTICES",
+      "source": "results/E1050/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "vertices"
+      ],
+      "expected": 194,
+      "description": "Full label/serialization-rank design vertices",
+      "operation": "value"
+    },
+    {
+      "id": "C1415",
+      "label": "RANK_NULLITY",
+      "source": "results/E1050/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "additive_design_nullity"
+      ],
+      "expected": 97,
+      "description": "Full label/serialization-rank design additive_design_nullity",
+      "operation": "value"
+    },
+    {
+      "id": "C1416",
+      "label": "RANK_ALIASES",
+      "source": "results/E1050/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "additional_unidentified_contrasts"
+      ],
+      "expected": 96,
+      "description": "Full label/serialization-rank design additional_unidentified_contrasts",
+      "operation": "value"
+    },
+    {
+      "id": "C1417",
+      "label": "RANK_TERMS",
+      "source": "results/E1050/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "logical_terms"
+      ],
+      "expected": 8034,
+      "description": "Full label/serialization-rank design logical_terms",
+      "operation": "value"
+    }
+  ],
+  "target_paper": "papers/component_cipher_controls/v0.20",
+  "old_paper": "papers/component_cipher_controls/v0.19",
+  "scope_storage_cap": 67108864,
+  "reserve": 8388608,
+  "bindings": {
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1022_postseal_additional_exposure_note.json": "1b76ccf1d2ff020518a527452a4e875f4f13fc67ac25fe7416b67adc06315b42",
+    "data/metadata/E1025_process_outcome.json": "b9ae7ce377c71f554ea38c2f3edaa318a379289fe3e6d36eb94740c5c8acdc2c",
+    "data/metadata/E1026_no_body_preservation_note.json": "aae5ccc2dac89b86b0f6970237237452ae68d326c6cf017aca0281874b0cfa06",
+    "data/metadata/E1026_process_outcome.json": "6dff18ad781475e8b44b35f79cc5f52f81c59de97cd4da2e26459cbab170e48e",
+    "data/metadata/E1027_process_outcome.json": "c6cdbdf5accb504d03c6d729430153a7a71289260a094b325202fc8b6830ba18",
+    "data/metadata/E1028_process_outcome.json": "63d1633dcc6f9eceb323a2d153a14c2340dbdc032f23fdc54631f88be6e96cba",
+    "data/metadata/E1029_process_outcome.json": "e48145131d9666981ffd94223ca1c7d569f258504d7d0a50a46af6a324d0fa53",
+    "data/metadata/E1030_process_outcome.json": "4c05ed200e3771a916b5285b1766de958b3287304d0d76288b8ee0f534a901bc",
+    "data/metadata/E1031_process_outcome.json": "011a413c85a580f1f9d1c3d15eb6680f1d71fd8cf328edb5b6179f22942361e0",
+    "data/metadata/E1032_no_body_preservation_note.json": "18273a18ec56c8e1e8729214d32c98da3ee966563fd9cc13b90f5cb3a450bd51",
+    "data/metadata/E1032_process_outcome.json": "5a1aebda147729cafaef7772aac7987c790381aead46cb0f0084e5da4d66479b",
+    "data/metadata/E1033_process_outcome.json": "1d0f515815be90af501aa5b520c633706598c05cb9866ed1bf6c4efaff51cd2f",
+    "data/metadata/E1034_process_outcome.json": "34c8c06a27e22b1bbc253e3572f130c01b7ce27a46c838ae0765b44ebdc6bd64",
+    "data/metadata/E1035_process_outcome.json": "35eedac7cca4ed4edc94a1945d54a7858bcb74decf65f00838fcadf09bc0f8df",
+    "data/metadata/E1036_process_outcome.json": "62a911c893512994d68dc0947cf7f4e3fe05e32d25571ee14986760c46b8b80a",
+    "data/metadata/E1037_process_outcome.json": "44245591a4a9b5cde4596f72530f23b1016749786c43b8465c882426bf95ce62",
+    "data/metadata/E1038_process_outcome.json": "b047da2a9fae39d9b2d86483da7148a2aea0484244e2c64f0a2bb57d684fa8eb",
+    "data/metadata/E1039_process_outcome.json": "b6be0c557fda3a56301296e7fa3e44f5142a4149dd92c620eefa93fea0da407f",
+    "data/metadata/E1040_process_outcome.json": "20e46f15bb9b76fab0745ec0276f3c4ea46bf2c6e49c925a3c80a821403dd0a9",
+    "data/metadata/E1041_process_outcome.json": "8e435445626f593a13bee0800edc6295ac5518a87fb7ce3a0bdece8e1d339f0a",
+    "data/metadata/E1042_process_outcome.json": "4cd8349f70dae0e628ea564d5cf4e8d65d5610620c8a38008646b921bcf38cdb",
+    "data/metadata/E1043_process_outcome.json": "794c482064cc66fe31c9c2bd459c2ff874d099c111b02bbe8158b213d9b85fa5",
+    "data/metadata/E1044_context_inputs.json": "c7c1d920c842b9d8dc07ed80b4984e46b24cc4b5dd6ff16287f69327ea509c0f",
+    "data/metadata/E1045_exposure_log.json": "8d68c761912fa0e48d00ac6dfaced2766805ebe4ed9771f6c0009e9c891a1d8c",
+    "data/metadata/E1045_process_outcome.json": "8e1a0f440ea63056240b5e5bab47897f759a538b4e4582835e551d8a28a9957a",
+    "data/metadata/E1046_exposure_log.json": "89558c282aec6920600639a06ab1c40c3f79cfe570fc5f1db17f150dadf76663",
+    "data/metadata/E1046_process_outcome.json": "55fe37e273772fe8e9766181776b833a79034f5f04bd234f91a5f1103ed84263",
+    "data/metadata/E1046_release_freeze_v2_preservation_note.json": "2952f8d93ac38b6ad14fc862dd01e8fcb35790cb65b3a421148c1417e5093b78",
+    "data/metadata/E1047_exposure_log.json": "8b48e0b16cf08e0571f5e4f6c74e2db16493263c8639ed326f4ef748349b05a5",
+    "data/metadata/E1047_process_outcome.json": "da9c9eedcb30cc7c49b4435a061f404f0f3c6505e7f1ea9f7606baf2fe9fade3",
+    "data/metadata/E1048_exposure_log.json": "1272f605f6fe2b19630162ce7fd327e16bec6fd34a3575b145ce8ccd1ea379a3",
+    "data/metadata/E1048_process_outcome.json": "bde37ae72611dc1330615b3400aa10e7abf5dc24abd67b48d5d89a7c2424b41b",
+    "data/metadata/E1049_exposure_log.json": "fe8877441cb496cf26312089aeeb1fff097c47ff640bff6b259c9721e125c265",
+    "data/metadata/E1049_output_row_clarification.json": "71c4fb8787a8739303d2b495fdeb6e33adfac026645ca1e01301bd9b1a783ff2",
+    "data/metadata/E1049_process_outcome.json": "3132d1ea8ebb12df48272e21c10919f1e1f7ed5a493d95bdc4545ff9e8e2e1c7",
+    "data/metadata/E1049_proof_retention_note.json": "91a3edef443ca47fdbc1e68bc2a31da902384a18332d5fc56c9787d12278ce4f",
+    "data/metadata/E1050_exposure_log.json": "00c96b456807a3ff5d9e969a172d7772996285df2af8091bc5dce6162d51b6ed",
+    "data/metadata/E1050_process_outcome.json": "4c9289f6669d65c30befa9264dfdd135113553b0f4f70a29740801cce51cb6d2",
+    "experiments/E1051_INTERNAL_V020_CONTROL_SYNTHESIS_PROTOCOL.md": "1cb3139c694e2a552fb42f7d6fe36c515ee3eb90911ca7ac4d69c8efca90a0c9",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "papers/component_cipher_controls/v0.19/claim_table.md": "cb285d3fbf8074a55a885752a1637e465ff5bda5a165bcf3e179459a0eddbdfd",
+    "papers/component_cipher_controls/v0.19/compatibility_counts.png": "65b94de91643242a244a457984b1b34e8e8520880607e7e61b76cb061aa464f2",
+    "papers/component_cipher_controls/v0.19/compatibility_counts.svg": "8852072a83a1b0544c1561f838a049fd4f3223d8d5d5780dd9d93ea75f2c39fb",
+    "papers/component_cipher_controls/v0.19/compatibility_plot_data.json": "c0a46e136c74bfb7044f1523f9d30863324d90344c3914541edc980fabab1db7",
+    "papers/component_cipher_controls/v0.19/derived_displays.json": "260953a318167be100a8a18615445cdc5dbcbe84865c92d03bf0a77e808dd0c0",
+    "papers/component_cipher_controls/v0.19/earlier_addendum_v014.md": "ed55f46051cc77dd5c4094072ae4f12b9696eabef4c198f0295d848bfe18a1a0",
+    "papers/component_cipher_controls/v0.19/earlier_addendum_v015.md": "77a81c513f3ce188f46e0778eaed3b47ffb6e6bb4f208ee68c669908ff1185ec",
+    "papers/component_cipher_controls/v0.19/earlier_addendum_v016.md": "80b0a82d68d167d8d6f1c3475a2fdbb3c34c577f67450044849b8a451174ac47",
+    "papers/component_cipher_controls/v0.19/earlier_addendum_v017.md": "154d54c56119ed7355066306b476c579225717cb6bbf2245df0073132cdb2d44",
+    "papers/component_cipher_controls/v0.19/earlier_addendum_v018.md": "89cf760bf2f0e75b375d11dafb4aa2fb19f78098dad0d55838876e0ef1122764",
+    "papers/component_cipher_controls/v0.19/earlier_readiness_v017.md": "8cc1bd5b9a763ffef0449e46ec1e77378ba8c0bd4d5cf41955c39de5f5693217",
+    "papers/component_cipher_controls/v0.19/earlier_readiness_v018.md": "b06ad431d4cc1d8477d61ce497653c4d98467ee3534aaec290977252e21fb307",
+    "papers/component_cipher_controls/v0.19/inherited_claims_v014.json": "a2230fc18b2fb4a29188a272b69535e1e8f4a2380eb01174e9a396d2ec698f43",
+    "papers/component_cipher_controls/v0.19/inherited_claims_v015.json": "3273c824f724619d44de91993be595596cddcb93bc899ea7ff54a48c8e5026c4",
+    "papers/component_cipher_controls/v0.19/inherited_claims_v016.json": "c18c9404212881293cfb4f1b8627a8ad1909da2c94c72b0550af444b672ce8aa",
+    "papers/component_cipher_controls/v0.19/inherited_claims_v017.json": "e90b718e6ce9c385b11f6e048a1410610c4c3a23151f38b6e928e6922ca52549",
+    "papers/component_cipher_controls/v0.19/inherited_claims_v018.json": "01318011e0e94ae55dcaed8367c8011962f93dd12ed5b8d9a1fe12e4d72b6eb5",
+    "papers/component_cipher_controls/v0.19/manuscript.md": "f2caf51d1ccefe393d0553a95dbfcb0be83ae061488a63e6b19cf9a11b6e9e3a",
+    "papers/component_cipher_controls/v0.19/manuscript_pre_spacing.md": "d0555cdc8348365d2b1e5fa5891f3ee4d5c7d6d703204a41ad0a36cbb1a3086a",
+    "papers/component_cipher_controls/v0.19/readiness_audited.md": "5da4113a01b650f2ac5034252ddeb640e2dcfba5a24c824e5d9d93f42cf6f7fa",
+    "papers/component_cipher_controls/v0.19/readiness_pending.md": "7d2265f29a28c6128657fa6d5e99c8534084f493963d46ca41fbcb34d990ba6e",
+    "papers/templates/E1051_v020_template.md": "74bffaf3a04189d8ee9b52510f798b3fc4da3f38ea679635557a8226da447bf7",
+    "reports/E1045_FAILED_FORECAST_PLAIN_LANGUAGE_ADDENDUM.md": "d27af455ad49235681591e840eb67b0068ecee5146ea2018889a5e9fda595c9d",
+    "reports/E1045_GROUP_INVARIANT_CHARACTER_CONTROL_REPORT.md": "1d38a77f9151817ad39660e4c7a9efeed2e0021fd50058f0922e5e9b4b467721",
+    "reports/E1045_OWNED_QUALIFIER_SYNTAX_NOTE.md": "ba21bce8dedd17aca14ef9c4aad2f706fdef65326c08a44d8b22dbe7bbd7aab1",
+    "reports/E1045_SOURCE_FREE_FEATURE_ARGUMENT.md": "7e61a9329d710c00c76d63705a099169acd75c43019fc1bb6cc5b50d2defb30b",
+    "reports/E1046_ORACLE_LIMITS_PLAIN_LANGUAGE_ADDENDUM.md": "5e7065ca40e65b478dc77d211e34565b85f983c12894a99c86973f0aa995b467",
+    "reports/E1046_RELEASE_FREEZE_V2_NOTE.md": "b92025d639649a475d2997d0fb7358ffbba697b689bd061050fb1d87132e160d",
+    "reports/E1046_SAVED_FEATURE_INFORMATION_REPORT.md": "1f353374eb92a720c2232d908f97f3ce7ea67e643dd05a2b4ac44962e124ec79",
+    "reports/E1046_SOURCE_FREE_CEILING_ARGUMENT.md": "56e3cc4e2d2989f951a05b0d64273a0f065da3d4b6994ff899d1f9534d1b2c52",
+    "reports/E1047_CACHED_COMPANION_DOCUMENTARY_REPORT.md": "c2e3c7854b875c76d458c0c35d2dd18fdfa734a8683b8ec412b60583bedfa558",
+    "reports/E1047_RECORD_EXAMPLE_REFUSAL_ADDENDUM.md": "2404c8a3b7d29dbf65a3bf735807aac54bd1e1eb506719a6986ac574c3454b78",
+    "reports/E1048_RECORDED_GROUP_REPEATABILITY_REPORT.md": "f0fa5683257565fa230e379f735a6370e1f70a9ca036123726d09ae452fcf5a3",
+    "reports/E1048_SIGNAL_AND_VARIATION_ADDENDUM.md": "1164aeb95f5858a5ef25bd3e963b5d964d89d9047264a69a9dcc89092709d253",
+    "reports/E1049_CHARACTER_AND_WRITER_VARIATION_ADDENDUM.md": "d7e135d670fcccb2b363ae5a69f6d4c59f4994fe8de0005fb36e931f8fd3f1d5",
+    "reports/E1049_CROSSED_GROUP_VARIATION_REPORT.md": "8b131216b82788436025e5256f02deb20f1c5ff388c0d1af9bea59d101c6e5a7",
+    "reports/E1049_SOURCE_FREE_DECOMPOSITION_ARGUMENT.md": "ac2800a02db55dad47364efd9d698564891b008ab16b78f2de63f608379bf318",
+    "reports/E1050_LABEL_RANK_IDENTIFIABILITY_REPORT.md": "a5b2eef9472e695bb8828b016b3d2afd5c7a2ef15bd1b42228b3ac11367d2074",
+    "reports/E1050_PERFECT_SERIALIZATION_ALIAS_ADDENDUM.md": "4f6d4765c315fb5b8d005d90440089f1403a26303be26a1bf4927ce47f81890d",
+    "reports/E1050_SOURCE_FREE_IDENTIFIABILITY_ARGUMENT.md": "a4d95d80400185c511921a930b8345b30018ab8323e726db0e306f8fffdb2731",
+    "results/E1025/v1/documentary_assessment.json": "7b4ff7a84baa054f98f07e043406d1cc86bc36f4a886f5474795ae6156c58525",
+    "results/E1027/v1/independent_audit.json": "154c9fdbd8bc1a6b44b0e2b84a9823ab3f630f56723e213d2be41a6634fa0474",
+    "results/E1028/v1/independent_audit.json": "315441d542a0613133be58f9e3a5334dc368445699213cef64a1c84a06e52940",
+    "results/E1029/v1/documentary_assessment.json": "46c6a2c4e0a06ccda991f054d77652d06c5f242a7e8a6c4836d6ebc07d30aeef",
+    "results/E1030/v1/documentary_assessment.json": "39812dcf0251e19bf4f9e61d3183ef25419c4ebd26b7111854d5146ed79d6976",
+    "results/E1034/v1/documentary_assessment.json": "c2fbe7c24cf807a1dd51a2f7674d2f75d44823a92d29981c7eb425f8d9a1f351",
+    "results/E1037/v1/independent_audit.json": "fbccef931d04626e1dbfa0ad4602474eaec16d83f2dc7ec703ca5e8cfdb6decc",
+    "results/E1038/v1/independent_audit.json": "17cc5fa82b542d7c6f4386153513dedf10076e7e5161fb2b9a84a6b1e444ef65",
+    "results/E1039/v1/independent_audit.json": "b018c30f30860b23bd7c443a7dd72e84907a39dc5212bcdba47b4f78e3994af5",
+    "results/E1040/v1/independent_audit.json": "4db1fe4091f8f4155333212081191da1d7316d4ddfb545b5c6af1a49966144b5",
+    "results/E1041/v1/documentary_assessment.json": "5ca4c20e0c1b6d3da5e335e0ad8d54e782cd153850b6823f442c4c8c2a4629c4",
+    "results/E1042/v1/independent_audit.json": "ddd662594152e954c7060b5e075a5550f84b2870b01b3da30cc635cf4021e6b2",
+    "results/E1043/v1/documentary_assessment.json": "6c870a81b0c9a9da552ccf6c72cd84eb0425c9357025b1cfeba103509662fe31",
+    "results/E1043/v1/independent_audit.json": "e768f4393712a257b418d344852a239c02f626a0a776046fc193e3a86c8f284e",
+    "results/E1044/v1/claims.json": "109fe03675261e0c7893d6ee35a778973d879b47900750f52702e72dec94b051",
+    "results/E1044/v1/independent_audit.json": "9966543a7124caf64297fc9a7ae4fc180d388ef4966aebff4d6ee8aa7c1780cf",
+    "results/E1045/report_artifact_manifest.json": "1b1ec8902ed8fa4b1c6e30a6276c3737b90eee43c0d92c194d1af7916279b12d",
+    "results/E1045/v1/independent_audit.json": "4f3234ceb792ca88adee5ca26d5cb6337bbd23670adaa3a4078356b19b07939e",
+    "results/E1046/report_artifact_manifest.json": "93d99b43680d83b5f4b049146aa704861c67dc8f05aa1a46ce9ffec431314608",
+    "results/E1046/v1/independent_audit.json": "e9fb60a3ecb287c5f4c035de7c1d52dbdbb6691940ccbaa0e2076ae0d726e6a2",
+    "results/E1047/report_artifact_manifest.json": "1c31fc8861e37b1dc13a5c48f9614a6a9ff0748501e0d212197f9eaf019253b2",
+    "results/E1047/v1/documentary_assessment.json": "27bb57cdc6418fa54291dbcacf190aae67b6997b3b260774b0249db8ead27eb5",
+    "results/E1047/v1/independent_audit.json": "292d2c27ea4c4703544ca67c8965650f51cb8410316f7ba4a59b9708fa2448d7",
+    "results/E1048/report_artifact_manifest.json": "050e94cd3f9edcb8bafb71c36c4028a83bd81325d945792ba3c8da63c75fe079",
+    "results/E1048/v1/independent_audit.json": "47c36f6806add909b2fd3e39639794dab4ad81e9c2e501bd0d38f10a09d36547",
+    "results/E1049/report_artifact_manifest.json": "7689e8fd14424fb8c06d70d94f37bf4a985dc5f49710fd8c24c3c7eeadb1d156",
+    "results/E1049/v1/independent_audit.json": "33f2af0545e1c5f14a673426b7deb002c4ce9daa4034a427fc3e5f01b204d035",
+    "results/E1050/report_artifact_manifest.json": "b93dd8cbe76b5666050031edc1a210005ba7ea17f5ea808f19c34f1a449da2e0",
+    "results/E1050/v1/independent_audit.json": "e29ea5115d919caf02db38f7aa2800adf1f7a9b9f78540f34b7dee47343661de",
+    "tools/E1044_context_A.py": "20765ac8a7c3823553f2850fa9d4d0e70f3d552d695672979eccbd9d4ad679bf",
+    "tools/E1044_context_B.py": "d1af8306383b125d4d02236cecb6a6cf68309d6edd2980c509ded0414587c83c",
+    "tools/E1051_claim_specs.py": "93d47bc948bd4f88ae9ee9ac83a847be6fd23d1575476d4e88a5dbedf34ba67e",
+    "tools/register_E1051_OP.py": "56076837221e8bc83c5f9e418918515156b941fbbcaba796ecd171b53cccc1c1"
+  }
+}

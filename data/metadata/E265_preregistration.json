@@ -1,0 +1,34 @@
+{
+  "experiment": "E265",
+  "frozen_utc": "2026-10-04T20:21:40.944430+00:00",
+  "protocol": "experiments/E265_historical_alias_readiness_protocol_v1.md",
+  "sha256": "c1609e53f195b105398fd5a6baf02af6a9c01322f869026b0d7852e5be100434",
+  "code": {
+    "src/statistics/historical_alias_readiness.py": "ab87f471c2d0c45e8bd51c61b2f5580e57a74e49ba85cf46779a9160ea99b645",
+    "tests/test_historical_alias_readiness.py": "d716f537528667da20aac3cd7ec403e43fe1eec8e115c7936b07191da481948f",
+    "tools/run_E265_historical_alias_readiness.py": "233e9829ea53f0c14bb54a7039f2c6d0e08ac6f39973e441658eaf0c33a65564",
+    "tools/verify_E265_historical_alias_readiness.py": "b39e68d056482afc7d0994e0df1cb454e18cc70d01e4e43282f5f46b47cef252",
+    "tools/register_E265_historical_alias_readiness.py": "02709f778c44f02e9db60979e3f4df6537932a028ec069cc0a846f1b2f322a40"
+  },
+  "inputs": {
+    "results/E013/report_artifact_manifest.json": "e867f5ed634a2a44435287cebf6c0777b5d96cc89dc51e2a88911bc6657b9c88",
+    "results/E013/v1/validation.json": "22ae1a37416c3c812898774584f09cc29c9f866a0924c1bab8fde34082427587",
+    "results/E013/v1/results.json": "3da833d6186881e03d46a7d5a945d52e92abf744422839bbe8eaa6b7ac29c94f",
+    "data/processed/E013/v1/aligned_records.jsonl.gz": "3d3d6105a13b3292b78e3bbbcc7cbc29cf49b2fe352dd9365ed57cad0a8f1d8d",
+    "data/processed/E013/v1/span_mapping.json": "edd81e63fbf3bebbbada12e6d5b020aef6614cdfbd645123531fdf5ba94b42c5",
+    "results/E012/report_artifact_manifest.json": "09ba308dbe34fb06f927c05845ce1dff2a5db10a4beb0026efe689d8318db408",
+    "data/raw/E012_sources/AM-242-fol.xml": "3df94b55c898e588d277baf6de173f34e02ef37466d3f17a0db3910e5b960c54",
+    "data/raw/E012_sources/menota-entities.txt": "12e56c0474517d1bd650902fbb145671b743e02f39c30958311784a8ceabbf78",
+    "results/E263/report_artifact_manifest.json": "1c64725fe2181e52a3dd12e3e71b2a50bea353b950b7975c18881ce8dc796f03",
+    "results/E264/report_artifact_manifest.json": "31e6b4aca1a764d243630bed61df514e0e857ee0469487696ea15ecb2007d766",
+    "tools/run_with_storage_base_guard_v2.py": "bf95a6ae0d396540ee5db552b5b225950dc97b16883a07a7230bd5520cf9b54f",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "before_historical_family_eligibility_counts": true,
+  "fixtures": 24,
+  "expected_source_records": 63226,
+  "expected_accepted_records": 59158,
+  "expected_marked_spans": 21615,
+  "no_model_fit_or_native_exposure": true,
+  "prior_unique_hash_checks": 33008
+}

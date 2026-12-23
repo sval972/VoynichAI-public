@@ -1,0 +1,50 @@
+{
+  "frozen_utc": "2026-10-08T15:48:29.728279+00:00",
+  "protocol": "experiments/E330_four_group_backoff_pilot_protocol.md",
+  "sha256": "338442fb431ddb81f87d049ec0c57c253bb7f36b5fde4499def7a46b404490c3",
+  "code": {
+    "tools/E330_pilot_spec.py": "2ff5627b08bc138c0ce5b69471dae3db1c2625973c776a4c9a03c5c58acfa8b2",
+    "tools/E330_independent_surface_reference.py": "494a80047a759a4a6d52407a975a23bc22f142f61aed780040b7b22a6fb10ec1",
+    "tools/run_E330_four_group_backoff_pilot.py": "da51916c9d04c94bda39c0be26be103a57b2aa90407597c31c62a2d949702c23",
+    "tools/verify_E330_four_group_backoff_pilot.py": "4ba5cc7f6d78180a2f3f5f0ee7c4f6293d70845c27af38231de286fcc87e1284",
+    "tools/register_E330_four_group_backoff_pilot.py": "c305065891627dfa40c5e37e0dcece6564d3079f5e640af143f1cf6ff7681ba3"
+  },
+  "inputs": {
+    "experiments/E330_four_group_backoff_pilot_design.md": "4ca47a695bd2f2b81225db63558f85c113153a8ac4576a170a34283df4c52b2a",
+    "src/statistics/canonical_surface_probability.py": "ce00cf14dff9525b5c0916889be06c17598dd9b382208c6296acfc2b0485d0c4",
+    "src/statistics/backoff_canonical_surface_probability.py": "360ca83ed45f89a46a11300d7f4a44a1e804d85eaf0e59234d559b7cb70681a8",
+    "tests/test_canonical_surface_probability.py": "309c5da659cfa44579b0b0e088cea3b566a7d33940164565f3ba0d8822fca4ce",
+    "tests/test_E328_backoff_canonical_surface.py": "ed7aa43391fea24a20762cab9b7f08a3efa2530d6c36e48b464df4612114d4b7",
+    "results/E263/v1/prediction_records.jsonl.gz": "22d3dd04f3494f8bbc3d8738842f289aaf7e97d42fe220b758150e2c33e41631",
+    "results/E263/v1/exclusion_records.jsonl.gz": "30ad13a20d7e33476afbe249bcd5cf7dffa80adb26741232049de62c441e5be9",
+    "results/E263/report_artifact_manifest.json": "1c64725fe2181e52a3dd12e3e71b2a50bea353b950b7975c18881ce8dc796f03",
+    "results/E328/report_artifact_manifest.json": "6338cb0ea816d2940a3c70c19361fdddbae38f79126dcf5d7abf8b31468c8744",
+    "results/E329/report_artifact_manifest.json": "3a17a23c0e14e85ff3fee80dbaa67109cc654f79ead5154d52ebd1dfc6bddeff",
+    "results/E329/v1/group_eligibility.json": "b85362c4233e4e0bf8fbca50b7e6cdecfce09a868b3b615e297737b14ea7d43e",
+    "results/E329/v1/exclusion_union.json": "4359c6dd8abaafd35cf8e3c6ede0b46a7625606c28f6ee5f70b5ca7fefbafb15",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_any_new_native_token_support_or_score": true,
+  "limited_pilot_not_five_fold_rescue": true,
+  "groups": [
+    "f69",
+    "f80",
+    "f88",
+    "f95"
+  ],
+  "minimum_supported_groups_per_witness": 3,
+  "minimum_tokens_per_supported_group": 25,
+  "minimum_marked_token_occurrences_per_witness": 10,
+  "maximum_models": 80,
+  "scientific_fixtures": 44,
+  "seconds": 900,
+  "peak_memory_bytes": 1073741824,
+  "native_TRAIN_only": true,
+  "independent_auditor_frozen_before_outcomes": true
+}

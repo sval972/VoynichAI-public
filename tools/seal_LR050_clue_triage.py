@@ -1,0 +1,18 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import seal
+p=Path('data/metadata/LR050_documentary_scope_binding_v1.json');assert not p.exists();sources=['literature/raw/LR050_unicode_web_read.json','literature/raw/LR050_unicode_feature_find.json','literature/notes/LR050_user_clues_scope.md','reports/E350_TRAIN_CENTRAL_ILLUSTRATION_READINESS_REPORT.md','reports/E352_TRAIN_CALENDAR_LABEL_FORMAT_READINESS_REPORT.md','reports/E353_TRAIN_PHYSICAL_LABEL_ALIGNMENT_REPORT.md','reports/E373_FIXED_DIAGRAM_OKAIIN_PHYSICAL_REPORT.md','reports/E368_LABEL_PROSE_SURFACE_CONSTRAINT_INVENTORY_REPORT.md'];bindings={v:sha(v) for v in sources};dump(p,dict(recorded_utc=datetime.now(timezone.utc).isoformat(),bindings=bindings,documentary_exploration_not_preregistered_experiment=True,new_native_manual_views=0,language_or_semantic_assignment=False,initial_search_representation_not_retained=True))
+h=Path('HYPOTHESES.md');t=h.read_text(encoding='utf8');assert '## H012 —' not in t and '## H013 —' not in t
+h.write_text(t+'''
+## H012 — Some upper connections follow a constrained composition rule
+
+**Status:** proposed, untested; user clue recorded2026-10-12. A script feature comparison, not Hindi or Indian ancestry identification. Modern Devanagari's headline/contextual forms motivate period-handwriting controls including other Indic scripts and European joining/shorthand. Freeze complete source samples, measurement, alternatives and predictions before comparing nativeTRAIN ink. Support requires consistent joining/composition behavior across repeated occurrences, not selected shape resemblance. A frozen mechanism's failed new-occurrence predictions can refute that version; no broad family rejection from one image or font. Native units, processing and historical source comparability remain unresolved. [LR050](reports/LR050_INDIC_AND_CALENDAR_CLUES_REPORT.md).
+
+## H013 — A specified illustration class has a repeatable name inscription role
+
+**Status:** proposed, untested; user clue recorded2026-10-12. Plants, activities and calendar elements may supply multiple related anchors only after depicted-element identification, exclusive inscription association and complete reading are independently constrained. Compare name/descriptor/number/star/position/other roles; familiar-script month annotations are separate from unknown-script writing. Preserve ambiguous/duplicate/missing cases, full source spellings and equal search budgets across documented period calendars/languages. Fixed wrong-pair and missing-answer controls plus new-label predictions must distinguish a proposed key from coincidental dictionary fits. Failure retires only the specific role/name mechanism, not all picture-based decipherment. E350/E352failures and E353/E373unknownbindings remain; no name/key selected. [LR050](reports/LR050_INDIC_AND_CALENDAR_CLUES_REPORT.md).
+''',encoding='utf8')
+dump(Path('results/LR050/retention_validation.json'),dict(status='pass_documentary_clue_retention',new_hypotheses=['H012','H013'],native_views=0,language_established=False,primary_web_fact_sources='Unicode; calendar claims attributed to source-description excerpts',no_new_experiment=True));print(dict(sealed=seal('LR050','reports/LR050_INDIC_AND_CALENDAR_CLUES_REPORT.md','LR050 user Indic/headline and calendar/illustration clues retained asH012/H013, untested. Primary script documentation checked; existing object-binding limits preserved. No new native views or language/name assignment.',sources,'Documentary triage, source-specific attribution and prospective clue hypotheses',bindings)))

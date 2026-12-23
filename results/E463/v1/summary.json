@@ -1,0 +1,17 @@
+{
+  "status": "pass_execution",
+  "P1": "SUPPORTED_COMPLETE_NONDEGENERATE_METADATA",
+  "P2": "FAIL_OR_UNKNOWN",
+  "convention_counts_within1degree": {
+    "XYpairs_degrees": 0,
+    "XYpairs_radians": 1,
+    "groupedXY_degrees": 0,
+    "groupedXY_radians": 0
+  },
+  "endpoint_equality_count": 0,
+  "records": 19,
+  "manual_views": 0,
+  "source_hints_not_physical_direction_truth": true,
+  "no_semantic_class_token_fields": true,
+  "body_seconds": 0.19509099994320422
+}

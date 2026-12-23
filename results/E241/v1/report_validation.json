@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "4332bfe8200f01e7a8d802b86b3d3c48f44ee30bc1ddfe93f1bb620f033f4658",
+  "writer_sha256": "dbca9628f458d8bc2129d6f193295b99d657e1c7af9fa6c031b677a2748fc792",
+  "plain_language": true,
+  "length_information_not_inferred": true,
+  "long_verification_limits_retained": true
+}

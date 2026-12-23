@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-22T23:33:32.989551+00:00",
+  "prior_unique_hash_checks": 1348,
+  "baseline_count_files": 10,
+  "choice_count_files": 20,
+  "frame_rows": 22698,
+  "independently_recomputed_scores": 22698,
+  "numeric_checks": 455269,
+  "scientific_tests": 22,
+  "verifier_sha256": "de367560a50d8a715b7e6565bdeb041441047e1e9ea69b2274da464ec24e07f1"
+}

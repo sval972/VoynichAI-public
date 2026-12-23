@@ -1,0 +1,14 @@
+# Independent author capacity after the mixture practice
+
+The released strict-letter ledger certifies **zero additional French authors and zero additional Latin authors** after author-level exclusions. Two of each would be required. It does certify an outside-language control in Italian. Nothing was assigned. Other editions with counts in different units remain of unknown capacity for four continuous 768-letter windows.
+
+| Language | Already committed roles in the 12-author histories inventory | Remaining documented opportunity |
+|---|---|---|
+| French | Voltaire supplied the reference. Guizot supplied practice. Michelet and Thiers belong to the two retired allocations. | 0 of 2 additional authors in the inventory. |
+| Latin | Livy supplied the reference. Sallust supplied practice. Caesar and Tacitus belong to the two retired allocations. Krohn’s Vitruvius, outside the twelve, supplied E2409. | 0 of 2 additional authors in the inventory. |
+| Italian, always outside the menu | Villani supplied practice. Machiavelli belongs to the retired allocations. | Compagni has **at least 15** already documented disjoint, continuous 768-letter spans. Guicciardini has zero. |
+
+Compagni has 41,911 certified clear letters and a largest clear span of 1,721. The existing 36 triples permit gaps between roles. Fifteen of those triples already have all three roles in one paragraph with exactly touching endpoints. A separate count checked their lengths and mutual disjointness. Guicciardini's longest certified clear span is 27 letters. Each author already contributed eight 96-letter windows to earlier recurrence work. The published capacity screen conservatively masked their possible locations. These are previously used editions. None of the 20 retired triples in either allocation was reused or inspected for a new assignment. [Released capacity and exposure account](PHASE1_LOCKED_KEY_HISTORY_CAPACITY.md) · [Counts-only check](../tools/paired_mixture_capacity.py)
+
+For Latin, the released Pliny screen counts 66, 74 and 80 candidate paragraphs in three fitting books. The Aquinas screen counts 641, 660 and 596 sentences with at least 16 non-punctuation records. Neither supplies widths of eligible uninterrupted normalized-letter spans or four disjoint 768-letter windows after exclusions. B3's Virgil evidence uses rendering windows and carries its own exposures. For French, the abbreviation archive reports 14 text identifiers in 12 groups from one BnF manuscript. It does not establish two additional named authors and their clear letter widths. No wider source acquisition or text read followed. The positive practice result has no certified two-author-per-language replication roster on this evidence. [Pliny and Aquinas metadata](SUPPLIED_CHANNEL_WORD_ORDER_PRACTICE.md) · [Abbreviation archive](PHASE1_HISTORICAL_EXPANSION_OPPORTUNITY.md) · [B3 scope](E2406_HISTORICAL_TOURNAMENT_DECISION.md)
+

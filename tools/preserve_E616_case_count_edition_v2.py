@@ -1,0 +1,8 @@
+"""Preserve original report; correct case/key distinction against frozen audit."""
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+a=load('results/E616/v1/independent_native_query_key_audit.json');cases=sum(v['formal_UD'].get('POSSIBLE',0) for k,v in a['map_profiles'].items() if k!='KNOWN_SUPPLIED');keys=sum(v['formal_UD_partial_keys'] for k,v in a['map_profiles'].items() if k!='KNOWN_SUPPLIED');assert cases==14 and keys==16
+old=Path('reports/E616_COMPLETE_NATIVE_QUERY_KEY_REPORT.md');new=Path('reports/E616_COMPLETE_NATIVE_QUERY_KEY_REPORT_v2.md');receipt=Path('logs/E616_case_key_count_correction_v2.json');assert not new.exists() and not receipt.exists();text=old.read_text(encoding='utf8');assert text.count('Sixteen native cases have constructive full formal-UD')==1;new.write_text(text.replace('Sixteen native cases have constructive full formal-UD','Fourteen native cases have constructive full formal-UD')+'\nEdition note: this version corrects the narrative case count from sixteen to fourteen. The table and original audit already distinguish fourteen cases from sixteen native formal-UD partial keys. Original report and seal are unchanged.\n',encoding='utf8');dump(receipt,dict(created_utc=datetime.now(timezone.utc).isoformat(),status='pass_case_vs_key_count_prose_correction',formal_native_cases=cases,formal_native_partial_keys=keys,original_report_sha256=sha(old),corrected_report=new.as_posix(),corrected_report_sha256=sha(new),audit_sha256=sha('results/E616/v1/independent_native_query_key_audit.json'),all_results_tables_original_report_and_seal_unchanged=True))

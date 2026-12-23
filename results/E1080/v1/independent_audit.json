@@ -1,0 +1,1795 @@
+{
+  "utc": "2026-10-23T09:10:48.889975+00:00",
+  "P0": "PASS_SCOPED_PROVENANCE",
+  "status": "DISTINCT_FIXED_PAIR_EXPLICIT_IMAGE_POINTERS",
+  "primary": true,
+  "projection": {
+    "status": "DISTINCT_FIXED_PAIR_EXPLICIT_IMAGE_POINTERS",
+    "primary": true,
+    "summary": {
+      "canvas_count": 33,
+      "targets": [
+        {
+          "role": "ENGLISH",
+          "target_folio": "1v",
+          "status": "UNIQUE_LABEL_EXPLICIT_IMAGE_POINTER",
+          "primary": true,
+          "matching_canvas_count": 1,
+          "all_canvas_labels_present": true
+        },
+        {
+          "role": "CHARACTERY",
+          "target_folio": "2r",
+          "status": "UNIQUE_LABEL_EXPLICIT_IMAGE_POINTER",
+          "primary": true,
+          "matching_canvas_count": 1,
+          "all_canvas_labels_present": true
+        }
+      ],
+      "selected_pair": [
+        {
+          "role": "ENGLISH",
+          "target_folio": "1v",
+          "metadata": {
+            "canvas": {
+              "index": 5,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/canvas/c/6",
+              "label": {
+                "en": [
+                  "f. 1v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true
+            },
+            "matching_labels": [
+              {
+                "path": [
+                  "en",
+                  0
+                ],
+                "span": [
+                  0,
+                  5
+                ],
+                "literal": "f. 1v"
+              }
+            ],
+            "annotation_page_count": 1,
+            "annotation_count": 1,
+            "annotation_page_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/canvas/c/6/page",
+            "annotation_page_id_present": true,
+            "annotation_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/canvas/c/6/page/image",
+            "annotation_id_present": true,
+            "annotation_type": "Annotation",
+            "motivation": "painting",
+            "target": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/canvas/c/6",
+            "image_body_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/full/875,1024/0/default.jpg",
+            "image_body_type": "Image",
+            "image_body_format": "image/jpeg",
+            "image_body_width": 875,
+            "image_body_width_present": true,
+            "image_body_height": 1024,
+            "image_body_height_present": true
+          }
+        },
+        {
+          "role": "CHARACTERY",
+          "target_folio": "2r",
+          "metadata": {
+            "canvas": {
+              "index": 6,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/canvas/c/7",
+              "label": {
+                "en": [
+                  "f. 2r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true
+            },
+            "matching_labels": [
+              {
+                "path": [
+                  "en",
+                  0
+                ],
+                "span": [
+                  0,
+                  5
+                ],
+                "literal": "f. 2r"
+              }
+            ],
+            "annotation_page_count": 1,
+            "annotation_count": 1,
+            "annotation_page_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/canvas/c/7/page",
+            "annotation_page_id_present": true,
+            "annotation_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/canvas/c/7/page/image",
+            "annotation_id_present": true,
+            "annotation_type": "Annotation",
+            "motivation": "painting",
+            "target": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/canvas/c/7",
+            "image_body_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/full/904,1024/0/default.jpg",
+            "image_body_type": "Image",
+            "image_body_format": "image/jpeg",
+            "image_body_width": 904,
+            "image_body_width_present": true,
+            "image_body_height": 1024,
+            "image_body_height_present": true
+          }
+        }
+      ],
+      "root_rights": "https://www.bl.uk/help/how-to-reuse-images-of-unpublished-manuscripts",
+      "root_rights_present": true
+    },
+    "target_decision_ledgers": [
+      {
+        "role": "ENGLISH",
+        "target_folio": "1v",
+        "projection": {
+          "status": "UNIQUE_LABEL_EXPLICIT_IMAGE_POINTER",
+          "primary": true,
+          "summary": {
+            "target_folio": "1v",
+            "canvas_count": 33,
+            "all_canvas_labels_present": true,
+            "matching_canvas_count": 1,
+            "selected": {
+              "canvas": {
+                "index": 5,
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/canvas/c/6",
+                "label": {
+                  "en": [
+                    "f. 1v"
+                  ]
+                },
+                "label_present": true,
+                "width": 6198,
+                "width_present": true,
+                "height": 7253,
+                "height_present": true
+              },
+              "matching_labels": [
+                {
+                  "path": [
+                    "en",
+                    0
+                  ],
+                  "span": [
+                    0,
+                    5
+                  ],
+                  "literal": "f. 1v"
+                }
+              ],
+              "annotation_page_count": 1,
+              "annotation_count": 1,
+              "annotation_page_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/canvas/c/6/page",
+              "annotation_page_id_present": true,
+              "annotation_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/canvas/c/6/page/image",
+              "annotation_id_present": true,
+              "annotation_type": "Annotation",
+              "motivation": "painting",
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/canvas/c/6",
+              "image_body_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/full/875,1024/0/default.jpg",
+              "image_body_type": "Image",
+              "image_body_format": "image/jpeg",
+              "image_body_width": 875,
+              "image_body_width_present": true,
+              "image_body_height": 1024,
+              "image_body_height_present": true
+            },
+            "root_rights": "https://www.bl.uk/help/how-to-reuse-images-of-unpublished-manuscripts",
+            "root_rights_present": true
+          },
+          "canvas_label_ledger": [
+            {
+              "index": 0,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000019/canvas/c/1",
+              "label": {
+                "en": [
+                  "Front cover"
+                ]
+              },
+              "label_present": true,
+              "width": 6174,
+              "width_present": true,
+              "height": 7436,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 1,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001a/canvas/c/2",
+              "label": {
+                "en": [
+                  "Inside front cover"
+                ]
+              },
+              "label_present": true,
+              "width": 6003,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 2,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001e/canvas/c/3",
+              "label": {
+                "en": [
+                  "f. [i-r]"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 3,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001f/canvas/c/4",
+              "label": {
+                "en": [
+                  "f. [i-v]"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 4,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000001/canvas/c/5",
+              "label": {
+                "en": [
+                  "f. 1r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 5,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/canvas/c/6",
+              "label": {
+                "en": [
+                  "f. 1v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": [
+                {
+                  "path": [
+                    "en",
+                    0
+                  ],
+                  "span": [
+                    0,
+                    5
+                  ],
+                  "literal": "f. 1v"
+                }
+              ]
+            },
+            {
+              "index": 6,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/canvas/c/7",
+              "label": {
+                "en": [
+                  "f. 2r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 7,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000004/canvas/c/8",
+              "label": {
+                "en": [
+                  "f. 2v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 8,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000005/canvas/c/9",
+              "label": {
+                "en": [
+                  "f. 3r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 9,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000006/canvas/c/10",
+              "label": {
+                "en": [
+                  "f. 3v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 10,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000007/canvas/c/11",
+              "label": {
+                "en": [
+                  "f. 4r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 11,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000008/canvas/c/12",
+              "label": {
+                "en": [
+                  "f. 4v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 12,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000009/canvas/c/13",
+              "label": {
+                "en": [
+                  "f. 5r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 13,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000a/canvas/c/14",
+              "label": {
+                "en": [
+                  "f. 5v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 14,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000b/canvas/c/15",
+              "label": {
+                "en": [
+                  "f. 6r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 15,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000c/canvas/c/16",
+              "label": {
+                "en": [
+                  "f. 6v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 16,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000d/canvas/c/17",
+              "label": {
+                "en": [
+                  "f. 7r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 17,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000e/canvas/c/18",
+              "label": {
+                "en": [
+                  "f. 7v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 18,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000f/canvas/c/19",
+              "label": {
+                "en": [
+                  "f. 8r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 19,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000010/canvas/c/20",
+              "label": {
+                "en": [
+                  "f. 8v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 20,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000011/canvas/c/21",
+              "label": {
+                "en": [
+                  "f. 9r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 21,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000012/canvas/c/22",
+              "label": {
+                "en": [
+                  "f. 9v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 22,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000013/canvas/c/23",
+              "label": {
+                "en": [
+                  "f. 10r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 23,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000014/canvas/c/24",
+              "label": {
+                "en": [
+                  "f. 10v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 24,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000015/canvas/c/25",
+              "label": {
+                "en": [
+                  "f. 11r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 25,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000016/canvas/c/26",
+              "label": {
+                "en": [
+                  "f. 11v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 26,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000017/canvas/c/27",
+              "label": {
+                "en": [
+                  "f. 12r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 27,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000018/canvas/c/28",
+              "label": {
+                "en": [
+                  "f. 12v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 28,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000020/canvas/c/29",
+              "label": {
+                "en": [
+                  "f. [ii-r]"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 29,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000021/canvas/c/30",
+              "label": {
+                "en": [
+                  "f. [ii-v]"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 30,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001b/canvas/c/31",
+              "label": {
+                "en": [
+                  "Inside back cover"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 31,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001c/canvas/c/32",
+              "label": {
+                "en": [
+                  "Back cover"
+                ]
+              },
+              "label_present": true,
+              "width": 6174,
+              "width_present": true,
+              "height": 7436,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 32,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001d/canvas/c/33",
+              "label": {
+                "en": [
+                  "Spine"
+                ]
+              },
+              "label_present": true,
+              "width": 3624,
+              "width_present": true,
+              "height": 8949,
+              "height_present": true,
+              "label_matches": []
+            }
+          ]
+        }
+      },
+      {
+        "role": "CHARACTERY",
+        "target_folio": "2r",
+        "projection": {
+          "status": "UNIQUE_LABEL_EXPLICIT_IMAGE_POINTER",
+          "primary": true,
+          "summary": {
+            "target_folio": "2r",
+            "canvas_count": 33,
+            "all_canvas_labels_present": true,
+            "matching_canvas_count": 1,
+            "selected": {
+              "canvas": {
+                "index": 6,
+                "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/canvas/c/7",
+                "label": {
+                  "en": [
+                    "f. 2r"
+                  ]
+                },
+                "label_present": true,
+                "width": 6406,
+                "width_present": true,
+                "height": 7253,
+                "height_present": true
+              },
+              "matching_labels": [
+                {
+                  "path": [
+                    "en",
+                    0
+                  ],
+                  "span": [
+                    0,
+                    5
+                  ],
+                  "literal": "f. 2r"
+                }
+              ],
+              "annotation_page_count": 1,
+              "annotation_count": 1,
+              "annotation_page_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/canvas/c/7/page",
+              "annotation_page_id_present": true,
+              "annotation_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/canvas/c/7/page/image",
+              "annotation_id_present": true,
+              "annotation_type": "Annotation",
+              "motivation": "painting",
+              "target": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/canvas/c/7",
+              "image_body_id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/full/904,1024/0/default.jpg",
+              "image_body_type": "Image",
+              "image_body_format": "image/jpeg",
+              "image_body_width": 904,
+              "image_body_width_present": true,
+              "image_body_height": 1024,
+              "image_body_height_present": true
+            },
+            "root_rights": "https://www.bl.uk/help/how-to-reuse-images-of-unpublished-manuscripts",
+            "root_rights_present": true
+          },
+          "canvas_label_ledger": [
+            {
+              "index": 0,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000019/canvas/c/1",
+              "label": {
+                "en": [
+                  "Front cover"
+                ]
+              },
+              "label_present": true,
+              "width": 6174,
+              "width_present": true,
+              "height": 7436,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 1,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001a/canvas/c/2",
+              "label": {
+                "en": [
+                  "Inside front cover"
+                ]
+              },
+              "label_present": true,
+              "width": 6003,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 2,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001e/canvas/c/3",
+              "label": {
+                "en": [
+                  "f. [i-r]"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 3,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001f/canvas/c/4",
+              "label": {
+                "en": [
+                  "f. [i-v]"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 4,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000001/canvas/c/5",
+              "label": {
+                "en": [
+                  "f. 1r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 5,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000002/canvas/c/6",
+              "label": {
+                "en": [
+                  "f. 1v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 6,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000003/canvas/c/7",
+              "label": {
+                "en": [
+                  "f. 2r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": [
+                {
+                  "path": [
+                    "en",
+                    0
+                  ],
+                  "span": [
+                    0,
+                    5
+                  ],
+                  "literal": "f. 2r"
+                }
+              ]
+            },
+            {
+              "index": 7,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000004/canvas/c/8",
+              "label": {
+                "en": [
+                  "f. 2v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 8,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000005/canvas/c/9",
+              "label": {
+                "en": [
+                  "f. 3r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 9,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000006/canvas/c/10",
+              "label": {
+                "en": [
+                  "f. 3v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 10,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000007/canvas/c/11",
+              "label": {
+                "en": [
+                  "f. 4r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 11,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000008/canvas/c/12",
+              "label": {
+                "en": [
+                  "f. 4v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 12,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000009/canvas/c/13",
+              "label": {
+                "en": [
+                  "f. 5r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 13,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000a/canvas/c/14",
+              "label": {
+                "en": [
+                  "f. 5v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 14,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000b/canvas/c/15",
+              "label": {
+                "en": [
+                  "f. 6r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 15,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000c/canvas/c/16",
+              "label": {
+                "en": [
+                  "f. 6v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 16,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000d/canvas/c/17",
+              "label": {
+                "en": [
+                  "f. 7r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 17,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000e/canvas/c/18",
+              "label": {
+                "en": [
+                  "f. 7v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 18,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00000f/canvas/c/19",
+              "label": {
+                "en": [
+                  "f. 8r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 19,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000010/canvas/c/20",
+              "label": {
+                "en": [
+                  "f. 8v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 20,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000011/canvas/c/21",
+              "label": {
+                "en": [
+                  "f. 9r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 21,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000012/canvas/c/22",
+              "label": {
+                "en": [
+                  "f. 9v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 22,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000013/canvas/c/23",
+              "label": {
+                "en": [
+                  "f. 10r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 23,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000014/canvas/c/24",
+              "label": {
+                "en": [
+                  "f. 10v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 24,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000015/canvas/c/25",
+              "label": {
+                "en": [
+                  "f. 11r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 25,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000016/canvas/c/26",
+              "label": {
+                "en": [
+                  "f. 11v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 26,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000017/canvas/c/27",
+              "label": {
+                "en": [
+                  "f. 12r"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 27,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000018/canvas/c/28",
+              "label": {
+                "en": [
+                  "f. 12v"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 28,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000020/canvas/c/29",
+              "label": {
+                "en": [
+                  "f. [ii-r]"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 29,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x000021/canvas/c/30",
+              "label": {
+                "en": [
+                  "f. [ii-v]"
+                ]
+              },
+              "label_present": true,
+              "width": 6198,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 30,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001b/canvas/c/31",
+              "label": {
+                "en": [
+                  "Inside back cover"
+                ]
+              },
+              "label_present": true,
+              "width": 6406,
+              "width_present": true,
+              "height": 7253,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 31,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001c/canvas/c/32",
+              "label": {
+                "en": [
+                  "Back cover"
+                ]
+              },
+              "label_present": true,
+              "width": 6174,
+              "width_present": true,
+              "height": 7436,
+              "height_present": true,
+              "label_matches": []
+            },
+            {
+              "index": 32,
+              "id": "https://bl.digirati.io/images/ark:/81055/vdc_100165230271.0x00001d/canvas/c/33",
+              "label": {
+                "en": [
+                  "Spine"
+                ]
+              },
+              "label_present": true,
+              "width": 3624,
+              "width_present": true,
+              "height": 8949,
+              "height_present": true,
+              "label_matches": []
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "complete_ledgers_identical": true,
+  "actors": [
+    {
+      "role": "A",
+      "result": "results/E1080/v1/run/A.json",
+      "terminal": "results/E1080/v1/run/A_terminal.json",
+      "success": true
+    },
+    {
+      "role": "B",
+      "result": "results/E1080/v1/run/B.json",
+      "terminal": "results/E1080/v1/run/B_terminal.json",
+      "success": true
+    }
+  ],
+  "bindings": {
+    "results/E1080/v1/analysis_config.json": "94a4cdb59bd1ad532331bdc1e8027c1f33e88b2634fee6201be344c1ff7ce5ff",
+    "results/E1080/v1/run/A.json": "79934025b3f92e2a2f5bfdebf112d9b32db21ee7667153f1a9ded3b2bcb5010d",
+    "results/E1080/v1/run/A_ledger.json": "2609775d4c1d5d095c8deb455aa728ca624ec331f25b9d7d83fa7a844bfc14f8",
+    "results/E1080/v1/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/run/A_terminal.json": "9b7ea70fbcd9e51c30450230c4bfa0d72d120442263c9465fb88fea338f31b3f",
+    "results/E1080/v1/run/B.json": "a7aa8dc15d4f05a41db1dbe4222fe447bc87b63a90ba167a3aa44ff1dd782ee1",
+    "results/E1080/v1/run/B_ledger.json": "2609775d4c1d5d095c8deb455aa728ca624ec331f25b9d7d83fa7a844bfc14f8",
+    "results/E1080/v1/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/run/B_terminal.json": "95c4410bdd95ffb1b37981eac500f68d903ae7aa54984d0684ca6c3014383d97",
+    "data/raw/external_manuscripts/E1079/retained_entity.bin": "57db16984ddccf68ba450b567d26df95c99933459c1a8e8f8db6528d577adac6",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E1074_process_partial.json": "c418140869155cf0f2b177556b9680cb700037cad42e81d8623e9a817d90447c",
+    "data/metadata/E1080_cached_manifest_source_history.json": "555a52c7bbdfc33afa23c382ce71c3a4c315b08b6a12a3fde83d8040cfcb58e3",
+    "data/metadata/E1080_handoff_text_lint_capture.json": "75bcab2bb3658b2fec3b6772737bcec354cc8c277cdf70edf78457d648284872",
+    "data/metadata/E1080_handoff_text_lint_note.json": "65b2cf07235fd145f2f393e3b3ed084f4254011003be5601f518d38599a703ea",
+    "data/metadata/E1080_input_spec.json": "b34f32c6581cd4e3bc37bc16fb479913ced2d02ce38269ad78ddc2c10d21a3bf",
+    "data/metadata/E1080_known_catalogue_locator_binding.json": "2dea4b00d84a9ec68531ab6884dfcfde09c08c79b72d807c201a1a2190465363",
+    "data/metadata/E1080_original_pattern_confirmation.json": "453748d39e92efb571f15590ee137803fb2241eee76a6e8d101d678df59656cb",
+    "data/metadata/E1080_preregistration.json": "56e11645d735c128b83a7e4f23723c9be6652db59380366427bb5d8331e71915",
+    "data/metadata/E1080_prior_source_review.json": "a35ccf9e072110330950b111c254f54d1ae6e94eab4983daa6608b5f0327b54c",
+    "data/metadata/E1080_qualification.json": "fe38e9a95f23ba7783c1636196d54003f868f6f689f83e845ee65589b745b176",
+    "data/metadata/E1080_registration_text_lint_capture.json": "9b03b63e39b6214b00b6fd90d023723ab95623ad3147d0dd70713d140d2de24b",
+    "data/metadata/E1080_registration_text_lint_note.json": "4f1901f020c7e56f9a57c5d21cdbdcd30cbcace483d7afd272381c011f64b301",
+    "experiments/E1080_LABEL_ESCAPE_CHECK_DISPOSITION.md": "e40cd2ffd99cb5dd17fdb1fa1476d37986e921234489c1761daf1731e87b3d66",
+    "experiments/E1080_LABEL_ESCAPE_CORRECTION.md": "de7a6f0adcf68dab9c91c93970487ead852bc312a1be0c3386597dae727a52c8",
+    "experiments/E1080_OWNED_QUALIFICATION_REVISION.md": "52ae766e5cc6523d7ed300b4142c98712cc46012c135c1e4fba479c7e9d94b7a",
+    "experiments/E1080_SEGAR_FIRST_POEM_PAIR_MAPPING_PROTOCOL.md": "58ec21c4ca8298c3677a64c6e35afbcd0026d128fbb0e0bd49696885e75f06f2",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "logs/storage_resume_2026_10_03/OP_E1080_history_v1.log": "b17dc976a394a9ff53577f510532c8765808b286975f38641cfc0e9718119965",
+    "logs/storage_resume_2026_10_03/OP_E1080_history_v1_guard.json": "c8723401d060ba300c33b8fbf6865fc14a265e1feb012ab12f0a6c46d924e7b7",
+    "logs/storage_resume_2026_10_03/OP_E1080_label_escape_correction_v1.log": "db4db081b695f1ef79049b98dbedbfcf757b351b3aea6933b13d4699d083da65",
+    "logs/storage_resume_2026_10_03/OP_E1080_label_escape_correction_v1_guard.json": "69b48f63d8694d86b8297999cd5d294dde3f053907147b5bbeb57eb2d23ec112",
+    "logs/storage_resume_2026_10_03/OP_E1080_pattern_confirmation_v1.log": "c3dd03e7c1b8bfdd921dbe761f2b9470b09fbe7aa97767b08aabca6c23d726f2",
+    "logs/storage_resume_2026_10_03/OP_E1080_pattern_confirmation_v1_guard.json": "4d73b9f12ca4f402b8748fa3fdac944f208d96c56ca5d42de87c41f08db6ecbb",
+    "logs/storage_resume_2026_10_03/OP_E1080_qualification_revision_v1.log": "9bc0b208cd7c3ea4ba1555ec884d56b4e804e7c24861edfc4fc66e28d8a74f76",
+    "logs/storage_resume_2026_10_03/OP_E1080_qualification_revision_v1_guard.json": "b7e083237154f1ce82c64b65a0c2ea748e95aeb4f65ff0ec2170f32ca6f53b9f",
+    "logs/storage_resume_2026_10_03/OP_E1080_qualification_v1.log": "8352b972971f103432a44b7cefe7d5acfea7b1ff91af9c8c071fc018e4f109f0",
+    "logs/storage_resume_2026_10_03/OP_E1080_qualification_v1_guard.json": "f020525ac6cbe9dcf224e8892eae9c6e47d2b35c53091c0732d6e1d2ad90baf5",
+    "logs/storage_resume_2026_10_03/OP_E1080_qualification_v2.log": "be2a1a701d289dc849f92209af76e2eaf478e09a5e20ab26ac679b647464d3d1",
+    "logs/storage_resume_2026_10_03/OP_E1080_qualification_v2_guard.json": "1f2bd5a7bddec8d357c81afdbd84e9a3977a9ca9c4a2e515a66e58572735b6c7",
+    "logs/storage_resume_2026_10_03/OP_E1080_registration_v1.log": "30da69134acae3c86bb2e210d55d276d8d87f2f523fcbe619901a2f5ffa9d3ae",
+    "logs/storage_resume_2026_10_03/OP_E1080_registration_v1_guard.json": "8aba18b2c57beaab3edeb5fc91bcd3d0a337e1f6c043526236462fcf5b259ded",
+    "logs/storage_resume_2026_10_03/OP_E1080_scaffold_v1.log": "1fdd19fbdd4d17904d734619de7979903064210ed71eda6fc5a34f3232d87e91",
+    "logs/storage_resume_2026_10_03/OP_E1080_scaffold_v1_guard.json": "60c4d19ad6e1fdfe11668a780dbedea9e2f7a3f0e8ddc488d3fd1e38849f9e39",
+    "reports/E1068_ADD21164_FIRST_LEXICON_CANVAS_REPORT.md": "03f036cc6e0e95f7b8d2db5ca6573654c863bf2b290b950454f8dc6c362a3d41",
+    "reports/E1078_SEGAR_CATALOGUE_TEXT_RELATION_REPORT.md": "c5c8ea3a339f8b6735dfbda6b9bb5e9f1df070ee6e1679e7b813c280635b9dc1",
+    "reports/E1079_SEGAR_MANIFEST_METADATA_REPORT.md": "97abc810f287a9ebe9b4e012a993b90fc44abe5756c864d15158cd4565f56314",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E834_WILLIS_READINESS_AUDIT_REPORT_v2.md": "02d886aa2be265b6b599b65302d6c8163c5df5be4e9ad8173165905023c2c444",
+    "results/E1078/report_artifact_manifest.json": "81507034ebacc0e74a48f7d6602323211f9a40efc309ab680f18a4178ecd2c71",
+    "results/E1079/report_artifact_manifest.json": "5a822d82248d8bad2208bdf96a7518f70975e69fd2223774e8917c808f5df820",
+    "results/E1079/v1/acquisition.json": "1b7d2c2ffa72f284e949ec3d2c70d46857707696e434983cef004fa7245b7441",
+    "results/E1079/v1/independent_audit.json": "1659994277cc5ee1a9ce454aa347c5e86172cc38e243c310836bd6753cb68438",
+    "results/E1079/v1/reading/return.json": "ff43ad3cd3db4d42f432f0a090f01b4d1ef7f1c843e1cd4f4ea89384d0a276c4",
+    "results/E1080/v1/qualification/fixture_0.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/fixture_1.bin": "9f9f03cf311d7d0e2f93eb792bfcdc471034357ede90f2e1652cb6e00a13805b",
+    "results/E1080/v1/qualification/fixture_10.bin": "bb95b928a709d52e1d2da70824b1b9f9ab14d3b3527cf14554ff1b2335d41d34",
+    "results/E1080/v1/qualification/fixture_11.bin": "3cf9e527c177468d7bf126760b0453cd46ef600714b049392e4d581977b51375",
+    "results/E1080/v1/qualification/fixture_12.bin": "65f6cad075ef4293c315df41c5093d2ad3a61aef6af67d695f175319287724a1",
+    "results/E1080/v1/qualification/fixture_13.bin": "84cd9c25e8c42e0dd42dc5f3bb7ad6dccb7ea15d7671b3b0d36a6939c268bca5",
+    "results/E1080/v1/qualification/fixture_14.bin": "7cd1c327ceb9837c4ef0c377037b6b771c426740221d869aba1f16e1920007cb",
+    "results/E1080/v1/qualification/fixture_15.bin": "ce2cf4d8df877357d8df88e22a0204a5f7ef6c23eb82b2c0bcddf480c179cede",
+    "results/E1080/v1/qualification/fixture_16.bin": "9ee7eb7e008432aadee4b1a96c91129a4fe89ef82800045195694fb26326fe2f",
+    "results/E1080/v1/qualification/fixture_17.bin": "b3e0ffd511bdc7a5e571f692d93f93cafa63002127a4aeffa4c43aa4ad72327a",
+    "results/E1080/v1/qualification/fixture_18.bin": "2a0032a785817d891f3356fc2b7374bf69bf2a49714205c8f3f98580e79f5d1b",
+    "results/E1080/v1/qualification/fixture_19.bin": "7b840211861a6780f3b91c31cbdc98119c6a1f267a6a4ad9c73bc8ad3ac1ef49",
+    "results/E1080/v1/qualification/fixture_2.bin": "2873f6045f3ceb9fa330e48de751dcfd0ef3941eb672abe31dc2b965269f0f7b",
+    "results/E1080/v1/qualification/fixture_20.bin": "f2172e6124bb347702f030aa81d48db5d0766bd5aaa73bceafdef5f5ab639a9a",
+    "results/E1080/v1/qualification/fixture_21.bin": "4e53a658bb7db60f7de3722d998f4500f5b41bbf3401dbe85b8607be2aa1aa38",
+    "results/E1080/v1/qualification/fixture_22.bin": "90ada9a5dfa56fab098ecba64c66c1627c18b4a4edd6424fdabeea1a4ced1628",
+    "results/E1080/v1/qualification/fixture_23.bin": "4997d271f65f0b84f9a5651c7eebbbba6c4de6941be0df8a6aac6c3d60638dac",
+    "results/E1080/v1/qualification/fixture_24.bin": "736d0c256fec10fea50cae4036346ed7a342cb031e165ad2aa87eb7d5fda36ca",
+    "results/E1080/v1/qualification/fixture_25.bin": "23d1c94685a9a1fb5ecf007bbe957fe7a937fa4322548ed783a09eb4f8227dea",
+    "results/E1080/v1/qualification/fixture_26.bin": "e1b225af3d6890c60aa9ae2d237149cc22a9dd039c6c9d92fd8ae79268d49f09",
+    "results/E1080/v1/qualification/fixture_27.bin": "b10ee41e1a1f0a7f335d4ea1b0cd07f9709dd62d32dd98c981c6e0cd3416a643",
+    "results/E1080/v1/qualification/fixture_28.bin": "ce45f42aa21248d53baf7cd5dd4bd025552328295656190aed221b71c8174341",
+    "results/E1080/v1/qualification/fixture_29.bin": "dd25f47b5f398205e490dc8fe53f89a4751b4f01f6b1d6e0886125993e374411",
+    "results/E1080/v1/qualification/fixture_3.bin": "58684c0f59da2b119d0d355b0ebdaa490c6344ec6d844a066470a71e981f836e",
+    "results/E1080/v1/qualification/fixture_30.bin": "8cc41dba3ec6b59bd4dc8df9b0d33a7ee9b9470a222cb0caeec8660d725c65f1",
+    "results/E1080/v1/qualification/fixture_31.bin": "2e41b76d03e87b02c92c2deb95c5576b9c8143f20b59b2bd7ac511aa59e6670b",
+    "results/E1080/v1/qualification/fixture_32.bin": "df2d0b4c07f0cb9d162a8ca88c3ad72a6956d628fbb6d860833af51fb561dcb5",
+    "results/E1080/v1/qualification/fixture_33.bin": "e442a8ea1537d42fa5bdd25f35b6db40c51775fd93e23ed72b8ea5da111a6b51",
+    "results/E1080/v1/qualification/fixture_34.bin": "1d9924f4df241433664c13139cf6854838202fc89e5771af3badb42e1b101385",
+    "results/E1080/v1/qualification/fixture_35.bin": "a73d54116ab9cd54533d8346a968ef28f6fefa984d9d446f1c0679b312f092a6",
+    "results/E1080/v1/qualification/fixture_36.bin": "faaaa284736e274abc50c5948f188c22071fb64b7bd498bfbbb6cf3be7d34d55",
+    "results/E1080/v1/qualification/fixture_37.bin": "6b61d6afac81ea2cd5adf578540a59a08c644fa63f2c93165c1ec42343643cab",
+    "results/E1080/v1/qualification/fixture_38.bin": "4ccfe04c7f4f89b3e157c7ba497168509f826f72281c4e8c0880e79e4ff236fd",
+    "results/E1080/v1/qualification/fixture_39.bin": "31d9b45e99dbf72bc19c2a0cfe4492900ef7a2a7828bc79bda3fe05c1621fd0f",
+    "results/E1080/v1/qualification/fixture_4.bin": "fa5fd931c8dd0c1032cf62b97b459a24a36ded8c614c2f5263b44fc122d9c593",
+    "results/E1080/v1/qualification/fixture_40.bin": "0357bed64a5e088218305308e8be0f3ef981eef0314cc0517b970b6c044bbce8",
+    "results/E1080/v1/qualification/fixture_41.bin": "28b346a12c7ed90341c3ccd6a3ca54e6a361cb95311f53b1eacf65e492ae35dd",
+    "results/E1080/v1/qualification/fixture_42.bin": "2e90d3ee3558f10a09fd5f566eb9966807305e11fe36841026467e06376fee1b",
+    "results/E1080/v1/qualification/fixture_43.bin": "fbb04e73c9ad0088f980b0bdd2ac98e825d9fa250fc4427e504b1e3d72d9c263",
+    "results/E1080/v1/qualification/fixture_44.bin": "fd5a7091cf3d753b51c0cb80cc77eeb6177e925d2d840a572dff5f9e8cd01382",
+    "results/E1080/v1/qualification/fixture_45.bin": "8d02beee242feb69952178afd6e5b6e8b4d926ee9ae6261c5a46dd7ea11c1c05",
+    "results/E1080/v1/qualification/fixture_5.bin": "7b86c6e73bae5be4e9533a2ba99b0ce0a1a855add8d4b87eb19e0aae3195f861",
+    "results/E1080/v1/qualification/fixture_6.bin": "1e61f4cce2d40d4e7d87c797383dd7a44d6954e3972652abe0947b510d48c8da",
+    "results/E1080/v1/qualification/fixture_7.bin": "a2e778b1677fb8319dad93b49a6bdf7c208265e0f4a61741e5d754a04cb93796",
+    "results/E1080/v1/qualification/fixture_8.bin": "da5670774cf14587aedf1ec6eee630e67862334319c1552905ddb5190387e12b",
+    "results/E1080/v1/qualification/fixture_9.bin": "8d4e4d43a0ad6bc7e6527250abf7bb537beadc2ff73e05e2cfc20222502b69a8",
+    "results/E1080/v1/qualification/hand_specified_whole_ledger_oracle.json": "ef8039407bd3fbf65418eb9b1a46cde320d24e0803ef37cb46b5b333027c9488",
+    "results/E1080/v1/qualification/v2/fixture_0.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/fixture_1.bin": "9f9f03cf311d7d0e2f93eb792bfcdc471034357ede90f2e1652cb6e00a13805b",
+    "results/E1080/v1/qualification/v2/fixture_10.bin": "bb95b928a709d52e1d2da70824b1b9f9ab14d3b3527cf14554ff1b2335d41d34",
+    "results/E1080/v1/qualification/v2/fixture_100.bin": "3b46ce700a79ce7f4758cca2a24625f540b06cef5d6c13b4eae3f88906a0ca74",
+    "results/E1080/v1/qualification/v2/fixture_101.bin": "8b5a82ebc12e51fa2fb025cdbc10cfaba0e29738563a264c007c10d6d7b37c14",
+    "results/E1080/v1/qualification/v2/fixture_102.bin": "47f532688096f2540c82bc58ae6a287d7f98ea4fadf0bfb97b3d144e2c00491f",
+    "results/E1080/v1/qualification/v2/fixture_103.bin": "4bee518845dff095334f6dd2212b81a98bbdb89252f540fb0023a2068e9c5d66",
+    "results/E1080/v1/qualification/v2/fixture_104.bin": "ce13a96b388857b2631cfb9440882d08277991ff29bed85806d01ba0eb5966aa",
+    "results/E1080/v1/qualification/v2/fixture_105.bin": "9bb03ce58ebe78393928e459a4091237089b18b699bc3f381d0cfb5975d399cf",
+    "results/E1080/v1/qualification/v2/fixture_106.bin": "7397079cbda3dfa96afd4384e31fc280e77a1bacaa2b21d53201d418366a6dca",
+    "results/E1080/v1/qualification/v2/fixture_107.bin": "6de3c68931b69bd6b72d621bb02f5167e144e9937aa069c19a2d236617a93072",
+    "results/E1080/v1/qualification/v2/fixture_108.bin": "f03c238c51ba1e60d7650c857026e385a5f2a7d1c4dd22b8dcfdb0fe31ddc560",
+    "results/E1080/v1/qualification/v2/fixture_109.bin": "18521a0a4f93e2a4e0107e982648ac7f6e047377fc19924f77b9825499e42013",
+    "results/E1080/v1/qualification/v2/fixture_11.bin": "3cf9e527c177468d7bf126760b0453cd46ef600714b049392e4d581977b51375",
+    "results/E1080/v1/qualification/v2/fixture_110.bin": "b3657ad48e88136c2c5f19d70bbab40d20c2c6a2f1649b72a13f4d19e395386c",
+    "results/E1080/v1/qualification/v2/fixture_111.bin": "bb751404a42ee965abc88a99d5990f52f047707efb6cd273f47f4f6603672a61",
+    "results/E1080/v1/qualification/v2/fixture_112.bin": "ba7f098654f185988d1711ab7a44039a806dcb47e12477beadd22cb6b50b69e3",
+    "results/E1080/v1/qualification/v2/fixture_113.bin": "8bf73e94650464a7c6c0400f1264df95776f6a78d926c55eb0bae552d395d2df",
+    "results/E1080/v1/qualification/v2/fixture_114.bin": "3f6481d6bd5dfe32e5d1d6b1d4bb16313f0200303b9bc375a0b8207caba5c3fc",
+    "results/E1080/v1/qualification/v2/fixture_115.bin": "caf4424f7f2c70e1f16103ed980f9e209597b8257c635667198eb210639dab65",
+    "results/E1080/v1/qualification/v2/fixture_116.bin": "d666dd53b7d9b963bb2190e5961368536442d67a449a7062c66f1394c56bdc3e",
+    "results/E1080/v1/qualification/v2/fixture_117.bin": "8934674428aeed54502d5a295cda49d378101fa17b5fbc2be30d95fcd82e15c4",
+    "results/E1080/v1/qualification/v2/fixture_118.bin": "77954fb6858858628517a1a1467ef5508139ad5569dba1694c34a77b71f6d8a7",
+    "results/E1080/v1/qualification/v2/fixture_119.bin": "578f6a365c64437bdd47a40d5bc36b89c75a98c6738cc3e2b265722df6461d7b",
+    "results/E1080/v1/qualification/v2/fixture_12.bin": "65f6cad075ef4293c315df41c5093d2ad3a61aef6af67d695f175319287724a1",
+    "results/E1080/v1/qualification/v2/fixture_120.bin": "1bd1cc19e6d707d5fabf03885713a18b6d225e3626be3ef74ae5198b3ba7d113",
+    "results/E1080/v1/qualification/v2/fixture_121.bin": "65ff5352233e9cec986b8f97d7ddc601e79ff1c3bc0252f30948e64b8a32382b",
+    "results/E1080/v1/qualification/v2/fixture_122.bin": "1f79971422cd844882f2f574ceb2f322eb2a1a2c4d02e45e5f6f04f8d8c4f513",
+    "results/E1080/v1/qualification/v2/fixture_123.bin": "790e75f7b136cb85426ed1c29ae94af2c4d123d2f038f32a297f3cd011feab47",
+    "results/E1080/v1/qualification/v2/fixture_124.bin": "c7b5e261dd86c203963253daed9baee74acd2f95cef02d8811345d3a15bb4924",
+    "results/E1080/v1/qualification/v2/fixture_125.bin": "04e30b4cd9a2872b52c6b96ebc903576daf370eebf682104e0258bba83af26f2",
+    "results/E1080/v1/qualification/v2/fixture_126.bin": "e05d6b76cba50312b6c0d8384b879a38b847100a7b265e664b905a9b0d8796ee",
+    "results/E1080/v1/qualification/v2/fixture_127.bin": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "results/E1080/v1/qualification/v2/fixture_128.bin": "6553cbe58ac3ad301983c201dccd51698b89f85bc0d0bd10c21029292ac46a2b",
+    "results/E1080/v1/qualification/v2/fixture_129.bin": "3524ec30e0663ff77f290b1139a8a5e97472baccabf58f423aae1867fefb2d85",
+    "results/E1080/v1/qualification/v2/fixture_13.bin": "84cd9c25e8c42e0dd42dc5f3bb7ad6dccb7ea15d7671b3b0d36a6939c268bca5",
+    "results/E1080/v1/qualification/v2/fixture_130.bin": "da3ffa88fd9ed373740c9f30b16cc43eff3b8494043095899a30ee73505fbc7e",
+    "results/E1080/v1/qualification/v2/fixture_131.bin": "1528d2b0bc40d1370a0f754e30c48a0e77130cbe3e87b6b702ca2f9c9f6f4391",
+    "results/E1080/v1/qualification/v2/fixture_132.bin": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "results/E1080/v1/qualification/v2/fixture_133.bin": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+    "results/E1080/v1/qualification/v2/fixture_134.bin": "9afe5cf4649f5a327c4d35df6e5f5e157c3c5ac7eaf267d6b126a5112cda745a",
+    "results/E1080/v1/qualification/v2/fixture_135.bin": "f6758513e76062c3326ae1afff0c73c12e580b6976fba7df7218c72c67ee0f69",
+    "results/E1080/v1/qualification/v2/fixture_136.bin": "a3aa49943a6854f60659a19599d78ada41db56e89d5ab04c99bf6b4df076f6e7",
+    "results/E1080/v1/qualification/v2/fixture_14.bin": "7cd1c327ceb9837c4ef0c377037b6b771c426740221d869aba1f16e1920007cb",
+    "results/E1080/v1/qualification/v2/fixture_15.bin": "ce2cf4d8df877357d8df88e22a0204a5f7ef6c23eb82b2c0bcddf480c179cede",
+    "results/E1080/v1/qualification/v2/fixture_16.bin": "9ee7eb7e008432aadee4b1a96c91129a4fe89ef82800045195694fb26326fe2f",
+    "results/E1080/v1/qualification/v2/fixture_17.bin": "b3e0ffd511bdc7a5e571f692d93f93cafa63002127a4aeffa4c43aa4ad72327a",
+    "results/E1080/v1/qualification/v2/fixture_18.bin": "2a0032a785817d891f3356fc2b7374bf69bf2a49714205c8f3f98580e79f5d1b",
+    "results/E1080/v1/qualification/v2/fixture_19.bin": "7b840211861a6780f3b91c31cbdc98119c6a1f267a6a4ad9c73bc8ad3ac1ef49",
+    "results/E1080/v1/qualification/v2/fixture_2.bin": "2873f6045f3ceb9fa330e48de751dcfd0ef3941eb672abe31dc2b965269f0f7b",
+    "results/E1080/v1/qualification/v2/fixture_20.bin": "f2172e6124bb347702f030aa81d48db5d0766bd5aaa73bceafdef5f5ab639a9a",
+    "results/E1080/v1/qualification/v2/fixture_21.bin": "4e53a658bb7db60f7de3722d998f4500f5b41bbf3401dbe85b8607be2aa1aa38",
+    "results/E1080/v1/qualification/v2/fixture_22.bin": "90ada9a5dfa56fab098ecba64c66c1627c18b4a4edd6424fdabeea1a4ced1628",
+    "results/E1080/v1/qualification/v2/fixture_23.bin": "4997d271f65f0b84f9a5651c7eebbbba6c4de6941be0df8a6aac6c3d60638dac",
+    "results/E1080/v1/qualification/v2/fixture_24.bin": "736d0c256fec10fea50cae4036346ed7a342cb031e165ad2aa87eb7d5fda36ca",
+    "results/E1080/v1/qualification/v2/fixture_25.bin": "23d1c94685a9a1fb5ecf007bbe957fe7a937fa4322548ed783a09eb4f8227dea",
+    "results/E1080/v1/qualification/v2/fixture_26.bin": "e1b225af3d6890c60aa9ae2d237149cc22a9dd039c6c9d92fd8ae79268d49f09",
+    "results/E1080/v1/qualification/v2/fixture_27.bin": "b10ee41e1a1f0a7f335d4ea1b0cd07f9709dd62d32dd98c981c6e0cd3416a643",
+    "results/E1080/v1/qualification/v2/fixture_28.bin": "ce45f42aa21248d53baf7cd5dd4bd025552328295656190aed221b71c8174341",
+    "results/E1080/v1/qualification/v2/fixture_29.bin": "dd25f47b5f398205e490dc8fe53f89a4751b4f01f6b1d6e0886125993e374411",
+    "results/E1080/v1/qualification/v2/fixture_3.bin": "58684c0f59da2b119d0d355b0ebdaa490c6344ec6d844a066470a71e981f836e",
+    "results/E1080/v1/qualification/v2/fixture_30.bin": "8cc41dba3ec6b59bd4dc8df9b0d33a7ee9b9470a222cb0caeec8660d725c65f1",
+    "results/E1080/v1/qualification/v2/fixture_31.bin": "2e41b76d03e87b02c92c2deb95c5576b9c8143f20b59b2bd7ac511aa59e6670b",
+    "results/E1080/v1/qualification/v2/fixture_32.bin": "df2d0b4c07f0cb9d162a8ca88c3ad72a6956d628fbb6d860833af51fb561dcb5",
+    "results/E1080/v1/qualification/v2/fixture_33.bin": "e442a8ea1537d42fa5bdd25f35b6db40c51775fd93e23ed72b8ea5da111a6b51",
+    "results/E1080/v1/qualification/v2/fixture_34.bin": "1d9924f4df241433664c13139cf6854838202fc89e5771af3badb42e1b101385",
+    "results/E1080/v1/qualification/v2/fixture_35.bin": "a73d54116ab9cd54533d8346a968ef28f6fefa984d9d446f1c0679b312f092a6",
+    "results/E1080/v1/qualification/v2/fixture_36.bin": "faaaa284736e274abc50c5948f188c22071fb64b7bd498bfbbb6cf3be7d34d55",
+    "results/E1080/v1/qualification/v2/fixture_37.bin": "6b61d6afac81ea2cd5adf578540a59a08c644fa63f2c93165c1ec42343643cab",
+    "results/E1080/v1/qualification/v2/fixture_38.bin": "4ccfe04c7f4f89b3e157c7ba497168509f826f72281c4e8c0880e79e4ff236fd",
+    "results/E1080/v1/qualification/v2/fixture_39.bin": "31d9b45e99dbf72bc19c2a0cfe4492900ef7a2a7828bc79bda3fe05c1621fd0f",
+    "results/E1080/v1/qualification/v2/fixture_4.bin": "fa5fd931c8dd0c1032cf62b97b459a24a36ded8c614c2f5263b44fc122d9c593",
+    "results/E1080/v1/qualification/v2/fixture_40.bin": "0357bed64a5e088218305308e8be0f3ef981eef0314cc0517b970b6c044bbce8",
+    "results/E1080/v1/qualification/v2/fixture_41.bin": "28b346a12c7ed90341c3ccd6a3ca54e6a361cb95311f53b1eacf65e492ae35dd",
+    "results/E1080/v1/qualification/v2/fixture_42.bin": "2e90d3ee3558f10a09fd5f566eb9966807305e11fe36841026467e06376fee1b",
+    "results/E1080/v1/qualification/v2/fixture_43.bin": "fbb04e73c9ad0088f980b0bdd2ac98e825d9fa250fc4427e504b1e3d72d9c263",
+    "results/E1080/v1/qualification/v2/fixture_44.bin": "fd5a7091cf3d753b51c0cb80cc77eeb6177e925d2d840a572dff5f9e8cd01382",
+    "results/E1080/v1/qualification/v2/fixture_45.bin": "8d02beee242feb69952178afd6e5b6e8b4d926ee9ae6261c5a46dd7ea11c1c05",
+    "results/E1080/v1/qualification/v2/fixture_46.bin": "53ef9cda3d62055e76a4c5b636b8ef99e5baf2dd04ed658a5b7ee672d5812624",
+    "results/E1080/v1/qualification/v2/fixture_47.bin": "ad8a67350ae598c9ccea63c16b57ccb5c3e3bbc96eb710b57d58f97ab27af469",
+    "results/E1080/v1/qualification/v2/fixture_48.bin": "aa3f8d73bb3ccf1c4d288b6e0e018a8e2cf4506e3f2d08111e08baea7af6ea65",
+    "results/E1080/v1/qualification/v2/fixture_49.bin": "7066d156c6e69a5ff060adc0c50f8a5b8e89ba552af1865a466e54db35ae04c6",
+    "results/E1080/v1/qualification/v2/fixture_5.bin": "7b86c6e73bae5be4e9533a2ba99b0ce0a1a855add8d4b87eb19e0aae3195f861",
+    "results/E1080/v1/qualification/v2/fixture_50.bin": "57c65834ce5f00c2a136dbaffaedda4e23e8f640b74e1eee1c71512386ce6374",
+    "results/E1080/v1/qualification/v2/fixture_51.bin": "5c93f9378b8d3f5f2aaad9406f9f3c53ced7186c562efbdb862900f3a411b289",
+    "results/E1080/v1/qualification/v2/fixture_52.bin": "9b8b5dbceaabcca2aec420c853698c787632923385b9a088f64aa659e65c15b8",
+    "results/E1080/v1/qualification/v2/fixture_53.bin": "b26f6b1b42b8108419de1fdad0d52b2ad165dd9b8565c15f46eaf4c0f37be14c",
+    "results/E1080/v1/qualification/v2/fixture_54.bin": "2d2c4b73d4604a25462966ab0e2b19ca6fce7606a3e6b62657482319a6f4f767",
+    "results/E1080/v1/qualification/v2/fixture_55.bin": "deb740e3d067f2874d98509fcf96952916953576143d6108671000c965d46548",
+    "results/E1080/v1/qualification/v2/fixture_56.bin": "f61dab4c5dbe9ae4d8ee0a3889c20494efb2014377a0fc9a573fe10232fb3c0d",
+    "results/E1080/v1/qualification/v2/fixture_57.bin": "16ce6d2fa5f6189fa5366fe0cc6d9e610baa578c1d3ec44fd22385c37b27ddcc",
+    "results/E1080/v1/qualification/v2/fixture_58.bin": "ede7fb218091bb45c73f619c67a91673958b80263255f8ed7c1482ef0d26c518",
+    "results/E1080/v1/qualification/v2/fixture_59.bin": "dce8b9157bd364ef702051a98d0ef324418a4963aa7523422a3a2eb506d3fd58",
+    "results/E1080/v1/qualification/v2/fixture_6.bin": "1e61f4cce2d40d4e7d87c797383dd7a44d6954e3972652abe0947b510d48c8da",
+    "results/E1080/v1/qualification/v2/fixture_60.bin": "8dcf912fe31d35692b01a454a574d978ade80971f1b2d08948cf4f9707c47433",
+    "results/E1080/v1/qualification/v2/fixture_61.bin": "5b7d2626e2a385c0236777835e2e59b7fa2a211109ccc27a4d8f802f3325513b",
+    "results/E1080/v1/qualification/v2/fixture_62.bin": "d94951325f8632e4a65d09cbf6ef6c3846996e54630228029a34522e75e76168",
+    "results/E1080/v1/qualification/v2/fixture_63.bin": "caf94a1d5df5fe9d5c211b451494e2405edc76fc295346d754e4678e641bcc8b",
+    "results/E1080/v1/qualification/v2/fixture_64.bin": "6032e897a4fa9f5c572172adde1038ef434b2257a962e97852e498cc217d5290",
+    "results/E1080/v1/qualification/v2/fixture_65.bin": "304294bc174d87604f65eda4dc857861782becafef9541411b91699df753ca2c",
+    "results/E1080/v1/qualification/v2/fixture_66.bin": "ca576657858e0abcd563f4acb522ed56c28ca998e02ebd866d7d1e6f9efe147c",
+    "results/E1080/v1/qualification/v2/fixture_67.bin": "c393c90cbcdf5967375057ca4a1468fc94b0c039264a78501eb44446c96fcf22",
+    "results/E1080/v1/qualification/v2/fixture_68.bin": "0e2aca42f19ebbba76225ad2113e876a0e928b00116e18b1f475ab8f447076a1",
+    "results/E1080/v1/qualification/v2/fixture_69.bin": "59a4c8b1b0a99205b9e0ded0ce01f369f26e0b7ab2a5ee1f8bce495f4b20c405",
+    "results/E1080/v1/qualification/v2/fixture_7.bin": "a2e778b1677fb8319dad93b49a6bdf7c208265e0f4a61741e5d754a04cb93796",
+    "results/E1080/v1/qualification/v2/fixture_70.bin": "52c49283b6c5a5a768a925193ba19aee608f4a11d9341bf466700c087debb307",
+    "results/E1080/v1/qualification/v2/fixture_71.bin": "cc6f789963b046458b1999be57329b535f61bbf87b9c53d620d1be912c7059ea",
+    "results/E1080/v1/qualification/v2/fixture_72.bin": "b199cde924cdb94caa37f71d4b4cbb734b62085325a02f6579e271166044a813",
+    "results/E1080/v1/qualification/v2/fixture_73.bin": "df27e77df84b951442b277489ed2f33db392784775e1f8bbd2c06d0a4a8ed68f",
+    "results/E1080/v1/qualification/v2/fixture_74.bin": "3fe4832392dd295556e026deeae9bbb4a35e1dd2666a10e809c20cb122a227bb",
+    "results/E1080/v1/qualification/v2/fixture_75.bin": "4a15d768e74f1376866df7e62fd68d2576c4b12848dc887c43efebd593263d81",
+    "results/E1080/v1/qualification/v2/fixture_76.bin": "a76e70cf9ba3bb5e3d743e47708af726d7b723115927c17f88b12b2be7c0208d",
+    "results/E1080/v1/qualification/v2/fixture_77.bin": "f5bf6576cddc636bd15de70415908804b067517b576aab06c25782a6bdffbfa6",
+    "results/E1080/v1/qualification/v2/fixture_78.bin": "2bb18e36e4f9f4a2b93dd8511c5a04abdfc647e4cb1a6565f459e09106b7675a",
+    "results/E1080/v1/qualification/v2/fixture_79.bin": "5c0cb6a11c068d3ac5c2c0d00b3afcc287ddf55b32594638d124a5c63ef409ca",
+    "results/E1080/v1/qualification/v2/fixture_8.bin": "da5670774cf14587aedf1ec6eee630e67862334319c1552905ddb5190387e12b",
+    "results/E1080/v1/qualification/v2/fixture_80.bin": "0fc26c6afd5ebbb33c29f54f9b4e22ca956213d26d5e8c04c1cabb52ad2aa7c1",
+    "results/E1080/v1/qualification/v2/fixture_81.bin": "a7c37cfc61d17c51a7cf97cf25d252a61d0574033b81c2b11fc6846a9b40723e",
+    "results/E1080/v1/qualification/v2/fixture_82.bin": "fe51be1ff4e3c34a92f7aab77fd1f88cab6038d1d551074c12c8bfd1adad2a6a",
+    "results/E1080/v1/qualification/v2/fixture_83.bin": "8b244be7ae86ef804c9e44b4e9eb94454e94d37c9445ca34232ad3957f744206",
+    "results/E1080/v1/qualification/v2/fixture_84.bin": "72ec9309c8a8e558337f76ad6063b59cd4dee1ffb729e1861668b0d70bd1941c",
+    "results/E1080/v1/qualification/v2/fixture_85.bin": "ff9475f48d8c27ee31b2776e2569159f06a54273c266580da97d13decf5d004b",
+    "results/E1080/v1/qualification/v2/fixture_86.bin": "156862d94c83bec09e05bd54473dc0295f0dd4ec8c11ed4ad89df5d645db94ed",
+    "results/E1080/v1/qualification/v2/fixture_87.bin": "11229e63a5145a32cef51f01ad0d8865fdf43b1ee3adf0f4cc8d3da0e2cf69e9",
+    "results/E1080/v1/qualification/v2/fixture_88.bin": "ae7bc88a28e358290a366a97b2422a0f0da44dd534326404b6e86de45d1c297c",
+    "results/E1080/v1/qualification/v2/fixture_89.bin": "6d47bda0508b89d682cd95a794e20ecadf05f7366b9277e2392319b2ba60b667",
+    "results/E1080/v1/qualification/v2/fixture_9.bin": "8d4e4d43a0ad6bc7e6527250abf7bb537beadc2ff73e05e2cfc20222502b69a8",
+    "results/E1080/v1/qualification/v2/fixture_90.bin": "349d2f7ab0e09790b78b51eb6c8aa0576d39789f8ba6bd540e600cf55197106b",
+    "results/E1080/v1/qualification/v2/fixture_91.bin": "b25dfe66ce22de3946f1f05e7df726ed8e09f081bb441b635cf72636438861b2",
+    "results/E1080/v1/qualification/v2/fixture_92.bin": "c1ab2e00b1b6ddc3547ca6ebbdcb8bc67252392852f7412580b5154405982c87",
+    "results/E1080/v1/qualification/v2/fixture_93.bin": "b22d1d2bf387f6f1fddea58284c142c9b32885496083c69da1fa0dba4f8d9211",
+    "results/E1080/v1/qualification/v2/fixture_94.bin": "cb2a6f60494711147e47da252ec2c57fc1c77c9f8eaeb4c52bc96c82906b5733",
+    "results/E1080/v1/qualification/v2/fixture_95.bin": "ad6b10ae728fb3e25593ccaaf8c28cc864ed1e9e9898aa659f3d32a532726a5e",
+    "results/E1080/v1/qualification/v2/fixture_96.bin": "f1a533dba33b1c33919164740fd92fda17a1c54a02ad77b6ce5796124d9dc09f",
+    "results/E1080/v1/qualification/v2/fixture_97.bin": "ac434c71e3d003b372af943d5d513108efec0088135f285818c8a8c4b55d7332",
+    "results/E1080/v1/qualification/v2/fixture_98.bin": "e25d5311add95c271272de3113686992c963cdbb7eafde96a1a079ad27e2382a",
+    "results/E1080/v1/qualification/v2/fixture_99.bin": "7b310092b8d69916e38d29913227845ec8246440d7381a3e2bb90de15068ed7c",
+    "results/E1080/v1/qualification/v2/flow_0/config.json": "6247289fb00d0d4e0668d368ae456319783c30e539f4f0c7677941e15f796509",
+    "results/E1080/v1/qualification/v2/flow_0/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_0/run/A.json": "46b9b2ffa1be97454e693693c8c7c43df3a1380a263434d915c3aa80c8a0bdf6",
+    "results/E1080/v1/qualification/v2/flow_0/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_0/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_0/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_0/run/A_terminal.json": "b04050bd8b0a79b327bb01c4fbfc67a953bbc08cc2f6923e44b4158d6956867d",
+    "results/E1080/v1/qualification/v2/flow_0/run/B.json": "7752552bfcb57075f9359965118415295ca5a06d6e73198787f2ce748fe8231e",
+    "results/E1080/v1/qualification/v2/flow_0/run/B_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_0/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_0/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_0/run/B_terminal.json": "2d80630824da6e76a9b554d4c178429302c046d72f8402e93ff745bef696618a",
+    "results/E1080/v1/qualification/v2/flow_1/config.json": "d5c2ae45560defa452a2ee8500c3061830b524611b5c024236c46328711e69d1",
+    "results/E1080/v1/qualification/v2/flow_1/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_1/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_1/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_1/run/A_terminal.json": "4e2aefa27bd410573c470a7f6b4913d85490974611bb4d0ced84334aa22c13e5",
+    "results/E1080/v1/qualification/v2/flow_1/run/B.json": "e3ddb691a15dbe4c31fff9838a5755509522ab57375f6ab023e7af640c4a0435",
+    "results/E1080/v1/qualification/v2/flow_1/run/B_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_1/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_1/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_1/run/B_terminal.json": "102ee7619df39b85721da9392598354aecff4cdf65e7cbe4e705388b37702aba",
+    "results/E1080/v1/qualification/v2/flow_10/config.json": "3ba1b882ef3c6af9569626d46e299b6c0e9b5f1aadcadb9e2cc6b4f64d1f0975",
+    "results/E1080/v1/qualification/v2/flow_10/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_10/run/A.json": "5f9c729b1da74e41876db323b4e5bbb79848b4633f3fb476a6ad4df0dbdccc08",
+    "results/E1080/v1/qualification/v2/flow_10/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_10/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_10/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_10/run/A_terminal.json": "e30a6fb4a87fe541e5b08133e3b7ef04b3d667bee52a49823fcd7fc2b73ef642",
+    "results/E1080/v1/qualification/v2/flow_10/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_10/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_10/run/B_terminal.json": "922aa912113b131ecc3ef339b2365b63d37a08d37f008a859b6d1fba71c6ef44",
+    "results/E1080/v1/qualification/v2/flow_11/config.json": "48753bddaac3f1d9b0272ba7603df4a290519fcc6283b100aa4c54a10c614f27",
+    "results/E1080/v1/qualification/v2/flow_11/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_11/run/A.json": "6db436f2a95f29b1b10b61667a3bc012d8b09f61686d6661ebbe27f35b353255",
+    "results/E1080/v1/qualification/v2/flow_11/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_11/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_11/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_11/run/A_terminal.json": "5162c34524a27b105d2d0a1849921e18529dabeae039bae15cac42da381ae902",
+    "results/E1080/v1/qualification/v2/flow_11/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_11/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_11/run/B_terminal.json": "e852a1716fa14786206af1e8806dd8f6a91a76aea40d98a3b13b4ecb245294ec",
+    "results/E1080/v1/qualification/v2/flow_12/config.json": "b8686a962b2f8b5e2f21643917a64db1bb431374b4008a6b94b25fffec7aaaea",
+    "results/E1080/v1/qualification/v2/flow_12/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_12/run/A.json": "aa048d8063a3b1f1f67c51e42c57ba1ee38a94d1ec6a6082bf666760e0043ee0",
+    "results/E1080/v1/qualification/v2/flow_12/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_12/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_12/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_12/run/A_terminal.json": "002c80c250c6f69e2c8d27d006cb9cd29cca57c0c9b1abbacbeaf18c3104296a",
+    "results/E1080/v1/qualification/v2/flow_12/run/B_cleanup.json": "1788e599b6a55cd5c6af2edc63550f73202342a5e1a3a4cb1a4dc00cf11b4a9a",
+    "results/E1080/v1/qualification/v2/flow_12/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_12/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_12/run/B_terminal.json": "9606bd7d6d4b2eba23f8bdc9dc7a0553af0b84e0125a51bc9784bcbd68ad0f40",
+    "results/E1080/v1/qualification/v2/flow_13/config.json": "5e71f8b483ebafa22c5dd573e6d63568a7c9757f5e9d819e857a26ca5db02b90",
+    "results/E1080/v1/qualification/v2/flow_13/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_13/run/A.json": "cd8407ee760af2fcc3dd8a0a51ad8d291772532983c0bd7de098d0d535976a65",
+    "results/E1080/v1/qualification/v2/flow_13/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_13/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_13/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_13/run/A_terminal.json": "0e64cf0f78d0dffba748a65af79c8de330b188cf25749e6f3b3d3c9ec1c53fb6",
+    "results/E1080/v1/qualification/v2/flow_13/run/B.json": "5d54c23b548716be86579be2383b76087f70fb2ebfab6f9d1969bba5c5a2649b",
+    "results/E1080/v1/qualification/v2/flow_13/run/B_ledger.json": "0f74bc60bbb65b579b16053e11f48288ba2eee570a6d1a433d8ed8484e66dea5",
+    "results/E1080/v1/qualification/v2/flow_13/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_13/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_13/run/B_terminal.json": "b2d10ba8b430a7ac52bf5c4aa8c22e534f42bcd976e3032b5a40389bb56f4729",
+    "results/E1080/v1/qualification/v2/flow_14/config.json": "594d4f5b26ad33d4b2922a24cec494a0633cb084a9c6a38f2993c1d5bc5dab2d",
+    "results/E1080/v1/qualification/v2/flow_14/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_14/run/A.json": "93d82d3829a5a3b27061c0ba6c8615e9ee939cdc4b33b101c7c58449b481f03a",
+    "results/E1080/v1/qualification/v2/flow_14/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_14/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_14/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_14/run/A_terminal.json": "93b046984fc7056bc649f043a48797c7c223bda930a85af7d56086d7f3434ceb",
+    "results/E1080/v1/qualification/v2/flow_14/run/B.json": "3503ca4b1cc90965b609edadce2f4b066204ca91e78c33a0a17f09718aa64e43",
+    "results/E1080/v1/qualification/v2/flow_14/run/B_ledger.json": "fb35edc1b45724d21d850b8a1fe899e00a9ceea4b090ca0c58b58dd96a44d4ed",
+    "results/E1080/v1/qualification/v2/flow_14/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_14/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_14/run/B_terminal.json": "4617e923876ebf15af9df6efe1d6f21dc4a25305c5e4d294dbe5173c916f9ddf",
+    "results/E1080/v1/qualification/v2/flow_15/config.json": "93eddc738b0f62ba95495c82be1d99235b23f72ca10fa3a2cfa40ddebff18822",
+    "results/E1080/v1/qualification/v2/flow_15/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_15/run/A.json": "4df6aba60c702c3afdd11e6f1001e367534e21b13c7c727bd9cf98b4e4ee1da0",
+    "results/E1080/v1/qualification/v2/flow_15/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_15/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_15/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_15/run/A_terminal.json": "bb04798daffdea0f31817bad3b866ec1a63123128b6fb5d01634e59b2691471d",
+    "results/E1080/v1/qualification/v2/flow_15/run/B.json": "96f71fca4841d967e27164fab5e36fe02ccf9540aa8c55e1df4dd744301a5bf4",
+    "results/E1080/v1/qualification/v2/flow_15/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_15/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_15/run/B_terminal.json": "9cd9e5fbe1409ed3ebb4245d378121ef49b94c8e7aead53b1a9c8aea9aedf1be",
+    "results/E1080/v1/qualification/v2/flow_16/config.json": "715316e3f5b58a0ca45aa245e6147e374f898f4ec86febaceff081a6355bfc30",
+    "results/E1080/v1/qualification/v2/flow_16/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_16/run/A.json": "fdba331439448c62f81c337caf78450ee54674f1b6e5eb90a28c189b353a10df",
+    "results/E1080/v1/qualification/v2/flow_16/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_16/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_16/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_16/run/A_terminal.json": "0045b9d513a909e6dc5e942457ba216a4ccf310e7988b0f56f92ff3e3a581235",
+    "results/E1080/v1/qualification/v2/flow_16/run/B.json": "71965c42ed0f51bfb389cbe508e509ac90dce271245dd51c544d14ec4e4c16fe",
+    "results/E1080/v1/qualification/v2/flow_16/run/B_ledger.json": "07eaa68eeda3e83334e1ba08c85185d15e60f4251abd65bc53b97a2a6f088899",
+    "results/E1080/v1/qualification/v2/flow_16/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_16/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_16/run/B_terminal.json": "2bc423f5287ee944a039bcd40c250cb775a1e3d0baa695119b339924a14b1399",
+    "results/E1080/v1/qualification/v2/flow_17/config.json": "bbecdcdcd3317f9ab062e0172689d5033ef1e45cad271b25ad2709aa0a82e0e7",
+    "results/E1080/v1/qualification/v2/flow_17/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_17/run/A.json": "83979642d9d90149c975bdfbcd20f2db6f104cdfc63981292827c60968fdcaf6",
+    "results/E1080/v1/qualification/v2/flow_17/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_17/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_17/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_17/run/A_terminal.json": "c15e73cda1743b109da8fa5a9d95ae6b07afdb10e7b892c1be02b7666bb4e879",
+    "results/E1080/v1/qualification/v2/flow_17/run/B.json": "f5e6d3b6e799001a03d51ebed4a2389276844dfb52931a51e381150f6012d9d2",
+    "results/E1080/v1/qualification/v2/flow_17/run/B_ledger.json": "7e36f303baadd3e6d305a3b553e6112fe6772c607b98a3ce6d1767c36ca4aa6a",
+    "results/E1080/v1/qualification/v2/flow_17/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_17/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_17/run/B_terminal.json": "5282fde2f5be1b01a73eb7efb58194f670c148349a33420c68fff201b8f2887d",
+    "results/E1080/v1/qualification/v2/flow_18/config.json": "25a825d7b85a556094152b89be2f96853b190cb3bb8431c9423b1d0c9a776283",
+    "results/E1080/v1/qualification/v2/flow_18/manifest.bin": "0b6a1014f019de091b651d7a52064a4eead67c386cc589609d6581ab455a7092",
+    "results/E1080/v1/qualification/v2/flow_18/run/A.json": "bbc8abc049c2187f453c560ec976fc4ed074803cd0b5c9e79d248bd46a3e7d76",
+    "results/E1080/v1/qualification/v2/flow_18/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_18/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_18/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_18/run/A_terminal.json": "7c0b8db3b6d878bf899bce95060454abe34c5f64772dd3807b1aa3a7b467e32c",
+    "results/E1080/v1/qualification/v2/flow_18/run/B.json": "98968f25ccc642168df5b1e4b29e9a97ba09bf9aa47dc1d2e18931b34f526a4b",
+    "results/E1080/v1/qualification/v2/flow_18/run/B_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_18/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_18/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_18/run/B_terminal.json": "09cf5a2c01447bd8a9dd65d053d894dd8a9bc60c6db8b2e1040d06dd4fab5096",
+    "results/E1080/v1/qualification/v2/flow_2/config.json": "650d60b79f1d21d5116c6d7545925501c6bd6452064a9d5d07c17a740f7fe41a",
+    "results/E1080/v1/qualification/v2/flow_2/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_2/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_2/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_2/run/A_terminal.json": "37f4c25ac5dd53c59b09a62349b6596ab6806cd8e1acd86775d183029731621c",
+    "results/E1080/v1/qualification/v2/flow_2/run/B.json": "da00070f19e2cf3dcffc882300420cb4fbdc1fb7e536156a22128079ca7fc835",
+    "results/E1080/v1/qualification/v2/flow_2/run/B_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_2/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_2/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_2/run/B_terminal.json": "bf8c2686422c5e1cf11beb61c0e6b163cedb6640baff957d73d5e9b8e923b3c3",
+    "results/E1080/v1/qualification/v2/flow_3/config.json": "41fa40f64a30e8abfc6c26bf83c5b72486ac3e06c266722ec7549f4fd9759c6d",
+    "results/E1080/v1/qualification/v2/flow_3/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_3/run/A_cleanup.json": "450cc0622ac23f995612fb84636b5fbc9de64d82350c1c3f74ac4f294253aa31",
+    "results/E1080/v1/qualification/v2/flow_3/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_3/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_3/run/A_terminal.json": "54b3602daee6c32affa42fb3ab75fb4b74774136b211e85276583ff8b4c4ed71",
+    "results/E1080/v1/qualification/v2/flow_3/run/B.json": "23678ed25b7cf584f2a3d6243d518efb7b33b8c95de0684acff5c71bc0e857f2",
+    "results/E1080/v1/qualification/v2/flow_3/run/B_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_3/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_3/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_3/run/B_terminal.json": "7d6854cff6e400f183a3180a4637cf01a6cf748bea9d216ae3125769ee52c46d",
+    "results/E1080/v1/qualification/v2/flow_4/config.json": "f769c27b503ea78bd2a3159b9a84b03fb702d328eb56c19f74349aebc904633b",
+    "results/E1080/v1/qualification/v2/flow_4/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_4/run/A.json": "e7eda1df12ffe40d568e170c0429fcf3aa697be198995fe69b219bef6f88454a",
+    "results/E1080/v1/qualification/v2/flow_4/run/A_ledger.json": "0f74bc60bbb65b579b16053e11f48288ba2eee570a6d1a433d8ed8484e66dea5",
+    "results/E1080/v1/qualification/v2/flow_4/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_4/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_4/run/A_terminal.json": "60df6c50d609a9e0c20438deddd55b97d767b765d91b2c2d44339b9542a96417",
+    "results/E1080/v1/qualification/v2/flow_4/run/B.json": "fb6ab38236eaa104d384e7fa7823e153e2e1652878c918297280354f3e5895db",
+    "results/E1080/v1/qualification/v2/flow_4/run/B_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_4/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_4/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_4/run/B_terminal.json": "02bedddc9819665494bb0f00590b5f6d1084f766017ca6d56d79de56da00170b",
+    "results/E1080/v1/qualification/v2/flow_5/config.json": "0acd77fd1b0147a5f887df1a224f7dc45facdfcd03ff4dc252dcbac9fd77b8ae",
+    "results/E1080/v1/qualification/v2/flow_5/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_5/run/A.json": "55bf788f459b9b9b3fbb0b92201bcc58f82ec5ebb33f331a7bb5119d25029c91",
+    "results/E1080/v1/qualification/v2/flow_5/run/A_ledger.json": "fb35edc1b45724d21d850b8a1fe899e00a9ceea4b090ca0c58b58dd96a44d4ed",
+    "results/E1080/v1/qualification/v2/flow_5/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_5/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_5/run/A_terminal.json": "b5d392688a784977bd14693b509fdc8d19912c325e5a2d5e1275c59f6be7ee95",
+    "results/E1080/v1/qualification/v2/flow_5/run/B.json": "25fc4ba7baa59ae2bb613dccd8bbdbc62480ece70ca620289a814e549c493de5",
+    "results/E1080/v1/qualification/v2/flow_5/run/B_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_5/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_5/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_5/run/B_terminal.json": "b3658df75c483817cc77f74bd568a649367a8c1579cdc75607df61eb9f6851f4",
+    "results/E1080/v1/qualification/v2/flow_6/config.json": "1fec7bdadcaf4bfe001fed63267e8ddc67e2170929831bfd5b6b5eeb632813f7",
+    "results/E1080/v1/qualification/v2/flow_6/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_6/run/A.json": "29acdbdd64b3d4de72c027f6a024c5ca7949561fa893e16ca3ae3ee452ed260b",
+    "results/E1080/v1/qualification/v2/flow_6/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_6/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_6/run/A_terminal.json": "b11d3add3c54f796ad2df19f3f943d724be7524984c56d5a5f322341bb17da7a",
+    "results/E1080/v1/qualification/v2/flow_6/run/B.json": "21cdff862f63b741479f819c2124d263501e5352efc95612485153a99a472697",
+    "results/E1080/v1/qualification/v2/flow_6/run/B_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_6/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_6/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_6/run/B_terminal.json": "441e95467b1e0e51871e15f4de94288a10c327ad9b3200c3c96a34ef8be8e6f0",
+    "results/E1080/v1/qualification/v2/flow_7/config.json": "e47e3cc914b217739a8e402bc901cc12e9a0066afade16e3e1a251c3f2d91e99",
+    "results/E1080/v1/qualification/v2/flow_7/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_7/run/A.json": "edd1620aa64feef74efed5b8b3a9d110a6bc14ad94245a784ae162bae2da1338",
+    "results/E1080/v1/qualification/v2/flow_7/run/A_ledger.json": "07eaa68eeda3e83334e1ba08c85185d15e60f4251abd65bc53b97a2a6f088899",
+    "results/E1080/v1/qualification/v2/flow_7/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_7/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_7/run/A_terminal.json": "b9f15aae0adb98559b219ba9ab6b739d8b38a62f2a3c66ec2d47e2b6c8a2b696",
+    "results/E1080/v1/qualification/v2/flow_7/run/B.json": "44d93702b997660e740c7ae3c7a4dde4fd2011d51d7d7df8d38dd58153bf3a5e",
+    "results/E1080/v1/qualification/v2/flow_7/run/B_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_7/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_7/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_7/run/B_terminal.json": "8784dcf30c72f6192c64c5fd01c5513e6eec35fc85c6e26f583d064637f24cb1",
+    "results/E1080/v1/qualification/v2/flow_8/config.json": "6b51a61b5d19fdb4307014f6c53ec19ea1476aab3da21215603a0516e9ff92e3",
+    "results/E1080/v1/qualification/v2/flow_8/manifest.bin": "02dacdeebefee8b26bdf61aae27863344e9da6be58a63dfa0b1df924de9b2d17",
+    "results/E1080/v1/qualification/v2/flow_8/run/A.json": "68ddacb0e1e4c0198fe6da175ea4fc21918f51636fbb28771c6c0bf200302630",
+    "results/E1080/v1/qualification/v2/flow_8/run/A_ledger.json": "7e36f303baadd3e6d305a3b553e6112fe6772c607b98a3ce6d1767c36ca4aa6a",
+    "results/E1080/v1/qualification/v2/flow_8/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_8/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_8/run/A_terminal.json": "286786db83c0dffcdd73d16ce3319b25da8100a37a84215cfc299ba4edb24547",
+    "results/E1080/v1/qualification/v2/flow_8/run/B.json": "f72ff7aa40c0f001adf22806cc56e55c255686d34f3304e269a7cf97976516fe",
+    "results/E1080/v1/qualification/v2/flow_8/run/B_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_8/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_8/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_8/run/B_terminal.json": "2e6a009b6889778c7805faa149b27fb4bf4164b75cc8e60c2588d166692893e1",
+    "results/E1080/v1/qualification/v2/flow_9/config.json": "0a020013deac307eb6360edf6be7b7c28d512eede485716fd2ee5dfb19d3aa84",
+    "results/E1080/v1/qualification/v2/flow_9/manifest.bin": "0b6a1014f019de091b651d7a52064a4eead67c386cc589609d6581ab455a7092",
+    "results/E1080/v1/qualification/v2/flow_9/run/A.json": "abe972953adddb6a960a860c76e7e9ddc541c448b471bc980efbe66ba9a08d36",
+    "results/E1080/v1/qualification/v2/flow_9/run/A_ledger.json": "0c4af533b8d5f3abd1d3f5db20880320875949c0c757ddb546e7e9f9cada0464",
+    "results/E1080/v1/qualification/v2/flow_9/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_9/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_9/run/A_terminal.json": "8f3ff8993901190c2467c82778d0e397945ac1738607c99edc64180b87cbe4bf",
+    "results/E1080/v1/qualification/v2/flow_9/run/B_stderr.bin": "72d399c26a80d1fba48512dc3358925f95f4441def93039ef597aaef4e2eb0d0",
+    "results/E1080/v1/qualification/v2/flow_9/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1080/v1/qualification/v2/flow_9/run/B_terminal.json": "f4e7d71e3280f97a6dd5cd99f4ceaf816beb9aa634e2c0cb3b6ebdf5087a5968",
+    "results/E1080/v1/qualification/v2/hand_specified_whole_ledger_oracle.json": "ef8039407bd3fbf65418eb9b1a46cde320d24e0803ef37cb46b5b333027c9488",
+    "tools/E1010_process_tree_v2.py": "a4f389f0b0592e42a9d8aa696c08a3b6b0f71642bc4ef5903869a4a8d563221a",
+    "tools/E1011_git_batches.py": "ce3f677c5d99f249018cafcab24b64ba35e913252e86c10d34f9c9d1f5c7e4dd",
+    "tools/E1039_lifecycle.py": "beb931c6346c168b40bf10a9176ac0cf59e3e158e9cef9f845fea9a827cba663",
+    "tools/E1047_lifecycle.py": "60111e084b3948f444e24043bd664740e04997785eecce496a34127dc976b7b7",
+    "tools/E1068_projection_A.py": "178d56feb6dbc5396d8e62adaff5199938a1ba759c1dfc8c254e8353b0a38ecb",
+    "tools/E1068_projection_B.py": "a5a7e9f9564bcc33a635519dadbed84279f5375fc433ec5c12158767cb07e234",
+    "tools/E1074_partial_preservation.py": "687164c900373cc66363dd1603cb954eacd9538809886d213d93245cc65991d8",
+    "tools/E1079_projection_A.py": "c4df101b18afe956340c8f68aa5dcc15b9f7501a93230829b299a6c825b25597",
+    "tools/E1079_projection_B.py": "ba1f1684ffacbb87b141ebb43b156871ac66bbf2737ff56fdcfbdc867325afa1",
+    "tools/E1080_driver.py": "e859d1631e79df9e513938ac3f3b5f71d5264d2928ac50f46102ee1da3c06551",
+    "tools/E1080_finish.py": "0cad88d38f0ec2e7ddd5c977c54ab62c27738f799aa50720163ccc639196e706",
+    "tools/E1080_io.py": "73ffc4a5d9d3604931c541aeb51db80ac911ce08ef4ee7bc739d0d6ead03bc85",
+    "tools/E1080_lifecycle.py": "b63f4338f79cb456da2b54b382055734e1630478ebaee0a5a68716e695932c30",
+    "tools/E1080_lifecycle_prequalification_v1.py": "1d0d5333aec4a1db8aa844c5ff3026fe6cecb2726b57688e3ec9ced0b0d89dcc",
+    "tools/E1080_projection_A.py": "3d8423c81279bafce6515b6723eb13cbda35ee9335e458852d2c609847749734",
+    "tools/E1080_projection_B.py": "17eb43b7bdc91ef48eb1f002a216fc21b92ffa543268c3f7c275848aa5f9be86",
+    "tools/E1080_single_A.py": "3382b53fd946d1fa2a61d03c7d72b94c84fb38968ee5d72010a72f88449fde78",
+    "tools/E1080_single_B.py": "3d1c6758de7f6a5dbfda266593a3630307665389e7b6003168304aa11f3eed77",
+    "tools/E1080_worker.py": "a9808baa30fb0c28fd5b8628eb17f8f1e2c151ed7fd329d2bf6918288e1b869f",
+    "tools/E1080_worker_prequalification_v1.py": "87e69744926b82818fff4f163e0d31d91e53cbcbfb3a95ddb8eb2ee419e99612",
+    "tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "tools/E844_io.py": "7834f458fdb92d078b1ad421e5942ecd79319683946e6ca56e68beb8d21c0e55",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "tools/OP012_io.py": "458a16d230f010f14766263b7901883a92b3eac84c61acec2a978d6a2863bab6",
+    "tools/build_E1080_scaffold_OP.py": "f5e27f868552d1de640e934685d77ad04f2f3ea9929fa01480f7ec5ff65e6ec8",
+    "tools/checkpoint_E1080_OP.py": "35a8a48f55481295f3e929e65cd6f4b366892cb832a88dfbb5e671e0b7aac665",
+    "tools/close_E1080.py": "12222a002bf3414d7bd2c94b4b6202f2e9a5a0141ce05e7ee8f9d4838556e795",
+    "tools/confirm_E1080_original_patterns_OP.py": "862461f15b3b1408020eba31d7da9248d73e808a59451cfec96ea764c9aa1ed8",
+    "tools/correct_E1080_label_escape_OP.py": "a98c821fb9f213e0ab262ddd6af107ca0963a6d8d0c585f23c40f707111a51d7",
+    "tools/prepare_E1080_history_OP.py": "dbf10522498f9f9c59e8909a199aa2718d126ad2a344a1110691fc2dac21b216",
+    "tools/qualify_E1080.py": "fef277c8e128a422459285cea965f9f7027ad987b622fb185fe921519abb2133",
+    "tools/qualify_E1080_v2.py": "858e52d99e378ae75008c7ba32fb747ae48f968afc7edd2622f3c0a64a76d064",
+    "tools/register_E1080_OP.py": "ecb472d66597b4180dac0aa22c2cd84a71cbeecc165b62f4457696c675d1dfb3",
+    "tools/revise_E1080_qualification_OP.py": "b26480751ff45f14a6f9c92f1578f487f086839f4a9c71e9aaf69c71eabbd44a",
+    "tools/run_E1080_final_OP.py": "1c8f2f5a1bad87ea276e042765db41178b173b7970b64dd2fac41d3584b193b4",
+    "tools/run_E1080_freeze_OP.py": "5713be45ccd05e8e275fbd2ad0416bb2d96707ef227c3b357f0225dee96b6a0d",
+    "tools/run_E1080_launch_OP.py": "a6d9de99a8782b89e82522e6f1c9f3653dde5bb5cb4fe4ce9c0171c68861e6eb",
+    "tools/run_E1080_prepare_OP.py": "70c923dd960a26b3cad7328a272f69c2a64c50c19d2cdc2e07f8df526d5fe436",
+    "tools/run_E1080_record_OP.py": "f40708a8e24cd5483010c7cdcc06f5b7d7acc32b8715f8aa46dea35bf0e0768d",
+    "tools/run_with_storage_base_guard_v6_tree.py": "9848a50547cafcc1c4312e09da108a2070c48c502766159657f24e9de067182a",
+    "data/metadata/E1080_code_freeze.json": "a0abc759c500e9f69b2df7d0ba93b9143030be8132eb05aea0c32c181021f5ab",
+    "results/E1080/v1/launch_permit.json": "35d9a595ef8279f5f877433492d0b7e965d84363a23221a64cdda1c9338b7a30",
+    "results/E1080/v1/analysis_intent.json": "1dab07bb70cd7065bd2a02db1daeac6ec206473d82d758be50b2474144d0d50b"
+  },
+  "all_owned_children_ended": true,
+  "source_identity_after": true,
+  "new_source_requests": 0,
+  "new_source_prose_views": 0,
+  "parent_E1078_and_E1079_unchanged": true
+}

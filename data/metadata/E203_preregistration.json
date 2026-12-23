@@ -1,0 +1,40 @@
+{
+  "experiment": "E203",
+  "frozen_utc": "2026-10-04T08:28:16.203013+00:00",
+  "protocol": "experiments/E203_naibbe_reachability_protocol_v1.md",
+  "sha256": "046ac6c845adb238de21cfa1d4f8f002636605384f06308275fe90ce287c33b7",
+  "code": {
+    "src/statistics/naibbe_source_paths.py": "090eb14261c9b5ba22fa59196d3fe60a115f44b8635cb44747626307e8589c50",
+    "tests/test_naibbe_source_paths.py": "830a7d377ea35902af57aecbe1d8be7ed2845750af37af9652da9eee43549905",
+    "src/statistics/naibbe_table_audit.py": "72bbe63d4bfdb11f07094ede3c86ce7c1c6ebf8e77688636c7c1f055ee36eaa0",
+    "tests/test_naibbe_table_audit.py": "15030e6feae731a489628229bb810cd20b7dd8c1fa4d5a17f208b7a772d51b97",
+    "src/statistics/naibbe_join_controls.py": "53e512d24895181eb78f01cdeb136511773dda1a9920116b937886db1993e516",
+    "tests/test_naibbe_join_controls.py": "7c895b7fd2046d5b3ba9df4612d2f1ac9e373b54183e308e68b323e16948dbb7",
+    "tools/run_E203_naibbe_source_paths.py": "6c9a4d03de43dbab17348de375a40fe67f32a4d8e8743417b28917d560c9f730",
+    "tools/verify_E203_naibbe_source_paths.py": "9b4e771be0a5af2f23b3add725c22ff30cdbc08fc8c935007d14767d97bb796e",
+    "tools/register_E203_naibbe_source_paths.py": "aef49d8e82b78cd406d30b658bdd42fcd4f9f98073dfca980e2e18ade3583821"
+  },
+  "inputs": {
+    "results/E201/v1/unigrams.jsonl": "16704e252613a58ca7af392b5cb90c7d12e99e8a21ba0da370a798036e6002f8",
+    "results/E201/v1/bigrams.jsonl": "2ff5265054b58127c6a852b9e624443642ec5c51fdec533aa09e1695f0a2cb8f",
+    "results/E201/v1/table_rows.json": "1bf61e71500e8b4120f2127843d157f2fe05261837f952fafbb1913fc71b1d8c",
+    "results/E201/report_artifact_manifest.json": "edeb62935fee1e3ceb27a9ab0d19281d6ae367fe56b7e8a3200d2bdd48017a74",
+    "results/E202/v1/summary.json": "310fd3caec0320a05f14a43232857f807bc819648c18259fcf440348d684ca7c",
+    "results/E202/v1/validation.json": "08408b5f0853ef59f9423a847f60b1770f6ef80019056e19cdcfb10d5cc10a81",
+    "results/E202/report_artifact_manifest.json": "908357306e826a0e5f907f200816ab2c0f6c28e470bfd3df25c81d6e759a462e",
+    "data/raw/LR007_naibbe/v2_sources/06_naibbe.py": "3f5e353d2c50f4e6a6b81567ca31cee4f0537a490b6346d054d26661648a6003",
+    "data/raw/LR007_naibbe/v2_sources/07_naibbe_v2.py": "8a28fc7677a9a117ad79e8060b42059eb17069bea58d82ccf7ef1f0747ea06b7",
+    "data/raw/LR007_naibbe/v2_sources/09_decrypt_naibbe.py": "1c18514bbaba914989f1961f41a3930b7c1afe81d6db37b07b1dd7d9e6ea3b49",
+    "results/LR007/report_artifact_manifest.json": "c065ff62684b6324f838ae2b844b1e813c8f5343ca2e671ebf8663a99d291e4f"
+  },
+  "fixture_tests": 58,
+  "registered_before_encoder_execution": true,
+  "outcome_informed_constructive_verification": true,
+  "witness_cases": 20,
+  "source_versions": [
+    "v1",
+    "v2"
+  ],
+  "source_execution_scope": "selected encoder/decoder function ASTs only; legal scripted RNG/no top-level/pandas/main/files",
+  "prior_unique_hash_checks": 16396
+}

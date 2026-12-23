@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-16T19:08:01.411457+00:00",
+  "all_complete": true,
+  "P0": "MATHEMATICAL_CHECKS_PASS_CONTAINER_READ_SCOPE_DEVIATION_RETAINED",
+  "P1": "FAIL_IDENTITY_ONLY_ACTIVE",
+  "alphabet_units": 52,
+  "active_units": 51,
+  "inactive_units": 1,
+  "distinct_profiles": 52,
+  "word_types": 2257,
+  "rule_triples_with_multiplicity": 1468,
+  "all_per_unit_position_profiles_independently_rebuilt": true,
+  "profile_compatible_active_candidates": "1",
+  "exact_active_group_order": "1",
+  "exact_full_presentation_group_order": "1",
+  "all_maps_and_orbits_checked": true,
+  "actual_cipher_or_reference_stream_read": false,
+  "whole_vocabulary_container_decoded_unused_metadata": true,
+  "minimal_math_input_saved": true,
+  "producer_helpers_imported": false,
+  "method": "Per-unit literal position scans, singleton necessary-invariant certificate, direct word/rule multiset identity and complete map/orbit replay",
+  "limits": "Presentation symmetries only, not all language automorphisms, finite-message aliases or a native key; original container read boundary qualified"
+}

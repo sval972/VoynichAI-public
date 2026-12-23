@@ -1,0 +1,47 @@
+{
+  "utc": "2026-10-17T14:24:07.037519+00:00",
+  "before_implementation_or_request": true,
+  "plans": [
+    {
+      "index": 0,
+      "source_row": 0,
+      "literal_identifier": "bim_early-english-books-1475-1640_the-art-of-stenographie-_willis-john_1602",
+      "URL": "https://archive.org/metadata/bim_early-english-books-1475-1640_the-art-of-stenographie-_willis-john_1602",
+      "URL_role": "DOCUMENTED_METADATA_PATH_FROM_LITERAL_SELECTED_ID"
+    },
+    {
+      "index": 1,
+      "source_row": 1,
+      "literal_identifier": "bim_early-english-books-1475-1640_the-art-of-stenographie_willis-john-stenograph_1638",
+      "URL": "https://archive.org/metadata/bim_early-english-books-1475-1640_the-art-of-stenographie_willis-john-stenograph_1638",
+      "URL_role": "DOCUMENTED_METADATA_PATH_FROM_LITERAL_SELECTED_ID"
+    }
+  ],
+  "max_network_starts": 2,
+  "body_cap_each": 2097152,
+  "socket_seconds": 45,
+  "network_child_seconds": 120,
+  "checker_seconds": 30,
+  "parent_seconds": 300,
+  "file_or_original_body_requests_authorized": 0,
+  "exact_metadata_scope_closes_after_attempts": true,
+  "bindings": {
+    "experiments/E804_WILLIS_SELECTED_ITEM_METADATA_PROTOCOL.md": "8fcf1e164f4b218b947068c80139b56ac32ef70f2a8af6586528bd36cc165318",
+    "tools/register_E804.py": "8dc9c6c102bdecf3ef0fb342db9d6db20d37fa4429378630a693e12a57297583",
+    "logs/source_history_lookups/E804_planned_items_v1.json": "1441ada42036743bb4164d411c8d601383b755640fdf6d7351fd66e0f78316da",
+    "logs/source_history_lookups/E804_item_00_v1.json": "f32d6ce6dc183ac73b702842ba67a6c89d4a524b377a0a21c2cc285c601a61ff",
+    "logs/source_history_lookups/E804_item_01_v1.json": "d196d496828f5b1b7fa2976a513eb4fd6e81577399b9095685e970f2bda6e003",
+    "results/E803/report_artifact_manifest.json": "0ad2285369293708d918849e24c9fe1756bebfd7cb71b2021cb0e09a5dbb1a09",
+    "results/E803/v1/independent_audit.json": "f3c39c526f8708524c3ccb19320a0cbf5a0b6a71659e326b5e22ad84898347c0",
+    "results/E803/v1/manual_metadata_observations.json": "a67ebad08147c6517aaaca37b63f0c77a0cf79da813ac65e31900c340a70be80",
+    "reports/E803_WILLIS_DIRECT_CATALOGUE_REPORT.md": "73eaf71b8310d7ee52406c7364aa76978855c305abef06acbb4eb16039e431ec",
+    "data/metadata/E803_exposure_log.json": "6a3e016f5e5eded9d57b3f238c6ca2d0ee6ed1416a3a72ff94d4990c17f70a63",
+    "tools/E803_contract.py": "7202fedf22a07dab8f9656b54cc468fe15d16b13167107a94f2909aca08fca06",
+    "tools/E803_reference.py": "0ecfb21696dbab8b495214bd23479d4fe9547735f3711e65de99e6b4526b3c3b",
+    "tools/E803_io.py": "446be7a4a4f0397581ea2e850e5ebaaa9f1742d243347d3c2e61c4a9d8e34c6b",
+    "tools/E798_contract.py": "936e15f3e3b72ce9ec960ae3728b222e2543be1be32824d9d5b25c090afeb294",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

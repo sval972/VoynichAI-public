@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-10-14T08:51:29.571166+00:00",
+  "bindings": {
+    "experiments/E539_SOURCEFREE_RASTER_METADATA_GATE_PROTOCOL.md": "8c8ece3f6cf98d4b2348d2870d672f08586c4793f88c7e78a09e5ab419a5af66",
+    "src/imaging/raster_metadata_gate.py": "fcc6bf6afa8243931b13673c46ac1e1b200dbdc4a41a621a64c688ca467a82be",
+    "tests/test_raster_metadata_gate.py": "7c1d5523f7ebdc70a4e2e1547c9c97fbcaa681ee1f4cd2e5a385ddf1b42f25ff",
+    "tools/register_E539_gate.py": "97d65277eff42733639f23cd0d1d4a764b53a25df2327493388c9e67b08758b0",
+    "tools/run_E539_gate.py": "b49b0b022f6eb1372aa352f6c66f30b4449060cfbe4f9c04cb72ed51d713b114",
+    "tools/verify_E539_gate.py": "319b1801b7fd41c9ba38c623f5f23aba5bf742a19a987dcdda281d5e71004094",
+    "src/corpus/archive_schema_guard.py": "26a366da15052ed65c40c86a61a65e61c7fd5ccb4c1e48efeecfe129553653e9",
+    "results/E530/v2/frozen_first_future_raster_candidate.json": "607edbd3443a3c8ab4d18fb1bdeac67308d4baf0c9617ea7778ea8cfb611929b",
+    "literature/raw/LR060/README.md": "ca3b016fa251971945cd78833339d85c2549debb22bdfd2c224e7dd41ee73af3"
+  },
+  "synthetic_cases": 1296,
+  "fixtures": 19,
+  "predicted_status_counts": {
+    "METADATA_MATCH_CANDIDATE_FRAME_UNVERIFIED": 192,
+    "REFUSED_UNQUALIFIED_MODE": 96,
+    "REFUSED_ORIENTATION_TRANSFORM": 1008
+  },
+  "format_reference_web_checks": {
+    "searches": 1,
+    "opens": 2,
+    "URLs": [
+      "https://developer.adobe.com/xmp/docs/xmp-namespaces/tiff/",
+      "https://www.loc.gov/preservation/digital/formats/content/tiff_tags.shtml"
+    ]
+  },
+  "native_archive_headers_or_pixels_accessed": false
+}

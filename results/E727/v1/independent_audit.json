@@ -1,0 +1,12 @@
+{
+  "utc": "2026-10-16T17:05:25.492998+00:00",
+  "all_complete": true,
+  "grid_queries": 186,
+  "independently_enumerated_analyses": 915,
+  "checked_small_witnesses": 877,
+  "checked_large_witnesses": 3,
+  "large_count": "573147844013817084101",
+  "explicit_censors": 3,
+  "producer_graph_or_emission_imported": false,
+  "limits": "Bounded supplied artificial systems and formal source counterexample. No Sanskrit rule inventory, probabilistic ranking, cipher key, native reading or linguistic proof claim."
+}

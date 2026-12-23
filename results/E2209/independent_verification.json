@@ -1,0 +1,157 @@
+{
+  "assessment": {
+    "seed": 2209000,
+    "support": {
+      "events": 122,
+      "n": 2077,
+      "passes": true,
+      "total_events": 123,
+      "zero_events": 1
+    },
+    "tests": {
+      "dipl_IT": {
+        "effect": {
+          "conservative_bounds": [
+            0.38944617662386016,
+            0.38944617862386016,
+            0.37253267145664876,
+            0.3937074792453128
+          ],
+          "deletion": [
+            0.37253267245664873,
+            0.3937074782453128
+          ],
+          "equivalent": false,
+          "mean": 0.38944617762386013,
+          "negative": false,
+          "packing_guard": 1e-09,
+          "positive": true,
+          "range": [
+            0.3280906445348731,
+            0.44685974506441134
+          ]
+        },
+        "status": "POSITIVE"
+      },
+      "dipl_ZL": {
+        "effect": {
+          "conservative_bounds": [
+            0.36031249595436887,
+            0.36031249795436887,
+            0.34330742871855263,
+            0.36401996406145487
+          ],
+          "deletion": [
+            0.34330742971855266,
+            0.36401996306145484
+          ],
+          "equivalent": false,
+          "mean": 0.3603124969543689,
+          "negative": false,
+          "packing_guard": 1e-09,
+          "positive": true,
+          "range": [
+            0.3036581860979152,
+            0.4165938992458021
+          ]
+        },
+        "status": "POSITIVE"
+      },
+      "facs_IT": {
+        "effect": {
+          "conservative_bounds": [
+            0.35594261647487213,
+            0.35594261847487213,
+            0.3388551533460448,
+            0.3602689981638477
+          ],
+          "deletion": [
+            0.33885515434604474,
+            0.3602689971638477
+          ],
+          "equivalent": false,
+          "mean": 0.3559426174748721,
+          "negative": false,
+          "packing_guard": 1e-09,
+          "positive": true,
+          "range": [
+            0.2958069111467918,
+            0.4158468713455862
+          ]
+        },
+        "status": "POSITIVE"
+      },
+      "facs_ZL": {
+        "effect": {
+          "conservative_bounds": [
+            0.33938117782347166,
+            0.33938117982347166,
+            0.3224408921522432,
+            0.3431188060110391
+          ],
+          "deletion": [
+            0.3224408931522432,
+            0.3431188050110391
+          ],
+          "equivalent": false,
+          "mean": 0.3393811788234717,
+          "negative": false,
+          "packing_guard": 1e-09,
+          "positive": true,
+          "range": [
+            0.2816928115879578,
+            0.3976933881128785
+          ]
+        },
+        "status": "POSITIVE"
+      }
+    }
+  },
+  "independent_count_tables": 10,
+  "independent_cumulative_component_remainders": 8308,
+  "independent_page_support_proofs": 123,
+  "independent_records": 7985,
+  "independent_selected_pairs": 2077,
+  "independent_source_word_pairs": 46176,
+  "main_uncompressed_bytes": 3855196,
+  "outcome": "READABLE_EDIT_CEILING_CUE",
+  "package_bytes": 9522875,
+  "protected_payload_reads": 0,
+  "receipts": [
+    {
+      "freeze_commit": "9bbc9017d0d6f3262f144016b08a23d0dbef665c",
+      "maximum_audit_delta": null,
+      "outcome": "READABLE_EDIT_CEILING_CUE",
+      "outputs": {
+        "results/E2209/producer.json.gz": "c2c728ac31aeafa953386719e8daca8d38d227ce6ae631d9553f555677d4f0d6"
+      },
+      "peak_working_set_bytes": 158158848,
+      "seconds": 170.92437780008186,
+      "sources_consumed": [
+        "results/E2198/producer.json.gz"
+      ],
+      "status": "COMPLETE"
+    },
+    {
+      "freeze_commit": "9bbc9017d0d6f3262f144016b08a23d0dbef665c",
+      "maximum_audit_delta": [
+        2.7284841053187847e-12,
+        "root.ledger./http://www.tei-c.org/ns/1.0|TEI[1]/http://www.tei-c.org/ns/1.0|text[1]/http://www.tei-c.org/ns/1.0|body[1]/http://www.tei-c.org/ns/1.0|div[1]/http://www.tei-c.org/ns/1.0|div[2]/http://www.tei-c.org/ns/1.0|lg[8]/http://www.tei-c.org/ns/1.0|l[3]/http://www.tei-c.org/ns/1.0|pb[1].component_totals[0][7]"
+      ],
+      "outcome": "READABLE_EDIT_CEILING_CUE",
+      "outputs": {
+        "results/E2209/auditor_candidate.json.gz": "c5ad87dd2b5eae7499a8a12889ee5a905445341676b4fb0d5849db3e05cef85a"
+      },
+      "peak_working_set_bytes": 119201792,
+      "seconds": 107.10410029999912,
+      "sources_consumed": [
+        "results/E2198/producer.json.gz"
+      ],
+      "status": "AUDIT_PASS"
+    }
+  ],
+  "seconds": 221.89273530000355,
+  "source_payload_reads": 0,
+  "status": "PASS",
+  "tables_uncompressed_bytes": 786844
+}

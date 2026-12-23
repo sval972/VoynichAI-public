@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-08T22:50:37.391914+00:00",
+  "bindings": {
+    "tools/register_E364_holes.py": "700496bf4ea9485b9b5a1ee65fdfcba97880561af8f22b7cd6ca54592351ff5e",
+    "tools/E364_digital_holes.py": "40573a7c850b63e99da328ddb02f4bd82fcc5dbbebb0f856d620720c47c63c77",
+    "tools/E364_independent_holes.py": "559d24f8182631b65dc08041c39f3f4aaa9fddc99b6201f6d79fa6b31292605a",
+    "tests/test_E364_digital_holes.py": "2977b305926f2d42a00d5ca855df3d9a5a61ead18f658ae07ad11e012ebb6edd",
+    "tools/qualify_E364_holes.py": "31c2f116da3918181b55aad53b16c538d766896171c2420f6bbe0c2fa799b951",
+    "tools/E357_ink_components.py": "b5ac5b3e61c617e9ac4b2192f15a8d6b6ff18a4f3d0a6ebb17b15edb9afe50e2",
+    "tools/E357_independent_run_components.py": "64f0e4ed7c8a034364d5781c01ca69b957460748002e2f6eb4ee3d5ccf6007dd",
+    "results/E357/qualification_v1/validation.json": "a257b196d048938241b880ae31785cbdab4138aef37934db58d17c9488f01273",
+    "data/metadata/E357_preregistration.json": "74b67c5123ef20088dfbeb3ce380a0b09e698b42c92cc3dc4453955cc80dc678",
+    "experiments/E364_digital_hole_qualification_protocol.md": "7639ff2360bb3c04a0d71841706b814a3d6775e050a682eb8ef7e2b5b5dcb287"
+  },
+  "fixtures": 10,
+  "all_binary_masks": 65536,
+  "foreground_connectivities": [
+    8,
+    4
+  ],
+  "expected_cases": 131072,
+  "checkpoint_cases": 16384,
+  "math_seconds_cap": 300,
+  "padded_pixel_cap": 200000,
+  "no_real_pixels_or_corpus": true
+}

@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "scope": "partial_checkpoint_only",
+  "exact_partial_prefix": 33,
+  "complete_reference": "results/E323/v1/validation.json",
+  "complete_reference_sha256": "4ec020a78e67b02e6badd6db5eeac7732e17fa1dca9fe5a0957ccb79aa22a2a2",
+  "original_practical_readiness_failed": true,
+  "no_fabricated_complete_forecasts": true
+}

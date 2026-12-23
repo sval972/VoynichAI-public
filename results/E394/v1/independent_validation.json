@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "cases": 49152,
+  "all_renderings": 4200,
+  "decision_counts": {
+    "BLANK": 192,
+    "NO_RENDERING": 45926,
+    "SEQUENCE_AMBIGUITY": 562,
+    "SUPPORTED_UNIQUE_SPELLING": 2472
+  },
+  "cap_controls": 27,
+  "censored_controls": 13,
+  "huge_alias_exact_count": 1267650600228229401496703205376,
+  "final_predictions": {
+    "Q1": "PASS",
+    "Q2": "PASS",
+    "Q3": "PASS"
+  },
+  "independent_explicit_layers_without_frontier_pruning_or_state_merging": true,
+  "no_production_decoder_import": true,
+  "seconds": 1.5890316999866627
+}

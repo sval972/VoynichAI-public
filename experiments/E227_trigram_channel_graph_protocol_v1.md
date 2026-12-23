@@ -1,0 +1,12 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E227 frozen protocol: exact richer-context ambiguous component graph
+
+Prospective mathematical qualification, no natural source or manuscript input. Preserve E211/E215 implementations and artifacts. New order2/order3 backward graph consumes qualified E215 edges and retains empty/one/two-letter histories across observed token barriers. First letter uses positive start weight, second pair weight, subsequent order3 letters use complete positive triple weights. Order2 must match E215. Exact fractions; no epsilon substitution, unknown glyph deletion, greedy parsing or lexical forward-prefix pruning.
+
+Use literal BOOK x->a/b,y->b,xx->aa/b,xy->ab; E211's 323 queries/three start-pair profiles; enabled r0,3/100,1,q17/36 and disabled r3/100. Order3 uniform triples=1; other profiles triple(i,j,k)=(((i+2)*(j+3)*(k+5))mod19+1)/25, a=0,b=1. Arbitrary scores, not normalized conditional distributions. Two orders produce 5814 enabled+1938 disabled=7752 short cases. Independent literal whole-component enumeration/full-letter scoring checks every output field except descriptive scope; 103524 positive paths expected. Compare all3876 order2 cases with sealed E215 and1292 uniformorder3 cases with corresponding E215 fields. Independent oracle must not import production graph or edge generator.
+
+Long x100/x500 under each profile/order=12cases. Independent numeric forward catalog recurrence checks count,totalmass,bestweight,bestpathcount; separate target-constrained forward recurrence checks selectedstreammass and membership among global bestpaths. Uniform old E215 identity and Cn=2C(n-1)+2C(n-2),Dn=2qrD(n-1)+rD(n-2) with qualified initialconditions. Full independent long lexical minimum/maximum is explicitly NOT qualified, because emitted prefixes can have different lengths. Exhaustive short cases qualify backward lexical logic.
+
+Run23newfixtures+20oldE215=43 before registration and audit. Include explicit bestpath-versus-aggregatedmode counterexample, crosscomponent/crossbarrier history, empty/unknown/invalid exactweight/rate/triple cases. Six gates ALL required: shortliteralfields;oldorder2fields;history/barriers;path-vs-stream distinction;longnumeric/mass;invalid/empty/boundaryfixtures. Mathematical pass licenses later separate known-answer experiments only. Maximum path is not aggregated-plaintext mode; artificial component/channel score excludes finite-deck/code-choice/rejection probabilities and is not original-encoder likelihood.
+

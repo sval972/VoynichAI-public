@@ -1,0 +1,5 @@
+# E539 scalar audit v3 — Preserve absent tag, not a fabricated value
+
+The frozen v2producer passes20fixtures/1296cases. Independent v2audit stops with KeyError258 on a synthetic one-bit TIFF: its writer omits BitsPerSample. The producer records an empty list for the absent tag and refuses unqualified mode1 before bits, as intended. Preserve original failed auditor/log. No producer, fixture, matrix, source or status changes.
+
+v3only compares recorded bits to the directly parsed tag if present, otherwise an empty list, without inferring a default. Save a separately named v3auditresult. Freeze correction before rerun; continue existing directIFD scope and expectedstatuscounts. This is an audit implementation correction on source-free generated inputs, not a native interpretation or new representation. Also preserve a separate receipt correction: registration did import the installed Pillow dependency; original source_executed_as_module=False was inaccurate. The copied source was not run as a standalone program, and no manuscript pixels were accessed.

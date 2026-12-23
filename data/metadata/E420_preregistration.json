@@ -1,0 +1,40 @@
+{
+  "frozen_utc": "2026-10-09T08:45:34.567921+00:00",
+  "bindings": {
+    "experiments/E420_BOUNDED_EXACT_ASSET_RECOVERY_PROTOCOL.md": "ac2bd19818373446d8dea6a12c57d47af845914e3b306294abf85d083e4dd026",
+    "tools/register_E420_bounded_recovery.py": "79b2ac28da0c001d03a4a66acdf4c65943f59c06c017c8023c1f7ab7175ba12d",
+    "tools/run_E420_bounded_recovery.py": "254cc00a0e27a5ab3c77381fa0d639f6848b528e68bf04eca4b33e51361a13f2",
+    "tools/verify_E420_bounded_recovery.py": "046edd154eb59f11b5abf6bf3314a09ac34dc7642936c586680458bc4724f6b5",
+    "tools/E419_exact_assets.py": "8f4cca1117217b7d0e63c99d1c34ec77ffe8cb9ad09c1625f9ee756c9ac5624a",
+    "tests/test_E419_exact_assets.py": "fa1c3563378de5ca4775a8632fa4ae7a77705395d81802ff22cfea9a1e8b0417",
+    "data/metadata/E419_preregistration.json": "30a84c605dfc5b40a1d9f86d31a923a7551c50d74cb9b15c2de320ad1277c3d3",
+    "results/E419/retention_validation.json": "3830e4fd96043595bf8dc1318351f144d88e773428c1187182d5701d95db9c6f",
+    "results/E419/v1/failure.json": "294a09ebdb56763461be74c3b65e309225d5c470c5de1a42c2d645f171773798",
+    "results/LR048/v1/selected_model_metadata.json": "8be2d6f649ceee1a30e5f587a24ed18895d67678852740b92f1f60382a7d7c50",
+    "results/LR048/v1/selected_package_metadata.json": "74587007cc29a82cecdc51cc1e258179740d4e077e1432d24975f64725ce76a9"
+  },
+  "assets": [
+    {
+      "filename": "catmus-medieval-1.6.0.mlmodel",
+      "path": "models/pretrained_raw/E420/catmus-medieval-1.6.0.mlmodel",
+      "url": "https://zenodo.org/api/records/15030337/files/catmus-medieval-1.6.0.mlmodel/content",
+      "size": 16388487,
+      "digest_kind": "md5",
+      "digest": "326a6ea675661ec9ce0bb6b1958de495"
+    },
+    {
+      "filename": "kraken-6.0.0-py3-none-any.whl",
+      "path": "data/raw/E420_runtime_sources/kraken-6.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/37/82/c21ca6ec5ebd93f32cfc36abcf0b75f6d8e6a7abb1903f4359a87a325060/kraken-6.0.0-py3-none-any.whl",
+      "size": 4974482,
+      "digest_kind": "sha256",
+      "digest": "5aea2523c3e3a351861854151a90123bd17be6225b9b6401568e9de29206ae15"
+    }
+  ],
+  "maximum_seconds": 300,
+  "socket_timeout": 45,
+  "total_request_cap": 8,
+  "total_cap_bytes": 62914560,
+  "attempts_per_asset": 2,
+  "no_execution_or_corpus_exposure": true
+}

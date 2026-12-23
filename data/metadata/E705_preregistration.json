@@ -1,0 +1,43 @@
+{
+  "utc": "2026-10-15T23:54:14.634106+00:00",
+  "bindings": {
+    "experiments/E705_FROZEN_KEY_FUTURE_TRANSFER_PROTOCOL.md": "7a1d3b5dc7479695e6256f2c76a4efb7cbabf1f362b69dc2238e20bb5daad155",
+    "tools/register_E705_frozen_key_transfer.py": "5ba9357433dd4a93688b91a9f11a184c0b5ec5c2cd8762bf3ddb36e58736678f",
+    "results/E702/report_artifact_manifest.json": "f0ce7c9d85feeb4c5072d4418c9f4c0d513b5135384d60ee86426dbdc7d85cdd",
+    "results/E702/v1/DESIGN/private_codebooks.json": "911f6c1b6e1a69cd75d8f32e1f3c8cd18a0abf5a8f2719ee6b6b6691a11a5f96",
+    "results/E702/v1/INPUT/requests.jsonl.gz": "abea4f6eb6a71f56076881627bf4a76d019e89420a628079152701d35122c5dd",
+    "results/E702/v1/PREDICTIONS/phase_receipt.json": "f3b1bae1d11e20299d48850bce6f2afa51382cabcf2e42ce838ce93c4c69062e",
+    "results/E704/report_artifact_manifest.json": "c2137b778100ef46db15a29877754edb90c92ba02de6209b407dd9d876be655a",
+    "results/E651/v1/SOURCE/all_spans.jsonl.gz": "9952888047c0c3341e857beb721405cccd9ee23298cd5825184663ad7235597f",
+    "results/E653/v1/SOURCE/all_word_projection_ledger.jsonl.gz": "da1c9dafeb88f3c38f56293f0f32586e979a870b8ba3e57f9c2dcb0457981705",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862",
+    "results/E702/v1/PREDICTIONS/W140000_BASE_CONTINUOUS_M2.json.gz": "757281a089e57623c64ec49bfd0da7f24c1b17696a6547a261430b15234a751a",
+    "results/E702/v1/PREDICTIONS/W140000_WORD_SPACE_M2.json.gz": "5f3059c42c5ad78cc1cced9bb1cdf131f3cd76f83171cd830322f15403ed2a61",
+    "results/E702/v1/PREDICTIONS/W160000_BASE_CONTINUOUS_M2.json.gz": "164ac74b9d79374356432c648e51dfe7927d3715da692ccf86b29d30ba3e53cc",
+    "results/E702/v1/PREDICTIONS/W160000_WORD_SPACE_M2.json.gz": "1239fd79cb9119b015cbb287c88ec2059b2ff41709e5613850321571ffefbfa4"
+  },
+  "future_window_starts": [
+    240000,
+    260000
+  ],
+  "window_words": 240,
+  "discovery_starts": [
+    140000,
+    160000
+  ],
+  "models": [
+    "BASE_CONTINUOUS_M2",
+    "WORD_SPACE_M2"
+  ],
+  "modes": [
+    "OBSERVED_ONLY",
+    "SINGLE_REMAINDER_EXTENSION"
+  ],
+  "queries": 16,
+  "phase_seconds": 120,
+  "max_artifact_bytes": 67108864,
+  "stop_marker": "cache/E705_STOP_AFTER_CURRENT_QUERY",
+  "before_forecast_code_and_future_values": true,
+  "all_frozen_keysets_included": true,
+  "no_new_fitting_or_native_claim": true
+}

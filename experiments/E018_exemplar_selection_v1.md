@@ -1,0 +1,3 @@
+# E018 exemplar selection, frozen before XML inspection
+
+2026-09-19. The pinned nonrecursive `cases` tree has 79,881 entries and is not truncated. For schema/readiness inspection only, fetch the two lowest numeric CASE IDs in that exact tree: CASE1.xml and CASE2.xml. No content or predictive outcome informed this choice. These two convenience exemplars cannot estimate corpus-wide abbreviation prevalence or establish adequate grouped-prediction support. Fetch the pinned shared entity definitions and project schema as technical documentation. Do not fetch additional exemplars if these are inconvenient or contain no abbreviation.

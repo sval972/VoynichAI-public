@@ -1,0 +1,7 @@
+# E098 design brief - Order specificity after false-input key search
+
+E097 shows strong order evidence can coexist with incorrect selected keys, and one rotated zero-correct-word block reaches the strongest unrestricted finite rank. Next use E082's eight already sealed redistributed-letter evaluation controls, each with its own frozen optimized key, and the original E076 natural evaluation comparison. Reuse the E079 expanded dictionary/model unchanged. This is adaptive reuse of exposed controls, not a fresh rejection benchmark.
+
+Inspect exact E082 slot metadata, source segmentation and key-selection records, then preregister candidate-only order scoring under unrestricted and length-conditioned references. Preserve the natural-source slot boundaries while substituting E082 ciphertext; never attach original targets as truth for disrupted slots. Report unknown/known candidate rates and all group ranks, with no semantic accuracy for redistributed text. Equal search budget per original control was already verified in E082; do not rerun unchanged searches or pool two disruptions as independent language evidence.
+
+No threshold tuning, native holdout access, language ranking or new final-form variants. If order evidence appears on disrupted text, report it. If it does not, limit the conclusion to this narrow finite control family. Registration must state reference seeds, groups, failure gates, tests and CPU checkpoint plan before evaluation.

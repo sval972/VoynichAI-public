@@ -1,0 +1,5 @@
+# LR058 — Resolve documented viewer manifests and first text-leaf labels
+
+Use only the two LR057 admitted object URLs in their recorded source order. Open the visible IIIF-and-other-viewers menu once per record and retain its advertised manifest URLs. Metadata only: no explicit screenshots, image downloads, thumbnail clicking, image movement or source pixel inspection. For the first primary-text label, use already observed institutional contents/label strings; retain uncertainty if the Jainanāgarī record does not distinguish front matter.
+
+At most two object navigations, two menu actions and six text states. No guesses of manifest IDs/endpoints or query expansion. If no direct manifest route is exposed, NOT_READY for that record. Browser's incidental loading is unmeasured. Raw manifest retrieval and image acquisition require a separate registered protocol. Preserve exact menu metadata excerpts with transfer fingerprints, date/script/rights uncertainty unchanged. No authentication, contact, downloads, native or protected text, cloud, GPU or model changes. Report plain-language question/approach/findings/limits/next step.

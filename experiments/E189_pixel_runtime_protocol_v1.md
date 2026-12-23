@@ -1,0 +1,20 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E189 — Source-free pixel/CTC numerical qualification
+
+## Purpose and scope
+
+E186idealizedsymbol task learned but transferred poorly to changedwidth/gaps. Qualify a library pixel computation path before a new learnedpixel reader, rather than assuming installation or GPUavailability proves arithmetic. No corpus, historical/native/FIT/CAL/FINAL/validation/test/unselected/author-test source is read. Inputs are fixedinvented randomnumeric arrays and opaque target IDs; no language mapping or externalmodel/weights/pickle. This is source-free software qualification, not research evidence about manuscript meaning.
+
+Runtime is isolatedofficialPyTorch2.6.0+cu124 (pinned candidate compatible with actualGTX1070sm61 inventory), oneCPUthread, deterministicalgorithms/cuDNNdeterministic on/benchmarkoff/TF32off andCUBLAS_WORKSPACE_CONFIG=:4096:8. Wheel/docs/version hashes preserved; runtime/env/temp/cache allinsideVoynichAI. No systemdriver/CUDAtoolkit/globalinstall/Azure change. GPUCTC is not used: logits transferred toCPUdouble forCTCloss/autograd; gradient transfers back toGPU pixel operations. This explicitly avoids authorizing the documented CUDACTCnondeterminism pathway.
+
+## Fixed cases and predictions
+
+T32-class logits are frozen by CASES in E189helpers with seeds189100+case, normalstd.2. First11cases span empty, single, repeats, multiletter, class31and strongblank80logitbias. The12th T2target(1,1) is infeasible (needs3frames). Compare CPUdoubleTorchloss/gradients to both existingqualifiedNumPyproduction and independentexplicitgraph engines: allfinite loss/fullgradient differences<=1e-10. Infeasible policydiagnostic mustshowTorchinfinity withzero_infinity=False, bothNumPyengines reject, andzero_infinity=True erasesloss/gradient. This is a namedAPI difference/risk, not a finiteprobability success; no fallback is allowed in futuretraining withoutexplicitcontract.
+
+Pixelchain: Xshape1×1×4×6; kernel2×1×3×3/pad1/stride(1,2), tanh, flatten time3with8features, linear8×32+bias, CPUdoubleCTC. Numericparameters/input generated once withseed189003, no training. Target(2,2) normalized/2; empty normalized4/3. Runbothtargets in CPUdouble/GPUdouble/GPUfloat32, sixchains. Compareconvolution/logits/loss/allinput+fourparametergradients withdirectNumPypixel loops andqualifiedexplicitCTCgraph. Fixedabsolute tolerances1e-10double,1e-5float32. All six comparisons mustpass; reporteachmaximum/dtype separately, not average orselectedbest. No mixedprecision, recurrentlayers, optimizer, compiler, batchedCTC or largerreader qualifiedbythisgrid.
+
+12scientificfixtures beforefreeze: NumPypixelreference5 (finite-difference6parameter/3inputcoordinates), existinggraphaudit5, torchCPUchain2. DirectNumPyloops independently calculate pixel arithmetic; NumPygraph is separately qualified. Verifierchecks frozen wheel/input/code hashes, reruns12fixtures, reconstructsall11finiteCTCarrays/onepolicycase, separately invokeslibrarypixelchain operations withoutimportingdriverchain wrapper, recomputes all sixchains within fixedtolerances, compares everystoredarray to qualifiedreference and recomputes reportedmaxima. Sharedreference fixture/graph modules andsamePyTorchbinary are explicitly shared; this is cross-implementation mathematics and re-execution, nottwoindependent GPUlibraries. Preserve failures before amendments.
+
+
+Freeze/localcommit beforeprimarygrid/GPUoutputs. CPUfirst beforeGPU; expected1–5minutes including2.54GBraw-wheel/priorSHAchecks, under5MBnewresults/1GBRAM/GPUmemoryunder100MB. No longtraining. Immutable numericalarrays andsummary savedafterallcases; failurepreservedin guardedlog evenif incompletearrays. Guardpoll20secnewdisk154/NTFS140stop; no overwrite/restartonhardwarefault. Everyreportplain-language. A source-free pixel-learning experiment needsseparate registrationafterqualification; no historicaltraining authorizedbythisresultalone. Continueactivegoaltowardaround5%remaining, no publication/contact/reset.

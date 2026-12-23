@@ -1,0 +1,43 @@
+{
+  "frozen_utc": "2026-10-09T00:13:34.123498+00:00",
+  "bindings": {
+    "experiments/E373_FIXED_TRAIN_OKAIIN_DIAGRAM_PHYSICAL_PROTOCOL.md": "ca879c3436fd8f0d7ad272abd2e26f30768a4885cee5a5fca33f82246d9ed342",
+    "results/E372/v1/all_fixed_okaiin_source_contexts.json": "fa78b536502916b613b1ec5c322d804c7bc18fba94b4cd5db49a801f3687619b",
+    "results/E372/v1/canvas_source_planning.json": "7d3eeaf6bee51d1bead378b2e0c0661c36868f3520b898328899922fb76bb3df",
+    "results/E372/v1/independent_validation.json": "0aaeff4146fc17dd86a898eaa60d6fa2e20807aa7107bcff8a471606f907a955",
+    "data/metadata/yale_canvases.json": "502adcf4c277b8269c779166290a34baf1376866f57e15165c08377aa3c518f5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/raw/documentation/IVTFF_format_extracted.txt": "c7ad5c6f420618bd9eb1887a65a38c26f06253c49594d9515b862ed9eec00c35",
+    "data/images/E350/f71v_f72r_compound_original.jpg": "45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269",
+    "results/E350/v2/acquisition_records.json": "6ecc7893017f548a1c537953acf869b144aaf90011a8d1681c58cad906a59e1f",
+    "data/metadata/E350_observations_v1.json": "aa75ca3989ea8f2123d4b2388d2eeca86064350bd0f2b2c4fe1b35cf6629b14f",
+    "tools/register_E373_diagram_physical.py": "850095589b7a558b1795a4f9c694f83b8da263ffe2fc3c2c08fc0d419575526f"
+  },
+  "selected_locus": "f72r3.12",
+  "supplied_literal": "opoeey.okaiin",
+  "supplied_target": "okaiin",
+  "target_segment_index": 1,
+  "source_image": "data/images/E350/f71v_f72r_compound_original.jpg",
+  "source_size": [
+    8865,
+    3018
+  ],
+  "covered_TRAIN_groups": [
+    "f71",
+    "f72"
+  ],
+  "max_whole_views": 1,
+  "max_details": 2,
+  "max_new_requests": 0,
+  "source_only_registration_before_geometry_scripts": true,
+  "documentary_orientation_summary": "Unfolded recto panels right of the binding are numbered left to right; prior folio verso lies left. Apply to visible folds/gutter; preserve ambiguity.",
+  "documentary_consulted_extracted_lines": [
+    308,
+    324
+  ],
+  "documentary_summary_words": 29,
+  "documentary_quote_words": 0,
+  "documentary_figures_not_viewed": true,
+  "same_primed_nonexpert_observer": true,
+  "no_protected_content_or_semantics": true
+}

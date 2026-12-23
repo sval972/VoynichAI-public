@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-16T18:31:32.566195+00:00",
+  "all_complete": true,
+  "P1": "PASS",
+  "P2": "PASS",
+  "P3": "PASS",
+  "GETs": 1,
+  "body_bytes": 3220021,
+  "archive_md5_matches_published": true,
+  "archive_sha256": "587fd963f1e507712b3b4d0add5f25ddb00a85ad89d0fcc9108a22851cefa597",
+  "central_directory_entries": 88,
+  "total_declared_uncompressed_bytes": 5565225,
+  "documentation_selected": [
+    {
+      "role": "ROOT_README",
+      "path": "Zenodo_Reproducibility/README.md",
+      "selection": "SHALLOWEST_THEN_LITERAL_PATH"
+    },
+    {
+      "role": "LICENSE",
+      "path": "Zenodo_Reproducibility/LICENSE.md",
+      "selection": "SHALLOWEST_THEN_LITERAL_PATH"
+    }
+  ],
+  "member_content_reads": 0,
+  "member_CRC_replay": false,
+  "producer_or_zipfile_imports": false,
+  "preacquisition_v1_failure_preserved": true,
+  "method": "Raw EOCD/ZIP32 central-directory struct parser, raw path/type/size checks, independent documentation selection and no-member-read static inspection",
+  "no_native_truth_or_replication_claim": true
+}

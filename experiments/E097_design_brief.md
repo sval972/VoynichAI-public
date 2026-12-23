@@ -1,0 +1,7 @@
+# E097 design brief - Unknown-key selection and conditional order
+
+The v0.2 methods synthesis identifies a missing link: E091-E093 assume supplied language and known identity key. E081 proves order collisions for specific bag-search requests, but a full selected-key pipeline also includes ciphertext construction, initialization, restart schedules, tie handling, dictionaries and any model selection.
+
+First inspect the sealed E076-E082 search/kernel artifacts, E079 contextual decoder and E091-E093 reference construction. Register an audit before new computation. Prefer a finite exact invariance certificate plus a bounded evaluation using frozen existing controls. Separate the known-key oracle, the actually selected unknown key and an explicit wrong-key arm. If a key-selection step reads word order, replay that step inside each reference or freeze a justified invariant redesign before evaluation.
+
+No native holdout access, language ranking, new final-set tuning or acceptance threshold fitted on old queries. Preserve all adaptive/exposure limitations. A useful failure outcome is that a wrong-key or constructed negative arm can receive strong order evidence, exposing a remaining gap. A useful positive outcome is a clearly bounded order diagnostic under a fully specified null, not a decipherment. Register predictions and CPU/runtime limits after code inspection; every report includes plain language.

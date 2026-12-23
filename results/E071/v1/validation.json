@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-24T23:44:51.701454+00:00",
+  "verifier_sha256": "a6c5ae2799ddef554b28ce66fde26229e1374d870643972281f883323c7d10b2",
+  "replay_sha256": "b0f263da76054a8b9a5fe836902d00f153cb1721f26f67b113a47c48fac769d6",
+  "tests": 21,
+  "prior_unique_hash_checks": 2768,
+  "token_ids": 20000,
+  "prediction_rows": 80000,
+  "block_rows": 160,
+  "search_starts": 16,
+  "replay": {
+    "proposals": 80000,
+    "greedy": 7433,
+    "accepted": 8968,
+    "bag_types": 11924
+  },
+  "selected_exact_keys": 1,
+  "main_holdout_used": false
+}

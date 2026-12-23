@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "runs": 896,
+  "source_cases_replayed": 128,
+  "source_fitting_vocabularies_preserved": true,
+  "independent_fixed_order_relation_join": true,
+  "no_production_solver_or_constructor_import": true,
+  "unresolved_audit_runs": [],
+  "final_predictions": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "FAIL"
+  },
+  "public_deterministic_case_constructor_not_blind_human": true,
+  "not_language_identification_or_native_reading": true,
+  "seconds": 18.45963820000179
+}

@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T23:16:41.555422+00:00",
+  "result_sha256": "cc15098b9505553d0e9354340bdc31234565db6571c5e704390bea5497d0b5be",
+  "verification_script_sha256": "2b38b8c5b16f0c3395d9d0049a90c7a773ce75258b0719cd07d0de280d551c32",
+  "checks": [
+    "All 256 selections, immutable Git blobs and repaired manifest entries independently verify",
+    "ElementTree independently reconstructs every source/choice/link/glyph/group inventory",
+    "All readiness counts and failed G3 gate replay; no translation-clean text extracted",
+    "164 scientific tests pass and all prior seals/main holdouts preserved"
+  ],
+  "test_output_sha256": "8b44d81dcd2a04ddaa72f1522e2b4f37148b3fe9c7c1ba09cb73ef8733989326"
+}

@@ -1,0 +1,32 @@
+{
+  "experiment": "E184",
+  "frozen_utc": "2026-10-03T23:40:26.654911+00:00",
+  "protocol": "experiments/E184_source_free_expectation_protocol_v1.md",
+  "sha256": "78259c148c9e7c9b6d72809e77d4d8f853499d92b4f8b605692067fc7deb1290",
+  "inputs": {
+    "experiments/E184_design_brief.md": "3b9b7b0e0b756fb61939cf819761afb3e4bab0610daa8217367b80321d637253",
+    "results/E181/report_artifact_manifest.json": "625048efece2a0216672714e0e71b49e9479239e63a40b898cf5b8b04e42994f",
+    "results/E181/v1/validation.json": "60e93a17ac16429658f275eec663c266e566bb0edf853af061a44281762cf7e0",
+    "results/E181/v1/cases.json": "5d8677fbfaf1b49eafcb7263a1bf2678fe6b4520fe1446d7e70489f4f3eaf91c",
+    "results/E181/v1/allocation_ledger.jsonl.gz": "ef5fd279e97522320acf231c5670b1edff29aea4ed237159991cefdf05bdbaef",
+    "results/LR004/report_artifact_manifest.json": "10f4b8b258e3b66274a103bf5b2e46efd056d1e1553e5fd5fbec8488d994bb40"
+  },
+  "code": {
+    "src/statistics/allocation_expectation.py": "3ad122500f9c41997429350842b86462777c13cc0c8fbbf4e6f252c637b6c20c",
+    "tests/test_allocation_expectation.py": "bf4e371f510b75fb62732376b0c9bff2a989e88185ca6fa0c0a64a4b78990882",
+    "src/statistics/page_allocation_controls.py": "d257296afce4c158ff2d4f56ab980be11e8b79f2fc18ef1529c5670e9db5211a",
+    "src/statistics/prequential_cache.py": "bf9df25b9333f187fb1bd0cb1e3d5c5461945d5233855c5f3114f2b9208df3e5",
+    "tools/E184_expectation_helpers.py": "9a5eb4cc8b7da3a0151446f0cb4da6a2d621b0464144dc9cd47b362c138dc93b",
+    "tools/run_E184_source_free_expectation.py": "64a2ba1ccc299b58f640c1440b7557cce8737dded9dcc1354c429cca4910ff9b",
+    "tools/verify_E184_source_free_expectation.py": "130c7609ad9900737250895219a70ddc453167f55f64c258ce95816799703f13",
+    "tools/register_E184_source_free_expectation.py": "f1c302be01254e8923f907639271e730c03d48d9abf8e1144a702f73ff4fc028",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "comparisons": 18,
+  "total_allocations": 5512,
+  "extra_allocations": 450,
+  "score_tolerance": 1e-10,
+  "fixture_tests": 34,
+  "manuscript_content_parsed": false,
+  "mean_only_not_variance_or_tail": true
+}

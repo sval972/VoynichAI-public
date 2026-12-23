@@ -1,0 +1,19 @@
+# Finite support, anonymous values and exact existence
+
+Let the supplied full atom alphabet and length bound define a common universal nonempty codeword domainUofsizeD. Units use one injective assignment. Every raw type requires some literal vocabulary word to encode it, and queries constrain existing vocabulary words/raw types. No decodability, probability, grammar or per-unit domain restriction is imposed.
+
+LetCcontain every substring of every observed raw type with length1..L. In any successful word/raw equation, each codeword is one of its contiguous pieces, hence belongs toC. Enumerating all cut positions, rejecting overlength/empty pieces and enforcing repeated-unit equality/local injectivity gives an exact finite relation of unit-to-Cbindings. The global model is the conjunction of one disjunction of these rows per observed raw type, with shared unit variables and global Distinct. Queries conjoin a specific word/raw relation. This uses the same unused-vocabulary semantics as E570.
+
+Every value inUoutsideCis absent from all positive row equalities. A word containing such a codeword cannot equal an observed raw type; otherwise that codeword would be a substring inC. PermutingUminusCtherefore preserves every row truth value and injectivity. At mostMinventory units can need distinct outside values. Retain |C| distinguished IDs plus min(M,D−|C|) distinct anonymous representatives, never one reusable alias. Every literal model maps to this quotient after renaming anonymous values, and each quotient assignment can be realized by distinct actual outside values. Units outside the entire vocabulary need only the separate D>=Mcapacity check. This proves exact existence equivalence, not equality of literal-key counts.
+
+All effective IDs are unsigned bit vectors. When their count is not a power of two, unsigned less-than enforces the exact finite range. When it is a power of two, the entire bit width is valid and no wrapping upper-bound constant is added. Row equalities and Distinct are finite Boolean/bit-vector constraints, independently solved by the pinned backend.
+
+For a positive model, materialize only bindings to literalCvalues. Every required observation/query retains a fully literal bound witness because its satisfied relation row uses onlyCIDs. Omit anonymous-valued bindings; any injective full completion of the retained literal map preserves those witnesses. Its exact full-domain completion count is P(D−s,M−s), not a count of quotient assignments or distinct messages. Other completions may add readings. Literal models in overlapping witnesses must not be counted twice.
+
+Complete UNSAT refutes the exact finite model only when all relations and the formula were compiled completely. Cut/row/pool/time caps produce compilation UNKNOWN, never an incomplete-table negative. Native timeout/resourceUNKNOWN stays UNKNOWN. D<Mcan separately certify an empty prior model. The full alphabet may include atoms absent from the observations; using only observed atoms can otherwise create an artificial capacity failure. Tests and independent finite enumeration must check this distinction.
+
+Scope: up64suppliedunits,4096distinct scalar atom labels, codewordlength1..8, trueD<=2^31, literalword/rawlength<=128, existing queries<=128. No source normalization. This does not support global unique-decodability constraints or arbitrary per-unit domains through anonymous exchangeability; either would require a new model/proof.
+
+## Plain-language explanation
+
+An observed word can use only code fragments that actually occur inside it. Other code values matter only as separate unused slots under this model. The checker keeps those slots distinct without inventing their spelling, and returns only literal assignments needed to demonstrate a fit. It can rule out a reading only after every allowed split and constraint is included. This saves search work while preserving uncertainty; it does not provide a manuscript meaning.

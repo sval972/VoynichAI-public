@@ -1,0 +1,6 @@
+import json
+from tools.E865_reader import record
+def text(a):
+ v={k:a[k] for k in ['P0','P1','P2','P3','producer_reference_static_agree','version_projection','metadata_release','prediction_literal_different','prediction_NUL_character_sink','original_E875_runtime_value_still_UNKNOWN_not_proven']};v['device_observations']=[dict(mode=r['mode'],query=r['value']['query'],query_error=r['value']['query_error'],probe=r['value']['probe'],probe_error=r['value']['probe_error'],version_error=r['value']['version_error']) for r in a['original_records']];v['limits']='Direct module-top-level static binding only, not whole control-flow/effect analysis or proof of the old unlogged runtime attribute. Metadata release and code literal stay separate. Exact current NUL mapping/character-handle/write/close only; shared ctypes/Windows kernel limits independence, not atomic replacement/all-OS attestation. No old E875policy exception/readiness rescue, imports/model/weights/images/native/language/key/translation.14originalP0partials/E875missingprobe and all old gates preserved.';s=json.dumps(v,ensure_ascii=True,indent=2,allow_nan=False)+'\n'
+ if not s.isascii() or len(s)>8000:raise ValueError('static/device summary cap')
+ return s

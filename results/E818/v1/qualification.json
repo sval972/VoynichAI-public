@@ -1,0 +1,112 @@
+{
+  "utc": "2026-10-19T01:58:59.335837+00:00",
+  "status": "PASS",
+  "cases": [
+    "image-valid",
+    "image-PDF_page1",
+    "image-PDF_page2",
+    "image-path3",
+    "image-sha2564",
+    "image-pixels5",
+    "image-pixels6",
+    "image-pixels7",
+    "table-all-high",
+    "cell-column9",
+    "cell-row10",
+    "cell-column11",
+    "cell-row12",
+    "cell-literal13",
+    "cell-literal14",
+    "cell-literal15",
+    "cell-confidence16",
+    "cell-confidence17",
+    "cell-uncertainties18",
+    "cell-uncertainties19",
+    "cell-confidence20",
+    "matrix-structure21",
+    "matrix-structure22",
+    "matrix-structure23",
+    "matrix-structure24",
+    "matrix-structure25",
+    "uncertain-MEDIUM",
+    "uncertain-LOW",
+    "uncertain-UNREADABLE",
+    "observation-complete",
+    "observation-known_development_repeat",
+    "observation-PDF_page",
+    "observation-observations",
+    "observation-view_status",
+    "observation-transcription_conventions",
+    "technical-PARTIAL",
+    "guessed-after-PARTIAL",
+    "technical-UNREADABLE",
+    "guessed-after-UNREADABLE",
+    "technical-TRUNCATED",
+    "guessed-after-TRUNCATED",
+    "exclusive-before-launch"
+  ],
+  "case_count": 42,
+  "stage_cases": [
+    {
+      "mode": "complete",
+      "expected_final_acceptance": true,
+      "actual_checker_functions": true,
+      "synthetic_history_guard_views": true,
+      "no_actual_source_display": true
+    },
+    {
+      "mode": "uncertain",
+      "expected_final_acceptance": true,
+      "actual_checker_functions": true,
+      "synthetic_history_guard_views": true,
+      "no_actual_source_display": true
+    },
+    {
+      "mode": "truncated",
+      "expected_final_acceptance": true,
+      "actual_checker_functions": true,
+      "synthetic_history_guard_views": true,
+      "no_actual_source_display": true
+    },
+    {
+      "mode": "corrupt-PNG",
+      "expected_final_acceptance": true,
+      "actual_checker_functions": true,
+      "synthetic_history_guard_views": true,
+      "no_actual_source_display": true
+    },
+    {
+      "mode": "wrong-dimensions",
+      "expected_final_acceptance": true,
+      "actual_checker_functions": true,
+      "synthetic_history_guard_views": true,
+      "no_actual_source_display": true
+    },
+    {
+      "mode": "pending",
+      "expected_final_acceptance": false,
+      "actual_checker_functions": true,
+      "synthetic_history_guard_views": true,
+      "no_actual_source_display": true
+    },
+    {
+      "mode": "missing-observation",
+      "expected_final_acceptance": false,
+      "actual_checker_functions": true,
+      "synthetic_history_guard_views": true,
+      "no_actual_source_display": true
+    },
+    {
+      "mode": "bad-prior-history",
+      "expected_pre_view_reject": true,
+      "actual_checker_functions": true,
+      "synthetic_history_guard_views": true
+    }
+  ],
+  "owned_process_cases": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "no_source_body_or_actual_view": true
+}

@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-22T23:10:49.975179+00:00",
+  "prior_unique_hash_checks": 1243,
+  "candidate_rows": 11779,
+  "transformation_fixtures": 3560,
+  "canonical_spans": 35720,
+  "stratum_rows": 13273,
+  "ambiguity_rows": 17340,
+  "configurations": 24,
+  "scientific_tests": 17,
+  "old_RM_configuration_matches": 4,
+  "verifier_sha256": "f0733b1d57f6174017d793da85b8e4a537d2a8b041d8c9765a5d6cacac623037"
+}

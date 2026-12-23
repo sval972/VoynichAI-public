@@ -1,0 +1,36 @@
+{
+  "full_completed": true,
+  "matrices": 512,
+  "singleton_ratios": 14848,
+  "primary_pass": true,
+  "secondary_pass": true,
+  "primary_certificates": [
+    {
+      "role": "original_grid",
+      "base_index": "background:320:Gaussian_noise:64",
+      "repeat": 1,
+      "T": 320,
+      "best_singleton_label": 18,
+      "best_singleton_logratio": 0.09245851869775673
+    },
+    {
+      "role": "score_repetition",
+      "base_index": "background:40:Gaussian_noise:64",
+      "repeat": 4,
+      "T": 160,
+      "best_singleton_label": 28,
+      "best_singleton_logratio": 0.23576635010410954
+    },
+    {
+      "role": "score_repetition",
+      "base_index": "background:40:Gaussian_noise:64",
+      "repeat": 8,
+      "T": 320,
+      "best_singleton_label": 28,
+      "best_singleton_logratio": 0.9289135306640554
+    }
+  ],
+  "secondary_single_label_beam_cases": 6,
+  "model_updates": 0,
+  "CAL_FINAL_author_test_native_exposed": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-22T22:27:40.659661+00:00",
+  "prior_unique_hash_checks": 775,
+  "word_rows": 21291,
+  "panels": 8,
+  "ending_cells": 168,
+  "scientific_tests": 6,
+  "verifier_sha256": "d2d30436fa159e72a03ed685de2dcff60f765507e19a63b0ba1a89ce1ecac149"
+}

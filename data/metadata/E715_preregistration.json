@@ -1,0 +1,16 @@
+{
+  "utc": "2026-10-16T14:54:55.800240+00:00",
+  "bindings": {
+    "experiments/E715_EXISTING_OVERVIEW_READABILITY_PROTOCOL.md": "4873f110607dc83e9788eae80ff5d48adf60f2f96b01ea489e5f9d3d51eee9d6",
+    "tools/register_E715_overview.py": "0837b1f00947f721f817233880b70048d58e503e01dc00d8d458ff7d4f1379e9",
+    "data/raw/external_images/E714/overview.jpg": "ef3b64746fb8544c4f6afec958cb9707c75f5b9c0aa44ce60a64b7e6d5f37931",
+    "results/E714/retention_validation.json": "c791bb18f61b1b509d34c0b21cf65a8d44de6ceffa3cf05469e6f31186b33512",
+    "results/LR095/retention_validation.json": "9066ad13141ee7814c04b1314c80b4dd840858dffafa75e508325a2612004ef1",
+    "data/metadata/E714_preregistration.json": "1a13ccdcc8ad295b100d3bb2a0b67dabca88bf0917b28a834bc59b293e9bfeec"
+  },
+  "view_cap": 1,
+  "previous_views": 0,
+  "original_global_view_cap": 6,
+  "before_pixels": true,
+  "no_network": true
+}

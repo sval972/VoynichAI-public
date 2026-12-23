@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "report_sha256": "65f4782117ec5391fe87088b65b8c189fb7a51aa5ddeae83cae95aa10c13bb4d",
+  "plain_language_complete": true,
+  "scientific_joint_pass": true,
+  "all_three_estimators_groups_weightings_and_support_retained": true,
+  "original_failures_and_shared_reference_limits_explicit": true,
+  "no_native_or_decipherment_claim": true,
+  "workers_closed_before_seal": true
+}

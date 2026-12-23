@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T04:25:04.369530+00:00",
+  "verifier_sha256": "4362f992e6c4e04b7a34563e97f3301304e202d8a762333bd0b2394771c2f2a8",
+  "fixture_tests": 10,
+  "exact_crops": 3,
+  "independent_thresholds": 3,
+  "independent_segmentations": 9,
+  "witness_records": 6,
+  "manual_primed_review_not_independently_certified": true,
+  "prior_unique_hash_checks": 7694,
+  "final_native_test_used": false
+}

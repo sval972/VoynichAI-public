@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "verifier_sha256": "ec7b99df548e7d12cd7f5245ac75ebf60eba8bb805551da404a19a3af97592f1",
+  "fixtures": 68,
+  "independent_sourcefree_mass_cases": 26240,
+  "eligible_reference_records": 11290,
+  "independently_fitted_new_models": 30,
+  "exact_new_probability_fractions": 33870,
+  "exact_old_RAW2_probability_fractions": 11290,
+  "exact_conditional_contexts": 31575,
+  "all_sources_roles_folds_counts_metrics_predictions_exact": true,
+  "no_length_oracle_or_representation_adoption": true,
+  "prior_unique_hash_checks": 32976,
+  "seconds": 44.44440079999913
+}

@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-31T04:31:04.442723+00:00",
+  "before_new_analysis_code": true,
+  "derived_TRAIN_only": true,
+  "new_fit": false,
+  "phase_seconds": 900,
+  "output_cap_bytes": 134217728,
+  "bindings": {
+    "experiments/20261030_CYCLE5_CANDIDATE_DECISION.md": "a9441350e9400120d07214debac654c347313fe9621a3a707e3d5a1b9a3da004",
+    "experiments/E1123_MATCHED_MARGINAL_PROJECTION_PROTOCOL.md": "279a8d1eeab249087ae56a3b701325933f987511c44f4e877c616a3826074ba2",
+    "tools/prepare_E1123.py": "78df2fa31e7e3f6ef51abaeef1a1e68dfc163f632310ff30edfe9eab8706bcb1",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1121/manifest.json": "2bae339fbd76c36c81b74677bc2948d6388a50935e5f4e5975f06556fe134e56",
+    "data/metadata/E1122_code_freeze.json": "697328742bf98087e062e3c39d1a403e96af427d2095edb5000a1f8a75c94655",
+    "tools/E1122_gap_oracle.py": "529f087862990b69c67f3e03f3ce1e5a906dd0e3b4e8d929962225cfc29dfde7"
+  }
+}

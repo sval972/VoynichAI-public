@@ -1,0 +1,5 @@
+# E081 - Order-blind score collision certificate, proposed
+
+Before designing a numerical rejection threshold, certify what the existing key objective cannot distinguish. Permuting whole ciphertext words preserves bag multiplicities and letter frequencies, so the occurrence/type objectives and frequency-based initialization should be exactly invariant. Construct fixed order-disrupted versions of E071 estimation text, rebuild the E076 U requests from them and require byte-equivalent logical requests including all four starts. Do not rerun deterministic searches whose complete requests are identical.
+
+This is a negative identifiability result for order-blind scores, not proof that every permutation lacks meaning. Retain exact token identities, changed adjacency counts and candidate coverage; any order-sensitive score must be evaluated separately. Following this certificate, register equal-budget searches on controls that redistribute letters across fixed word-length slots, preserving character totals while changing bags. Do not label optimized hit scores as calibrated language evidence.

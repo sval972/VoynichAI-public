@@ -1,0 +1,9 @@
+# Three named glossary events, 28 November 2026
+
+Record before directed viewing. The producer knows Higley's note 10. Both opening pages were already seen in the six-entry check, including incidental visibility of later lines. These are exposed historical examples. The published descriptions locate cases and supply the comparison key.
+
+Within each witness number five consecutive headwords H1–H5. Given four extant glosses in order, an order-only reader can skip any of the five heads. Gloss j can belong to Hj or H(j+1); its alternatives depend on the same single skipped position. With five extant glosses, ordinal matching assigns j to j. A line wrap or a whole pair travelling between copies changes no within-witness assignment.
+
+For geometry alone retain the actual headword and gloss ink extents and physical baseline, suppressing letter identity. Follow only a gloss tier whose runs can be separated. Associate a gloss with a head if its projected centre falls uniquely in that head's horizontal interval (including the separating half-gaps to its neighbours). An intact empty interval between two such assigned neighbours may locate a missing gloss. At a wrap use the positions on each actual line; at a damaged or cropped edge, spanning phrase, or inseparable boundary mark ownership unresolved. Compare candidates to the independently published key only after recording placements. Avoid treating absence of every gloss tier as proved by absence on one tier. Do not infer erasure from a textual omission.
+
+Bound to the named events and their two immediate neighbours on either side, including the counterpart in the other witness. A duplicated head or a transposed complete pair can discriminate cross-copy ordinal matching while supplying no evidence against ordered matching within a copy. Compare with E2360 metadata only if an observed physical case distinguishes the two within-copy rules.

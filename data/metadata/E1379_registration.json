@@ -1,0 +1,30 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1378_exposure_and_closure.json": "ad2ed79b9b279f430168e1e2fe835304db013c464c9f1fe032ac2abb594d1582",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1379_LITERAL_CORE_PRODUCTION_PROTOCOL.md": "a40272441beb117a502caffb179ccdd18dd10dff38e64ff523d4a21bc5cff628",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be",
+    "tools/E1376.py": "7f3404f9c63b7a3bf84096feca3dff35318e06eb57e3c1646f9bcaad454efe0b",
+    "tools/E1378.py": "0ed0f2c95f5df364358f78824b121d9ba0d1ff6e7fb688cd748ee130bd56be30",
+    "tools/E1379.py": "fb263bf33896b0b9c4a5f43fb28aeae2f1f7682b82185ef4438bc0b0f6ae3255"
+  },
+  "lane": "adaptive TRAIN normalized literal core prediction",
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1378/auditor.json.gz": "c20e06ca9330ce8d1060cbe290bf0d36ee8d864942859790fb5df84264cbebf1"
+    },
+    "producer": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1378/producer.json.gz": "5fdac8a2575e8893ecb03eeaa8669552c463b2b341a840267c826ff308b8010a"
+    }
+  },
+  "study": "E1379",
+  "wall_seconds_per_phase": 150
+}

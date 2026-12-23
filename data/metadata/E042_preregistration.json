@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-09-22T22:48:35.399850+00:00",
+  "protocol": "experiments/E042_terminal_intervention_protocol_v1.md",
+  "sha256": "337f092bfe7b72b2ed11a880b7772cd1d701f62276e5f24f395e97b5edbd611d",
+  "prior_seal": "results/E041/report_artifact_manifest.json",
+  "prior_seal_sha256": "2205c11c4732b4ed9d48a0ca4a7ab71b1f6085c5ce8740815a8ae5ffd211322d",
+  "altered_outputs_inspected": false
+}

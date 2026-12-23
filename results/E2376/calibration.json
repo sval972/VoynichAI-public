@@ -1,0 +1,351 @@
+{
+  "known": 27,
+  "unknown": 1,
+  "center_error_pixels": 2.1,
+  "ink_padding_pixels": 1.0,
+  "observable": "angular registration of the March Sunday letter's assigned concurrent",
+  "shifts": {
+    "0": {
+      "strict": {
+        "lower": 0,
+        "upper": 28,
+        "midpoint": 27
+      },
+      "generous": {
+        "lower": 27,
+        "upper": 28,
+        "midpoint": 27
+      }
+    },
+    "1": {
+      "strict": {
+        "lower": 0,
+        "upper": 28,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 28,
+        "midpoint": 27
+      }
+    },
+    "2": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 28,
+        "midpoint": 0
+      }
+    },
+    "3": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 8,
+        "midpoint": 0
+      }
+    },
+    "4": {
+      "strict": {
+        "lower": 0,
+        "upper": 8,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 7
+      }
+    },
+    "5": {
+      "strict": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 7
+      },
+      "generous": {
+        "lower": 7,
+        "upper": 21,
+        "midpoint": 20
+      }
+    },
+    "6": {
+      "strict": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 13
+      },
+      "generous": {
+        "lower": 13,
+        "upper": 21,
+        "midpoint": 20
+      }
+    },
+    "7": {
+      "strict": {
+        "lower": 0,
+        "upper": 14,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 13
+      }
+    },
+    "8": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 14,
+        "midpoint": 0
+      }
+    },
+    "9": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 0
+      }
+    },
+    "10": {
+      "strict": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 20
+      }
+    },
+    "11": {
+      "strict": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 20
+      },
+      "generous": {
+        "lower": 20,
+        "upper": 21,
+        "midpoint": 20
+      }
+    },
+    "12": {
+      "strict": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 20
+      }
+    },
+    "13": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 0
+      }
+    },
+    "14": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      }
+    },
+    "15": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 0
+      }
+    },
+    "16": {
+      "strict": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 20
+      }
+    },
+    "17": {
+      "strict": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 20
+      },
+      "generous": {
+        "lower": 20,
+        "upper": 21,
+        "midpoint": 20
+      }
+    },
+    "18": {
+      "strict": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 20
+      }
+    },
+    "19": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 21,
+        "midpoint": 0
+      }
+    },
+    "20": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 15,
+        "midpoint": 0
+      }
+    },
+    "21": {
+      "strict": {
+        "lower": 0,
+        "upper": 15,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 22,
+        "midpoint": 14
+      }
+    },
+    "22": {
+      "strict": {
+        "lower": 0,
+        "upper": 22,
+        "midpoint": 14
+      },
+      "generous": {
+        "lower": 14,
+        "upper": 22,
+        "midpoint": 21
+      }
+    },
+    "23": {
+      "strict": {
+        "lower": 0,
+        "upper": 22,
+        "midpoint": 7
+      },
+      "generous": {
+        "lower": 7,
+        "upper": 22,
+        "midpoint": 21
+      }
+    },
+    "24": {
+      "strict": {
+        "lower": 0,
+        "upper": 8,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 22,
+        "midpoint": 7
+      }
+    },
+    "25": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 8,
+        "midpoint": 0
+      }
+    },
+    "26": {
+      "strict": {
+        "lower": 0,
+        "upper": 1,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 28,
+        "midpoint": 0
+      }
+    },
+    "27": {
+      "strict": {
+        "lower": 0,
+        "upper": 28,
+        "midpoint": 0
+      },
+      "generous": {
+        "lower": 0,
+        "upper": 28,
+        "midpoint": 27
+      }
+    }
+  },
+  "gates": {
+    "true_certain_at_least_22": false,
+    "both_close_wrong_upper_less_than_true_lower": false,
+    "both_two_station_generous_upper_below_21": false
+  },
+  "passed": false
+}

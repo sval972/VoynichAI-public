@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-16T17:27:05.246648+00:00",
+  "all_complete": true,
+  "pairs": 2743,
+  "blocks": 534,
+  "source_bound_conversion_records": 363,
+  "dispositions": {
+    "NOT_ALL_COMPLETE_UNFLAGGED": 501,
+    "READY_IDENTITY": 29,
+    "NOT_CONVERTIBLE_INPUT": 4
+  },
+  "ready_changed": 0,
+  "compatibility": "NOT_READY_NOT_RUN",
+  "producer_block_or_lexer_helpers_imported": false,
+  "source_QA_and_boundaries_are_oracles": true,
+  "limits": "Fixed retained external TRAIN blocks and literal conversion; no reconstruction-flag semantics or language/cipher rejection."
+}

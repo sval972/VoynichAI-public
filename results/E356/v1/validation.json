@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "claims": 746,
+  "inherited_claims": 508,
+  "new_claims": 238,
+  "figure_values": 24,
+  "local_link_checks": 758,
+  "numeric_display_checks": 154,
+  "inherited_claims_and_editions_unchanged": true,
+  "all_negative_predictions_uncertainty_and_source_corrections_retained": true,
+  "plain_language_complete": true,
+  "no_new_corpus_analysis": true,
+  "not_external_replication_or_peer_review": true,
+  "prior_unique_hash_checks": 38127,
+  "math_seconds": 1.2298624999821186,
+  "total_seconds": 47.1931911999709,
+  "output_hashes": {
+    "papers/component_cipher_controls/v0.6/audit_status.md": "75b09e7056d7c9784a1deb44d22ea1f056df96d9ed6efcee6e95a670b742618d",
+    "papers/component_cipher_controls/v0.6/claim_table.md": "13f3bcdaf97be78d7bce755d03435fd9a7f8410c6f9de59c5cc82c4ef39225fb",
+    "papers/component_cipher_controls/v0.6/manuscript.md": "a9499befa4cc02771082d8fdc6dc25545ab9242674571adb4cc2c2d8f4185ee7",
+    "papers/component_cipher_controls/v0.6/readiness.md": "84552d3ae17681f74bcc09195ddd56e10ce286e6b4b1073a3865458ac3625f9c",
+    "reports/E356_INTERNAL_METHODS_V06_REPORT.md": "1289b36a18f0782fdcf0d7319e0d806518b23795bb30c2898d7d5ff63bc6665d"
+  }
+}

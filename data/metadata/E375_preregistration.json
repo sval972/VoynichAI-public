@@ -1,0 +1,347 @@
+{
+  "frozen_utc": "2026-10-09T00:27:17.316973+00:00",
+  "bindings": {
+    "experiments/E375_TEMPLATE_FAILURE_PIXEL_FATE_PROTOCOL.md": "672686f1abf215f7378bb995720bb8f9c5006518b891fc3d2cbf2e6b84c7bac6",
+    "data/metadata/E358_preregistration.json": "50a392b361412d3cb84957fbe3f0f48cd16fd0c6b46b9b0b84c8882d0b58e4e7",
+    "results/E358/v1/ownership_t100_c8.json": "858151ff7a943f69211f05405263afaa459fa5eccd148721c72d32ac980e1577",
+    "results/E358/v1/ownership_t130_c8.json": "51aef31b7bf1a6f52d85ffd02a3d8d25c512a7eb7f2a9ea1a4fcc7bacacf3989",
+    "results/E358/v1/ownership_t160_c8.json": "01239c315f888333f2a60ac78b69a95b39cc64d31779a54ce5a5cd92a0d19563",
+    "results/E374/v1/all_score_records.json": "ba17f27831e32a70707f0029a7c4320b20a7aa4e13977d8bcfcde906a8950da6",
+    "results/E374/v1/summary.json": "1f7478a61dd05446046e7bb19326303d1c27350a14a903212ee8374ffee06054",
+    "results/E374/v1/independent_validation.json": "759d11420931bfe9970772bd33b3dd53c15db8040781d7c0cd996eba6590fdb6",
+    "data/metadata/E374_preregistration.json": "3dcc20d831560b8e11fe60ea192d390ef837a51f67b0134f0a03f82df2db0b73",
+    "tools/register_E375_pixel_fates.py": "4004d4879fa0c0513b63997486cfe22b6af7368971e71ae45add1c94b3c906c3",
+    "tools/E375_pixel_fates.py": "d249283fe798c6ae08b24c2e1f8b5f966920ddc8528172f8720473fc7a501562",
+    "tests/test_E375_pixel_fates.py": "c7830287e92e3ca3d0205cad10a21d23d5f2b80ad13e4cb2b66aeb146256fd66",
+    "tools/run_E375_pixel_fates.py": "5e5934f6845ba66219055dca4e6c9855f47d0e7e6eb88db75f4ea71d7dd6aca4",
+    "tools/verify_E375_pixel_fates.py": "b486a27d2bd7be2087c1a563469e2f34eb563d13f4e458bef8934c264b93aad1"
+  },
+  "cells": [
+    {
+      "role": "printed_key",
+      "id": "key_a",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        373,
+        1155,
+        448,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_b",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        448,
+        1155,
+        506,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_c",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        506,
+        1155,
+        560,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_d",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        560,
+        1155,
+        611,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_e",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        611,
+        1155,
+        657,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_f",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        657,
+        1155,
+        703,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_g",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        703,
+        1155,
+        752,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_h",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        752,
+        1155,
+        802,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_i",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        802,
+        1155,
+        845,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_k",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        845,
+        1155,
+        891,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_l",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        891,
+        1155,
+        945,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_m",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        945,
+        1155,
+        1013,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_n",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1013,
+        1155,
+        1084,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_o",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1084,
+        1155,
+        1141,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_p",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1141,
+        1155,
+        1191,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_q",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1191,
+        1155,
+        1243,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_r",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1243,
+        1155,
+        1294,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_s",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1294,
+        1155,
+        1340,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_t",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1340,
+        1155,
+        1394,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_u",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1394,
+        1155,
+        1456,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_x",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1456,
+        1155,
+        1513,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_y",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1513,
+        1155,
+        1563,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    },
+    {
+      "role": "printed_key",
+      "id": "key_z",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        1563,
+        1155,
+        1622,
+        1243
+      ],
+      "reference_length": 1,
+      "reference_type": "one printed labelled form, not certified pixel unit"
+    }
+  ],
+  "source_thresholds": [
+    100,
+    130,
+    160
+  ],
+  "already_observed_refusals": [
+    "a",
+    "c",
+    "d",
+    "x"
+  ],
+  "already_observed_forced_wrong": {
+    "a": "i",
+    "c": "a"
+  },
+  "conditional_extent_prediction_labels": [
+    "a",
+    "c"
+  ],
+  "relative_extent_threshold": [
+    1,
+    5
+  ],
+  "source_bound_fixtures": 10,
+  "math_seconds_cap": 300,
+  "outcome_informed_diagnostic": true,
+  "no_retuning_or_new_native_content": true
+}

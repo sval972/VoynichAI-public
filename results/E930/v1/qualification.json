@@ -1,0 +1,288 @@
+{
+  "utc": "2026-10-21T04:45:50.094446+00:00",
+  "status": "PASS",
+  "known_models": [
+    "asymmetric_single",
+    "single_tie",
+    "pair_orientation",
+    "pair_ties",
+    "blank_square",
+    "solid_square",
+    "checker_square"
+  ],
+  "invalid_model_cases": [
+    "bool_width",
+    "zero_height",
+    "wide",
+    "float_width",
+    "unordered",
+    "repeat_weight",
+    "bool_weight",
+    "float_weight",
+    "high_weight",
+    "empty_weights",
+    "wrong_count",
+    "negative_cost",
+    "bool_cost",
+    "float_cost",
+    "high_cost",
+    "short_pair",
+    "tuple_costs",
+    "extra_key",
+    "not_dictionary"
+  ],
+  "feature_only_cases": [
+    "two_bars",
+    "top_bridge",
+    "merged_lower"
+  ],
+  "flow_cases": [
+    {
+      "nodes": 2,
+      "seed": 0,
+      "value": 3,
+      "all_cuts": 1
+    },
+    {
+      "nodes": 2,
+      "seed": 1,
+      "value": 4,
+      "all_cuts": 1
+    },
+    {
+      "nodes": 2,
+      "seed": 2,
+      "value": 0,
+      "all_cuts": 1
+    },
+    {
+      "nodes": 3,
+      "seed": 0,
+      "value": 4,
+      "all_cuts": 2
+    },
+    {
+      "nodes": 3,
+      "seed": 1,
+      "value": 6,
+      "all_cuts": 2
+    },
+    {
+      "nodes": 3,
+      "seed": 2,
+      "value": 3,
+      "all_cuts": 2
+    },
+    {
+      "nodes": 4,
+      "seed": 0,
+      "value": 8,
+      "all_cuts": 4
+    },
+    {
+      "nodes": 4,
+      "seed": 1,
+      "value": 6,
+      "all_cuts": 4
+    },
+    {
+      "nodes": 4,
+      "seed": 2,
+      "value": 4,
+      "all_cuts": 4
+    },
+    {
+      "nodes": 5,
+      "seed": 0,
+      "value": 10,
+      "all_cuts": 8
+    },
+    {
+      "nodes": 5,
+      "seed": 1,
+      "value": 9,
+      "all_cuts": 8
+    },
+    {
+      "nodes": 5,
+      "seed": 2,
+      "value": 8,
+      "all_cuts": 8
+    },
+    {
+      "name": "zero",
+      "value": 0
+    },
+    {
+      "name": "direct",
+      "value": 7
+    },
+    {
+      "name": "bottleneck",
+      "value": 2
+    },
+    {
+      "name": "parallel",
+      "value": 7
+    }
+  ],
+  "auditor_corruption_refusals": [
+    "energy",
+    "bool_energy",
+    "float_energy",
+    "order",
+    "missing_row",
+    "feature",
+    "feature_graph",
+    "partition",
+    "unary",
+    "boundary_factor",
+    "minimizers",
+    "score_summary",
+    "component_summary",
+    "condition_order",
+    "producer_reference_disagreement",
+    "certificate_missing",
+    "flow_value",
+    "flow_residual",
+    "reachability",
+    "bool_reachable",
+    "capacity_binding",
+    "source_orientation",
+    "bool_expected",
+    "float_expected"
+  ],
+  "strict_refusals": [
+    "duplicate",
+    "nonfinite",
+    "surrogate",
+    "utf8",
+    "duplicate_outer_final_key"
+  ],
+  "fresh_full_final_entries": [
+    {
+      "name": "positive_asymmetric_single",
+      "final": "results/E930/v1/qualification/positive_asymmetric_single_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "EXACT_MODEL_PREDICTIONS_MATCH",
+      "prediction": true
+    },
+    {
+      "name": "positive_single_tie",
+      "final": "results/E930/v1/qualification/positive_single_tie_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "EXACT_MODEL_PREDICTIONS_MATCH",
+      "prediction": true
+    },
+    {
+      "name": "positive_pair_orientation",
+      "final": "results/E930/v1/qualification/positive_pair_orientation_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "EXACT_MODEL_PREDICTIONS_MATCH",
+      "prediction": true
+    },
+    {
+      "name": "positive_pair_ties",
+      "final": "results/E930/v1/qualification/positive_pair_ties_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "EXACT_MODEL_PREDICTIONS_MATCH",
+      "prediction": true
+    },
+    {
+      "name": "positive_blank_square",
+      "final": "results/E930/v1/qualification/positive_blank_square_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "EXACT_MODEL_PREDICTIONS_MATCH",
+      "prediction": true
+    },
+    {
+      "name": "positive_solid_square",
+      "final": "results/E930/v1/qualification/positive_solid_square_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "EXACT_MODEL_PREDICTIONS_MATCH",
+      "prediction": true
+    },
+    {
+      "name": "positive_checker_square",
+      "final": "results/E930/v1/qualification/positive_checker_square_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "EXACT_MODEL_PREDICTIONS_MATCH",
+      "prediction": true
+    },
+    {
+      "name": "negative_expected",
+      "final": "results/E930/v1/qualification/negative_expected_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "EXACT_MODEL_PREDICTIONS_CONTRADICTED",
+      "prediction": false
+    },
+    {
+      "name": "refused_model",
+      "final": "results/E930/v1/qualification/refused_model_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_MODEL_CONTRACT",
+      "prediction": null
+    },
+    {
+      "name": "strict_duplicate",
+      "final": "results/E930/v1/qualification/strict_duplicate_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_MODEL_CONTRACT",
+      "prediction": null
+    },
+    {
+      "name": "control_A_failure",
+      "final": "results/E930/v1/qualification/control_A_failure_final.json",
+      "P0": "PARTIAL_REQUIRED_MODEL_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    },
+    {
+      "name": "control_A_missing",
+      "final": "results/E930/v1/qualification/control_A_missing_final.json",
+      "P0": "PARTIAL_REQUIRED_MODEL_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    },
+    {
+      "name": "control_A_deadline",
+      "final": "results/E930/v1/qualification/control_A_deadline_final.json",
+      "P0": "PARTIAL_REQUIRED_MODEL_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    },
+    {
+      "name": "control_B_failure",
+      "final": "results/E930/v1/qualification/control_B_failure_final.json",
+      "P0": "PARTIAL_REQUIRED_MODEL_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    },
+    {
+      "name": "control_B_missing",
+      "final": "results/E930/v1/qualification/control_B_missing_final.json",
+      "P0": "PARTIAL_REQUIRED_MODEL_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    },
+    {
+      "name": "control_B_deadline",
+      "final": "results/E930/v1/qualification/control_B_deadline_final.json",
+      "P0": "PARTIAL_REQUIRED_MODEL_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    }
+  ],
+  "real_actor_partial_controls": [
+    "control_A_failure",
+    "control_A_missing",
+    "control_A_deadline",
+    "control_B_failure",
+    "control_B_missing",
+    "control_B_deadline"
+  ],
+  "all_owned_children_ended": true,
+  "no_actual_3x3_energy_enumeration": true,
+  "source_free": true,
+  "criteria_unchanged_first_qualification": true
+}

@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "verifier_sha256": "2c286b4f78525cc32b4d8dc037d6e996d760b4b1e3c73be7a8a614582389bbc4",
+  "fixtures": 18,
+  "short_graphs": 1022,
+  "complete_short_paths": 25190,
+  "long_exact_queries": 2,
+  "source_witness_graphs": 20,
+  "complete_witness_paths": 85,
+  "known_source_plans": 56,
+  "all_edges_node_counts_bounds_extrema_exact": true,
+  "bijective_invariance_checks": 511,
+  "independent_recursive_enumeration_and_long_recurrence": true,
+  "prior_unique_hash_checks": 16436,
+  "seconds": 23.640719900002296,
+  "new_native_or_corpus_exposure": false
+}

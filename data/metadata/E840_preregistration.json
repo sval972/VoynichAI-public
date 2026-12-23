@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-19T06:40:00.282011+00:00",
+  "before_outline_parse_or_implementation": true,
+  "source_path": "data/raw/external_methods/E838/00_entity.bin",
+  "source_sha256": "40eeb61e00b794c05748e03a85107ea4edef24793efe13fe05c07b7ff964bcb0",
+  "expected_page_count": 37,
+  "max_entries": 200,
+  "max_depth": 12,
+  "max_title_characters": 500,
+  "max_total_title_characters": 20000,
+  "max_diagnostic_repr_characters": 2000,
+  "reading_max_ASCII_characters": 40000,
+  "reading_chunk_characters": 8000,
+  "no_body_page_text_image_network_or_native_request": true,
+  "bindings": {
+    "experiments/E840_PASTICHE_OUTLINE_MAP_PROTOCOL.md": "7f513897baefa4a12f1b2c243a6f30461c362547f4cb746ad3015c5b944d75a5",
+    "tools/register_E840.py": "55917ba4e454624288830bbcd55fa97cb7b01e7a25699985bbb70d14e7bfb264",
+    "data/raw/external_methods/E838/00_entity.bin": "40eeb61e00b794c05748e03a85107ea4edef24793efe13fe05c07b7ff964bcb0",
+    "reports/E839_PASTICHE_OPENING_METHOD_REVIEW_REPORT.md": "be29831a51aa80afcd3c4f85abdf25be0457e5b8a7df2b1e9e1f1dfa3cacee44",
+    "results/E839/v1/independent_audit.json": "74aca2e54e5b8ccee03ed4973bc3f99d0f9f41a0b7ce1cc72535c4c1edcdaa01",
+    "results/E839/report_artifact_manifest.json": "c4e4af32dee82bd73692af808b7ced108c3aefe5a832293e9b6b946b40ee8697",
+    "data/metadata/E839_exposure_log.json": "1425b7d92208ea769392db7eaa409a0b6506c88fc0a6454437d81984d4a69ea5",
+    "results/E839/v1/observations/03_observation.json": "b085b7784746286bce3d3ba452a200bdfb0b8be3e695c9475a847e7688c46a0d",
+    "results/E839/v1/observations/instruction_decision.json": "b60e0908c229c37cea33b3a6ebaf79034177d4b9b9900e76a4c1b87c7dcc5ae7",
+    "results/E839/v1/geometry/geometry.json": "dfa4ff7c9640b354aec1f2a777ab0f17978af290d094e68447e629132b0a6d09",
+    "logs/source_history_lookups/E840_known_pastiche_outline_metadata.json": "c08b6c829fe878c22c6131a7dc3d4a444bb4eafbdc34d4fdadcc252d26a9790b",
+    "logs/source_history_lookups/E840_manual_history_v1.json": "96164bc3212add0310b05c656131982c8849c0c70203f394b83203b9a5b4d7a5"
+  }
+}

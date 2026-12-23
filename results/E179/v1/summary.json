@@ -1,0 +1,16 @@
+{
+  "conditions": 85,
+  "sequences": 10777,
+  "prefix_normalization_pass": true,
+  "exact_rational_normalization_pass": true,
+  "serialized_midpoint_continuation_pass": true,
+  "order_invariance_pass": true,
+  "maximum_loss_difference": 5.329070518200751e-15,
+  "maximum_prefix_normalization_error": 4.440892098500626e-16,
+  "maximum_total_probability_error": 1.3322676295501878e-15,
+  "maximum_same_count_order_difference": 3.552713678800501e-15,
+  "resumed_token_predictions_checked": 31794,
+  "numerical_prediction_pass": true,
+  "manuscript_content_parsed": false,
+  "semantic_or_order_evidence": false
+}

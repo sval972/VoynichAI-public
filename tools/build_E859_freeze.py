@@ -1,0 +1,8 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E844_io import write,sha,now
+src='tools/freeze_E858.py';dest='tools/freeze_E859.py';s=(R/src).read_text(encoding='utf8').replace('E858','E859').replace('E859_OPENCLIP_WHEEL_INTEGRITY_METADATA_PROTOCOL','E859_FIXED_OPENCLIP_CODE_REVIEW_PROTOCOL').replace("'/qualification.json'","'/qualification_v3.json'").replace("q['no_actual_source_wheel_parse']","q['no_actual_source_module_body_parse']").replace("'E859_qualification_v1'","'E859_qualification_v3'").replace("before_actual_source_ZIP_parse=True","before_actual_source_module_body_parse=True")
+s=s.replace("paths=sorted(set(paths))", "paths += ['logs/storage_resume_2026_10_03/'+t+x for t in ['E859_qualification_v1','E859_qualification_v2','OP_E859_preserve_failure_v1','OP_E859_qual_build_v2','OP_E859_qual_build_v3','OP_E859_freeze_build_v1'] for x in ['.log','_guard.json'] if t!='OP_E859_freeze_build_v1'];paths=sorted(set(paths))")
+s=s.replace("runtime={}","for t in ['E859_qualification_v1','E859_qualification_v2']:\n g=io.read('logs/storage_resume_2026_10_03/'+t+'_guard.json');assert g['worker_returncode']==1 and not g['storage_events'] and not g['stop_reason']\nruntime={}")
+(R/dest).open('xb').write(s.encode());write('data/metadata/E859_freeze_build_manifest.json',dict(utc=now(),source=src,source_SHA256=sha(src),destination=dest,destination_SHA256=sha(dest),changes=['scope/protocol labels','qualified v3 output and guard','source-free v1/v2 failures explicitly bound as failures','module-body rather than ZIP parse boundary'],no_actual_source_reads=True));print('Prospective source-review freeze builder created')

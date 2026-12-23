@@ -1,0 +1,48 @@
+{
+  "utc": "2026-10-15T22:23:36.808752+00:00",
+  "bindings": {
+    "experiments/E693_KNOWN_SOURCE_CONTINUOUS_TRANSFER_PROTOCOL.md": "158a637f663625d2b3da42c9f8aa224e32dad9f7bf0f8bd93d4202c39b771523",
+    "tools/register_E693_known_stream_transfer.py": "ad1de03240a83e3ec4520a7433bded6a28fdaffe720e87f2f2baf15d40c961d8",
+    "results/E692/report_artifact_manifest.json": "37df5494fab7901b6c626b20eeaf5580068359ee51f710cd7df2e5d42239890b",
+    "src/statistics/joint_stream_key.py": "56bae2f273125671d6e5ba87d370157ba3d19a8114d3f61e1afcac4928b692f5",
+    "tools/E692_exhaustive_stream_oracle.py": "8abdb1dac79a387cc6eb02acf50fb0f71da0ac30c05a16cef53ea6af8d129363",
+    "results/E653/v1/SOURCE/all_word_projection_ledger.jsonl.gz": "da1c9dafeb88f3c38f56293f0f32586e979a870b8ba3e57f9c2dcb0457981705",
+    "results/E653/v1/SOURCE/full_development_vocabulary.jsonl.gz": "88409e2860b9034acd73c9d94d5ff78cfbf475d7403d5083819a1bccd71ec1d9",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862",
+    "results/E690/report_artifact_manifest.json": "e4d460933236b6d7ef0809fd7be807d3ae7be465e73039f501a25fd4f9d06b18"
+  },
+  "before_transfer_preparation_or_encoding": true,
+  "design_word_indices": [
+    0,
+    20000
+  ],
+  "window_starts": [
+    20000,
+    30000
+  ],
+  "window_words": 24,
+  "mechanisms": [
+    "LITERAL_ONLY",
+    "LITERAL_NULL",
+    "LITERAL_NULL_COPY"
+  ],
+  "withheld_K": [
+    0,
+    4,
+    8,
+    "ALL"
+  ],
+  "lexica": [
+    "DESIGN",
+    "FULL_ORACLE"
+  ],
+  "seed": 693,
+  "queries": 48,
+  "max_nodes_per_query": 100000,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E693_STOP_AFTER_CURRENT_QUERY",
+  "source_role": "CONSTRUCTED_FROM_EXPOSED_EXTERNAL_DEVELOPMENT",
+  "oracle_key_anchors_and_FULL_coverage": true,
+  "no_native_or_authentic_unknown_key_recovery_claim": true
+}

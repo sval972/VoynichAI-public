@@ -1,0 +1,43 @@
+{
+  "frozen_utc": "2026-10-08T14:56:28.505249+00:00",
+  "protocol": "experiments/E325_four_letter_blind_recovery_protocol.md",
+  "sha256": "1283b599fc1fb7f7544f92b1a9ad8d5611324879e01e6334d72cf58a6e494cb6",
+  "code": {
+    "src/statistics/finite_profile_inference.py": "bb3940827d399708767326011416b8db57ec430529eec8b238fd4ac5dca0415b",
+    "tests/test_E325_finite_profile_inference.py": "840e057c481a742a9583916ff1ac6329ad4f9b4b468c31462bdbb405831b84f9",
+    "tools/E325_control_spec.py": "86cd04fc66be4e65770ec34b5d8aa8c2553c297ab905e7cfdc2cfb200e063c0b",
+    "tools/generate_E325_blind_worlds.py": "b35d57782da5127a3d9e42c69893dc6cebd48f177d12578fda5b5d8d3a666b08",
+    "tools/run_E325_blind_recovery.py": "1a8c7e8ca08499fc11de4fe61a08b9fc402985f81765ba35160c27d0d87b01a8",
+    "tools/verify_E325_blind_recovery.py": "709f23ec9956754e804677f2fb3c11d562f90f219f3206faf43232b238d8c2e2",
+    "tools/register_E325_blind_recovery.py": "7664f761afd30c086832a5e85bb7df3df34c3da4b2b5df96db1b077927c409c7"
+  },
+  "inputs": {
+    "tools/E324_four_letter_control_spec.py": "68667934a588d6e7ec55925bf7e77a66ecd8beff4faa786e8eeef4e2b7d60d43",
+    "results/E324/v1/candidate_profiles.jsonl.gz": "4ae76328aea646d95de1f66e3335e514223850a66fbc0ada2216d71ccacb7060",
+    "results/E324/v1/observable_vector_classes.jsonl.gz": "b33b09fc4e8f25acbdfdb72dc6728e4eb2cf65298fd7116d05a72533cf5abaf1",
+    "results/E324/v1/validation.json": "e1505499b831a630950723c4db6600bc1d044f4a99e973d880c26c00e55c2d64",
+    "results/E324/report_artifact_manifest.json": "9c85ad4a31c1288404d43acd7e10ef6c579bb5fcfc17fb78e8e851d5446b751c",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_any_generation_fitting_or_grading": true,
+  "worlds": 96,
+  "decisions": 384,
+  "training_sizes": [
+    1,
+    8,
+    64,
+    192
+  ],
+  "reserved_per_world": 64,
+  "seeds": [
+    6011,
+    6012
+  ],
+  "seconds": 300,
+  "peak_memory_bytes": 536870912,
+  "independent_evaluator_frozen_before_outcomes": true
+}

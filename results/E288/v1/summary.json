@@ -1,0 +1,16 @@
+{
+  "scenarios": 12,
+  "word_models": 372,
+  "word_output_cases": 18258,
+  "exact_paths": 41799,
+  "fixtures": 12,
+  "producer_predictions": {
+    "complete_exact_moment_agreement_pending_audit": true,
+    "normalized_models_and_count_conservation": true,
+    "removed_unit_rule_mass_absent": true
+  },
+  "independent_agreement_requires_audit": true,
+  "actual_spelling_counts_not_shared_across_words": true,
+  "source_free_no_historical_or_native_reads": true,
+  "seconds": 5.514448900008574
+}

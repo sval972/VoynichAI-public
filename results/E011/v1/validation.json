@@ -1,0 +1,58 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T21:36:20.020415+00:00",
+  "views": {
+    "IT|strict-v1": {
+      "scored_token_rows": 57004,
+      "generated_tokens_replayed": 128259,
+      "metric_rows_replayed": 1440,
+      "edge_tables_reconstructed": 1818,
+      "folds": 5
+    },
+    "IT|uncertain-join-v1": {
+      "scored_token_rows": 57004,
+      "generated_tokens_replayed": 128259,
+      "metric_rows_replayed": 1440,
+      "edge_tables_reconstructed": 1818,
+      "folds": 5
+    },
+    "IT|uncertain-split-v1": {
+      "scored_token_rows": 57004,
+      "generated_tokens_replayed": 128259,
+      "metric_rows_replayed": 1440,
+      "edge_tables_reconstructed": 1818,
+      "folds": 5
+    },
+    "ZL|strict-v1": {
+      "scored_token_rows": 22728,
+      "generated_tokens_replayed": 51138,
+      "metric_rows_replayed": 1440,
+      "edge_tables_reconstructed": 1818,
+      "folds": 5
+    },
+    "ZL|uncertain-join-v1": {
+      "scored_token_rows": 40948,
+      "generated_tokens_replayed": 92133,
+      "metric_rows_replayed": 1440,
+      "edge_tables_reconstructed": 1818,
+      "folds": 5
+    },
+    "ZL|uncertain-split-v1": {
+      "scored_token_rows": 44176,
+      "generated_tokens_replayed": 99396,
+      "metric_rows_replayed": 1440,
+      "edge_tables_reconstructed": 1818,
+      "folds": 5
+    }
+  },
+  "result_sha256": "aa1694f6c1e548886d71703d8ec40fe0fa18eb35d0405a8f54cfc1837afd8b31",
+  "verification_script_sha256": "2c33060c7f96147dc55b000256e11a7a82f8114d411c348961e64beb45676586",
+  "checks": [
+    "Earlier frozen artifacts and train-folio isolation preserved",
+    "Every boundary fitting count, first-character and full-surface probability reconstructs",
+    "Every generated character replays from independently computed probabilities and own prior output",
+    "All recurrence/novelty metrics and edge/permutation tables reconstruct",
+    "All paired score resamples, support and capacity rows checked; IT views identical; 88 scientific tests pass"
+  ],
+  "test_output_sha256": "0ad6effa4c90785c5cec4c28403f0f5dca2e2c084a4f13add87fc908446154c6"
+}

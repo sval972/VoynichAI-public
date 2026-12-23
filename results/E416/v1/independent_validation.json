@@ -1,0 +1,100 @@
+{
+  "status": "pass",
+  "native_runs": 8,
+  "fixed_route_subruns": 128,
+  "local_roots": 168688,
+  "independent_join_nodes": 2704,
+  "all_complete_fullsets_equal_independent_root_joins": true,
+  "canonical_outputs_identical_to_E414": true,
+  "predictions": {
+    "S1": "PASS",
+    "S2": "PASS",
+    "S3": "PASS",
+    "S4": "PASS",
+    "S5": "PASS"
+  },
+  "table": [
+    {
+      "run_id": "0_AR_LETTERS",
+      "status": "COMPLETE",
+      "answers": 0,
+      "distinct_keys": 0,
+      "distinct_readings": 0,
+      "subruns": 16,
+      "local_roots": 34568,
+      "independent_fullset_match": true
+    },
+    {
+      "run_id": "0_EN_LETTERS",
+      "status": "COMPLETE",
+      "answers": 0,
+      "distinct_keys": 0,
+      "distinct_readings": 0,
+      "subruns": 16,
+      "local_roots": 9216,
+      "independent_fullset_match": true
+    },
+    {
+      "run_id": "0_HE_FINAL",
+      "status": "COMPLETE",
+      "answers": 0,
+      "distinct_keys": 0,
+      "distinct_readings": 0,
+      "subruns": 16,
+      "local_roots": 29352,
+      "independent_fullset_match": true
+    },
+    {
+      "run_id": "0_LA_EXPANDED",
+      "status": "COMPLETE",
+      "answers": 0,
+      "distinct_keys": 0,
+      "distinct_readings": 0,
+      "subruns": 16,
+      "local_roots": 11208,
+      "independent_fullset_match": true
+    },
+    {
+      "run_id": "1_AR_LETTERS",
+      "status": "COMPLETE",
+      "answers": 0,
+      "distinct_keys": 0,
+      "distinct_readings": 0,
+      "subruns": 16,
+      "local_roots": 34568,
+      "independent_fullset_match": true
+    },
+    {
+      "run_id": "1_EN_LETTERS",
+      "status": "COMPLETE",
+      "answers": 0,
+      "distinct_keys": 0,
+      "distinct_readings": 0,
+      "subruns": 16,
+      "local_roots": 9216,
+      "independent_fullset_match": true
+    },
+    {
+      "run_id": "1_HE_FINAL",
+      "status": "COMPLETE",
+      "answers": 0,
+      "distinct_keys": 0,
+      "distinct_readings": 0,
+      "subruns": 16,
+      "local_roots": 29352,
+      "independent_fullset_match": true
+    },
+    {
+      "run_id": "1_LA_EXPANDED",
+      "status": "COMPLETE",
+      "answers": 0,
+      "distinct_keys": 0,
+      "distinct_readings": 0,
+      "subruns": 16,
+      "local_roots": 11208,
+      "independent_fullset_match": true
+    }
+  ],
+  "no_source_tokenization_or_protected_change": true,
+  "seconds": 3.0002399000222795
+}

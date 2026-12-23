@@ -1,0 +1,17 @@
+{
+  "frozen_utc": "2026-10-14T04:12:52.275341+00:00",
+  "bindings": {
+    "experiments/E510_CONTEXT_DOCUMENT_ROLE_PROTOCOL.md": "f8885e162280f4b1c18e634a1ff295654e942cb58c252978e8389b4e8499b927",
+    "src/corpus/context_source_roles.py": "508094c66dbe8fc0ed9e57c18504285e46640b5aeb0fb819a1704777844f76b6",
+    "tests/test_context_source_roles.py": "0d32624bb2e6f3be10fb231e9a43081ce77153b0d4c9b01ebf88be29c68415a1",
+    "tools/register_E510_roles.py": "884063c26c6b0e2f93e5abc290ee16e09b2ea568f8cc30296722b2675548b960",
+    "tools/run_E510_roles.py": "7c22950d9d7e2f4b2101f5e1e27641c0a742cdd7adde26d15ec35989a0acb153",
+    "tools/verify_E510_roles.py": "a51cb275f57b7e2559f410d1c8115f6f245a1a2b69bb52bdf77eb79e29cb9e93",
+    "results/E509/v1/selection.json": "975ef829eada9ca1af7de0301f3f272ed1acd335c388d311a23c93d2124f43b5",
+    "results/E509/retention_validation.json": "1aa108ac0df9015c25698935f5be48d300bf3331f411ceb2a5ce9087a14014d7",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "salt": "DCS_CONTEXT_ROLE_V1",
+  "first_train_folder_count": 8,
+  "metadata_only": true
+}

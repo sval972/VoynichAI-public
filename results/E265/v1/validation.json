@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "verifier_sha256": "b39e68d056482afc7d0994e0df1cb454e18cc70d01e4e43282f5f46b47cef252",
+  "fixtures": 24,
+  "independent_overlap_image_pairs": 900,
+  "source_records": 63226,
+  "accepted_pair_reconstructions": 59158,
+  "marked_spans": 21615,
+  "family_policy_decisions": 31,
+  "all_marker_distributions_support_failures_pair_choices_and_original_records_exact": true,
+  "no_model_fit_or_native_exposure": true,
+  "prior_unique_hash_checks": 33008,
+  "seconds": 39.75843860000896
+}

@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-15T22:25:34.404709+00:00",
+  "bindings": {
+    "experiments/E694_EXACT_SEGMENT_COUNT_SCALING_PROTOCOL.md": "ea46d8df09f24dae8ace381633d068ad963a573950c908f3221ee2cb59f2878b",
+    "tools/register_E694_segment_adapter.py": "50d41ed456088a67495f43d11b85c74a943a406d062465629b430d2216a175f1",
+    "data/metadata/E693_preregistration.json": "d69e30765fcea10b97c819e8c445cb1a16086dc2f1e7dc27383a59737200517a",
+    "results/E692/report_artifact_manifest.json": "37df5494fab7901b6c626b20eeaf5580068359ee51f710cd7df2e5d42239890b",
+    "src/statistics/joint_stream_key.py": "56bae2f273125671d6e5ba87d370157ba3d19a8114d3f61e1afcac4928b692f5",
+    "tools/E692_exhaustive_stream_oracle.py": "8abdb1dac79a387cc6eb02acf50fb0f71da0ac30c05a16cef53ea6af8d129363",
+    "results/E692/v1/QUALIFICATION/all_questions.jsonl.gz": "92af39216993ecba5a7ac6537be44417364d039da9cb737d468453be04abd98c",
+    "results/E692/v1/EXAMPLES/all_fixed_examples.json": "ce1cb232740c9a9774f4529a11689c763b8b5de5d5ad763d89516ca7e85bfb10"
+  },
+  "before_adapter_implementation_and_E693_transfer": true,
+  "sourcefree_only": true,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "base_questions": 1024,
+  "alternate_questions": 1024,
+  "fixed_examples": 11,
+  "stress_cases": 2,
+  "no_model_or_search_change": true
+}

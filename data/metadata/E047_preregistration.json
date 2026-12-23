@@ -1,0 +1,8 @@
+{
+  "protocol": "experiments/E047_unpaired_m_protocol_v1.md",
+  "sha256": "fc421dd0d3595b08e608780e635d6a2d473fe3ac6ef36d752f6fecece26ddc72",
+  "prior_seal": "results/E046/report_artifact_manifest.json",
+  "prior_seal_sha256": "5eb1eef9005a5034e3bf0219d84ee01e796d9b2f1d3f5b7670ad9f6e7a201872",
+  "frozen_utc": "2026-09-22T23:36:59.458530+00:00",
+  "native_normalizers_or_scores": false
+}

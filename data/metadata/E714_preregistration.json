@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-16T14:42:52.783603+00:00",
+  "bindings": {
+    "experiments/E714_EGERTON_FIRST_LEAF_CAPTION_PROTOCOL.md": "3eab5601c1c1dca410eb964e7b85db007b41a9cce86c7ca8535f3ea9561d0b87",
+    "tools/register_E714_first_leaf.py": "dc6a4f6025a506fbbc5c6d05a2150d2a1a4d5f4645620084fe8cc09c849d6c4d",
+    "data/raw/external_metadata/LR094/body.bin": "b3d45df72bd2bd8dbdfa15e6f94168c7af4aa21c11441f1e42c6c796d7eb5ac4",
+    "results/LR094/v1/manifest_metadata.json": "71391f3d210394d8d935168d38db50ec4107b149fb4cd37c5e8fe1c20905aa44",
+    "results/LR094/retention_validation.json": "005fab028ef6b7cac6fbf852b0f154dc17dff4e76b9150dfe11dfe1c13f90d81",
+    "data/metadata/LR094_source_exposure.json": "dd25655808c7f87f1bc3d7ca987d39a18f898eb8482181109b009b666d6c1aba"
+  },
+  "folio": "106v",
+  "canvas_index": 219,
+  "canvas_id": "https://bl.digirati.io/images/ark:/81055/vdc_100058663074.0x0000dc/canvas/c/220",
+  "urls": [
+    "https://bl.digirati.io/images/ark:/81055/vdc_100058663074.0x0000dc/full/706,1024/0/default.jpg",
+    "https://bl.digirati.io/images/ark:/81055/vdc_100058663074.0x0000dc/full/full/0/default.jpg"
+  ],
+  "expected_dimensions": [
+    [
+      706,
+      1024
+    ],
+    [
+      4064,
+      5899
+    ]
+  ],
+  "per_image_byte_cap": 20971520,
+  "timeout_seconds": 60,
+  "view_cap": 6,
+  "phase_seconds": 600,
+  "derivative_byte_cap": 134217728,
+  "before_pixels": true,
+  "no_native_anchor": true
+}

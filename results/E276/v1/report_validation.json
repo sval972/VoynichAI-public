@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "writer_sha256": "b46e9ad168b2ed59a3e83f820c0e1d2e82565cc99647443cc43a65c3c549ef6b",
+  "report_sha256": "d33f30dff7ca34035551e01facd816d466b962c721a714bdedef463a5b5e62c2",
+  "plain_language_complete": true,
+  "all_five_predictions_pass": true,
+  "figure_QA": true,
+  "no_native_or_unread_paper_replication": true
+}

@@ -1,0 +1,13 @@
+# E054 design brief - Source-preserving scoped control-text extraction
+
+Use exactly the twenty E053 book files. No new downloads, languages, native computation or language distances. Freeze a parser protocol before full extraction. Preserve raw source bytes, original identifiers, offsets/word attributes, every removed annotation and all failures. Produce a text layer suitable for a later separately frozen normalization benchmark, not a silently normalized corpus.
+
+Hebrew OSIS: distinguish direct base word/segment content from notes and alternative readings; preserve ketiv/qere and morphological language flags. Do not flatten all descendant text. Retain original word strings with slash markers and source word IDs; a later word policy must explicitly handle morphology delimiters, maqaf, paragraph segments, pointing and final forms. Mixed-language flags must survive; do not relabel Aramaic as Hebrew or discard its evidence.
+
+English/Arabic USFM: freeze allowed block, paragraph, inline word, note and attribute markers from E053's full inventory. Preserve lexical text in word wrappers while excluding metadata attributes and footnote content into a separate ledger. Preserve apostrophes crossing wrapper boundaries. Distinguish next-verse text, chapter/section/title labels and paragraph events. Fail closed on unknown/malformed markers or unclosed note/word spans; do not repair by broad regex deletion. Keep original verse blocks and offsets.
+
+Latin HTML: only explicit brace-labeled verse records within the source body, with declared Windows-1252 decoding and source offsets. Decode HTML entities for a named text layer but retain original markup/bytes; no casefolding, ligature expansion or letter merging. Check all original IDs and declared book/chapter inventories without forcing parallel verse alignment.
+
+Required tests include English Hebrew footnotes, Hebrew English notes/alternate readings, adjacent inline wrappers and external apostrophes, slashed Hebrew prefix/suffix text, maqaf/paragraph markers, mixed-language flags, HTML entities/ligatures, duplicate verse IDs and unknown/unclosed markup. Use fixed E053 samples as regression fixtures and synthetic adversarial examples. Independently reconstruct extracted content and excluded spans, confirm exact source coverage and absence of annotation leakage without pretending that a script filter alone proves correctness.
+
+No multiplicity statistics or language ranks during parser construction. After a verified extraction checkpoint, freeze orthographic/tokenization variants, book-level control splits and a known-answer calibration plan. Raw editions remain as acquired and all exclusions/transformations remain auditable.

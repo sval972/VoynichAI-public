@@ -1,0 +1,7 @@
+# E084 — Conditional preserved-final-set feasibility, proposed
+
+E075 established an exact necessary count constraint in known Hebrew controls, not a historical law. E083 did not establish historical transcription fidelity. The next question is conditional: can fixed native training representations contain five observed distinct symbols such that every word has at most one occurrence from the set, as would be required by an exception-free source with five preserved ending letters under bijective substitution and arbitrary within-word permutations?
+
+Before running, freeze the assumption contract, reuse all 32 E030 witness/spacing/cohort/unit configurations without redesign, and specify observed versus absent symbols and cardinality. Preserve a complete graph certificate and all feasible sets; no rarity cutoff or attractive-word selection. Verify by an independent algorithm and small constructed controls. No main holdouts or language ranking. If no five-set exists, report a conditional mechanism contradiction only; if sets exist, report support/ambiguity and non-identifiability. Exceptions, merged finals, homophones, alternate segmentation or omitted symbols are outside this exact claim, not automatically rejected.
+
+Do not automatically optimize exceptions after seeing this result; any such study needs a separately frozen objective and proof bounds. Discuss capacity and historical applicability rather than calling a modern-control restriction a universal Hebrew rule.

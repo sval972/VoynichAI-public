@@ -1,0 +1,13 @@
+{
+  "experiment": "E063",
+  "frozen_utc": "2026-09-24T22:37:28.067644+00:00",
+  "protocol": "experiments/E063_known_key_lexicon_protocol_v1.md",
+  "sha256": "981e8d710845c684cb10f4b06d5b18086eb21df3c4b424ffa53a87e59fb94e9f",
+  "prior_seal": "results/E062/report_artifact_manifest.json",
+  "prior_seal_sha256": "8403eb4e5b295fc86dcddf168e1865ee5782192456eaacf801da18a2ceaf29a8",
+  "input_hashes": {
+    "results/E055/v1/selected_blocks.jsonl.gz": "0692008a282563844c3b6d6344c8b5cdd56054147647c87855629aad40e234c5",
+    "results/E057/v1/selected_blocks.jsonl.gz": "08fa8715e86f13f8ee4effabdd936b925bf86a84fe0d13284ea6ab7036a0089c"
+  },
+  "main_holdout_used": false
+}

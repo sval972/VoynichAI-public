@@ -1,0 +1,66 @@
+{
+  "utc": "2026-10-19T15:18:20.823641+00:00",
+  "before_implementation_generator_qualification_or_actual_evaluation": true,
+  "exploratory_after_LR162_and_E863_negatives": true,
+  "source_path": "data/raw/external_methods/LR162/04_entity.bin",
+  "expected_SHA256": "b12cb0f874ca687a2ed6a5fce33f4bfab35ec850c74dd64b4b9a8c1510cd4537",
+  "expected_bytes": 100252,
+  "expected_source_files": 110,
+  "target_distribution": "safetensors",
+  "target_version": "0.4.2",
+  "target_runtime": "CPython3.12_WIN_AMD64",
+  "generator_inputs": {
+    "python_version": [
+      3,
+      12
+    ],
+    "abis": [
+      "cp312"
+    ],
+    "platforms": [
+      "win_amd64"
+    ],
+    "interpreter": "cp312"
+  },
+  "stable_first_occurrence_union": true,
+  "expected_tag_count": 42,
+  "requires_unique_minimum_rank": true,
+  "max_displayed_candidates": 16,
+  "parser_tooling_inventory": "results/operations/packaging263_tooling_identity_20261019/inventory.json",
+  "packaging_version": "26.3",
+  "prediction": "UNIQUE_RANK2_CP312_NONE_WIN_AMD64_DESCRIPTOR",
+  "tooling_source_review": {
+    "path": "results/operations/packaging263_tooling_identity_20261019/raw/020_tags.py.source_bytes",
+    "line_ranges": [
+      [
+        231,
+        694
+      ]
+    ],
+    "scope": "analysis tooling only, no generator execution or target metadata evaluation"
+  },
+  "no_request_package_bytes_install_model_native": true,
+  "bindings": {
+    "experiments/E864_STANDARD_TARGET_TAG_SELECTION_PROTOCOL.md": "951d627aa19c7966aaa0031781f2dcdea4ad0a06bfe8c6b54270cf988cfd5ab9",
+    "tools/register_E864.py": "f6c6947269176f98999dd0bdd698ed431577b724331c126400fbcad3f70a94d2",
+    "data/metadata/E864_source_history_lookup.json": "f2ac180d78e7fba13ab28318d47e530898e5154568ed5bea5581f4569fb37ddf",
+    "data/raw/external_methods/LR162/04_entity.bin": "b12cb0f874ca687a2ed6a5fce33f4bfab35ec850c74dd64b4b9a8c1510cd4537",
+    "reports/E863_CONSERVATIVE_TAG_SELECTION_REPORT.md": "dc6b080422ac139131c4dc4f3471cefaa48be1170a5bd23f7fd20aeb41aa8ed3",
+    "results/E863/v1/independent_audit.json": "c5d71dec44690cdd0a3535d048b623fa2f6874759d6c25a51fdbe909ac29f853",
+    "results/E863/report_artifact_manifest.json": "15c5840a319afdcf3cf9682239c6f1a3ea81060bcf1b0335b61b0896e59fe4d6",
+    "data/metadata/E863_exposure_log.json": "abaf0ef5952d376b4b6c663b8a1762b72d52003682159a3de4b3d0593ffc884e",
+    "reports/E862_FIXED_SAFETENSORS_SELECTION_AUDIT_REPORT.md": "0d5fda61d85d1f88b66912fb75697b61e06cbfd465c614b0e53c719391a81ded",
+    "reports/LR162_PINNED_DEPENDENCY_METADATA_REPORT.md": "ec08bc80f40e38065aa518ee49d26e5a9184cf105b3fa0818b7527364310b195",
+    "reports/LR162_COMPUTATIONAL_INVENTORY_SCOPE_CLARIFICATION.md": "9aab590ef1ff23cef2ffa495f6e76ed22a53db86f9aa0ba7e5817d6e054ef78a",
+    "results/LR162/v1/independent_audit.json": "7174db4190c10f26824526ace1fbc3f64c4fc42493f4fce61c6163e19530a8a5",
+    "results/operations/packaging263_tooling_identity_20261019/inventory.json": "db13292483e39e53587061049fd06d7f330ffd448184bfb4fc28ac37417e3643",
+    "results/operations/packaging263_tooling_identity_20261019/artifact_manifest.json": "53a22901fc8d0cc23b3b85f7a9687c90f5c031b026334e314c05d7d10bcf4795",
+    "results/operations/packaging263_tooling_identity_20261019/raw/020_tags.py.source_bytes": "0e717a082a79620d79cf0321b420df15593c4916fcda03c27cb9d82e07ef5d6e",
+    "reports/PACKAGING263_ANALYSIS_TOOLING_IDENTITY_NOTE.md": "5690baf5a9d4d76ebaaf5e9e51a46ffa18c90919e5240b2806baaa12c60b6574",
+    "reports/E861_LOCAL_CPU_NUMERIC_READINESS_REPORT.md": "ade536000f1c8092b869c4ca2b1a1fd650e3721fc7adea0c6327d8bef4467c12",
+    "reports/E856_KNOWN_SOURCE_CONTROL_DESIGN_REPORT.md": "9cdfddcca3f6dd95431df5e977834fb4ab518f13984e15720c409be1b7bdc907",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "data/metadata/E855_process_partial.json": "02035a6c6a1c11698b0ba41d5c9dd52dc8bec072660d8fb79a7c272c057aa423",
+    "logs/resume_20261019_checkpoint_79.json": "bbccb7856c8603cf6c5ae7ef77e6461a869915e1dc7f8452f02b90b4ad17e0a7"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T02:35:14.552319+00:00",
+  "verifier_sha256": "909e6685fb5c4a5fd228547c98c2ed8b92947721d714d121bc2a5c970bae8ca0",
+  "independent_scorer_sha256": "9bc747df366de60b71d20bf16b378590210afa12532d2e8681633195f364812e",
+  "fits": 160,
+  "predictions": 30720,
+  "probabilities": 92160,
+  "original_E116_exact_model_rows": 64,
+  "tests": 17,
+  "prior_unique_hash_checks": 7204,
+  "main_holdout_used": false,
+  "new_book_exposure": false
+}

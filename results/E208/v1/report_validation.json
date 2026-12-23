@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "report_sha256": "c800ccb38b35a1ce93a4a4d772d9a7b4baf5f3ebfbb8dc6efc0e646d53988c83",
+  "writer_sha256": "373a686e4f1d57a47a279da18d115cd83a1d69c665b336912f3906c39dabf942",
+  "original_fail_v2_pass_both_retained": true,
+  "all_count_discrepancy_selectors_checked": true
+}

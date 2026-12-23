@@ -1,0 +1,34 @@
+{
+  "frozen_utc": "2026-10-02T04:47:21.568184+00:00",
+  "protocol": "experiments/E139_nuisance_protocol_v1.md",
+  "sha256": "eaa882dce31deaa14dee2956dd26ead7bf98c8eeef181cc346d16cf5138fe3b9",
+  "inputs": {
+    "results/E138/report_artifact_manifest.json": "c5f7993eb31c7e4db347096b8e56ed404aed8826b9dd4dabb993ad9fe779f270",
+    "results/E138/v1/summary.json": "e0bb72bb845b565e2e202d5efae64b8409db02481a2750b19a53e004154d80b1",
+    "results/E136/v1/templates.json": "18ddfe1fbc0a9a843186eb594a7f85539cbc1aba1c18b57f19392a4eebd49977",
+    "results/E136/v1/scores.json": "e476b686578807b3e2a898a89d140fc2185e759a262ea95081382f06d5cd2a35"
+  },
+  "code": {
+    "src/imaging/nuisance_controls.py": "e3a6c0c3b21e9bc0873bf2cf8a0dde53ea6fa82ae89b3e0958775f4fde9fe0bc",
+    "src/imaging/glyph_controls.py": "bc3c99c8a10f98d5427462bba0bbdc158e56c275ff002e358c88f4b06ef24c15",
+    "src/imaging/normalization_controls.py": "ad93e14af19cffac3414ae06459ae667a5c9824cce51786a66de85d4428ddbc4",
+    "src/imaging/line_support.py": "dcf98dbf739283fb3cd36545376b07b4076038bcee72909ca31af5a17f2919b1",
+    "tests/test_nuisance_controls.py": "ec0b7f725683a2184bdc6df78ddd6fc653cc7c8cc80f60dfd1d7f626f044e1eb",
+    "tools/run_nuisance_controls.py": "c80a3ed2c16924409b3e79af5a287210aaf1e36e2fe75ddb61c738e03dca1a1b"
+  },
+  "prior_unique_hash_checks": 8218,
+  "primary": "both arms correctly accept>=90%of864known controls and reject6/6blanks",
+  "factors": [
+    4,
+    3,
+    3,
+    2,
+    3,
+    2,
+    2
+  ],
+  "prelock_fixture_exposure": true,
+  "baseline_duplicates_expected": true,
+  "synthetic_only": true,
+  "no_threshold_tuning": true
+}

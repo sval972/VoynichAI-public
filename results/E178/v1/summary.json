@@ -1,0 +1,14 @@
+{
+  "cohorts": 160,
+  "generated_folios": 7680,
+  "generated_tokens": 1536000,
+  "permutation_statistics": 63680,
+  "exact_confounding_prediction_pass": true,
+  "marginal_hand_only_detection_prediction_pass": true,
+  "crossed_added_effect_detection_prediction_pass": true,
+  "crossed_hand_only_detection_prediction_pass": true,
+  "support_prediction_pass": true,
+  "all_illustrative_predictions_pass": true,
+  "semantic_or_language_evidence": false,
+  "manuscript_content_parsed": false
+}

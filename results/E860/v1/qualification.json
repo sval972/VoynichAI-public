@@ -1,0 +1,175 @@
+{
+  "utc": "2026-10-19T13:36:10.267978+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 32,
+  "cases": [
+    {
+      "label": "gzip_single",
+      "accepted": true
+    },
+    {
+      "label": "gzip_truncated",
+      "accepted": false
+    },
+    {
+      "label": "gzip_trailing",
+      "accepted": false
+    },
+    {
+      "label": "gzip_concatenated",
+      "accepted": false
+    },
+    {
+      "label": "gzip_bad_crc",
+      "accepted": false
+    },
+    {
+      "label": "gzip_bad_signature",
+      "accepted": false
+    },
+    {
+      "label": "gzip_output_cap",
+      "accepted": false
+    },
+    {
+      "label": "gzip_input_cap",
+      "accepted": false
+    },
+    {
+      "label": "table_small",
+      "accepted": true
+    },
+    {
+      "label": "table_actual_prefix_size",
+      "accepted": true
+    },
+    {
+      "label": "table_short",
+      "accepted": false
+    },
+    {
+      "label": "table_duplicate",
+      "accepted": false
+    },
+    {
+      "label": "table_bad_pair",
+      "accepted": false
+    },
+    {
+      "label": "table_vocab_collision",
+      "accepted": false
+    },
+    {
+      "label": "table_special_collision",
+      "accepted": false
+    },
+    {
+      "label": "table_bad_utf8",
+      "accepted": false
+    },
+    {
+      "label": "table_bad_scalar",
+      "accepted": false
+    },
+    {
+      "label": "table_line_cap",
+      "accepted": false
+    },
+    {
+      "label": "table_row_cap",
+      "accepted": false
+    },
+    {
+      "label": "table_bytes_cap",
+      "accepted": false
+    },
+    {
+      "label": "two_asset_extract",
+      "accepted": true
+    },
+    {
+      "label": "JSON_duplicate",
+      "accepted": false
+    },
+    {
+      "label": "JSON_nonfinite",
+      "accepted": false
+    },
+    {
+      "label": "JSON_UTF8",
+      "accepted": false
+    },
+    {
+      "label": "JSON_scalar",
+      "accepted": false
+    },
+    {
+      "label": "JSON_not_object",
+      "accepted": false
+    },
+    {
+      "label": "JSON_cap",
+      "accepted": false
+    },
+    {
+      "label": "architecture_mismatch_preserved",
+      "accepted": true
+    },
+    {
+      "label": "asset_hash",
+      "accepted": false
+    },
+    {
+      "label": "asset_offset",
+      "accepted": false
+    },
+    {
+      "label": "asset_size",
+      "accepted": false
+    },
+    {
+      "label": "asset_method",
+      "accepted": false
+    }
+  ],
+  "actual_staged_driver_cases": [
+    {
+      "mode": "good",
+      "complete": true
+    },
+    {
+      "mode": "failed_worker",
+      "complete": false
+    },
+    {
+      "mode": "missing_result",
+      "complete": false
+    },
+    {
+      "mode": "timeout",
+      "complete": false
+    },
+    {
+      "mode": "deadline",
+      "complete": false
+    },
+    {
+      "mode": "corrupt_result",
+      "corruption_rejected": true
+    }
+  ],
+  "real_owned_process_controls": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "actual_reader_cases": [
+    "COMPLETE",
+    "PARTIAL",
+    "TRUNCATED",
+    "BAD_UTF8",
+    "BAD_SCALAR"
+  ],
+  "no_actual_source_asset_parse": true
+}

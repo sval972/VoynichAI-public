@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "3a3980a8d07af740ef48c8e6586abaec0f115a13299f217cf633dd5d32a29050",
+  "writer_sha256": "dd7df1f36dd11399810a50a1515e37f69ab62d6b3d3a928340906960f125b949",
+  "plain_language": true,
+  "all_cases_failed_crops_and_uncertainties_preserved": true,
+  "no_independent_physical_reading_or_semantic_claim": true
+}

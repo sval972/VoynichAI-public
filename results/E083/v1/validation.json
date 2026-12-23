@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "verified_utc": "2026-09-28T02:50:41.729673+00:00",
+  "verifier_sha256": "eface34a09c1d82a6d2b0175549cb6b4626448887e502b2b9381f2f9798b50ae",
+  "prior_unique_hashes": 3779,
+  "http_attempts": 37,
+  "downloaded_body_bytes": 5338630,
+  "zip_members_independently_read": 5,
+  "git_blobs_verified": 6,
+  "tests": 6,
+  "limitations": [
+    "Documentary and source-guided visual judgments are not independent paleographic validation.",
+    "Initial landing-page metadata preceded completed formal registration; recorded deviation retained.",
+    "Partial ZIP reads do not verify advertised full-archive MD5."
+  ]
+}

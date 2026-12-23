@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "3cb5e9f20d84a73379540661010d2ccd012386dcc58185ca8b3652323c029f86",
+  "numeric_table_cells": 56,
+  "table_rows": 12,
+  "figure_points_verified": 12,
+  "prefix_and_resumed_unique_update_accounting_verified": true
+}

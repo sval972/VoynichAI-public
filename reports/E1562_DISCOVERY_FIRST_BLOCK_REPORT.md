@@ -1,0 +1,13 @@
+# E1562 — one lead for bounded rule assessment
+
+## Plain-language explanation
+
+**Question.** Can one authorized discovery query identify a different complete construction mechanism to test?
+**Approach.** Retain the exact query and full managed return, assess only the first ten headers, check at most three candidate identities against prior authored records, and exclude known closed works.
+**Finding.** A [primary page](https://whitehatnetizen.github.io/voynich-investigation/) describes its own U2 generator rather than only discussing a known paper. It is selected for a concrete body scope, not accepted as complete or correct. Earlier plausible leads lacked a named separate mechanism or usable publication-date claim. No body was opened.
+**Limitations.** The provider says the selected page was published four months before the November2026capture; approximatelyJuly2026 is a calendar inference, not a verified original version date. Unknown history-index results and no literal authored hit do not establish first use, novelty or independence. The full return contained20blocks; only10headers were assessed, all other incidental text and every published manuscript statistic/example remain quarantined. No language, translation, native pattern or breakthrough follows.
+**Next step.** SECONDpreparationblock: one exact primary-page capture/rule assessment, with existing grant and history, then executable TRAIN protocol or PARK. No second query, known-work body, source-code/helper campaign or protected source.
+
+Outcome READY_FOR_BODY_SCOPE_ONLY. Exact metadata and all10exclusions are in data/metadata/E1562_discovery_assessment.json. Three literal URL history checks returned UNKNOWN; manual authored URL/host/title review had no hit, and LR152/LR151/E1557 knownwork history was reconciled. Relative publication labels are treated as explicit provider date claims with stated calendar inference; crawl time/reference years/IDs cannot supply a missing date. The selected primary source's date/identity remain to be checked on its sole body capture. No scientific claims or published parameter values have entered manuscript design.
+
+The original proposal remains unchanged atSHA6e8c266d9879f70e05ba914950f1312caae9e6e819c8255e6ccf0c8d5a3d2a6a; actualhuman grant call_a52c3e7980ff4818baac5a9cfe5e83b6 recorded. Sole managedquery complete in2seconds; one managed action is not an underlyingHTTPrequest count. Full managed witness/intent retained. Zero sourcebody/manuscript actions. Actual Goaltool remainsBLOCKED; the API rejects recreating its unfinished goal and has no resume action, and ComputerUse initialization failed before any app action. Research continues under the actual grant; no false active-status claim or new permission requirement.

@@ -1,0 +1,5 @@
+# E251 — Audit hash reuse amendment before primary outputs
+
+The original registered verifier is preserved and never executed. Its row validation recomputes the same unchanged E180source-archive SHA256for every row of a view. This is redundant disk I/O, not a changed integrity criterion. Version2computes that hash once per originalview, then compares every row's preserved checksum to that cached value. All sourcebooks/inputs/categories/predictions/roles/fixtures/outputvalues/thresholds remain identical; no native outcome informed this change.
+
+Freeze new verifier/generator/amendment hashes and localcommit before primary or auditoutputs. Preserve all existing E251fixture/registration bytes and basecodehashes. The version2verifier checks both base registration and this amendment, then runs the entire unchanged independent audit. No need to run inefficient version1as a performance benchmark. Expectedresourcecaps unchangedCPU2–8mincombined/<200MB/~1GB,15minperphase. No physicalfault/error from this correction, no newnative exposure,repair,bookchange,GPU/Azure/reset/publication/contact.

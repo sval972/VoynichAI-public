@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "runs": 24,
+  "source_witness_references": 150,
+  "unresolved_audits": [],
+  "final_predictions": {
+    "N1": "PASS",
+    "N2": "PASS",
+    "N3": "FAIL",
+    "N4": "FAIL"
+  },
+  "prior_false_uniqueness_gate": "FAIL",
+  "native_key_truth_unknown": true,
+  "no_solver_import": true,
+  "protected_sources_closed": true,
+  "seconds": 0.6389060999499634
+}

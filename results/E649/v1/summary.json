@@ -1,0 +1,114 @@
+{
+  "cases": 32,
+  "attempts": 109,
+  "cases_without_proposals": 3,
+  "teacher_all_lengths_ever_proposed": 0,
+  "teacher_observed_lengths_ever_proposed": 0,
+  "verified_cubes": 73,
+  "unresolved_profiles": 36,
+  "discharges": 0,
+  "stop_reasons": {
+    "SCHEDULER_OR_VERIFICATION_CENSORED": 14,
+    "CASE_TIME_CAP": 18
+  },
+  "stage_counts": {
+    "final_proposal": {
+      "UNKNOWN_CENSORED|LENGTH_PROJECTION_TIME_CAP": 9,
+      "UNKNOWN_CENSORED|TIME_CAP": 5
+    },
+    "final_verification": {
+      "NOT_RUN|None": 14
+    },
+    "proposal": {
+      "POSSIBLE|None": 109
+    },
+    "exact_profile": {
+      "IMPOSSIBLE|None": 93,
+      "UNKNOWN_CENSORED|TIME_CAP": 13,
+      "UNKNOWN_CENSORED|PROFILE_PREPROCESS_TIME_CAP": 1,
+      "NOT_RUN|None": 2
+    },
+    "generalization": {
+      "GENERALIZED|None": 79,
+      "UNKNOWN_CENSORED|GENERALIZATION_TIME_CAP": 14,
+      "NOT_RUN|None": 16
+    },
+    "cube_verification": {
+      "VERIFIED|None": 73,
+      "NOT_RUN|None": 30,
+      "UNKNOWN_CENSORED|VERIFICATION_TIME_CAP": 6
+    }
+  },
+  "cube_sizes": {
+    "21": 5,
+    "23": 7,
+    "24": 9,
+    "25": 2,
+    "8": 4,
+    "19": 7,
+    "22": 5,
+    "15": 3,
+    "16": 4,
+    "27": 1,
+    "9": 3,
+    "10": 5,
+    "18": 3,
+    "20": 1,
+    "11": 3,
+    "17": 3,
+    "14": 4,
+    "35": 1,
+    "37": 1,
+    "26": 1,
+    "13": 1
+  },
+  "time_partition": {
+    "proposal": 687.40171930004,
+    "exact_profile": 216.55642139998963,
+    "generalization": 450.7966051000185,
+    "cube_verification": 305.10267809998913,
+    "final_proof_verification": 0.0,
+    "residual_filter_bookkeeping": 62.69529879998299
+  },
+  "case_seconds": 1722.5527227000202,
+  "nested_private_proposal_seconds": 344.47064730005513,
+  "status": "COMPLETE_EXECUTION",
+  "case_paths": [
+    "results/E649/v1/cases/L0000.json",
+    "results/E649/v1/cases/L0001.json",
+    "results/E649/v1/cases/L0002.json",
+    "results/E649/v1/cases/L0003.json",
+    "results/E649/v1/cases/L0004.json",
+    "results/E649/v1/cases/L0005.json",
+    "results/E649/v1/cases/L0006.json",
+    "results/E649/v1/cases/L0007.json",
+    "results/E649/v1/cases/L0008.json",
+    "results/E649/v1/cases/L0009.json",
+    "results/E649/v1/cases/L0010.json",
+    "results/E649/v1/cases/L0011.json",
+    "results/E649/v1/cases/L0012.json",
+    "results/E649/v1/cases/L0013.json",
+    "results/E649/v1/cases/L0014.json",
+    "results/E649/v1/cases/L0015.json",
+    "results/E649/v1/cases/L0016.json",
+    "results/E649/v1/cases/L0017.json",
+    "results/E649/v1/cases/L0018.json",
+    "results/E649/v1/cases/L0019.json",
+    "results/E649/v1/cases/L0020.json",
+    "results/E649/v1/cases/L0021.json",
+    "results/E649/v1/cases/L0022.json",
+    "results/E649/v1/cases/L0023.json",
+    "results/E649/v1/cases/L0024.json",
+    "results/E649/v1/cases/L0025.json",
+    "results/E649/v1/cases/L0026.json",
+    "results/E649/v1/cases/L0027.json",
+    "results/E649/v1/cases/L0028.json",
+    "results/E649/v1/cases/L0029.json",
+    "results/E649/v1/cases/L0030.json",
+    "results/E649/v1/cases/L0031.json"
+  ],
+  "fixtures": 12,
+  "seconds": 51.78754289999779,
+  "retrospective": true,
+  "no_search_or_new_native_evidence": true
+}

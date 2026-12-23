@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-15T20:32:42.845285+00:00",
+  "bindings": {
+    "experiments/E683_CONDITIONAL_CAPTION_READER_PROTOCOL.md": "23e5da14e37ca2cda20ce2da6f9b855bd8920628518e4263be66c7a5f0c36945",
+    "tools/register_E683_conditional_reader.py": "419c79a100310becdaabb150c9ce5d3630dc9c4957ed9818e7eb5a445c7f87bd",
+    "data/metadata/E682_conditional_relation_manifest.json": "3cf106efbd707aabfe47b328b1d6099b2bba4fccedfd4fb41ab51233e4d46846",
+    "results/E682/report_artifact_manifest.json": "622dd7095a320274939422d26c267652d1ec92f73e367f36549c650d0ece9c94",
+    "results/E680/v1/SOURCE/all_body_line_lattices.jsonl.gz": "da0bb09158790698d3bc2feba1c33688fb71140c68ba4850f50c94c1fe572d7a",
+    "results/E680/v1/EVALUATION/all_target_comparisons.jsonl.gz": "c6cdeaf82046bd56a28cf0f310f85eed171963121c10282981f918426693d5f0",
+    "results/E674/v1/SOURCE/source_alignment.jsonl.gz": "0e2d2e7c21b20377e8e64c11182295af5b360228af71c1054edcd8abf7db231c",
+    "results/E673/v1/SOURCE/cipher_transcription_index.jsonl.gz": "c30421a4c3e1a6eef7a3e67071c0cdd0619b9c0ba4a56b3d35e8cb73db066a92",
+    "results/E675/v1/INPUT/all_body_pair_count_ledger.jsonl.gz": "00ccca1d3ed2c05065e4b9526d54600662bf6ccc2cd6acd5f478a09abd1d293d",
+    "src/corpus/supplied_context_lattice.py": "9ff94bbdd6c1446fa675a053d4004c937dcc3b0c9d3442c17c1a5bb7bf297848",
+    "src/statistics/answer_count_projection.py": "680e0516455d73daf0bb1d9db77dd9d250d80978b85e08fffdc87504957e6da9",
+    "tools/E678_independent_supplied.py": "a7c679ec4ae81acd5d288297026387f9663e4b36149d7e971886f8a97b93af25"
+  },
+  "before_parameterized_job_or_conditional_reader": true,
+  "qualification_cases": 1024,
+  "seed": 683,
+  "answer_view": "LETTER_LITERAL_FOLD_V1",
+  "relation_manifest": "data/metadata/E682_conditional_relation_manifest.json",
+  "expected_relation_role": "CONDITIONAL_PUBLISHED_BLACK_CAPTION_INSTRUCTION_RELATION",
+  "expected_key_codes": 79,
+  "body_rows": 1769,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E683_STOP_AFTER_CURRENT_LINE",
+  "no_native_or_blind_discovery_claim": true
+}

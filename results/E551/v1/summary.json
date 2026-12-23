@@ -1,0 +1,14 @@
+{
+  "status": "COMPLETE_SELECTED_LINEAGE",
+  "P1": true,
+  "P2": true,
+  "selected_annotation_rows": 15,
+  "character_label_counts": {
+    "iin": 8,
+    "k": 2,
+    "in": 2,
+    "sh": 3
+  },
+  "source_category_not_primitive_unit_or_language_truth": true,
+  "seconds": 0.37334829999599606
+}

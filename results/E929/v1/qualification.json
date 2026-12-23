@@ -1,0 +1,100 @@
+{
+  "utc": "2026-10-21T04:16:36.810429+00:00",
+  "status": "PASS",
+  "owned_only": true,
+  "network_requests": 0,
+  "window_cases": [
+    "unicode",
+    "empty",
+    "error",
+    "raised",
+    "blocks",
+    "canonical",
+    "cut",
+    "end",
+    "boolindex",
+    "wrongindex",
+    "call",
+    "flag",
+    "nonUTC",
+    "naive",
+    "backwards",
+    "cap",
+    "surrogate",
+    "nan",
+    "missing"
+  ],
+  "claim_cases": [
+    "positive",
+    "output_not_GT",
+    "other_resources",
+    "noidentity",
+    "error_only",
+    "raised_overrides",
+    "lowidentity",
+    "unknown_GTcontext",
+    "unknown_traincontext",
+    "unknown_abstraction",
+    "unresolvedGT",
+    "GTcreation_not_definition",
+    "test_not_train",
+    "wrongidentityliteral",
+    "span",
+    "boolspan",
+    "duplicate",
+    "oldscope",
+    "contextcap",
+    "claims_cap",
+    "extra_key",
+    "badkind",
+    "error_with_claims",
+    "quote_budget"
+  ],
+  "fresh_window_driver_entries": [
+    "positive",
+    "negative",
+    "refusal",
+    "raised"
+  ],
+  "fresh_complete_final_entries": [
+    "positive",
+    "negative",
+    "other",
+    "noidentity",
+    "error",
+    "refusal",
+    "window_refusal"
+  ],
+  "real_partial_controls": [
+    "window/failure",
+    "window/missing",
+    "window/deadline",
+    "claims/failure",
+    "claims/missing",
+    "claims/deadline"
+  ],
+  "standalone_success": true,
+  "strict_JSON_refusals": [
+    "duplicate",
+    "nonfinite",
+    "surrogate",
+    "badUTF8"
+  ],
+  "full_final_write_strict_reread": true,
+  "no_actual_source_native_or_model": true,
+  "date_role_cases": [
+    "dateonly_not_GT_or_TRAIN",
+    "dates_plus_GT_and_TRAIN",
+    "lowconfidence_date_preserved",
+    "unknown_date_context_retained_not_GT",
+    "bad_date_span_refused",
+    "duplicate_same_role_span_refused",
+    "equal_year_different_role_not_merged"
+  ],
+  "fresh_date_role_final_entries": [
+    "dateonly",
+    "dateplusGT"
+  ],
+  "dates_never_qualify_annotation_or_TRAIN": true,
+  "date_roles_same_literal_not_merged": true
+}

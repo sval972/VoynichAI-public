@@ -1,0 +1,15 @@
+{
+  "full_evaluation_completed": false,
+  "qualification_gate_pass": false,
+  "ready_rows": 0,
+  "outputs": 0,
+  "planned_outputs": 0,
+  "reading_prediction_pass": false,
+  "matched_white_prediction_pass": false,
+  "primary_transport_prediction_pass": false,
+  "secondary_reading_cost_prediction_pass": false,
+  "model_updates": 0,
+  "CAL_exposed": true,
+  "FINAL_unselected_author_test_native_exposed": false,
+  "source_glyph_truth_certified": false
+}

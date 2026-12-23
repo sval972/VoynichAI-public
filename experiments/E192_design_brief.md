@@ -1,0 +1,11 @@
+# E192 — Prospective SeedLing archive metadata qualification
+
+LR006 located the archived UDHR source object in the cited SeedLing repository at pre-Hauer-release commit15b39d62fe954a4f41f3d90ee2af4ca76ead5e0d. Its Git blob2696bc9792fae0d0db2d2d039c89a6f790c74ef4 and5,457,920byte size match the later repository head. This is a concrete historical source candidate, not proof of the exact380-language Hauer cohort or eight exclusions.
+
+Acquire only that pinned archive under a separately frozen source contract. Preserve raw bytes/SHA256/Git blob SHA1/HTTP metadata. Inspect tar headers and hash payload bytes without extracting, decoding or tokenizing any translation. All member payloads remain QUARANTINED_UNPARSED; future FIT/CAL/FINAL assignments must be registered before text access. Never execute the old interface, which extracts to generic temporary directories. All artifacts stay insideVoynichAI.
+
+Qualify tar checksum/size/order/safe names/regular-member metadata with Python tarfile and a separate bounded512-byte header parser tested on invented archives. No translated content display, model feature/score or native manuscript input. Preserve malformed/unsupported cases and unknown filename/base-ID conventions. Inventory regular-member paths, sizes, offsets, literal filename base-ID grouping and duplicate paths/identical payload hashes, retaining everymember. Do not silently merge orthographies, dialects or translations.
+
+Predeclare documentary consistency checks of388regulartranslation files (Hauer380plus8excluded) and352literalbaseIDs (SeedLing table1). Counts are hypotheses, not readiness or exact-reproduction proof. Qualification requires correct sourcebytes/parsing, not those counts; report failures. ExactHauer excluded IDs, normalization and splits remain unresolved evenifcountsfit. No new classifier/threshold/metricvariant or reading claim. Future originalmodule reproduction requires a new role/tokenization/benchmark contract and retains open-set controls.
+
+ShortCPU/network work, under20MBnewartifacts/noGPU/Azure. Registerprotocol/code/tests/inputs and localcommit beforedownload/headers. Include plain-language report. E191 GPU training/replay remains separatelyactive; source qualification may proceed concurrently but stop on anynewstoragefault.

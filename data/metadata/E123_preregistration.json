@@ -1,0 +1,46 @@
+{
+  "frozen_utc": "2026-10-02T03:06:13.177985+00:00",
+  "protocol": "experiments/E123_anchor_transcription_protocol_v1.md",
+  "sha256": "645c077d31f19e3497bc515817e45f3176a805e0efe6dbe9acbbfd25bcdd09a6",
+  "inputs": {
+    "data/raw/transcriptions/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "data/raw/transcriptions/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+    "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/LR001_public_exposure.json": "e36106c7aa542f3e2eb9c659364b9b1aa76dede103d97858a84c4c32ff219a15",
+    "src/corpus/ivtff.py": "9400fa662fc5b4c7ac64393cade84f4bc5dbf0b02203ef61aa4e847543ec87d1",
+    "src/corpus/atomic_units.py": "cff42d936f74730dfb0bf36a1d5d42741e26cb0069d1bc7247a04c52dc626a79",
+    "results/E122/report_artifact_manifest.json": "2acfe8226d0961b2ed2521850b996b3ec993ac967d0d794a638d65a721d66da8"
+  },
+  "allowed_pages": [
+    "f15v",
+    "f16r"
+  ],
+  "targets": [
+    {
+      "id": "BAX_POROR",
+      "page": "f15v",
+      "locus": 1,
+      "position": "first",
+      "reported": "POROR"
+    },
+    {
+      "id": "BAX_OROM",
+      "page": "f16r",
+      "locus": 1,
+      "position": "last",
+      "reported": "OROM"
+    },
+    {
+      "id": "BAX_TOROR",
+      "page": "f16r",
+      "locus": 10,
+      "position": "first",
+      "reported": "TOROR"
+    }
+  ],
+  "prediction": "At least one fixed target has an alternating suffix4 in both witnesses and both EVA/STA representations.",
+  "prior_unique_hash_checks": 7366,
+  "main_holdout_used": false
+}

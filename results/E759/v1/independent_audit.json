@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-17T04:27:29.605198+00:00",
+  "status": "PASS_ARTIFACT_INTEGRITY_WITH_PROTOCOL_DEVIATION",
+  "P0": "PARTIAL_PROTOCOL_REQUIREMENT_NOT_MET_PARSE_GUARD_OMISSION",
+  "P1": "NOT_READY_NO_WITNESS_RECORD",
+  "P2": "NOT_READY_NO_ITEM",
+  "P3": "NOT_READY_NO_DIGITAL_WITNESS_ROUTE",
+  "checked_bindings": 24,
+  "source_anchors": 4,
+  "managed_opens_clicks": 4,
+  "ordinary_GETs": 1,
+  "entity_bytes": 76504,
+  "failed_catalogue_not_retried": true,
+  "missing_parse_guard_preserved": true,
+  "retrospective_storage_events": 0,
+  "producer_imports": false,
+  "shared_assumptions": "Standard-library HTMLParser; checks records/source metadata, not external historical truth",
+  "no_native_or_protected_body": true,
+  "views": 0,
+  "external_peer_review": false,
+  "scope_closed": true
+}

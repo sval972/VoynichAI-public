@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-16T19:45:07.052128+00:00",
+  "before_selection_worker_implementation": true,
+  "bindings": {
+    "experiments/E749_FRESH_BOOLEAN_KEY_CONTROL_PROTOCOL.md": "e75f960891f7f993ecbaf61719b538b4d33ffb15be96e55eaa1c0aede258eea8",
+    "tools/register_E749_boolean_control.py": "2cb45e47d0cd4f6f752908c1d3ff7277822ee56a52c44cd50340eb98ec0dae8a",
+    "results/E732/v1/block_consistency.jsonl.gz": "66def47b72246e4fd6f084a947d96f76563da9cfdd347f4afbd36664b7da7371",
+    "results/E732/v1/compiled_inventory.json": "1c9adca872aab41051faf076b609a27698452ffcac1634450d7c26bfe8a8b83c",
+    "results/E734/v1/inverse_queries.jsonl.gz": "74a9b7fc1f5d8def97888852e7b8272fa2901a20c8c39c206a3832e4fc3d269d",
+    "results/E743/v1/presentation_input.json": "c3030c9230f91c368635456f453c67d4d601ed739c5b17f9dc9406927045f86f",
+    "results/E748/v1/backend_gate.json": "246bcb718ef7998d5545b3e5a587828b543d05dd6a7c9f13643c107a8eca8449",
+    "results/E748/v1/independent_audit.json": "afe86baeaa2ce84669f9ce93dee734bbcf7a39795060aa428677b195f142ee7c",
+    "src/statistics/relaxed_key_domains.py": "683d3bfca6f02f22590032c70b8ef852e0977b3c4be2db987565ee30a36e6e50",
+    "src/statistics/unknown_key_junction.py": "b817b8931b3ccdccdb857b257b9b25c9eaed71117d293b34733a544ef4ff1b9b",
+    "src/statistics/inverse_word_junction.py": "3dd59e6b061af345c95a51a265d4e044b51ef47b97c0c8f1bd0908f7e56f4808",
+    "src/statistics/boolean_path_key.py": "d069d70bffba538b6f001e37ef356f0b297b9292c84a095632fa6c544501195f",
+    "src/statistics/pinned_sat_adapter_no_proof.py": "ff187525fd71de22f07d73bf285b3c28df8f5eb8a80aafc4639638a6a2c34e29"
+  },
+  "excluded_cases": [
+    0,
+    2
+  ],
+  "excluded_all_their_groups": true,
+  "max_variables": 1100000,
+  "max_clauses": 8000000,
+  "output_cap": 536870912,
+  "solver_seconds": 120,
+  "conflicts": 1000000
+}

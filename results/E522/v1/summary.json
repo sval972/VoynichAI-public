@@ -1,0 +1,84 @@
+{
+  "status": "pass_execution",
+  "training_segments": 517,
+  "training_CP": 22955,
+  "alphabet_CP": 55,
+  "candidate_identities": 82,
+  "distinct_projected_readings": 82,
+  "word_order_controls": 11,
+  "score_rows": 279,
+  "P1": "FAIL_ORACLE_NOT_STRICTLY_BEST_BOTH_SCORES",
+  "P3": "PASS_UNIGRAM_PERMUTATION_INVARIANCE",
+  "rankings": [
+    {
+      "order": 0,
+      "field": "total_log_probability",
+      "oracle_rank_min": 1,
+      "oracle_tied_identities": 1,
+      "oracle_minus_best_wrong": 3.9611004387879802,
+      "best_wrong_identities": [
+        "ORACLE_COUNTERMODEL"
+      ],
+      "oracle_strictly_best": true
+    },
+    {
+      "order": 0,
+      "field": "mean_log_probability",
+      "oracle_rank_min": 73,
+      "oracle_tied_identities": 1,
+      "oracle_minus_best_wrong": -0.0020046337253805113,
+      "best_wrong_identities": [
+        "INFERRED_16"
+      ],
+      "oracle_strictly_best": false
+    },
+    {
+      "order": 2,
+      "field": "total_log_probability",
+      "oracle_rank_min": 1,
+      "oracle_tied_identities": 1,
+      "oracle_minus_best_wrong": 1.967883655695914,
+      "best_wrong_identities": [
+        "ORACLE_COUNTERMODEL"
+      ],
+      "oracle_strictly_best": true
+    },
+    {
+      "order": 2,
+      "field": "mean_log_probability",
+      "oracle_rank_min": 82,
+      "oracle_tied_identities": 1,
+      "oracle_minus_best_wrong": -0.00537811558513468,
+      "best_wrong_identities": [
+        "INFERRED_24"
+      ],
+      "oracle_strictly_best": false
+    },
+    {
+      "order": 5,
+      "field": "total_log_probability",
+      "oracle_rank_min": 7,
+      "oracle_tied_identities": 1,
+      "oracle_minus_best_wrong": -3.718594873789698,
+      "best_wrong_identities": [
+        "INFERRED_64"
+      ],
+      "oracle_strictly_best": false
+    },
+    {
+      "order": 5,
+      "field": "mean_log_probability",
+      "oracle_rank_min": 81,
+      "oracle_tied_identities": 1,
+      "oracle_minus_best_wrong": -0.006944285613748491,
+      "best_wrong_identities": [
+        "INFERRED_29"
+      ],
+      "oracle_strictly_best": false
+    }
+  ],
+  "body_seconds": 3.1045317000243813,
+  "parity": "UNESTABLISHED",
+  "no_native_or_protected_values": true,
+  "oracle_not_inferred": true
+}

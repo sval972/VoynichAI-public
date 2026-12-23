@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-15T23:23:06.973050+00:00",
+  "bindings": {
+    "experiments/E701_SPACE_AWARE_SEARCH_QUALIFICATION_PROTOCOL.md": "b709b850c4baaad4e7bd4ee681db83656cebabb710a58cf5fdd428aa5658b30a",
+    "tools/register_E701_space_search_qualification.py": "2480362efba2fd7ff47bb3ecbb410e830575364c25628afbb4c8e011f0f5a5d7",
+    "results/E700/report_artifact_manifest.json": "7e1b5def6086427737e7941d58c649b18e5bd82e20f3dbc30aa1bcdd72cfd1a7",
+    "src/statistics/unanchored_literal_search.py": "eac3d44f198d7bcda9ad8f9a7efa65eec19d490a7dafd20e413ce8a150c4ec6e",
+    "src/statistics/soft_boundary_prior_v3.py": "ba6162938ec9166bd1566d4a35758b8d46e5a7c252973370b54a0ca4dcd3b55c",
+    "src/statistics/scaled_boundary_interval.py": "1909845822f82fdee0ed6d2af08bcb56e1aaf65458d0bb8c0d529b6924a22859",
+    "tools/E698_exhaustive_boundary_oracle.py": "a01724ff4b5a1850c7a5d197a05af110c27a0abee07889dabf8ae5cfd94a3c7a",
+    "results/E698/v1/QUALIFICATION_V3/all_cases_and_renderings.jsonl.gz": "e8c12bc70c1e1edaaccf1967075d7e4fc207f48b1388c0d4d68db9ccd10a1145"
+  },
+  "seed": 701,
+  "cases": 512,
+  "restarts": 3,
+  "steps": 120,
+  "precision_bits": 256,
+  "log_agreement_tolerance": 1e-10,
+  "replay_delta_tolerance": 1e-09,
+  "timing_lengths": [
+    256,
+    1024
+  ],
+  "timing_calls": 100,
+  "before_search_code_and_results": true,
+  "sourcefree_only": true
+}

@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T04:10:33.638492+00:00",
+  "verifier_sha256": "6b46e6db4f7fae4d743641d280bbf4a3dfe5875a26f9f8df8e496a9b256ce9fe",
+  "institutional_metadata_fields_checked": 4,
+  "exact_identity_ARK": true,
+  "modern_canvas_count": 218,
+  "original_image_hashes_dimensions": 2,
+  "exact_pixel_crops": 3,
+  "claims_checked": 5,
+  "failed_web_resolutions": 3,
+  "protocol_failure_bound_interpretation_disclosed": true,
+  "prior_unique_hash_checks": 7632,
+  "native_final_test_used": false,
+  "accepted_Voynich_reading": false
+}

@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T23:30:22.195603+00:00",
+  "verifier_sha256": "176570de58e27e88e48c72b20c1d524754bde2130dc5c3908d5c4c08caafe95d",
+  "fixture_tests": 21,
+  "matrices_bit_exact_reconstructed": 1088,
+  "original_vector_greedy_reproduced": 1088,
+  "decimal_selected_cases_verified": 4,
+  "decimal_precision_files_verified": 8,
+  "maximum_decimal75_equation_residual": "4.69083831179176577345218968062567910E-73",
+  "maximum_decimal100_equation_residual": "4.555851537574E-98",
+  "prior_unique_hash_checks": 12489,
+  "original_E177_numerical_gate_changed": false,
+  "original_E177_validation_pass_exists": false,
+  "held_out_text_parsed": false
+}

@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-20T05:57:42.635418+00:00",
+  "protocol_path": "experiments/E897_OPERATOR_GRAMMAR_PRIMARY_READINESS_PROTOCOL.md",
+  "plan_path": "data/metadata/E897_tool_plan.json",
+  "prediction_no_full_semantic_decoder_admitted": true,
+  "source_windows": 2,
+  "window_scalars_each": 8000,
+  "summary_scalar_cap": 200000,
+  "before_actual_tool_requests_or_primary_reading": true,
+  "bindings": {
+    "experiments/E897_OPERATOR_GRAMMAR_PRIMARY_READINESS_PROTOCOL.md": "26a467f863c99b54fdca3564326204ad7a40836aa15e6a9fe1e1e31a4f2eeace",
+    "data/metadata/E897_tool_plan.json": "28a3a1fa7644d9607a4fa2d6a891c120aa81d31ad31f3ea37412ed9afb20f234",
+    "data/metadata/E897_IEEE_source_history.json": "29a924fea4646f71b9d0319168bf17901355f456c5add6c2a245a9d5832c4226",
+    "data/metadata/E897_SSRN_source_history.json": "69ae3cf9b86ae347fc81c293b1f44cdfe36d71b74e607fa757f65e90a459db06",
+    "tools/register_E897.py": "bd34596f8aef375c9b3f62fe66401f4c4ec8818b81c5f3ff0af2490e8ba5e949",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "reports/E896_RECENT_CATALOGUE_METADATA_REPORT.md": "96ba1654dd6cc2a110357322c5e68d402d2f0ba2a9df018a9974b8cfbdbc0ae3",
+    "reports/E896_OPERATIONAL_STAGING_AND_SEARCH_ADDENDUM.md": "9fd2cfbc5938388e1daf5fa008028455150a5239c68203a49cdb7f3fdaf7b18b",
+    "data/metadata/E896_operational_staging_and_search_addendum.json": "5e416058d772c8e4875e3429f7cfc50be7e05b396ab0cda6a6e5c852ca7a795f",
+    "results/E896/v1/independent_audit.json": "326a2904e87c27b6185038aee5d1c02b7d46079a873441b6046ebbfc2c9d06aa",
+    "results/E896/report_artifact_manifest.json": "c893caeea8efdd386e6aeb6a0b1ad06f1cf0c22c756b59be7e533867593106c1",
+    "results/E896/operational_addendum_manifest.json": "8ce97f20d8ba1ffc8ca7ac6c8446af808e39ab981d8b4d49c349f6ef3371daf8",
+    "reports/LR016_LATENT_SEMANTIC_ANALYSIS_REVIEW.md": "29672aad676b67e642b7a12fa92023fc46bc1e0fdadcc8199afdb163a2c7b8eb",
+    "logs/resume_20261019_checkpoint_112.json": "39f77781de028e387d0d391979aa91b7c87ae4fe2b2cca69937769a6dfe38f91",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

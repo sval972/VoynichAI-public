@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-22T23:25:01.717239+00:00",
+  "prior_unique_hash_checks": 1267,
+  "selection_validation_sha256": "bf414cdf5dfa747f97ba41340b0797597eeca4a3eb98baa94c777ff68efdeb58",
+  "selection_scientific_tests": 7,
+  "original_images": 5,
+  "original_bytes": 13623330,
+  "crops": 22,
+  "exact_crop_pixels": 5051168,
+  "localized_slots": 11,
+  "coverage_gate": true,
+  "visual_judgments_independently_validated": false,
+  "verifier_sha256": "55c67938a0fbbf359fe266236096bc0c2a564c98082880e3004e2a54f0df5404"
+}

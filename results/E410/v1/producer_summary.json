@@ -1,0 +1,26 @@
+{
+  "status": "complete_pending_independent_audit",
+  "source_cases": 16,
+  "runs": 112,
+  "classification_counts": {
+    "CENSORED": 63,
+    "TRUE_UNIQUE": 2,
+    "NO_MATCH": 16,
+    "TRUE_AMBIGUOUS": 5,
+    "AMBIGUOUS": 26
+  },
+  "positive_true_missing": 0,
+  "positive_censored": 9,
+  "predictions": {
+    "R1": "UNKNOWN_CENSORED",
+    "R2": "PASS",
+    "R3": "PENDING_AUDIT",
+    "R4": "PASS",
+    "R5": "PASS"
+  },
+  "all_positive_complete_readiness": false,
+  "old_E407_incomplete_unchanged": true,
+  "no_native_or_protected_values": true,
+  "seconds": 1146.2202009000466,
+  "artifact_bytes": 45434200
+}

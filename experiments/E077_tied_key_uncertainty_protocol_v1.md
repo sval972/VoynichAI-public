@@ -1,0 +1,13 @@
+# E077 - Finite tied-key uncertainty and abstention, v1
+
+Registered 2026-09-24 before corpus outcomes. Adaptive diagnostic of E076, using already exposed modern controls only. No new optimization, native data, language ranking or confidence calibration.
+
+For each of the four U views and the C Hebrew arm, retain all E076 runs reaching the maximum estimation type score within that arm/view. Deduplicate their final permutations, retaining every run label. Preserve the E076 selected primary key. Freeze these pools before attaching true-key or word-recovery diagnostics. The pool is a finite collection found by search, not all feasible optima, a posterior or proof of identification.
+
+For each existing E076 estimation and evaluation token, construct dictionary candidates under every pool key. Candidates retain descending fitting frequency and ascending lexical tie order. Compare three predetermined policies: primary selected-key frequency output; consensus on the same non-UNK frequency output under all pool keys; singleton agreement, requiring every key to yield exactly one identical dictionary word. Otherwise abstain. Missing vocabulary is not silently expanded. No thresholds or weights are tuned.
+
+Report pool size, found tied runs, stable/variable symbol mappings, true-key inclusion, stable-wrong mappings (evaluation only), all candidate/output rows, counts of emitted/correct/wrong/abstained by stage and policy, and the same by book/block. Wrong emitted outputs partition into target absent from fitting vocabulary; target present in the union of candidates; and target in vocabulary but absent from that union. Observed precision is correct/emitted, coverage emitted/all. Do not attach probabilistic confidence or assume singleton agreement is safe. Compare primary predictions to frozen E076 results.
+
+Predictions: English may retain several rare-letter mappings among score ties. Singleton agreement should discard ambiguous anagrams, but out-of-vocabulary targets can still cause unanimous wrong matches. These are questions, not acceptance criteria. The hypothesis of complete reliability is refuted by any wrong singleton output.
+
+Verify pooling independently from all 32 outputs; construct independent character-count-vector dictionaries and candidate sets; recompute every output, aggregate, error partition and symbol audit. Test disagreement, unknowns, missing-target false singletons and deterministic tie ordering. Verify prior seals and frozen input hashes. CPU should finish in under a minute per analysis pass, under 100 MB. No GPU/Azure. Every report includes plain language.

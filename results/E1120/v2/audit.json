@@ -1,0 +1,17 @@
+{
+  "independent_audit": true,
+  "outcome": "MASK_WORD_LAW_SUPPORTED",
+  "counts": {
+    "gap_probabilities": 99948,
+    "word_segment_weights": 2592128,
+    "conditional_marginals": 199896,
+    "complete_mask_densities": 4514,
+    "line_identities": 2257,
+    "bootstrap_draws": 4000
+  },
+  "max_segment_log_difference": 1.7053025658242404e-13,
+  "max_line_bits_difference": 1.2434497875801753e-13,
+  "max_marginal_difference": 6.894484982922222e-14,
+  "seconds": 62.67135670001153,
+  "production_mask_functions_imported": false
+}

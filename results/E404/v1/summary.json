@@ -1,0 +1,20 @@
+{
+  "status": "complete_pending_independent_validation",
+  "predictions": {
+    "C1": "SUPPORTED",
+    "C2": "PASS",
+    "C3": "PASS",
+    "C4": "PASS"
+  },
+  "old_E403_failure_unchanged": true,
+  "synthetic_chains": 9,
+  "mixed_comparisons": 6,
+  "fixture_count": 3,
+  "CPU64_CTC_only": true,
+  "no_real_source_GPU_native_or_protected_research_values": true,
+  "torch_version": "2.6.0+cu124",
+  "python_version": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "numpy_version": "2.3.5",
+  "device": "NVIDIA GeForce GTX 1070",
+  "seconds": 3.404159300029278
+}

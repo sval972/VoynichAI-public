@@ -1,0 +1,36 @@
+{
+  "status": "pass",
+  "report_sha256": "4cde3db1e3ad06760cdefbe4627e4e22b8c8d7c2380c0b1d55a94d2d05edc312",
+  "writer_sha256": "5646d1ebb0ec4df2b5e24fec45e96bb20fef2bcddb5977ce8176cfd5e02c2b26",
+  "numeric_facts": {
+    "gates": {
+      "all_packets_lossless": true,
+      "graph_degree_alphabet_invariance": true,
+      "closedforms_match_paths_recurrence": true,
+      "nonstationary_drift_stationary_constant": true,
+      "positive_covariance_correlation_bound": true,
+      "all_prefix_moments_exact": true
+    },
+    "joint_generated_control": true,
+    "packets": 781,
+    "positions": 60,
+    "prefixes": 56,
+    "hidden_state_paths": 32764,
+    "covariance": [
+      1,
+      25
+    ],
+    "minimum_squared_correlation": [
+      9,
+      10
+    ],
+    "fixed_code_transition_emissions": true,
+    "nonstationary_initial_not_stationary_source": true,
+    "population_not_finite_sample_measurement": true,
+    "source_free": true,
+    "no_native_or_paper_replication": true
+  },
+  "plain_language": true,
+  "population_not_finite_corpus": true,
+  "no_unexamined_paper_refutation": true
+}

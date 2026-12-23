@@ -1,0 +1,40 @@
+{
+  "utc": "2026-10-31T19:30:37.497111+00:00",
+  "before_native_projection_score": true,
+  "TRAIN_only": true,
+  "newfit": false,
+  "models": [
+    "FULL_PROFILE",
+    "EMISSION_MAIN_EFFECT"
+  ],
+  "observation": "noninitialtail+totalK;firstwordmarginalized",
+  "firstword_or_ybit_or_length_given": false,
+  "primary_denominator": "observedtailglyphs",
+  "point_margin": 0.005,
+  "phase_seconds": 900,
+  "audit_seconds": 900,
+  "qualification_forecast_cap": 750,
+  "output_cap_bytes": 67108864,
+  "protected_or_image_or_source_rule_reads_authorized": false,
+  "bindings": {
+    "experiments/20261031_CYCLE11_NONINITIAL_RECORD_DECISION.md": "4ff2f97c9a9dd85c88025c925f5945246a08f02be781b0bfe4f676e2e4eca735",
+    "experiments/E1150_NONINITIAL_MARGINAL_PROTOCOL.md": "4ac16bb3a993736be3bd72b9a16b025ddb67181c68e7bf6345f7529abc2bb54c",
+    "tools/prepare_E1150.py": "057f9431dd186047aeff1277cb81632c18a744c44ce0af82c7f286db8a8b2cdb",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1128/manifest.json": "63d3cbad7d7e7d1baf5a090a42063177e1e6b435ffbc0408beb9b10d8bbeb406",
+    "results/E1129/manifest.json": "492d9862aeb5fcb0076a71b6c2feb0c6fae8771b3932b7b60f0f7275e17328ce",
+    "results/E1142/manifest.json": "8aa5558ca6d988b4e7895bf74f9f2736cdcd877e4284dee86967c2c8394f4d98",
+    "results/E1149/manifest.json": "955efcfe2319e2b103e330978de6eda0f54acf0e919ae00ac706bdfa53c784c7",
+    "results/research_cycle10/manifest.json": "bf52a633abd1f9ae30fdb66228d15cd0e1fd2fcba9ee4b02209782a83389b69f",
+    "src/statistics/word_budget_sampling.py": "eb06042ed9a8f05ed9e4f4566eeecc7027c8be534dc1875e88d2306e6ed83226",
+    "src/statistics/emission_main_effect.py": "1a6410f3d1336e03e1b659b424b7ac0bd4c81183c8b8743c1e0494323457645a",
+    "tools/E1149_oracle.py": "c5437d0f2c5372fd4e637f1f68e7dc04806adc811408513b05b86cbad9b14a9e",
+    "tools/E1149_io.py": "2ac7a5b69a082e9ecf728f44c31b4d99b12aaa3f159a12ffc186e94a367b0a84",
+    "tools/E1131_sampling_oracle.py": "8767abb1acf7a528daf02fd74a57ef67b89bd1e07e5732a1cbbc2f19262cb1cb",
+    "tools/E1128_count_oracle.py": "f12e7a787e0246921eff2a3e0474edba2c9921dc8b47a670f7728ca50c997571",
+    "src/statistics/q_prefix_validation.py": "34d9eef86f045787c97cf5a7a0210f3498838de237a4ce76a5c4b21f33c901b1",
+    "src/statistics/shared_count_transport.py": "b1537bd08be29de42f80ce52cf58a264b2e91cb5aaa34e3377b76319a0e2d4ff",
+    "tests/test_word_budget_sampling.py": "46ed3e430043a4d10218c0fe1f4b57c651dd7402bbe068f331497b8e14d44172"
+  }
+}

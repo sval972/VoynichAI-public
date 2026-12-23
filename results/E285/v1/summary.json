@@ -1,0 +1,49 @@
+{
+  "word_models": 124,
+  "word_output_cases": 6086,
+  "observation_cases": 998,
+  "independent_reference_paths": 15788,
+  "fixtures": 31,
+  "EM_updates": 60,
+  "groups": [
+    {
+      "case": 0,
+      "observations": 341,
+      "total_evidence": 0.9999999999999997,
+      "word_models": 31,
+      "signature_groups": 2139
+    },
+    {
+      "case": 1,
+      "observations": 69,
+      "total_evidence": 0.9999999999999999,
+      "word_models": 31,
+      "signature_groups": 549
+    },
+    {
+      "case": 2,
+      "observations": 247,
+      "total_evidence": 1.0000000000000002,
+      "word_models": 31,
+      "signature_groups": 1259
+    },
+    {
+      "case": 3,
+      "observations": 341,
+      "total_evidence": 0.9999999999999987,
+      "word_models": 31,
+      "signature_groups": 1615
+    }
+  ],
+  "initial_log_likelihood": -2260.5288552016873,
+  "final_log_likelihood": -2211.6987493690353,
+  "final_parameter_change": 0.0,
+  "producer_predictions": {
+    "exhaustive_probability_moment_posterior_agreement_pending": true,
+    "grouped_word_statistics_preserved_pending": true,
+    "penalized_progress_and_improvement": true
+  },
+  "independent_agreement_requires_audit": true,
+  "source_free_only_no_historical_or_native_claim": true,
+  "seconds": 2.074575400009053
+}

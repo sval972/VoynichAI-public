@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-17T02:59:25.600928+00:00",
+  "before_body_read": true,
+  "max_HTML_GETs": 4,
+  "max_image_GETs": 1,
+  "max_views": 1,
+  "source_role": "KNOWN_SCRIPT_TRAIN_DEVELOPMENT",
+  "first_url": "http://www.martinellus.de/snt2/notae/capita.htm",
+  "bindings": {
+    "experiments/E753_FIRST_FULL_WORD_NOTE_PROTOCOL.md": "52608d6b1eff6ae35bfcfbcccf62c2cd9522f2fbe87b6841d777f2216d29cc6e",
+    "tools/register_E753.py": "4098e4bdce236dffa0ba7c88bdac12cee0de1096f8dbcbb1e460375f11915c99",
+    "reports/E752_POSITIONAL_SHORTHAND_PAGE_REPORT.md": "345fdc87d6ad35bc66f038c5b49a0624b2a17848bb8559edfd7dbc7df95f92f4",
+    "reports/LR114_TIRONIAN_DOCUMENTATION_REPORT.md": "942fabdea07979218d3e8bf918c010f2cb5825729b2384ee61c63e7f7319a3a8",
+    "results/LR113/v1/frontmatter_freeze.json": "49874c3bbfae2369f211abaee67dcb065eb55d3236f1e690ea680e3d56c21bb8",
+    "results/LR114/v1/independent_audit.json": "1c88a4fec653134696bc15a0ab449d3b1382a3fc1b44c84500b06ca636ee2379",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "src/corpus/inert_html_document.py": "a5fd60207687d3585ed05b3b012e85619bca9277149016f656bcfe82880dbd9d"
+  }
+}

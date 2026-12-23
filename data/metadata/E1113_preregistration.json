@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-26T23:01:34.825089+00:00",
+  "before_selection_and_pixels": true,
+  "scientific_tests": 7,
+  "bindings": {
+    "experiments/E1113_Q_PHYSICAL_PROTOCOL.md": "e40b4c3e08f9915def050e32dd7a35df5f44fe68746987ec402826ee7e9e1a63",
+    "tools/prepare_E1113.py": "eb0db3d94140f7004e6c2c6e14a355a060a3aa058921c613cec6a76bd001ae00",
+    "tools/fetch_E1113.py": "a423d51136a3f199b070b271b9006c3689e9e216f94691efeaff0c8a0cf551b9",
+    "tools/crop_E1113.py": "1c4894cb60b657b1dc02fac6972400de551d36bbe437a178d2dd3e98ac7a07f7",
+    "src/statistics/q_physical_panel.py": "3e56d7bc9087213c13586cb9de5b871724eda05aabfb18d0fd7e5b7122aafb3c",
+    "tests/test_q_physical_panel.py": "4f3fbfb1c9b0b0050ee177fbd4bc3af6d0815ea96bae925a6aae31bc15a9f5b0",
+    "logs/q_physical_preparation/source_history.json": "6dc4faecab9dc8de6adb2d97b57af3e5fa40da446608605a09832220d1df7a0f",
+    "data/metadata/yale_canvases.json": "502adcf4c277b8269c779166290a34baf1376866f57e15165c08377aa3c518f5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "results/E1109/v1/ZL_EVA/occurrences.jsonl.gz": "5720d4b1bacc5a8481849cfd0b78c65585dfd40d6bfa71dc4c395b0f1d492331"
+  },
+  "TRAIN_only": true,
+  "no_closed_scope_reopened": true,
+  "manual_history_review_in_protocol": true
+}

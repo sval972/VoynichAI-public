@@ -1,0 +1,8 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../../EDITION.md)._
+
+# Unseen directed neighbors · opportunity freeze, 21 December
+
+
+Run the development guard first. Code checks E2412 pins, scoped reader, 74 groups and roster, five fixed whole-sheet folds, original P0/P1 positions and exposure. Independent IT and ZL local runs, strict rebuilt separately. No bridge over opaque slots. Count each intact adjacency in fitting once in both directions, including line edges. Offer all pairs of original intact triple centers on different lines, same side and kind. Require distinct names with same length ≥3 and end letters, each adjacent to something on ≥2 fitting sheets. Remove clues within one edit of either name, unseen direction columns and direct links to either, in that order. Each gap must retain a clue. No path or grade filter. Keep names sorted, slots in stable locus and ordinal order. Only record physical question keys, directional masks, split and exact weight at intake. Physical overlap across views means identical original locus, P kind and slot indices only.
+
+Weight each edge by reciprocal maximum endpoint degree and normalize within sheet. Measure maximum center-disjoint matching via alternating paths with odd-cycle contraction. Exhaustive comparison on all 1,024 five-node graphs and 150 nine-node graphs plus admission and mask tests passed. Require each local panel ≥200 questions, ≥75 disjoint and ≥15 sheets. Same breadth rule for each readable panel, otherwise counts only. No protected records, older answers, new images or manual labels. Run `python -I -B -S tools/unseen_frame.py count` once after freeze.

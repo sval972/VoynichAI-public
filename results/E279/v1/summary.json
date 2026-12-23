@@ -1,0 +1,27 @@
+{
+  "word_model_cases": 126,
+  "probability_expected_count_cases": 27190,
+  "enumerated_paths": 36854,
+  "inverse_queries": 1365,
+  "source_observations": 20,
+  "fixtures": 24,
+  "EM_updates": 60,
+  "initial_log_likelihood": -3036.7183250940466,
+  "final_log_likelihood": -2590.5014760577837,
+  "initial_penalized_objective": -3036.7183250940466,
+  "final_penalized_objective": -2596.9104923076547,
+  "final_parameter_change": 1.0282485973789335e-10,
+  "symmetry_models": 3,
+  "predictions": {
+    "all_probabilities_expected_counts_match_exhaustive": true,
+    "all_inverse_sets_match_bruteforce": true,
+    "penalized_EM_progress_and_improvement": true,
+    "whole_marker_symmetry_and_half_confidence_bound": true
+  },
+  "joint_descriptive_pass": true,
+  "source_free_only": true,
+  "known_marker_units_literal_identities_and_finite_lexicon": true,
+  "no_expansion_spellings_or_path_labels_in_fit": true,
+  "no_native_or_historical_recovery_claim": true,
+  "seconds": 4.187790700001642
+}

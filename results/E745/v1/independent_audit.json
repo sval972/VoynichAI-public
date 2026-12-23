@@ -1,0 +1,73 @@
+{
+  "utc": "2026-10-16T19:29:30.741833+00:00",
+  "all_complete": true,
+  "P0": "PASS",
+  "P1": "PASS",
+  "P2": "PASS",
+  "P3": "NOT_ACHIEVED_WITHIN_CAP",
+  "P4": "NOT_ACHIEVED_WITHIN_CAP",
+  "status": "SEARCH_INSUFFICIENT",
+  "selection_fixtures": 8,
+  "compiler_records": 51902,
+  "relaxed_graphs": [
+    {
+      "pass_index": 0,
+      "backward_cells": 1435,
+      "states": 1267,
+      "edges": 505495
+    },
+    {
+      "pass_index": 1,
+      "backward_cells": 1435,
+      "states": 1217,
+      "edges": 448312
+    },
+    {
+      "pass_index": 2,
+      "backward_cells": 1435,
+      "states": 1217,
+      "edges": 448096
+    }
+  ],
+  "independent_matching_probes": 2551,
+  "reference_path_edges_checked": 18,
+  "assignment_states_checked": 20018,
+  "assignment_edges_checked": 20773,
+  "full_key_witnesses": 1,
+  "arms": {
+    "known": {
+      "status": "EXACT",
+      "reason": null,
+      "states": 18,
+      "edges": 22,
+      "expanded_states": 18,
+      "accepted_keys": 1,
+      "labelled_analyses_lower_bound": "3"
+    },
+    "base": {
+      "status": "CENSORED",
+      "reason": "STATE_CAP",
+      "states": 10000,
+      "edges": 10373,
+      "expanded_states": 4883,
+      "accepted_keys": 0,
+      "labelled_analyses_lower_bound": "0"
+    },
+    "filtered": {
+      "status": "CENSORED",
+      "reason": "STATE_CAP",
+      "states": 10000,
+      "edges": 10378,
+      "expanded_states": 5151,
+      "accepted_keys": 0,
+      "labelled_analyses_lower_bound": "0"
+    }
+  },
+  "known_literal_inverse_count": "3",
+  "source_group_exclusion_and_first_selection_replayed": true,
+  "unknown_dataflow_reviewed": true,
+  "operating_system_isolation_claim": false,
+  "producer_helpers_imported": false,
+  "seconds": 187.5235930000199,
+  "no_native_language_or_key_claim": true
+}

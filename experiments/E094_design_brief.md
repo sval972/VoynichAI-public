@@ -1,0 +1,9 @@
+# E094 design brief — Maximum support of compatible final symbols
+
+E084 found structural compatibility in some literal EVA panels but noted very rare compatible signs. Quantify that weakness rather than tuning exceptions or symbol units. Keep the exact22 ordinary+5 final, injective, word/count-preserving mechanism and all32 frozen training representations.
+
+For every inventory-feasible configuration, maximize the number of word occurrences containing a compatible final symbol, separately for OBSERVED_FIVE and MISSING_ALLOWED. A compatible symbol cannot repeat within a word, and compatible symbols cannot co-occur, so total support is the sum of their occurrence weights. Missing-allowed subsets must have cardinality between max(0,N-22) and5; observed-five exactly5. Preserve infeasibility, empty sets, all maximizing ties, exact token/folio witnesses and denominators. STA capacity failures remain failures; do not choose units to improve a result.
+
+Compare the mathematical caps descriptively with final-form occurrence audits in the already exposed Hebrew20,000-word fitting selection and the independent2,041-word introduction. Audit modern controls for multiple/nonterminal final forms; retain any violations. These are source-specific comparisons, not a universal lower bound for medieval Hebrew or a general language rejection. No p-value, rate threshold, rescue mechanism or native holdout access.
+
+This reopens a quantitative consequence of the rare-set finding, not E084's closed search for favorable exact constraints. Register before weighted optimization/control rates. Independent direct-word enumeration should verify every bound and preserve all prior seals. If the cap is small, explain precisely which conditional mechanism is constrained and which historical/representation questions remain open.

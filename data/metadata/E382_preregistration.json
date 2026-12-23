@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-10-09T01:22:54.573049+00:00",
+  "bindings": {
+    "tools/register_E382_auxiliary_content.py": "36099716d8880e622ee80688753bac8198c41b4def80eb1d70fcd29fcf3fbec4",
+    "tools/prepare_E382_auxiliary_copy.py": "ce41d77fcfa1d669557532c1e35c07e4517cb0cf300b03b25fc96bcb3f0e2d84",
+    "experiments/E382_KNOWN_AUXILIARY_LABEL_CONTENT_PROTOCOL.md": "ad6c17b1ddf86b09bd31bd3a3e2fb95ef0502d34df5b8a5abafca5cba0c45ccc",
+    "data/images/E381/M873_first_advertised_additional_response.bin": "15bc37165ae5bf42ec7b268e2cb38c4e9cd7492f392dc669be3c91d473ef4205",
+    "results/E381/acquisition_receipt.json": "e7f4977945c01cc52a70bb45aebffcef19696802df419aed584cbf668c48bf00",
+    "results/E381/v1/retention_validation.json": "411e602e0da376567b897576eb7afcee848262a8f120f64e30fef85248ba1859",
+    "results/LR041/v1/selected_reference.json": "ef0eb054719788e2d6aa3b0218929cfa67efcf7103c68dc555be65f20d7fce1e",
+    "data/metadata/E380_physical_observations_v1.json": "2c46b5c82ab4217f0f97246211803ac0412bb089d2159874a3cd164cb3f8d539",
+    "data/metadata/E380_detail_region_freeze.json": "ee63071b8192cac3f3f29b8dcfc5445404959e8226ac7bc6d4fba238a86778fc"
+  },
+  "source_asset": "data/images/E381/M873_first_advertised_additional_response.bin",
+  "source_size": [
+    374,
+    600
+  ],
+  "inspection_copy": "results/E382/inspection/first_auxiliary_byte_copy.jpg",
+  "supplied_first_inscription": "HERBA DE Q(UI) FIT ALOEN",
+  "max_whole_views": 1,
+  "max_detail_views": 1,
+  "network_requests": 0,
+  "previous_size_prediction": "FAIL",
+  "same_primed_nonexpert_observer": true,
+  "no_native_or_dictionary_comparison": true
+}

@@ -1,0 +1,99 @@
+{
+  "passed": false,
+  "rows": {
+    "1288": [
+      {
+        "five_vowel_coverage": 63,
+        "genuine": {
+          "maximum": 63,
+          "subset": "aouie"
+        },
+        "shift": {
+          "maximum": 63,
+          "subset": "aouie"
+        },
+        "columns": {
+          "maximum": 48,
+          "subset": "aoui"
+        }
+      },
+      {
+        "five_vowel_coverage": 63,
+        "genuine": {
+          "maximum": 63,
+          "subset": "auieo"
+        },
+        "shift": {
+          "maximum": 63,
+          "subset": "auieo"
+        },
+        "columns": {
+          "maximum": 45,
+          "subset": "uiydeo."
+        }
+      },
+      {
+        "five_vowel_coverage": 61,
+        "genuine": {
+          "maximum": 61,
+          "subset": "aioeu"
+        },
+        "shift": {
+          "maximum": 61,
+          "subset": "aioeu"
+        },
+        "columns": {
+          "maximum": 45,
+          "subset": "aidte"
+        }
+      }
+    ],
+    "1287": [
+      {
+        "five_vowel_coverage": 64,
+        "genuine": {
+          "maximum": 64,
+          "subset": "aioeu"
+        },
+        "shift": {
+          "maximum": 64,
+          "subset": "aioeu"
+        },
+        "columns": {
+          "maximum": 46,
+          "subset": "anhoe"
+        }
+      },
+      {
+        "five_vowel_coverage": 64,
+        "genuine": {
+          "maximum": 64,
+          "subset": "auoei"
+        },
+        "shift": {
+          "maximum": 64,
+          "subset": "auoei"
+        },
+        "columns": {
+          "maximum": 45,
+          "subset": "uloeyzc"
+        }
+      },
+      {
+        "five_vowel_coverage": 64,
+        "genuine": {
+          "maximum": 64,
+          "subset": "aueio"
+        },
+        "shift": {
+          "maximum": 64,
+          "subset": "aueio"
+        },
+        "columns": {
+          "maximum": 44,
+          "subset": "atikop"
+        }
+      }
+    ]
+  }
+}

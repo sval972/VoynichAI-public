@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-10-09T07:52:32.727561+00:00",
+  "bindings": {
+    "experiments/E415_SOURCE_ROUTE_LEXICAL_QUALIFICATION_PROTOCOL.md": "0b4e52237c8b59783bdb1e3ee68261dd1419f3a648cbd868d07e968ed58273d6",
+    "tools/E415_source_route_lexical.py": "ec1b123693bc9bbac704aeb8536bcb5328c2a4b6b309d5bb66b673aeb93e9be3",
+    "tests/test_E415_source_route_lexical.py": "2e6201c713d2aad5de38d9122deebf8e280028d52eeb88a924d36b01aca9c0c5",
+    "tools/run_E415_source_route_qualification.py": "be47a04421ee7b57194be4085e28b8bafbb81a3bc32864c20c49f2d29c473e11",
+    "tools/register_E415_source_route_qualification.py": "55e79bb4f446627f8bbf4e0809edec5a6190ba80261ec29362bb3c81efd8caf7",
+    "tools/E413_unit_parse_relation.py": "7569a0f48ecfc3bd42023d04dbccf8af0d1217551f034bac3851a1beb3d308a4",
+    "tools/E414_atomic_unit_lexical.py": "9afd0d310097be23074507943e47abfe54c42735bc9d18eaf2264413fa91d2a2",
+    "tools/E376_joint_lexical_constraints.py": "d9ee5b3b5424c51174d78ed9820db8562bb778ffe81a205fd8c657370910b8a1",
+    "results/E413/retention_validation.json": "b98631119491a79af2a7175c912605b13148745eca4e23dd39900f00232a8369",
+    "results/E414/retention_validation.json": "7998f14dc90c5ea0c605af8c0cbffd4490fcf645c2006c2a03a11ec2b87b16b3",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "finite_cases": 5733,
+  "cap_controls": 15,
+  "maximum_phase_seconds": 300,
+  "artifact_cap_bytes": 268435456,
+  "no_native_or_comparative_fits": true
+}

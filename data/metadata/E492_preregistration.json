@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-13T02:41:05.737268+00:00",
+  "bindings": {
+    "experiments/E492_ON_DEMAND_KNOWN_DICTIONARY_PROTOCOL.md": "2464bf8054c6d8a6a7749c57b793b9b7122337808d1d4b5a83af44b5fbd48da7",
+    "src/statistics/unit_expansion_dictionary_on_demand.py": "1670272f48e488eaec3a3c3b94f1df81e57fddca5891b3b9d3c10ee326d09873",
+    "tests/test_unit_expansion_dictionary_on_demand.py": "4b28ee2fe59e63230ae83875743f23c68401fde77c428d9670ad1d6deac93920",
+    "tests/test_unit_expansion_dictionary.py": "c304b0ae6d817f100e6cc27b8385167c4f2ad67695d6452662246faa3a1c575a",
+    "tools/E492_independent_on_demand_replay.py": "24ec9c03ca147fef561123ee10fea10834236a62139939fe684e1fd9b21b252a",
+    "tools/register_E492_on_demand_known.py": "72a633b974b2a408c1557c6b3264e339fadf72b7e5817457da8e5af559b714f0",
+    "tools/run_E492_on_demand_known.py": "b35dd79b82b9490c20f581f46d726fc1987189a8e674af9d4bf116b04cac7854",
+    "tools/verify_E492_on_demand_known.py": "6b4cd222eb58a5d73565a9f2a91990bd5e00870b9d278349f22975818c682e5c",
+    "results/E490/v1/inputs.json": "f96e1573f25fa472772596f95403733d29d37c76af44e0f2d8a46cba5e54323c",
+    "results/E490/retention_validation.json": "215566583a51acbe5326016da52d4b9fc9b0568e270a9696df835fa35d7a8c01",
+    "results/E491/v1/cases.json": "785d6855359fdd41a4745d9127cd33ef32a35f5888a63e8cab784ed83b5dedc9",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "bounds": {
+    "max_expansion": 16,
+    "max_nodes": 1000000,
+    "max_word_checks": 250000,
+    "max_solutions": 128
+  },
+  "maximum_seconds": 300,
+  "inputs": "results/E490/v1/inputs.json",
+  "no_native_values": true
+}

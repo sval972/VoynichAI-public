@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-31T15:04:50.267085+00:00",
+  "before_new_mask_sampler": true,
+  "provided_glyphs_and_word_counts": true,
+  "complete_free_generation": false,
+  "TRAIN_only": true,
+  "newfit": false,
+  "phase_seconds": 900,
+  "audit_seconds": 900,
+  "qualification_forecast_cap": 750,
+  "output_cap_bytes": 134217728,
+  "bindings": {
+    "experiments/20261031_CYCLE8_CONDITIONAL_SEGMENTATION_DECISION.md": "cbf49d2c5d5c056ee1e0f7c7f72f57c485fc08ffed6d88d1df1025b439bcd19c",
+    "experiments/E1136_GLYPH_COUNT_GIVEN_RECURRENCE_PROTOCOL.md": "c28a8030c8ea25ce38f6874a15eaf2e54883ed6ca790de73805f3d0b04f4ebee",
+    "tools/prepare_E1136.py": "62674c47bf480c3589349996755bb0333eeef2def4e668c8d961a5997e4378de",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1126/manifest.json": "ab3a6eff37f22c47a9d1aaf36b894fb1d45b50e543278257530250531cd8ad86",
+    "reports/E1132_COUNT_GIVEN_RECURRENCE_REPORT.md": "d25b74592396719f6fde76ec1f89f2296d7346084b87bbd60c71241e6977c107",
+    "src/statistics/cross_line_collision.py": "e0c51ae65f08c78f70a1bb2cce80fcb99093aebbe6a57a8072b9377233902157",
+    "tools/E1126_collision_oracle.py": "7679f41d2e3fbadea06d31eff5d88ea7ac8f7de0b653b0f5db082d2e234b5e57",
+    "tools/E1124_inputs.py": "56c762927b2005bd62acde3eeb2626887c884e294fed46a5dfda81d1968f8271",
+    "tools/E1124_line_oracle.py": "381a856c820f9a82af55b6f861187b4ac6eb0fd8accb2dba47d334d8ed8d269e"
+  }
+}

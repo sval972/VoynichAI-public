@@ -1,0 +1,19 @@
+{
+  "status": "complete_pending_independent_verification",
+  "double_points": 12,
+  "float32_GPU_points": 12,
+  "finite_directions": 48,
+  "maximum_double_difference": 2.2071233729548112e-13,
+  "maximum_float32_difference": 1.5084294244793739e-06,
+  "maximum_finite_direction_error": 5.147325553003409e-09,
+  "qualification_optimizer_updates": 18,
+  "full_global_trajectory_states": 4,
+  "parameter_count_per_model": 7696,
+  "near_horizontal_span": 7,
+  "wide_horizontal_span": 15,
+  "source_free_only": true,
+  "CPU_CTC_only": true,
+  "historical_native_heldout_exposed": false,
+  "peak_allocated_CUDA_bytes": 70534144,
+  "seconds": 5.773579000000609
+}

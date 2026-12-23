@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "verifier_sha256": "0e359d7ef4c24901e880c567b40edd71ac961df0abb9e814ac24ad10fd218cd2",
+  "fixture_tests": 31,
+  "generated_rows": 174,
+  "feature_matrices_verified": 174,
+  "updates_bit_exact": 57600,
+  "checkpoints_bit_exact": 16,
+  "independent_graph_probabilities": 1392,
+  "maximum_graph_difference": 0.0,
+  "prior_unique_hash_checks": 13958,
+  "source_free_only": true,
+  "seconds": 45.7924966999999
+}

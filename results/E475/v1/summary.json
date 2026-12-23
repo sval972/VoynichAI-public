@@ -1,0 +1,376 @@
+{
+  "status": "pass_execution",
+  "systems": 12,
+  "cases": 36,
+  "case_rows": [
+    {
+      "status": "COMPLETE",
+      "nodes": 72,
+      "solutions_found": 1,
+      "model_unique_key": true,
+      "historical_truth_not_certified": true,
+      "system_id": 0,
+      "control": "correct",
+      "truth_key_returned": true
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 15,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 0,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 1,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 0,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 7640,
+      "solutions_found": 56,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 1,
+      "control": "correct",
+      "truth_key_returned": true
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 1,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 1,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 2230,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 1,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 50000,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 2,
+      "control": "correct",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 1126,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 2,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 50000,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 2,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 70,
+      "solutions_found": 1,
+      "model_unique_key": true,
+      "historical_truth_not_certified": true,
+      "system_id": 3,
+      "control": "correct",
+      "truth_key_returned": true
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 1,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 3,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 1,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 3,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 10145,
+      "solutions_found": 128,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 4,
+      "control": "correct",
+      "truth_key_returned": true
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 1,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 4,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 2130,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 4,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 2353,
+      "solutions_found": 128,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 5,
+      "control": "correct",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 1,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 5,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 2574,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 5,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 62,
+      "solutions_found": 1,
+      "model_unique_key": true,
+      "historical_truth_not_certified": true,
+      "system_id": 6,
+      "control": "correct",
+      "truth_key_returned": true
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 1,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 6,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 1,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 6,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 6512,
+      "solutions_found": 128,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 7,
+      "control": "correct",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 139,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 7,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 6512,
+      "solutions_found": 128,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 7,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 8130,
+      "solutions_found": 128,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 8,
+      "control": "correct",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 139,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 8,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 8130,
+      "solutions_found": 128,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 8,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 68,
+      "solutions_found": 1,
+      "model_unique_key": true,
+      "historical_truth_not_certified": true,
+      "system_id": 9,
+      "control": "correct",
+      "truth_key_returned": true
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 27,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 9,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 1,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 9,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 50000,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 10,
+      "control": "correct",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 119,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 10,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 50000,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 10,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "nodes": 16866,
+      "solutions_found": 128,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 11,
+      "control": "correct",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 25,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 11,
+      "control": "rotated_cribs",
+      "truth_key_returned": false
+    },
+    {
+      "status": "COMPLETE",
+      "nodes": 4,
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "historical_truth_not_certified": true,
+      "system_id": 11,
+      "control": "missing_true_expansion",
+      "truth_key_returned": false
+    }
+  ],
+  "complete": 25,
+  "censored": 11,
+  "true_key_returned_correct": 6,
+  "complete_unique_correct": 4,
+  "wrong_crib_complete_unique": 0,
+  "missing_true_complete_unique": 0,
+  "body_seconds": 0.7330420999787748,
+  "native_values": false,
+  "meaning_or_language_not_inferred": true
+}

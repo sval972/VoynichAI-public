@@ -1,0 +1,11 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import read,write,sha,now
+from tools.lookup_source_history import drive
+e=read('data/metadata/E942_exposure_log.json');assert e['source_SHA256']=='bc1324df12378fab4faf648891f117a2e2d92ffa9c08eefc199d8e4470f4f786'and e['physical_PDF_page_count']==5
+add=read('data/metadata/E942_postclosure_lint_exposure_addendum.json');assert add['whole_firstpage_documentary_text_conservatively_DEVELOPMENT_quarantined']and not add['full_original_lint_stdout_or_tool_return_separately_retained']
+out='data/metadata/E943_exact_PDF_pages_history.json';h=drive('data/metadata/OP006_source_history_index.json',dict(url=e['URL'],sha256=e['source_SHA256'],PDF_pages=[1,2,3,4,5]),out)
+reviewed=['reports/E942_FIRST_PAGE_TEXT_COVERAGE_REPORT.md','reports/E942_POSTCLOSURE_LINT_EXPOSURE_ADDENDUM.md','reports/E941_FULL_CITATION_LOCATOR_NEGATIVE_REPORT.md','reports/E919_ANNOTATION_METHODS_UNAVAILABLE_REPORT.md']
+write('data/metadata/E943_outline_history_preparation.json',dict(utc=now(),registered=False,executed=False,source_path=e['source_path'],source_bytes=e['source_bytes'],source_SHA256=e['source_SHA256'],URL=e['URL'],proposed_physical_PDF_pages=[1,2,3,4,5],history_path=out,history_SHA256=sha(out),history_status=h['status'],history_document_candidates=[x['path']for x in h['document_hits']],manual_reviewed_reports={p:sha(p)for p in reviewed},manual_metadata_witnesses={p:sha(p)for p in ['data/metadata/E942_exposure_log.json','data/metadata/E942_postclosure_lint_exposure_addendum.json','data/metadata/E942_prior_E928_DOI_reconciliation.json','data/metadata/E941_observed_bibliographic_hints.json']},prior_fullencoded_PDF_and_page1text_machine_processed=True,page1_conservatively_DEVELOPMENT_quarantined_not_pristine=True,prior_page1_prefixes_read_and_later_lint_exposure_unknown_middle=True,pages2to5_not_previously_text_extracted_in_E942=True,proposal='NEW local section-heading metadata ONLY to locate methods/evaluation context; no paragraph-body reading or GT/TRAIN admission',no_new_network_PDF_download_or_body_read=True,index_miss_not_firstuse_pristine_or_independence=True))
+print('E943 exactPDF/pages1-5 history and prior exposure review recorded; no PDF processing.')

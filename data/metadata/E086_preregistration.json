@@ -1,0 +1,18 @@
+{
+  "experiment": "E086",
+  "frozen_utc": "2026-09-28T03:22:52.784010+00:00",
+  "protocol": "experiments/E086_extraction_protocol_v1.md",
+  "sha256": "da45bd2d1c6b61b019ed3b04026066b5a27322aa8d2b83231370a68f3eb91359",
+  "inputs": {
+    "data/raw/E085_sources/perseus_pliny.xml": "113b3df1fa7efe9fbb337fac01aec07cee474ca533386c1b6f3332fd34251c37",
+    "data/raw/E085_sources/culpeper.html": "9a7fcd0de3c08fe50eb15c50a10ce44ae4923562e939ac913494685c93cb3ca1",
+    "data/raw/E085_sources/sefaria_sample1.json": "e79d4af1284b44fb8223d61b8dea92260e642e89c4a9d105691c4c27e7d5e686",
+    "results/E085/v1/readiness.json": "e74c486cfbca0a950fd042eddec6079675422fe8753895d5a142e26bcd5201d9",
+    "results/E085/v1/public_exposure.json": "36f624b9dfcf0227207b0c3ed71d2224fe77cce8421dfe5c62d1a8454c9ad328",
+    "results/E085/v1/culpeper_structure.json": "0b035de42948759e464541993ed53b68bf1aba4736500b85df6de4a8dc627731",
+    "results/E085/v1/perseus_structure.json": "a16f4b20570e16ed1f9ce84328d2fec1b70a90ff34d31a4dd541ccd3eac6220b",
+    "results/E085/report_artifact_manifest.json": "70d4e2d3aff065cd0005c5ac72602de2324210a818792b3338278b280ef33d73"
+  },
+  "prior_unique_hashes": 4083,
+  "main_holdout_used": false
+}

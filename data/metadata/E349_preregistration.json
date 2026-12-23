@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-10-08T20:17:06.264351+00:00",
+  "bindings": {
+    "experiments/E349_zodiac_metadata_readiness_protocol.md": "e7e8eb0e8ca5bae6f43e4b84a38f4b227b4e6607efb350e0a7fa9fd6725e050a",
+    "results/E007/v1/metadata_loci.jsonl.gz": "59a4bd439826247b87cf7ce09c2f1c038ae7f7be7bd1c11cb7888f307b4e7c02",
+    "data/metadata/E007_annotation_definitions.json": "bcea6ce31a55b64344ce0e5e7b41ee66b2c78a3fcd11447967cc82e3a083ac1c",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "results/E329/v1/group_eligibility.json": "b85362c4233e4e0bf8fbca50b7e6cdecfce09a868b3b615e297737b14ea7d43e",
+    "results/E329/v1/exclusion_union.json": "4359c6dd8abaafd35cf8e3c6ede0b46a7625606c28f6ee5f70b5ca7fefbafb15",
+    "reports/E348_HISTORICAL_PHYSICAL_UNIT_READINESS_REPORT.md": "98135234669514bacbfb06e021f93aa4f1f9744aff4bddb874016acd22f33ec8",
+    "tools/E349_zodiac_metadata_support.py": "919ede797ddbd654742e647faba7906010b034095d57fcda6d799d61da220a2c",
+    "tests/test_E349_metadata_support.py": "bf612d6fc5d6ef5b761b38bcf31df723ac22653b96c478118a18cfa5ea59db46",
+    "tools/run_E349_zodiac_metadata_readiness.py": "5be93de5b614545e9ff931962360aca3f40286ca12416982c3f4a73a9eb13b8b",
+    "tools/verify_E349_zodiac_metadata_readiness.py": "e2fb384d824f40e315f777af90d121a321ffc6c7021b686f6f0c5689f7c65d21",
+    "tools/register_E349_zodiac_metadata_readiness.py": "61e350ada4ece66092e1a13eea615104a9aeae7c6e4d894791f2cf2df614f8a2"
+  },
+  "before_support_counts": true,
+  "metadata_only": true,
+  "no_native_content_or_protected_data": true,
+  "threshold_shared_TRAIN_groups": 2,
+  "threshold_shared_E329_eligible_groups": 2,
+  "prior_four_group_support_already_exposed": true,
+  "max_worker_seconds": 60,
+  "new_artifact_budget_bytes": 52428800,
+  "fixtures": 8
+}

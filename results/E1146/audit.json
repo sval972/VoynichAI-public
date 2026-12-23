@@ -1,0 +1,12 @@
+{
+  "audit": "PASS",
+  "outcome": "UNASSESSABLE_PANEL",
+  "request_attempts": 2,
+  "navigation_views": 1,
+  "crop_windows": 0,
+  "exact_source_pixels_compared": 0,
+  "interval_arithmetic_independent": true,
+  "independent_paleographic_review": false,
+  "source_page": "f103r",
+  "protected_reads": 0
+}

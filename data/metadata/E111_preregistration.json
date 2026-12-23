@@ -1,0 +1,20 @@
+{
+  "frozen_utc": "2026-10-01T02:59:43.754570+00:00",
+  "protocol": "experiments/E111_arabic_structure_protocol_v1.md",
+  "sha256": "4efbe7a2f5c8aff83243e4955735d9ed40395161b0e70f1942d135541b12749b",
+  "input_hashes": {
+    "results/E110/report_artifact_manifest.json": "da4d27f9dc39b94ac5aef99d731444eb24365caa0122e589d56b9c3fc2366731",
+    "data/raw/E085_sources/openiti_qanun.txt": "f1541c55a8bec288941800bd2498cfa09e1814de2d997d935a986a114fa6b9ea",
+    "data/raw/E085_sources/alcorpus_identity.html": "d847efd6715f001505a693841cf001697657e10e86dd8d563bcdb23d11cce436",
+    "data/raw/E085_sources/0428IbnSina.QanunFiTibb.ALCorpus00024-ara1.yml": "696bd28b3f75a4f82c7139f6aec067b3dccd3fe7f3d810b022306a686f535c7e",
+    "results/E085/v1/openiti_structure.json": "f41711bf7a91cb0f7f42e6741b2456119e678f1394548b3d3377729628c67a29",
+    "results/E085/v1/selection_AR.json": "0f68c27c2a99679f6786485ce53b4812d3abf03e781d0397a944047b88766e2c"
+  },
+  "limits": {
+    "http_attempts": 8,
+    "per_file_bytes": 26214400,
+    "total_bytes": 62914560
+  },
+  "prior_unique_hash_checks": 6805,
+  "main_holdout_used": false
+}

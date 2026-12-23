@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-10-09T09:31:05.151278+00:00",
+  "bindings": {
+    "experiments/E427_SOURCE_FREE_NETWORK_CONFORMANCE_PROTOCOL.md": "71e1674f565bd08f7f74496b38d52c416d1c5c4167f48cce892006d66c728687",
+    "tools/E427_numpy_lstm.py": "d854eed4ebef5173e118cfe2f674f3d51c90cb9f752798ba84e97c0f307577ec",
+    "tools/E427_numpy_network.py": "0457460f4304df7ea583425320e6c1d72127894d6868bee35df4d5dddf0346aa",
+    "tools/E427_torch_capture.py": "5c24bc6c1d679a51b29ab84600aabb3a7abce7976b7ddbdbfc22beabb38e21b8",
+    "tests/test_E427_numpy_lstm.py": "91aff1c305c1c64f1b60899b04218cb8d30934cf8303b7bd46b6925c0daf471f",
+    "tests/test_E427_numpy_network.py": "6ad6501497878a092f21c89f2216657695950eaffaa7d4f08b37ff8574937a43",
+    "tools/register_E427_network_conformance.py": "045aeb687e1c779f81896bc50383b2857617f5f5376a0a49ee3e961bc916950e",
+    "tools/run_E427_network_conformance.py": "a51e92f68cbf41c6e59352d2f9e0f523221271c26881067bd630671d67a6d9e0",
+    "tools/verify_E427_network_conformance.py": "857220f712ebe6502c9930264ddf608fc592e5456a0ed658b70b38646646aaa6",
+    "data/metadata/E426_preregistration.json": "3ea4a0edff01ccf0ccff91dd2be6954af9801b28a24a7265b6bbe1bc80301c88",
+    "data/metadata/E426_guard_execution_v1.json": "45cd3d975749c8f32cc8c56b0a421d41045ee942a2307b99e39d32fbaa0cdbe2",
+    "results/E426/retention_validation.json": "32d77197dd3e85d1bc6c64220d600d4ab489bb6a3a29deef29d24425b05249c8",
+    "results/E426/v1/model_metadata.json": "75a7f11b88049b9034482fc5834a7257366ce91b7d36cc8889f480fa2034c0c7",
+    "results/E426/v1/loaded_parameters.npz": "a031edf8c27ec8f1172b79e50082121cdd7d1b416c50591914d818634eed1e0f",
+    "results/E422/v1/source/kraken/lib/layers.py": "b4cee65609da5802f80adc04c2e0da5c8f68e4a0eeaa975b15699d5b6085806b",
+    "results/E422/v1/source/kraken/lib/dataset/utils.py": "2f8da2f8e69606e6c4d0a837cbb32d3856ea4ca05e8f10e1aaa59efbfd6b9a80",
+    "results/E422/v1/source/kraken/lib/functional_im_transforms.py": "ea18d8ebec2c20dc470f7662927e26f747d891027dbd4c8bb62c0fe39b1329d1",
+    "results/E422/v1/source/kraken/lib/ctc_decoder.py": "f0938664ba51bb8d9a12aaff5b64865afbf9d68e24a2f5b8eac71021f6f431af"
+  },
+  "widths": [
+    16,
+    25,
+    41,
+    257
+  ],
+  "height": 120,
+  "input_seed": 427099,
+  "pixel_seed": 427201,
+  "numpy_reference_dtype": "float64",
+  "cpu64_tolerance": 1e-09,
+  "cpu32_tolerance": 0.0001,
+  "maximum_seconds": 600,
+  "no_corpus_values": true
+}

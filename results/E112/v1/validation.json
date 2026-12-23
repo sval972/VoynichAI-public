@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-01T03:08:33.040481+00:00",
+  "verifier_sha256": "71dede1de94b83a9a9a2c23a34cd5328844ab51c08a9c414c5034fea144c0fe5",
+  "nodes": 75354,
+  "events": 140537,
+  "body_characters": 3985207,
+  "node_fragments": 75354,
+  "event_fragments": 140537,
+  "prior_node_hashes": 9172,
+  "tests": 18,
+  "prior_unique_hash_checks": 6836,
+  "main_holdout_used": false,
+  "limitations": "Independent ElementTree tree/fragment reconstruction shares underlying XML engine with production Expat callbacks; inclusive text is diagnostic and retains alternatives."
+}

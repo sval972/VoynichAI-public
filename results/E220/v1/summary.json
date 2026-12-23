@@ -1,0 +1,23 @@
+{
+  "gates": {
+    "small_ratios_exact": true,
+    "large_ratios_exact": true,
+    "small_searches_exact": true,
+    "strict_moves_local_endpoints": true,
+    "prefix_boundary_exact": true,
+    "order2_archived_E217_exact": true
+  },
+  "joint_mathematical_qualification": true,
+  "small_ratios": 9864,
+  "large_ratios": 48576,
+  "searches": 3288,
+  "global_endpoint_failures_by_order": {
+    "2": 0,
+    "3": 60
+  },
+  "globally_tied_records_by_order": {
+    "2": 996,
+    "3": 1032
+  },
+  "source_free": true
+}

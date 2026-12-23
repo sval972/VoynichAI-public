@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "report_sha256": "ee43f4cda13ae0e6aa900391f8541e002a522b6e11806f694ab05e23001b6a7d",
+  "plain_language_complete": true,
+  "all_workers_closed_before_seal": true,
+  "source_alias_and_finite_conditioning_limits_explicit": true
+}

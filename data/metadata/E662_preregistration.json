@@ -1,0 +1,57 @@
+{
+  "utc": "2026-10-15T17:07:42.519656+00:00",
+  "before_design_chunk_selection_or_control_generation": true,
+  "bindings": {
+    "experiments/E662_MEDICAL_COMPOSITE_SIGN_CONTROLS_PROTOCOL.md": "87094531fc0b4302a02e184ac2dfc3654029666567e506e51a80da2c17c8700f",
+    "tools/register_E662_medical_controls.py": "cc7cc2b81f44c83aede07801cb9e22cac4e011f82208f7110475dfd42e457134",
+    "results/E653/v1/SOURCE/all_word_projection_ledger.jsonl.gz": "da1c9dafeb88f3c38f56293f0f32586e979a870b8ba3e57f9c2dcb0457981705",
+    "results/E653/report_artifact_manifest.json": "9be810e035514a2f255d080aa5f6c1ebc84eb747e83044b239aa3ac5be0d12b5",
+    "results/E651/v1/SOURCE/all_spans.jsonl.gz": "9952888047c0c3341e857beb721405cccd9ee23298cd5825184663ad7235597f",
+    "results/E651/report_artifact_manifest.json": "0581ab339f6222741b0b38e3f88c3b1eaad978d4bac9c360821581a13e9c5fcc",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862",
+    "data/metadata/E651_external_work_role.json": "86aed3f8d23d1b1b978808ddb133a0d5933f71c16dc6e5a49fee578722ad807e",
+    "results/E661/report_artifact_manifest.json": "95cb61f2bb363bee53af54d763b76c64d0f653418ab47c269b03c20e3a64c1a7"
+  },
+  "design_indices": [
+    0,
+    19999
+  ],
+  "probe_indices": [
+    20000,
+    39999
+  ],
+  "anchor_distinct_count": 16,
+  "schemes": [
+    {
+      "id": "C1",
+      "lengths": [],
+      "max_expansion": 1,
+      "seed": 6620
+    },
+    {
+      "id": "C2",
+      "lengths": [
+        2
+      ],
+      "max_expansion": 2,
+      "seed": 6621
+    },
+    {
+      "id": "C4",
+      "lengths": [
+        2,
+        3,
+        4
+      ],
+      "max_expansion": 4,
+      "seed": 6622
+    }
+  ],
+  "chunks_per_length": 8,
+  "max_units": 64,
+  "qualification_roundtrips": 8160,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E662_STOP_AFTER_CURRENT_BLOCK",
+  "no_recovery_or_native_fit": true
+}

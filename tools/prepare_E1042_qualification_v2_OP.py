@@ -1,0 +1,12 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import sha,write,now
+assert not(R/'data/metadata/E1042_qualification.json').exists()and not(R/'results/E1042/v1/run').exists()
+s=(R/'tools/qualify_E1042.py').read_text().replace("root=io.BASE+'/qualification/v1'","root=io.BASE+'/qualification/v2'").replace("'data/metadata/E1042_qualification.json'","'data/metadata/E1042_qualification_v2.json'")
+old="bad=copy.deepcopy(c);bad['edge_certificate'][0]['t0']=[1,2];assert refuses(lambda:verify_certificate(groups,bad))and verify_union(groups,bad);"
+new="bad=copy.deepcopy(c);moving=next(k for k,(u,v)in enumerate(zip(c['merged_points'],c['merged_points'][1:]))if u!=v);t=bad['edge_certificate'][moving];t['t0']=[0,1]if t['t0']!=[0,1]else[1,1];assert refuses(lambda:verify_certificate(groups,bad))and verify_union(groups,bad);"
+assert s.count(old)==1;s=s.replace(old,new);(R/'tools/qualify_E1042_v2.py').open('x',encoding='utf8',newline='\n').write(s)
+p=R/'tools/E1042_lifecycle.py';s=p.read_text();s=s.replace("q=io.read('data/metadata/E1042_qualification.json')","q=io.read('data/metadata/E1042_qualification_v2.json')").replace("io.guard('OP_E1042_qualification_v1')","io.guard('OP_E1042_qualification_v2')");p.write_text(s,encoding='utf8',newline='\n')
+write('data/metadata/E1042_qualifier_fixture_v2_note.json',dict(utc=now(),kind='OWNED_NEGATIVE_FIXTURE_CORRECTION_BEFORE_SOURCE',original_qualifier='tools/qualify_E1042.py',original_qualifier_SHA256=sha('tools/qualify_E1042.py'),original_guard_SHA256=sha('logs/storage_resume_2026_10_03/OP_E1042_qualification_v1_guard.json'),original_failure_log_SHA256=sha('logs/storage_resume_2026_10_03/OP_E1042_qualification_v1.log'),reason='Original t0 change was on degenerate owner edge, so endpoint and coverage remained valid; acceptance correct.',correction='Choose a nonzero generated edge and change t0 to a distinct endpoint parameter.',active_qualifier='tools/qualify_E1042_v2.py',active_qualifier_SHA256=sha('tools/qualify_E1042_v2.py'),active_qualification='data/metadata/E1042_qualification_v2.json',original_missing_qualification='data/metadata/E1042_qualification.json',original_missing_remains_absent=True,source_runs=0,protocol_or_scientific_algorithms_changed=False))
+print('E1042 owned fixture v2 prepared; original failed qualifier/log/guard preserved, original qualification absent.')

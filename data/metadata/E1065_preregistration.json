@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-23T04:37:35.037033+00:00",
+  "before_implementation_or_source": true,
+  "forecast": {
+    "identity": true,
+    "record_specific_digital_pointer": true,
+    "primary": true
+  },
+  "not_blind_or_independent_corroboration": true,
+  "bindings": {
+    "reports/E1064_ADD21164_INSTITUTIONAL_DISCOVERY_REPORT.md": "3efb2e6d18ccc8b6a4f740b2ed76268066920af5761b8975d308df37965d91d6",
+    "experiments/E1064_ADD21164_INSTITUTIONAL_DISCOVERY_PROTOCOL.md": "48226b0e549f289a2a1a1940d2c44b1295fbc07de6be41a7da021f6e1d659769",
+    "reports/E774_CNT_EDITORIAL_CONTEXT_REPORT.md": "d5fe7ad0637bd92accd4f5e8ce75c340042b5dcdb363ea6d32b5b81b4951a976",
+    "reports/LR145_LITERAL_ARUNDEL_RECORD_REPORT.md": "1b0437f20c09ac496af6334710c42cc1ae75975d817c6ecfb44ebb7d52409e31",
+    "reports/LR115_MEDIEVAL_SHORTHAND_RULE_READINESS_REPORT.md": "56a7919171c8a7ecd1e6dc4cbbbd0c0a9acf217d9fa2de5c536492763b668098",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "data/metadata/E1065_record_source_history.json": "792743284c224a8ca9b6126f0f0741ce0aabbcde7e39372b0b8c915905e710a0",
+    "results/OP012/lookups/E1065_record.json": "b070fe27109435ef4b69117c2c7ca0a408a30ca38cab344334ae6aa5232a4445",
+    "experiments/E1065_ADD21164_RECORD_DIGITAL_POINTER_PROTOCOL.md": "ba9fb4eda9e58ec9e395a5fb82e654561de099011fac6be4821709f271b57f11",
+    "tools/register_E1065_OP.py": "5bbd8877e59a981da9e5e96fe5dcd769cddcf61ea5a9f72c35149033479f4cf5",
+    "data/metadata/E1065_input_spec.json": "0b269b9aba06290d6d9c1f5730d16d41bbf548969a1e441485052a8037fc2590",
+    "data/metadata/E1065_prior_source_review.json": "e304a7da0acedadb239474e3810b12b4618dcffac2e918e49bca2f6f13e8fbf3"
+  }
+}

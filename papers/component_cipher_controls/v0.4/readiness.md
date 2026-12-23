@@ -1,0 +1,1 @@
+Internal/unsubmitted/unpublished. Arithmetic and document checks only. Novelty, human authorship/responsibility, sourcepermissions, externalreplication and peerreview unresolved. No decipherment or nativeinference. Preserve v0.1/v0.2/v0.3.

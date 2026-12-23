@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "verifier_sha256": "80533d342ace0ede1b2cc2a456a7d51667d831cc18fddfb5770c04fc5f4332f5",
+  "fixtures": 18,
+  "base_closed_forms_and_direct_weighted_contexts": 18,
+  "renamings": 2160,
+  "independent_SymPy_factorization": true,
+  "shared_production_entropy_or_generator": false,
+  "prior_unique_hash_checks": 17984,
+  "seconds": 24.936523500000476
+}

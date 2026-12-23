@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-17T06:06:42.072851+00:00",
+  "before_new_implementation_and_GET": true,
+  "exact_PDF_URL": "https://albert.ias.edu/server/api/core/bitstreams/98c8ac7a-97ec-4d6f-8ae3-7a1ba32b7548/content",
+  "lead": {
+    "source": "literature/notes/LR127/01_Mentz_title_query.json",
+    "start": 4107,
+    "end": 4201,
+    "source_value_field": "result",
+    "title_claim": "TO THE ORIGINS OF GREEK STENOGRAPHY"
+  },
+  "source_identity_and_completeness_unverified": true,
+  "max_ordinary_GETs": 1,
+  "max_redirects_retries": 0,
+  "byte_cap": 67108864,
+  "socket_seconds": 45,
+  "supervisor_seconds": 180,
+  "views": 0,
+  "managed_actions": 0,
+  "bindings": {
+    "experiments/E767_LITERAL_IAS_PDF_ENTITY_PROTOCOL.md": "62bf891029d76f11dae6604e4ea363eee1467cf61c84fa17c0fbebbdd939fbbf",
+    "tools/register_E767.py": "0581b454638ef6544938352bc506bc8c807124ea2ff266f2f22268ba4e9b4db6",
+    "literature/notes/LR127/01_Mentz_title_query.json": "2ce505049c9c1595559fa615bc229802a8ebfc9c4c59d161cc7eeb9f277fc773",
+    "results/LR127/v1/independent_audit.json": "ab49227b7133bd7515c075cdfbc47a89795f679f1ae805202468dfd5b2a254ae",
+    "reports/LR127_KNOWN_SCRIPT_MANUAL_IDENTITY_REPORT.md": "0114278a2cb2678b8e22d700694edda2705bd8ece6ea5d45546f74d403b889ac",
+    "tools/E765_pdf_gate.py": "90ea8909a5b6defafec159308ae02921157377a7156d4716144e9ffe1a0ad811",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "data/metadata/OP005_code_freeze.json": "a3b581bcbfaa0a4c4cd3d226dcc458e9e5b890e6b37f66f661a018055227a00d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

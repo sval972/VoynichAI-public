@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "files_checked": 42797,
+  "bytes_read": 6581155000,
+  "expected_artifacts": 42797,
+  "source_manifests": 419,
+  "failure": null,
+  "capped": false,
+  "scientific_fixtures": 4,
+  "protected_content_checksum_only": true,
+  "source_fixture_version_gap_not_repaired": true,
+  "no_external_replication_claim": true,
+  "seconds": 69.21929679997265
+}

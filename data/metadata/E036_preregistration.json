@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-09-21T19:59:09.099254+00:00",
+  "protocol": "experiments/E036_pooling_protocol_v1.md",
+  "sha256": "2a5aec04567839c0868d297a712be3080c53938320da48fe78202340a2dbb017",
+  "prior_seal": "results/E035/report_artifact_manifest.json",
+  "prior_seal_sha256": "d808021cc194fe4d8a9e69b663c7d071431af22528e9a391a4bd03a0f244196c",
+  "new_pooling_outcomes_inspected": false
+}

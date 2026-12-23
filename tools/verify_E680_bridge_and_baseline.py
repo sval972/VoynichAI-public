@@ -1,0 +1,20 @@
+from pathlib import Path
+import sys,collections
+sys.path.insert(0,str(Path.cwd()))
+from tools.E680_independent_bridge import verify
+from tools.run_positional_inventory import load,dump
+from tools.E626_independent_literals import read
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+for n in ['preregistration','qualification_freeze','bridge_output_freeze','baseline_output_freeze','audit_code_freeze']:verify_bindings(load('data/metadata/E680_'+n+'.json')['bindings'])
+cases=read('results/E680/v1/QUALIFICATION/all_cases.jsonl.gz');assert len(cases)==1024;counts=collections.Counter()
+for c in cases:status=verify(c['base'],c['key_rows'],c['aliases'],c['units'],c['result'],c['error']);assert status==c['expected_status'];counts[status]+=1
+base=load('results/E676/v1/ASSOCIATION_V2/supplied_bridge.json');new=load('results/E680/v1/BRIDGE/supplied_bridge.json');keyrows=load('results/E676/v1/ASSOCIATION_V2/source_key_rows.json');aliases=load('results/E679/v1/COMPARISON_V2/qualified_program_aliases.json');units=read('results/E679/v1/FONTS_V2/all_used_units.jsonl.gz');status=verify(base,keyrows,aliases,units,new);assert status=='EXTENDED';key={e['source_pair']['code_label']:e['supplied_values'] for e in new['entries'] if e['status']=='RECONSTRUCTED_SUPPLIED_VALUES'};assert key==load('results/E680/v1/BRIDGE/supplied_code_relation.json') and len(key)==77
+changed=[(a,b) for a,b in zip(base['entries'],new['entries'],strict=True) if a!=b];assert len(changed)==1 and changed[0][1]['source_pair']['code_label']=='ni';assert [(v['kind'],v['value'],v['key_row']) for v in changed[0][1]['supplied_values']]==[('LETTER_OR_CHUNK','U',22)]
+oldsource=read('results/E678/v1/SOURCE/all_body_line_lattices.jsonl.gz');newsource=read('results/E680/v1/SOURCE/all_body_line_lattices.jsonl.gz');oldeval=read('results/E678/v1/EVALUATION/all_target_comparisons.jsonl.gz');neweval=read('results/E680/v1/EVALUATION/all_target_comparisons.jsonl.gz');saved=read('results/E680/v1/BASELINE/all_paired_rows.jsonl.gz');assert len(oldsource)==len(newsource)==len(oldeval)==len(neweval)==len(saved)==1769;oldcomplete=0;newly=0;transitions=collections.Counter()
+for a,b,c,d,e in zip(oldsource,newsource,oldeval,neweval,saved,strict=True):
+    assert a['row_index']==b['row_index']==c['row_index']==d['row_index']==e['row_index'];assert a['parent_pair']==b['parent_pair']==c['parent_pair']==d['parent_pair']==e['parent_pair'];assert a['source_fields']==b['source_fields'] and a['cipher_raw_utf8_text']==b['cipher_raw_utf8_text'];wascomplete=not a['lattice']['any_reachable_unknown'];became=a['lattice']['any_reachable_unknown'] and not b['lattice']['any_reachable_unknown'];newly+=int(became)
+    if wascomplete:oldcomplete+=1;assert a['lattice']==b['lattice'] and a['source_projected_summary']==b['source_projected_summary'] and c==d and e['previously_literal_identical'] is True
+    else:assert e['previously_literal_identical'] is None
+    assert e['old_status']==c['result']['status'] and e['new_status']==d['result']['status'] and e['newly_fully_literal']==became;transitions[e['old_status']+' -> '+e['new_status']]+=1
+s=load('results/E680/v1/BASELINE/summary.json');assert s['previously_literal_rows_identical']==oldcomplete==218 and s['newly_fully_literal_rows']==newly==491 and s['status_transition_counts']==dict(transitions);oldunknown=load('results/E678/v1/SOURCE/summary.json')['unknown_source_code_counts'];newunknown=load('results/E680/v1/SOURCE/summary.json')['unknown_source_code_counts'];assert {k:v for k,v in oldunknown.items() if k!='ni'}==newunknown and oldunknown['ni']==1476
+dump(Path('results/E680/v1/independent_bridge_baseline_audit.json'),dict(all_complete=True,alias_qualification_cases=1024,case_counts=dict(counts),only_changed_source_code='ni',new_supplied_values=[dict(kind='LETTER_OR_CHUNK',value='U',key_row=22)],source_key_codes=77,previously_literal_rows_identical=218,newly_literal_rows=491,all_1769_source_and_comparison_pairs_retained=True,no_producer_extension_or_classifier_imports=True));print(dict(all_complete=True,qual_cases=1024,key_codes=77,old_identical=218,new_literal=491))

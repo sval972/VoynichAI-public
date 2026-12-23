@@ -1,0 +1,58 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1487/IT_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1487/ZL_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/E1495_exposure_and_closure.json": "0605163bf709e1537531336c063248bc1a46d767454d37f03b5bdcfe192722d5",
+    "data/metadata/E1496_exposure_and_closure.json": "fc9125deff1d1fc4adab1d0775ae6e3831fbbffebfafa076833b1e647b561099",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1497_AGREED_NOVEL_GRAMMAR_PROTOCOL.md": "4c4fda6b170709db7b14c9cb16bb545e377a4a5e08a70bdb4c5689bb0cd582fc",
+    "logs/E1497/initial_binding_filename_failure.json": "2a004e6cb0ad07a3ce28366aed145fffa3719211295ccb407625d7908b0120f5",
+    "logs/E1497/owned_auditor_qualification.json": "6cfc7bbc73a5c860fc850ca0574b4db03d74eb5611d780d4395612ae10d30e53",
+    "logs/E1497/owned_producer_qualification.json": "6cfc7bbc73a5c860fc850ca0574b4db03d74eb5611d780d4395612ae10d30e53",
+    "reports/E1444_CROSS_WITNESS_YQ_REPORT.md": "335e5bc3f6042dbf8372f0ab1d6bb146dd975eda8502cd52a474d1c296f0eb90",
+    "reports/E1455_IZUMO_AGREED_WORD_PATH_REPORT.md": "6837e4ff1b6ebb1bcd94ae563172d74cbeb20ac34496d150f9888498dc129b64",
+    "results/E1495/auditor_complete.json": "b83d5c269d6777f2aa0107b2d2d46bccafcc8adc203a25743dd7d1f1d0661c2d",
+    "results/E1495/producer_complete.json": "e91247b91f83dc3def5b99f353bcd4f7b0e16d9c3d500fe3c33b6d19c2fa7da9",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1491.py": "95fdd32d69ced9f9495f1091c69d738575726011962ec0a45ad4748f8d018eae",
+    "tools/E1497.py": "a36afd0ad158bd1bd8f4ee6c358abca29f0e4f93b6280808f538ee30ca8d6bee"
+  },
+  "block": 2,
+  "budgets": {
+    "TRAIN_frame_passes": 4,
+    "output_cap": 33554432,
+    "owned_frozen_score_passes": 2,
+    "protected_access": 0,
+    "seconds_per_phase": 120,
+    "source_requests": 0
+  },
+  "cycle": 85,
+  "date": "2026-11-05",
+  "interpretation": "Literal target/immediate-neighbor agreement does not hold entire earlier line histories or physical truth fixed. Paired joint-novel selection remains adaptive related evidence.",
+  "scientific_checks": {
+    "all_denominators_retained": true,
+    "correct_score_positions": true,
+    "duplicate_refused": true,
+    "frozen_score_digest_required": true,
+    "independent_matching": true,
+    "joint_novel_requires_both": true,
+    "joint_novel_support_gate": true,
+    "protected_role_refused": true,
+    "shifted_unique_anchor": true
+  },
+  "source_history": "Same repeated E1165 derived TRAIN identities with preserved manual history. E1495 archived forecasts newly scoped only as frozen result inputs, no model/code/native-phase rerun. No original source/image/protected access.",
+  "sources": {
+    "auditor": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1495/auditor.json.gz": "0268b8bfc67fff118a7a9f7d97bb3d365a49fd479687ccfb24521d177a304c55"
+    },
+    "producer": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1495/producer.json.gz": "34fac87abcd9bf83657e9bd68fcf7b793d167ecf7e533ebdfc9b1d377577dcd4"
+    }
+  },
+  "status": "REGISTERED_BEFORE_NATIVE"
+}

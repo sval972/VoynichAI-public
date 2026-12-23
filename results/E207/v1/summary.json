@@ -1,0 +1,11 @@
+{
+  "short_cases": 30,
+  "long_cases": 3,
+  "integration_cases": 4,
+  "fixture_tests": 15,
+  "generating_paths_expected": 2178,
+  "weight": 0.25,
+  "means_not_output_guarantee": true,
+  "no_corpus_or_FIT_used": true,
+  "seconds": 3.607177000005322
+}

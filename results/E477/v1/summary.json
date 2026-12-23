@@ -1,0 +1,16 @@
+{
+  "status": "pass_execution",
+  "contexts": 47,
+  "accepted": 47,
+  "refused": 0,
+  "shared_normal_bounds": [
+    -102,
+    24
+  ],
+  "total_sampled_pixels": 852390,
+  "bytes_written": 28520847,
+  "body_seconds": 4.058663800009526,
+  "manual_views": 0,
+  "weak_labels_not_truth": true,
+  "P2": "SUPPORTED_ALL47_CONTAINED"
+}

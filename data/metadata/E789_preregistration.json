@@ -1,0 +1,39 @@
+{
+  "utc": "2026-10-17T11:12:26.815119+00:00",
+  "before_implementation_or_API_request": true,
+  "url": "https://tecabml.contentdm.oclc.org/digital/bl/dmwebservices/index.php?q=dmGetCollectionList/json",
+  "URL_derivation": "Explicit tenant substitution of admitted provider full function template/JSON and HTTPS instruction; not a literal observed library object link",
+  "max_GETs": 1,
+  "redirects": false,
+  "retries": false,
+  "credentials": false,
+  "followup_requests": 0,
+  "byte_cap": 2097152,
+  "max_list_rows": 2000,
+  "allowed_MIME": [
+    "application/json",
+    "text/json",
+    "text/plain"
+  ],
+  "response_schema_is_hypothesis": true,
+  "tenant_version_and_public_access_unknown": true,
+  "source_role": "Unauthenticated catalogue collection-list DEVELOPMENT only, no item/body/image",
+  "bindings": {
+    "experiments/E789_CONTENTDM_COLLECTION_LIST_READINESS_PROTOCOL.md": "c7034cbbd143e72a8ac1584b8bd82e47223c9b1c0929a16ad4956fa84894e0d7",
+    "tools/register_E789.py": "f46647017df4db535a3f10e2a356a0e9421492e7187c96970af444b55eda18fd",
+    "results/LR142/report_artifact_manifest.json": "6abab28e23ea017714492aec7141a99089382ac44d191f0aa73810178c86f602",
+    "reports/LR142_LITERAL_CONTENTDM_DOCUMENT_ADMISSION_REPORT.md": "919b816784b0c787d8a7d9169c7dd58971362ced959f4f494076229e835c3183",
+    "literature/notes/LR142/01_document_decision.json": "a1dd63123726d2fff16c971444e4248f1da1265482d91f46cccb43f4ce2ae914",
+    "literature/notes/LR142/02_document_decision.json": "4f2991745afada622efe121d6b99482e9d36fb80b9ad65c4b961d45958bf147f",
+    "literature/notes/LR142/document_ledger.json": "bd96a2f47e2a7419fb341b0feaf2817e5617bac2a902b240db54200c1b2ed7d8",
+    "results/LR140/report_artifact_manifest.json": "6b70e3b868a2d2ad19194bc14569039be1f963310da59225e1a1b49ce43a8f1e",
+    "literature/notes/LR139/01_initial_return.json": "748b5ae20fd5c406688be150299d1d09264825cf0c1db34af50b7ff066c45a57",
+    "tools/E781_contract.py": "6ce302017eefc94ae60664e1de704070ea159bd96db91527cdd015f542c09123",
+    "tools/E781_reference.py": "fc64fdbff34ec18592867d5da072cfe88cd118f0d45e82c694a1e52041692184",
+    "results/E781/v1/qualification.json": "118df1b8d7ea0f1e906c5015cc5956eb9ad3c9eb691b04eb8d1fe16011228255",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

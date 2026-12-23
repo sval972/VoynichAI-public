@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T06:07:56.836576+00:00",
+  "verifier_sha256": "88762dd0feefb60b5e298d7046f7babe2e79de0c6fbaf63aa443ee3fc0e4e1ed",
+  "fixture_tests": 28,
+  "outputs_and_metrics_recomputed": 321,
+  "metric_aggregates": 15,
+  "independent_forward_graph_probability_checks": 3793,
+  "pruned_hypothesis_bounds_checked": 4387,
+  "exact_core_known_answer_rechecks": 44,
+  "branch_work": 9711752,
+  "prior_unique_hash_checks": 9534,
+  "model_fitted": false,
+  "new_native_data": false,
+  "exploratory": true
+}

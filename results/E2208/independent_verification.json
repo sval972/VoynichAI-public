@@ -1,0 +1,132 @@
+{
+  "independent_records": 2257,
+  "independent_tables": 10,
+  "independent_words": 17676,
+  "main_uncompressed_bytes": 2112786,
+  "outcome": "FITTING_STOCK_EDIT_UNAVAILABLE_INCREMENT",
+  "package_bytes": 3184434,
+  "protected_payload_reads": 0,
+  "receipts": [
+    {
+      "freeze_commit": "0b6e063559e9a4d4abb56b1aa02960698960ea35",
+      "maximum_audit_delta": null,
+      "outcome": "FITTING_STOCK_EDIT_UNAVAILABLE_INCREMENT",
+      "outputs": {
+        "results/E2208/producer.json.gz": "7c23f6e17065796d8cf7b707622aa68849431ae225d8d0b26baabebc697c0da5"
+      },
+      "peak_working_set_bytes": 82403328,
+      "seconds": 7.511773999896832,
+      "sources_consumed": [
+        "results/E2207/producer.json.gz"
+      ],
+      "status": "COMPLETE"
+    },
+    {
+      "freeze_commit": "0b6e063559e9a4d4abb56b1aa02960698960ea35",
+      "maximum_audit_delta": [
+        0.0,
+        ""
+      ],
+      "outcome": "FITTING_STOCK_EDIT_UNAVAILABLE_INCREMENT",
+      "outputs": {
+        "results/E2208/auditor_candidate.json.gz": "7c23f6e17065796d8cf7b707622aa68849431ae225d8d0b26baabebc697c0da5"
+      },
+      "peak_working_set_bytes": 72630272,
+      "seconds": 53.93950470001437,
+      "sources_consumed": [
+        "results/E2207/producer.json.gz"
+      ],
+      "status": "AUDIT_PASS"
+    }
+  ],
+  "seconds": 61.03039410000201,
+  "source_payload_reads": 0,
+  "status": "PASS",
+  "tables_uncompressed_bytes": 263597,
+  "views": {
+    "IT_EVA": {
+      "assessment": {
+        "seed": 2209000,
+        "support": {
+          "groups": 41,
+          "n": 450,
+          "passes": true
+        },
+        "test": {
+          "effect": {
+            "conservative_bounds": [
+              0.35076748024465826,
+              0.3507674822446583,
+              0.307005913661475,
+              0.36423742121945735
+            ],
+            "deletion": [
+              0.30700591466147503,
+              0.3642374202194573
+            ],
+            "equivalent": false,
+            "mean": 0.3507674812446583,
+            "negative": false,
+            "packing_guard": 1e-09,
+            "positive": true,
+            "range": [
+              0.20078367556055632,
+              0.5237544902798241
+            ]
+          },
+          "status": "POSITIVE"
+        }
+      },
+      "categories": {
+        "COVERED_FAMILIAR": 8087,
+        "COVERED_UNFAMILIAR": 1071,
+        "FINAL_FAMILIAR": 1027,
+        "FINAL_UNFAMILIAR": 548,
+        "UNCOVERED_FAMILIAR": 685,
+        "UNCOVERED_UNFAMILIAR": 1258
+      }
+    },
+    "ZL_EVA": {
+      "assessment": {
+        "seed": 2208000,
+        "support": {
+          "groups": 35,
+          "n": 246,
+          "passes": true
+        },
+        "test": {
+          "effect": {
+            "conservative_bounds": [
+              0.2113550273851014,
+              0.2113550293851014,
+              0.16571344389649126,
+              0.2260723410250112
+            ],
+            "deletion": [
+              0.16571344489649123,
+              0.2260723400250112
+            ],
+            "equivalent": false,
+            "mean": 0.2113550283851014,
+            "negative": false,
+            "packing_guard": 1e-09,
+            "positive": true,
+            "range": [
+              0.09426207634922952,
+              0.35523400027915647
+            ]
+          },
+          "status": "POSITIVE"
+        }
+      },
+      "categories": {
+        "COVERED_FAMILIAR": 2741,
+        "COVERED_UNFAMILIAR": 462,
+        "FINAL_FAMILIAR": 397,
+        "FINAL_UNFAMILIAR": 285,
+        "UNCOVERED_FAMILIAR": 410,
+        "UNCOVERED_UNFAMILIAR": 705
+      }
+    }
+  }
+}

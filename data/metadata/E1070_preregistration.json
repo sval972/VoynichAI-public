@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-23T05:54:03.784528+00:00",
+  "before_implementation_and_pixels": true,
+  "primary_forecast": true,
+  "physical_observers": 1,
+  "independent_paleographic_verification": false,
+  "bindings": {
+    "reports/E1067_ADD21164_MANIFEST_METADATA_REPORT.md": "f3f1d530948437c22f788b92ccb51229b6f5e200de429ba6dfec33a47ecac8ca",
+    "reports/E1068_ADD21164_FIRST_LEXICON_CANVAS_REPORT.md": "03f036cc6e0e95f7b8d2db5ca6573654c863bf2b290b950454f8dc6c362a3d41",
+    "reports/E1069_ADD21164_OVERVIEW_ACQUISITION_REPORT.md": "4c8899e80714fd59d15303eae7360a546b1f0b1f90b8d54748a9f30c6af2595b",
+    "reports/E774_CNT_EDITORIAL_CONTEXT_REPORT.md": "d5fe7ad0637bd92accd4f5e8ce75c340042b5dcdb363ea6d32b5b81b4951a976",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E813_WILLIS_SYMMETRY_ATTACHMENT_REPORT.md": "5bd4a763d10832c25f4930829ec1ece772aec79e2742be5e33eec56cb15c23b0",
+    "reports/E834_WILLIS_READINESS_AUDIT_REPORT_v2.md": "02d886aa2be265b6b599b65302d6c8163c5df5be4e9ad8173165905023c2c444",
+    "data/metadata/E1070_prior_source_review.json": "d38f19d912a5d4667f4cbeced5fe53e49aabc6d8b90d38b592dc0823fc50eeed",
+    "data/metadata/E1070_overview_source_history.json": "011e52cb0c22ec1c463e6ca0f99a094e3068a336add2808512ef883522501ec3",
+    "data/metadata/E1070_overview_identity_pre_review.json": "777ab053a170fdb07bf3c278f15a4ed1a5be9260686026f6f2157383b4e44c13",
+    "data/metadata/E1070_input_spec.json": "58c72116e22a3e5f59ebfed1ff727651b6c1de22f18ae2076fe65eec420f7343",
+    "experiments/E1070_ADD21164_FIXED_OVERVIEW_READABILITY_PROTOCOL.md": "6746ed83a7068e478147816b46dcd390ac20f61e964558aa6ea4dc32ca7ef43b",
+    "tools/register_E1070_OP.py": "6e02c3a30d539ade470bc3f59bdd1570e2c1b9567382f2c217358505069d4559",
+    "tools/prepare_E1070_history_OP.py": "8a81dc6af598431cff28b2ee4a09146bb330e29765b5501ad293b867df21fdaa",
+    "results/E1069/report_artifact_manifest.json": "fc5da15992b3ac9995b98ed2c61181d30199e8516e5424f8831c5faf07b909e8",
+    "results/E1069/v1/run/A_ledger.json": "a8297cdd5159646940e98be06bd98cedb3dc41eb37676b7f404ecf7004f6dc39",
+    "results/E1069/v1/reading/return.json": "cef0f3213529d2819aa6484b8121f018bf13d4f1756df3c87e0ab8fe81ff68f3"
+  }
+}

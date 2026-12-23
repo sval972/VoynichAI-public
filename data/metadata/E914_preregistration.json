@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-21T01:04:13.854817+00:00",
+  "protocol_path": "experiments/E914_INSTITUTIONAL_POINTER_PROTOCOL.md",
+  "tool_plan": "data/metadata/E914_tool_plan.json",
+  "before_implementation_or_search": true,
+  "worker_timeout": 20,
+  "scope_storage_cap": 25165824,
+  "summary_scalar_cap": 128000,
+  "window_scalars": 8000,
+  "max_unique_new_URLs": 5,
+  "max_literal_occurrences": 20,
+  "closed_URL": "https://diuf.unifr.ch/main/hisdoc/diva-hisdb",
+  "prediction": "At least one eligible new literal institutional hisdb URL in the registered window",
+  "bindings": {
+    "experiments/E914_INSTITUTIONAL_POINTER_PROTOCOL.md": "87b015822ef5dcd97898c172c0dc93676f80e00cc512aa673b3bbfc82922c554",
+    "data/metadata/E914_tool_plan.json": "b1650228171d3a5a99c6034e625a92445692bc590ac9e20fd28a0d5c05250363",
+    "tools/register_E914.py": "d0348287d5f4c799d89697cdec18bd8f78597956bdcfe2b42418730185f8132b",
+    "tools/prepare_E914_pointer_discovery_OP.py": "44339a43ed5b68583a5e1d93badaa521ffeaa402e51d115be1094c833a98290d",
+    "experiments/E914_design_brief.md": "050b3c151234cd1bf2f152c5b9f322d37511c19f089161a1ac48e7f52574a9d4",
+    "data/metadata/E914_pointer_discovery_preparation.json": "69754aa9f8e87119fd7bf7190fccf56098615aef55237d27859a5cdf75ba1677",
+    "data/metadata/E914_institutional_root_history.json": "f460defeb731c723e2e93ec5817701ee1299e48274f5ff796adaf5fcb8880163",
+    "data/metadata/E914_old_closed_route_history.json": "1927eca5c5b0bb89a7d90a991ba4b7b07886c93d814343a94dac4791a48abc88",
+    "results/E913/v1/independent_audit.json": "2d9a424290cba749b6fb47db527afbf3752cc08d1c79b152e8ac7275ddff1e53",
+    "results/E913/report_artifact_manifest.json": "7b5c728ce294564ddadcd682ba713237068d943662c03904ac1e5eed92d2c119",
+    "reports/E913_ANNOTATION_ROUTE_REPORT.md": "4e3bff23e3b5c8acb76a93144df79ba61d8977e1dd4fe3cae29f7a6029532ffa",
+    "logs/resume_20261019_checkpoint_129.json": "f5321692f22698ad9a25f00ca940b9a713c47a80f15a1c76ec6bcc81a57788e1",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

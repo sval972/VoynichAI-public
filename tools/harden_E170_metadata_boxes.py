@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('src/corpus/punctuation_export.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("if len(box)!=4 or any(type(n) is not int for n in box)", "if not isinstance(box,(list,tuple)) or len(box)!=4 or any(type(n) is not int or not 0<=n<=20000 for n in box)");p.write_text(s,encoding='utf-8');p=Path('tests/test_punctuation_export.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("([0,0,0,32],[0,0,10],[False,0,10,32])", "([0,0,0,32],[0,0,10],[False,0,10,32],[-1,0,10,32],[0,0,20001,32],None)");p.write_text(s,encoding='utf-8')

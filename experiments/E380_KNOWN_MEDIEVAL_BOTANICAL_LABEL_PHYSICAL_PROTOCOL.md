@@ -1,0 +1,14 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E380 — Fixed known-language botanical folio control
+Freeze before any image request/view. Independent known conventional source control, not an E378 rescue, native botanical comparison or evidence of Voynich Latin. LR041 exact first selected source: Morgan Compendium Salernitanum MS M.873 fol.1r, catalogued1350–1375, multilingual content. First supplied entry inscription HERBA DE Q(UI) FIT ALOEN; second LIGNUM ALOE. Preserve catalogue spelling/case/parenthetic expansion exactly. Modern species metadata is not certified from the drawing; no taxon adjudication or manuscript comparison.
+
+Acquire only the first advertised primary folio facsimile URL resolved from retained LR041 HTML base/src: https://ica.themorgan.org/icaimages/8/m873.001r.jpg. One normal TLS GET, no retries/mirrors/guessed variants,15MiB cap/60seconds. Preserve entire returned body or partial/failed response/checksum. Qualify actual image type/size after acquisition, not assumed master resolution. 1whole view + at most2details, one per supplied inscription; crop bounds derived from wholeview frozen before generation/view, all detail bounds chosen together. No replacement/rotation/enhancement/threshold/OCR or inspection of extra advertised a–iimages. Partial/unreadable source produces UNKNOWN/NOT_READY, not an alternate source chase.
+
+K1 acquisition and source geometry/checksum/budget retention correct.
+K2 prospective physical readability: both supplied inscription locations and complete source-supported ordered correspondences can be supported at available resolution. Parenthetic UI is an expansion, never literal parentheses or automatically visible letters. Preserve unclear signs and variant spelling; distinguish a primed correspondence from independent literal transcription.
+K3 prospective spatial binding: both inscriptions attach to separate depicted entry contexts, so no single plant name should be assigned to both drawings merely because supplied names share ALOE. Spatial context is not taxon or pharmacological equivalence.
+K4 source-to-ink abbreviation issue: report whether a visible shortened form corresponds to supplied Q(UI), with actual strokes/uncertainty retained; UNKNOWN allowed. No sound mapping, unit-count assumption or asserted full diplomatic transcription.
+
+Same primed nonexpert observer; source catalogue guidance already read, not blind recognition/independent paleographic truth. Record approximate label spans/anchors only when supported; intrinsic physical unit counts NULL unless separately certifiable, never count typed expanded letters as ink units. No unrelated text extraction, key training, lexicon expansion, protected/native corpus or language scoring. A known botanical control cannot prove a native pictured object/name reading.
+

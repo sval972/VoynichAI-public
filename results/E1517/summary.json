@@ -1,0 +1,51 @@
+{
+  "audit": "AUDIT_PASS",
+  "chains_executed": 0,
+  "freeze": "586a501321a67f03ae9a6bb5a470f974d685d191",
+  "outcome": "UNASSESSABLE_JOINT_SUPPORT",
+  "planned_chains_retired": 400,
+  "study": "E1517",
+  "views": {
+    "IT_EVA": {
+      "active_rectangles": 128,
+      "current_changing_groups": [
+        "f102",
+        "f103",
+        "f105",
+        "f106",
+        "f108",
+        "f111",
+        "f116",
+        "f43",
+        "f58",
+        "f76",
+        "f77",
+        "f78",
+        "f80",
+        "f85_f86",
+        "f95"
+      ],
+      "current_changing_rectangles": 90,
+      "geometry_cap_exceeded": false,
+      "passes": true,
+      "rectangles": 2240
+    },
+    "ZL_EVA": {
+      "active_rectangles": 26,
+      "current_changing_groups": [
+        "f105",
+        "f106",
+        "f108",
+        "f111",
+        "f58",
+        "f76",
+        "f78",
+        "f85_f86"
+      ],
+      "current_changing_rectangles": 16,
+      "geometry_cap_exceeded": false,
+      "passes": false,
+      "rectangles": 365
+    }
+  }
+}

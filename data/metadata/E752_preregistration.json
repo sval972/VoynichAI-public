@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-17T02:40:46.861963+00:00",
+  "before_acquisition": true,
+  "max_GETs": 1,
+  "redirects": false,
+  "byte_cap": 8388608,
+  "pages_zero_based": [
+    15,
+    16
+  ],
+  "max_views": 2,
+  "bindings": {
+    "experiments/E752_POSITIONAL_SHORTHAND_PAGE_PROTOCOL.md": "e132299867d78b105b1df1e44be6489c6848023744e6f83dc6a186bbf8ceddbc",
+    "tools/register_E752.py": "ea4419aa2e81b500923e3c1bb15a41928be18706ec938e58c377da8541189fb8",
+    "reports/LR112_TIRONIAN_COMPOSITION_READINESS_REPORT.md": "0af2ca61c18d5a1e83c3b3a0fb82952e69c96e65e87e2c15ccb76b2b754b7356",
+    "results/LR112/v1/independent_audit.json": "94ba68f2db0e710d2a96e111e4ad527925c53a38f66a5335f997c03bcfe7019a",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "reports/OP005_HTTP_ENTITY_PRESERVATION_REPORT.md": "77a7ff1a777540eefd2a96ee7541105e56fe64a53e344c4aa011e53310b4ba32"
+  }
+}

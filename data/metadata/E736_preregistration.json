@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-16T18:19:41.623409+00:00",
+  "before_diagnostic_outcomes": true,
+  "E735_results_already_known": true,
+  "no_new_key_search": true,
+  "bindings": {
+    "experiments/E736_FROZEN_ROOT_DIAGNOSTIC_PROTOCOL.md": "9555e4dd159f31c16a8e9bc7ff57e90ab6f3a9552d23bbcd01d295996cfc8354",
+    "tools/register_E736_root_diagnostic.py": "a9a549437b147bc8c738d6b950298e83319d70f3fbd9d08a76c9e6cd8b91f9e3",
+    "data/processed/E735/search_input.json": "946c5d7a9eb147b21f957d578a0e53e85aaa7e5ff17830b61e91008d7f77e31b",
+    "results/E735/v1/unknown/graph.jsonl.gz": "4aa54ab71fe1d94961c27e4cee9023dcc05a506732f52bfda6e728c1646875fa",
+    "results/E735/v1/unknown/summary.json": "6065c458d5ab13cfb8caf113540d0b24d78c7368d6003d52201c0aa28e82446b",
+    "results/E735/v1/known/accepted_keys.jsonl.gz": "ea9468b3323e134000e6e3745db5cb9d3c92ef1609d9463b111ee98d1faab0fb",
+    "results/E735/v1/reference_truth.json": "b81f3745d1c3f8b3068e0a2dde398adfd7b15ce9811061cd31e8f4f2c4ab0f15",
+    "results/E735/v1/independent_audit.json": "441ce9c59991d2e5cb5a2070daf4119dfa5189dca9440173403c4b8f952c263c",
+    "results/E735/report_artifact_manifest.json": "c4610219f22059eabba684fa8bfb791a7b93661920404aa422b180142eb3098e"
+  }
+}

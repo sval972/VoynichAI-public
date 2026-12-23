@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-22T06:59:11.238219+00:00",
+  "protocol_path": "experiments/E1000_CACHED_LOCATOR_FRAME_DIAGNOSTIC_PROTOCOL.md",
+  "before_implementation_and_actual_cached_analysis": true,
+  "primary_prediction": true,
+  "primary": "At least one registered pre-selection format/clock/size contract fails",
+  "source_paths": [
+    "results/E999/v1/raw/0.json",
+    "results/E999/v1/raw/return_value.json",
+    "data/metadata/E999_source_spec.json",
+    "results/E999/v1/independent_audit.json"
+  ],
+  "bindings": {
+    "results/E999/v1/raw/0.json": "7948dbb8bfefb85ca185e9f0e863af0851f3e13576e02d423e4d66daf1a3e6bf",
+    "results/E999/v1/raw/return_value.json": "55046dddd795ab076981a22cdecb2073b48368e6ecc46fa14a78a1c9c8990685",
+    "data/metadata/E999_source_spec.json": "51c745a50ed6d1abee3db5a63e6b44ae8380da1e9b2d4e23d3274dfa69990562",
+    "results/E999/v1/independent_audit.json": "5e46198fab05ba2477f5ed2847f8707780ee94842bfe18e2bbb5c4b66962debb",
+    "experiments/E1000_CACHED_LOCATOR_FRAME_DIAGNOSTIC_PROTOCOL.md": "83c85598fb7106299f4b99d5a6cc3bc0790f33935fbffbebf493f85e12b54ebf",
+    "tools/register_E1000.py": "964db276161443f7d3f603e73bf41182d2bfb1036f52672d18cbbe073d8d6ac4",
+    "results/E999/report_artifact_manifest.json": "8114233fb52a19f042a38c6c60842353719cff21f6fec1570bc2d2b63fe24ebe",
+    "reports/E999_ANNOTATION_LOCATOR_REPORT.md": "c2d1e0d2c4feae0601e70214a3b5e3357b20a3ec9ce732e3cc2981e5788ff3e7",
+    "data/metadata/E999_exposure_log.json": "f77377ccaa0659b5f8d07f66275d1028af20fd40491f1f121ce91788bc0f4a65",
+    "logs/resume_20261019_checkpoint_215.json": "9b875378d68b5c23137d2a1cbd77ef79386e6058a7076f850708c5e556506ae4",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  },
+  "scope_storage_cap": 33554432,
+  "reserve": 8388608,
+  "actor_seconds": 10,
+  "no_network_URL_scanner_or_E999_repair": true
+}

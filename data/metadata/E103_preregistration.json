@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-10-01T02:01:21.136410+00:00",
+  "protocol": "experiments/E103_source_boundary_protocol_v1.md",
+  "sha256": "6538128b7586293b3046d9c3fd72d40fec2b94039e77a85df6d8c502c5f168b5",
+  "input_hashes": {
+    "results/E102/report_artifact_manifest.json": "e6ce44c6aee0fac69acce495b0399b76f46fbd50b764e60263980ba6ac43a09d",
+    "results/E087/v1/groups.json": "ee1a48758a696b0cf6cfbe0186783ece4f3fb98b6eeafc3fbd51eddfc15f1a3f",
+    "results/E087/v1/paragraph_usage.jsonl.gz": "e51d8ed973adba2f1ebc8e53e73baae19894c7af920d280b584b1c89f20fc7fe",
+    "results/E017/v1/statistics.json": "0b567c3fcbfe5e1ad28b50026fe0629f319e90d98419fe0be836362f00e4f3f6",
+    "results/E017/v1/results.json": "922c4fbee4bc996c7d5a23aa82f556b36b381ecf44ef2852729eb65dd1782605",
+    "src/statistics/matched_prediction.py": "908957520ab5c386ef310aabcd6e25527b0579b35fadf92b2b0e659d0d75bd18",
+    "src/corpus/source_control_views.py": "2ccdd93bec2a32b1cf6bcbc8f2d63aed94e4f74141599c1292f4661277b3d750",
+    "results/E087/v1/LA/paragraph_spans.jsonl.gz": "a3e1faade917b2b7037bfdce5e8f17b49daa8b5aca14fe1c47b8160d9f04f203",
+    "results/E087/v1/EN/paragraph_spans.jsonl.gz": "db537b0033dd2c04eabde24e96886e4ed6885740c2a561f04ceb0266785f727f"
+  },
+  "prior_unique_hash_checks": 6182,
+  "main_holdout_used": false
+}

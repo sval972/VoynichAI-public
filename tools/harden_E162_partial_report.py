@@ -1,0 +1,6 @@
+from pathlib import Path
+p=Path('tools/report_balanced_budget_continuation.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("display=f'{100*val:.2f}%' if field=='CER' else str(val)", "display=(f'{100*val:.2f}%' if val is not None else 'N/A') if field=='CER' else str(val)")
+s=s.replace("macros='; '.join(q['arm'].replace('_',' ')+f\" {100*q['round200_CER']:.2f}% → {100*q['round600_CER']:.2f}%\" for q in contrasts if q['arm'] in ('paired_white','paired_varied') and q['mode']=='beam32')", "macros='; '.join(q['arm'].replace('_',' ')+f\" {100*q['round200_CER']:.2f}% → \"+(f\"{100*q['round600_CER']:.2f}%\" if q['round600_CER'] is not None else 'N/A (incomplete budget)') for q in contrasts if q['arm'] in ('paired_white','paired_varied') and q['mode']=='beam32')")
+s=s.replace("errors=[100*get(new,'paired_varied','beam32',g)['CER'] for g in groups];false=", "errors=[100*get(new,'paired_varied','beam32',g)['CER'] for g in groups if get(new,'paired_varied','beam32',g)['CER'] is not None];range_text=f'{min(errors):.0f}–{max(errors):.0f}' if errors else 'an unmeasured number of';false=")
+s=s.replace("about {min(errors):.0f}–{max(errors):.0f} character", "about {range_text} character").replace("Registered reading criterion", "Full planned completion: {s['full_budget_completed']}. Registered reading criterion")
+p.write_text(s,encoding='utf-8')

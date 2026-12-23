@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "writer_sha256": "acbcda169f0dcf0ab25951e82ad02ffb43fc219be923ae9ad5a8db180a81c40d",
+  "report_sha256": "4019b8ec4842167d3117ddc8c5c980c40ba76707d9e1a7bd302ed8f273ed2c92",
+  "registered_predictions": {
+    "A_beats_RAW_token_and_equal_folio_both_witnesses": false,
+    "A_beats_B_token_both_witnesses": false,
+    "A_beats_both_allographs_token_both_witnesses": false
+  },
+  "probability_correctness": "pass",
+  "no_length_oracle_or_historical_representation_adoption": true
+}

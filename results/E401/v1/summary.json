@@ -1,0 +1,29 @@
+{
+  "status": "complete_pending_independent_validation",
+  "utc": "2026-10-09T04:56:32.148289+00:00",
+  "columns_read": [
+    "shelfmark",
+    "gen_split"
+  ],
+  "nominal_rows": 80,
+  "role_counts": {
+    "FINAL": 5,
+    "VAL": 5,
+    "TRAIN": 70
+  },
+  "literal_gen_split_counts": {
+    "test": 5,
+    "dev": 5,
+    "train": 70
+  },
+  "shelfmark_groups": 1,
+  "eligible_train_rows": 70,
+  "pilot_rows": 32,
+  "predictions": {
+    "P1": "PASS",
+    "P2": "READY",
+    "P3": "DOCUMENTED_MANUSCRIPT_GROUP_ONLY_PAGE_WRITER_UNKNOWN",
+    "P4": "PASS"
+  },
+  "labels_or_images_or_native_opened": false
+}

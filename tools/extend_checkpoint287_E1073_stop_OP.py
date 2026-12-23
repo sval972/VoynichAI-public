@@ -1,0 +1,7 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools import E1073_io as io
+io.guard('OP_E1073_pre_request_stop_closure_v1');a=io.read('data/metadata/E1073_pre_request_runtime_stop.json');assert all(not io.local(p).exists()for p in a['original_missing_paths'])
+pins=['logs/resume_20261019_checkpoint_287.json','logs/resume_20261023_checkpoint285_E1070_technical_extension.json','data/metadata/E1073_pre_request_runtime_stop.json','data/metadata/E1073_process_outcome.json','data/metadata/E1073_exposure_log.json','results/E1073/report_artifact_manifest.json','reports/E1073_PRE_REQUEST_RUNTIME_PERMISSION_STOP_REPORT.md','logs/storage_resume_2026_10_03/OP_E1073_pre_request_stop_closure_v1_guard.json','tools/extend_checkpoint287_E1073_stop_OP.py']
+io.write('logs/resume_20261023_checkpoint287_E1073_technical_extension.json',dict(utc=io.now(),status='COMPLETED_PRE_REQUEST_TECHNICAL_NONPASS_EXTENSION_NOT_A_NEW_SCIENTIFIC_CHECKPOINT',checkpoint=287,closed_scopes=371,original_P0_partials=28,separate_complete_technical_nonpasses=['E901','E933','E1070','E1073'],E1073_primary=None,E1073_reviewed_worker_invocations=1,E1073_registered_opener_calls=0,E1073_normal_missing_paths=a['original_missing_paths'],goal_active_target_remaining_percent=1,no_global_source_replay=True,bindings={p:io.sha(p)for p in pins}));print('Checkpoint287 operational extension retains E1073pre-request nonpass;371scientific/28partials/fourseparate technicalnonpasses.')

@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-15T17:01:53.760182+00:00",
+  "before_repeated_context_aggregation": true,
+  "bindings": {
+    "experiments/E661_REPEATED_WORD_CONTEXT_PROTOCOL.md": "c19d4079f3923b6bd99d2cac23745903f1b825e181235add80ee1740f01beb29",
+    "tools/register_E661_contexts.py": "c34e3d24c92ea13ee9d739dacc2323719b60c5cd50ea3eb12dbc525cda56ab07",
+    "results/E660/report_artifact_manifest.json": "6cc5927c4f40d1e7900970068400f2641fcd0b9490a8c50019c0b8e8f625ebf8",
+    "results/E660/v1/INPUT/native_type_powers.jsonl.gz": "da82966bcb084bb1759fbb85eec1fb52de1a8c088dec850b4719dd9cc9328230",
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "results/E030/v1/eligibility.jsonl.gz": "c1d8148b2359c25ec6f78dbda93c2e8ade9ff50723ebd980890545189dda3652",
+    "data/processed/loci.jsonl": "0a6170d2dd81b9e51a71176f49c8cdd053f0b7f4c29c5ab3f0090409794eada9",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "src/statistics/spacing.py": "4e1aea953105f719aaf9154f7988ca4ad618c4b4d04ae25f1970c5ae679f2fb5"
+  },
+  "target_strict_occurrences": 21,
+  "proper_type_union": 9,
+  "views": [
+    "ZL|strict-v1",
+    "ZL|uncertain-split-v1",
+    "ZL|uncertain-join-v1",
+    "IT|strict-v1",
+    "IT|uncertain-split-v1",
+    "IT|uncertain-join-v1"
+  ],
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E661_STOP_AFTER_CURRENT_TARGET",
+  "no_new_policy_or_exception_selection": true
+}

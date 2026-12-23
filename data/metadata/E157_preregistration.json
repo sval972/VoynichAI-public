@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-02T06:57:08.624242+00:00",
+  "protocol": "experiments/E157_image_controls_synthesis_protocol_v1.md",
+  "sha256": "fd43c88506be7c4ae628d7fe1df36c18849fc679a50f09e72348756710f91086",
+  "inputs": {
+    "results/E156/report_artifact_manifest.json": "b26611ee4048acc5a29585c2f4f8489786300b7c1a1322adb07fd8d90dcf1cea",
+    "results/E150/v1/metrics.json": "4f29a55ed4644004aa1b105c6d6400dd4d8e4855a50a7e77748b63219506f2a0",
+    "results/E153/v1/metrics.json": "23353f2176aac5b401c302404f082afdcd2950e3cc1eee7f8470dc6d13371673",
+    "results/E154/v1/metrics.json": "4f250e6800a48899f028efd01bd0baad503a8cdc28da3ab98fccbad71a4d4a14",
+    "results/E155/v1/summary.json": "c4b8932c5d9193541410f33620bd07ea1930fc2901a65b9bef3fd47d3f96717a",
+    "results/E156/v1/metrics.json": "7c5ae8ca5a97e3608a695a778737051b92bad3c78604b499b717415207b33ee1",
+    "results/E150/v1/decoder_controls.png": "3423ff952bfe642e6aca0cb8c866214536b5937176fb52a17b804cf64e2f8409",
+    "results/E156/v1/background_refusal.png": "f90dc335213392ac0c0b9099b4e9d407ecb00694972a6a80fbf06a4a4a3f4911",
+    "data/metadata/E153_exposure.json": "e31febed13825c484939a454d4f837c092b31c372fbbee337b98a8e127b76ab3",
+    "data/metadata/E154_exposure.json": "ef344f60a4fd51827b998ee174b5ea00ccbc047c2179baee12b7fcee0e46353c",
+    "data/raw/E148_sources/graves_ctc_2006.pdf": "ed7955f5d4ca3b068ef18855632e14195d63fd4ca7ea77d2c6ba02e94346d157",
+    "papers/image_controls/v0.1/manuscript.md": "b2c23a2d4df0740332ad531704af8247773c69d01f0664cf5fb8447ebd60f834",
+    "papers/image_controls/v0.2/manuscript.md": "4f7a504d30f627a742c2366dc4c608d072b6d386e5f555bac77beaba6bb70230",
+    "papers/decoder_controls/v0.2/manuscript.md": "42a6c6fe7fc38b3e62973d545245bc958f87ad5f3bea6b970e3fccfe2ef2f700",
+    "papers/boundary_prediction/v0.1/manuscript.md": "c60c0c9b3c7082a0ddcacf896cab81162c656b6b469ea20dde7786e1fdf3e800",
+    "papers/boundary_prediction/companions/arabic_v0.1.md": "cc726427dc050bcdd96b7e1fd1c582f89686f03a30d83b6de5f5a414cf894e30"
+  },
+  "primary": "Allnumeric tables/provenance, links and immutable earlier paper pins agree",
+  "new_native_data": false,
+  "model_fitted": false,
+  "external_requests": 0,
+  "internal_unpublished": true,
+  "prior_unique_hash_checks": 9870
+}

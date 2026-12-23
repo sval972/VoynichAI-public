@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "verifier_sha256": "fa3b89a14d0e892c3c45f46aaa00044e6f4a513502e5cf2318da5153df89caff",
+  "fixtures": 28,
+  "requests_truth_starts_models_exact": true,
+  "complete_proposal_replay_shared_qualified_kernel": true,
+  "restarts_exact": 128,
+  "independent_literal_trajectory_scores": 2114,
+  "independent_literal_endpoint_neighbors": 32384,
+  "metrics_and_gates_independent": true,
+  "solver_request_interface_excludes_truth": true,
+  "prior_unique_hash_checks": 17984,
+  "seconds": 318.9177118999942
+}

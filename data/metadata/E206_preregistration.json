@@ -1,0 +1,46 @@
+{
+  "experiment": "E206",
+  "frozen_utc": "2026-10-04T09:06:43.779609+00:00",
+  "protocol": "experiments/E206_reader_context_attribution_protocol_v1.md",
+  "sha256": "a8e2598d9cd878c76f5bae1c819f9aa8fd28c9977250dec1622c30b0f7645d10",
+  "code": {
+    "src/statistics/optimal_edit_attribution.py": "08d4403ee3d7e9d47284d80ca30a5d330254821db83c5aaa7e899006e1b063e3",
+    "src/statistics/edit_attribution_summary.py": "0f569ed136ac632df4f2b1e714cb2c081afc9578683e82d512c48fcd7c23317a",
+    "tests/test_optimal_edit_attribution.py": "8d40bd738c03f7abb7ca48c7e44058489722d728207523af1b367bf6999d8094",
+    "tests/test_edit_attribution_summary.py": "f01d9f955d8c7507659820b0af73bae276d10161f728e8f9f3b57b13907fc909",
+    "tools/E206_context_attribution_helpers.py": "4cae9f34ed863465a53fe85e1487bd8f6f630514b3458c3bf0868d8533653f13",
+    "tests/test_E206_context_attribution.py": "118e2a783f710d7ec7f2e2490cc8308c6250ecae4bb330522e79c7d2f931dd7a",
+    "tools/run_E206_reader_error_attribution.py": "b836b0be7f35099d1e716ac6b3b8419360ca2af84aa1701dc7b08b11f8829ab1",
+    "tools/verify_E206_reader_error_attribution.py": "c2f7bfd3636343dea6747129e9875da81c97468ad90271b0995e6053d421e6c2",
+    "tools/prepare_E206_attribution_templates.py": "65b25419045692c16c1c2760e13d354f1b44bb7e03cb9bfafe20b84bb5c47d11",
+    "tools/register_E206_reader_error_attribution.py": "13f930646d78051f2589643cb0ef76f3859176d40dd0152c07820e18b2b2d575"
+  },
+  "inputs": {
+    "results/E198/report_artifact_manifest.json": "2aeab3a59a61bd6eb96f97d9bb1aa6ca30b01f32f01250962e08c985ba283503",
+    "results/E198/v1/validation.json": "29d551598a7311820c534ef7d3699fcfb996d51d4b22b40fda423551dea58061",
+    "results/E198/v1/endpoint_outputs.jsonl": "8e87ca10a90ff92786b1cad1e0f854c30150ecd92d97573518628b35675d0bd5",
+    "results/E198/v1/metrics.json": "31f36973b43858de0b5b206268d4000dc1b272040e9fa0bac87e2df8946034e3",
+    "results/E198/v1/subset_metrics.json": "1a1fdbcb841a3f3825dbd76eecf968c81cab741e2d07bc58bc708f15e0fc3b38",
+    "results/E198/v1/background_totals.json": "425424817f8a0783952fece2e124e921b6e4e533cdd07b2127f45a3613513ff8",
+    "results/E195/report_artifact_manifest.json": "3dd95a71bfb2e93fd6b8fddd4caeeff20b166984e846bfe39ba748904fc8646c",
+    "results/E195/v1/validation.json": "1b307432b609e7ec8560247e240e66d743c3636fa434e64b95cc24f1955fabbc",
+    "results/E195/v1/attributions.jsonl.gz": "029122b7bc22e11f442a6723c782ad7b7e47c7376736fb031a61a9e0e514a0f3",
+    "results/E195/v1/attribution_summary.json": "7d5191e82f64277b4fa327524e9f264d0a4b5101f64aa7cebdaf58abba1524b5",
+    "results/E147/report_artifact_manifest.json": "e9604973b66e64637a87ead4f1e04e733feb46a06853f0f66eff349bb2ec1848"
+  },
+  "fixture_modules": [
+    "tests.test_optimal_edit_attribution",
+    "tests.test_edit_attribution_summary",
+    "tests.test_E206_context_attribution"
+  ],
+  "fixture_tests": 23,
+  "registered_before_context_endpoint_attributions": true,
+  "adaptive_after_E198_metrics": true,
+  "all225smallpairs_qualify_before_FIT_attribution": true,
+  "endpoint_rows": 2048,
+  "exact_old_near_records": 1024,
+  "context_predicates": 3,
+  "uniform_optimal_means_not_physical_posterior": true,
+  "CAL_FINAL_native_exposure": false,
+  "prior_unique_hash_checks": 16586
+}

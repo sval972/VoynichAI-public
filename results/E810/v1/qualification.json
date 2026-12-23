@@ -1,0 +1,72 @@
+{
+  "utc": "2026-10-17T16:20:09.030928+00:00",
+  "status": "PASS",
+  "cases": [
+    "selection-valid",
+    "selection-1",
+    "selection-2",
+    "selection-3",
+    "selection-4",
+    "selection-5",
+    "selection-6",
+    "selection-7",
+    "selection-8",
+    "selection-structure-9",
+    "selection-structure-10",
+    "selection-structure-11",
+    "selection-structure-12",
+    "selection-structure-13",
+    "annotation-valid",
+    "sequence-valid",
+    "annotation-path",
+    "annotation-view_status",
+    "annotation-repeated_known_development",
+    "annotation-observations",
+    "annotation-inferences",
+    "annotation-unknowns",
+    "annotation-transcriptions",
+    "annotation-transcriptions",
+    "annotation-transcriptions",
+    "stopped-PARTIAL",
+    "missing-stop-PARTIAL",
+    "stopped-UNREADABLE",
+    "missing-stop-UNREADABLE",
+    "stopped-TRUNCATED",
+    "missing-stop-TRUNCATED",
+    "pending-intent",
+    "unfinished-complete",
+    "later-after-stop",
+    "wrong-time",
+    "wrong-page-order",
+    "owned-exclusive-before-launch"
+  ],
+  "case_count": 37,
+  "stage_cases": [
+    {
+      "mode": "complete",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_source_or_actual_view": true
+    },
+    {
+      "mode": "stopped",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_source_or_actual_view": true
+    },
+    {
+      "mode": "pending",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_source_or_actual_view": true
+    },
+    {
+      "mode": "post-stop",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_source_or_actual_view": true
+    }
+  ],
+  "owned_process_cases": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "no_source_body_or_actual_image_views": true
+}

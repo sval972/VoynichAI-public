@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-10-02T03:16:31.790141+00:00",
+  "runner_sha256": "afb32b6233bec7d84d69380d9da48e2eb58a4ac9bc86a1ecde2391bc0b39a87c",
+  "prediction_pass": true,
+  "decisions": 180,
+  "per_level": {
+    "L0": 0,
+    "L1": 40,
+    "L2": 60
+  },
+  "decisions_per_level": 60,
+  "all_candidates_and_directions_equal": true,
+  "toy_fixed_core_key_completions": 720,
+  "all_levels_are_predeclared_hypothetical_rules": true,
+  "main_holdout_used": false,
+  "sign_merge_accepted": false,
+  "phonetic_mapping": false,
+  "botanical_identity": false
+}

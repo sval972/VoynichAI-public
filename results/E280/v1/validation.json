@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/E280_independent_support.py": "8ed9170b231856c5601b6a2ec83aa1f5a8d95cf4b069895ae9a3e9216e5d5ba6",
+    "tools/verify_E280_wildcard_training_census.py": "4c2b7cb1fa748131393c35e54a0261abddf960fd58a65820de6b020598d24082",
+    "tools/register_E280_audit.py": "253e8db5c4a4e37708c3982ee8477e7603e61ae1093957cc8f4866ba127fb877"
+  },
+  "source_selection_occurrences": 500,
+  "complete_candidate_sets": 400,
+  "full_lexicon_membership_checks": 4772314,
+  "candidate_prior_checks": 129788,
+  "independent_recognizer_fixture_checks": 4584,
+  "prior_unique_hash_checks": 33555,
+  "operational_predictions": {
+    "all_400_groups_complete_without_limits": true,
+    "all_selected_training_observations_supported": true,
+    "candidate_budget_max10000_total500000": false
+  },
+  "no_producer_channel_or_trie_in_reference": true,
+  "seconds": 72.70723569999973
+}

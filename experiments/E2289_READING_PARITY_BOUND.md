@@ -1,0 +1,17 @@
+# E2289 | How many joined line tails contradict even a different sign code for every leaf group?
+
+Cycle 36 blocks 3–4. E2288 learned a productive conversion with incomplete coverage. Its errors alone cannot distinguish imperfect learning from a structural impossibility. E2262 established failure on one selected line and its neighbors for nonempty replacements. This test addresses prevalence elsewhere, allows silent signs, removes every internal space and allows any permutation of output characters. It uses no selected word pairs or fitted conversion. The alternative is that line-specific spelling, transcription decisions or disagreement in the retained span can alter sign counts beyond a fixed code.
+
+## Admissions
+
+One new producer and auditor pass per file on the four E2288 derived TRAIN inputs at their same exact checksums. E2289_history_0 through _3 returned UNKNOWN. Manual E005, E2235, E2261–62, E2265–67, E2286 and E2288 establish reused source identities and closures. Reuse the pure E2288 strict projection and f111r.14 mask. Use all shared eligible identities for FSG/ZL and FSG/IT separately. The original leading word has already been removed from each reading. The claim concerns only those retained spans. No physical image, raw transcription, old pass, protected material or new external access.
+
+## Certificate and decision
+
+Represent a line by the odd/even count of each FSG sign. Append a constant 1, permitting even an arbitrary fixed parity offset. For EVA keep the odd/even count of each letter. Any deterministic expansion implies a binary linear map X to Y on these augmented inputs. If a packet has k more independent columns in [X,Y] than X alone, every such map must miss at least k distinct lines. Indeed [X,XM] has rank rank(X), and adding a residual supported on e nonzero rows increases rank by at most e. Silent letters, arbitrary expansion lengths, symbol mergers and internal reordering all obey the necessary condition.
+
+Sum the floors for disjoint packets. The strongest of several valid partitions is still a deterministic lower bound. Try sorted group/page/locus order and two seed-fixed shuffles, contiguous blocks of 24, 40, 64, 96 or all lines. Allow separate maps and offsets per group by taking a separate sum in each group. Also compute a pooled bound and retain the stronger valid floor for a single common map. The auditor computes parities by counting and independently transposes each winning packet to verify ranks and disjoint memberships. Save all winning packet line identities and ranks.
+
+Primary ALL, secondary equal-count and unequal-count strata assessed on their own. A distributed constraint requires at least 100 lines, eight groups individually forcing errors, and a lower bound above 5% of lines both overall and after deleting any one group. Require both comparisons for a shared result. Smaller nonzero floors still refute perfection in the exact cohort. Zero floor is unresolved because parity cannot detect every disagreement. No probability claim, language transport or physical truth follows. Distinct readings share a manuscript and editorial history.
+
+Three tests include brute-force enumeration of all applicable maps on small cases, group-specific codes, silent signs, reordering and a changing code. Two end-to-end invented rehearsals (stationary and opaque) gave the expected contrary decisions in both phases. Estimate under a minute per phase locally and under 5 MiB output. Checkpoint per reading. Five-minute phase cap at a checkpoint, preserve original partials and admissions.

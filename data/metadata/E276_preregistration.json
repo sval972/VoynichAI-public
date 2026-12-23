@@ -1,0 +1,21 @@
+{
+  "experiment": "E276",
+  "frozen_utc": "2026-10-04T22:52:44.686796+00:00",
+  "protocol": "experiments/E276_ranked_similarity_order_protocol_v1.md",
+  "sha256": "089f2b24427508a7e169cf95b4250af6d4a5c48d7b43a3c206851fa5df6033eb",
+  "code": {
+    "tools/register_E276_ranked_similarity_order.py": "da989daa99c27da6402c3a2bb6cad14f26602e7941f97519a7a574704fb713f9",
+    "tools/run_E276_ranked_similarity_order.py": "2695b300daa5c81005beb72e67b4e36a81e21442244aa2b762dbdfe803e01737",
+    "tools/E276_control_spec.py": "9107d67042b0a82feb97ecf12e17ef2141c6ffa3b7c4bdd763bb859345f09cf6",
+    "src/statistics/ranked_page_similarity.py": "4137c2fcc86867bdc855d9f6ec21a5ac2493118676ee56e3df46dcb0859dee14",
+    "tests/test_ranked_page_similarity.py": "2dcded31794bdf36467fa8c61c2a7132367a233fbb05ea019e953a66c8354ec9"
+  },
+  "inputs": {
+    "reports/LR021_DYNAMIC_COPYING_METHODS_REVIEW.md": "cc5a7117d285bd4cd46d085f4b27d16bb397517bc9edc430f4ff5ccfc3c2c146",
+    "results/LR021/report_artifact_manifest.json": "cf56a0373e122006d70da31ade01b0ca1bfff1178ff8e8f4231d1362b03eb666",
+    "reports/E224_FIXED_RULE_DRIFT_CONTROL_REPORT.md": "4cde3db1e3ad06760cdefbe4627e4e22b8c8d7c2380c0b1d55a94d2d05edc312"
+  },
+  "before_generated_enumeration": true,
+  "generated_only_no_native": true,
+  "prior_unique_hash_checks": 33395
+}

@@ -1,0 +1,7 @@
+# E455 — Frozen whole-page processed→viewer geometry
+
+After E454 source audit before outputs. Source E454 whole_uv_candidate.jpg and target E436 raw_candidate.jpg, bothRGB2412×2375, TRAINf85_f86. Source RGB→Pillow L→255−L; target ordinary L; longest1536 working resize, same qualified E447preprocessor. Standard E441/E446 affine estimator (not E453masked detector), all settings/gates unchanged, no image/threshold sweep.
+
+N1:8affine+5preprocessor/frame fixtures pass; source/runtime/pixels/roles exact. N2: all primary gates plus fixed cyclic-offset1 median gap>=20working pixels. N3: all13arrays and working pixels exactly replay, independently scalar grids/residuals/quantiles/determinants/pixel-center-original frame composition<=1e-10. Fits bound before checks/completed outputs before audit. N4 separate documentary identity prediction: accepted map moves none of nine original probes x(0,1205.5,2411)×y(0,1187,2374) by>2viewerpixels. If accepted nonidentity, N4fails but retain checked map; if refused, N4UNKNOWN. Never transfer by dimensions alone.
+
+No image views, tracing/annotation transfer/class/transcription/protected values, source/corpus/model edits or image processing provenance/physicalUV truth claim. Same-image processing and original scan/date history remain unknown. ExpectedCPU producer/audit<1minute each, maximum300seconds, <20MB/<1GBRAM, physical disk guard. No GPU/Azure/network/contact/publication/reset. Later P1reference→wholeprocessed check separately registered, old failed raw-reference→original maps preserved.

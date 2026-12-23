@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "0aaa8f7f5dbb5e4fa0a77de53ce4b4796443f6c5a22e42ef66d7d68948a9a085",
+  "numeric_metric_cells": 60,
+  "support_table_cells": 20,
+  "table_rows": 16,
+  "figure_points_verified": 24
+}

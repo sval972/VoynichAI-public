@@ -1,0 +1,28 @@
+{
+  "bindings": {
+    "data/metadata/E1361_exposure_and_closure.json": "ed4e8037a17d5d0d99c08cb693828ad36a58bc4aaa360a901f9794fe885642ca",
+    "experiments/E1364_MARKED_RUN_BREAK_LENGTH_PROTOCOL.md": "b7e95a97bd8821ce5077c451d95e707737282e8f44dd9a7d2f5c42d9746860ee",
+    "results/E1108/manifest.json": "8c21aa1ee09840135fd8c647cb4ed08a59344d726a69d7c5999486c74a35334a",
+    "tools/E1361.py": "5246db34dabbcb196e2ece91d9b3a9311623b0450ff1ff417a84358d3dbe9da8",
+    "tools/E1362.py": "002df04e72e495dd3b169da0eec84e93421305646ab6e73a8538c80bdc85ee5b",
+    "tools/E1364.py": "4171dc31ca91ad49630df42267be676d8073a4bbfc5675a4ff05256b9d847586",
+    "tools/audit_E1108.py": "04e88afd0adc9fa74cfe87f9bd5e7d4b13ff2a233d5200499a32eef839e36921"
+  },
+  "lane": "adaptive derived TRAIN run-end shortening",
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1108/v1/IT_EVA/boundary_eligibility.json.gz": "5029b62c5fefc9bbe003c1f3f3be78e14fd224b632c1d5e48d3c5ae7f1bc582f",
+      "results/E1108/v1/ZL_EVA/boundary_eligibility.json.gz": "3af43aa9af5f12f5ca2611231292930cd92af6f89715e604277bf11d8dcaca30",
+      "results/E1361/auditor.json.gz": "093aa8f8383398bcc6c3cbf7a78f930a8304cf499167b2d32d683bf542d71e90"
+    },
+    "producer": {
+      "results/E1108/v1/IT_EVA/boundary_eligibility.json.gz": "5029b62c5fefc9bbe003c1f3f3be78e14fd224b632c1d5e48d3c5ae7f1bc582f",
+      "results/E1108/v1/ZL_EVA/boundary_eligibility.json.gz": "3af43aa9af5f12f5ca2611231292930cd92af6f89715e604277bf11d8dcaca30",
+      "results/E1361/producer.json.gz": "e861526991854aef5df1e165cc6be5f9bc84f9fa195c26cd8d9254c40a9847ad"
+    }
+  },
+  "study": "E1364",
+  "wall_seconds_per_phase": 60
+}

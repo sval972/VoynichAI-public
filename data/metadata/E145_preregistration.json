@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-02T05:35:54.890912+00:00",
+  "protocol": "experiments/E145_line_ctc_protocol_v1.md",
+  "sha256": "f9311504a027707c5d3a6cfbdf8a59504b7a2a05df6aaf51362ed572c91fcb84",
+  "inputs": {
+    "results/E144/report_artifact_manifest.json": "f02df18bb6655a64e25a182f62714a1423dc869935b3072edf3baf8bc3664c4a",
+    "results/E143/v1/line_contract.json": "2326fd7f78a07733cc14fa81c156ba4852538608465e5e0dee85e3cabd4b4c75",
+    "data/raw/E083_sources/biblia_sample1.xml": "6626aeeec445ad4eeffefdd8047a16d4766890646b978506ee4ebeede4c3db6e",
+    "data/raw/E083_sources/biblia_sample1.jpg": "a7fd979b2573ecf539389b05e1291b6fb61da1a27b8b6574dae1540122326bd5",
+    "results/E142/v1/source_polygons.json": "9a67f96c482fa1dc3e3e33ab4ae54a57c91438adf9db3f3d09d405fc7162d1d0"
+  },
+  "code": {
+    "src/imaging/line_ctc_control.py": "29c58abc10529bd83312aa3bb0032c6b06fc73b1f4f47b5bad394219b0cbdec2",
+    "tests/test_line_ctc_control.py": "12bf9446ef8289c71b4626eac38c9c2034e169874355b1f7bbaf56edce3d336c",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/qualified_lines.py": "22e323d8347a6fe5c5b8f8ced3037dc32d657cff445e3a5dba7c330ac0dbacae",
+    "tools/run_line_ctc_control.py": "a71f9cd89eca18fd6a0306c1cee74dd261fefb06242fe41bbb7e14b4af15721c"
+  },
+  "prior_unique_hash_checks": 9333,
+  "primary": "paired full-budget development errors below mispaired and blank, with paired fit improvement",
+  "epochs": 60,
+  "fit": 19,
+  "development": 23,
+  "seed": 20261002,
+  "wall_cap_seconds": 600,
+  "CPU_only": true,
+  "new_native_data": false,
+  "glyph_truth_certified": false
+}

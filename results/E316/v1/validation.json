@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all64_exact_tiny_joins_and_four_fixtures_valid": true,
+    "all_four_historical_source_mode_and_reference_joins_valid": true,
+    "both_nonempty_model_maximum_word_posteriors_below_half": true,
+    "operational_300seconds_512MiB": true
+  },
+  "joint_diagnostic_pass": true,
+  "tiny_cases": 64,
+  "historical_cases": 4,
+  "scientific_fixtures": 4,
+  "independent_source_kernel_candidate_paths_and_probability_joins": true,
+  "no_producer_join_mode_or_source_import": true,
+  "approximate_model_conditional_not_semantic_confidence": true,
+  "numerical_seconds": 7.323869400002877,
+  "prior_unique_hash_checks": 35199,
+  "total_seconds": 49.19515620000311
+}

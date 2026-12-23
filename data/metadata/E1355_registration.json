@@ -1,0 +1,31 @@
+{
+  "bindings": {
+    "data/metadata/E1354_exposure_and_closure.json": "5e3da729c92cafc111768c23c9081b4df14b1925857701695cb0b18d7506517d",
+    "data/metadata/E1354_registration.json": "8b43d68342f88c91173b5a29bccbc9cc289d4605c8d944123a62567a93ae3ab4",
+    "data/metadata/E1355_IT_EVA_source_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1355_ZL_EVA_source_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1355_FIRST_ORDER_CONCENTRATION_PROTOCOL.md": "95f39b672c535f58b79112b938fa497a53e42d6a534af4fd1542001e963cb466",
+    "src/statistics/local_composition_phrase.py": "6708eef1a7ffcbcf223497abf8384f303dd8c7c841b4060bcc9102a266054bbe",
+    "src/statistics/local_composition_position.py": "3dc451d4ead6a04d8c6d5fe28b9dccb4ca0e52361bfe428dd3e171aada08d1eb",
+    "src/statistics/local_typeclass.py": "6ddd7e80a34d68552fd4649d424039146b83770da8f21de2d6992da7c3fb43bd",
+    "tests/test_E1355.py": "ca483029bf5f88aa0bd987123fe4f0a594013f00f82f31bfc9e2dec43ef6beec",
+    "tools/E1137_typeclass_oracle.py": "54dea77bb307705b9a7399bc897111ec51935c02b58d0e131f119ac397e6428d",
+    "tools/E1347.py": "19d5fb1f8bedd212c35079b6be07bc3c3c35ea46afc498135945c529939e9e76",
+    "tools/E1350.py": "19b6ccf596c0fcd1912e6333bbcb08a0876af84c7f0c664d1286acadd8dc900b",
+    "tools/E1354.py": "42338872a884f20d525c4ca40d5b197be1ac89169b216c3eb1bbc074b395a9c3",
+    "tools/E1355.py": "a5f3ab9308ba9f3e62405638aa136b851a1b5ff563bb4ffb8e87908c78b90766"
+  },
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "scientific_checks": 88,
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+    "results/E1354/producer.json.gz": "41dcfd6caba1f1ad4a84494efc3d2caa6c11e107a4ec9c75655ad8dfce42b9b9"
+  },
+  "status": "FROZEN_BEFORE_FIRST_ORDER_TRAIN_GENERATION",
+  "study": "E1355"
+}

@@ -1,0 +1,1 @@
+Internal addendum audited, unsubmitted and unpublished. No native reading, language, sounds or meanings established. Human responsibility/authorship, novelty, source redistribution and external review unresolved.

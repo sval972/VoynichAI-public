@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('tools/register_E162_execution_v2.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("'results/E162/v1/failure.json',", "'results/E162/v1/failure.json','results/E162/v1/interrupted_summary.json','results/E162/v1/checkpoints/round_440.npz','results/E162/v1/empty_training_ledger.jsonl','results/E162/v1/training_rounds.json','tools/verify_E162_saved_prefix.py',");p.write_text(s,encoding='utf-8')

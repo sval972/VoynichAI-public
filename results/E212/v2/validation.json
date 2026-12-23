@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "verifier_sha256": "a756f540c297ce7aa47cd57e46480ad17a45a1c7d70c3782a196c9a0ee437f71",
+  "fixtures": 44,
+  "ID_roles_sourceprefixes_normalization_counts_weights_exact": true,
+  "messages": 94,
+  "original_encoder_replays": 188,
+  "RNG_trace_entries_exact": 29817,
+  "outputs_all_fields_exact": 1504,
+  "strata_exact": 64,
+  "gates_exact": true,
+  "shared_qualified_E211_graph_arithmetic": true,
+  "shared_qualified_AST_source_extraction": true,
+  "independent_model_counts_and_weights_and_random_stream_and_distance": true,
+  "prior_unique_hash_checks": 16767,
+  "seconds": 537.4523165999999
+}

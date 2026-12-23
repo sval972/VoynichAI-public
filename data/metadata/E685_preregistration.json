@@ -1,0 +1,45 @@
+{
+  "utc": "2026-10-15T21:01:33.889357+00:00",
+  "bindings": {
+    "experiments/E685_DISTINCT_STRING_UNCERTAINTY_PROTOCOL.md": "1e88d3cd1a19e184e0e10e1752f252feb3fc4a267f5441aa176dde870a1326f6",
+    "tools/register_E685_uncertainty.py": "ba17deb9fc1edc053d48cfc5b686fb6cfe7ac22e22ab1bdcf809b0fe93becac3",
+    "results/E684/report_artifact_manifest.json": "0c2f99d7cb7341bf63bfa11098973539dadfb6e604f6ad5694bb1eece27c4d5a",
+    "results/E684/v1/MODELS/frozen_count_models.json": "e1c9a54ea8ed91e44921bf537ce417ba43b97c3ea7721165e97c14d0820339f5",
+    "results/E684/v1/PREDICTIONS/all_model_predictions.jsonl": "65193afc7461adefdaca382eb52d6e9384d1233efb054fddef943e63ba004818",
+    "results/E684/v1/EVALUATION/all_prediction_evaluations.jsonl.gz": "1406242587112a1d6197cd10d1d5bff137578b204eb3bd121f2a3354621a9b11",
+    "results/E684/v1/TRAIN_INPUT/all_source_row_roles.json": "2a7b741aad976877340400f6208a85cf59e72cbfbaafdc0ba9566b089ec87db6",
+    "results/E683/v1/SOURCE/all_body_line_lattices.jsonl.gz": "5c5583f2d0d1755b2b409f9ce4f9af13dff1bc84f256ad01bc2757493260b395",
+    "results/E683/v1/EVALUATION/all_target_comparisons.jsonl.gz": "c56b2a1df01c742c9baf4e5823174198f2345586543356545338d36f8643f450",
+    "tools/E684_independent_prior.py": "9c0430e362ef8205abbc811ebd723dddb03aa8ca1be807a20db562c71aebf544",
+    "tools/E684_reverse_prior_oracle.py": "c1844174a8a344379e92ffcd76fbddf36e298c40e8da6afc9fd0fd6fd778f06c",
+    "tools/E678_independent_supplied.py": "a7c679ec4ae81acd5d288297026387f9663e4b36149d7e971886f8a97b93af25"
+  },
+  "before_new_uncertainty_or_character_error_outputs": true,
+  "post_E684_exploratory": true,
+  "work_role": "AUTHENTIC_CIPHER_CONTROL_DEVELOPMENT_ENTIRE_WORK",
+  "qualification_cases": 1024,
+  "seed": 685,
+  "thresholds": [
+    [
+      9,
+      10
+    ],
+    [
+      99,
+      100
+    ],
+    [
+      999,
+      1000
+    ],
+    [
+      9999,
+      10000
+    ]
+  ],
+  "max_product_states": 100000,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E685_STOP_AFTER_CURRENT_LINE",
+  "close_supplied_prior_diagnostic_cycle_afterward": true
+}

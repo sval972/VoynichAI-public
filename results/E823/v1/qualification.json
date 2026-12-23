@@ -1,0 +1,47 @@
+{
+  "utc": "2026-10-19T02:40:21.801482+00:00",
+  "status": "PASS",
+  "check_count": 28,
+  "checks": [
+    "exact-four-spans",
+    "conflicting-relation",
+    "synthetic-single-valued-u",
+    "synthetic-single-valued-i",
+    "invalid-premise-0",
+    "invalid-premise-1",
+    "invalid-premise-2",
+    "invalid-premise-3",
+    "invalid-premise-4",
+    "invalid-premise-5",
+    "invalid-premise-6",
+    "invalid-premise-7",
+    "case-schema-0-span[True, 3]",
+    "case-schema-0-span[0, 1]",
+    "case-schema-0-required_vowela",
+    "case-schema-0-literal_indexFalse",
+    "case-schema-1-span[True, 3]",
+    "case-schema-1-span[0, 1]",
+    "case-schema-1-required_vowela",
+    "case-schema-1-literal_indexFalse",
+    "case-schema-2-span[True, 3]",
+    "case-schema-2-span[0, 1]",
+    "case-schema-2-required_vowela",
+    "case-schema-2-literal_indexFalse",
+    "case-schema-3-span[True, 3]",
+    "case-schema-3-span[0, 1]",
+    "case-schema-3-required_vowela",
+    "case-schema-3-literal_indexFalse"
+  ],
+  "real_process_cases": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "actual_subprocess_stages": [
+    "valid",
+    "bad-source",
+    "tampered-output"
+  ],
+  "known_premise_strings_copied_into_synthetic_fixture": true,
+  "no_actual_source_record_body_parsed": true
+}

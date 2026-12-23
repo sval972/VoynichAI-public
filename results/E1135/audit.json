@@ -1,0 +1,13 @@
+{
+  "audit": "PASS",
+  "outcome": "SHARED_COUNT_TRANSPORT_SUPPORTED",
+  "seconds": 0.367522899992764,
+  "new_auditor_source_passes": 2,
+  "projected_lines": 1009,
+  "groups_checked": 34,
+  "max_count_log_residual": 4.831690603168681e-12,
+  "max_gain_bits_residual": 1.1681322575896047e-11,
+  "wordbody_parsed": false,
+  "original_fullsource_audit": false,
+  "independent_prefix_counter_and_Fraction_ensemble": true
+}

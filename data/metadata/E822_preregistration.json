@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-19T02:27:32.024364+00:00",
+  "before_implementation_source_geometry_or_pixels": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "source_bytes": 67216752,
+  "source_pages": 105,
+  "fixed_PDF_pages": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "ranges": [
+    [
+      21,
+      24
+    ],
+    [
+      25,
+      28
+    ]
+  ],
+  "DPI": 216,
+  "bindings": {
+    "experiments/E822_WILLIS_OMISSION_RULES_PROTOCOL.md": "f9442d5e1fe8624cef8a9861ee038ffd462a6ec5f9cdfc2d7146bc3ccc985076",
+    "logs/source_history_lookups/E822_omission_v1.json": "5d246fd349699eb2d2df04d9d93663752c048858cb93494af9fe5285802e2f75",
+    "logs/source_history_lookups/E822_manual_history_v1.json": "10346a3821391b57a2a6001806f5c1ae5f839512ba3d30e5a37bc63d9f99c964",
+    "tools/prepare_E822_registration.py": "c09613c8669298b015dacb97d55493227e3ec1bb5c20579b34a327732a803865"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "cases": 4,
+  "scientific_fixtures": 10,
+  "EM_updates_each": 60,
+  "checkpoint_cuts": [
+    7,
+    23,
+    60
+  ],
+  "all_execution_fields_equal_exactly": true,
+  "source_free_only": true,
+  "qualification_requires_independent_audit": true,
+  "seconds": 2.4525517000001855
+}

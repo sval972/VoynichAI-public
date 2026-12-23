@@ -1,0 +1,18 @@
+{
+  "frozen_utc": "2026-10-14T10:42:47.481891+00:00",
+  "bindings": {
+    "experiments/E544_EXACT_DECODED_PIXEL_CROP_PROTOCOL.md": "34dea25d8e2fc4934d7436d33fd0011eebe8cf04c3ce1c47c9cc782d73dfa572",
+    "src/imaging/exact_tiff_crop.py": "292cd56fe797d7373d5625ace4e50b5fa5f1466099c9901bf8553309b18e4672",
+    "tests/test_exact_tiff_crop.py": "9745ec57285b33824c54581b7cb94d9b2a90032fab23cdb2b315939eefda188c",
+    "tools/register_E544_crops.py": "aa3dd8b9526ceed82a907da913a836b5028b731bb45359b30fef0a03b20fb831",
+    "tools/run_E544_crops.py": "c10b05f097dcb355331eb5bfb82202cf0f1481e5bd4e9ad99c00db6fe8f46e56",
+    "tools/verify_E544_crops.py": "5ceee4938e9328d458fabfb14412d7b5781fc3120dd631bca1f60b6aabd1f794",
+    "src/imaging/raster_metadata_gate_v2.py": "ab85a5d9573c97bb7dca1e42ae3a4b81144fba3215cdfed5480aa63c4367db2b",
+    "results/E539/retention_validation.json": "8d65e316ad023ccc18460a8a13a4b7dc1f33bc6975d8e3bb2dba1772d4c2f7e8",
+    "results/E530/v2/frozen_first_future_raster_candidate.json": "607edbd3443a3c8ab4d18fb1bdeac67308d4baf0c9617ea7778ea8cfb611929b"
+  },
+  "fixtures": 12,
+  "source_frames": 64,
+  "integer_crops": 1600,
+  "no_native_source_or_new_views": true
+}

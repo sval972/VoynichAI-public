@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('tools/run_E199_terminal_allograph_transport.py');t=p.read_text(encoding='utf8');t=t.replace("assert sha(r['protocol'])==r['sha256'];old=", "assert sha(r['protocol'])==r['sha256'];qualification=load(O/'qualification_validation.json');assert qualification['status']=='pass' and qualification['verifier_sha256']==sha('tools/verify_E199_terminal_allograph_transport.py') and qualification['source_features_not_accessed'];old=");p.write_text(t,encoding='utf8')

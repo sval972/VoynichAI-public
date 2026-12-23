@@ -1,0 +1,25 @@
+{
+  "full_budget_completed": true,
+  "completed_rounds": 600,
+  "updates_per_arm": 38400,
+  "total_updates": 153600,
+  "new_unique_updates": 117760,
+  "new_weight_updates_this_execution": 0,
+  "outputs": 1376,
+  "tasks": 1376,
+  "balanced_sample_counts": {
+    "fit01": 4800,
+    "fit02": 4800,
+    "fit03": 4800,
+    "fit04": 4800
+  },
+  "primary_practice_prediction_pass": true,
+  "source_fit_prediction_pass": true,
+  "background_refusal_prediction_pass": false,
+  "primary_engineering_prediction_pass": false,
+  "CAL_source_CONTENT_or_pixels_parsed": false,
+  "FINAL_unselected_author_test_native_exposed": false,
+  "source_glyph_truth_certified": false,
+  "source_labels_changed": false,
+  "training_only": true
+}

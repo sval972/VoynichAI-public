@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "report_sha256": "36934a9532ef93817166628a6fafde3b96060d6cfe8d85d4d8ef2abfc186aea1",
+  "writer_sha256": "55a07d503d3390885b4c88f86cfe87067d059c129d0cf66c48d40f072f110118",
+  "fixtures": 18,
+  "base_cases": 18,
+  "renamings": 2160,
+  "figure_points": 12,
+  "half_probability_common_values": [
+    [
+      0.5,
+      0.5
+    ],
+    [
+      1.834962500721156,
+      1.25
+    ]
+  ],
+  "naive_cohort_difference_exact": [
+    -1,
+    6
+  ],
+  "all_six_registered_gates": true,
+  "plain_language": true,
+  "no_unexamined_paper_error_claim": true
+}

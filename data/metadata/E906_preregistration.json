@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-20T23:04:07.225879+00:00",
+  "protocol_path": "experiments/E906_SELECTED_ITEM_METADATA_PROTOCOL.md",
+  "URL": "https://archive.org/metadata/americanmedicina00mill",
+  "entity_cap": 4194304,
+  "request_timeout": 35,
+  "parser_timeout": 15,
+  "scope_storage_cap": 67108864,
+  "reviewed_network_execution_required": true,
+  "before_implementation_or_source": true,
+  "prediction": "At least one eligible original-PDF descriptor given valid selected-item metadata",
+  "prediction_unassessed_if_no_admitted_entity": true,
+  "bindings": {
+    "experiments/E906_SELECTED_ITEM_METADATA_PROTOCOL.md": "afc1f8c9e6bd5309f6f35d9425fa0bde01a711ff78c226833be2553e62354070",
+    "experiments/E906_design_brief.md": "bb489e612274713cf9799c01fdcfed86711555d437ec7224a7e95a1e4d143288",
+    "tools/register_E906.py": "e4de4f39475856387e65e3c0eb5da743bc605ca04bc283ac24e1d6dafc798697",
+    "tools/prepare_E906_selected_item_OP.py": "69d0c089814c93d552061a5f74acb5ed07cb8abbdb84263cc208c22be0a03b2b",
+    "data/metadata/E906_selected_item_preparation.json": "a4b013ffd8ecbb27faf196421cee8415ccce82f0a3f6ed247cfc0c90118f8db0",
+    "data/metadata/E906_source_history.json": "1efccd34fbbef9c2c4d5797617187eeb0ca64f539ea62c21120e0a82a1b712a2",
+    "logs/resume_20261019_checkpoint_121.json": "a97232fc8c09dfae59590a648dbf4817b3c41cf38c9b8e22a668aec04c4b9d89",
+    "results/E905/v1/independent_audit.json": "0cbc003c8509409979c93c9e307c1ebf03f8373fcb722e659d73a815218b3c3d",
+    "results/E905/report_artifact_manifest.json": "bd7a663d45adfae20ce0bdbc2370643edb1311879ca66834ba660780a2f1f601",
+    "reports/E905_DISTINCT_REJECTION_CONTROL_SOURCE_REPORT.md": "d722957d4dd849836c7b17a625a50786b8c678d710f0166dc37879d5e8567cb4",
+    "reports/E904_WITHDRAWN_CLASS_REJECTION_REPORT.md": "5590d7dbdb7a2baa2cffb787ecce9d959b67509ab867ab33678b7fef1bd436e4",
+    "reports/LR160_SELECTED_BOTANICAL_ITEM_METADATA_REPORT.md": "7b72e48c8671379e4a51106950e626658cea91dfba5964825c6bcac4bcdcdd60",
+    "data/metadata/LR160_code_freeze.json": "cd759adacf78d09931330a7c7b0e43231cbcd2f0e6041706372de0350647885d",
+    "data/metadata/E905_code_freeze.json": "07a77467b793b02c525cc333cd6fc45d068a457072ce99e7ab1f7478079fda89",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

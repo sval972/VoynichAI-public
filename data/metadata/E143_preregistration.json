@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-10-02T05:26:40.917910+00:00",
+  "protocol": "experiments/E143_qualified_lines_protocol_v1.md",
+  "sha256": "b053dfce3d095e017af4e3e36a22c47a0393960d54005054f124e922fc0b3cea",
+  "inputs": {
+    "results/E142/report_artifact_manifest.json": "475ae7266e6844d98e53fdae3d05d50bfa80bbaa4310ee0b0db30d3be49fd1b1",
+    "data/raw/E083_sources/biblia_sample1.xml": "6626aeeec445ad4eeffefdd8047a16d4766890646b978506ee4ebeede4c3db6e",
+    "data/raw/E083_sources/biblia_sample1.jpg": "a7fd979b2573ecf539389b05e1291b6fb61da1a27b8b6574dae1540122326bd5",
+    "results/E141/v1/geometry.json": "24f4ee9fed617218a4bb1fd675e144570e3e52f2d0b412b63e39123eeebd6dde",
+    "results/E142/v1/source_polygons.json": "9a67f96c482fa1dc3e3e33ab4ae54a57c91438adf9db3f3d09d405fc7162d1d0",
+    "results/E142/v1/candidate_pair_intersections.json": "543da84760fa3a4ef8ee748850d4c88ef0276d3caf7e3bc68ccfa455659eb20b",
+    "results/E100/v1/lines.jsonl.gz": "bb5dfa7f852b6760a7e21a910eb06c3a91f3525114a906f3fe363a32d09f0572"
+  },
+  "code": {
+    "src/imaging/qualified_lines.py": "22e323d8347a6fe5c5b8f8ced3037dc32d657cff445e3a5dba7c330ac0dbacae",
+    "tests/test_qualified_lines.py": "0214633e1d557955c4f7b7b7a9a738087e4a632aeb0b015b065cd8accd862323",
+    "src/corpus/alto_markup.py": "3e92452a431f4cb515ccf014df4a5d2e06bd7b30c3f3236f879655f81f8dc09c",
+    "tools/run_qualified_lines.py": "7f6aea04aeae6ea209014976f5ec7e2f2f724e1bbfd7ba40e06316eb46c42250"
+  },
+  "prior_unique_hash_checks": 9285,
+  "primary": "two nonempty eligible components with exact exports and no cross-group source support",
+  "roles": {
+    "0": "fit",
+    "1": "development"
+  },
+  "glyph_truth_certified": false,
+  "new_native_data": false
+}

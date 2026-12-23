@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-17T08:58:46.211610+00:00",
+  "before_data": true,
+  "queries": [
+    "title:hermes AND date:1874 AND mediatype:texts",
+    "title:hermes AND title:philologie AND mediatype:texts"
+  ],
+  "max_GETs": 5,
+  "byte_cap": 4194304,
+  "bindings": {
+    "experiments/E782_HERMES_DATE_TITLE_COMPARISON_PROTOCOL.md": "39461d6a849345b7fb6533789a4d083a2cd56987765cbe5f5d2164e313dc1398",
+    "tools/register_E782.py": "f82e2b28b1009350857e1702b350d2ac14a8e5ed043f34a37025995b5b9e45ff",
+    "results/E781/report_artifact_manifest.json": "e7e16de388e4af8c9ef193e55b81cf2e5407252d376a2cf429a850a07a867823",
+    "results/E781/v1/run/00_analysis.json": "772dc8d84d5de0da51eca8b9a239b6e3c5b75974e419694967b65e6af8733ecf",
+    "tools/E781_contract.py": "6ce302017eefc94ae60664e1de704070ea159bd96db91527cdd015f542c09123",
+    "tools/E781_reference.py": "fc64fdbff34ec18592867d5da072cfe88cd118f0d45e82c694a1e52041692184",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all692_approximate_probabilities_moments_and_counters_within_frozen_tolerances": true,
+    "all254_source_boundaries_and_conservation": true,
+    "all52_supported_scores_and_two_extreme_positive_support_controls": true,
+    "all14_fixtures_and_operational_300seconds_1GiB": true
+  },
+  "joint_numerical_qualification_pass": true,
+  "complete_observations": 692,
+  "original_probability_terms": 70048,
+  "labelled_writing_paths": 8312,
+  "moment_entries": 6386,
+  "source_boundary_words": 254,
+  "scientific_fixtures": 14,
+  "supported_score_checks": 52,
+  "underflow_support_cases": 2,
+  "maximum_log_error": 1.2434497875801753e-14,
+  "maximum_moment_error": 9.769962616701378e-15,
+  "maximum_score_error": 2.40076347690632e-10,
+  "no_log_producer_or_reverse_probability_import": true,
+  "no_certified_global_error_bound": true,
+  "prior_unique_hash_checks": 34807,
+  "numerical_seconds": 6.292123999999603,
+  "total_seconds": 44.99688249999599
+}

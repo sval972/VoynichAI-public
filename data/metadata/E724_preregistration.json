@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-16T16:25:29.364906+00:00",
+  "bindings": {
+    "experiments/E724_JUNCTION_LOCAL_SHAPE_PROTOCOL.md": "f116679d7283a82639a4668fa23684848f7a5501d6fc875c2a8f7081718c2138",
+    "tools/register_E724_junction_shape.py": "798e094fa1fc2ee926cb45fbadcd07e190d955ea7e2fddf633d60d8c9b8b1980",
+    "results/E723/v1/outer_token_pairs.jsonl.gz": "98dbae74d0ebc51754de023d3ab77a9b94007c92898c9c486b179e215d13f880",
+    "results/E723/v1/analysis_rows.jsonl.gz": "5c111b31cf52035c50758cbf6b8f3b25be325c85ce88c0c148547e21a5d79f34",
+    "results/E723/v1/block_dispositions.json": "a5c887470f699fa4823100f9256111f825a7b623348e197c47fe90cf6678edae",
+    "results/E723/v1/summary.json": "ad9f1eca0f944638304788be15236c94d032fa369a844cdf97e7f1faec28ce07",
+    "results/E723/v1/independent_audit.json": "11afc5923adf25661a3c4202d79af895620ea6209323f959b71ac1cac5ec8109",
+    "reports/E723_DCS_JUNCTION_PAIR_READINESS_REPORT.md": "6fa825a9cef7e8cb9a9b885fc37e861d2df02899c05cbd45fe848d470bbd462a",
+    "data/raw/E509_DCS_metadata/conllu_readme.md": "ad68b0d7f740eb9161df9eef694563da4fb7f4621489af74b68fec4096b72cc8"
+  },
+  "before_new_alignment_or_locality_outcomes": true,
+  "models": [
+    "ID",
+    "I1",
+    "I2",
+    "E1",
+    "E2",
+    "B1",
+    "B2",
+    "UNRESTRICTED"
+  ],
+  "max_cells_per_pair_model": 250000,
+  "fixture_questions": 17550,
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864,
+  "primary": "B2 global-min attainment for all complete unflagged pairs",
+  "direction": "supplied U components -> written outer FORM",
+  "no_native_or_protected": true
+}

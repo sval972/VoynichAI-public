@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-10-09T12:37:09.989837+00:00",
+  "bindings": {
+    "experiments/E441_SOURCE_FREE_FRAME_REGISTRATION_PROTOCOL.md": "fb79449f1d3d1517d170636a2fcf9f33485018e2549a035df141cf7990bd3da8",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tests/test_affine_frame_registration.py": "fdde18f992086085677f8582c972f459697a4e9313e00210344d45cfacf2df04",
+    "tools/E441_synthetic_frames.py": "7e569796d019c805ca77605fc5495d2bf0d837dc87c9f7ab448359173789f629",
+    "tools/run_E441_source_free_registration.py": "e25f1a4ca0cc8b267ad2fce79fe10f6198a0d69b4a9eea79c73446462bf1c8b0",
+    "tools/verify_E441_source_free_registration.py": "a8a61de256c06fc4f97c7a75316121c61c441c0de750e6dfa1a2b92ce02efe0f",
+    "tools/freeze_E441_outputs.py": "09547bcb03e91f01f2fbf005703cc7230ac9e7bb49d912b0d0bce413ede0fd02",
+    "tools/register_E441_source_free_registration.py": "6c755dcac7056f29e342c7b56e975bde4e008b80347667e35ce0b8a72f826a38",
+    "data/metadata/E441_OpenCV_runtime_v1.json": "4ff812889631d8d68103de1ffb6d71d5d5f33fe112dca402ca5677e1702a9e0e",
+    "literature/raw/E441_OpenCV_official_API_check.json": "1c9487dd3090f97a2febffb9592fc1136d29a3d7f332ce000b08de665d8ad506",
+    "logs/E441_pre_registration_fixture_original.py": "69265baf2615f6c0cefe8bc0e4bd3d33035e21c925253f532e3f9df9ae6dd298",
+    "logs/E441_pre_registration_fixture_correction.md": "0880a7462f4398d5fd5352e048788550106faf53cb575aa582825434ba9e4f3f",
+    "results/E440/retention_validation.json": "34295697b2503d5fe94534c5da9d9503f06c54b44f797416134128df3148ada5",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "cases": [
+    "positive_affine1",
+    "positive_affine2",
+    "negative_blank",
+    "negative_unrelated",
+    "negative_repeating"
+  ],
+  "source_free_only": true,
+  "maximum_seconds": 300,
+  "maximum_image_views": 0,
+  "positive_true_max_displacement_limit": 2,
+  "independent_scalar_tolerance": 1e-10
+}

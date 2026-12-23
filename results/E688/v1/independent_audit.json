@@ -1,0 +1,16 @@
+{
+  "all_complete": true,
+  "qualification_questions": 749952,
+  "defined": 693216,
+  "undefined": 56736,
+  "proper_power_native_rows": 24,
+  "native_questions": 12096,
+  "operator_cells": 4032,
+  "all_108_cache_languages_independently_enumerated": true,
+  "source_resource_words": 50861,
+  "all_shape_edges_and_zero_certificates_checked": true,
+  "baseline_power_parity_checked": true,
+  "non_power_neighbor_cells": 60,
+  "no_producer_shape_or_decoder_imports": true,
+  "no_global_common_key_or_predecessor_claim": true
+}

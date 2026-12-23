@@ -1,0 +1,33 @@
+{
+  "gates": {
+    "all192_integer_comparisons_exact": true,
+    "all_lambda_one_old_relations_exact": true,
+    "all_equal_length_rankings_invariant": true,
+    "conditional_model_rows_normalize_exactly": true,
+    "constructed_mode_reversal_exact": true,
+    "invalid_and_scaling_law_fixtures": true
+  },
+  "joint_scaling_qualification": true,
+  "frozen_candidates": 64,
+  "comparisons": 192,
+  "equal_length_comparisons": 114,
+  "relations_changed_from_base": 26,
+  "conditional_row_checks": [
+    {
+      "model": "LA",
+      "start_rows": 1,
+      "pair_rows": 23,
+      "triple_rows": 529,
+      "all_conditional_row_sums_exact_one": true
+    },
+    {
+      "model": "EN",
+      "start_rows": 1,
+      "pair_rows": 23,
+      "triple_rows": 529,
+      "all_conditional_row_sums_exact_one": true
+    }
+  ],
+  "no_new_parse_or_global_ranking": true,
+  "no_probability_of_encoder_or_native_translation_claim": true
+}

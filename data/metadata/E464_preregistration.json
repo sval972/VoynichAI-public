@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-10-12T22:59:19.015881+00:00",
+  "bindings": {
+    "experiments/E464_STATIC_INDIC_CATALOG_ACQUISITION_PROTOCOL.md": "b372782f02978aa0ae015dcc90f2cf8fb033f98629dca5541b4075225ad73d21",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "tests/test_E464_capped_metadata.py": "04163b7ffa20dc5cfc8e87be59fa2734fb242a2c4f494acb53136f54b7248eac",
+    "tools/acquire_E464_indic_catalog.py": "98a226584feea98a3f1e8f7b67ddf9cfce5fefcf2fe2d101a5d836dc90dcf67f",
+    "tools/freeze_E464_catalog.py": "3a4276cfc03b163762fafed9ba5ab39bc9f871c60a783d4ff1a94cd94bae6268",
+    "tools/verify_E464_catalog.py": "9e44541003b834d854c07c8bf386aaf55f24c91bb14c12f126a9bcfc342cf2ee",
+    "tools/register_E464_catalog.py": "a8368c49fcde74b15dc57521ac2974aefeb69edac0da3a334d074a3c4a16840f",
+    "results/LR051/retention_validation.json": "835419cdeef64c091a51cc5f9b6f05f825ee872d4a7464cccbc90af3c675cbed",
+    "literature/raw/LR051_search_args_results.json": "49cc5bc33c094c8da0040b989e277a3b060ffb286e65f6eae7f9ce73c8e24184",
+    "literature/raw/LR051_open1_args_results.json": "7590c33e597b4547fa0421f73925194fa38ea33c548f70ab9cd9bf1969e43b29",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "url": "https://openn.library.upenn.edu/html/indic_contents.html",
+  "maximum_bytes": 3145728,
+  "maximum_seconds": 90,
+  "maximum_views": 0,
+  "reference_metadata_only": true
+}

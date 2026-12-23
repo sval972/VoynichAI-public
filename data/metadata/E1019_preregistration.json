@@ -1,0 +1,13 @@
+{
+  "utc": "2026-10-22T14:05:45.479303+00:00",
+  "primary_forecast": false,
+  "secondary_forecast": true,
+  "source_free": true,
+  "bindings": {
+    "experiments/E1019_COLLAPSED_AXIS_LIMIT_PROTOCOL.md": "f4aeae1463f8957060006688c0b6f084f3c2463bb861b295a7d7e7a8d33b06d0",
+    "reports/E1018_FULL_COHORT_MODEL_DOMAIN_REPORT.md": "4b20f39c00a469b92455aa8d835fa7020daab84b3db1d6493f04c792b141c757",
+    "results/E1018/v1/independent_audit.json": "b178b09894499d24bc7ff3108c5abe4dc5d9c43f2d04761bb595ac6bda9557c7",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1019_input_spec.json": "e57542d11dd2a623a3f86bd6fa0f06fdfbe5efa9f20ed5b3cccd6ee06edee3a6"
+  }
+}

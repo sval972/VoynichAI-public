@@ -1,0 +1,14 @@
+from pathlib import Path
+import sys,hashlib,ast
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import write,now
+old=R/'tools/checkpoint_selected_scopes_target1_v7_stream.py';raw=old.read_bytes();s=raw.decode('utf8')
+edits=[("len(prior['protocol_guard_exceptions'])in [13,14,15]","len(prior['protocol_guard_exceptions'])in [13,14,15,16]"),("scope in ['E870','E872','E884']","scope in ['E870','E872','E884','E899']"),("'E884':'PARTIAL_PRELAUNCH_FILESYSTEM_READINESS'","'E884':'PARTIAL_PRELAUNCH_FILESYSTEM_READINESS','E899':'PARTIAL_REQUEST_DEADLINE_MISSING_ACQUISITION_RECEIPT'"),("  for f in read('data/metadata/E870_inventory_code_freeze.json'", "  if scope=='E899':\n   assert scope not in exceptions and a['actual_HTTP_GET_count']is None and a['actual_network_bytes_received']is None and a['retained_entity_bytes']==0 and a['request_child_timed_out_and_reaped'];exceptions[scope]=a['P0'];assert all(not(R/p).exists()for p in a['original_missing_paths'])and list((R/'results/E899/v1/raw').iterdir())==[]\n  for f in read('data/metadata/E870_inventory_code_freeze.json'"),("'OP_E884_partial_final_v2' if scope=='E884' else 'OP_'+scope+'_final_v1'","'OP_E884_partial_final_v2' if scope=='E884' else 'OP_E899_partial_final_v1' if scope=='E899' else 'OP_'+scope+'_final_v1'"),("partial_count==15 and exceptions['E884']","partial_count==16 and exceptions['E899']=='PARTIAL_REQUEST_DEADLINE_MISSING_ACQUISITION_RECEIPT' and exceptions['E884']"),("+E884prelaunchfilesystem).","+E884prelaunchfilesystem+E899requestdeadline)."),("new_pre_source_original_pipeline_P0_partials=partial_count-11","legacy_additional_pre_source_original_pipeline_P0_partials=4,new_additional_original_pipeline_P0_partial_scopes=partial_count-11,E899_request_partial_not_classified_prelaunch=True")]
+for before,after in edits:
+ assert s.count(before)==1,before;s=s.replace(before,after,1)
+point=" notice='data/metadata/E847_reserved_group_public_exposure_notice_v1.json'"
+assert s.count(point)==1
+s=s.replace(point," if 'E899'in exceptions:\n  saved=read('data/metadata/E899_process_partial.json');assert all(not(R/p).exists()for p in saved['original_missing_paths'])and list((R/'results/E899/v1/raw').iterdir())==[]\n"+point,1)
+ast.parse(s);new='tools/checkpoint_selected_scopes_target1_v8_stream.py';(R/new).open('xb').write(s.encode('utf8'));assert old.read_bytes()==raw
+write('logs/checkpoint_v8_E899_extension_20261020.json',dict(utc=now(),old_path=old.relative_to(R).as_posix(),old_SHA256=hashlib.sha256(raw).hexdigest(),new_path=new,new_SHA256=hashlib.sha256(s.encode('utf8')).hexdigest(),old_source_unchanged=True,explicit_E899_partial_and_missing_originals=True,source_GET_and_network_bytes_remain_unknown=True,total_original_P0_partials=16,checkpoint_chronology_legacy_filename_series_preserved=True,no_scientific_result_or_holdout_change=True))
+print('Added checkpoint v8 for E899 request partial; exact v7 preserved')

@@ -1,0 +1,14 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../../EDITION.md)._
+
+# Masked design and calibration | 21 December 2026
+
+
+At a fixed offer encode the two sorted endings by the smaller one-hot minus the larger, then append 1. Multiply by earlier minus later site features (outer product). Use length one-hot clipped at 10, last sign one-hot, second word and row-final flags and (ordinal−1)/(slots−1). Append just the analogous interactions with the second-character one-hot difference for the extension. Site reversal negates both designs. Fit unweighted logistic regression to whether the smaller attaches earlier. No intercept or standardization. Minimize summed natural log loss plus λ times half squared norm. Discard only training-zero columns, mathematically forced to zero. Check maximum absolute gradient ≤1e−8. Use stable log losses.
+
+For each outer sheet fold, choose each model's λ among 1, 10 and 100 by four inner held folds. Pool the inner predictions, average within sheet then equally across all training sheets, tie to larger λ. Refit on all four. Reusing the same three-fold fit across the two possible withheld-fold orderings does not share any held labels. Use the original five folds in both readings.
+
+Generate independent choices per line in ascending full address string order from NumPy default_rng([20261221,8191,w,arm,i]), w=0 IT or 1 ZL, arm=0 coin, 1 layout or 2 planted, i=0…19. Label 1 when uniform < logistic(log odds). Coin log odds zero. Layout log odds twice the ordinal difference times the sorted-endings y-indicator difference. Add three times that ending indicator difference times the difference in indicators for the most common second character to plant the signal. Choose the latter once per masked design using both sites in differing pairs only, ties to earlier code point. It has no special feature in fitting. Report how many rows actually receive a log odds change. Expected oracle gain is Bernoulli KL in bits from signal to known layout averaged within sheets then equally. This compares two known laws, without estimating either.
+
+For each draw compute held loss in bits per choice by the same equal-sheet convention. Require gain ≥0.01, extension below one bit, and positive gain after dropping each single scored sheet (fixed fits). Both views separately need ≥16/20 planted calls and ≤1/20 calls in each rival. Describe trial fractions with 95% Wilson intervals conditional on this design. Do not pool readings. Preserve every result and stop before registration if any gate fails. The real-label branch would need a separate registry check and freeze first. No retuning.
+
+Run once after guard and tests via `python -I -B tools/attach_controls.py simulate`. Exclusive directory and exclusive per-arm receipts. Preserve partial output and hold if integrity fails.

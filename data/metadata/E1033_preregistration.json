@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-22T17:20:55.055858+00:00",
+  "primary_forecast": true,
+  "before_semantic_URL_scan": true,
+  "cached_exposed_prefix_only": true,
+  "closed_suffix_never_loaded": true,
+  "new_network_requests": 0,
+  "bindings": {
+    "data/metadata/E1002_exposure_log.json": "da36c9bef55afdfb27b44ca7de2de5e8765109febd1fbbe33461fb47ab7c0bc7",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1032_no_body_preservation_note.json": "18273a18ec56c8e1e8729214d32c98da3ee966563fd9cc13b90f5cb3a450bd51",
+    "data/metadata/E1033_README_namespace_history.json": "3aca5dddee8125dab7b3ed0a19beb10914878327e359031d0fef1dd2c0c5f954",
+    "data/metadata/E1033_input_spec.json": "0e1b5e0fdb6032aa9002cffaaf69ad0ac892699a0106c28658b7abb268c388e3",
+    "data/metadata/E1033_prefix_SHA_history.json": "0b607b860b8b47aed745cd52e5f52cf0fd81e103cb915dcfc579c81680fd367c",
+    "data/metadata/E1033_prefix_provenance_review.json": "dc7fe489a892ced4cdbd97ad4aaac6b6763b64819a54cfb5a8bfc146218ff64c",
+    "experiments/E1033_CACHED_PREFIX_PDF_LOCATOR_PROTOCOL.md": "545f0d3382a8d6284f5d29097ddd1b27f49b804912337de30e56a4a44c29db1d",
+    "reports/E1002_CHARACTER_CONTROL_DOCUMENTARY_REPORT.md": "b1d50a2f181c564d040e7bfc99e0dc3c3efa6b9d64005a0a8757dcd64c62ba2c",
+    "reports/E1014_CACHED_STROKE_CODE_LEAD_REPORT.md": "b75ba287da77497d44c5a864764ef6c40e005a51740ad82ebe6d6fdefeb8d3f9",
+    "reports/E1032_HEADER_REFUSAL_PLAIN_LANGUAGE_ADDENDUM.md": "e492cb6df3e7c87d9319bd3659efafaf3ee66f74939e33d6060d311809b08da5",
+    "reports/RESEARCH_DECISION_AFTER_E1032.md": "1de3da2e9e62f9bb6cf327da4009286ff49ef718d529b2050df3098a417c8781",
+    "results/E1002/report_artifact_manifest.json": "2e4fe7f4793ea9868e0f83a1bf59049205c22d59aa1ab84af0f330944ec8768c",
+    "results/E1002/v1/reading/return.json": "715bcdb701464cc565a28af110b3a6f8563111cfef76110440ce2ebece519a19",
+    "results/E1002/v1/run/A.json": "6be2c68fca3d8504aef00e008029fb5af41d06da5062ac6511723682b793ef38",
+    "results/E1002/v1/run/B.json": "41b8f40b0c60dfeb56f05a45ccdcb920f04914ac0096160505d2f4885a82ebfd"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-10-05T00:04:31.796664+00:00",
+  "protocol": "experiments/E280_wildcard_training_resource_protocol.md",
+  "sha256": "9b9d8d3b2796ff50ac9d644b20ed6241ed81513ca045df875c51be079a3d15bd",
+  "code": {
+    "tools/run_E280_wildcard_training_census.py": "c2705c85437e9b624bf03d2de42b3971b699411dc198b1f3eb033898105e66ff",
+    "tools/register_E280_wildcard_training_census.py": "2e74dadf587c4b06c6bba282e52e19ed1dae1c7353fecf5c268cd6c870b84955"
+  },
+  "inputs": {
+    "src/statistics/wildcard_abbreviation_channel.py": "6deb5148d9893a7fac1de9e4ca218fccb4d7bc8901d263bc02e5b8113c99168b",
+    "src/statistics/latent_abbreviation_channel.py": "c9ee629c102e77eb0020575b9d4a6dd522a20f9dc2b1276c7b57bfd0b72d8d14",
+    "tests/test_wildcard_abbreviation_channel.py": "d40d355c58a0ede42eb2d7ed2096f1f68519521d9a9993a9fddbccf0ef1166d9",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "data/processed/E013/v1/aligned_records.jsonl.gz": "3d3d6105a13b3292b78e3bbbcc7cbc29cf49b2fe352dd9365ed57cad0a8f1d8d",
+    "results/E267/v1/fold_models.jsonl.gz": "8639138f25a5857b6156c5cc3ed2e15a51e128386226f26dcb5bb6f706cbb4c1",
+    "results/E278/v1/fit_selection.json": "94b16f210c3df0bb6255e44e948675ecae644d8835d8ffa83eb1443300f4ea73",
+    "results/E278/report_artifact_manifest.json": "9980ab88a22fbf30fc08f7bb48469d8de80ee33f0ab489d2c409b48374849aa9",
+    "results/E279/report_artifact_manifest.json": "1113bccc2846ed6db32cae80c2e06b5407d092dc3de6a5391e10f0e23d05b962"
+  },
+  "before_new_historical_preimages_or_resource_outcomes": true,
+  "maximum_consumption": 8,
+  "known_bound_development_informed": true,
+  "groups": 400,
+  "training_occurrences": 500,
+  "no_fitting_or_target_evaluation": true
+}

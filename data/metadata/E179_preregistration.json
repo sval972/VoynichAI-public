@@ -1,0 +1,32 @@
+{
+  "experiment": "E179",
+  "frozen_utc": "2026-10-03T21:01:00.134236+00:00",
+  "protocol": "experiments/E179_prequential_cache_protocol_v1.md",
+  "sha256": "1359d56d9299337b04856834fea149d407eb998259dda8d9e7f9d99d8884651b",
+  "inputs": {
+    "experiments/E179_design_brief.md": "cc961563197d4fe1af1cdb126babe9322ae1d2ce48ccf71e9adfde0b1e5ee5a3",
+    "data/metadata/E179_prior_art_leads_v1.json": "b4e40d1a47065db7c97eeaa0c1be7a7d61e078e33a21c9f728d212bb73d9f061",
+    "data/metadata/E179_prior_art_consultation_scope.json": "bc18cdf606cabf78c089589c026fe498c2cbcca78747bb41e9c43f34c1969756",
+    "data/raw/E179_prior_art_leads/blackwell_macqueen_1973.response": "32ed63159c77e21ee19ca1b9aa3213ccf0218eb59539560b132a8e68ef0e18ea",
+    "data/raw/E179_prior_art_leads/grave_cache_2016_v1.response": "f41e39dc6aacae16d1fc96f0cc7cde3db1b0cbbf57a9f578ec0c441c5e257c7e",
+    "data/raw/E179_prior_art_leads/kuhn_1988.response": "50bb8c85df9bb6d5706c4e015f13eee6cd9209ea70a0ad3cc533c408d250e329"
+  },
+  "code": {
+    "src/statistics/prequential_cache.py": "bf9df25b9333f187fb1bd0cb1e3d5c5461945d5233855c5f3114f2b9208df3e5",
+    "tests/test_prequential_cache.py": "89c01159cc993a1142e7a6043c55fb4fb791b31faab37be928f0699df6a80a80",
+    "tools/run_E179_prequential_cache.py": "5ea5869d52e00f022ee2a90d1022a645745a318adad9e7443be0bf54675fc3a1",
+    "tools/verify_E179_prequential_cache.py": "167b1eea74362e17ec9576faf121297b06a6decca028e18fec64fa77e7d677d7",
+    "tools/register_E179_prequential_cache.py": "91431d8b07bb0c559e25223c018497287a756c98d91b77d613d83dc45808b53c",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "fixture_modules": [
+    "tests.test_prequential_cache"
+  ],
+  "concentration": 20,
+  "normalization_conditions": 85,
+  "exhaustive_sequences": 10777,
+  "normalization_tolerance": 1e-12,
+  "log_loss_tolerance": 1e-10,
+  "manuscript_content_parsed": false,
+  "prior_unique_hash_checks": 12360
+}

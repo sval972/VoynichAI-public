@@ -1,0 +1,838 @@
+{
+  "relations": 22,
+  "named_relations": 19,
+  "unnamed_relations": 3,
+  "label_assignments": 20,
+  "minimum_plant_instances": 23,
+  "shared_label_object_groups": [
+    "F2B_1"
+  ],
+  "multiple_label_relations": [
+    "F3A_1"
+  ],
+  "manuscript_identifiers_as_stated": [
+    "Egerton 2020",
+    "Egerton 747",
+    "Français 12321",
+    "Français 1311",
+    "Latin 6823",
+    "Masson 116",
+    "Sloane 4016",
+    "ms. 227 2°",
+    "ms. 459",
+    "ms. 873",
+    "ms. 993"
+  ],
+  "taxa_as_stated": [
+    "Citrullus lanatus",
+    "Citrus",
+    "Citrus medica",
+    "Cucumis melo",
+    "Cucumis sativus",
+    "Lagenaria siceraria"
+  ],
+  "qualified_taxon_relations": [
+    "F4A_2"
+  ],
+  "qualified_group_relations": [
+    "F4B_1",
+    "F4D_2"
+  ],
+  "descendant_interpretations": 2,
+  "exact": {
+    "comparison": "verbatim",
+    "original_variants": {
+      "Citrioli": [
+        "Citrioli"
+      ],
+      "Citrus": [
+        "Citrus"
+      ],
+      "Cucumer": [
+        "Cucumer"
+      ],
+      "Cucumeris": [
+        "Cucumeris"
+      ],
+      "Cucumerus": [
+        "Cucumerus"
+      ],
+      "Cucurbita": [
+        "Cucurbita"
+      ],
+      "Melones": [
+        "Melones"
+      ],
+      "citrollo": [
+        "citrollo"
+      ],
+      "citron piçolo": [
+        "citron piçolo"
+      ],
+      "citrules": [
+        "citrules"
+      ],
+      "citruli": [
+        "citruli"
+      ],
+      "cogombaro": [
+        "cogombaro"
+      ],
+      "coucourdes": [
+        "coucourdes"
+      ],
+      "cucurbita": [
+        "cucurbita"
+      ],
+      "melones": [
+        "melones"
+      ],
+      "molom": [
+        "molom"
+      ]
+    },
+    "detailed_name_to_attributed_taxa": {
+      "Citrioli": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F2C_1"
+          ]
+        }
+      ],
+      "Citrus": [
+        {
+          "author_taxon": "Citrus medica",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F2A_2"
+          ]
+        }
+      ],
+      "Cucumer": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F1D_1"
+          ]
+        }
+      ],
+      "Cucumeris": [
+        {
+          "author_taxon": "Citrullus lanatus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F1B_2"
+          ]
+        }
+      ],
+      "Cucumerus": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "American Pickling Group",
+          "group_qualifier": "asserted",
+          "relations": [
+            "F4F_1"
+          ]
+        }
+      ],
+      "Cucurbita": [
+        {
+          "author_taxon": "Lagenaria siceraria",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F1A_2"
+          ]
+        }
+      ],
+      "Melones": [
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "Chate Group",
+          "group_qualifier": "asserted",
+          "relations": [
+            "F2B_1"
+          ]
+        },
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F2D_1"
+          ]
+        }
+      ],
+      "citrollo": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F3A_1"
+          ]
+        }
+      ],
+      "citron piçolo": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F3A_1"
+          ]
+        }
+      ],
+      "citrules": [
+        {
+          "author_taxon": "Citrus",
+          "taxon_qualifier": "appears to be",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F4A_2"
+          ]
+        }
+      ],
+      "citruli": [
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "Chate Group",
+          "group_qualifier": "apparently",
+          "relations": [
+            "F4D_2"
+          ]
+        },
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F1B_1",
+            "F2A_1"
+          ]
+        }
+      ],
+      "cogombaro": [
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "Flexuosus Group",
+          "group_qualifier": "asserted",
+          "relations": [
+            "F3C_1"
+          ]
+        }
+      ],
+      "coucourdes": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "Cornichon Group",
+          "group_qualifier": "asserted",
+          "relations": [
+            "F4C_1"
+          ]
+        },
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F4A_1"
+          ]
+        }
+      ],
+      "cucurbita": [
+        {
+          "author_taxon": "Lagenaria siceraria",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F4D_1"
+          ]
+        }
+      ],
+      "melones": [
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F1C_1"
+          ]
+        }
+      ],
+      "molom": [
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "Chate Group",
+          "group_qualifier": "asserted",
+          "relations": [
+            "F3B_1"
+          ]
+        }
+      ]
+    },
+    "certain_species_name_to_taxa": {
+      "Citrioli": {
+        "Cucumis sativus": [
+          "F2C_1"
+        ]
+      },
+      "Citrus": {
+        "Citrus medica": [
+          "F2A_2"
+        ]
+      },
+      "Cucumer": {
+        "Cucumis sativus": [
+          "F1D_1"
+        ]
+      },
+      "Cucumeris": {
+        "Citrullus lanatus": [
+          "F1B_2"
+        ]
+      },
+      "Cucumerus": {
+        "Cucumis sativus": [
+          "F4F_1"
+        ]
+      },
+      "Cucurbita": {
+        "Lagenaria siceraria": [
+          "F1A_2"
+        ]
+      },
+      "Melones": {
+        "Cucumis melo": [
+          "F2B_1",
+          "F2D_1"
+        ]
+      },
+      "citrollo": {
+        "Cucumis sativus": [
+          "F3A_1"
+        ]
+      },
+      "citron piçolo": {
+        "Cucumis sativus": [
+          "F3A_1"
+        ]
+      },
+      "citruli": {
+        "Cucumis melo": [
+          "F4D_2"
+        ],
+        "Cucumis sativus": [
+          "F1B_1",
+          "F2A_1"
+        ]
+      },
+      "cogombaro": {
+        "Cucumis melo": [
+          "F3C_1"
+        ]
+      },
+      "coucourdes": {
+        "Cucumis sativus": [
+          "F4A_1",
+          "F4C_1"
+        ]
+      },
+      "cucurbita": {
+        "Lagenaria siceraria": [
+          "F4D_1"
+        ]
+      },
+      "melones": {
+        "Cucumis melo": [
+          "F1C_1"
+        ]
+      },
+      "molom": {
+        "Cucumis melo": [
+          "F3B_1"
+        ]
+      }
+    },
+    "certain_species_taxon_to_names": {
+      "Citrullus lanatus": {
+        "Cucumeris": [
+          "F1B_2"
+        ]
+      },
+      "Citrus medica": {
+        "Citrus": [
+          "F2A_2"
+        ]
+      },
+      "Cucumis melo": {
+        "Melones": [
+          "F2B_1",
+          "F2D_1"
+        ],
+        "citruli": [
+          "F4D_2"
+        ],
+        "cogombaro": [
+          "F3C_1"
+        ],
+        "melones": [
+          "F1C_1"
+        ],
+        "molom": [
+          "F3B_1"
+        ]
+      },
+      "Cucumis sativus": {
+        "Citrioli": [
+          "F2C_1"
+        ],
+        "Cucumer": [
+          "F1D_1"
+        ],
+        "Cucumerus": [
+          "F4F_1"
+        ],
+        "citrollo": [
+          "F3A_1"
+        ],
+        "citron piçolo": [
+          "F3A_1"
+        ],
+        "citruli": [
+          "F1B_1",
+          "F2A_1"
+        ],
+        "coucourdes": [
+          "F4A_1",
+          "F4C_1"
+        ]
+      },
+      "Lagenaria siceraria": {
+        "Cucurbita": [
+          "F1A_2"
+        ],
+        "cucurbita": [
+          "F4D_1"
+        ]
+      }
+    },
+    "names_with_multiple_certain_species": [
+      "citruli"
+    ],
+    "species_with_multiple_names": [
+      "Cucumis melo",
+      "Cucumis sativus",
+      "Lagenaria siceraria"
+    ],
+    "excluded_from_certain_species_projection": [
+      "F4A_2"
+    ]
+  },
+  "casefold_only": {
+    "comparison": "casefold_only",
+    "original_variants": {
+      "citrioli": [
+        "Citrioli"
+      ],
+      "citrollo": [
+        "citrollo"
+      ],
+      "citron piçolo": [
+        "citron piçolo"
+      ],
+      "citrules": [
+        "citrules"
+      ],
+      "citruli": [
+        "citruli"
+      ],
+      "citrus": [
+        "Citrus"
+      ],
+      "cogombaro": [
+        "cogombaro"
+      ],
+      "coucourdes": [
+        "coucourdes"
+      ],
+      "cucumer": [
+        "Cucumer"
+      ],
+      "cucumeris": [
+        "Cucumeris"
+      ],
+      "cucumerus": [
+        "Cucumerus"
+      ],
+      "cucurbita": [
+        "Cucurbita",
+        "cucurbita"
+      ],
+      "melones": [
+        "Melones",
+        "melones"
+      ],
+      "molom": [
+        "molom"
+      ]
+    },
+    "detailed_name_to_attributed_taxa": {
+      "citrioli": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F2C_1"
+          ]
+        }
+      ],
+      "citrollo": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F3A_1"
+          ]
+        }
+      ],
+      "citron piçolo": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F3A_1"
+          ]
+        }
+      ],
+      "citrules": [
+        {
+          "author_taxon": "Citrus",
+          "taxon_qualifier": "appears to be",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F4A_2"
+          ]
+        }
+      ],
+      "citruli": [
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "Chate Group",
+          "group_qualifier": "apparently",
+          "relations": [
+            "F4D_2"
+          ]
+        },
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F1B_1",
+            "F2A_1"
+          ]
+        }
+      ],
+      "citrus": [
+        {
+          "author_taxon": "Citrus medica",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F2A_2"
+          ]
+        }
+      ],
+      "cogombaro": [
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "Flexuosus Group",
+          "group_qualifier": "asserted",
+          "relations": [
+            "F3C_1"
+          ]
+        }
+      ],
+      "coucourdes": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "Cornichon Group",
+          "group_qualifier": "asserted",
+          "relations": [
+            "F4C_1"
+          ]
+        },
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F4A_1"
+          ]
+        }
+      ],
+      "cucumer": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F1D_1"
+          ]
+        }
+      ],
+      "cucumeris": [
+        {
+          "author_taxon": "Citrullus lanatus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F1B_2"
+          ]
+        }
+      ],
+      "cucumerus": [
+        {
+          "author_taxon": "Cucumis sativus",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "American Pickling Group",
+          "group_qualifier": "asserted",
+          "relations": [
+            "F4F_1"
+          ]
+        }
+      ],
+      "cucurbita": [
+        {
+          "author_taxon": "Lagenaria siceraria",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F1A_2",
+            "F4D_1"
+          ]
+        }
+      ],
+      "melones": [
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "Chate Group",
+          "group_qualifier": "asserted",
+          "relations": [
+            "F2B_1"
+          ]
+        },
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": null,
+          "group_qualifier": null,
+          "relations": [
+            "F1C_1",
+            "F2D_1"
+          ]
+        }
+      ],
+      "molom": [
+        {
+          "author_taxon": "Cucumis melo",
+          "taxon_qualifier": "asserted",
+          "cultivar_group": "Chate Group",
+          "group_qualifier": "asserted",
+          "relations": [
+            "F3B_1"
+          ]
+        }
+      ]
+    },
+    "certain_species_name_to_taxa": {
+      "citrioli": {
+        "Cucumis sativus": [
+          "F2C_1"
+        ]
+      },
+      "citrollo": {
+        "Cucumis sativus": [
+          "F3A_1"
+        ]
+      },
+      "citron piçolo": {
+        "Cucumis sativus": [
+          "F3A_1"
+        ]
+      },
+      "citruli": {
+        "Cucumis melo": [
+          "F4D_2"
+        ],
+        "Cucumis sativus": [
+          "F1B_1",
+          "F2A_1"
+        ]
+      },
+      "citrus": {
+        "Citrus medica": [
+          "F2A_2"
+        ]
+      },
+      "cogombaro": {
+        "Cucumis melo": [
+          "F3C_1"
+        ]
+      },
+      "coucourdes": {
+        "Cucumis sativus": [
+          "F4A_1",
+          "F4C_1"
+        ]
+      },
+      "cucumer": {
+        "Cucumis sativus": [
+          "F1D_1"
+        ]
+      },
+      "cucumeris": {
+        "Citrullus lanatus": [
+          "F1B_2"
+        ]
+      },
+      "cucumerus": {
+        "Cucumis sativus": [
+          "F4F_1"
+        ]
+      },
+      "cucurbita": {
+        "Lagenaria siceraria": [
+          "F1A_2",
+          "F4D_1"
+        ]
+      },
+      "melones": {
+        "Cucumis melo": [
+          "F1C_1",
+          "F2B_1",
+          "F2D_1"
+        ]
+      },
+      "molom": {
+        "Cucumis melo": [
+          "F3B_1"
+        ]
+      }
+    },
+    "certain_species_taxon_to_names": {
+      "Citrullus lanatus": {
+        "cucumeris": [
+          "F1B_2"
+        ]
+      },
+      "Citrus medica": {
+        "citrus": [
+          "F2A_2"
+        ]
+      },
+      "Cucumis melo": {
+        "citruli": [
+          "F4D_2"
+        ],
+        "cogombaro": [
+          "F3C_1"
+        ],
+        "melones": [
+          "F1C_1",
+          "F2B_1",
+          "F2D_1"
+        ],
+        "molom": [
+          "F3B_1"
+        ]
+      },
+      "Cucumis sativus": {
+        "citrioli": [
+          "F2C_1"
+        ],
+        "citrollo": [
+          "F3A_1"
+        ],
+        "citron piçolo": [
+          "F3A_1"
+        ],
+        "citruli": [
+          "F1B_1",
+          "F2A_1"
+        ],
+        "coucourdes": [
+          "F4A_1",
+          "F4C_1"
+        ],
+        "cucumer": [
+          "F1D_1"
+        ],
+        "cucumerus": [
+          "F4F_1"
+        ]
+      },
+      "Lagenaria siceraria": {
+        "cucurbita": [
+          "F1A_2",
+          "F4D_1"
+        ]
+      }
+    },
+    "names_with_multiple_certain_species": [
+      "citruli"
+    ],
+    "species_with_multiple_names": [
+      "Cucumis melo",
+      "Cucumis sativus"
+    ],
+    "excluded_from_certain_species_projection": [
+      "F4A_2"
+    ]
+  },
+  "interpretation": "Author-attributed source facts; no independent species truth, corpus prevalence, blindness or Voynich word assignment."
+}

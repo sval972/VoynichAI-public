@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-10-01T01:44:20.737616+00:00",
+  "protocol": "experiments/E100_markup_concordance_protocol_v1.md",
+  "sha256": "6aa9d340f3341782153711f16ec91e58dd23cde2126890074ac681ff9c3a8300",
+  "input_hashes": {
+    "data/raw/E083_sources/biblia_sample1.xml": "6626aeeec445ad4eeffefdd8047a16d4766890646b978506ee4ebeede4c3db6e",
+    "data/raw/E083_sources/biblia_sample2.xml": "f5cbca1243940490d0e981db500b4f4b6258f1db05e884200bd8275bcb58072c",
+    "data/raw/E083_sources/biblia_sample1.jpg": "a7fd979b2573ecf539389b05e1291b6fb61da1a27b8b6574dae1540122326bd5",
+    "data/raw/E083_sources/biblia_README.txt": "871934c3dcbfbc62d83b3f3c90267dde4cc7c48897b648678f5784dab6402d63",
+    "results/E099/v2/policy_ledger.json": "4a2237ae23d7240703b1310bf28fdec8e17a40a11d642805f74b052c11efe1c0",
+    "experiments/E100_design_brief.md": "c6a570157652a3bedbf192f2e34a1ab176d18ab3127871b1d2acf5fab98bffff"
+  },
+  "prior_unique_hash_checks": 5836,
+  "main_holdout_used": false
+}

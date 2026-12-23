@@ -1,0 +1,10 @@
+{
+  "status": "pass_preparation",
+  "all_views_permitted": true,
+  "manual_views": 0,
+  "local_fit_count": 0,
+  "local_check_count": 0,
+  "local_pixel_patch_count": 0,
+  "body_seconds": 1.344592300010845,
+  "no_native_label_truth": true
+}

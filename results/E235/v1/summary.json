@@ -1,0 +1,21 @@
+{
+  "gates": {
+    "all_zero_exact": true,
+    "all_truth_retained": true,
+    "no_worse_matching_each": true,
+    "strict_pooled_matching_improvement": true,
+    "exact_messages_no_worse_each": true,
+    "matching_better_other_each": false
+  },
+  "joint_recovery_gate": false,
+  "outputs": 64,
+  "source_messages": 16,
+  "known_key": true,
+  "character_scale": [
+    1,
+    23
+  ],
+  "same_E228_encodings": true,
+  "no_native_or_language_identity_claim": true,
+  "seconds": 2.7938768999956665
+}

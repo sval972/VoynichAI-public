@@ -1,0 +1,60 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "processed": 32,
+  "counts_by_K": {
+    "0": {
+      "POSSIBLE": 16,
+      "IMPOSSIBLE": 16
+    },
+    "1": {
+      "POSSIBLE": 32
+    }
+  },
+  "K1_by_sample": {
+    "18": {
+      "POSSIBLE": 16
+    },
+    "42": {
+      "POSSIBLE": 16
+    }
+  },
+  "decision_paths": [
+    "results/E638/v2/decisions/S18_K0000.json",
+    "results/E638/v2/decisions/S18_K0001.json",
+    "results/E638/v2/decisions/S18_K0002.json",
+    "results/E638/v2/decisions/S18_K0003.json",
+    "results/E638/v2/decisions/S18_K0004.json",
+    "results/E638/v2/decisions/S18_K0005.json",
+    "results/E638/v2/decisions/S18_K0006.json",
+    "results/E638/v2/decisions/S18_K0007.json",
+    "results/E638/v2/decisions/S18_K0008.json",
+    "results/E638/v2/decisions/S18_K0009.json",
+    "results/E638/v2/decisions/S18_K0010.json",
+    "results/E638/v2/decisions/S18_K0011.json",
+    "results/E638/v2/decisions/S18_K0012.json",
+    "results/E638/v2/decisions/S18_K0013.json",
+    "results/E638/v2/decisions/S18_K0014.json",
+    "results/E638/v2/decisions/S18_K0015.json",
+    "results/E638/v2/decisions/S42_K0000_42.json",
+    "results/E638/v2/decisions/S42_K0001_42.json",
+    "results/E638/v2/decisions/S42_K0002_42.json",
+    "results/E638/v2/decisions/S42_K0003_42.json",
+    "results/E638/v2/decisions/S42_K0004_42.json",
+    "results/E638/v2/decisions/S42_K0005_42.json",
+    "results/E638/v2/decisions/S42_K0006_42.json",
+    "results/E638/v2/decisions/S42_K0007_42.json",
+    "results/E638/v2/decisions/S42_K0008_42.json",
+    "results/E638/v2/decisions/S42_K0009_42.json",
+    "results/E638/v2/decisions/S42_K0010_42.json",
+    "results/E638/v2/decisions/S42_K0011_42.json",
+    "results/E638/v2/decisions/S42_K0012_42.json",
+    "results/E638/v2/decisions/S42_K0013_42.json",
+    "results/E638/v2/decisions/S42_K0014_42.json",
+    "results/E638/v2/decisions/S42_K0015_42.json"
+  ],
+  "fixtures": 29,
+  "gate_pass": true,
+  "native_NOTRUN": true,
+  "halt": null,
+  "seconds": 85.56290280000394
+}

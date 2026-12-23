@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-15T19:16:17.524601+00:00",
+  "before_symbol_code_value_bridge_implementation": true,
+  "bindings": {
+    "experiments/E676_PUBLISHED_SYMBOL_CODE_VALUE_BRIDGE_PROTOCOL.md": "3e7dd771438b27106e53a1eed84082bc72877435832bdad29aae6c1ccc207a74",
+    "tools/register_E676_published_bridge.py": "bd11ee0d655acd033b1c5fe075f92e24259e6482fc212dce8100cc111b8768cb",
+    "results/E675/report_artifact_manifest.json": "bdcf8a11c53f825cca252c5f00973f85ba3c7e0943472d9d5d4203aeb9a19215",
+    "data/raw/authentic_ciphers/LR080_delivery_v2/paper_2011/hop_0.body": "5ec2ac44f61841278fcf2ec05a04c089e4716425846fa5c0aeb71180651eea7a",
+    "results/LR080/v1/FRAMING_V2/paper_page_07.png": "46e79b2a61c0af4f4a3e5080b223fe4ccc326881607449ed473736bcf4ce0c91",
+    "results/LR080/v1/paper_visual_consultation.json": "240ad70b12a7a37edf0a80b357e7e6dacbe8102a9e8484a9107ec221c653b643",
+    "data/metadata/LR080_framing_v2_freeze.json": "b5000b91bf613a4b005d171748d9175f812bb72a18beb47da34f4365a9da7372",
+    "reports/LR080_AUTHENTIC_CIPHER_CONTROL_READINESS_REPORT.md": "7f5b2035097a0f3af0385682f5a6a5343351a4206223c29550340cc2a6f63b01"
+  },
+  "selected_pdf_pages": [
+    3,
+    7
+  ],
+  "new_full_page_views": [
+    3
+  ],
+  "max_table_crops": 2,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E676_STOP_AFTER_CURRENT_TABLE",
+  "no_answer_comparison_or_key_recovery": true
+}

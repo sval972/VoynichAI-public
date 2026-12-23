@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-10-03T05:49:07.392249+00:00",
+  "protocol": "experiments/E160_broader_fit_sources_protocol_v1.md",
+  "sha256": "2126cf923481bea3f0d7d6f39690aca192fb246b59aa646e4bf64c8c22a53c2a",
+  "inputs": {
+    "results/E159/report_artifact_manifest.json": "7a18fa2e816e9730e8d4628bd1390c4d9804567e96635cb27e3daf25b70f93f4",
+    "results/E159/v1/selected_cohort.json": "dd8f2d4aebc3c675bfada5f3afbc1b417987abbdcefe3283f9bf31161c673810",
+    "data/metadata/E159_cohort_closure.json": "196ff1d5d1f0fd572431a8dc80de18b795e80fe2b0ed1626cd97907244d12f9a"
+  },
+  "code": {
+    "src/corpus/bounded_members.py": "7df58afcfb51de94fe73b6e42efd6c632ad8a88c84ab2d31af0f5d2ddfe3ebc0",
+    "src/corpus/zip_ranges.py": "250f8208a6a0b3510a8a14c3ef8542478d94d341f50dcf6ba1e076b545814442",
+    "src/corpus/alto_markup.py": "3e92452a431f4cb515ccf014df4a5d2e06bd7b30c3f3236f879655f81f8dc09c",
+    "src/corpus/source_pair_identity.py": "3348012b0c5526c1d79b22258aa1582d008b2d0ce1b17dde0af8e982ae771ced",
+    "src/imaging/qualified_source.py": "fb8ace5a76e88d5a418c0f137bb19450a097cbef7d98441298ab9cdaac7419a6",
+    "src/imaging/qualified_lines.py": "22e323d8347a6fe5c5b8f8ced3037dc32d657cff445e3a5dba7c330ac0dbacae",
+    "src/imaging/annotation_geometry.py": "c3f9078af173936967d4446ad8605e3fc2252949ba62087a3d8c76ba513289e6",
+    "src/imaging/polygon_geometry.py": "2fd5151df02c38282541e5e6e5a26dd57d4a4ce8e1efa77c142189b77d6cffef",
+    "src/imaging/line_ctc_control.py": "29c58abc10529bd83312aa3bb0032c6b06fc73b1f4f47b5bad394219b0cbdec2",
+    "tools/run_broader_fit_sources.py": "1e3ce04ffb9757c85eeff3978555c50d644fde17fb8260c81ccfec98f1281333"
+  },
+  "primary": "four complete linked source frames with>=10qualified feasible rows each",
+  "network_logical_requests_cap": 16,
+  "reserved_body_bytes_cap": 16000000,
+  "new_native_data": false,
+  "CAL_FINAL_author_test_exposure_permitted": false,
+  "prior_unique_hash_checks": 9946
+}

@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "incidence_references": 16,
+  "original_row_references": 32,
+  "all_projection_fields_match_original": true,
+  "source_definition_literal_anchor_checked": true,
+  "undocumented_L1_unused": true,
+  "no_production_projection_import": true,
+  "source_summary_is_interpretation_not_independent_paleography": true,
+  "no_new_protected_text_or_images": true
+}

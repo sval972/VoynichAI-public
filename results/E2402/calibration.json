@@ -1,0 +1,68 @@
+{
+  "replicates": 2000,
+  "arms": {
+    "invariant": {
+      "literal": 0,
+      "literal_wins": 0,
+      "literal_losses": 0,
+      "STA": 0,
+      "STA_wins": 0,
+      "STA_losses": 0,
+      "joint": 0
+    },
+    "iid-fair": {
+      "literal": 23,
+      "literal_wins": 5194,
+      "literal_losses": 5244,
+      "STA": 2,
+      "STA_wins": 4478,
+      "STA_losses": 7462,
+      "joint": 0
+    },
+    "iid-skew": {
+      "literal": 1,
+      "literal_wins": 1678,
+      "literal_losses": 3509,
+      "STA": 0,
+      "STA_wins": 1409,
+      "STA_losses": 5615,
+      "joint": 0
+    },
+    "sheet-null": {
+      "literal": 10,
+      "literal_wins": 3370,
+      "literal_losses": 3908,
+      "STA": 1,
+      "STA_wins": 3062,
+      "STA_losses": 5917,
+      "joint": 0
+    },
+    "mixed-moderate": {
+      "literal": 76,
+      "literal_wins": 5125,
+      "literal_losses": 2503,
+      "STA": 42,
+      "STA_wins": 5339,
+      "STA_losses": 3610,
+      "joint": 5
+    },
+    "mixed-strong": {
+      "literal": 632,
+      "literal_wins": 8669,
+      "literal_losses": 1048,
+      "STA": 973,
+      "STA_wins": 11969,
+      "STA_losses": 1736,
+      "joint": 338
+    },
+    "all-switch-strong": {
+      "literal": 1517,
+      "literal_wins": 17221,
+      "literal_losses": 2118,
+      "STA": 1780,
+      "STA_wins": 24136,
+      "STA_losses": 3433,
+      "joint": 1362
+    }
+  }
+}

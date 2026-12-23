@@ -1,0 +1,15 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../../EDITION.md)._
+
+# Before intake | Can the two placements be compared?
+
+
+## Locked eligibility
+
+1. Verify the development guard, E2412 reader, roster, layout and source pins. Follow the original ordinary P0/P1 addresses, including first words. Validate against pinned structural records. Start with every strict IT row. Require unique same-kind ZL locus, same ownership, sheet, split and fold, ZL rule uncertain with at least one explicit doubtful cut, all segments plain lowercase in the reader alphabet. Exclude fRos. Require identical joined literals, every certain ZL boundary retained and no additional IT cut. Use all doubtful cumulative offsets. Keep the IT choice separate from the map projection.
+3. Require locus.wN word IDs numbered 1 through n, letter ordinals 1 through the stated count, agreement with the space-separated EVA reading in order, same trust and exact joined tape including all mapped units. Preserve literal lower-case multi-character units as indivisible. A cut inside one cannot supply two adjacent letters. The README describes + as superposition without a linearization rule. Reject such forms and all other nonliteral units for the whole line. No case folding or spelling repair. Retain both flanks’ trust labels without pooling categories in the record.
+4. For an exact reconstruction classify the offset within or between mapped words independently of valid measurements. Require one photo, positive letter pixels and integer in-frame nonempty letter and parent word rectangles. Do not order boxes, compare positions, calculate gaps or export coordinates. Validate each separately. Only reason, mapped class, opaque photo identity and trust leave the map function. Join to the IT flag afterwards. A photo or spelling ambiguity is missing evidence. Failed custody, header or identity invariants stop intake.
+5. Form every opposite-choice, distinct-line pair on the same face. Within this frame separate unknown class/photo, known but incompatible, known same stratum with missing measurements, and fully eligible. Independently cross-check counts. Collapse eligible edges by line to obtain maximum matching per face without assuming bipartiteness. Certify with a construction and an odd-component upper bound, falling back to a verified lower bound if capped. Sum across disjoint faces by sheet. Require 80 disjoint pairs on at least 15 sheets, largest share ≤25%, both labels, verified scope, no established IT answer input upstream or duplicate. No registration or review without all gates. No native comparison in this stage.
+
+## Interpretation
+
+Lost comparisons with known membership can add anywhere from zero to one credit each. Report bounds as functions of unknown observed credit, including equal-sheet weighting. Unknown membership receives a separate ceiling only. No missing-at-random assumption. Synthetic ranking and localization tests use no real positions. Earlier [source audit](../GALLOWS_MACHINE_OPPORTUNITY.md) gives no validation conditional on crowding.

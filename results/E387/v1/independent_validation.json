@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "positive_cases": 207,
+  "all_intervals_with_aliases": 393863,
+  "base_normalized_patterns": 194711,
+  "base_score_entries": 4478353,
+  "alias_cases": 23,
+  "wrong_key_cases": 69,
+  "final_predictions": {
+    "R1": "PASS",
+    "R2": "PASS",
+    "R3": "FAIL",
+    "R4": "PASS",
+    "R5": "PASS"
+  },
+  "seconds": 413.96141079999506,
+  "independent_grid_cell_row_overlap": true,
+  "independent_forward_route_counts_heap_enumeration": true,
+  "no_production_image_or_graph_import": true
+}

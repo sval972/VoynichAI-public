@@ -1,0 +1,176 @@
+{
+  "independent_absorbing_audit": true,
+  "outcome": "CONT_RETAINS_ELIGIBLE_ADVANTAGE",
+  "line_identities": 2257,
+  "normalizers": 10,
+  "bootstrap_draws": 4000,
+  "max_event_probability_difference": 3.941291737419306e-14,
+  "max_lognormalizer_difference": 7.177591854201637e-14,
+  "max_gain_bits_difference": 8.526512829121202e-14,
+  "details": [
+    {
+      "configuration": "ZL_EVA",
+      "fold": 0,
+      "RESET_probability_exact": "42393121/55026724",
+      "CONTINUOUS": 0.7854874783541047,
+      "independent_absorption": {
+        "probability": 0.7854874783540687,
+        "log2_probability": -0.34833981753527027,
+        "lower": 0.785487478354023,
+        "upper": 0.7854874783541145,
+        "remaining_active_mass": 9.143027042994323e-14,
+        "absorbed_failure": 0.21451252164588558,
+        "steps": 72,
+        "mass_residual": 0.0
+      }
+    },
+    {
+      "configuration": "ZL_EVA",
+      "fold": 1,
+      "RESET_probability_exact": "2712609/3496900",
+      "CONTINUOUS": 0.7894726822170685,
+      "independent_absorption": {
+        "probability": 0.7894726822170435,
+        "log2_probability": -0.3410387488928653,
+        "lower": 0.7894726822170121,
+        "upper": 0.7894726822170748,
+        "remaining_active_mass": 6.277968845576629e-14,
+        "absorbed_failure": 0.2105273177829249,
+        "steps": 74,
+        "mass_residual": -3.3306690738754696e-16
+      }
+    },
+    {
+      "configuration": "ZL_EVA",
+      "fold": 2,
+      "RESET_probability_exact": "74183769/95374756",
+      "CONTINUOUS": 0.7920811999185159,
+      "independent_absorption": {
+        "probability": 0.7920811999184765,
+        "log2_probability": -0.336279759639454,
+        "lower": 0.7920811999184268,
+        "upper": 0.792081199918526,
+        "remaining_active_mass": 9.915490954398755e-14,
+        "absorbed_failure": 0.2079188000814739,
+        "steps": 74,
+        "mass_residual": -1.1102230246251565e-16
+      }
+    },
+    {
+      "configuration": "ZL_EVA",
+      "fold": 3,
+      "RESET_probability_exact": "72880369/93896100",
+      "CONTINUOUS": 0.7894804310297531,
+      "independent_absorption": {
+        "probability": 0.7894804310297185,
+        "log2_probability": -0.34102458865780144,
+        "lower": 0.7894804310296744,
+        "upper": 0.7894804310297627,
+        "remaining_active_mass": 8.83197692370286e-14,
+        "absorbed_failure": 0.21051956897023769,
+        "steps": 74,
+        "mass_residual": 4.440892098500626e-16
+      }
+    },
+    {
+      "configuration": "ZL_EVA",
+      "fold": 4,
+      "RESET_probability_exact": "65755881/85414564",
+      "CONTINUOUS": 0.7838861764575948,
+      "independent_absorption": {
+        "probability": 0.7838861764575659,
+        "log2_probability": -0.3512839106767395,
+        "lower": 0.7838861764575277,
+        "upper": 0.7838861764576042,
+        "remaining_active_mass": 7.64602199576156e-14,
+        "absorbed_failure": 0.21611382354239628,
+        "steps": 74,
+        "mass_residual": 4.440892098500626e-16
+      }
+    },
+    {
+      "configuration": "IT_EVA",
+      "fold": 0,
+      "RESET_probability_exact": "29931841/37871716",
+      "CONTINUOUS": 0.801902917472967,
+      "independent_absorption": {
+        "probability": 0.801902917472943,
+        "log2_probability": -0.3185005077810124,
+        "lower": 0.8019029174729123,
+        "upper": 0.8019029174729736,
+        "remaining_active_mass": 6.13177540835759e-14,
+        "absorbed_failure": 0.19809708252702646,
+        "steps": 71,
+        "mass_residual": 0.0
+      }
+    },
+    {
+      "configuration": "IT_EVA",
+      "fold": 1,
+      "RESET_probability_exact": "437520889/552532036",
+      "CONTINUOUS": 0.8014249364395399,
+      "independent_absorption": {
+        "probability": 0.8014249364395107,
+        "log2_probability": -0.3193606947793454,
+        "lower": 0.801424936439474,
+        "upper": 0.8014249364395476,
+        "remaining_active_mass": 7.357261944759013e-14,
+        "absorbed_failure": 0.19857506356045226,
+        "steps": 72,
+        "mass_residual": -1.1102230246251565e-16
+      }
+    },
+    {
+      "configuration": "IT_EVA",
+      "fold": 2,
+      "RESET_probability_exact": "471020209/594481924",
+      "CONTINUOUS": 0.8023801552706021,
+      "independent_absorption": {
+        "probability": 0.8023801552705645,
+        "log2_probability": -0.31764216970344944,
+        "lower": 0.8023801552705172,
+        "upper": 0.8023801552706118,
+        "remaining_active_mass": 9.454153426131336e-14,
+        "absorbed_failure": 0.19761984472938832,
+        "steps": 71,
+        "mass_residual": 0.0
+      }
+    },
+    {
+      "configuration": "IT_EVA",
+      "fold": 3,
+      "RESET_probability_exact": "471628089/594091876",
+      "CONTINUOUS": 0.8033727873338804,
+      "independent_absorption": {
+        "probability": 0.8033727873338521,
+        "log2_probability": -0.3158585011208781,
+        "lower": 0.8033727873338165,
+        "upper": 0.8033727873338877,
+        "remaining_active_mass": 7.125403273998624e-14,
+        "absorbed_failure": 0.19662721266611233,
+        "steps": 72,
+        "mass_residual": 0.0
+      }
+    },
+    {
+      "configuration": "IT_EVA",
+      "fold": 4,
+      "RESET_probability_exact": "426959569/542610436",
+      "CONTINUOUS": 0.7968626725764564,
+      "independent_absorption": {
+        "probability": 0.7968626725764246,
+        "log2_probability": -0.3275969762721721,
+        "lower": 0.7968626725763839,
+        "upper": 0.7968626725764654,
+        "remaining_active_mass": 8.152709631882524e-14,
+        "absorbed_failure": 0.20313732742353496,
+        "steps": 72,
+        "mass_residual": 4.440892098500626e-16
+      }
+    }
+  ],
+  "seconds": 12.74716210004408,
+  "new_fit": false,
+  "new_raw_source": false,
+  "protected_scope": false
+}

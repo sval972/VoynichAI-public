@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "acfd6b38235871d48387eb979a7336a8830b17f8f124b02415b3b79f3a28f7a5",
+  "fixtures": 15,
+  "independent_labelled_permutations": 40320,
+  "direct_full_cosine_checks": 384,
+  "independent_gram_spectrum_and_projection_spaces": 9,
+  "rank1_zero_checks": 432,
+  "production_module_imported_for_expected": false,
+  "prior_unique_hash_checks": 32165,
+  "seconds": 36.09388700001
+}

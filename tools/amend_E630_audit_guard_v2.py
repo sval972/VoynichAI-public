@@ -1,0 +1,6 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import dump,sha
+old=Path('tools/verify_E630_training_extension.py');new=Path('tools/verify_E630_training_extension_v2.py');assert not new.exists();t=old.read_text(encoding='utf8');a="check_guard('E630_SHARED_TRAIN_WORD_CASEPACK')";assert t.count(a)==1;t=t.replace(a,"check_guard('E630_NEXT_TRAIN_TYPES')");needle="p=load('data/metadata/E630_preregistration.json')";assert t.count(needle)==1;t=t.replace(needle,"verify_bindings(load('data/metadata/E630_audit_guard_amendment_v2.json')['bindings']);"+needle);new.write_text(t,encoding='utf8');paths=[old.as_posix(),new.as_posix(),'tools/amend_E630_audit_guard_v2.py'];dump(Path('data/metadata/E630_audit_guard_amendment_v2.json'),dict(created_utc=datetime.now(timezone.utc).isoformat(),before_independent_audit=True,bindings={x:sha(x) for x in paths},reason='Code review caught literal stage-derived auditor expected legacy guard suffix; use actual terminal E630_NEXT_TRAIN_TYPES receipt. No audit attempted under wrong suffix.',no_scientific_logic_or_input_change=True,original_derived_auditor_preserved=True))

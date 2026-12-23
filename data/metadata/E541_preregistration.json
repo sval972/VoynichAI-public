@@ -1,0 +1,36 @@
+{
+  "frozen_utc": "2026-10-14T09:07:12.511507+00:00",
+  "bindings": {
+    "experiments/E541_LOCAL_FACTOR_CONTEXT_FOOTPRINT_PROTOCOL.md": "fd3b40756a5b586f4a8df96a3edbd9b9d3566f30691df8122ced7b25575230ca",
+    "src/statistics/local_factor_diagnostics.py": "0857c61a0483d8a972e3da20eb390f049787ecabeea2084c714e026ff5965332",
+    "tests/test_local_factor_diagnostics.py": "bee810f6be8b59830f386b0d52e73ada1bb5d1a1858e3b22804395ae9b8ca6f5",
+    "tools/register_E541_factors.py": "6c75f6a0f83bd14a7e9894ea8b5a6389d6366ff0afe81c4330c50dd03c1deae5",
+    "tools/run_E541_factors.py": "22ab8cc1d6915638566d5cb35598972a4645012e059fdb151201e12a86c833bc",
+    "tools/verify_E541_factors.py": "bebdf22ef1960317d1dc55a3b2e64ece54385dfc3f4fe838da753ca1d7e856c0",
+    "results/E540/v1/audit_key_reading_bridge.json": "49d3d8dc3ed523045032d42fc85bed6b3b2013722bf21b95621e6b9fa728e26f",
+    "results/E540/v1/all_scores.json": "750a6d8fa8549b17171fc062d76a4d08f920ec1c9591a846a435d7790d98da94",
+    "results/E540/v1/independent_frozen_prior_audit.json": "5b35e9dc4440aea649892824c093f2354f25b7b47cabd3cdabcf54f4b6221d39",
+    "results/E540/retention_validation.json": "b8e6d0a45bddd913886212ba463f5eb1b6ff1d0fee78b155d3b1f89674fe9c14",
+    "results/E522/v1/frozen_fitted_model.json": "fb3fd262e1dce9dcd7a47ca652ddea3639dd1e16107a9084aadd7156f07d4684",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f"
+  },
+  "fixed_factors": [
+    [
+      52
+    ],
+    [
+      58,
+      59
+    ],
+    [
+      101
+    ],
+    [
+      174
+    ]
+  ],
+  "tolerance": 1e-07,
+  "sourcefree_footprint_cases": 2046,
+  "prior_scores_frozen_no_refit": true,
+  "known_exposed_input_diagnostic_informed": true
+}

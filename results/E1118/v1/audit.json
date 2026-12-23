@@ -1,0 +1,14 @@
+{
+  "independent_scalar_audit": true,
+  "counts": {
+    "exact_baseline_densities": 176760,
+    "parameter_checkpoints": 800,
+    "evaluation_target_states": 35352,
+    "generated_words": 141408,
+    "generation_batches": 80,
+    "bootstrap_draws": 8000
+  },
+  "outcome": "CRITERION_NOT_MET",
+  "seconds": 205.26496649999171,
+  "no_production_state_imports": true
+}

@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "registration_sha256": "50a392b361412d3cb84957fbe3f0f48cd16fd0c6b46b9b0b84c8882d0b58e4e7",
+  "configurations": 6,
+  "components_compared": 357,
+  "local_parent_links_compared": 369,
+  "foreground_membership_entries_compared": 70408,
+  "independent_set_intersections_and_row_runs": true,
+  "no_production_ownership_import": true,
+  "all_noise_and_unowned_retained": true,
+  "E357_unchanged": true,
+  "final_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS"
+  },
+  "seconds": 0.866636999999173
+}

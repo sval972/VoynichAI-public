@@ -1,0 +1,38 @@
+{
+  "frozen_utc": "2026-10-09T05:42:14.090652+00:00",
+  "bindings": {
+    "experiments/E405_CONTROLLED_MEDIEVAL_GPU_PROTOCOL.md": "4c49f34aa3740b2edc078503468f2fb659863a95e9341c37c26b90a054708aab",
+    "tools/E405_controlled_learning.py": "6e3d48138707b0cb7f2c316fdef83ee5a9f2fe0b49f327d5067701d337378b6c",
+    "tests/test_E405_controlled_learning.py": "017a91d7c038daa1fdb93cfc463a1232c21198c7d56f98712b77654c7e47de51",
+    "tools/run_E405_controlled_gpu_learning.py": "e896adb31896bce767fb204c4da0b1be016d916dc245130ba665926f5fc1d8da",
+    "tools/register_E405_controlled_gpu.py": "e65bfab0b8d244f7991c0b9d9823f8219fa392635239ffc82ddca0de7b3c9670",
+    "tools/E403_finer_reader.py": "5df0dac1196b46e64dddeb19e6d609593a00824a36ab1489ccbb4f78302bbd54",
+    "tools/E404_cpu64_loss.py": "8eefe95cc09ed28133861f1e58abb80e79814dcd5717d85f3203c984af284bdb",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "reports/E404_CPU64_LOSS_DIAGNOSIS_REPORT.md": "74a5749690f8faa515140900433516161fb92d20743d52204201184deebccb45",
+    "results/E404/v1/independent_validation.json": "4ce96ead4a39ea763a5556140567dacdf5b7cc438883a286d674f042297ebf06",
+    "results/E404/v1/timing.json": "cccb9514e6d4a475f207374b937a3c1d3dc7543a52c24b75888ab637b1867d6e",
+    "results/E404/retention_validation.json": "94b6ecf7d46ae724caca9731a3817c4aa29c0dfcb3cf09ba58304530709e1c50",
+    "results/E402/v1/training_records.json": "ca6106be9730bf7c34204aacbf76736cdbfc2dcd7979eb1890212cb11505dc72",
+    "results/E402/v1/training_views.npz": "9670af24dc5cc673aff0dec6ad3f3ecd551eb7c22a34a7c9d62837d0f9268d7d",
+    "results/E402/v1/alphabet.json": "fe7b0adde1678e86b91ef1d014263d4a4d761627e11caff242f10bdfcf7187ea",
+    "results/E401/v1/pilot_row_selection.json": "cb63be63f0d1ba39e843f80a6feb038e591678b541636b00b71255e690e3a348",
+    "results/E401/v1/source_role_ledger.json": "fce2ad05e8f6bc16c0dd47e0248ff76507175192a0db96a4755fe0a0d253045c"
+  },
+  "seed": 405001,
+  "nominal_TRAIN_rows": 32,
+  "epochs": 80,
+  "arms": [
+    "paired",
+    "mispaired"
+  ],
+  "updates_per_arm": 5120,
+  "total_updates": 10240,
+  "checkpoint_every_epochs": 5,
+  "fixed_endpoint_epoch": 80,
+  "maximum_seconds": 1800,
+  "planned_storage_bytes": 262144000,
+  "planned_GPU_allocated_bytes": 1073741824,
+  "protected_evaluation_in_this_scope": false,
+  "native_exposure": false
+}

@@ -1,0 +1,33 @@
+{
+  "created_utc": "2026-10-15T09:14:17.578963+00:00",
+  "before_blind_known_control_pilot": true,
+  "bindings": {
+    "experiments/E625_BLIND_CONTROL_TABLE_PILOT_PROTOCOL.md": "7c7d50b6cbed5cf6c26b8000783d4fe8d808a7a5a1a26ce3c46c1f3e4c4a7e8a",
+    "src/statistics/word_pattern_support.py": "3c1860b2461a2bf644c80999b984e6c23264853eb6fbef2ae251853dde029d60",
+    "src/statistics/query_key_enumeration.py": "645772974ffc46b2ca6c78a59974f5400c21fbb328bfc7df6bb8c73f16a225c5",
+    "src/statistics/finite_support_table_decision.py": "aeab43d70ef8836744908217f806e59d7455b38aec1ff39933cb0713f4f1802f",
+    "src/statistics/codeword_decodability.py": "4bdc9d6abfb10153d6bb2b241a83a68370cf964e8a417a9df3b3095d428ddd6a",
+    "tools/E569_product_automaton_oracle.py": "4fa9a069c7a51c44a07fdafb28d2e615cf2aff3a5087474fa9674edf2fd05142",
+    "tests/test_word_pattern_support.py": "b51a1f4e94a4ba6dc4fff146cdad4394702e5d0883fd2d75784b45fe661cba62",
+    "tests/test_finite_support_table_decision.py": "f13d7feb07255bf0c888ddd70d7d2b9fdccf47357787691b4705fdd807bd3087",
+    "results/E622/v1/NATIVE/models.json": "60ad2576ba88b14c92f7326dfeb371ce248654431da66ca8abd40c4ba008ea45",
+    "results/E624/retention_validation.json": "deb5bbfce31c9db9428a420f1954640feca256e9004e2795fde78e9f8436eaa4",
+    "results/E623/v1/best_union_answers_AUDIT_DERIVED.json": "8a2303533f5bc290cb73e95e53ae5429da84667528d707e8a07ef170c55c9f6b",
+    "results/E610/v1/control_truth_AUDIT_ONLY.json": "5b141fa66d0aa630044e265ebc20636b45009113fb5974ab84e9a1f8c3852a8b",
+    "results/E610/v1/models.json": "227c0d2621f87963d0b06dfc4e0017fd85e380c1ce7f271c22a863ea6385f6b4",
+    "tools/freeze_E625_control_tables.py": "eeb3f4b321bbab129b667ff9170739e4d6b278b1582dd0c86eae79c8e299270f",
+    "tools/register_E625_control_tables.py": "3748562257e137dab6675e6c5da74c64de766417ecf84f564e49288bfcbe74c2",
+    "tools/run_E625_control_tables.py": "e2b2967a41981bf4a95f1d2be97967e0249490873737335dac027ebefb388a39"
+  },
+  "test_modules": [
+    "tests.test_word_pattern_support",
+    "tests.test_finite_support_table_decision"
+  ],
+  "models": 16,
+  "phase_seconds": 1200,
+  "audit_seconds": 600,
+  "max_artifact_bytes": 157286400,
+  "stop_marker": "cache/E625_STOP_AFTER_CURRENT_MODEL",
+  "native_search": false,
+  "old_keys_and_teachers_audit_only": true
+}

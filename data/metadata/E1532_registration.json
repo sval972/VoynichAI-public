@@ -1,0 +1,50 @@
+{
+  "acquisition_passes_per_source": 1,
+  "bindings": {
+    "data/metadata/E1532_f67r_source_history.json": "82268e3e2715417d323048e595b1941c557d657d6902e4f852b80f1d916ae930",
+    "data/metadata/E1532_f67v_source_history.json": "318f8fc6f4af27a3ca42f7ee6568ba2254cc9b93f8a50be4d80237019ae053d4",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/yale_canvases.json": "502adcf4c277b8269c779166290a34baf1376866f57e15165c08377aa3c518f5",
+    "experiments/E1532_REPEATED_FIGURE_CAPTION_PROTOCOL.md": "f795579c9b87546d99ccb7e98808ac4cc8a5be6717c22cf8ae51a3d7ceafe0d8",
+    "logs/E1532/initial_sourcefree_import_failure.json": "148c20b650fdc1691c6db6e6a9c626899dca25af67eacc5c18b9f4308aafa9bc",
+    "reports/E003_SPACING_REPORT.md": "4cb55388e6b3861c3ef7fa468f545a73416189dc95e1374b8d687d3c21cd1589",
+    "reports/E124_ANCHOR_IMAGE_REPORT.md": "2d5fb1876fb3f9d2f844dd2663068b373fd617f6cc70148bcf272188771b3999",
+    "reports/E1443_LABEL_PROSE_SPELLING_REPORT.md": "5a66f7ded59f7cca8db79065122381baa23131bf06791914acb2e650629129a7",
+    "reports/E1462_CROSS_GROUP_LABEL_RECURRENCE_REPORT.md": "60ce3997d57aff9c9bbfc29d5aff736212f4b1fa84baaea523cbc6afd31d849e",
+    "reports/E350_TRAIN_CENTRAL_ILLUSTRATION_READINESS_REPORT.md": "782de29febf2c60510a2968d298bf4d8fc7b58c95e2f65f3db463fb90643617c",
+    "reports/E366_FIXED_TRAIN_LABEL_RECURRENCE_REPORT.md": "759325bf66eaff9fc22812de9e6f0bf2dd9e90ceeb0a17d20e455010cbb60c0d",
+    "reports/E720_FIXED_LABEL_RECURRENCE_REPORT.md": "111275025032db76e8f8879f05a7a09ef4409bab2d5afcfe8b0d5598379d79a1",
+    "tools/E1532.py": "8d9816db2188ed353388db1c9f6a54c90b41369416314041862745991a38f529"
+  },
+  "metadata_scope_checks": {
+    "TRAIN_group": true,
+    "exact_canvas_dimensions_and_URLs": true,
+    "protected_role_refused": true
+  },
+  "no_retry_or_fallback": true,
+  "ownership_envelope": "central90percent excludesouter5percent allfour edges before pixels",
+  "protected_raw_corpus_model_access": false,
+  "source_history": "UNKNOWN bounded index + manual exactURL/ID authored metadata/report review; not first use or pristine; manuscript familiarity remains",
+  "sources": [
+    {
+      "height": 3738,
+      "id": 1006194,
+      "name": "f67r",
+      "url": "https://collections.library.yale.edu/iiif/2/1006194/full/full/0/default.jpg",
+      "width": 4972
+    },
+    {
+      "height": 3753,
+      "id": 1006195,
+      "name": "f67v",
+      "url": "https://collections.library.yale.edu/iiif/2/1006195/full/full/0/default.jpg",
+      "width": 5059
+    }
+  ],
+  "stage": "FROZEN_BEFORE_SOURCE_ACCESS",
+  "study": "E1532",
+  "views": {
+    "conditional_crops": 3,
+    "overview": 2
+  }
+}

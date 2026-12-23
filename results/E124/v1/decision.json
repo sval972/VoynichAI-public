@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-10-02T03:12:27.033876+00:00",
+  "prediction_pass": true,
+  "fixed_target_regions_localized": 3,
+  "broad_glyph_compatibility": true,
+  "complete_diplomatic_reading_certified": false,
+  "independent_palaeography": false,
+  "botanical_identification": false,
+  "final_r_m_equivalence": false,
+  "phonetic_mapping": false,
+  "main_holdout_used": false
+}

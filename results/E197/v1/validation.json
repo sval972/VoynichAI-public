@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "verifier_sha256": "7f246fab1b85d63fbd1106cf1a8e7c112a49455dcab12d795dbba33a9ffd48ac",
+  "fixture_tests": 41,
+  "source_free_generated_rows": 202,
+  "bit_exact_training_updates": 57600,
+  "bit_exact_full_checkpoints": 16,
+  "bit_exact_endpoint_emissions": 808,
+  "independent_graph_probabilities": 1616,
+  "maximum_graph_difference": 0.0,
+  "prior_unique_hash_checks": 16174,
+  "GPU_float32_CPU_CTC_contract": true,
+  "replay_uses_shared_Torch_primitives": true,
+  "source_free_only": true,
+  "inherited_order_preserving_array_contract": true,
+  "independent_seed_generation": true,
+  "bit_exact_E190_near_reproduction_updates": 28800,
+  "bit_exact_E190_near_reproduction_states": 16,
+  "bit_exact_E190_near_reproduction_emissions": 404,
+  "seconds": 326.5407105000013
+}

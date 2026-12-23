@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-10-02T05:46:20.456161+00:00",
+  "protocol": "experiments/E147_path_diagnosis_protocol_v1.md",
+  "sha256": "0b850aae171859b6d32c9131c99b6968c14b7b7b79643a0980f82c306777b2a3",
+  "inputs": {
+    "results/E146/report_artifact_manifest.json": "cb2f178aecc55ff21c55295de16f69c51734370bd6e199699198f9b0a1057f52",
+    "results/E146/v1/row_orders.json": "a586fff09a78b0ace8b7bd024e55100633db1b886b00305d41f89b060f1160dc",
+    "results/E146/v1/outputs.json": "a5ccf1ce65b6b73c851137a4657b7051e575f133486433d23afa6c83547e94a3",
+    "results/E145/v1/features.npz": "c73984991d7283e5d6d3679be9b2ab30e2bad8143275ac5ccf37e6a9eeb61f1e",
+    "results/E145/v1/checkpoints/epoch_060.npz": "0614060503cbcfb6feef6ba267aa8bdbb59acc69b2e8a15f6a8cd311924376ac"
+  },
+  "code": {
+    "src/imaging/path_diagnosis.py": "8b7889f1dd6a6966760620bba24f56820a605886c48a8f45f3f24cf5fb92a201",
+    "tests/test_path_diagnosis.py": "cc9d26caa4e8dff1c8c3872382639f530e8ed7902bcc4473de475eed992f86be",
+    "tools/run_path_diagnosis.py": "c91fffadcc4074d7b7560b8852aa52281f18c95cf937e46cfe94fd9e94343c6d"
+  },
+  "prior_unique_hash_checks": 9448,
+  "primary": "original decoded length below359 and median permutation decoded length above original",
+  "model_fitted": false,
+  "new_native_data": false
+}

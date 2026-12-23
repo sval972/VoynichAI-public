@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-21T19:54:04.631233+00:00",
+  "training_source_loci": 5464,
+  "score_rows": 65226,
+  "configurations": 16,
+  "numeric_checks": 15402,
+  "prior_unique_hash_checks": 600,
+  "seconds": 5.761447499971837,
+  "verifier_sha256": "1497ad56ec8dfe7ede70416ca00b8d2370e151976bc8853a151d008d81784d2a"
+}

@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-10-02T03:58:19.490430+00:00",
+  "protocol": "experiments/E131_bax_rules_protocol_v1.md",
+  "sha256": "873cdb442d7e1c8b9877cc88e6f2f9f4a8ff48583b8ba417eb193802b282823b",
+  "inputs": {
+    "results/LR001/report_artifact_manifest.json": "1815f92a7d20663150d4b278bdc0f901e09723e8403e436244c111dc41e7ef9a",
+    "literature/notes/L001_bax_juniper_review.md": "3c36a95396bbf462c5b61b621056351bdcbcdaec40e0f7b99e405dc0aa797c8a",
+    "data/raw/L001_sources/BX_web_reader_evidence.txt": "87ed3e39124a2238b5381f2126e00f882b2d0f257b53340f28313bcb8bb21a09",
+    "data/raw/L001_sources/BX_source_manifest.json": "8db4feb68dc7c5f3c217c87ec5750c430d09290413c5f9ce990764b274bdf1af",
+    "data/metadata/LR001_public_exposure.json": "e36106c7aa542f3e2eb9c659364b9b1aa76dede103d97858a84c4c32ff219a15",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "bounds": {
+    "web_queries": 4,
+    "opens": 8,
+    "direct_download_attempts": 2,
+    "source_families": 3
+  },
+  "source_only": true,
+  "native_corpus_parsed": false,
+  "native_final_test_used": false,
+  "prior_unique_hash_checks": 7607,
+  "prediction": "Recover a finite author-proposed rule/uncertainty ledger; execute nothing if arbitrary-token semantics remain unspecified"
+}

@@ -1,0 +1,302 @@
+{
+  "historical_sha256": "dbb273f451f89a811ae2a09cf08d8bea4bace7ee3a5399b2901342660feae0d5",
+  "passed": false,
+  "rows": {
+    "modern/forward": {
+      "letters": 20,
+      "correct_letters": 20,
+      "scores": {
+        "genuine": {
+          "admitted": true,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 23,
+              "hits": 15,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 17,
+              "hits": 13,
+              "opposite": 0
+            }
+          }
+        },
+        "swap": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 23,
+              "hits": 0,
+              "opposite": 15
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 17,
+              "hits": 0,
+              "opposite": 13
+            }
+          }
+        },
+        "new_key": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 23,
+              "hits": 0,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 17,
+              "hits": 0,
+              "opposite": 0
+            }
+          }
+        },
+        "reverse_interior": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 23,
+              "hits": 0,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 17,
+              "hits": 0,
+              "opposite": 0
+            }
+          }
+        }
+      }
+    },
+    "modern/reverse": {
+      "letters": 17,
+      "correct_letters": 17,
+      "scores": {
+        "genuine": {
+          "admitted": true,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 15,
+              "hits": 10,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 8,
+              "hits": 5,
+              "opposite": 0
+            }
+          }
+        },
+        "swap": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 15,
+              "hits": 0,
+              "opposite": 10
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 8,
+              "hits": 0,
+              "opposite": 5
+            }
+          }
+        },
+        "new_key": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 15,
+              "hits": 0,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 8,
+              "hits": 0,
+              "opposite": 0
+            }
+          }
+        },
+        "reverse_interior": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 15,
+              "hits": 0,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 8,
+              "hits": 0,
+              "opposite": 0
+            }
+          }
+        }
+      }
+    },
+    "diplomatic/forward": {
+      "letters": 18,
+      "correct_letters": 18,
+      "scores": {
+        "genuine": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 17,
+              "hits": 8,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 15,
+              "hits": 8,
+              "opposite": 0
+            }
+          }
+        },
+        "swap": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 17,
+              "hits": 0,
+              "opposite": 8
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 15,
+              "hits": 0,
+              "opposite": 8
+            }
+          }
+        },
+        "new_key": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 17,
+              "hits": 0,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 15,
+              "hits": 0,
+              "opposite": 0
+            }
+          }
+        },
+        "reverse_interior": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 17,
+              "hits": 0,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 15,
+              "hits": 0,
+              "opposite": 0
+            }
+          }
+        }
+      }
+    },
+    "diplomatic/reverse": {
+      "letters": 17,
+      "correct_letters": 17,
+      "scores": {
+        "genuine": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 15,
+              "hits": 7,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 8,
+              "hits": 4,
+              "opposite": 0
+            }
+          }
+        },
+        "swap": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 15,
+              "hits": 0,
+              "opposite": 7
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 8,
+              "hits": 0,
+              "opposite": 4
+            }
+          }
+        },
+        "new_key": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 15,
+              "hits": 0,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 8,
+              "hits": 0,
+              "opposite": 0
+            }
+          }
+        },
+        "reverse_interior": {
+          "admitted": false,
+          "held": {
+            "escorpion": {
+              "eligible": 25,
+              "forecasts": 15,
+              "hits": 0,
+              "opposite": 0
+            },
+            "sagitario": {
+              "eligible": 18,
+              "forecasts": 8,
+              "hits": 0,
+              "opposite": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

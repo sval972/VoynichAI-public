@@ -1,0 +1,11 @@
+# E080 - Evidence-linked decoder methods synthesis, v1
+
+Registered2026-09-24. Synthesis/documentary work only; no new corpus statistics, model selection or native exposure. Preserve earlier papers byte-for-byte. Produce a separate internal manuscript under papers/decoder_controls/v0.1, evidence-selector ledger, original saved-aggregate figures, publication-readiness note, plain-language report and rendered/visually inspected PDF. No assigned human author, submission, publication, external contact or novelty claim.
+
+Scope is E063-E079 controlled decoding evidence, with E069/E070 source/code audits as context. Separate search adequacy, objective adequacy, vocabulary coverage, tied-key ambiguity, final-set constraints and context. Report negative and positive outcomes, chronological fitting/estimation/evaluation exposure, supplied source language and dependence of related modern Bible sources. A correct constructed key is not a manuscript decipherment. Dictionary hits and posterior/translation confidence are distinct.
+
+Refresh prior art using at most eight search queries and six primary papers/pages, preferring existing Hauer-Kondrak sources and official ACL Anthology records. At most four newPDF downloads, total20MB, preserve bytes/checksums/acquisition failures and extracted derivatives. Read relevant methods and limitations, visually inspect tables if their exact layout matters. No author contact or native text/image extraction. Documentary exposure remains separate and existing manuscript examples in papers are not new computational evaluation.
+
+Every numeric result table/figure value must have an exact selector and input hash. Derived percentages/ranges must disclose arithmetic. Match evidence to prose and PDF extracted text; render and visually inspect every PDF page. Distinguish implementation checks from scientific evidence. Source references must support their specific claims. Record novelty as unresolved unless comprehensive support exists; this bounded review cannot establish absence of prior art.
+
+End with concrete readiness gates and the next discriminating study; close gratuitous weight/dictionary/context tuning of already exposed controls. Local CPU only, no GPU/Azure. Keep all artifacts inside VoynichAI and commit verified output locally.

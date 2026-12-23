@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "0af1fe42f35e2ce28f9eb53964025e8858b8e4c068da7d4cf51425be835a0bf5",
+  "fixtures": 32,
+  "independent_normalization_prefix_counts_weights": true,
+  "independent_literal_scores": 576,
+  "old_endpoint_scores_exact": 128,
+  "new_helper_and_kernel_not_imported": true,
+  "candidates_all_origins_and_duplicates_retained": true,
+  "prior_unique_hash_checks": 18125,
+  "seconds": 28.121739100002742
+}

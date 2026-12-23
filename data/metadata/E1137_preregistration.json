@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-31T15:22:46.196753+00:00",
+  "before_new_sampler": true,
+  "TRAIN_only": true,
+  "conditional_local_composition": true,
+  "complete_free_generation": false,
+  "newfit": false,
+  "phase_seconds": 900,
+  "audit_seconds": 900,
+  "output_cap_bytes": 134217728,
+  "qualification_forecast_cap": 750,
+  "method_open_budget_used": 1,
+  "method_remaining_opens": 0,
+  "method_scope_closed": true,
+  "bindings": {
+    "experiments/20261031_CYCLE8_LOCAL_CONTENT_DECISION.md": "508c50668edcea47e3c5b0db1263ed94adaae913aba7243caa1be1d66c666d14",
+    "experiments/E1137_BOUNDED_METHOD_REVIEW.md": "371b946c1325b5f00ad655b45434656755df261ab765fd8c784ef79a7bebfce8",
+    "experiments/E1137_LOCAL_TRANSITION_RECURRENCE_PROTOCOL.md": "646c180d7f3df133f08616a127472b2526cf58c1bad1c7c9fe85f052921d2265",
+    "data/metadata/E1137_ushuffle_source_history.json": "49ff0305086b83f4f8bb10015831e3c0df741604a9caa8f725fa8bb1dc1527b0",
+    "data/metadata/E1137_ushuffle_web_return.json": "48658e03fbdcf52a3516faa54b19fc716f451af69b82f8219bc63146b3fcfc7e",
+    "tools/prepare_E1137.py": "282cff9c4e20162b8a6ea2fe8ba476569b0be29c149b11e9d59b37ba45eab479",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1126/manifest.json": "ab3a6eff37f22c47a9d1aaf36b894fb1d45b50e543278257530250531cd8ad86",
+    "results/E1136/manifest.json": "24e96bb9a7f36645aebe329ae9f5df098c33450b10948488c836051f50475fe7",
+    "reports/E1136_GLYPH_COUNT_GIVEN_RECURRENCE_REPORT.md": "8e91759529814d442670c77da03c78e0bf792b367598e445d2ab18ccdc3bc3e2",
+    "tools/E1124_inputs.py": "56c762927b2005bd62acde3eeb2626887c884e294fed46a5dfda81d1968f8271",
+    "tools/E1124_line_oracle.py": "381a856c820f9a82af55b6f861187b4ac6eb0fd8accb2dba47d334d8ed8d269e",
+    "tools/E1136_inputs.py": "f00613be5ed512f0555a094494283a285e765f140ed287891e43a934934df77f",
+    "tools/E1126_collision_oracle.py": "7679f41d2e3fbadea06d31eff5d88ea7ac8f7de0b653b0f5db082d2e234b5e57",
+    "src/statistics/cross_line_collision.py": "e0c51ae65f08c78f70a1bb2cce80fcb99093aebbe6a57a8072b9377233902157"
+  }
+}

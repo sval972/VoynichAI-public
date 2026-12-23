@@ -1,0 +1,72 @@
+{
+  "thresholds": [
+    {
+      "threshold": 100,
+      "source_foreground_pixels": 111,
+      "source_nonempty_size": [
+        97,
+        42
+      ],
+      "intervals": 210,
+      "patterns": 192,
+      "graph_routes": 0,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": null,
+        "refused": true,
+        "reason": "NO_PATH",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 0,
+        "not_physical_truth_or_translation": true
+      },
+      "supplied_reference_match": false,
+      "mismatching_supported_output": false
+    },
+    {
+      "threshold": 130,
+      "source_foreground_pixels": 899,
+      "source_nonempty_size": [
+        115,
+        49
+      ],
+      "intervals": 5886,
+      "patterns": 5659,
+      "graph_routes": 0,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": null,
+        "refused": true,
+        "reason": "NO_PATH",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 0,
+        "not_physical_truth_or_translation": true
+      },
+      "supplied_reference_match": false,
+      "mismatching_supported_output": false
+    },
+    {
+      "threshold": 160,
+      "source_foreground_pixels": 1192,
+      "source_nonempty_size": [
+        120,
+        49
+      ],
+      "intervals": 6786,
+      "patterns": 6422,
+      "graph_routes": 0,
+      "graph_status": "COMPLETE",
+      "decision": {
+        "supported_sequence": null,
+        "refused": true,
+        "reason": "NO_PATH",
+        "graph_partition_unique": false,
+        "exact_graph_routes": 0,
+        "not_physical_truth_or_translation": true
+      },
+      "supplied_reference_match": false,
+      "mismatching_supported_output": false
+    }
+  ],
+  "omissions": 4,
+  "seconds": 42.077655100030825
+}

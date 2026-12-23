@@ -1,0 +1,25 @@
+{
+  "frozen_utc": "2026-10-02T04:40:31.042897+00:00",
+  "protocol": "experiments/E138_abstention_protocol_v1.md",
+  "sha256": "b2f37c854f2637a0bcd62ab0be570c4e1c69793c6cc8bfd113dc61129ace8590",
+  "inputs": {
+    "results/E137/report_artifact_manifest.json": "b9c5e04838225e4a5a52189b221eba32184fe73022bbd02d85117859cc57920a",
+    "results/E136/v1/scores.json": "e476b686578807b3e2a898a89d140fc2185e759a262ea95081382f06d5cd2a35",
+    "results/E137/v1/unknown_scores.json": "472854018345a78fa06f6efb4fc98f3111a90aa1a717c28cd2286179896a9545",
+    "results/E137/v1/adaptive_replay.json": "e0bffb36e9cf9a5afd734c94f34364eb9f718f2e10b538a6c6aad57fbce186ab",
+    "results/E136/v1/templates.json": "18ddfe1fbc0a9a843186eb594a7f85539cbc1aba1c18b57f19392a4eebd49977"
+  },
+  "code": {
+    "src/imaging/abstention_controls.py": "7e2e2ce287390456ab858a5a58b945b9ee81061842222a935ca5b7736ee31d6c",
+    "src/imaging/glyph_controls.py": "bc3c99c8a10f98d5427462bba0bbdc158e56c275ff002e358c88f4b06ef24c15",
+    "src/imaging/normalization_controls.py": "ad93e14af19cffac3414ae06459ae667a5c9824cce51786a66de85d4428ddbc4",
+    "src/imaging/line_support.py": "dcf98dbf739283fb3cd36545376b07b4076038bcee72909ca31af5a17f2919b1",
+    "tests/test_abstention_controls.py": "9c7c3760584d62caeb7df30c1d2e733f6abc6e1520e6be1d0e9753d57aba037b",
+    "tools/run_abstention_controls.py": "60413a8011c92adebb84fb50c69d0907c5e8c078f9c2051e54a461061709e5a1"
+  },
+  "prior_unique_hash_checks": 8191,
+  "primary": "all360known correct retained; all11unsupported rejected under fixed maximum-correct-known cutoff",
+  "adaptive": true,
+  "synthetic_only": true,
+  "threshold_values_not_previously_aggregated": true
+}

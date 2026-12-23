@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-15T18:16:35.818000+00:00",
+  "before_origin_implementation_or_qualification": true,
+  "bindings": {
+    "experiments/E668_RAW_ORIGIN_LEDGER_QUALIFICATION_PROTOCOL.md": "0b13abb821470ae38ddc78b626926539b7da87a70699b8a8d87e4f75baa97bd0",
+    "tools/register_E668_origin_ledger.py": "487c0e8240f25e30164e8dd11cc06ab89f7535fba59e7354f4427276f7ccffc8",
+    "src/corpus/ivtff.py": "9400fa662fc5b4c7ac64393cade84f4bc5dbf0b02203ef61aa4e847543ec87d1",
+    "tests/test_research_pipeline.py": "884c3173350dd5e5c41b1a9342026a25ed5b4e4b2f3b610e6125906e33eef849",
+    "results/E661/report_artifact_manifest.json": "95cb61f2bb363bee53af54d763b76c64d0f653418ab47c269b03c20e3a64c1a7",
+    "reports/E661_REPEATED_WORD_CONTEXT_REPORT.md": "42ad1098901d482f880a708741b16772688554866af572acd99e192e2aba11d6",
+    "results/E667/report_artifact_manifest.json": "e01fabc815756e26c41acd9eaa427903bdb640c8c15cbc10b577d7b144247bba"
+  },
+  "generated_candidates": 4096,
+  "seed": 668,
+  "fixtures": 16,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E668_STOP_AFTER_CURRENT_CASE",
+  "source_free_no_native_corpus": true,
+  "old_tokenization_and_parser_unchanged": true
+}

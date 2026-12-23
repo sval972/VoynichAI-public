@@ -1,0 +1,63 @@
+{
+  "utc": "2026-10-21T03:58:57.178070+00:00",
+  "protocol_path": "experiments/E928_ORIGINAL_TITLE_METADATA_PROTOCOL.md",
+  "before_implementation_or_request": true,
+  "URL": "https://api.crossref.org/works?query.title=DIBCO+2009%3A+document+image+binarization+contest&rows=5&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ctype%2CURL",
+  "parameters": [
+    [
+      "query.title",
+      "DIBCO 2009: document image binarization contest"
+    ],
+    [
+      "rows",
+      "5"
+    ],
+    [
+      "select",
+      "DOI,title,author,issued,type,URL"
+    ]
+  ],
+  "observed_title": "DIBCO 2009: document image binarization contest",
+  "entity_byte_cap": 524288,
+  "max_items": 5,
+  "summary_scalar_cap": 128000,
+  "scope_storage_cap": 33554432,
+  "worker_timeout": 20,
+  "request_timeout": 40,
+  "prediction": "Alltitlesassessable/atleastone exactnormalizedtitle row/allmatchingrowsoneeligibleliteralDOI/firstmatchbeforeeligibility",
+  "bindings": {
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E924_exposure_log.json": "c071c701c7fca050e8842228d3d08f5a35b1570f400ff9fb4e7fd93f6ff0e76c",
+    "data/metadata/E927_ancillary_claim_recording_failure.json": "7062f6191ed3a71f752e60a9b01ca718857411ff80fd065a8fd30c395efcca1d",
+    "data/metadata/E927_exposure_log.json": "7aa718474ba63fdbd79ec4c46c0ef6105cf640a77d667735cf105b07d0cdb590",
+    "data/metadata/E928_original_title_preparation.json": "5f1d63cfd0fdf4163f363e0beb7289fbae6def4574a2e7c7c819959da4d40af6",
+    "data/metadata/E928_original_title_query_history.json": "139d003b8026f282d08bb58c4e0a86ea33f25a334c771ba5870970beeb37bacc",
+    "experiments/E928_ORIGINAL_TITLE_METADATA_PROTOCOL.md": "744e82e5dbc74b401c37d044b8efda5c96ed9b8f9ee69acb63578a3aaa3300e0",
+    "experiments/E928_design_brief.md": "e7d99736ebf2e87efcaa1106278451af0d0739a77b1e603f404bc44392946abd",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "logs/resume_20261019_checkpoint_143.json": "2197e9df1274aa70df7d67138f156ef0ba4c3495b8ae6560276edb8093404da3",
+    "reports/E140_IMAGE_SYNTHESIS_REPORT.md": "7337230f408086ff22aeda300cb2c1c8d4429dd4c3de07250815613210048f0b",
+    "reports/E896_OPERATIONAL_STAGING_AND_SEARCH_ADDENDUM.md": "9fd2cfbc5938388e1daf5fa008028455150a5239c68203a49cdb7f3fdaf7b18b",
+    "reports/E896_RECENT_CATALOGUE_METADATA_REPORT.md": "96ba1654dd6cc2a110357322c5e68d402d2f0ba2a9df018a9974b8cfbdbc0ae3",
+    "reports/E924_2009_LOCATOR_NEGATIVE_REPORT.md": "2750d46896962899f4b3f671041a7fe70ce1576a6eced0d98ec5cfe98f2e4b15",
+    "reports/E925_PUBLISHER_POINTER_MISMATCH_REPORT.md": "16262a181d59e98343498929be156b1c97872469fee1e2fb856a60f90a2e6465",
+    "reports/E926_CITING_WORK_GT_NEGATIVE_REPORT.md": "b25634d2758ffca8fd231cae48da0127d5449f9a407c5a0fdb0e29a4f607b60d",
+    "reports/E927_NAMED_SECTION_UNASSESSABLE_REPORT.md": "75d9f50249793c0c56a8587cef1b8f77baf68fdd4337eebd9615380ca354bfb5",
+    "results/E927/report_artifact_manifest.json": "49929d23b20612062cdd857ea8f4fad58a918112ae9634ad832826e557cc4666",
+    "results/E927/v1/independent_audit.json": "155f5ea5c0e2e55c3d677ab5a1ce4103a7ff6e7f0485e6b61dabb9bbb2f64588",
+    "tools/E896_producer.py": "514c70715efd33102aee3d949be923d5a40a0521e646cabd0467ce58662d29e6",
+    "tools/E896_reference.py": "4578a730e69c7c970c0606664ca5b2015359a1d4546724a563e4912c6b773e21",
+    "tools/E896_request.py": "442886f6afed312db76d3f288d1e1ab5d12ac26a016c164fa17b5b3a22abd40a",
+    "tools/E918_controller.py": "f858d105a0c61f97f6e73f27347b460804a19f2ea52cb467a01094e9cb083c8c",
+    "tools/E918_io.py": "f6cb4332d12014f3bff0bc20e9a6c0d940e2ff428ab2d45159061f5aed805eab",
+    "tools/E923_headers.py": "3da2363042771782654a75acfd745180cf66d396e0d3a23fd2ec97f461dbd6f5",
+    "tools/E923_headers_reference.py": "4a1c3366e8e79a6f278fd0b524b1fb1a244da36240374a22cb3e86c6a04de39a",
+    "tools/E923_io.py": "2de0e84996c000bedee5af693a521482c58730dcc1031a176f3bb99e861017a5",
+    "tools/E923_request.py": "6b4f323a97580d4963d8c165a23952d2e71d9cd401fcd15a52d2de701902fe92",
+    "tools/prepare_E896_query_OP.py": "0f0f15cb4941626e3464c7a89731ede3fb4e9b18ed6d39448e8a1c9dd2f74928",
+    "tools/prepare_E928_original_title_OP.py": "069ef3ff378f7437caac196ea70d8d2b8c869e71af507ec313515c94c2918618",
+    "tools/register_E928.py": "f8a8a42338ac8b3ebe40d04c600697bc79f8683574c335471efdbf9d79ed5d40"
+  }
+}

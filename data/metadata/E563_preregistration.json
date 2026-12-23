@@ -1,0 +1,38 @@
+{
+  "frozen_utc": "2026-10-14T14:22:12.160149+00:00",
+  "before_source_free_control_generation_and_any_native_pixel": true,
+  "bindings": {
+    "experiments/E563_UNSIGNED_OPTICAL_GEOMETRY_QUALIFICATION_PROTOCOL.md": "3e69d079cf7b637d07df675ea8ef92c65dcbc8d9d8c81296bcab421d715baeb4",
+    "src/imaging/single_strip_u16.py": "cb5ef361806786f13e5d4efe17f9193b8231b2feb1b5355b41d1cad0641b7b2c",
+    "tests/test_single_strip_u16.py": "bc1321e38284d4e9036b54d4c9880cf45a97c45d3db4ace6b9be419ebf661a1f",
+    "src/imaging/bounded_classic_tiff_directory.py": "bc3604741cca9905f98565871dfd1d22e43bb529301bc1fda404b8068a9b21f7",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tools/E442_image_frames.py": "d9385eb3bbd36dbc81909719a5373f1d46bc50e7a89e7fca8532331e8c1b035c",
+    "tools/E441_synthetic_frames.py": "7e569796d019c805ca77605fc5495d2bf0d837dc87c9f7ab448359173789f629",
+    "tools/E563_control_cases.py": "efb2c746f5e1889e2b24944abde760422bc383341eec5ffc5a81bd1e1106ae5d",
+    "tools/run_E563_controls.py": "d29129c48bbf70328e4572eb57f1c42430f5405007e93c0690cd576dc313ce32",
+    "tools/verify_E563_controls.py": "45261cbc9f4ea6a32973aad13afcadc604efd6c4a84b1bbaec1aeecd41b2900c",
+    "tools/verify_E441_source_free_registration.py": "a8a61de256c06fc4f97c7a75316121c61c441c0de750e6dfa1a2b92ce02efe0f",
+    "tools/freeze_E563_outputs.py": "a193d897396a00cb9c49bb529bda57fbb60f3012c9bec52d087fc0071c0ce78c",
+    "tools/prepare_E563_registration.py": "7cd7fb7ec97fa1503e5144ec4e77978f5300deca415cfd776641318211590a6d",
+    "data/metadata/E563_runtime.json": "9d22a97427c567b63505aa291dc59d04787bb26599167cbe34b60a16240a6cff",
+    "logs/E563_pre_registration_fixture_correction.md": "bd9e5f97a5bd7c6ec155221562eb14ec1a1080da5f2d893339e881e69b5e34d0",
+    "logs/E563_pre_registration_fixture_v1.py": "28bafe6550952f14972c7737b42c995adca9137f0b6b076b930e8d9c643e84f2",
+    "logs/E563_pre_registration_fixture_v1.stderr.txt": "30cc7b490a8be1344be3c10f4785b22ac1357eeacf9306a08f9ccf6f54253311",
+    "literature/raw/E563_TIFF6_spec_web_representation.json": "81925a03c203fbaf01acb0e12a8f4233c5ef08d2e7c9bae7f1e300dabccb6309",
+    "results/E562/retention_validation.json": "24733d9c29d552247ec0a14803e302de05adff9413b9765013175491230d2e3e"
+  },
+  "cases": [
+    "positive_affine1",
+    "positive_affine2",
+    "negative_blank",
+    "negative_unrelated",
+    "negative_repeating",
+    "positive_quarter_turn"
+  ],
+  "source_free_only": true,
+  "maximum_seconds": 120,
+  "maximum_manual_views": 0,
+  "positive_true_max_displacement_limit": 2,
+  "independent_scalar_tolerance": 1e-10
+}

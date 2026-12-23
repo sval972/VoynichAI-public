@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T06:43:11.374634+00:00",
+  "verifier_sha256": "14a47f753c23142afd665eca45dd7d821208430e9d729e38f672576b383a29ab",
+  "fixture_tests": 72,
+  "exact_archive_member_independently_checked": true,
+  "source_lines": 50,
+  "full_masks_independently_reconstructed": 50,
+  "raster_pixels": 8629522,
+  "maximum_independent_feature_difference": 1.1102230246251565e-16,
+  "features_independently_reconstructed": 34,
+  "candidate_pairs": 47,
+  "outputs_verified": 272,
+  "metric_aggregates": 8,
+  "independent_forward_graph_probabilities": 544,
+  "pruned_hypothesis_bounds_checked": 4352,
+  "prior_unique_hash_checks": 9657,
+  "model_refitted": false,
+  "visual_source_review": false,
+  "new_native_data": false
+}

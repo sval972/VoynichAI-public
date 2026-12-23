@@ -1,0 +1,37 @@
+{
+  "utc": "2026-10-31T16:29:56.592295+00:00",
+  "before_new_cohorts_observed_statistics": true,
+  "TRAIN_only": true,
+  "newfit": false,
+  "complete_free_generation": true,
+  "models": [
+    "BASE",
+    "SYM"
+  ],
+  "primary": "equalgroup first minus withinline interior length",
+  "margin": 0.1,
+  "old_generated_cohort_body_reads_authorized": false,
+  "phase_seconds": 900,
+  "audit_seconds": 900,
+  "qualification_forecast_cap": 750,
+  "output_cap_bytes": 134217728,
+  "bindings": {
+    "experiments/20261031_CYCLE9_POSITIONAL_ADEQUACY_DECISION.md": "1044ce800853ed31b6c2f6cc081048ae99a65beb0cf664640159fa1277ce87c1",
+    "experiments/E1141_FREE_POSITIONAL_ADEQUACY_PROTOCOL.md": "9865dc90940e006c3fcb88cebf5f095c221ca7ab42d7dbfbfb4f7000775647b8",
+    "tools/prepare_E1141.py": "da40da22ab99c110ff1bc7b2edb889f99503b52938162130f6c813ea81d82910",
+    "experiments/E002_line_position_protocol.md": "b6733f54b1bc9517c91d6cdc48b1460d1a452e2763163d1c5c80ba099113b42c",
+    "reports/E960_E002_RECORDED_CODE_IDENTITY_REPORT.md": "10aaa7187812b1d51309a5b6cee54817638abeda2c61c69d50a4218a64b471e9",
+    "reports/E1140_CAUSAL_ONSET_REPORT.md": "4c9b098636651eb9562d41f22cb0a2ed053c7d59281d9a9f103efeb9e18d4a94",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1128/manifest.json": "63d3cbad7d7e7d1baf5a090a42063177e1e6b435ffbc0408beb9b10d8bbeb406",
+    "data/metadata/E1131_qualification.json": "dd96538152943769dd596f1c203f5dec6dd38639832706df9cd68efa9c241500",
+    "src/statistics/word_budget_sampling.py": "eb06042ed9a8f05ed9e4f4566eeecc7027c8be534dc1875e88d2306e6ed83226",
+    "tools/E1131_sampling_oracle.py": "8767abb1acf7a528daf02fd74a57ef67b89bd1e07e5732a1cbbc2f19262cb1cb",
+    "tools/E1131_inputs.py": "f13fa17f18cf4821fe6ff0cc97e03ad09f460cc7953b159c13268e9ecb5e502f",
+    "tools/E1128_count_oracle.py": "f12e7a787e0246921eff2a3e0474edba2c9921dc8b47a670f7728ca50c997571",
+    "tools/E1124_line_oracle.py": "381a856c820f9a82af55b6f861187b4ac6eb0fd8accb2dba47d334d8ed8d269e",
+    "tools/E1137_io.py": "5a1f58d1117a4bcddba8c35161e273989873a48c413b0986d10e22e2703adac0",
+    "tests/test_word_budget_sampling.py": "46ed3e430043a4d10218c0fe1f4b57c651dd7402bbe068f331497b8e14d44172"
+  }
+}

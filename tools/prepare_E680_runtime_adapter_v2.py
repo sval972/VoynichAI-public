@@ -1,0 +1,9 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys,ast
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings,check_guard
+verify_bindings(load('data/metadata/E680_bridge_code_freeze.json')['bindings']);assert not Path('results/E680/v1/SOURCE').exists() and not Path('results/E680/v1/EVALUATION').exists();cfg=load('data/metadata/E680_preregistration.json');assert 'answer_view' not in cfg
+old=Path('tools/build_E680_source_lattices.py').read_text(encoding='utf8');assert old.count("check_guard('E680_SUPPLIED_READER_QUALIFICATION')")==1;new=old.replace("check_guard('E680_SUPPLIED_READER_QUALIFICATION')","check_guard('E680_ALIAS_EXTENSION_QUALIFICATION');check_guard('E678_SUPPLIED_READER_QUALIFICATION')");p=Path('tools/build_E680_source_lattices_v2.py');assert not p.exists();ast.parse(new);p.write_text(new,encoding='utf8')
+old=Path('tools/evaluate_E680_frozen_lattices.py').read_text(encoding='utf8');assert old.count("cfg['answer_view']")==2;new=old.replace("cfg['answer_view']","'LETTER_LITERAL_FOLD_V1'");q=Path('tools/evaluate_E680_frozen_lattices_v2.py');assert not q.exists();ast.parse(new);q.write_text(new,encoding='utf8');paths=[p.as_posix(),q.as_posix(),'tools/prepare_E680_runtime_adapter_v2.py'];f=Path('data/metadata/E680_runtime_adapter_v2.json');assert not f.exists();dump(f,dict(utc=datetime.now(timezone.utc).isoformat(),bindings={x:sha(x) for x in paths},prospective_before_corpus_or_target_execution=True,repair='Derived script guard renamed to actual alias and unchanged reader qualifications. Use explicitly preregistered LETTER_LITERAL_FOLD_V1literal because compact registration omitted redundant answer_viewfield.',no_scientific_rule_projection_key_or_source_change=True,original_unused_derived_scripts_preserved=True))

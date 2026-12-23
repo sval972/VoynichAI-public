@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "verifier_sha256": "5268c7adca145c4614ed07c192f2be08e0ad79248bfd17657a7b6289ff092f0c",
+  "fixtures": 14,
+  "production_model_not_imported": true,
+  "independent_literal_code_and_full_edit_graph": true,
+  "independent_type_moments": true,
+  "hidden_state_paths": 32764,
+  "long_recurrence_exact": true,
+  "all116rows_exact": true,
+  "prior_unique_hash_checks": 18223,
+  "seconds": 25.932155100003
+}

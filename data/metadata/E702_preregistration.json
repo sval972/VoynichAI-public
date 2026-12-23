@@ -1,0 +1,43 @@
+{
+  "utc": "2026-10-15T23:29:12.661533+00:00",
+  "bindings": {
+    "experiments/E702_PAIRED_UNANCHORED_SPACE_TRANSFER_PROTOCOL.md": "c943bb0d89368e39172b894c6f66287e528c7606b08ad48a117aa1df5f147aca",
+    "tools/register_E702_paired_space_transfer.py": "3c9a89c85eec4b851833b85e16e1cc80b539688fe72128134ddbace5591102fd",
+    "results/E701/report_artifact_manifest.json": "581bf93723088d49e647b46abd341b7d7496757c8fc874ec4955dd13287cdef9",
+    "results/E700/v1/MODELS/frozen_models.json": "ca9d2bd84389d3d64017255dd49cb9169365db125254c91ac8f927c0e24a84ad",
+    "results/E700/v1/MODELS/design.json": "e941d4476bab289e644f83e926a9b6c0e84bc0518e0a4a25cf1a353a3c65dd66",
+    "src/statistics/unanchored_literal_search.py": "eac3d44f198d7bcda9ad8f9a7efa65eec19d490a7dafd20e413ce8a150c4ec6e",
+    "src/statistics/space_aware_key_search.py": "fe5d64289c01ee5f141a475fa85707e0c821187a10bf17aa752f164d601c1363",
+    "tools/E696_independent_search.py": "3dd77f73756923314be7e9a68c9fdd4e1e661966721284c4965aa756263f92f2",
+    "tools/E701_independent_space_replay.py": "b567839f87cc5044aa1a3a476d5ddbba7cb14c0233abaef69ad9fb849ba89acd",
+    "tools/E701_independent_matrix_prior.py": "d250e473dc661226eeecc6dc41c87a683a4ee9466e97c7d84b7b7239e52239a9",
+    "tools/E700_fraction_grid_oracle.py": "cf995e2427d58b550bd97543c9701054efcd7dddcf4aacce3eea34a4007c0fd4",
+    "src/corpus/constructed_stream_control.py": "8c844fd728812f3301b8de4be1bdcc38ae83333b0762c6b7a6f6b4658a20bbd0",
+    "results/E651/v1/SOURCE/all_spans.jsonl.gz": "9952888047c0c3341e857beb721405cccd9ee23298cd5825184663ad7235597f",
+    "results/E653/v1/SOURCE/all_word_projection_ledger.jsonl.gz": "da1c9dafeb88f3c38f56293f0f32586e979a870b8ba3e57f9c2dcb0457981705",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862"
+  },
+  "window_starts": [
+    140000,
+    160000
+  ],
+  "window_words": 240,
+  "encoder_seed": 702,
+  "optimizer_seed_base": 702000,
+  "model_order": [
+    "BASE_CONTINUOUS_M2",
+    "WORD_SPACE_M2"
+  ],
+  "restarts": 4,
+  "steps": 4000,
+  "queries": 4,
+  "total_proposals": 64000,
+  "precision_bits": 256,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E702_STOP_AFTER_CURRENT_QUERY",
+  "before_new_source_values": true,
+  "no_supplied_key_entries": true,
+  "alphabet_and_models_supplied": true,
+  "no_native_or_global_optimum_claim": true
+}

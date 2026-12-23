@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T03:08:39.355104+00:00",
+  "verifier_sha256": "02498a338f057f9d4651b36d6ac41457c3dfe761c7bb1e98c1318655fd51a18c",
+  "scientific_fixtures": 12,
+  "literal_target_replays": 6,
+  "atomic_round_trips": 6,
+  "all_page_lines_source_replayed": true,
+  "prior_unique_hash_checks": 7366,
+  "main_holdout_used": false
+}

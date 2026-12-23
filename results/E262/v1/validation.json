@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "verifier_sha256": "749810415f90873d6c2d7c3fec9cf3377869a1e3d2ffe429b48ba51a70e21506",
+  "fixtures": 24,
+  "exhaustive_word_role_cases": 9362,
+  "original_references": 19933,
+  "independent_occurrence_records": 3107,
+  "independent_counterpart_records": 6060,
+  "all_profiles_integer_TV_roles_exclusions_and_predictions_exact": true,
+  "TRAIN_only": true,
+  "prior_unique_hash_checks": 32835,
+  "seconds": 37.18210669999826
+}

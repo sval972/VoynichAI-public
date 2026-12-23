@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "report_sha256": "6ef9baf1c36a590a26d5128c0dc710aa1405b5eab7f2ae1781215e0f2242a7f6",
+  "writer_sha256": "a6202601d7b7016b82e25898d377701694657b2935fb32bc03755486541824cd",
+  "numeric_facts": {
+    "gates": {
+      "pooled_matching_ninety_percent_each": true,
+      "one_exact_pooled_request_each": true,
+      "pooled_matching_above_other_each": true,
+      "pooled_matching_above_short_each": true,
+      "all_restarts_converged": true
+    },
+    "joint_shared_key_gate": true,
+    "requests": 32,
+    "arms": 64,
+    "restarts": 256,
+    "proposal_evaluations": 982652,
+    "source_messages_per_language": 4,
+    "key_permutations_per_language": 4,
+    "repeated_sources_not_independent_texts": true,
+    "objective_categories_natural_pooled_matching": {
+      "observed_correct": 8
+    },
+    "supplied_family_structure_language": true,
+    "prior_exposed_FIT": true,
+    "no_native_or_language_acceptance": true
+  },
+  "plain_language": true,
+  "repeated_source_dependence_retained": true
+}

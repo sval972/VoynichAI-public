@@ -1,0 +1,48 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-15T20:30:10.009014+00:00",
+  "qualification_cases": 2048,
+  "caption_cells": 36,
+  "source_operations": 78,
+  "channel_counts": {
+    "BLACK_FILL_INSTRUCTION": 75,
+    "WHITE_FILL_INSTRUCTION": 3
+  },
+  "strict_qualified_value_rows": 32,
+  "black_qualified_value_rows": 35,
+  "white_operations_retained": [
+    {
+      "cell_id": "P7_R02_C0",
+      "operation": {
+        "operation_index": 1187,
+        "channel": "WHITE_FILL_INSTRUCTION",
+        "font_decoded_text": "|"
+      }
+    },
+    {
+      "cell_id": "P7_R17_C0",
+      "operation": {
+        "operation_index": 2388,
+        "channel": "WHITE_FILL_INSTRUCTION",
+        "font_decoded_text": "|"
+      }
+    },
+    {
+      "cell_id": "P7_R23_C0",
+      "operation": {
+        "operation_index": 2867,
+        "channel": "WHITE_FILL_INSTRUCTION",
+        "font_decoded_text": "|"
+      }
+    }
+  ],
+  "conditional_supplied_code_count": 79,
+  "changed_source_codes": [
+    "fem",
+    "grl",
+    "no"
+  ],
+  "all_old_values_preserved": true,
+  "no_producer_caption_join_extension_imports": true,
+  "no_cipherbody_answers_or_visibility_claim": true
+}

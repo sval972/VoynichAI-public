@@ -1,0 +1,15 @@
+# E105 fixed boundary loss attribution protocol v1
+
+Registered 2026-09-30 before new attribution summaries. Descriptive accounting using saved predictions only, no new model or corpus text. Six sources as E104: IT/ZL strict EVA/STA and E103 LA/EN. Select every budget512 row: all five folds and all16 repetitions,80 evaluated draws/source,192 boundaries/draw. Evaluation occurrences repeat across draws; do not claim unique manuscript token counts or independent replication.
+
+For each saved prediction, gain_i = stored CTX bits minus EDGE bits, independently checked as log2(P_EDGE/P_CTX). Preserve (source,fold,repetition,window_index,position), literal x/y unit labels, c, known_target, and both probabilities. No word-level causal or phonetic meaning inferred.
+
+Compute ALL and KNOWN partitions separately. Within each, aggregate by ending x, beginning y, ordered(x,y) pair, exact c tuple, and fold. Count N, sum gain, sum positive gains, sum negative gains, mean within cell and contribution=sum_gain/partition_N. Every dimension must conserve N and total gain; positive and negative sums must reconstruct signed gain. Unknown outcomes stay visible; KNOWN omits them explicitly without renormalizing saved model probabilities. Empty partition/cell means are null, never zero evidence.
+
+Preserve complete tables. For readable top-five examples, rank cells by descending absolute signed sum then canonical JSON key order (UTF8,ensure_ascii=False,separators compact); retain sign, occurrence count, source and dimension. This is an exploratory description, not confirmatory feature selection. A large contribution can reflect prevalence, smoothing and comparator behavior; it is not an ablation effect. Do not divide contributions by small net gains to call them percentages explained.
+
+For native EVA only, also provide predeclared q-target and y-ending binary dimensions and their four joint cells. These literal bins are motivated by the prior E067/E068 prefix investigation, not chosen from E105 outputs. Expect positive q-target and y-ending net contributions in both native EVA sources, but do not assume they account for all benefit. Preserve contrary outcomes. No analogous bin is silently imposed on STA.
+
+For STA readability only, map exact observed unit codes to spellings using E008 mapping_inventory scoped_rules. Preserve code and spelling together; no re-tokenization, identity claim or merging. Native/E103 original aggregate gains must be reproduced within1e-11 from their saved scores/results, including known-only denominator weighting. Fold totals retained.
+
+Tests: cancellation, occurrence-weighted means, unknown partition, empty partition, conservation, deterministic tie ranking, and literal/STA-label separation. Independently reconstruct all rows and cell totals directly from source probabilities and compare to output. Verify prior hashes and source selectors. Short CPU seconds/minutes, <=20MB new data, no GPU/Azure or main holdout exposure. Plain-language report and local commit. Next choose a bounded mechanism discriminator; do not keep tuning local-score acceptance thresholds.

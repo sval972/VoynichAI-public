@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-31T15:37:04.243782+00:00",
+  "before_new_code_scores": true,
+  "TRAIN_only": true,
+  "provided_prefix_words": 2,
+  "concentration": 20,
+  "update_only_glyphchoice": true,
+  "freeze_counts_after_prefix": true,
+  "complete_suffix_not_full_line": true,
+  "newfit": false,
+  "phase_seconds": 900,
+  "audit_seconds": 900,
+  "output_cap_bytes": 33554432,
+  "bindings": {
+    "experiments/20261031_CYCLE8_PREFIX_CONTENT_DECISION.md": "0ad15b0d177ff86e604028fc8ba7278acdd2dedf9097f7cb7909b2c4de959ff4",
+    "experiments/E1138_PREFIX_GLYPH_TRANSFER_PROTOCOL.md": "b8c55805673cbed21d41c09a901b9fa7021706bf58dd8728e1710a8ec3405145",
+    "tools/prepare_E1138.py": "0c223415aaebe4bd78c13ec2f89bf9ad45306d2252ec0e566e4692bd56023466",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1137/manifest.json": "c9b1009759d817314da5ee884dc47da161affc755c78bc0304ddeb3b39ed3c26",
+    "reports/E1136_GLYPH_COUNT_GIVEN_RECURRENCE_REPORT.md": "8e91759529814d442670c77da03c78e0bf792b367598e445d2ab18ccdc3bc3e2",
+    "reports/E1137_LOCAL_TRANSITION_RECURRENCE_REPORT.md": "dddfebe6ceb04e2ae76f36cff027fcfe14203a2572eb78111f39cf7ac6b28d28",
+    "tools/E1137_io.py": "5a1f58d1117a4bcddba8c35161e273989873a48c413b0986d10e22e2703adac0",
+    "tools/E1124_line_oracle.py": "381a856c820f9a82af55b6f861187b4ac6eb0fd8accb2dba47d334d8ed8d269e",
+    "tools/E1124_inputs.py": "56c762927b2005bd62acde3eeb2626887c884e294fed46a5dfda81d1968f8271",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "src/statistics/continuous_line.py": "851a37ce874940203d32275a56e5c127711ecace22f73b6e462f71c66c5acb48",
+    "src/statistics/wholeword_cache.py": "1b013a8a544e7319bebe2ea113b4f69585b86be0d462b68183072403b205b32f"
+  }
+}

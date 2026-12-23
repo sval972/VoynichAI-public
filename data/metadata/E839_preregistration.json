@@ -1,0 +1,47 @@
+{
+  "utc": "2026-10-19T06:25:53.650467+00:00",
+  "before_source_parse_render_or_views": true,
+  "source_path": "data/raw/external_methods/E838/00_entity.bin",
+  "source_sha256": "40eeb61e00b794c05748e03a85107ea4edef24793efe13fe05c07b7ff964bcb0",
+  "fixed_PDF_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "DPI": 144,
+  "page_count_bounds": [
+    8,
+    200
+  ],
+  "max_page_pixels": 6000000,
+  "max_RGB_bytes": 134217728,
+  "max_compressed_output_bytes": 67108864,
+  "expected_title": "A Generative Grammar Underlying the Voynich Manuscript, the Pastiche Hypothesis: Evidence from Large Language Models",
+  "expected_author": "Nicolas Turenne",
+  "identity_normalization": "WHITESPACE_COLLAPSE_AND_CASEFOLD_ONLY",
+  "record_keys": [
+    "EVENT_DEFINITION",
+    "REFERENCE_DISTRIBUTION",
+    "SELECTION_POLICY",
+    "ALTERNATIVE_OR_LIMITATION"
+  ],
+  "bindings": {
+    "experiments/E839_PASTICHE_OPENING_METHOD_REVIEW_PROTOCOL.md": "661e1bf86e3768c46b3eeabf8f7c3380635a05679969063cdcfd6f5a2a20e78f",
+    "tools/prepare_E839_registration.py": "ec3e439807e6c85a0ba74f1522562ab32f5d209cc8e5b1554cfd1a29f4150a86",
+    "reports/E838_KNOWN_PASTICHE_PDF_ACQUISITION_REPORT.md": "4497a986bece6377669c7c080d0fe0677a4fedce7aaece2c21a7ed871ebaa227",
+    "results/E838/v1/independent_audit.json": "71a0951650c5a152e6cdf6e9613410c92b607f5a30c4e3db42909e28a737931e",
+    "results/E838/report_artifact_manifest.json": "38516aae0ad5013b3226bb1054baabea7ba27e483593c4923008a75f16c57a91",
+    "data/metadata/E838_exposure_log.json": "75fc5475fda7e0a49eb59dbbaada56ef3753fef3eb5c528e0000198c11cb065f",
+    "reports/LR003_TOPIC_AND_PASTICHE_ABSTRACT_SCREEN.md": "c38ff458642fab2c4d096eb4109d6a1a8a26ffd72613fa22e128691400ea586d",
+    "results/LR003/v1/source_anchors.json": "22f384de922c943a7518acec06299dc958ab94ff6b864e1f1b0d38b8662d4eda",
+    "results/LR003/v1/reading_scope.json": "32f67ce7bff9a006fcce34bb68ca128ced0ac7ffc9f8f000bcc385a65957d9bf",
+    "logs/source_history_lookups/E839_known_pastiche_pages1_8.json": "5de788f492b60c6682716c2530522b08b81a7efb7f0beb647b564f3412c87853",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "logs/source_history_lookups/E839_manual_history_v1.json": "bddd055adcbe9649496bf020bd3e27c981166392f7e09fa24fdce2a53e408e65"
+  }
+}

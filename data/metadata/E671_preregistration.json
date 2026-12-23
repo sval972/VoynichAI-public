@@ -1,0 +1,58 @@
+{
+  "utc": "2026-10-15T18:35:00.328963+00:00",
+  "before_local_structural_input_aggregation": true,
+  "bindings": {
+    "experiments/E671_LOCAL_EVIDENCE_STRUCTURAL_NECESSITIES_PROTOCOL.md": "0dcf237a9fbe28054790f177ca60b596893b3c3a79e4258bf776289c6c069eb2",
+    "tools/register_E671_local_necessities.py": "424122ff8c720d285133019f7922d809ad76620a87455dfa3243728b8f7ca0bf",
+    "results/E670/report_artifact_manifest.json": "a02f33aa9d42c37b5523313c480428074730c3409fb16fa20ccf4b47e1a33c4e",
+    "results/E670/v1/NATIVE/all_matched_center_types.json": "d36e0f204cf076a0d9e66b3915acc3a213b6546b968c431d2b3ab6e7161e5109",
+    "results/E670/v1/NATIVE/independent_audit.json": "e1d0b3a9402ac7c6e6447eadf1f173d4bb876ed33e7c126fc1adf8424965904a",
+    "results/E660/report_artifact_manifest.json": "6cc5927c4f40d1e7900970068400f2641fcd0b9490a8c50019c0b8e8f625ebf8",
+    "results/E660/v1/INPUT/source_type_powers.jsonl.gz": "0743f470c86e2278b221e165413eb28c8a2eb1f9d4c6c6d7f7fe674a0960fabc",
+    "results/E660/v1/QUALIFICATION/independent_qualification_audit.json": "86d71133818d346e06b4113db0044664b9a867207cdfa07b4b4fd6ddf633c5bd",
+    "src/statistics/word_power_necessities.py": "87d1da22894ec88efa915819d908adc43f67fc1ce33643237363ff42b8467563",
+    "tools/E660_independent_powers.py": "0a75f7f298d67883b92765b6e31bc77ca3d56122e16b897fe39577dea4174d7b",
+    "src/corpus/atomic_units.py": "cff42d936f74730dfb0bf36a1d5d42741e26cb0069d1bc7247a04c52dc626a79",
+    "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+    "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c",
+    "tests/test_atomic_units.py": "13592e9fb5eed6e863edd77ac885fe3b6f954d72b26b7491763d6d941f576395",
+    "tests/test_word_power_necessities.py": "c49f959b9f520332e1e1f88414814787615ff40bbc6c9875b10d82c3d58ca8d1",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "cohorts": [
+    "CONSERVATIVE_P0P1_LOCAL",
+    "CONSERVATIVE_P0P1_EDGE_SENSITIVITY"
+  ],
+  "sources": [
+    "ZL",
+    "IT"
+  ],
+  "representations": [
+    "EVA_CODEPOINT",
+    "STA_FORMAL"
+  ],
+  "families": [
+    "PLAIN_TO_NATIVE",
+    "NATIVE_TO_PLAIN_ALLOW_COLLISIONS",
+    "NATIVE_TO_PLAIN_WITH_UD"
+  ],
+  "vocabularies": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED",
+    "MED_AR_LETTERS_FULL_V1",
+    "MED_AR_LETTERS_SYSTEMATIC10000_V1"
+  ],
+  "bounds": [
+    1,
+    2,
+    4
+  ],
+  "questions": 432,
+  "fixtures": 21,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E671_STOP_AFTER_CURRENT_QUESTION",
+  "old_model_exclusions_not_reversed": true
+}

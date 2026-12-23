@@ -1,0 +1,12 @@
+{
+  "status": "pass_execution",
+  "gallow_records": 19,
+  "all_vector_records": 47,
+  "supported_exact_links": 19,
+  "P2": "SUPPORTED_DOCUMENTED_VECTOR_REPRESENTATION_LINK",
+  "manual_views": 0,
+  "E463_failed_inclination_convention_unchanged": true,
+  "E456_primary_refusal_preserved": true,
+  "source_hints_not_physical_direction_or_text_truth": true,
+  "body_seconds": 0.21423000004142523
+}

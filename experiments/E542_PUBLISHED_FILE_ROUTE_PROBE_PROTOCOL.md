@@ -1,0 +1,11 @@
+# E542 — Published direct-file route equivalence and paired byte probes
+
+14October2026 operational source-readiness experiment, no archive/image decoding. E532APIv2transfer progresses slowly with preserved transient failures. Existing sourceURL/record18827108/publishedsize1900695910/MD558dd223e0684f2144c20212effcf0f13remain immutable. Oneprimaryrecordpage webopen precedes registration and shows an officialfiledownloadlink; no body requested throughweb.
+
+Fetch only that recordHTML, bounded1MiB, saveexactbytes/headers/SHA256, parseanchorhrefs. Accept only one distinct literal published https://zenodo.org/records/18827108/files/archetype-voynich-palaeography-images.tar.gz URL with queryemptyor download=1 and nofragment/credentials; do not invent or followcrossroute redirects. Missing/ambiguoushrefrefuses. PublishedMD5mustappearunchangedinHTML. This records an explicit alternate transport URL, not a sourceversion replacement.
+
+Fourfixed1MiBprobes plus metadataGET, max5GET/300seconds/under10MB. Pairedranges:0..1048575knownE531probe;284164096..285212671(last1MiB of verifiedE532chunk67). RequestdirectthenAPIforfirst, APIthendirectforsecond. Strict206exactContentRange/length/identityencoding; preservepartialbody/errorheaders on networkfailure. ExactpayloadSHA256mustmatchpreregistered referencebytes, notanarchiveinterpretation. No silentdecompression/sourcealias/200wholefileacceptance. BackgroundE532transfer maycontinue; concurrency/load/shortsamplelimittiminginterpretation.
+
+P1bothdirectrangescompleteandexactlymatchsavedreference. P2bothpairedAPIanddirectrequestscomplete,and eachdirectrequesttimeislessthanhalfAPIpairedtime. OtherwiseP2failsorunresolvedifAPIincomplete; nosustainedthroughputclaimfromtwosamples. Byteequivalenceonlyfortheprobedranges; fullpublishedMD5/SHA256stillrequired. Freezeoutcomesbeforeindependentaudit of headers/ranges/payloadhashes/sourcepaths/pairedcalculations. No automatictransferroutechangehere; registerseparateversionifwarranted, preservingallpriorchunks/failedversions/physicalstoprule.
+
+Localnetwork/CPUexpectedunder2minutes, bounded5minutes/10MB/noGPU/Azure. Useralreadyinformedlongsourcedownloadmachine/storage bounds; thisisasmallprobe. Allartifactsprojectlocal, diskguard; plain-language report/localcommit. Sourcebarelinkisnotnativeimagevieworlinguistic evidence.

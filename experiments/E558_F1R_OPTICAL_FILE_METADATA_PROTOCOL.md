@@ -1,0 +1,9 @@
+# E558 — Two exact f1r folder listings, metadata only
+
+Motivation: E557 observes two folders with full-page f1r metadata identities, under processed images and raw TIFFs. No image has been admitted. Before any deeper request, bind these two observed IDs in their prior source rows and freeze the following scope.
+
+At most two logical ordinary verified-TLS GETs, one per selected public f1r folder, no retries, 4 MiB and 60 seconds each. Exact same-ID desktop/mobile redirects only; no login, scripts, preview, thumbnail, image, PDF, archive, HEAD/range/probe, or traversal below these two listings. Preserve all bodies, headers, refusals and hashes. No request to other pages or the root README in this experiment. Expected seconds to a few minutes, under8MiB, no GPU/Azure/hour run.
+
+Reuse the ten-fixture-qualified E557 v2 row/filename reader unchanged. P1: both chosen public folders yield at least one safe observed file-like row. P2: at least one literal file label explicitly encodes full-page f1r without conflicting folio identities. These are metadata availability predictions, not correctness, format, spectral-band or calibration claims. Names without folio tokens remain unassigned even under an f1r parent. Keep uncertain/partial directory coverage; no absence claim. Full-page identity remains candidate-only pending payload/header/provenance checks.
+
+Freeze all observed rows, source receipts and exact candidate inventory before independent element-tree/ID/filename/folio checks reusing the frozen E557 independent audit definitions. No fitted selection or native pixels. Source-free tests already qualified the unchanged reader. Log documentary names only, preserve TRAIN/VAL/FINAL boundaries. Report plain-language question, approach, findings, limitations and next step; local commit. Any further metadata/schema correction is explicitly versioned before new requests.

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "seconds": 5.466398999968078,
+  "configurations": [
+    {
+      "configuration": "ZL_EVA",
+      "occurrences": 5000,
+      "strata": 3932,
+      "variable_occurrences": 420,
+      "variable_strata": 94
+    },
+    {
+      "configuration": "ZL_STA",
+      "occurrences": 5000,
+      "strata": 3932,
+      "variable_occurrences": 420,
+      "variable_strata": 94
+    },
+    {
+      "configuration": "IT_EVA",
+      "occurrences": 12676,
+      "strata": 8787,
+      "variable_occurrences": 1598,
+      "variable_strata": 273
+    },
+    {
+      "configuration": "IT_STA",
+      "occurrences": 12676,
+      "strata": 8787,
+      "variable_occurrences": 1598,
+      "variable_strata": 273
+    }
+  ],
+  "occurrence_identities": 35352,
+  "strata": 25438,
+  "full_distribution_mass_points": 1132,
+  "independent_recurrence": true,
+  "no_production_imports": true,
+  "reused_reference_sha256": "6a3cfe7074048f29ef7251c2308f1f216074f5a542874bc7d0f6ca3274863739",
+  "auditor_sha256": "7e1e9406b473a851bb43d04231dc0c8479d844efa2262714c3276773c19e2793"
+}

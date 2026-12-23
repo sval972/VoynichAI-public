@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-02T05:18:01.570027+00:00",
+  "protocol": "experiments/E142_known_polygons_protocol_v1.md",
+  "sha256": "579cc089bfdfaf251a67905baa4539ad6c79c62d833f9da9516676ed5ae52afc",
+  "inputs": {
+    "results/E141/report_artifact_manifest.json": "78c7c795c0a3f291924ab7fe4b82778816ab1f261955085575f3ca69dcc22528",
+    "data/raw/E083_sources/biblia_sample1.xml": "6626aeeec445ad4eeffefdd8047a16d4766890646b978506ee4ebeede4c3db6e",
+    "data/raw/E083_sources/biblia_sample1.jpg": "a7fd979b2573ecf539389b05e1291b6fb61da1a27b8b6574dae1540122326bd5",
+    "results/E141/v1/source_frame.json": "fd09b18cf24615e5e8233a422aa6bad2048da1796054d8b0c1a474d2f0f9d1bd",
+    "results/E141/v1/geometry.json": "24f4ee9fed617218a4bb1fd675e144570e3e52f2d0b412b63e39123eeebd6dde",
+    "results/E141/v1/selection.json": "2ce724ef441d5c72613a2c9c87b8f31ecb15f945e6d1eb9ad35c125344a827b6",
+    "results/E099/v2/policy_ledger.json": "4a2237ae23d7240703b1310bf28fdec8e17a40a11d642805f74b052c11efe1c0"
+  },
+  "code": {
+    "src/imaging/polygon_geometry.py": "2fd5151df02c38282541e5e6e5a26dd57d4a4ce8e1efa77c142189b77d6cffef",
+    "tests/test_polygon_geometry.py": "2e2003761d893ecc157679ce467f6ebee2f6e0927d4028dabd5d161a18a8c862",
+    "tools/run_known_polygons.py": "23d28f58ee6e8d42364cea31ce3e6032c7513f61621a72890cae8aef93e215b6"
+  },
+  "prior_unique_hash_checks": 9182,
+  "primary": "all65source polygons contained/nondegenerate and zero shared mask pixels",
+  "caps": {
+    "edge_checks": 3000000,
+    "bbox_pixels": 100000000,
+    "pair_checks": 1000000
+  },
+  "source_geometry_only": true,
+  "baselines_vertex_containment_only": true,
+  "new_native_data": false
+}

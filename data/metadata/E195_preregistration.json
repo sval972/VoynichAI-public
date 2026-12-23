@@ -1,0 +1,38 @@
+{
+  "experiment": "E195",
+  "frozen_utc": "2026-10-04T06:50:22.594767+00:00",
+  "protocol": "experiments/E195_reader_error_attribution_protocol_v1.md",
+  "sha256": "9aee9223b2c5b6ebdae80aea189cd0b8c0206721500578dd06108c7aee35085c",
+  "code": {
+    "src/statistics/optimal_edit_attribution.py": "08d4403ee3d7e9d47284d80ca30a5d330254821db83c5aaa7e899006e1b063e3",
+    "src/statistics/edit_attribution_summary.py": "0f569ed136ac632df4f2b1e714cb2c081afc9578683e82d512c48fcd7c23317a",
+    "tests/test_optimal_edit_attribution.py": "8d40bd738c03f7abb7ca48c7e44058489722d728207523af1b367bf6999d8094",
+    "tests/test_edit_attribution_summary.py": "f01d9f955d8c7507659820b0af73bae276d10161f728e8f9f3b57b13907fc909",
+    "tools/run_E195_reader_error_attribution.py": "7a7a458031f9d9ad8f1e16745bc066455d7b20b63cc18809f4869ee2b7c255d2",
+    "tools/verify_E195_reader_error_attribution.py": "1cae71250b8ec26202ddcc822c6c10c406899960ee0909c11d1e670206d4295f",
+    "tools/register_E195_reader_error_attribution.py": "10ba1389bddde34b179d34c42be5cf23d765411111db07e36dd5f4a483cd37de",
+    "tools/prepare_E195_qualification_before_FIT.py": "2f09532e61f4615bdb9e5b139bda3b12574aaea833a5044aa64381e496d36cfe",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "inputs": {
+    "results/E191/report_artifact_manifest.json": "1abb3f2800aedaa32672f076d18b8a6a499f6f4a4c68cd76a08c2736626aec68",
+    "results/E191/v1/validation.json": "4e5f452ea7f31942e33ff4817c11fbaf7ba8123613b87126e7f34ba1f2c02ec7",
+    "results/E191/v1/endpoint_outputs.jsonl": "f985e21e529d1be2ffb4c1abdbabd848a8315db40d8b69c7abec9fa22e1b240d",
+    "results/E191/v1/metrics.json": "ece10932039204192e02ede2fbf11d233e55dba3ff798aad0ae4b798e75d6544",
+    "results/E191/v1/subset_metrics.json": "55dc5dd5201e0f94e4a3b7e5a54e847530bdf6e4bb4454ceef46947c2b7ae0a2",
+    "results/E191/v1/background_totals.json": "1cbe25f510e8c2614a63ac5f97f8c62801212979c2d8b27977bfa5cade320925",
+    "results/E147/report_artifact_manifest.json": "e9604973b66e64637a87ead4f1e04e733feb46a06853f0f66eff349bb2ec1848"
+  },
+  "fixture_modules": [
+    "tests.test_optimal_edit_attribution",
+    "tests.test_edit_attribution_summary"
+  ],
+  "fixture_tests": 18,
+  "registered_before_all225_pairs_and_endpoint_attribution": true,
+  "exploratory_after_E191_endpoint_metrics_seen": true,
+  "all225_small_pairs_qualified_independently_before_FIT_attribution": true,
+  "endpoint_rows": 2048,
+  "uniform_optimal_path_weights_are_diagnostic": true,
+  "CAL_FINAL_native_access": false,
+  "prior_unique_hash_checks": 16066
+}

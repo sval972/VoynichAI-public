@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-23T02:49:18.502670+00:00",
+  "before_implementation_or_execution": true,
+  "primary_forecast": true,
+  "prevalence_interval": [
+    "9/34",
+    "25/34"
+  ],
+  "individual_accuracy_interval": [
+    "17/25",
+    "1"
+  ],
+  "constructed_no_empirical_reader_data": true,
+  "actual_review_not_registered": true,
+  "bindings": {
+    "experiments/E1061_TWO_READER_CALIBRATION_IDENTIFIABILITY_PROTOCOL.md": "c569c9b9cbeee79e2fcd13006dd8a2a2c71168bc2a5b8d2ec65870adcb560964",
+    "tools/register_E1061_OP.py": "0a123e68617b3739050dbb3b7a91aaded2f7da63abe7c099fee90977394cfb64",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/OP013_INDEPENDENT_PHYSICAL_REVIEW_PACKET_REPORT.md": "ceb5bc92c8c1398c95180f6c468d52635e10de9572506d4be7a2084c886b366d",
+    "research/independent_physical_review/v1/reviewer_packet/instructions.md": "8aeba0bed896420d897b61aef8c0d37f958eb2394cb63dec8475d24cf9d671df",
+    "research/independent_physical_review/v1/reviewer_packet/response_schema.json": "b97bc03fa8e947950b498ff4a56cf5c9c98a96210bc20ccef097a9afc830a36e",
+    "data/metadata/E1061_input_spec.json": "76dc303193da775da17572d277347c1edd61ce5ec72364b829f71c335b268b61"
+  }
+}

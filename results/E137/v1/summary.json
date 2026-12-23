@@ -1,0 +1,13 @@
+{
+  "unknown_controls": 5,
+  "old_exact_collisions": 3,
+  "aspect_exact_collisions": 0,
+  "old_false_known_assignments": 5,
+  "aspect_false_known_assignments": 5,
+  "primary_counterexample_prediction_pass": true,
+  "adaptive_known_replay_n": 360,
+  "aspect_correct": 360,
+  "aspect_wrong": 0,
+  "aspect_rejected_or_tied": 0,
+  "unknown_rejection_solved": false
+}

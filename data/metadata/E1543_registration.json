@@ -1,0 +1,52 @@
+{
+  "study": "E1543",
+  "stage": "FROZEN_NATIVE",
+  "sources": {
+    "producer": {
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1533/producer.json.gz": "f4838aebabd043cf5d78c6cb1a416a0ec4fd92ffc0ffb55204e2b96e00a527dd"
+    },
+    "auditor": {
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1533/auditor.json.gz": "be40453f921a91e0b88b296a877140d9694106b23d662913f98a365cd35cd815"
+    }
+  },
+  "passes_per_source": {
+    "producer": 1,
+    "auditor": 1
+  },
+  "bindings": {
+    "experiments/E1543_SIGNED_BOUNDARY_CAPACITY_PROTOCOL.md": "633efa4212bf7180b23b7b7ac15c19fa77e7ec59d98baa08972a420ae6f80636",
+    "tools/E1543.py": "a821feaa44cf77ec4e6b46e93ea30579d84f12ea0f11a936e2842a89b8070dd9",
+    "tools/E1539.py": "55199f20fec4ff73fe7e8a173d499b8a52206b9c00aecf86ef341f3452008054",
+    "tools/E1539_math.py": "dd98758782c55bceac4e812e3432b7beae55342de4272d866e7f4d33816216b2",
+    "tools/E1539_interval.py": "ddf2006d19c1034c9e99618e9d5e3309b4e07b88f8a6451fa5b49d215043aab7",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1520.py": "b3eec0dc5b14bd19e24d0d5f1ff26fad9dcbbec417c8d9b1f003445a5aecff70",
+    "tools/E1519_cost.py": "ae98ba83ff23596796b24edc28ba265d97b9c684175fa8a909dda5886a700260",
+    "tools/E1448.py": "0dd00058d322dc5ee7a0ad1efeea610acf35156064bcbd9339a9e60210093331",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "results/E1543/owned_qualification.json": "8c9a5fb3ff57ab725d95cf53ae12e9281bd70b5ebb44582a3b23c9ce49106669",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1542_ZL_source_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/E1542_IT_source_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1539_registration.json": "f5cb8a112271e9fcbffc40cb1c2abab1e06e025ab21b0a4f2e15d44352f5f942",
+    "data/metadata/E1539_exposure_and_closure.json": "b9bd07ea610692b22ebffbad1dc79481cde1f0346a178d9b758eca00f54c5ad2",
+    "reports/E1539_BOUNDARY_CAPACITY_REPORT.md": "ee39e1c19fb5e233ae9048f14c17a78efe29b30225c96caed9602d0819bc1155",
+    "reports/E1541_POSITION_VARYING_BOUNDARY_REPORT.md": "7f7ae79f1a7e77b938204d20ceab104adddcfae6cd5651cfa19b53786124a8bb"
+  },
+  "hard_seconds": 180,
+  "memory_bytes": 1073741824,
+  "result_bytes": 33554432,
+  "authority": "New documented derived/owned TRAIN passes under routine research authorization; old scopes unchanged",
+  "failure": "Preserve originals and retire unused; no rerun/optimization/cohort/cap/source rescue",
+  "cost_basis": "Same E1539 absorption20kernels and2257rows, recorded native30.334/45.784s; no E1540 cost reuse",
+  "source_history": "Known E1165 and E1533 derived TRAIN identity/fit lineage from E1539; UNKNOWN bounded index does not establish first use",
+  "unused_decoded_fields": "E1533 container scores/generation/depletion fields UNUSED; only original fit memberships/prior/count/class digests"
+}

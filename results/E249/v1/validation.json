@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "verifier_sha256": "f7c82262b28fa19abf7674399045def12daa625613b7c44f5e5f1d97bed7acdc",
+  "fixtures": 145,
+  "source_key_start_request_length_reconstruction_exact": true,
+  "shared_qualified_trials": 128,
+  "independent_literal_trajectory_points": 2210,
+  "independent_conditional_neighbors": 32384,
+  "independent_full_subset_keys": 96,
+  "independent_numeric_endpoint_message_records": 128,
+  "length_conditioned_support_independent": true,
+  "profile_metrics_gates_exact": true,
+  "prior_unique_hash_checks": 32165,
+  "seconds": 1844.3588587999984
+}

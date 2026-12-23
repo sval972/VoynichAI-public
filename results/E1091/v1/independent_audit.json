@@ -1,0 +1,80 @@
+{
+  "utc": "2026-10-23T14:49:13.687888+00:00",
+  "P0": "PASS_SCOPED_PROVENANCE",
+  "status": "TWO_COMPLETE_SUPPORTED_GRAPH_CONTRACTS_AGREE",
+  "primary": true,
+  "projection": {
+    "format": "PDF",
+    "page_count": 29,
+    "physical_PDF_page": 2,
+    "graph_profile_supported": true,
+    "all_declared_fonts_supported": true,
+    "font_records": [
+      {
+        "xref": 94,
+        "classification": "EMBEDDED_FONT_PROGRAM_DECLARED"
+      },
+      {
+        "xref": 99,
+        "classification": "EMBEDDED_FONT_PROGRAM_DECLARED"
+      },
+      {
+        "xref": 101,
+        "classification": "EMBEDDED_FONT_PROGRAM_DECLARED"
+      },
+      {
+        "xref": 109,
+        "classification": "EMBEDDED_FONT_PROGRAM_DECLARED"
+      },
+      {
+        "xref": 110,
+        "classification": "EMBEDDED_FONT_PROGRAM_DECLARED"
+      },
+      {
+        "xref": 172,
+        "classification": "EMBEDDED_FONT_PROGRAM_DECLARED"
+      },
+      {
+        "xref": 173,
+        "classification": "EMBEDDED_FONT_PROGRAM_DECLARED"
+      },
+      {
+        "xref": 180,
+        "classification": "EMBEDDED_FONT_PROGRAM_DECLARED"
+      }
+    ]
+  },
+  "complete_contracts_identical": true,
+  "actors": [
+    {
+      "role": "A",
+      "result": "results/E1091/v1/source_run/A.json",
+      "terminal": "results/E1091/v1/source_run/A_terminal.json",
+      "success": true
+    },
+    {
+      "role": "B",
+      "result": "results/E1091/v1/source_run/B.json",
+      "terminal": "results/E1091/v1/source_run/B_terminal.json",
+      "success": true
+    }
+  ],
+  "all_owned_children_ended": true,
+  "source_identity_after": true,
+  "bindings": {
+    "results/E1091/v1/source_config.json": "b33feb1a6895744e2d485d579c56624780c0f86226b7973acf3e33f90151edb6",
+    "results/E1091/v1/source_run/A.json": "d023a845cbc8ceafadad13a63219550712291b9f9f36b9de0fc44421f33744d1",
+    "results/E1091/v1/source_run/A.json.ledger.json": "9715c62c6f4f5b1a0b16542d99803663074212d70d41ed50255e2704d46a121f",
+    "results/E1091/v1/source_run/A_stderr.bin": "4d90d7e4dd6fb0b182ed2a194cf3956fc3bac96178e4aa4e542c9bd97558abfc",
+    "results/E1091/v1/source_run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1091/v1/source_run/A_terminal.json": "25a2827af8ee2338317f5f297c4710ec657d38c456637217c928d30b53dd4e53",
+    "results/E1091/v1/source_run/B.json": "d3e0f7b6c840a534fe855bb08a217ff4408973852250858f21d835aca8d4f21d",
+    "results/E1091/v1/source_run/B.json.ledger.json": "f81e8e80a4ab733dcc44fa9a3eec704f916b94ab73b96df01b3443b1e20befe6",
+    "results/E1091/v1/source_run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1091/v1/source_run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1091/v1/source_run/B_terminal.json": "ed6deed131b836e4ad362373d3d02ca75fe9fd66a8466647b7589b05ff0f06a4",
+    "data/raw/external_documentation/E1085/retained_entity.bin": "7a743b374d53d5f6ef072cfd4e04af0a877c6ad94f8c62f334030e594760ce7c"
+  },
+  "config": "results/E1091/v1/source_config.json",
+  "creator_pid": 18428
+}

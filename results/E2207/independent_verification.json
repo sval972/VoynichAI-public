@@ -1,0 +1,132 @@
+{
+  "independent_records": 2257,
+  "independent_tables": 10,
+  "independent_words": 17676,
+  "main_uncompressed_bytes": 1966265,
+  "outcome": "PAGE_EDIT_UNAVAILABLE_INCREMENT",
+  "package_bytes": 4986055,
+  "protected_payload_reads": 0,
+  "receipts": [
+    {
+      "freeze_commit": "db913174933ca6da30b9d79ab4ce00ca105ea6ea",
+      "maximum_audit_delta": null,
+      "outcome": "PAGE_EDIT_UNAVAILABLE_INCREMENT",
+      "outputs": {
+        "results/E2207/producer.json.gz": "1f8e6ba3c539f2da04721f81eb5de005e8a6ae77dedeeb7d35199df916eba1dd"
+      },
+      "peak_working_set_bytes": 98988032,
+      "seconds": 18.694021900068037,
+      "sources_consumed": [
+        "results/E2202/producer.json.gz"
+      ],
+      "status": "COMPLETE"
+    },
+    {
+      "freeze_commit": "db913174933ca6da30b9d79ab4ce00ca105ea6ea",
+      "maximum_audit_delta": [
+        5.684341886080802e-14,
+        "root.views.IT_EVA.ledger.f108.categories.COVERED_FAMILIAR.gain"
+      ],
+      "outcome": "PAGE_EDIT_UNAVAILABLE_INCREMENT",
+      "outputs": {
+        "results/E2207/auditor_candidate.json.gz": "7e4555b5ffded5a8e323c5dcf44335442d879f90de40b1fa19ead1f336552523"
+      },
+      "peak_working_set_bytes": 97554432,
+      "seconds": 9.947894499986432,
+      "sources_consumed": [
+        "results/E2202/producer.json.gz"
+      ],
+      "status": "AUDIT_PASS"
+    }
+  ],
+  "seconds": 9.72302810009569,
+  "source_payload_reads": 0,
+  "status": "PASS",
+  "tables_uncompressed_bytes": 263597,
+  "views": {
+    "IT_EVA": {
+      "assessment": {
+        "seed": 2208000,
+        "support": {
+          "groups": 44,
+          "n": 1258,
+          "passes": true
+        },
+        "test": {
+          "effect": {
+            "conservative_bounds": [
+              0.22908274398611608,
+              0.2290827459861161,
+              0.21537317325089939,
+              0.23647845493922287
+            ],
+            "deletion": [
+              0.2153731742508994,
+              0.23647845393922287
+            ],
+            "equivalent": false,
+            "mean": 0.2290827449861161,
+            "negative": false,
+            "packing_guard": 1e-09,
+            "positive": true,
+            "range": [
+              0.16362363271612074,
+              0.2937799163349236
+            ]
+          },
+          "status": "POSITIVE"
+        }
+      },
+      "categories": {
+        "COVERED_FAMILIAR": 8087,
+        "COVERED_UNFAMILIAR": 1071,
+        "FINAL_FAMILIAR": 1027,
+        "FINAL_UNFAMILIAR": 548,
+        "UNCOVERED_FAMILIAR": 685,
+        "UNCOVERED_UNFAMILIAR": 1258
+      }
+    },
+    "ZL_EVA": {
+      "assessment": {
+        "seed": 2207000,
+        "support": {
+          "groups": 42,
+          "n": 705,
+          "passes": true
+        },
+        "test": {
+          "effect": {
+            "conservative_bounds": [
+              0.13462819446647678,
+              0.13462819646647678,
+              0.10363321745654565,
+              0.14121952572072474
+            ],
+            "deletion": [
+              0.10363321845654565,
+              0.14121952472072474
+            ],
+            "equivalent": false,
+            "mean": 0.13462819546647675,
+            "negative": false,
+            "packing_guard": 1e-09,
+            "positive": true,
+            "range": [
+              0.06796115244127883,
+              0.2153321116441001
+            ]
+          },
+          "status": "POSITIVE"
+        }
+      },
+      "categories": {
+        "COVERED_FAMILIAR": 2741,
+        "COVERED_UNFAMILIAR": 462,
+        "FINAL_FAMILIAR": 397,
+        "FINAL_UNFAMILIAR": 285,
+        "UNCOVERED_FAMILIAR": 410,
+        "UNCOVERED_UNFAMILIAR": 705
+      }
+    }
+  }
+}

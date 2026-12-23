@@ -1,0 +1,9 @@
+# E062 design brief - Internal anagram-invariant methods note
+
+Create a concise research manuscript from sealed E049-E061 evidence, separate from the frozen E048 terminal-mechanism paper. No new corpus computation, feature/threshold choice or native ranking. Working topic: what an anagram-invariant language score measures, and why good closed-set ranking differs from a decipherment or calibrated identification.
+
+Include exact global sorting contradictions and token-exception bounds only as a distinct encoding hypothesis, not a refutation of arbitrary anagrams or Hebrew. Present word multiplicity/character-frequency invariance, local-reference sensitivity, four-language source preparation, failed proxy calibration, optimistic frontier limitations, original-module verification, and the strong original joint-pattern ranking alongside comparable length-only ranking and failed distance separation.
+
+Use evidence-linked numeric tables and a small original figure from saved aggregate outputs. Include an explicit plain-language section and limits: fixed EVA/STA representations, adaptive training studies, dependent witnesses/views/blocks, modern related translations, four candidates, source/editorial differences, missing2016 inputs, unassessed novelty and no semantics. Explain that the single global threshold's failure does not rule out every future detector. Original source code attribution/license must remain clear.
+
+Draft locally only; no author/venue assignment, external publication/contact or peer-review claim. Preserve original reports and paper versions. If exporting PDF, render and inspect all pages and maintain exact output provenance. Seal a manuscript evidence ledger, verification, readiness gaps and next design. Next empirical direction should assess known-key word-bag decoding/lexicon coverage or deferred E029, with new registration; do not continue proximity metric search.

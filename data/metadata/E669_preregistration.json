@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-15T18:24:15.031584+00:00",
+  "before_native_local_inventory": true,
+  "bindings": {
+    "experiments/E669_ALL_TRAIN_LOCAL_PROVENANCE_PROTOCOL.md": "b143ebd6d231aa8df2608c0cc6b404527a9e921f776914357364066ba7152639",
+    "tools/register_E669_provenance.py": "9176bb2878352a190229f4cf5ac43214b4012ea2c1c3fb75b9eaf740209508cb",
+    "data/processed/loci.jsonl": "0a6170d2dd81b9e51a71176f49c8cdd053f0b7f4c29c5ab3f0090409794eada9",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "src/corpus/ivtff.py": "9400fa662fc5b4c7ac64393cade84f4bc5dbf0b02203ef61aa4e847543ec87d1",
+    "src/corpus/ivtff_origin_ledger.py": "9afb77bfeacb62b0ef7ea3570a76ddedb2bc7bb3166af6899306c16a7b55ce72",
+    "tools/E668_independent_origin.py": "bfe890bff35bd8eee516bd4221331b8c8a78b0ee9b481386317d002b2fa5712f",
+    "tests/test_ivtff_origin_ledger.py": "4ecf3d1cf7e78aaa3b86e07fbbab834eb40a6b79d67a053050dd2d56157c46f7",
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "results/E030/v1/eligibility.jsonl.gz": "c1d8148b2359c25ec6f78dbda93c2e8ade9ff50723ebd980890545189dda3652",
+    "results/E668/report_artifact_manifest.json": "6c94dc1ff2324043b8194524d1e6c6094dfd11508bcc6a14d9eda2aac0d412aa",
+    "results/E668/v1/QUALIFICATION/independent_audit.json": "423940eecd02f0e15a9c52d52237d1d5db5e24dafc4634904bbed14a4175cef1",
+    "reports/E661_REPEATED_WORD_CONTEXT_REPORT.md": "42ad1098901d482f880a708741b16772688554866af572acd99e192e2aba11d6"
+  },
+  "fixtures": 12,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 1073741824,
+  "stop_marker": "cache/E669_STOP_AFTER_CURRENT_LOCUS",
+  "no_old_corpus_or_eligibility_change": true
+}

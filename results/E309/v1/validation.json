@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all_four_tiny_forward_references_pass_2044_terms": true,
+    "all_four_historical_cases_complete_positive": true,
+    "both_nonempty_state_predictions_and_full_reference_outputs_pass": true,
+    "worker_900seconds_peak1GiB_and_incomplete_not_zero": true
+  },
+  "joint_resource_pass": true,
+  "tiny_reference_cases": 4,
+  "exact_original_terms": 2044,
+  "historical_complete_reference_cases": 2,
+  "completed_reverse_cases_checked": 4,
+  "nonempty_action_states": 118437,
+  "nonempty_growth_states": 118436,
+  "fixed_rules": 10,
+  "prefix_partition_cells": 72,
+  "symbol_state_bindings": 118436,
+  "no_reverse_or_reference_producer_probability_import": true,
+  "approximate_not_certified_global_error": true,
+  "prior_unique_hash_checks": 34996,
+  "numerical_seconds": 13.115543599997181,
+  "total_seconds": 52.287578200004646
+}

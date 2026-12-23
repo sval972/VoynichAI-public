@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "writer_sha256": "3a5ef72299cfce6600860edcb4e81c1cffc968d8005f47f851ec9d5a80426903",
+  "report_sha256": "2308724cb9d2d8415b2a1d2b1a58b0d000bd88085fb217f4703b36be9706a029",
+  "all500cases_retained": true,
+  "no_resource_censoring": true,
+  "full_loss_infinities_explicit": true,
+  "zero_pilot_overlap_not_independent_confirmation": true,
+  "no_native_or_calibrated_confidence_claim": true
+}

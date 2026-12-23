@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-09-22T23:04:02.549139+00:00",
+  "protocol": "experiments/E044_competing_tail_protocol_v1.md",
+  "sha256": "c21ced4d39ef925ce9b638a05f93173912715f3bfd52e41f1764077967429cc9",
+  "prior_seal": "results/E043/report_artifact_manifest.json",
+  "prior_seal_sha256": "0a2dce9e42ad81a7d1bb70f56fe6d2d7327dc07b37ec98a8bf9bb98626fcff0b",
+  "new_tail_support_outcomes_inspected": false
+}

@@ -1,0 +1,37 @@
+{
+  "status": "REFUSE_FIXED_AFFINE",
+  "gates": {
+    "finite_matrix": true,
+    "positive_plausible_determinant": false,
+    "at_least30_fit_inliers": false,
+    "at_least20_check_pairs": false,
+    "at_least6_fit_inlier_cells": false,
+    "at_least6_check_cells": false,
+    "check_median_at_most2": false,
+    "check_p95_at_most5": false
+  },
+  "source_keypoints": 2584,
+  "target_keypoints": 3000,
+  "mutual_ratio_matches": 6,
+  "fit_pairs": 3,
+  "fit_inliers": 3,
+  "check_pairs": 3,
+  "fit_inlier_cells": 2,
+  "check_cells": 2,
+  "check_median_pixels": 18993.920454271723,
+  "check_p95_pixels": 19259.295198317377,
+  "check_max_pixels": 19288.781280989115,
+  "determinant": -18.425194679553886,
+  "comparison": {
+    "status": "EVALUATED",
+    "cyclic_offset": 1,
+    "pair_order": "source_query_index_ascending",
+    "mismatch_check_median_pixels": 19010.1303902025,
+    "mismatch_check_p95_pixels": 19545.090404933573,
+    "paired_median_gap_pixels": 16.209935930775828,
+    "dimension_baseline_check_median_pixels": 123.40710523403833,
+    "dimension_baseline_check_p95_pixels": 304.96831210520327
+  },
+  "N2": "FAIL_OR_UNKNOWN",
+  "registered_prediction_met": false
+}

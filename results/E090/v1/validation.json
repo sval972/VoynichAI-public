@@ -1,0 +1,30 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-28T03:52:38.735343+00:00",
+  "verifier_sha256": "9610757211b9e7c6b1ccee27c987a886108a58d472891980d9455258ad54e0a1",
+  "prior_unique_hashes": 4481,
+  "tests": 25,
+  "sources": {
+    "LA": {
+      "status": "pass",
+      "created_utc": "2026-09-28T03:52:27.882702+00:00",
+      "verifier_sha256": "9610757211b9e7c6b1ccee27c987a886108a58d472891980d9455258ad54e0a1",
+      "predictions": 15750,
+      "exact_paths": 579,
+      "query_windows": 38793,
+      "exposed_spans": 135751,
+      "groups": 7
+    },
+    "EN": {
+      "status": "pass",
+      "created_utc": "2026-09-28T03:52:33.970294+00:00",
+      "verifier_sha256": "9610757211b9e7c6b1ccee27c987a886108a58d472891980d9455258ad54e0a1",
+      "predictions": 17550,
+      "exact_paths": 792,
+      "query_windows": 41241,
+      "exposed_spans": 49664,
+      "groups": 65
+    }
+  },
+  "main_holdout_used": false
+}

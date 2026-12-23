@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-10-02T06:14:56.184653+00:00",
+  "protocol": "experiments/E151_source_pair_protocol_v1.md",
+  "sha256": "a7dafdc79eca848bde1c2d2bf864bf4076d1a3a0af86bd45ebe8659b8b3f4439",
+  "inputs": {
+    "results/E150/report_artifact_manifest.json": "f2d0ce4d5de2d34185c950175e08de93dd4634327862f6ab9dd247619e05946e",
+    "data/raw/E083_sources/biblia_catalogue.txt": "c6eeb6295d21e496e4511a9da3facb9208cd439f3c004ce07a91cceeb7d3ff4b",
+    "results/E083/v1/biblia_inventory.json": "66def25b086c31667956fc611101c911ce44d721ca41c218597aa5031c385535",
+    "results/E083/v1/biblia_sample_selection.json": "466fbf4b0d48dc7ec1d4fa8b61efb8d223356f3f4fd5cc974a31072f6535114b",
+    "data/raw/E083_sources/biblia_sample1.xml": "6626aeeec445ad4eeffefdd8047a16d4766890646b978506ee4ebeede4c3db6e",
+    "data/raw/E083_sources/biblia_sample2.xml": "f5cbca1243940490d0e981db500b4f4b6258f1db05e884200bd8275bcb58072c",
+    "results/E100/v1/lines.jsonl.gz": "bb5dfa7f852b6760a7e21a910eb06c3a91f3525114a906f3fe363a32d09f0572"
+  },
+  "code": {
+    "src/corpus/source_pair_identity.py": "3348012b0c5526c1d79b22258aa1582d008b2d0ce1b17dde0af8e982ae771ced",
+    "tests/test_source_pair_identity.py": "1493f1b7518612e886feb16d3f9bb195ef2ae657124ccd080b1372b3f7558e62",
+    "tools/run_source_pair_identity.py": "2c4ece2d963ba950e5b3b87f01f7f8696bea977403994a7bb063002e6e341038"
+  },
+  "prior_unique_hash_checks": 9564,
+  "primary": "exact unique paired-source joins and bounded image recipe",
+  "new_pixels": false,
+  "model_fitted": false,
+  "new_native_data": false
+}

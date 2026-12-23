@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "dc459545c6cd425d9775c6dc31e22ebd6c7d59041a3c846f7e76a78319ef4837",
+  "fixtures": 51,
+  "all7752short_and12long_E227_fields_exact": true,
+  "all64E228_result_truth_mass_editmetrics_exact": true,
+  "independent_whole_prefix_short_topology": true,
+  "independent_literal_history_long_source_topology": true,
+  "production_graph_imported": false,
+  "prior_unique_hash_checks": 20615,
+  "seconds": 130.34665870000026
+}

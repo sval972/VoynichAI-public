@@ -1,0 +1,47 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-16T15:50:54.640694+00:00",
+  "claims_replayed": 493,
+  "inherited_exact_definitions": 144,
+  "new_table_cells": 329,
+  "new_narrative_claims": 20,
+  "tables": 11,
+  "table_rows": 73,
+  "figure_points": 32,
+  "source_line_joins": 4514,
+  "joined_populations": [
+    {
+      "witness": "ZL",
+      "representation": "EVA",
+      "rows": 682,
+      "boundaries": 5000,
+      "MI_recomputed": 0.20904864162660214
+    },
+    {
+      "witness": "ZL",
+      "representation": "STA",
+      "rows": 682,
+      "boundaries": 5000,
+      "MI_recomputed": 0.23652076007393477
+    },
+    {
+      "witness": "IT",
+      "representation": "EVA",
+      "rows": 1575,
+      "boundaries": 12676,
+      "MI_recomputed": 0.208023556051053
+    },
+    {
+      "witness": "IT",
+      "representation": "STA",
+      "rows": 1575,
+      "boundaries": 12676,
+      "MI_recomputed": 0.23032437219189508
+    }
+  ],
+  "original_figure_preserved": true,
+  "v1_failure_and_v2_visual_repair_preserved": true,
+  "no_new_fit_or_holdout": true,
+  "seconds": 2.2066213999933098,
+  "limits": "Independent selector/typed-arithmetic replay plus separately specified source values, population endpoint arrays and MI recomputation. Original scientific results remain conditional on their earlier audits. No formal proof of prose, scientific interpretation or visual judgment."
+}

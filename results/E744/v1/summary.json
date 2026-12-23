@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-16T19:14:48.781762+00:00",
+  "all_complete": true,
+  "fixtures": 14,
+  "registered_cases": 9,
+  "full_reference_keys": 12,
+  "P0": "PENDING_INDEPENDENT_AUDIT",
+  "P1": true,
+  "P2": true,
+  "intentional_censors": 4,
+  "natural_or_native_inputs": false,
+  "no_new_cipher_benchmark": true,
+  "seconds": 0.015618000004906207
+}

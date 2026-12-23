@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all9072_bins_2393712_terms_unchanged_E324_slice_exact": true,
+    "all16_fixtures_982_nodes_shared_mixture_exact": true,
+    "all_normalizers_prefix_expectation_crossing_bounds_exact": true,
+    "operational_900seconds_peak1GiB": true
+  },
+  "joint_qualification_pass": true,
+  "profiles": 432,
+  "bins_checked": 9072,
+  "original_word_terms": 2393712,
+  "matched_labelled_paths": 3084912,
+  "unchanged_E324_profiles": 48,
+  "nodes": 982,
+  "scientific_fixtures": 16,
+  "normalizers": 78,
+  "prefix_checks": 1104,
+  "expectation_checks": 156,
+  "crossing_checks": 72,
+  "independent_raw_forward_and_sequence_products_no_producer_import": true,
+  "numerical_seconds": 244.13115440000547,
+  "prior_unique_hash_checks": 36508,
+  "total_seconds": 289.89429590001237
+}

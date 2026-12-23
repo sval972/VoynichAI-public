@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-17T06:36:18.589407+00:00",
+  "status": "PASS",
+  "P0": "PASS_SCOPED_RECORD_AND_BYTE_CHECKS",
+  "P1": "PARTIAL_PDF6_TRUNCATED_UNREAD",
+  "P2": "EXPLORATORY_REFERENCE_INVENTORY_ONLY",
+  "P3": "CLAIM_LAYER_INVENTORY_ONLY",
+  "checked_bindings": 34,
+  "view_attempts": 10,
+  "readable_pages": 9,
+  "observations": 35,
+  "scope_closed": true,
+  "producer_imports": false,
+  "external_peer_review": false,
+  "prior_failed_gates_unchanged": true,
+  "limits": "Mechanical record/source/render/exposure consistency only; PDF6 unread, historical interpretation and original editions not independently certified."
+}

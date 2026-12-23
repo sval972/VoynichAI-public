@@ -1,0 +1,322 @@
+{
+  "frozen_utc": "2026-10-15T05:53:21.886362+00:00",
+  "bindings": {
+    "experiments/E612_INTERNAL_METHODS_V011_PROTOCOL.md": "0910c9e3280c2ecc5f05a9651070682776e9bd704736653eb3ec86d8259966b8",
+    "papers/templates/E612_v011_template.md": "0f8a17ecc5318741c7e0888dfcaae1c3f77f43c3fe1066f97b00a2168ff7ba0f",
+    "results/E538/v1/claims.json": "a6da83c5c93fe122be0a038705fc291298bb37ed8787f66414e0677438ec5574",
+    "papers/component_cipher_controls/v0.10/manuscript.md": "2711e1c68a27343e5b9bf21f792af34ba71b9aa00fd6c64ba1234ec2bed548d7",
+    "papers/component_cipher_controls/v0.10/claim_table.md": "8aa08c1896c4df35b07929b9aefb46ed27a61d94eee4920898f0472777ec2e49",
+    "results/E605/retention_validation.json": "0caf6ef0431fd507e4f7c498afc054960b1ada4e5b7128924848bdc65581f636",
+    "results/LR069/retention_validation.json": "fe9c2edde141647e7b1996a348afd0271c3e06ae93bcb44ca4bb365e5f7bc41f",
+    "reports/LR069_FORMAL_UD_PRIOR_ART_REPORT.md": "83a62373779040dba1e4449e288d55ba00c52ab4c5cfea7b7922ccaf5d231e53",
+    "research/notes/E606_LENGTH_TWO_UD_POSITIVE_EXISTENCE_PROOF.md": "c3e5d2555b490c07dc242ce7a0cd183dbb87c48ff2fc4f85b2c550d4066a66ff",
+    "data/metadata/E602_input_freeze.json": "15ff9b4d04986456613995a02b934e9c496bb6f6aad54cfc1f02184691511efc",
+    "results/E595/v1/independent_native_literal_audit.json": "ea44634f9d3e21d42bf30485697590321cbaa677f4e72df5ec54e721b66d0ba7",
+    "results/E596/retention_validation.json": "5195c7ca8a7bcc0a562051cc9169391bf2b5bcfb12ff2b5c94052526553e529b",
+    "results/E597/retention_validation.json": "9e54fcdbd25265d258a6c6daaabaec304aa4fbe7af57a5f8480807d23f59fd48",
+    "results/E601/retention_validation.json": "d2d22f2f64cc4804264fe11a53661bb05aad1e95be6400645e967cdef2cb8165",
+    "results/E602/v1/independent_route_wide_assignment_audit.json": "0c902a0769d75f685f96a61f033f0458a846058d1b35eac3b85e9139aea1173e",
+    "results/E602/v1/proposal_route_profiles_AUDIT_DERIVED.json": "a2e281ca1a12afb3df74aaf86b525309c95881d68e9280835bb9e2ae81a2db7f",
+    "results/E605/v1/independent_native_dictionary_audit.json": "53aaff6e0abc459d3ffbea7feff4d736652a9d37e645f2bc77d8b86fab2eef11",
+    "results/E605/v1/proposal_profiles_AUDIT_DERIVED.json": "ae597c7ce5c9895f7fb699727f0e96ba331d7f7f579f54dfadb29db49b5ccde4",
+    "results/E606/retention_validation.json": "b237d5573273b705da37d3bbb6989a557f0339b806f01a374c866837dffa173a",
+    "results/E606/v1/independent_formal_UD_full_key_audit.json": "604c7838e3e583f5d58e9c1ac2cb25f21ae44daf0be33ff977d23e69e7cdcca5",
+    "results/E607/retention_validation.json": "02e4e00b2c64e3de7893da0c91d9f97f41378e6bea5c6407c69d5439a6068c99",
+    "results/E610/retention_validation.json": "6bea1b21d08f2a99426514a6d9a37f338c8554ff3a15a149ede0ab945b583a42",
+    "tools/register_E612_paper.py": "01a03e87083d58aa9387aebe65944d169d823534114da85ea329b70a59ec55bf",
+    "tools/build_E612_paper.py": "50dfee031b9ecc0f54727aa8e88fb2e13c8657205325fb136ff931df4119ae18",
+    "tools/freeze_E612_paper.py": "bdcc712ef34807415085eb9f546639f670713acc53f4c2bf39c142c362da9b14",
+    "tools/verify_E612_paper.py": "4a75743dfb3cba2182dc0dd26b17297d48a9cc42d47abfb7733243d4c46ff411"
+  },
+  "claims": [
+    {
+      "id": "C1040",
+      "source": "results/E595/v1/independent_native_literal_audit.json",
+      "path": [
+        "native_L2_projected_counts",
+        "POSSIBLE"
+      ],
+      "expected": 256,
+      "operation": "value",
+      "description": "Native original six-type L2 source/model cells with a fit"
+    },
+    {
+      "id": "C1041",
+      "source": "results/E596/retention_validation.json",
+      "path": [
+        "excluded"
+      ],
+      "expected": 5,
+      "operation": "value",
+      "description": "Whole-witness fixed-dictionary cells failing capacity"
+    },
+    {
+      "id": "C1042",
+      "source": "results/E596/retention_validation.json",
+      "path": [
+        "cells"
+      ],
+      "expected": 8,
+      "operation": "value",
+      "description": "Whole-witness fixed-dictionary cells tested"
+    },
+    {
+      "id": "C1043",
+      "source": "results/E596/retention_validation.json",
+      "path": [
+        "witness_types",
+        "ZL|strict-v1"
+      ],
+      "expected": 1923,
+      "operation": "value",
+      "description": "ZLstrict eligible TRAINtypes"
+    },
+    {
+      "id": "C1044",
+      "source": "results/E596/retention_validation.json",
+      "path": [
+        "witness_types",
+        "IT|strict-v1"
+      ],
+      "expected": 3744,
+      "operation": "value",
+      "description": "ITstrict eligible TRAINtypes"
+    },
+    {
+      "id": "C1045",
+      "source": "results/E597/retention_validation.json",
+      "path": [
+        "by_kind_and_layer",
+        "NATIVE_BASE_CHOSEN|formal",
+        "True"
+      ],
+      "expected": 78,
+      "operation": "value",
+      "description": "Chosen native base partial keys with formalUD"
+    },
+    {
+      "id": "C1046",
+      "source": "results/E597/retention_validation.json",
+      "path": [
+        "by_kind_and_layer",
+        "NATIVE_BASE_CHOSEN|rendered",
+        "True"
+      ],
+      "expected": 4,
+      "operation": "value",
+      "description": "Chosen native base partial keys with renderedUD"
+    },
+    {
+      "id": "C1047",
+      "source": "results/E597/retention_validation.json",
+      "path": [
+        "by_kind_and_layer",
+        "NATIVE_CANDIDATE_CHOSEN|rendered",
+        "False"
+      ],
+      "expected": 6,
+      "operation": "value",
+      "description": "Earlier conditional chosen rules with rendered ambiguity"
+    },
+    {
+      "id": "C1048",
+      "source": "results/E601/retention_validation.json",
+      "path": [
+        "target_counts_by_kind",
+        "NATIVE_BASE",
+        "POSSIBLE"
+      ],
+      "expected": 48,
+      "operation": "value",
+      "description": "Expanded twelve-type native base possible targets"
+    },
+    {
+      "id": "C1049",
+      "source": "results/E601/retention_validation.json",
+      "path": [
+        "target_counts_by_kind",
+        "NATIVE_BASE",
+        "UNKNOWN_CENSORED"
+      ],
+      "expected": 208,
+      "operation": "value",
+      "description": "Expanded twelve-type native base unanswered targets"
+    },
+    {
+      "id": "C1050",
+      "source": "results/E602/v1/independent_route_wide_assignment_audit.json",
+      "path": [
+        "unique_proposals"
+      ],
+      "expected": 7,
+      "operation": "value",
+      "description": "Deduplicated saved visible-word assignments"
+    },
+    {
+      "id": "C1051",
+      "source": "results/E602/v1/independent_route_wide_assignment_audit.json",
+      "path": [
+        "best_known_proposal_conclusions",
+        "EXCLUDED_ALL_AVAILABLE_ROUTES"
+      ],
+      "expected": 6,
+      "operation": "value",
+      "description": "Saved word assignments excluded across all supplied cases by custom search"
+    },
+    {
+      "id": "C1052",
+      "source": "data/metadata/E602_input_freeze.json",
+      "path": [
+        "each_proposal_cases"
+      ],
+      "expected": 32,
+      "operation": "value",
+      "description": "Supplied source/decomposition cases per fixed proposal"
+    },
+    {
+      "id": "C1053",
+      "source": "results/E605/v1/proposal_profiles_AUDIT_DERIVED.json",
+      "path": [
+        1,
+        "fresh_counts",
+        "POSSIBLE"
+      ],
+      "expected": 8,
+      "operation": "value",
+      "description": "E605possible cases for the surviving Hebrew-vocabulary proposal"
+    },
+    {
+      "id": "C1054",
+      "source": "results/E602/v1/proposal_route_profiles_AUDIT_DERIVED.json",
+      "path": [
+        1,
+        "fresh_counts",
+        "UNKNOWN_CENSORED"
+      ],
+      "expected": 6,
+      "operation": "value",
+      "description": "Unanswered cases for that same proposal"
+    },
+    {
+      "id": "C1055",
+      "source": "results/E605/v1/independent_native_dictionary_audit.json",
+      "path": [
+        "questions"
+      ],
+      "expected": 512,
+      "operation": "value",
+      "description": "Original-alphabet direct independent-formulation questions processed"
+    },
+    {
+      "id": "C1056",
+      "source": "results/E605/v1/independent_native_dictionary_audit.json",
+      "path": [
+        "paired_native_negative_questions"
+      ],
+      "expected": 216,
+      "operation": "value",
+      "description": "Same-predicate native negative questions completed by both formulations"
+    },
+    {
+      "id": "C1057",
+      "source": "results/E605/v1/independent_native_dictionary_audit.json",
+      "path": [
+        "counts",
+        "UNKNOWN_CENSORED"
+      ],
+      "expected": 231,
+      "operation": "value",
+      "description": "Original-alphabet direct questions still censored"
+    },
+    {
+      "id": "C1058",
+      "source": "results/E607/retention_validation.json",
+      "path": [
+        "questions"
+      ],
+      "expected": 559770,
+      "operation": "value",
+      "description": "Compact ordinary/formalUD artificial qualification questions"
+    },
+    {
+      "id": "C1059",
+      "source": "results/E606/retention_validation.json",
+      "path": [
+        "UD_removed"
+      ],
+      "expected": 11812,
+      "operation": "value",
+      "description": "Artificial ordinary fits excluded by formalUD"
+    },
+    {
+      "id": "C1060",
+      "source": "results/E606/v1/independent_formal_UD_full_key_audit.json",
+      "path": [
+        "positive_certificates_with_non_UD_unrestricted_completions"
+      ],
+      "expected": 128429,
+      "operation": "value",
+      "description": "Artificial positive partial keys admitting some nonUDunrestricted extensions"
+    },
+    {
+      "id": "C1061",
+      "source": "results/E610/retention_validation.json",
+      "path": [
+        "groups"
+      ],
+      "expected": 18,
+      "operation": "value",
+      "description": "Prepared observation groups in each enlarged input"
+    },
+    {
+      "id": "C1062",
+      "source": "results/E610/retention_validation.json",
+      "path": [
+        "questions"
+      ],
+      "expected": 512,
+      "operation": "value",
+      "description": "Prepared enlarged questions, not new cipher outcomes"
+    },
+    {
+      "id": "C1063",
+      "source": "results/E605/v1/independent_native_dictionary_audit.json",
+      "path": [
+        "new_answers_to_previously_unanswered_questions",
+        "POSSIBLE"
+      ],
+      "expected": 32,
+      "operation": "value",
+      "description": "New positive answers to previously unanswered same-predicate questions"
+    },
+    {
+      "id": "C1064",
+      "source": "results/E605/retention_validation.json",
+      "path": [
+        "best_known_origin_counts",
+        "E601:NATIVE_BASE",
+        "POSSIBLE"
+      ],
+      "expected": 74,
+      "operation": "value",
+      "description": "Best retained native base positives after combining old/new qualified results"
+    },
+    {
+      "id": "C1065",
+      "source": "results/E605/retention_validation.json",
+      "path": [
+        "best_known_origin_counts",
+        "E601:NATIVE_BASE",
+        "UNKNOWN_CENSORED"
+      ],
+      "expected": 182,
+      "operation": "value",
+      "description": "Remaining best-retained native base unknowns"
+    }
+  ],
+  "inherited_claims": 1039,
+  "new_claims": 26,
+  "retrospective_known_outcomes": true,
+  "no_new_experiment_or_E608_outcome": true,
+  "internal_unsubmitted_unpublished": true
+}

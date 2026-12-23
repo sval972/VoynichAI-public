@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-10-02T02:41:07.139571+00:00",
+  "protocol": "experiments/E120_juniper_lexical_protocol_v1.md",
+  "sha256": "3704b33470d0cb9da5fdb42200ca29c6eac1b4d36702a25235ba8f4e6e36831e",
+  "inputs": {
+    "reports/HEBREW_JUNIPER_REVIEW_2026-09-20.md": "e69c7adaa933e0d0f65c392f1ae2a606f44ec758ab86fa682adcf1b0ccf5de17",
+    "literature/notes/L001_bax_juniper_review.md": "3c36a95396bbf462c5b61b621056351bdcbcdaec40e0f7b99e405dc0aa797c8a",
+    "results/E119/report_artifact_manifest.json": "709153d6f48c846246b0eb5d368f3dc0622c251b73bcec98a15053e1b600a16f"
+  },
+  "prior_unique_hash_checks": 7268,
+  "bounds": {
+    "queries": 8,
+    "sources": 6,
+    "page_opens": 12,
+    "downloads": 2,
+    "download_bytes": 83886080
+  },
+  "prediction": "At least one independent premodern source attests a literal alternating name linked to a juniper-like plant, with ambiguities retained.",
+  "main_holdout_used": false,
+  "reserved_Arabic_book_used": false
+}

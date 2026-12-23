@@ -1,0 +1,82 @@
+[
+  {
+    "arm": "paired_coarse",
+    "mode": "greedy",
+    "candidate_cases": 16,
+    "candidate_nonempty": 1,
+    "provisionally_writing_free_cases": 0,
+    "provisionally_writing_free_nonempty": 0,
+    "provisional_refusal_assessable": false,
+    "true_false_text_rate_estimated": false
+  },
+  {
+    "arm": "paired_coarse",
+    "mode": "beam32",
+    "candidate_cases": 16,
+    "candidate_nonempty": 1,
+    "provisionally_writing_free_cases": 0,
+    "provisionally_writing_free_nonempty": 0,
+    "provisional_refusal_assessable": false,
+    "true_false_text_rate_estimated": false
+  },
+  {
+    "arm": "mispaired_coarse",
+    "mode": "greedy",
+    "candidate_cases": 16,
+    "candidate_nonempty": 0,
+    "provisionally_writing_free_cases": 0,
+    "provisionally_writing_free_nonempty": 0,
+    "provisional_refusal_assessable": false,
+    "true_false_text_rate_estimated": false
+  },
+  {
+    "arm": "mispaired_coarse",
+    "mode": "beam32",
+    "candidate_cases": 16,
+    "candidate_nonempty": 0,
+    "provisionally_writing_free_cases": 0,
+    "provisionally_writing_free_nonempty": 0,
+    "provisional_refusal_assessable": false,
+    "true_false_text_rate_estimated": false
+  },
+  {
+    "arm": "paired_fine",
+    "mode": "greedy",
+    "candidate_cases": 16,
+    "candidate_nonempty": 1,
+    "provisionally_writing_free_cases": 0,
+    "provisionally_writing_free_nonempty": 0,
+    "provisional_refusal_assessable": false,
+    "true_false_text_rate_estimated": false
+  },
+  {
+    "arm": "paired_fine",
+    "mode": "beam32",
+    "candidate_cases": 16,
+    "candidate_nonempty": 1,
+    "provisionally_writing_free_cases": 0,
+    "provisionally_writing_free_nonempty": 0,
+    "provisional_refusal_assessable": false,
+    "true_false_text_rate_estimated": false
+  },
+  {
+    "arm": "mispaired_fine",
+    "mode": "greedy",
+    "candidate_cases": 16,
+    "candidate_nonempty": 2,
+    "provisionally_writing_free_cases": 0,
+    "provisionally_writing_free_nonempty": 0,
+    "provisional_refusal_assessable": false,
+    "true_false_text_rate_estimated": false
+  },
+  {
+    "arm": "mispaired_fine",
+    "mode": "beam32",
+    "candidate_cases": 16,
+    "candidate_nonempty": 2,
+    "provisionally_writing_free_cases": 0,
+    "provisionally_writing_free_nonempty": 0,
+    "provisional_refusal_assessable": false,
+    "true_false_text_rate_estimated": false
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-24T14:14:52.977369+00:00",
+  "status": "REGISTERED_BEFORE_NEW_READING_CODE_OR_SOURCE_ACCESS",
+  "bindings": {
+    "reports/E1085_ROOT_REFERENCE_PDF_CONTAINER_REPORT.md": "a008ec8669bb9c96df24306cb63a38e94914e0bcd4ad2859c45648621a6f8bc8",
+    "reports/E1086_ORIGINAL_PRE_EXTRACTION_RUNTIME_PARTIAL_REPORT.md": "7c97bd0d2a8bd6a7e6fbce472f3e0e96ff1bf13eeba6c3f25456771b32b9f34d",
+    "reports/E1088_FIXED_PAGE_TWO_UNIT_COMPOSITION_NAVIGATION_REPORT.md": "0f8e05d09e6e61fc88423394465c4a489d4608100aaa70a916b00ed44c087e9c",
+    "reports/E1089_FIXED_PAGE_TWO_GRAPHIC_LABEL_PAIR_REPORT.md": "1d3af0737009ea8988f71262dcc266b3f127115032906ff64de2e8633622ee7d",
+    "reports/E1091_BOUNDED_FONT_RESOURCE_GRAPH_REPORT.md": "923e3246e6ba138b5bee02d4973b2a244b6188e23a70142f2d832e5a003fda69",
+    "reports/E1092_ORIGINAL_SOURCE_RECEIPT_PARTIAL_REPORT.md": "8e44ea64f9fe1fe9193b9ead6949089931770f8d1bfe35773a0638fdcca5b3d0",
+    "reports/E1103_OWNED_PDF_TO_TOOL_REPORT.md": "31055e822e5f2abe9a79c86fc3c4a0d473f8a9f99f4ccf4aa03185bde38f8ff3",
+    "data/metadata/E1104_human_authorization.json": "1d6bff5538a60681b8ab6ae734d6e704cdda7fee7a1828348f13914078e5be4a",
+    "data/metadata/E1104_input_spec.json": "521fda4bbd797a7a8c7e8580f688e5fe2e30fb56f1502e3bc577bf7631e16b10",
+    "data/metadata/E1104_source_history.json": "a9fc50cee02d78e4cd8dd3942efa95a03e3dd64f320906c99c27c746b4ab16dd",
+    "experiments/E1104_AUTHORIZED_CACHED_PAGE3_PROTOCOL.md": "3701d74ddafa4c04f63ad03059a1cf7d12465575fadb73899f2fc76ffdf96759",
+    "tools/register_E1104_OP.py": "6031089e6a309761695f5816faeaab671c4b91746d0c0b52ebae6880af08b17c",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  },
+  "manual_history_review_completed": true,
+  "index_miss_not_novelty_or_independence": true,
+  "prior_E1092_source_partial_preserved": true,
+  "source_PDF_stat_hash_open_text_or_view_calls": 0,
+  "OP014_deferred_not_a_general_research_prerequisite": true,
+  "forecast": true
+}

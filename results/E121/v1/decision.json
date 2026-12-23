@@ -1,0 +1,15 @@
+{
+  "created_utc": "2026-10-02T02:53:23.110714+00:00",
+  "prediction_pass": true,
+  "primary_print_headword_confirmed": true,
+  "semantic_description_concordance": true,
+  "complete_diplomatic_transcription": false,
+  "Greek_name_identified": false,
+  "edition_date_resolved": false,
+  "medieval_manuscript_spelling_certified": false,
+  "modern_species_certified": false,
+  "Voynich_anchor_accepted": false,
+  "main_holdout_used": false,
+  "reserved_Arabic_book_used": false,
+  "next": "Bounded independent lexical semantics/transmission audit before botanical or mapping tests."
+}

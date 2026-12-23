@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-10-08T18:28:57.352215+00:00",
+  "protocol": "experiments/E343_log_domain_conditional_MAP_protocol.md",
+  "sha256": "1b2a6727b69c9ce1b88ed0e34cc27a0baf4acc99a33f338ca578868510430b8e",
+  "code": {
+    "src/statistics/log_conditional_edit_MAP.py": "7eb42104ce59cf7e07d32f3a396be26d481140b9bf8ead21ddb1f90dd470528b",
+    "tests/test_E343_log_conditional_MAP.py": "67c81e0238598391e89c4430072240eb448d293c2bac92c684a39d987fec7ea6",
+    "tools/E343_log_MAP_spec.py": "4cbdd15a5b6eda3ec1a8a2e00854ca56356052e8ea8169eca76f2b1bf86ce385",
+    "tools/E343_decimal_MAP_reference.py": "473af84b403bc98951e820ae11a96df836ae338f204c9c4ccc66fea68fd1deed",
+    "tools/run_E343_log_conditional_MAP.py": "91e89f48fcd3eb886e01d92634b2b18ebeaf4c52fb397249fc48915e6c5f2dbe",
+    "tools/verify_E343_log_conditional_MAP.py": "b03391539abe444073f9cbf9fc4aaf1cf76cb4c71e34d795194a6d6ae50d3253",
+    "tools/E342_conditional_edit_spec.py": "31f03a7a7e8ce967e51f9bfddb4653a420e68b2e1ad5c541f5d14084729e3ddd",
+    "tools/E342_enumeration_reference.py": "7d09ad0681b07e876592ab6730f6346983feb14cb788d80da838fef6e20b214a",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "inputs": {
+    "reports/E342_CONDITIONAL_EDIT_EXPECTED_COUNT_QUALIFICATION_REPORT.md": "61e08973c893ea2ada1ca55f3c10f2cce46bfbd4d8602edc52562bf28f0fda99",
+    "results/E342/v1/validation.json": "aaeb6270e9ade09aa2461b1cdb5326d25dcd3dbf48beb3426acc52bfbfa565ad",
+    "results/E342/v1/posterior_cases.jsonl.gz": "79a5b61257dad0b34ebd1d59b0e3f1ed8e557ef2970d229f73e7b977ffc292c2",
+    "results/E342/v1/MAP_updates.jsonl.gz": "853347de34d457b0b148b07f07cf3d5cc9084377713dc73a91e0f67994264322"
+  },
+  "python": "3.12.14",
+  "before_numerical_outcomes": true,
+  "no_corpus_native_or_language_access": true,
+  "qualification_only_fixed_iterations_no_convergence": true
+}

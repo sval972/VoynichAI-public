@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "verifier_sha256": "c3da79a0cbddfb3d4ddef784994aca3fd78e9c155919926d2ca36da001d41dc2",
+  "fixtures": 58,
+  "witness_cases": 20,
+  "alternative_plans": 56,
+  "source_encoder_runs": 112,
+  "all_source_traces_tokens_outputs_exact": true,
+  "independent_AST_selector_and_RNG": true,
+  "independent_falling_factorial_path_masses": true,
+  "all_masses_positive": true,
+  "independent_decoder_policy_exact": true,
+  "prior_unique_hash_checks": 16396,
+  "seconds": 26.702189099996758,
+  "new_native_or_corpus_exposure": false
+}

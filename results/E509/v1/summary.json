@@ -1,0 +1,10 @@
+{
+  "status": "pass_execution",
+  "selection_status": "PINNED_METADATA_READY",
+  "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+  "requests": 4,
+  "received_bytes": 297442,
+  "body_seconds": 1.5564155000029132,
+  "corpus_body_reads": 0,
+  "model_downloads": 0
+}

@@ -1,0 +1,198 @@
+[
+  {
+    "table": "primary",
+    "label": [
+      "IT_EVA"
+    ],
+    "numeric_cells": [
+      "3594",
+      "2.913613",
+      "2.860511",
+      "2.781045",
+      "0.053102"
+    ]
+  },
+  {
+    "table": "primary",
+    "label": [
+      "IT_STA"
+    ],
+    "numeric_cells": [
+      "3594",
+      "3.086290",
+      "3.039602",
+      "3.009394",
+      "0.046688"
+    ]
+  },
+  {
+    "table": "primary",
+    "label": [
+      "ZL_EVA"
+    ],
+    "numeric_cells": [
+      "1377",
+      "2.860453",
+      "2.807518",
+      "2.742478",
+      "0.052935"
+    ]
+  },
+  {
+    "table": "primary",
+    "label": [
+      "ZL_STA"
+    ],
+    "numeric_cells": [
+      "1377",
+      "3.120087",
+      "3.071836",
+      "3.049812",
+      "0.048251"
+    ]
+  },
+  {
+    "table": "groups",
+    "label": [
+      "IT_EVA"
+    ],
+    "numeric_cells": [
+      "0.034628",
+      "14",
+      "0.053071",
+      "1"
+    ]
+  },
+  {
+    "table": "groups",
+    "label": [
+      "IT_STA"
+    ],
+    "numeric_cells": [
+      "0.031826",
+      "13",
+      "0.046648",
+      "2"
+    ]
+  },
+  {
+    "table": "groups",
+    "label": [
+      "ZL_EVA"
+    ],
+    "numeric_cells": [
+      "0.039317",
+      "14",
+      "0.052935",
+      "0"
+    ]
+  },
+  {
+    "table": "groups",
+    "label": [
+      "ZL_STA"
+    ],
+    "numeric_cells": [
+      "0.036317",
+      "14",
+      "0.048251",
+      "0"
+    ]
+  },
+  {
+    "table": "Currier",
+    "label": [
+      "IT_EVA",
+      "A"
+    ],
+    "numeric_cells": [
+      "900",
+      "0.028060",
+      "0.021745"
+    ]
+  },
+  {
+    "table": "Currier",
+    "label": [
+      "IT_EVA",
+      "B"
+    ],
+    "numeric_cells": [
+      "2694",
+      "0.061468",
+      "0.098749"
+    ]
+  },
+  {
+    "table": "Currier",
+    "label": [
+      "IT_STA",
+      "A"
+    ],
+    "numeric_cells": [
+      "900",
+      "0.027126",
+      "-0.059192"
+    ]
+  },
+  {
+    "table": "Currier",
+    "label": [
+      "IT_STA",
+      "B"
+    ],
+    "numeric_cells": [
+      "2694",
+      "0.053224",
+      "0.060075"
+    ]
+  },
+  {
+    "table": "Currier",
+    "label": [
+      "ZL_EVA",
+      "A"
+    ],
+    "numeric_cells": [
+      "399",
+      "0.033600",
+      "0.035902"
+    ]
+  },
+  {
+    "table": "Currier",
+    "label": [
+      "ZL_EVA",
+      "B"
+    ],
+    "numeric_cells": [
+      "978",
+      "0.060823",
+      "0.076928"
+    ]
+  },
+  {
+    "table": "Currier",
+    "label": [
+      "ZL_STA",
+      "A"
+    ],
+    "numeric_cells": [
+      "399",
+      "0.032997",
+      "-0.040870"
+    ]
+  },
+  {
+    "table": "Currier",
+    "label": [
+      "ZL_STA",
+      "B"
+    ],
+    "numeric_cells": [
+      "978",
+      "0.054475",
+      "0.047683"
+    ]
+  }
+]

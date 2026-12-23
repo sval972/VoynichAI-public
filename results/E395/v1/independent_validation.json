@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "full_control_graphs": 347,
+  "states": 555,
+  "admissible_placements": 506,
+  "all_renderings": 93,
+  "final_predictions": {
+    "L1": "PASS",
+    "L2": "PASS",
+    "L3": "PASS",
+    "L4": "PASS",
+    "L5": "PASS",
+    "L6": "PASS"
+  },
+  "no_production_decoder_import": true,
+  "independent_pointset_placements_transitions_counts_and_full_union_sequences": true,
+  "seconds": 27.15878530003829
+}

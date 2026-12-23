@@ -1,0 +1,9 @@
+from pathlib import Path
+R=Path(__file__).resolve().parents[1]
+for name in ['LR156_io','LR156_request','LR156_entity','LR156_entity_worker','LR156_preflight','LR156_reader','run_LR156','LR156_verify','run_LR156_final','run_LR156_network_authorized','record_LR156_reading','prepare_LR156_reading']:
+ s=(R/f'tools/{name}.py').read_text(encoding='utf8').replace('LR156','LR159').replace('bounded botanical weight repository metadata research','bounded botanical plate catalogue research')
+ if name=='LR156_reader':s=s.replace('8192','16384').replace('No verified license-use permission, local execution, model ability, files/weights/preprocessing or botanical/native truth. One source metadata observation, not verified file contents or model capability.','Catalogue source metadata only; no verified book edition, plate, plant, label, terms, model or native truth. One query and at most five dependent catalogue records, not independent botanical evidence.')
+ if name=='LR156_verify':
+  s=s.replace("'REPOSITORY_METADATA_ONLY'","'CATALOGUE_METADATA_ONLY'").replace("'REVISION_AND_FILE_LOCATORS_ONLY' if len(analyses)==1 and analyses[0]['ready']","'CANDIDATE_IDENTIFIER_ONLY' if len(analyses)==1 and analyses[0]['ready'] and analyses[0]['projection']['selected_identifier']is not None").replace("'NOT_READY_OR_NOT_RUN'","'NO_CANDIDATE_OR_NOT_READY'").replace("'NO_MODEL_WEIGHTS_OR_NATIVE_ADMISSION'","'NO_BOOK_FILES_IMAGES_MODEL_OR_NATIVE_ADMISSION'")
+ if name=='run_LR156_network_authorized':s=s.replace('one exact public HuggingFace model metadata GET only','one exact public InternetArchive bibliographic catalogue query only; at most five metadata records and no selected-item or file request')
+ with (R/f'tools/{name.replace("LR156","LR159")}.py').open('x',encoding='utf8',newline='\n') as f:f.write(s)

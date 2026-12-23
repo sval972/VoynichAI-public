@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-10-02T04:37:02.614784+00:00",
+  "protocol": "experiments/E137_normalization_protocol_v1.md",
+  "sha256": "1b9505a658070c81cf134d13587914d7b01aa80f5e42d01b92eade4be346a700",
+  "inputs": {
+    "results/E136/report_artifact_manifest.json": "bb8ef7eeed20dbd63758021c40fff8ef11210019541e47043b05c6735ee8e18d",
+    "results/E136/v1/templates.json": "18ddfe1fbc0a9a843186eb594a7f85539cbc1aba1c18b57f19392a4eebd49977",
+    "results/E136/v1/scores.json": "e476b686578807b3e2a898a89d140fc2185e759a262ea95081382f06d5cd2a35"
+  },
+  "code": {
+    "src/imaging/normalization_controls.py": "ad93e14af19cffac3414ae06459ae667a5c9824cce51786a66de85d4428ddbc4",
+    "src/imaging/glyph_controls.py": "bc3c99c8a10f98d5427462bba0bbdc158e56c275ff002e358c88f4b06ef24c15",
+    "src/imaging/line_support.py": "dcf98dbf739283fb3cd36545376b07b4076038bcee72909ca31af5a17f2919b1",
+    "tests/test_normalization_controls.py": "6879344afd3fc07ca13739660a14265e90226da19c016b3aae18131e11d8b72b",
+    "tools/run_normalization_controls.py": "ef3953fe5e576b0bba99cc9536bcad4b834317f34c2e0b1f2c2825f660530c2d"
+  },
+  "prior_unique_hash_checks": 8153,
+  "primary": "distinct unknown mask accepted and exactly zero-distance under old normalization",
+  "control_kind": "constructed mathematical counterexample with exposed fixture; no statistical sampling inference",
+  "replay": "adaptive previously exposed360controls",
+  "synthetic_only": true
+}

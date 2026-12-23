@@ -1,0 +1,17 @@
+{
+  "status": "pass_execution_metadata_only",
+  "projected_image_records": 203,
+  "dispositions": {
+    "PROTECTED_METADATA_ONLY": 104,
+    "TRAIN_METADATA_CANDIDATE": 77,
+    "NOT_READY_METADATA": 22
+  },
+  "reasons": {
+    "EXACT_EXISTING_SPLIT_LOOKUP": 181,
+    "CONFLICTING_IDENTITY_FIELDS": 16,
+    "UNKNOWN_OR_AMBIGUOUS_PAGE": 6
+  },
+  "body_seconds": 0.24423320009373128,
+  "native_geometry_transcription_or_pixels_decoded": 0,
+  "not_frame_or_label_truth": true
+}

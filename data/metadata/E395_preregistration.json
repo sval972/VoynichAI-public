@@ -1,0 +1,46 @@
+{
+  "frozen_utc": "2026-10-09T03:27:44.181528+00:00",
+  "bindings": {
+    "experiments/E395_PRINTED_LAYERED_RENDERING_CONTROL_PROTOCOL.md": "7de69504762077ab79e0eac06a6355c59b5c8b053818d4e2bde0d889c93805ce",
+    "tools/register_E395_layered_controls.py": "8a079f756c8f8eed29616bd2c89e4a99998282c63213bfb1adb168b6394a7b47",
+    "tools/run_E395_layered_controls.py": "1a778bee245ed3de15a15b2779ee629b8a52555999f00763d44af1c9492d6d11",
+    "tools/verify_E395_layered_controls.py": "1a2398e41a0960bd042a18ef54670462752dd7fc988cb1168b1a0da68fcc289c",
+    "tools/E394_layered_rendering.py": "c0495115c45e05a680db96d4a26d19a4a774c8a1cf632c3a263b881bd0e4f10e",
+    "tools/E394_rendering_oracle.py": "f66d9c1367437cfe36e5a62486ecc3f5db958374bb632bb6686f05da8a65b8b7",
+    "tests/test_E394_layered_rendering.py": "a4726f764b434681ed88d7af1b4590dd50ab6e41b3229c82f497aeb8cfa0c2a7",
+    "data/metadata/E393_case_freeze.json": "7642d9512b54c02d4f95ef21d20a7c4636a3f09f69ff0f869c594933d3f8f979",
+    "results/E393/cases/cases.jsonl.gz": "45c8b82d01dfa4e2d27320008a40e233338f5f89688e68088b08ca18e7619a2d",
+    "results/E393/v1/summary.json": "ce9bddb75a517ab787c774e51d11cf127895b2995ed11babd427bdb9715956f5",
+    "results/E385/v1/source_pixel_ledgers.json": "fbfc61ae29e35ff6bb00f83dc5cc0fbd70cb8561a173d1b5eff93454f8963231",
+    "results/E394/v1/independent_validation.json": "7e2e63b7be59974c22dd7d3931d4a35099fbb94df82e2a78695dac318067988c",
+    "results/E394/v1/full_graph_retention_validation.json": "ff0c2226962a964ea803f404e82bad7f4b122eea5c98280596ec684aafd8142d"
+  },
+  "gaps": [
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "route_cap": 10000,
+  "state_cap": 200000,
+  "seconds_cap": 1200,
+  "artifact_bytes_cap": 104857600,
+  "correct_gate": 63,
+  "positive_cases": 69,
+  "key_omissions": 138,
+  "pixel_variants": 138,
+  "predictions": [
+    "L1",
+    "L2",
+    "L3",
+    "L4",
+    "L5",
+    "L6"
+  ],
+  "prior_source_audit_required_before_execution": true,
+  "no_expected_sequence_or_count_to_decoder": true
+}

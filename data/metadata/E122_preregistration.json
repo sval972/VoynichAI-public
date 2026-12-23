@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-02T02:55:18.795429+00:00",
+  "protocol": "experiments/E122_lexical_semantics_protocol_v1.md",
+  "sha256": "8a5ae93d494f5e104580ac86ecb7274c6cf46ef975ce9402150a724829cacf65",
+  "inputs": {
+    "results/E120/v1/sources.json": "e6473ea2cf52cff9ec30b76a11b26f28dd8fc0f299d53670025784e6db59f948",
+    "results/E121/v1/concordance.json": "ba74a6cd2a35f34ade43980c8b06cc5243f6ed29489d5c7ef8e0d657058f7c32",
+    "results/E121/report_artifact_manifest.json": "a6011850e4823e3040325cb4b39b75ceeb735620e19a5162b2aae9741dfb9826",
+    "reports/HEBREW_JUNIPER_REVIEW_2026-09-20.md": "e69c7adaa933e0d0f65c392f1ae2a606f44ec758ab86fa682adcf1b0ccf5de17"
+  },
+  "bounds": {
+    "queries": 6,
+    "sources": 4,
+    "web_opens": 8,
+    "scan_pages": 6,
+    "scan_downloads": 1,
+    "scan_bytes": 52428800
+  },
+  "prediction": "Primary lexical entry explicitly relates Arabic عرعر to juniper.",
+  "prior_unique_hash_checks": 7333,
+  "main_holdout_used": false,
+  "reserved_Arabic_book_used": false
+}

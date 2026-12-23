@@ -1,0 +1,46 @@
+{
+  "frozen_utc": "2026-10-14T14:26:47.154607+00:00",
+  "before_first_native_optical_pixel_decode": true,
+  "bindings": {
+    "experiments/E564_FIRST_RAW_OPTICAL_NATIVE_FRAME_PROTOCOL.md": "37f5c81b93039cb1be906598b3c906a31894e36f0094b37716f3588c0b9c69bb",
+    "tools/run_E564_native_pair.py": "68bd8783661827c2acbbf2d12d6d6e86f42669572bb20938beeb8a5b4e8c64cb",
+    "tools/freeze_E564_outputs.py": "e883a69de8a3abe8fea0980ef5cf76121b436d8b7802ca3cd561f24a39b9aacf",
+    "tools/prepare_E564_registration.py": "72af4e1783e908396e950e55ef4a7cab3c91c92488863bad0c71adf2ef2e2c22",
+    "tools/verify_E564_native_pair.py": "0f70d5048dfc4d8b048686d3c9a8878c7c68250fdb2e1666750659fd95e3ba39",
+    "tools/verify_E442_frozen_image_registration.py": "04b8b2e0b9e8c5603fa5591c251ebf297541bd6d16d8a5dc2f3beaaeb6b10e4f",
+    "src/imaging/single_strip_u16.py": "cb5ef361806786f13e5d4efe17f9193b8231b2feb1b5355b41d1cad0641b7b2c",
+    "src/imaging/bounded_classic_tiff_directory.py": "bc3604741cca9905f98565871dfd1d22e43bb529301bc1fda404b8068a9b21f7",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tools/E442_image_frames.py": "d9385eb3bbd36dbc81909719a5373f1d46bc50e7a89e7fca8532331e8c1b035c",
+    "tests/test_single_strip_u16.py": "bc1321e38284d4e9036b54d4c9880cf45a97c45d3db4ace6b9be419ebf661a1f",
+    "tests/test_affine_frame_registration.py": "fdde18f992086085677f8582c972f459697a4e9313e00210344d45cfacf2df04",
+    "tests/test_E442_image_frames.py": "9c910adced80dc396cd5bd830baf6a091186cfb7c86a72cfb1f311a2291f1a16",
+    "data/metadata/E563_runtime.json": "9d22a97427c567b63505aa291dc59d04787bb26599167cbe34b60a16240a6cff",
+    "results/E563/retention_validation.json": "da612584916e78cdff3fb475b59df50ebe959c73556aed187755f0a54462807f",
+    "results/E562/independent_full_byte_audit.json": "a83471721ef79b96e25eb38e2b86eeb90286af6c2cf700638bbd3be2a2deb0f6",
+    "data/raw/E562_f1r_raw_optical/selected_raw.tif": "507c8729417afac7579b183fea3badf79ac90a33f4851acb90f300f33d02b2e8",
+    "data/images/E547/f1r_primary_original.jpg": "d02e73e9d81daa461d39beda0340b2acccadcd9db898605fc00b4f126e3e60bf",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "source": {
+    "path": "data/raw/E562_f1r_raw_optical/selected_raw.tif",
+    "size": [
+      8176,
+      6132
+    ],
+    "page_label": "f1r",
+    "role": "TRAIN"
+  },
+  "target": {
+    "path": "data/images/E547/f1r_primary_original.jpg",
+    "size": [
+      2972,
+      3766
+    ],
+    "page_label": "f1r",
+    "role": "TRAIN"
+  },
+  "maximum_working_side": 1536,
+  "manual_views": 0,
+  "maximum_seconds": 120
+}

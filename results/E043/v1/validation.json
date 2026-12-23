@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-22T23:01:37.515393+00:00",
+  "prior_unique_hash_checks": 1217,
+  "exact_numerical_selectors": 12,
+  "documentary_anchors": 12,
+  "source_families": 3,
+  "full_Timm_paper_access": false,
+  "new_native_statistics": 0,
+  "scientific_test_suite_claimed": false,
+  "historical_and_novelty_judgments_formally_verified": false,
+  "verifier_sha256": "7e9c2bd757b92a6445dded63ddaebbc05bdadb159b6140705070dc1677591767"
+}

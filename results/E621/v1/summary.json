@@ -1,0 +1,21 @@
+{
+  "status": "COMPLETE_SOURCE_SCOPE_RECONSTRUCTION",
+  "sources": 2,
+  "initial_routes_per_source": 16,
+  "native_models": 256,
+  "fixed_native_targets": 224,
+  "proposals": 7,
+  "all_eighteen_or_groups_complete": true,
+  "proposal_counts": {
+    "P00": 32,
+    "P01": 32,
+    "P02": 32,
+    "P03": 32,
+    "P04": 32,
+    "P05": 32,
+    "P06": 32
+  },
+  "each_proposal_only_its_registered_direction": true,
+  "no_new_cipher_decisions": true,
+  "seconds": 1.0787351000035414
+}

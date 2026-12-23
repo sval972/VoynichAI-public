@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-15T15:41:33.849077+00:00",
+  "before_adapter_implementation_and_projection": true,
+  "bindings": {
+    "experiments/E653_MEDICAL_ORTHOGRAPHIC_VIEW_PROTOCOL.md": "57b56de95c5a7687706b40eb3c7bde0c89918c24df07b49a83133c9a7400d70b",
+    "tools/register_E653_medical_view.py": "41a6104363cad156446bd178494347c9aa196f34fc92abf7e43ae3e6a9307f85",
+    "src/corpus/control_views.py": "c33edc115b1baaa5ad0f59ad84786b2c19b73790115db36e139df89fc2ef7a16",
+    "data/metadata/E651_external_work_role.json": "86aed3f8d23d1b1b978808ddb133a0d5933f71c16dc6e5a49fee578722ad807e",
+    "data/metadata/E651_source_index_exposure.json": "309a0f2ad3ac217632b90dae6134141da64dee3eb1d4242972f7247abe04e6ce",
+    "results/E651/report_artifact_manifest.json": "0581ab339f6222741b0b38e3f88c3b1eaad978d4bac9c360821581a13e9c5fcc",
+    "results/E651/v1/SOURCE/summary.json": "839edd3ae53c9aa9193d57044d09cd658c9edc419b143d4bb664c0c4d839ccc5",
+    "results/E651/v1/SOURCE/all_spans.jsonl.gz": "9952888047c0c3341e857beb721405cccd9ee23298cd5825184663ad7235597f",
+    "results/E651/v1/SOURCE/exact_development_word_types.jsonl.gz": "157b3bfbdce99fa82f25504d208de15071653afa4974694e64b0b2b5f866cfbf",
+    "results/E651/v1/SOURCE/independent_source_index_audit.json": "9efd41a142e30d8e7d8eb409c8a5b6072d314ab649e6995aabb11b911544bae1",
+    "results/E652/retention_validation.json": "ca8c4f4f33551dc9669842bc9a5a31158d0f58fbd813e4309b5c65c440282686"
+  },
+  "seed": 653,
+  "qualification_strings": 1000,
+  "sample_tokens": 10000,
+  "sample_rule": "floor(i*N/10000),i=0..9999",
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E653_STOP_AFTER_CURRENT_BLOCK",
+  "no_native_fitting_or_active_dictionary_change": true
+}

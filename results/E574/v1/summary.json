@@ -1,0 +1,69 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "rows": [
+    {
+      "case_id": 0,
+      "encoder": "UNIQUE_SUFFIX",
+      "arm": "THREE_WORD_LEXICON",
+      "status": "COMPLETE",
+      "families": 240,
+      "discovered_states": 385,
+      "local_equation_nodes": 8552,
+      "query_status_counts": {
+        "POSSIBLE": 15,
+        "IMPOSSIBLE": 75,
+        "UNKNOWN_CENSORED": 0
+      },
+      "seconds": 1.9434474000008777
+    },
+    {
+      "case_id": 1,
+      "encoder": "UNIQUE_SUFFIX",
+      "arm": "ADD_UNUSED_FOURTH",
+      "status": "CENSORED",
+      "families": 256,
+      "discovered_states": 359,
+      "local_equation_nodes": 8709,
+      "query_status_counts": {
+        "POSSIBLE": 43,
+        "IMPOSSIBLE": 0,
+        "UNKNOWN_CENSORED": 225
+      },
+      "seconds": 6.325670999940485
+    },
+    {
+      "case_id": 2,
+      "encoder": "AMBIGUOUS_CODE",
+      "arm": "THREE_WORD_LEXICON",
+      "status": "COMPLETE",
+      "families": 24,
+      "discovered_states": 55,
+      "local_equation_nodes": 571,
+      "query_status_counts": {
+        "POSSIBLE": 15,
+        "IMPOSSIBLE": 75,
+        "UNKNOWN_CENSORED": 0
+      },
+      "seconds": 0.1921784000005573
+    },
+    {
+      "case_id": 3,
+      "encoder": "AMBIGUOUS_CODE",
+      "arm": "ADD_UNUSED_FOURTH",
+      "status": "COMPLETE",
+      "families": 96,
+      "discovered_states": 153,
+      "local_equation_nodes": 1928,
+      "query_status_counts": {
+        "POSSIBLE": 36,
+        "IMPOSSIBLE": 232,
+        "UNKNOWN_CENSORED": 0
+      },
+      "seconds": 1.8475347999483347
+    }
+  ],
+  "seconds": 10.3124052999774,
+  "complete_cases": 3,
+  "censored_cases": 1,
+  "no_actual_key_or_alignment_loaded": true
+}

@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-20T05:48:54.954983+00:00",
+  "protocol_path": "experiments/E896_RECENT_CATALOGUE_METADATA_PROTOCOL.md",
+  "URL": "https://api.crossref.org/works?query.title=Voynich&filter=from-pub-date%3A2024-01-01%2Cuntil-pub-date%3A2026-10-20&sort=published&order=desc&rows=20&select=DOI%2Ctitle%2Cauthor%2Cissued%2Ctype%2CURL%2Clink",
+  "entity_byte_cap": 2097152,
+  "summary_scalar_cap": 32000,
+  "worker_timeout": 60,
+  "total_deadline": 150,
+  "reference_timeout": 30,
+  "prediction_at_least_one_literal_Voynich_title": true,
+  "before_network_and_implementation": true,
+  "known_prior_DOIs": [
+    "10.1080/01611194.2025.2566408",
+    "10.1080/01611194.2026.2697318",
+    "10.1080/01611194.2026.2693462",
+    "10.1109/TSMC.1979.4310076"
+  ],
+  "bindings": {
+    "experiments/E896_RECENT_CATALOGUE_METADATA_PROTOCOL.md": "03fdf12c59de6153383cb482a246fed5a80c61df65ad8012a48ad42495eeb7e8",
+    "tools/register_E896.py": "e9fe71a22418d1341697f457c5176568c95ef93097ddad8a4bf0af9e98df16c4",
+    "tools/prepare_E896_query_OP.py": "0f0f15cb4941626e3464c7a89731ede3fb4e9b18ed6d39448e8a1c9dd2f74928",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "data/metadata/E896_query_seed.json": "7be456a72966cce9ad2045b098e42915ad482872818ed894816f1d644b3c56ec",
+    "data/metadata/E896_source_history.json": "ca57cfb020439600f1c11165b879bcffbc9b3509ea827b845b0791c718a47076",
+    "reports/E895_RETAINED_CONTROL_SCHEMA_COMPLETION_REPORT.md": "cf8f56be68de678cad4b898fea7169872135d350bad9e2776d4724b7c1f261fc",
+    "results/E895/v1/independent_audit.json": "1c360b9a496277ad921ccc9aef71331f315df4d25f4689bed7ff5d377be99c5c",
+    "data/metadata/E895_exposure_log.json": "dfd3c676cc4af7607a12999a29daadc53b9080c45e3e96a10766165bf72d78e2",
+    "results/E895/report_artifact_manifest.json": "acb6c1e3ab6767f5ed0ca8034d3e9e5bc5ff070228110abd733955a1f47a6c73",
+    "reports/LR008_NAIBBE_ORIGINAL_ARTIFACT_METADATA_REPORT.md": "bc1380a9e5cd4859b819a07aac8add1746d1718c9e37149de0175e5fa597ffea",
+    "reports/LR013_POSITIONAL_ENTROPY_SOURCE_LIMITS_REPORT.md": "a98b5438cc7887203da721330045aff46c963f52af1a0ced7796ecd90ebf7e0c",
+    "reports/LR014_DYNAMIC_TEXT_SOURCE_LIMITS_REPORT.md": "eb68bcebeeefbeda3a47552106c89f25c78b870964774b91b79c8096c0cdcdbe",
+    "reports/E140_IMAGE_SYNTHESIS_REPORT.md": "7337230f408086ff22aeda300cb2c1c8d4429dd4c3de07250815613210048f0b",
+    "logs/resume_20261019_checkpoint_111.json": "da7efcda9c4855a538ddb5237d9b1ad2f15436317f6edc44ac73de4a169b1e5d",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

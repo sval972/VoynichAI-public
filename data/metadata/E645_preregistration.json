@@ -1,0 +1,322 @@
+{
+  "created_utc": "2026-10-15T13:21:51.570129+00:00",
+  "retrospective_synthesis_not_new_experiment": true,
+  "before_prose_instantiation": true,
+  "bindings": {
+    "tools/register_E645_paper.py": "de298ef249d428aeeb676d0b749ad753f0b0a70bf0428ac93b7f7c83fa88781e",
+    "tools/E645_claim_specs.py": "59baf5e90b74afd0ab192fe03ff5c7ce5934c4ac418ea50f6924aca63ea18a5e",
+    "papers/templates/E645_v012_template.md": "f563eb5d5f25dd8ac77145ad425e57071337f3332cac7b26ceab03958fd40bc1",
+    "results/E612/v1/claims.json": "0c900b87ccd4aca3725cb682fe96d053266cafa571d51eef9ad36ef56cb136f6",
+    "papers/component_cipher_controls/v0.11/claim_table.md": "5ad01ecc35985e3f30f9a30e234494a93f891db5eb891dd752a43a0c7a1dcb68",
+    "results/E644/report_artifact_manifest.json": "89a9944a3b4bf37dce0d5e4da0f8a032da5d88dce9df3c9e76366bbb333b4462",
+    "results/E619/retention_validation.json": "2c3b61b71c6eede19fb209f221b3212b5f9c34be3f43a7a43b6fdfeea0a8c519",
+    "results/E632/retention_validation.json": "a59cd818f25800f951c0db97a070e7a2000c53e7978a8c741e753d8fd010ae44",
+    "results/E637/retention_validation.json": "19ceac1c190dbde02110fa08414135c5cf3fcaf63f238546367ee3ff43cb5bc5",
+    "results/E638/retention_validation.json": "d44498c8d7a53f53e672a6a624f8c555454c37ec18c18e09473a3df622ceadb4",
+    "results/E640/retention_validation.json": "c2532ab2d9bce4d04627650cad9ca44da40eb810100d6f9a58bc59b0737b254d",
+    "results/E641/v1/AUDIT/independent_native_sparse_audit.json": "d825d456d0ca6a927a3922ee38d9b2a0be2d1eda8f1baac201009f3ad3421d29",
+    "results/E642/retention_validation.json": "b42cd95c5912dd20023efbae856515973870dd0595076e7d4e8d3883473a0d99",
+    "results/E643/retention_validation.json": "049c873215652cee6dba49029e27b3742758bdbb8f71772000939e2342b06a2b",
+    "results/E644/v1/COMPARISON/summary.json": "25bbadae09f7d8b1ab547393f615bf53aa37a5885688b35929d6fc8227f82683",
+    "results/E644/v1/INPUT/independent_input_audit.json": "61c289821a3c9e8f7cb9cb3f8286767d64130541378fdf00bbd69abda6a52d6a"
+  },
+  "claims": [
+    {
+      "id": "C1066",
+      "source": "results/E619/retention_validation.json",
+      "path": [
+        "native_cases_excluded"
+      ],
+      "description": "Fixed-word-map native cases excluded on the eighteen-group input",
+      "operation": "value",
+      "expected": 224
+    },
+    {
+      "id": "C1067",
+      "source": "results/E632/retention_validation.json",
+      "path": [
+        "groups"
+      ],
+      "description": "Observation groups in each larger model",
+      "operation": "value",
+      "expected": 42
+    },
+    {
+      "id": "C1068",
+      "source": "results/E632/retention_validation.json",
+      "path": [
+        "closed_native_fixed_key_cylinders"
+      ],
+      "description": "Stored native partial-key cylinders rejected by larger input",
+      "operation": "value",
+      "expected": 16
+    },
+    {
+      "id": "C1069",
+      "source": "results/E642/retention_validation.json",
+      "path": [
+        "child_counts_by_sample_K",
+        "18",
+        "1",
+        "IMPOSSIBLE"
+      ],
+      "description": "Confirmed K1child exclusions at eighteen groups",
+      "operation": "value",
+      "expected": 12
+    },
+    {
+      "id": "C1070",
+      "source": "results/E642/retention_validation.json",
+      "path": [
+        "child_counts_by_sample_K",
+        "18",
+        "1",
+        "UNKNOWN_CENSORED"
+      ],
+      "description": "Unresolved K1child cases at eighteen groups",
+      "operation": "value",
+      "expected": 4
+    },
+    {
+      "id": "C1071",
+      "source": "results/E642/retention_validation.json",
+      "path": [
+        "child_counts_by_sample_K",
+        "42",
+        "1",
+        "IMPOSSIBLE"
+      ],
+      "description": "Confirmed K1child exclusions at forty-two groups, including prefix implications",
+      "operation": "value",
+      "expected": 12
+    },
+    {
+      "id": "C1072",
+      "source": "results/E642/retention_validation.json",
+      "path": [
+        "child_counts_by_sample_K",
+        "42",
+        "1",
+        "UNKNOWN_CENSORED"
+      ],
+      "description": "Unresolved K1child cases at forty-two groups",
+      "operation": "value",
+      "expected": 4
+    },
+    {
+      "id": "C1073",
+      "source": "results/E642/retention_validation.json",
+      "path": [
+        "native_questions"
+      ],
+      "description": "Native completed-negative walks replayed under exact saved counters",
+      "operation": "value",
+      "expected": 20
+    },
+    {
+      "id": "C1074",
+      "source": "results/E642/retention_validation.json",
+      "path": [
+        "qualification_questions"
+      ],
+      "description": "Artificial completed-negative walks replayed under exact saved counters",
+      "operation": "value",
+      "expected": 3673
+    },
+    {
+      "id": "C1075",
+      "source": "results/E641/v1/AUDIT/independent_native_sparse_audit.json",
+      "path": [
+        "best_parent_ordinary_by_sample",
+        "18",
+        "POSSIBLE"
+      ],
+      "description": "Broad ordinary native union positives at eighteen groups",
+      "operation": "value",
+      "expected": 8
+    },
+    {
+      "id": "C1076",
+      "source": "results/E641/v1/AUDIT/independent_native_sparse_audit.json",
+      "path": [
+        "best_parent_ordinary_by_sample",
+        "18",
+        "UNKNOWN_CENSORED"
+      ],
+      "description": "Broad ordinary native union unknowns at eighteen groups",
+      "operation": "value",
+      "expected": 8
+    },
+    {
+      "id": "C1077",
+      "source": "results/E641/v1/AUDIT/independent_native_sparse_audit.json",
+      "path": [
+        "best_parent_ordinary_by_sample",
+        "42",
+        "UNKNOWN_CENSORED"
+      ],
+      "description": "Broad ordinary native union unknowns at forty-two groups",
+      "operation": "value",
+      "expected": 16
+    },
+    {
+      "id": "C1078",
+      "source": "results/E640/retention_validation.json",
+      "path": [
+        "questions"
+      ],
+      "description": "Artificial finite-table questions for checkable-refutation qualification",
+      "operation": "value",
+      "expected": 69792
+    },
+    {
+      "id": "C1079",
+      "source": "results/E640/retention_validation.json",
+      "path": [
+        "negative_proofs"
+      ],
+      "description": "Verified finite-table negative records in artificial qualification",
+      "operation": "value",
+      "expected": 14987
+    },
+    {
+      "id": "C1080",
+      "source": "results/E640/retention_validation.json",
+      "path": [
+        "proof_nodes"
+      ],
+      "description": "Checked nodes across artificial finite-table refutations",
+      "operation": "value",
+      "expected": 16148
+    },
+    {
+      "id": "C1081",
+      "source": "results/E638/retention_validation.json",
+      "path": [
+        "cases"
+      ],
+      "description": "Known source/sample cases recovered by sparse K1curriculum",
+      "operation": "value",
+      "expected": 32
+    },
+    {
+      "id": "C1082",
+      "source": "results/E637/retention_validation.json",
+      "path": [
+        "control_modes_each_sample",
+        "18",
+        "EXACTLY_ONE_DOUBLE"
+      ],
+      "description": "Earlier exactly-one-double teacher controls at each sample size",
+      "operation": "value",
+      "expected": 8
+    },
+    {
+      "id": "C1083",
+      "source": "results/E637/retention_validation.json",
+      "path": [
+        "control_modes_each_sample",
+        "18",
+        "ALL_UNARY"
+      ],
+      "description": "Earlier all-unary teacher controls at each sample size",
+      "operation": "value",
+      "expected": 8
+    },
+    {
+      "id": "C1084",
+      "source": "results/E643/retention_validation.json",
+      "path": [
+        "questions"
+      ],
+      "description": "Exact supplied-length source-free questions",
+      "operation": "value",
+      "expected": 71568
+    },
+    {
+      "id": "C1085",
+      "source": "results/E643/retention_validation.json",
+      "path": [
+        "full_key_comparisons"
+      ],
+      "description": "Exhaustive model/full-key comparisons in exact-length qualification",
+      "operation": "value",
+      "expected": 1499520
+    },
+    {
+      "id": "C1086",
+      "source": "results/E644/v1/INPUT/independent_input_audit.json",
+      "path": [
+        "models"
+      ],
+      "description": "Multi-expansion known-positive constructed models",
+      "operation": "value",
+      "expected": 32
+    },
+    {
+      "id": "C1087",
+      "source": "results/E644/v1/INPUT/independent_input_audit.json",
+      "path": [
+        "teacher_counts",
+        "UD"
+      ],
+      "description": "Multi-expansion globally UDteacher keys",
+      "operation": "value",
+      "expected": 16
+    },
+    {
+      "id": "C1088",
+      "source": "results/E644/v1/INPUT/independent_input_audit.json",
+      "path": [
+        "teacher_counts",
+        "NONUD"
+      ],
+      "description": "Multi-expansion globally nonUDteacher keys",
+      "operation": "value",
+      "expected": 16
+    },
+    {
+      "id": "C1089",
+      "source": "results/E644/v1/INPUT/independent_input_audit.json",
+      "path": [
+        "all_true_equations"
+      ],
+      "description": "Literal intended equations verified across constructed controls",
+      "operation": "value",
+      "expected": 1344
+    },
+    {
+      "id": "C1090",
+      "source": "results/E644/v1/COMPARISON/summary.json",
+      "path": [
+        "joint_attempted"
+      ],
+      "description": "Cases attempted in both blind and oracle-length conditions",
+      "operation": "value",
+      "expected": 32
+    },
+    {
+      "id": "C1091",
+      "source": "results/E644/v1/COMPARISON/summary.json",
+      "path": [
+        "blind_verified_positives"
+      ],
+      "description": "Verified blind ordinary positives on jointly attempted cases",
+      "operation": "value",
+      "expected": 10
+    },
+    {
+      "id": "C1092",
+      "source": "results/E644/v1/COMPARISON/summary.json",
+      "path": [
+        "assisted_verified_positives"
+      ],
+      "description": "Verified oracle-length ordinary positives on jointly attempted cases",
+      "operation": "value",
+      "expected": 32
+    }
+  ],
+  "inherited_claims": 1065,
+  "new_claims": 27,
+  "no_publication_or_contact": true
+}

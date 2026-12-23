@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-10-02T03:40:26.809488+00:00",
+  "lock": "results/E127/v1/evaluation_lock.json",
+  "lock_sha256": "c249435d7d22b2e9f175591188393d3c1231ca217b38221192732f539d869d5a",
+  "scientific_protocol": "experiments/E127_prospective_validation_protocol_v1.md",
+  "scientific_protocol_sha256": "319348ac60ca5c3f3941ebf9c9454378e18c2a50cfa83e991aa7aa2d80f80211",
+  "E127_seal": "results/E127/report_artifact_manifest.json",
+  "E127_seal_sha256": "a432f891fd7a26c1d4c7ec654e41534607fa201eb505fcfb6b42d4c68f4bd037",
+  "readiness": {
+    "windows": 256,
+    "physical_groups": 10
+  },
+  "bootstrap_replicates": 2000,
+  "scientific_choices_changed": false,
+  "prior_unique_hash_checks": 7501,
+  "validation_text_parsed": false,
+  "final_test_used": false,
+  "Arabic_reserved_used": false
+}

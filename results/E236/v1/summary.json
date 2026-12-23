@@ -1,0 +1,25 @@
+{
+  "gates": {
+    "zero_E233_all128trials_rescaled_selection_exact": true,
+    "natural_loss_ten_percent_each": false,
+    "all_natural_loss_truth_observed_keys_exact": false,
+    "all_natural_loss_models_correct": false,
+    "all_registered_conditional_converged": true,
+    "source_interface_starts_score_metrics_exact": true,
+    "no_worse_natural_loss_each": false,
+    "strict_pooled_natural_loss_improvement": false
+  },
+  "joint_paired_key_gate": false,
+  "requests": 32,
+  "models": 64,
+  "restarts": 256,
+  "conditional_proposals": 1029457,
+  "zero_E233_rescaled_baseline_trials": 128,
+  "same_rate_model_start_lists_exact_E233": 64,
+  "conditional_not_full_neighborhood_convergence": true,
+  "full_neighborhood_diagnostic_cases": 2,
+  "full_neighborhood_diagnostic_neighbors": 506,
+  "language_families_known_two_profiles_only": true,
+  "adaptive_prior_exposed_FIT": true,
+  "no_native_or_translation_claim": true
+}

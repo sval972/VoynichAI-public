@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-16T19:52:44.697306+00:00",
+  "all_complete": true,
+  "inherited_literal_claims": 1251,
+  "new_selected_claims": 28,
+  "total_claims": 1279,
+  "new_display_instances_checked": 29,
+  "old_files_copied_byte_identical": 7,
+  "old_claim_table_prefix_exact": true,
+  "old_definitions_and_derived_displays_unchanged": true,
+  "source_contexts_checked": true,
+  "distinct_constructed_source_groups": 3,
+  "local_links_checked": 1339,
+  "no_corpus_or_solver_reads": true,
+  "no_new_experiment_or_figure": true,
+  "no_matched_performance_or_native_claim": true,
+  "publication_status": "INTERNAL_UNSUBMITTED",
+  "fresh_whole_history_byte_audit": false
+}

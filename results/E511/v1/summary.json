@@ -1,0 +1,10 @@
+{
+  "status": "pass_execution",
+  "cases": 8,
+  "ready": 8,
+  "refused": 0,
+  "requests": 16,
+  "body_bytes": 661511,
+  "body_seconds": 5.034875100012869,
+  "corpus_parser_or_prior_not_qualified": true
+}

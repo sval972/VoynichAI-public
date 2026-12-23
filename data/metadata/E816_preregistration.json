@@ -1,0 +1,150 @@
+{
+  "utc": "2026-10-19T01:35:21.896965+00:00",
+  "before_new_source_decode_or_view": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "source_bytes": 67216752,
+  "source_pages": 105,
+  "images": [
+    {
+      "PDF_page": 5,
+      "path": "results/E815/v1/render/pages/page-005.png",
+      "sha256": "eba620f199a2bd84e8a815ef7a21cc81ef58ee94adc26cf574f4782fbcf1d1a2",
+      "pixels": [
+        1420,
+        2420
+      ]
+    },
+    {
+      "PDF_page": 6,
+      "path": "results/E815/v1/render/pages/page-006.png",
+      "sha256": "94f91d0c2c3f773d12a3937e38176f0daec0f89e51c321d77ccecea827d7809f",
+      "pixels": [
+        1409,
+        2411
+      ]
+    },
+    {
+      "PDF_page": 7,
+      "path": "results/E815/v1/render/pages/page-007.png",
+      "sha256": "cbd4fc1ca5143525e5db1d6ee720426cd9bf9bbc2ab6e95b7ba2467d1f82d2fc",
+      "pixels": [
+        1409,
+        2411
+      ]
+    },
+    {
+      "PDF_page": 8,
+      "path": "results/E815/v1/render/pages/page-008.png",
+      "sha256": "6af29f3ddc65fc8412d6bfcf88b88a55a48d3eff277c4fb29aac0c432f431ffd",
+      "pixels": [
+        1411,
+        2398
+      ]
+    },
+    {
+      "PDF_page": 98,
+      "path": "results/E815/v1/render/pages/page-098.png",
+      "sha256": "d86be41d3ec0a463d771be8074e8d1b7b1722a8e25a9e837da740632f28b2433",
+      "pixels": [
+        1448,
+        2428
+      ]
+    },
+    {
+      "PDF_page": 99,
+      "path": "results/E815/v1/render/pages/page-099.png",
+      "sha256": "756d3ef4c4d643cd82b5891021f5c57b3ed9d63a5572232469f267ac5e7dea04",
+      "pixels": [
+        1448,
+        2428
+      ]
+    },
+    {
+      "PDF_page": 100,
+      "path": "results/E815/v1/render/pages/page-100.png",
+      "sha256": "69d0171a438649b0f4ac6a6715cb548cd06c5916181d5571001a1dfe7a4f6745",
+      "pixels": [
+        1478,
+        2338
+      ]
+    },
+    {
+      "PDF_page": 101,
+      "path": "results/E815/v1/render/pages/page-101.png",
+      "sha256": "456dfc3a122f114241d229b604ba657cdb0b63e2bb8f597a05f9bf69ea5e8f9f",
+      "pixels": [
+        2450,
+        2904
+      ]
+    },
+    {
+      "PDF_page": 102,
+      "path": "results/E815/v1/render/pages/page-102.png",
+      "sha256": "18f7fd9eab6698512ea4cecca4af7eca2f558691222d934eda4b5c7fe298f505",
+      "pixels": [
+        2118,
+        2722
+      ]
+    },
+    {
+      "PDF_page": 103,
+      "path": "results/E815/v1/render/pages/page-103.png",
+      "sha256": "15d64d3aa3ba990c4ed904dafe932d370756cd7ccf52220a601fa0330d818743",
+      "pixels": [
+        1461,
+        2394
+      ]
+    },
+    {
+      "PDF_page": 104,
+      "path": "results/E815/v1/render/pages/page-104.png",
+      "sha256": "924e445fe20ea3a9213967acf9ccd1b613e42b1e49f52f04a53ba5fc6a50daa2",
+      "pixels": [
+        1489,
+        2340
+      ]
+    },
+    {
+      "PDF_page": 105,
+      "path": "results/E815/v1/render/pages/page-105.png",
+      "sha256": "0a8fd428e320104af1e827d6e0f83b78d3bde7516176ff42f725e8298a911e6f",
+      "pixels": [
+        1489,
+        2340
+      ]
+    }
+  ],
+  "fixed_PDF_pages": [
+    5,
+    6,
+    7,
+    8,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "DPI": 216,
+  "new_rendering": false,
+  "new_acquisition": false,
+  "prior_successful_visual_readings": [
+    1,
+    2,
+    3
+  ],
+  "prior_truncated_unread": [
+    4
+  ],
+  "unknown_copy_structure": true,
+  "bindings": {
+    "experiments/E816_WILLIS_1602_RULE_READINESS_PROTOCOL.md": "a85085c71e43e58b9785b1e66e884a481ab2b54fbb0962eda3c382f89bf79244",
+    "logs/source_history_lookups/E816_manual_history_v1.json": "99f39eae9f90afb8e2abeb6c482b344281a8518c21deb3ada23e71dad86219b1",
+    "logs/source_history_lookups/E816_fixed_rules_v1.json": "48d428af54ae9e3bee81658fef4a832bde48e0dac6c623c5b41d6a21f11c3593",
+    "tools/prepare_E816_registration.py": "f06e56c57d53591efa52f9217251961ee987c1a682027c3436b415f5642639d9"
+  }
+}

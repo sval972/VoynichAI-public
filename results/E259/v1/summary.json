@@ -1,0 +1,21 @@
+{
+  "gates": {
+    "all128_conditional_stops": true,
+    "all_selected_supplied_lengths_respected": true
+  },
+  "joint_control_integrity_gate": true,
+  "requests": 16,
+  "trials": 128,
+  "distinct_passages": 8,
+  "supplied_lengths": [
+    120,
+    120,
+    120,
+    120
+  ],
+  "pooled_loss_edits": 3215,
+  "loss_target_characters": 3840,
+  "no_full_neighborhood_or_global_claim": true,
+  "adaptive_reused_sourceworks": true,
+  "no_native_or_inferred_length_claim": true
+}

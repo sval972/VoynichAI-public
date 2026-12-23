@@ -1,0 +1,29 @@
+{
+  "bindings": {
+    "data/metadata/E1354_registration.json": "8b43d68342f88c91173b5a29bccbc9cc289d4605c8d944123a62567a93ae3ab4",
+    "data/metadata/E1355_exposure_and_closure.json": "0670b555b7937b3fb50249f4590103137847c6b66e15c0a542b77bb6543f6667",
+    "data/metadata/E1356_IT_EVA_source_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1356_ZL_EVA_source_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/20261104_CYCLE57_CANDIDATE_DECISION.md": "473a848ac40c224ff2dc5b68e178335d45fbd0fa934b2ec37827c1d0d8ea225f",
+    "experiments/E1356_BOUNDARY_PROPENSITY_PROTOCOL.md": "130fac4d7376c7a56af2bc14c9ae0405dbaf8cfc572aed03dc9b76f86039d5a1",
+    "src/statistics/cross_line_collision.py": "e0c51ae65f08c78f70a1bb2cce80fcb99093aebbe6a57a8072b9377233902157",
+    "src/statistics/local_composition_position.py": "3dc451d4ead6a04d8c6d5fe28b9dccb4ca0e52361bfe428dd3e171aada08d1eb",
+    "tests/test_E1356.py": "13f00c5e46570ef1edc8ab8e70a13a32f4dbe0c6938306c5ad13e60feec33ec7",
+    "tools/E1347.py": "19d5fb1f8bedd212c35079b6be07bc3c3c35ea46afc498135945c529939e9e76",
+    "tools/E1350.py": "19b6ccf596c0fcd1912e6333bbcb08a0876af84c7f0c664d1286acadd8dc900b",
+    "tools/E1354.py": "42338872a884f20d525c4ca40d5b197be1ac89169b216c3eb1bbc074b395a9c3",
+    "tools/E1356.py": "0a608e9c59014e127163288e5a233f3028fe366f943602c78e6d024becb57468"
+  },
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "scientific_checks": 92,
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "status": "FROZEN_BEFORE_BOUNDARY_PROPENSITY_TRAIN_FIT_AND_GENERATION",
+  "study": "E1356"
+}

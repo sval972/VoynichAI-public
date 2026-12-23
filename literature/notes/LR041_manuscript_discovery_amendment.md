@@ -1,0 +1,6 @@
+# LR041 — Prospective amendment before second and final query
+2026-10-09 UTC. Outcome-informed source discovery; preserve original scope, query1 and complete raw result. Query1 returned printed books and polluted institutional search URLs, no qualifying manuscript identity. Do not follow the polluted search URLs or treat catalogue print titles as manuscripts.
+
+The original optional second query required an identifier found in query1. No qualifying manuscript identifier was found. Explicitly replace only that condition with the fixed final query **site:themorgan.org "herbal" "manuscript"**, institutional domain filter unchanged. This adaptive wording is disclosed rather than claimed as the original preregistration. All total budgets remain 2queries/4opens-clicks/2finds/2ordinarymetadata requests/0images or views. This uses the existing second slot, not a reset of source-discovery budgets.
+
+Selection remains first qualifying primary manuscript in returned order with catalogue identity and advertised original-folio route; first accessible named botanical folio entry thereafter. No guessed item number/folio/URL, dictionary extraction, native matching or Juniper search. Retain failure/unknowns, no negative source existence claim. Freeze this amendment with original scope and raw query1 before query2.

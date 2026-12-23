@@ -1,0 +1,62 @@
+{
+  "poses": {
+    "candidate": {
+      "cells": {
+        "1": 0.965476710267237,
+        "3": 0.9659155668367317,
+        "4": 0.9469508356700562,
+        "11": 0.9552090044963628,
+        "12": 0.9594400933526621,
+        "14": 0.958927668555287
+      },
+      "median_cell_score": 0.9591838809539746,
+      "defined_fraction": 1.0,
+      "undefined_patch_score": -1,
+      "all_selected_patches_retained": true
+    },
+    "wrong_shift64": {
+      "cells": {
+        "1": -0.05580917627188463,
+        "3": -0.03181465020261823,
+        "4": -0.030876422629008478,
+        "11": 0.017965422188372594,
+        "12": -0.1387971062805567,
+        "14": -0.105130331226118
+      },
+      "median_cell_score": -0.04381191323725143,
+      "defined_fraction": 0.9881235154394299,
+      "undefined_patch_score": -1,
+      "all_selected_patches_retained": true
+    },
+    "nominal_published": {
+      "cells": {
+        "1": -0.14227025080041666,
+        "3": -0.02509122501728778,
+        "4": -0.1230508861364065,
+        "11": -0.033048641124860646,
+        "12": -0.15247364957376122,
+        "14": -0.10118822660630034
+      },
+      "median_cell_score": -0.11211955637135342,
+      "defined_fraction": 1.0,
+      "undefined_patch_score": -1,
+      "all_selected_patches_retained": true
+    }
+  },
+  "P3": "SUPPORTED_CANDIDATE_BEATS_NOMINAL_BY10PCT",
+  "candidate_minus_nominal_cell_score": 1.071303437325328,
+  "status": "ACCEPT_PIXEL_AGREEMENT",
+  "gates": {
+    "at_least20_fixed_patches": true,
+    "at_least6_odd_cells": true,
+    "candidate_defined_fraction_at_least90pct": true,
+    "wrong_defined_fraction_at_least90pct": true,
+    "candidate_median_cell_score_at_least60pct": true,
+    "median_paired_cell_gap_at_least30pct": true
+  },
+  "fixed_patches": 421,
+  "odd_cells": 6,
+  "median_paired_cell_gap": 1.0095080517892359,
+  "correlation_not_probability": true,
+  "overlapping_patches_not_independent_samples": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE_CONSIDERATION",
+  "branches": 10,
+  "registered_branches": 10,
+  "orders": 20,
+  "unique_subset_calls": 362,
+  "call_counts": {
+    "POSSIBLE": 74,
+    "IMPOSSIBLE": 288
+  },
+  "core_classifications": {
+    "DELETION_IRREDUCIBLE": 20
+  },
+  "decision_paths": [
+    "results/E620/v1/decisions/C000.json",
+    "results/E620/v1/decisions/C001.json",
+    "results/E620/v1/decisions/C002.json",
+    "results/E620/v1/decisions/C003.json",
+    "results/E620/v1/decisions/C004.json",
+    "results/E620/v1/decisions/C005.json",
+    "results/E620/v1/decisions/C006.json",
+    "results/E620/v1/decisions/C007.json",
+    "results/E620/v1/decisions/C008.json",
+    "results/E620/v1/decisions/C009.json"
+  ],
+  "seconds": 6.021224300005997,
+  "no_minimum_cardinality_claim_from_deletion_alone": true
+}

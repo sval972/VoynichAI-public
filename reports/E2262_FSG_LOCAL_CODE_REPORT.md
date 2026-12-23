@@ -1,0 +1,15 @@
+# E2262 | Moving every space still cannot reconcile the disputed line with a fixed sign code
+
+## Plain-language account
+
+The unique First Study Group spelling conflict is on folio 111 recto, line 14. All three training transcriptions give the retained part of that line the same number of words. In each EVA reading, two of the three single-letter links in the FSG chain are also single-letter links at the corresponding word positions. The third link is classified differently in each comparison with FSG. This statement compares word ranks; physical identity at those ranks remains to be checked.
+
+We asked whether each FSG sign could always stand for some fixed, nonempty string of EVA letters. We allowed that string to be any length and allowed different signs to share an output. Neither EVA version can be obtained this way, even when every internal space is removed first. The reverse directions also fail. The word-by-word test restricted to the chain's ranks already fails for both EVA versions. The nearest eligible control lines, 12 and 15, also fail the combined-context recoding test. A consistent per-sign expansion and arbitrary internal redivision are therefore insufficient explanations within this model. Context-dependent writing conventions, silent signs, ligatures, omitted material and genuine transcription differences remain possible.
+
+The two algorithms explored admissible prefixes or sign lengths separately. All 26 tests for each EVA comparison returned an exact negative; none hit a search cap. The test concerned only retained noninitial words and used no physical reading. It does not establish which witness describes the ink accurately. The selected line was chosen because of its conflict; its failure rate cannot be extrapolated to the manuscript.
+
+## Physical scope and verification
+
+The official Yale canvas is 1006266. E033 obtained the 2,622 × 3,783 scan and examined a different word on line 1; a later source-history record explicitly identifies the f111r image as closed. The existing local original is identifiable by SHA256 12ea5325dcdc68d0ea9480bb369d1d95b4dc3accd1ff0d9b84beea8827cfdf31. Its narrow neighboring-page margin was previously incidentally exposed. No image, preview or crop was opened here. A separately documented, limited source exception would be needed for the proposed physical comparison. The observer has received aggregate results and the locus, without the target's expected spellings or a keyed pair list.
+
+Freeze cc2f6c60eb6516bbaa95d794e400ce1d1953c0a1. Producer SHA256 04dea72c8458eb65751b873b53d09b35a25862e6a49c34ee63b3fcf0a533f8df, auditor 34a5296305c565b25e0979cff1318c5dbce79a48c17912b4a3e76b9b49f1b341. The outputs preserve algorithm-specific search counts and agree on the panel and every verdict. Both phases closed all four admissions. Fixed historical provenance and correlated TRAIN readings limit the interpretation. E2261's intermediate structural constraint stands. E2262 narrows a recording explanation for one line and does not establish meaning.

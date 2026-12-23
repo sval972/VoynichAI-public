@@ -1,0 +1,27 @@
+{
+  "experiment": "E220",
+  "frozen_utc": "2026-10-04T11:55:03.239737+00:00",
+  "protocol": "experiments/E220_exact_ngram_key_protocol_v1.md",
+  "sha256": "c6c37b44eb636dfa8923ebe90f0458b9e355d447f2967356888c4fe58fdc4571",
+  "code": {
+    "src/statistics/exact_ngram_key.py": "d922860f4d1135e00958aafe078496e1a8e60921627afe7fd6f58616a733c11a",
+    "tests/test_exact_ngram_key.py": "f6397dc1c479db0a8ff4b6450cc1fc27931e95bb0e83f9b85308312728ed0768",
+    "tools/run_E220_exact_ngram_key.py": "97ff7edfd34a03f30ad94bc2cd74bbd035669ae997e21fb71cc88f10a618ba10",
+    "tools/verify_E220_exact_ngram_key.py": "c73d3b9440b7dad2bfd7b7eaf9e20a8a3ecd0b9c27d2fc018b65ac8e5f0e9df7",
+    "tools/register_E220_exact_ngram_key.py": "aa2cefee839deab0ba814effcb920be279344e86725ff73e2d381608f3775e08"
+  },
+  "inputs": {
+    "tools/run_E217_exact_bigram_key.py": "44306b1dfa4ec59564290e1b895036b8d36a924c1e20e4cb9963784776cb3515",
+    "results/E217/v1/small_ratios.json": "394ddd901e0caef530c8ea0d05018b6095c55b47ba745c3055db75b377cebf9d",
+    "results/E217/v1/searches.json": "71223f835d56fd0691e328ab323b57edb54ccea227d09ef1a61df81672dc401f",
+    "results/E217/v1/large_ratios.json": "07bfe81835161811be99d79038d9fe8516e8fdac0729810ec135c19bcc8e4d70",
+    "results/E217/report_artifact_manifest.json": "ea180a614205b61d3c3fcccc9a471345c7ad8cfe2cd5a5f0b7d574924250d562"
+  },
+  "before_generated_grid": true,
+  "fixtures": 20,
+  "small_ratios": 9864,
+  "large_ratios": 48576,
+  "searches": 3288,
+  "source_free": true,
+  "prior_unique_hash_checks": 18094
+}

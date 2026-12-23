@@ -1,0 +1,38 @@
+{
+  "frozen_utc": "2026-10-05T03:41:44.857321+00:00",
+  "protocol": "experiments/E300_observation_state_budget_protocol.md",
+  "sha256": "1831551e57f42dda273be3f9e52c1b3555964827f31ec63921edd6d652613349",
+  "code": {
+    "tools/E300_control_spec.py": "cc9aa7f1f149f73bc42d08739b1daeb66dfbfef4c9c3d0f20bb673dba61aadf8",
+    "tools/prepare_E300_state_budget_files.py": "dfb6fc44ee204420c18809f36ce4b656aa93adeb55f02b166c03f33b35aa9a02",
+    "tools/run_E300_observation_state_budget.py": "60b96262613ef81bb661b6ec32848df350b1a03313639892112d2f47b584c74d",
+    "tools/register_E300_observation_state_budget.py": "fcfd0ea36485db216dc9c2d1401f0e7bd609462543ff9171a1fcea6bedda9db9"
+  },
+  "inputs": {
+    "tools/E296_control_spec.py": "4afa635bd33ec8122fffc1dda02a6d05e7acdcc5f992d38da586a229df323a8f",
+    "src/statistics/reverse_open_spelling_evidence.py": "1966c8b0b89efe5fcc6989302e5582db361de125ace16b52f9ec5b4d678e2f23",
+    "src/statistics/shared_growth_reverse_evidence.py": "aba361e9e3c3a662a0679c081eb5f6cf33dbc059b0b246fec3e43e15140b9d97",
+    "results/E297/report_artifact_manifest.json": "89e001b308e66fe8743979a55ce07101fef1baf3ce63159e751f4c4224518732",
+    "results/E298/report_artifact_manifest.json": "992065505ec919bf373b8cef1d211013e29c4f9079acc86bf9b9c36b9efdfefe",
+    "results/E298/v1/case_records.jsonl.gz": "27ac3c6b08ef8b00e1c3ba4e2d2ad61286f9734d8e8ac3184ebb049d31d94343",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_new_resource_outcomes": true,
+  "synthetic_cases": 36,
+  "old_failed_thresholds_preserved": true,
+  "per_case_seconds": 60,
+  "worker_cap_seconds": 900,
+  "action_cap": 60000,
+  "growth_cap": 200000,
+  "state_count_predictions": {
+    "one_emission_action": 16177,
+    "one_emission_growth": 16176,
+    "two_emission_action": 50785,
+    "two_emission_growth": 163632
+  },
+  "no_corpus_or_word_mode": true
+}

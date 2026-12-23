@@ -1,0 +1,54 @@
+{
+  "status": "pass",
+  "report_sha256": "feebf58f34f789bf02c2f083f830f31d1916d71d4a74130dbbf7fbbb5ff8a83c",
+  "writer_sha256": "be128ae2ff0d8539d870a58fbbb493293d654064bb59f1118b983df2d808063b",
+  "source_table_rows": [
+    {
+      "language": "LA",
+      "kind": "natural",
+      "messages": 4,
+      "matching_percent": 29.791666666666668,
+      "other_percent": 20.625,
+      "exact": 0
+    },
+    {
+      "language": "LA",
+      "kind": "shuffled",
+      "messages": 4,
+      "matching_percent": 12.916666666666668,
+      "other_percent": 1.875,
+      "exact": 0
+    },
+    {
+      "language": "EN",
+      "kind": "natural",
+      "messages": 4,
+      "matching_percent": 53.333333333333336,
+      "other_percent": 11.041666666666666,
+      "exact": 0
+    },
+    {
+      "language": "EN",
+      "kind": "shuffled",
+      "messages": 4,
+      "matching_percent": 13.333333333333334,
+      "other_percent": 7.708333333333334,
+      "exact": 0
+    }
+  ],
+  "natural_matching_certificates": {
+    "truth_above_selected": 5,
+    "wrong_selected_above_truth": 3
+  },
+  "all_arm_certificates": {
+    "truth_above_selected": 5,
+    "wrong_selected_above_truth": 27
+  },
+  "exact_messages": 0,
+  "restarts": 128,
+  "trajectory_checks": 2114,
+  "endpoint_neighbors": 32384,
+  "proposals": 534842,
+  "all_failed_gates_preserved": true,
+  "plain_language": true
+}

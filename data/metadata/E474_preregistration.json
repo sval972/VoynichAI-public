@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-10-13T00:27:43.441131+00:00",
+  "bindings": {
+    "experiments/E474_PANEL_AFFIX_VALUE_CAPACITY_PROTOCOL.md": "ab4c88b5326cd634443cd846e23ca00abfc2fd54b99198a20c2691bf557e31a3",
+    "tools/E474_affix_capacity.py": "4db33baa3b6b833d257571d8ec8ef47b72cee5c271f95318835950764dcad923",
+    "tests/test_E474_affix_capacity.py": "1dcafba8db9abcf0c001f383d5a623ed5cb684cda592cf52a5f10ab484f10df1",
+    "tools/register_E474_affix.py": "a007a37eab9d9814f2dccfbb52a2debe96fda90ec600be62949ff5dfdc53ae7a",
+    "tools/run_E474_affix.py": "d1c53f7aab60a24587197ddb5b1133cb4edb8897638be801c0f2a2de2ac68a51",
+    "tools/verify_E474_affix.py": "94c8ee59f403858722463043f0a30c2cd12178b59763dfe1eff3738eb8b02e1d",
+    "tools/freeze_E474_outputs.py": "f4313973329919893f997eb9011de6d7fedae8dd329f736c5423736c8047a0fa",
+    "results/E352/v1/paired_label_ledger.json": "da6719c530119291bcbbfd53ea12321ab2656900220be155bdb102fbd4e0330d",
+    "results/E469/v1/capacity_inventory.json": "0e444100f111df1b59e0592a83caf30de9bb4fb03c84125c79f7905cb7a7acdc",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source_ledger": "results/E352/v1/paired_label_ledger.json",
+  "maximum_search_nodes": 100000,
+  "independent_maximum_combinations": 100000,
+  "maximum_seconds": 300,
+  "source_loci": 194,
+  "qualified_loci": 99
+}

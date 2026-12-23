@@ -1,0 +1,20 @@
+{
+  "frozen_utc": "2026-09-23T01:25:02.252709+00:00",
+  "protocol": "experiments/E062_methods_note_protocol_v1.md",
+  "sha256": "cd7fb0579b6a1865755640477a95fecceed84b61cc5477b06e22a2fe868fd770",
+  "prior_seal": "results/E061/report_artifact_manifest.json",
+  "prior_seal_sha256": "36105f316396d1c86cf36da4524e18b15dae5fe89424f64bdfaa0a6a86b4a1d3",
+  "input_hashes": {
+    "results/E049/v1/results.json": "90b92dc16dec6cd1c769849fc8fd55e8c95dbc051f9210ba1d57a38a421b6493",
+    "results/E050/v1/results.json": "cbc50d61cd3c6ee81724bf5792f21c55e3033f7e2167c91da5a706245960e61b",
+    "results/E052/v1/results.json": "091b80dcd71faeaec69d240f32fe38efa0aca49e60f72d5beec77dd6a87eb5eb",
+    "results/E056/v1/results.json": "b756ff092811bb9ee0a56e064daa078d5996d99e5f3bcd5fd21182a425a7a482",
+    "results/E057/v1/results.json": "8ba2ec2c0a7486ef931f8ae65ae0bedc6d570b49e756dcce1af8cc6d2c5e1d90",
+    "results/E058/v1/results.json": "23b71772a0dee157d243bb239d978f0fc75268ca97752e04dc93b4891acbc47d",
+    "results/E061/v1/results.json": "2b96c3e54687e7db0a252fc2d7197567046cb09f32203fa3b846d3ff9f72333b",
+    "reports/E060_ORIGINAL_MODULE_FIDELITY_REPORT.md": "8be2b07c5c3a07f7864c08d9ffe1ada6bba5189cbe7393e4ab0522383e395dc5",
+    "literature/notes/L001_hauer_kondrak_review.md": "da365678cee8adad603bfa47150056100101686525331729e06db879abacd85b",
+    "papers/terminal_mechanisms/v0.1/manuscript.md": "db3d75651ffdc0e4883a1a3e2203e71ae03cdf0181eb4c0fbde24b45f4b71c27",
+    "output/pdf/voynich_terminal_mechanisms_v0_1.pdf": "f8b252c6cfe33451734980c2d74959a5ff18aca7ad4b7aed63417ecd1caf0a36"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "gates": {
+    "short_literal_numeric_mass_lex_exact": true,
+    "all_short_unrestricted_aggregates_exact": true,
+    "length_support_key_invariant": true,
+    "all_fixed_vector_searches_independent": true,
+    "fixed_length_scaling_exact": true,
+    "long_independent_numeric_exact": true
+  },
+  "joint_mathematical_qualification": true,
+  "instances": 2070,
+  "length_vectors": 21780,
+  "key_evaluations": 130680,
+  "positive_literal_path_checks": 102960,
+  "old_unrestricted_aggregate_checks": 12420,
+  "full_searches": 24840,
+  "independent_alternations": 12420,
+  "scale_pairs": 21780,
+  "long_key_numeric_checks": 36,
+  "long_scale_pairs": 6,
+  "search_failure_counts": {
+    "full_total_mass_global_gaps": 202,
+    "full_best_path_product_global_gaps": 222,
+    "alternating_global_gaps": 1290,
+    "conditional_stops_with_full_improvement": 948
+  },
+  "no_source_or_native": true,
+  "independent_full_long_lex_extrema": false,
+  "K23_performance_unqualified": true
+}

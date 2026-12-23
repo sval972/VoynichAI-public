@@ -1,0 +1,16 @@
+{
+  "all_complete": true,
+  "fixtures": 28,
+  "exhaustive_countvectors": 495,
+  "exhaustive_orders": 87381,
+  "exhaustive_moment_questions": 2475,
+  "seeded_countvectors": 512,
+  "seeded_moment_questions": 2560,
+  "total_moment_questions": 5035,
+  "compound_groups": 32,
+  "exact_tail_bound_checks": 41580,
+  "exhaustive_zero_variance_questions": 480,
+  "all_rational_comparisons_exact": true,
+  "no_native_or_paper_data": true,
+  "no_meaning_or_language_claim": true
+}

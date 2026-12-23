@@ -1,0 +1,5 @@
+# E605 pre-audit projection check correction
+
+The original frozen auditor incorrectly required the key to equal the units in the first option-ordered witness of each group. E604 promises removal of assignments outside its selected supporting words, not a globally minimum key or the same option-ordered witness selection. A source-free counterexample has word0=b and word1=a, with groups{a,b} and{a,c}. The producer may select word0 thenword1; the first option-ordered witness is word1 for both. Both bindings are valid and support certain words.
+
+V2 verifies the union of units in ALL fully bound supporting words plus queries equals the retained key. This independently checks absence of incidental unsupported bindings without imposing minimum-key semantics. All literal injection, group, query, count, provenance and paired-answer checks remain. Original auditor/protocol/source/producer/caps/results unchanged. The correction is frozen before any independent native audit; its preparation reads no native decision or key. The source-free counterexample is executed in the correction script. No failed native audit is asserted.

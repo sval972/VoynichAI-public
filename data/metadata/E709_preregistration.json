@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-16T04:10:26.908590+00:00",
+  "bindings": {
+    "experiments/E709_BOUNDARY_INFORMATION_PROTOCOL.md": "fa0d4eaeb1918f1b94eed26d42fc9324750aedfc9074f80b7ee4ddf585788e57",
+    "experiments/E709_BOUNDARY_INFORMATION_QUALIFICATION_DRAFT.md": "7b899ddab9902335be6995825ebefb92042e579c10d4b20f1e94f36f6f5a29bd",
+    "tools/register_E709_information_qualification.py": "70c0cc1e292a4b3ccf076ec1dba4705296ad0aff3975bf50bf5cee476b94d3e1",
+    "reports/LR091_RECENT_PRIMARY_EVIDENCE_REPORT.md": "1f57f6fb50e63c15fceb71a47cff26d5bb3ce84b0435aa2404577ee534b8092f",
+    "data/metadata/LR091_public_documentary_exposure.json": "776d946cf1d4bda7a80913870db4eb02227005d185880aa31a70058102c74d01",
+    "results/OP003/retention_validation.json": "168e0f94518bafd14098fc00982e063d00b1c61e29ec57377e8633fcacf85066"
+  },
+  "count_questions": 4592,
+  "binary_exhaustive_questions": 4080,
+  "seeded_questions": 512,
+  "word_lists": 32,
+  "seed": 709,
+  "absolute_tolerance": 1e-11,
+  "phase_seconds": 600,
+  "output_byte_cap": 134217728,
+  "before_code_and_results": true,
+  "no_native_or_external_code_inputs": true,
+  "remaining_allowance_stop_target_percent": 1
+}

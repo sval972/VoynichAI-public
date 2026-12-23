@@ -1,0 +1,7 @@
+# E148: Additive internal image/recognition methods edition
+
+No new native/source statistics, model fits or changes to earlier manuscripts. Create papers/image_controls/v0.2/manuscript.md, preserving v0.1 byte-for-byte. Synthesize frozen E141-E147 geometry, qualified export, CTC correctness, pairing/order controls and exact path diagnosis alongside the earlier synthetic control findings. Every numeric cell must be linked to frozen results and independently audited; tables/figures are descriptive one-page/synthetic controls, no population OCR/generalization or decipherment claim.
+
+Credit the canonical CTC primary research source. Before research freeze: at most4queries/4opens, one primary author/institution-hosted PDF <=5MB via normal TLS with one retry at most, no access bypass. Preserve raw bytes/hash, extract relevant source passages and verify bibliographic fields/method relationship. Source attribution is not a novelty review. If source access fails, retain failure and qualify credit rather than guessing page details.
+
+Include plain-language explanation, final26native closure, historical-policy/rights/independent-reader gates and internal/unpublished status. Original decoder/boundary manuscripts unchanged. Next define a finite exact-paired-image/source-identity gate for sample2, whose XML text was already exposed but image was not acquired, before considering a richer recognizer. No publication/contact/GPU/Azure; artifact under10MB; CPU under2minutes except source latency. Register before querying/compiling.

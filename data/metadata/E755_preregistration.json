@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-17T03:24:05.091348+00:00",
+  "before_GET_and_views": true,
+  "max_GETs": 1,
+  "max_page_views": 2,
+  "PDF_pages": [
+    1,
+    2
+  ],
+  "expected_pagecount": 41,
+  "byte_cap": 16777216,
+  "exact_url": "https://www.mgh-bibliothek.de/dokumente/a/a147733.pdf",
+  "bindings": {
+    "experiments/E755_MGH_SCAN_IDENTITY_PROTOCOL.md": "15318cb706d4985dcc8a3893e9b7cf783406278216a91404dd35b51d470c44f5",
+    "tools/register_E755.py": "e3f0f430a2adff991278a5b7f28756154a3a54ee896f4e4bbbf9e60ee52506df",
+    "reports/LR115_MEDIEVAL_SHORTHAND_RULE_READINESS_REPORT.md": "56a7919171c8a7ecd1e6dc4cbbbd0c0a9acf217d9fa2de5c536492763b668098",
+    "literature/notes/LR115/02_primary_sources.json": "eb8881e1f702b88800899e2d9012b3af0c3a4ed32a24b43a22aef4d65d277f00",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29"
+  }
+}

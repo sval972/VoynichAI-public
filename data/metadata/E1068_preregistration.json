@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-23T05:33:44.957898+00:00",
+  "before_implementation_and_input": true,
+  "primary_forecast": true,
+  "target_fixed_by_catalogue_not_image": true,
+  "bindings": {
+    "reports/E1064_ADD21164_INSTITUTIONAL_DISCOVERY_REPORT.md": "3efb2e6d18ccc8b6a4f740b2ed76268066920af5761b8975d308df37965d91d6",
+    "reports/E1065_ADD21164_RECORD_DIGITAL_POINTER_REPORT.md": "1d2d38d389e5c4200012263d27990817ea98d63a9c99e99fc863a058d2565a3d",
+    "reports/E1066_RENDERED_DIGITAL_LINK_ADAPTER_REPORT.md": "7d7bcc53b053e1b985e3232b7a40cf0f73095786685a22e692f692846432bae9",
+    "reports/E1067_ADD21164_MANIFEST_METADATA_REPORT.md": "f3f1d530948437c22f788b92ccb51229b6f5e200de429ba6dfec33a47ecac8ca",
+    "reports/E774_CNT_EDITORIAL_CONTEXT_REPORT.md": "d5fe7ad0637bd92accd4f5e8ce75c340042b5dcdb363ea6d32b5b81b4951a976",
+    "reports/LR094_EGERTON_MANIFEST_METADATA_REPORT.md": "a41a0504d1355d2afd58422c27fe823f182e1f08d174cf1ababe06dde8591c96",
+    "reports/LR095_EXACT_ASSET_TECHNICAL_ACQUISITION_REPORT.md": "27ef3f48afdf917ee2d0ebbe2b8c83d34d914ab29f19538e2080f44b27b6ef53",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "data/metadata/E1068_prior_source_review.json": "187294201a9b935ca924f5c614470937dbcbfec500fff5b9e66e737fbcf3215a",
+    "data/metadata/E1068_manifest_source_history.json": "d57384903a8301c3538fa4e33221e71a8d52caf0f5326896a8168d27ec138d8e",
+    "data/metadata/E1068_source_identity_pre_review.json": "c6a76268c562d14f0df62380ffd9a779c910a501a311bdf607a95901537866cb",
+    "data/metadata/E1068_input_spec.json": "6af43055689252697c48e185ba74ad416e33f6d0795ac164d57fa5b33c8d7c97",
+    "experiments/E1068_ADD21164_FIRST_LEXICON_CANVAS_PROTOCOL.md": "34ab07883c73683a36310c86fe1541376bdf9b116789ec21890318ae66c8622b",
+    "tools/register_E1068_OP.py": "ac88f47ba72ef3614815563abaa611ace16bee44f9ef3496acc84fec4fe3ce0a",
+    "tools/prepare_E1068_history_OP.py": "da2a5694197ada05bff040cd44104c149f1f5af5634b09507d44974ded85867e",
+    "results/E1067/report_artifact_manifest.json": "6aeeed57d949db72d392fa4d8a4675016948c447bf9c63afa2379b02d618a65e",
+    "results/E1067/v1/acquisition.json": "5b59c1dacba8e30612ea33c4e04c877db58cce9cc73175adfbae1ee5ecd70506",
+    "results/E1067/v1/reading/return.json": "f39abb22503b21de15ddbcf98536bfbe7338e1fc3bee4a15bb2934dc32f1ae1f",
+    "tools/E1067_projection_A.py": "633c3385f0f877b7951bb6e376accdc2f5e9c1cbd31d2e12c5da4d988e109019",
+    "tools/E1067_projection_B.py": "5c7e78f66de145edc381b0d139d1328a253426158dec3f0dcedeeb92416ea0a8"
+  }
+}

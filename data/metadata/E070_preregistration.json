@@ -1,0 +1,12 @@
+{
+  "experiment": "E070",
+  "frozen_utc": "2026-09-24T23:34:54.269447+00:00",
+  "protocol": "experiments/E070_attack_kernel_protocol_v1.md",
+  "sha256": "b3cb51da7bab86145c66f021ec3283802fb5dd4998af865621bf1200c5b8cd01",
+  "prior_seal": "results/E069/report_artifact_manifest.json",
+  "prior_seal_sha256": "d4616bef152f66730ed24de7fe3984418784051ed738d5cd4361ff978ff29ecc",
+  "input_hashes": {
+    "data/processed/E069/source_reading/voynich_decipherment_repro_bundle/decipherment_attack_v6/attack_lib.py": "7eb42d1c1cdf5153abb271b12c3161271339d723fd98d5b8ed831041631a51bf",
+    "data/raw/E069_sources/units_current_LICENSE": "6c3c650bab071c2b51feb220062dd927f8400f1877e34a75f8380839b27ff4ef"
+  }
+}

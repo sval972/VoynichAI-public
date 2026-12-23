@@ -1,0 +1,64 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T21:26:04.102049+00:00",
+  "views": {
+    "IT|strict-v1": {
+      "locus_edge_rows": 40950,
+      "joint_count_tables_reconstructed": 2626,
+      "permutation_statistics": 2600,
+      "pools": 13,
+      "representations": 2,
+      "boundaries_per_pool": 12676
+    },
+    "IT|uncertain-join-v1": {
+      "locus_edge_rows": 40950,
+      "joint_count_tables_reconstructed": 2626,
+      "permutation_statistics": 2600,
+      "pools": 13,
+      "representations": 2,
+      "boundaries_per_pool": 12676
+    },
+    "IT|uncertain-split-v1": {
+      "locus_edge_rows": 40950,
+      "joint_count_tables_reconstructed": 2626,
+      "permutation_statistics": 2600,
+      "pools": 13,
+      "representations": 2,
+      "boundaries_per_pool": 12676
+    },
+    "ZL|strict-v1": {
+      "locus_edge_rows": 17732,
+      "joint_count_tables_reconstructed": 2626,
+      "permutation_statistics": 2600,
+      "pools": 13,
+      "representations": 2,
+      "boundaries_per_pool": 5000
+    },
+    "ZL|uncertain-join-v1": {
+      "locus_edge_rows": 31486,
+      "joint_count_tables_reconstructed": 2626,
+      "permutation_statistics": 2600,
+      "pools": 13,
+      "representations": 2,
+      "boundaries_per_pool": 9026
+    },
+    "ZL|uncertain-split-v1": {
+      "locus_edge_rows": 31616,
+      "joint_count_tables_reconstructed": 2626,
+      "permutation_statistics": 2600,
+      "pools": 13,
+      "representations": 2,
+      "boundaries_per_pool": 9828
+    }
+  },
+  "result_sha256": "2a077b8b0d70e5893c007e1249d1d350b48255d0b1570b0d7ab3612e99433efe",
+  "verification_script_sha256": "0c9bd5e287eedd4656eba83616d41d40073892a0097989168d938b0e04903a4b",
+  "checks": [
+    "Earlier frozen artifacts intact; training-only eligibility and exact generated templates verified",
+    "Independent interval packing verifies every canonical STA edge",
+    "All per-line pairs and all randomized joint tables reconstruct",
+    "Independent entropy identity reproduces MI, correction, Monte Carlo SE and model contrasts",
+    "IT policy invariance exact; 80 scientific tests pass"
+  ],
+  "test_output_sha256": "fc1e647a5f55cdf2ca09ae5470ebf57f5eedfd34ee15153226ede3d81a670ff1"
+}

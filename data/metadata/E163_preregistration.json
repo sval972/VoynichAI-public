@@ -1,0 +1,39 @@
+{
+  "experiment": "E163",
+  "frozen_utc": "2026-10-03T06:57:49.428275+00:00",
+  "protocol": "experiments/E163_posterior_length_protocol_v1.md",
+  "sha256": "2c1f0c05261366c17d8030d890fe1708b5978e58c3080aec4a2b14ef8c696f85",
+  "inputs": {
+    "results/E162/v2/checkpoints/round_600.npz": "1fd1a6dc212bb55d96a958320c0c849762059743da45c4e98cc5454a44997086",
+    "results/E162/v2/final_model_freeze.json": "2d2b34a5611fca1b8db4d031ec89b355a199a959dee7bc0622cd58fad48374d7",
+    "results/E162/v2/final_outputs.jsonl": "c94bd05d367cdf38856ab88f773ea09e04e3498b95b97175f41b741458410142",
+    "results/E162/v2/validation.json": "75aa622afb59a977af796b727e99b17f1578856db98dc40eacef7962b2fb9cbf",
+    "data/metadata/E162_exposure_v2.json": "773122227ebe129f217016f84c6de4047676c98bf1eda896f77ecdf11299da23",
+    "results/E162/report_artifact_manifest.json": "8c9c5b3f3028046e531a2ca59d7bf837b395e3bdda511bdd78c0bcf2a0161dee"
+  },
+  "code": {
+    "src/imaging/null_posterior_diagnosis.py": "c9416e4e5d9fd114b08d194b47a791603b7776a053189c03024f96d8cec15a31",
+    "tests/test_null_posterior_diagnosis.py": "8816ad27f6179b2ad6db50f01915e0dfbc29566baa155400874c8fea2022291c",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/ctc_prefix_beam.py": "ff5a8dd1f0a740ce0cd231e9f8146a0f341859e47cc35f3b97db6d15025d75b3",
+    "src/imaging/nonlinear_ctc.py": "45690d614e1f9b6535e58495fbf63706aadbedb7863261c50a852e9a57a02b24",
+    "src/imaging/background_controls.py": "64e54fb17f1895f901329a672d52523998c6b03997b7ea24ede2e2d1e54b0957",
+    "src/imaging/line_ctc_control.py": "29c58abc10529bd83312aa3bb0032c6b06fc73b1f4f47b5bad394219b0cbdec2",
+    "src/imaging/verified_checkpoint_io.py": "5837109380ed8203a92dcdd9d9c9c458c64526db9d1556eae85df728dde66b3e",
+    "tools/run_E163_posterior_length.py": "614d5de138d0a2cee1bbd4b4a0de926e34cbf65f8ecb2d1ff656fa6101a77da9"
+  },
+  "prior_unique_hash_checks": 10458,
+  "planned_outputs": 1024,
+  "score_extraction_count": 256,
+  "repetitions": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "scoring_wall_cap_seconds": 600,
+  "CPU_only": true,
+  "prediction1": "All nonempty paired_varied original-grid beam outputs have exact selected log probability above empty, nonvacuously.",
+  "prediction2": "At least one paired_varied repeated-score case r>1 has greedy empty and beam nonempty.",
+  "CAL_FINAL_author_test_native_exposed": false
+}

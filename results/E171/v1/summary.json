@@ -1,0 +1,18 @@
+{
+  "created_utc": "2026-10-03T19:05:38.135944+00:00",
+  "full_completed": true,
+  "matrices": 9,
+  "enumerated_paths": 101472,
+  "feasible_target_cases": 48,
+  "infeasible_target_cases": 15,
+  "beam_hypothesis_bounds": 288,
+  "beam_MAP_disagreements": 0,
+  "maximum_loss_difference": 3.552713678800501e-15,
+  "maximum_gradient_difference": 2.4424906541753444e-15,
+  "primary_numerical_prediction_pass": true,
+  "manuscript_inputs": 0,
+  "model_updates": 0,
+  "physical_glyph_truth_certified": false,
+  "new_algorithm_claim": false,
+  "CAL_FINAL_unselected_author_test_native_exposed": false
+}

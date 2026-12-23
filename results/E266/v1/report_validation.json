@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "report_sha256": "6d62c45d3d9165814495dcfc16bbc2a93dc437fcfe9e56d07a56a9885ea7d085",
+  "writer_sha256": "2aaf28a8471984cd60cd21bf1449a219bef7885a24ec58052bbe41958f898306",
+  "registered_predictions": {
+    "exact_probability_audit": true,
+    "renamed_evidence_equal": true,
+    "duplicate_disagreement": true
+  },
+  "path_mode_not_text_mode": true,
+  "no_length_or_native_claim": true
+}

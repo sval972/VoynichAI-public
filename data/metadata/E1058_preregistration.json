@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-23T01:08:51.469160+00:00",
+  "before_implementation_or_new_analysis": true,
+  "dependency_informed_forecast": true,
+  "bindings": {
+    "results/E007/v1/ZL_strict-v1.json": "e1800b2a9b61dc00372747db5ec17ee41bbf7535dee2b1d6fa519aa519e48683",
+    "results/E007/v1/ZL_uncertain-split-v1.json": "9f5629d2c1339e888f1bb25172aa9f498e57f1f5086338ddb5bcc0fcf4488312",
+    "results/E007/v1/ZL_uncertain-join-v1.json": "3d07b420d96375805a205aaef740ccdaec6c1003edd0a2d495a355388e07a010",
+    "results/E007/v1/IT_strict-v1.json": "7e2f9e0cb4a70aab7d620a2a931c5b9b47fdb19a5d5eba1e37a2fc8b2636ffe9",
+    "results/E007/v1/IT_uncertain-split-v1.json": "7e2f9e0cb4a70aab7d620a2a931c5b9b47fdb19a5d5eba1e37a2fc8b2636ffe9",
+    "results/E007/v1/IT_uncertain-join-v1.json": "7e2f9e0cb4a70aab7d620a2a931c5b9b47fdb19a5d5eba1e37a2fc8b2636ffe9",
+    "reports/E007_METADATA_SUPPORT_REPORT.md": "99a937b66536580047d7aee0b6a20854f2d44e69c8a12fb2c528aca05cc515e2",
+    "src/statistics/metadata_support.py": "93ed2162c055e99593ac6b9bddb554efb730572769a658efafeb41e4dfd95d35",
+    "reports/E178_FOLIO_CONFOUNDING_REPORT.md": "9179d716c7216e5d6dec314a8891988eb07598b50c029bec5451f23d99f0df4d",
+    "reports/LR027_ORIGINAL_PALEOGRAPHY_ARTICLE_REVIEW.md": "6983414ebaa25036e9d2fbb14f0e0ef354f8adc1fb264345b995d8a102cbda42",
+    "reports/E1050_LABEL_RANK_IDENTIFIABILITY_REPORT.md": "a5b2eef9472e695bb8828b016b3d2afd5c7a2ef15bd1b42228b3ac11367d2074",
+    "reports/E1057_VERSION_RECORD_METADATA_REPORT.md": "54a2ab58d22233d5cf9523fb3185659cef8d46591b5eeeb018b601229d9ddd92",
+    "results/E007/report_artifact_manifest.json": "787d9525c76fcbfe425e6a09e18f3d1b54fa097f3b634fab45c1fe28b2a22fd0",
+    "results/E007/v1/results.json": "82968e7188fa6c9ad18cc40fdb47b0d96c91b3e011c8aa33f777324f65cd3412",
+    "tools/prepare_E1058_registration_v2_OP.py": "60efa6d711e5262e7834d5865d02873d6b5d1c5c424a6369dfc636e25ceda7ba",
+    "tools/register_E1058_v2_OP.py": "348e8bcdc0e491390a911ad23834bc15ea5fbfc50e316acd11aa901619eeb744",
+    "data/metadata/E1058_registration_failure_note.json": "174b9a7798a627d9927d420bd793b72638ffc3d9a4de921ead8c84130cc73f37",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E1058_input_spec.json": "d8f8f7a82a7c08ee8f224fb1461cf1723393d3c6b19fe40b1df86593f6d35680",
+    "experiments/E1058_TRAIN_METADATA_ADDITIVE_ALIAS_PROTOCOL.md": "e3c89c5b065412df71571cb80478768fff48c58ab72238a39df8cfd6afe9d53f",
+    "tools/register_E1058_OP.py": "bd4bbfd96c3241cf0dbe09d85c6217501151ea2bf4a6a4ee3d08122fee4260bc"
+  },
+  "source_body_or_page_views_permitted": 0,
+  "network_requests_permitted": 0,
+  "no_E007_gate_relaxation": true
+}

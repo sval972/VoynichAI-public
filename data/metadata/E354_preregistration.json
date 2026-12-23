@@ -1,0 +1,76 @@
+{
+  "frozen_utc": "2026-10-08T21:31:11.399079+00:00",
+  "bindings": {
+    "experiments/E354_historical_supplied_key_transfer_protocol.md": "704ee8c4d30696bbbfcf75bc9d17b9c7f9d2aa7c28fa5944177eb9bf7919067c",
+    "tools/register_E354_key_transfer.py": "7e25f348b06d459ea2f1d20c7ecbbaeab76374ca4353b08cf290f807a3f3a461",
+    "data/metadata/E348_physical_inventory_v1.json": "287510785a4b208fb0abd7a76968f7050f5d08fe66e9b55e353531f84bf92021",
+    "data/metadata/E348_inventory_freeze_v1.json": "c691529e288d9c6fc2ffabc2379818f92a268285c2bcead9210254516b54d651",
+    "results/E348/inspection/crop_receipt.json": "bdf23ce3254fda8bf518350451d65a4d7873c629024a37aef2290a5e51e616ed",
+    "results/E348/inspection/fixed_first_row_region.png": "9809af496ac4775c7a6454deaa988de44902de6411a04f53ef2509060c80767e",
+    "data/metadata/LR038_original_alphabet_observations_v1.json": "9d59221128bd33b2a019809e5089b85573522dec8efd3cb7641380334ce568b0",
+    "data/metadata/LR038_original_alphabet_observation_freeze.json": "3d01dd22791235ca55e82bd92f6da563de90d2040396b7eb5fd0857a9becffd6",
+    "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg": "f9ab853c2623204eebb4040b32b7515bef41ec286a34cfb2e4b793becfedf69a"
+  },
+  "fixed_group_boxes": [
+    [
+      486,
+      1504,
+      959,
+      1662
+    ],
+    [
+      971,
+      1543,
+      1062,
+      1626
+    ],
+    [
+      1067,
+      1507,
+      1471,
+      1642
+    ],
+    [
+      1528,
+      1546,
+      1806,
+      1664
+    ],
+    [
+      1835,
+      1537,
+      2151,
+      1663
+    ],
+    [
+      2180,
+      1503,
+      2466,
+      1698
+    ],
+    [
+      2495,
+      1521,
+      2763,
+      1731
+    ]
+  ],
+  "supplied_words": [
+    "Aperta",
+    "in",
+    "anteriori",
+    "parte",
+    "super",
+    "fortem",
+    "lignum"
+  ],
+  "maximum_crop_views": 1,
+  "maximum_cached_key_views": 1,
+  "minimum_partial_support_groups": 4,
+  "max_units": 50,
+  "max_uncertain_units": 16,
+  "max_label_alternatives": 2,
+  "G3_required_before_word_compatibility": true,
+  "single_observer_primed": true,
+  "no_new_source_or_native_data": true
+}

@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-15T19:53:06.951994+00:00",
+  "bindings": {
+    "experiments/E678_SUPPLIED_PARTIAL_READER_PROTOCOL.md": "7a47aa4c4401baabd9b1a654cc98110a02b71e3a5be99ce1c10e5fab27a58c9e",
+    "tools/register_E678_partial_reader.py": "dbcc478098776fa6d523bead15e40393e6254dcc86eff6dd44fedf20af0052a9",
+    "results/E676/v1/ASSOCIATION_V2/supplied_bridge.json": "28101cb8f536d10de43a40c1e34dd9dbd666e6e205311fa2614dd3880d9504ff",
+    "results/E676/report_artifact_manifest.json": "8e8aca6eebace62dfd042961cd17a985d2d6a697a9b4848109bf852ce557a628",
+    "results/E674/v1/SOURCE/source_alignment.jsonl.gz": "0e2d2e7c21b20377e8e64c11182295af5b360228af71c1054edcd8abf7db231c",
+    "results/E673/v1/SOURCE/cipher_transcription_index.jsonl.gz": "c30421a4c3e1a6eef7a3e67071c0cdd0619b9c0ba4a56b3d35e8cb73db066a92",
+    "results/E675/v1/INPUT/all_body_pair_count_ledger.jsonl.gz": "00ccca1d3ed2c05065e4b9526d54600662bf6ccc2cd6acd5f478a09abd1d293d",
+    "src/statistics/answer_count_projection.py": "680e0516455d73daf0bb1d9db77dd9d250d80978b85e08fffdc87504957e6da9",
+    "results/E677/report_artifact_manifest.json": "745669d0a53de32cba10400fb4f6d9c4302b694dd7a94a54577a53c6ff90007b"
+  },
+  "before_partial_reader_implementation": true,
+  "source_only_lattice_before_answer_comparison": true,
+  "qualification_cases": 2048,
+  "seed": 678,
+  "answer_view": "LETTER_LITERAL_FOLD_V1",
+  "body_rows": 1769,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E678_STOP_AFTER_CURRENT_LINE",
+  "no_key_recovery_or_native_inference": true
+}

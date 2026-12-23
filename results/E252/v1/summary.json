@@ -1,0 +1,31 @@
+{
+  "predictions": {
+    "adjacent_coherence_and_exact_null": true,
+    "rank2_and_full_abrupt_boundary_all_weightings": true,
+    "rank1_zero_vectors_refused": true
+  },
+  "joint_prediction_pass": true,
+  "observed": [
+    6,
+    7
+  ],
+  "null_mean": [
+    3,
+    7
+  ],
+  "inclusive_upper_tail": [
+    1,
+    35
+  ],
+  "null_histogram": {
+    "0": 1152,
+    "1": 3456,
+    "2": 10368,
+    "3": 10368,
+    "4": 10368,
+    "5": 3456,
+    "6": 1152
+  },
+  "rank1_unavailable_pair_fields": 432,
+  "no_native_or_historical_or_semantic_claim": true
+}

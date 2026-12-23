@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/E284_spelling_reference.py": "4a4d9fee13ec0dc187dc3bf46c80d6ed42fb138f774d70df07c6d32f94cdbca2",
+    "tools/verify_E284_posterior_spelling_proposals.py": "fbba636c23a3e78165ea10cc35d63dc2a7b4f0136a03deb14ff13379b8ae0d8e",
+    "tools/register_E284_audit.py": "607c88e932b58e78f7d1c33016ff6a945423ed51612fc58eea9c3babded79649"
+  },
+  "scientific_word_output_checks": 9654,
+  "exhaustive_paths": 15522,
+  "fixtures": 12,
+  "training_observation_checks": 400,
+  "training_candidate_probability_spelling_checks": 129788,
+  "observation_spelling_binding_checks": 269573,
+  "fold_aggregate_conservation_checks": 5,
+  "proposal_inventory_checks": 148,
+  "proposed": 52,
+  "matches": 37,
+  "proposal_top_count_margins_below1e8": 0,
+  "exact_binary64_ranking_checked_on_independently_verified_retained_counts": true,
+  "predictions": {
+    "complete_qualified_extraction_and_conservation": true,
+    "at_least5_proposals_every_fold": true,
+    "at_least_half_proposals_match_annotated_inventory": true
+  },
+  "joint_descriptive_pass": true,
+  "prior_unique_hash_checks": 33722,
+  "no_producer_expansion_kernel_in_reference": true,
+  "seconds": 59.10386230000586
+}

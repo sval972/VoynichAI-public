@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-22T22:17:20.840006+00:00",
+  "prior_unique_hash_checks": 705,
+  "payload_hashes": 26,
+  "git_blobs_verified": 7,
+  "documentary_anchor_checks": 21,
+  "sample_xml_lines": 148,
+  "candidate_core_attempts": {
+    "VML": 1,
+    "PINKAS": 6,
+    "PGP": 6,
+    "VIENNA": 6
+  },
+  "visual_or_historical_judgments_independently_verified": false,
+  "verifier_sha256": "64f681c853f17e1d851a647b498eaa796f43a63b9839379e9ab6a7f4edce0267"
+}

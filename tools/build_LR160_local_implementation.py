@@ -1,0 +1,8 @@
+from pathlib import Path
+R=Path(__file__).resolve().parents[1]
+for name in ['LR159_io','LR159_request','LR159_entity','LR159_entity_worker','LR159_preflight','LR159_reader','run_LR159','LR159_verify','run_LR159_final','run_LR159_network_authorized','record_LR159_reading','prepare_LR159_reading']:
+ s=(R/f'tools/{name}.py').read_text(encoding='utf8').replace('LR159','LR160').replace('bounded botanical plate catalogue research','bounded selected botanical item metadata research')
+ if name=='LR159_reader':s=s.replace('Catalogue source metadata only; no verified book edition, plate, plant, label, terms, model or native truth. One query and at most five dependent catalogue records, not independent botanical evidence.','Selected-item source metadata only; original-PDF locator is not verified file content, physical edition, image, plant, label, rights or model/native truth.')
+ if name=='LR159_verify':s=s.replace("'CATALOGUE_METADATA_ONLY'","'SELECTED_ITEM_METADATA_ONLY'").replace("'CANDIDATE_IDENTIFIER_ONLY'","'ORIGINAL_PDF_LOCATOR_ONLY_CONTENT_UNVERIFIED'").replace("['selected_identifier']","['selected_original_PDF']").replace("'NO_CANDIDATE_OR_NOT_READY'","'NO_ELIGIBLE_ORIGINAL_PDF_DESCRIPTOR'").replace("'NO_BOOK_FILES_IMAGES_MODEL_OR_NATIVE_ADMISSION'","'NO_FILES_IMAGES_MODEL_NATIVE'")
+ if name=='run_LR159_network_authorized':s=s.replace('one exact public InternetArchive bibliographic catalogue query only; at most five metadata records and no selected-item or file request','one exact public selected InternetArchive item metadata GET only; no book/PDF/XML/OCR/image or model file requests')
+ with (R/f'tools/{name.replace("LR159","LR160")}.py').open('x',encoding='utf8',newline='\n') as f:f.write(s)

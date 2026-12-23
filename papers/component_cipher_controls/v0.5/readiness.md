@@ -1,0 +1,1 @@
+Internal, unsubmitted and unpublished. Independent arithmetic/document audit PASS. Human authorship/responsibility, novelty, source redistribution rights, external replication and peer review unresolved. No semantic interpretation, publication or researcher contact. Prior editions and original failures preserved.

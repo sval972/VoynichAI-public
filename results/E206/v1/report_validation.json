@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "b25fddca5a05c1028dcd80c5b78b8f9162a7e6c7e66a64e69acaa324c8b01d16",
+  "writer_sha256": "82fd2ee5547935709fc0854067015091c688de879b5fbbdfb0aa4d3a59876590",
+  "checked_table_rows": 12,
+  "checked_numeric_cells": 88,
+  "exact_operation_delta_sum": -265
+}

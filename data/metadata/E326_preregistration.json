@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-10-08T15:03:14.085278+00:00",
+  "protocol": "experiments/E326_composite_refusal_qualification_protocol.md",
+  "sha256": "e0c641849f2aeed96b87a7c556dac621f795ecbed53ef006a42fea166525f027",
+  "code": {
+    "src/statistics/composite_profile_refusal.py": "97641e52dd87e693ac7d658c3e43e0b321f2b0e40ac8249ea03fd96b52760d09",
+    "tests/test_E326_composite_refusal.py": "1bde082deb54c3587579f8393e3b958a05adf5047b45e03e608223df1bf83b20",
+    "tools/E326_control_spec.py": "fd19776167305674d1295d1ac1bee3dfa42920bf92fd8ade651d38cea039d221",
+    "tools/run_E326_composite_refusal_qualification.py": "b74f4c7f47b482bb309e2dcf35b3278bf6fbfa567724da0c50e9dbabd2fd44f2",
+    "tools/verify_E326_composite_refusal_qualification.py": "64fbf23fbfb28d7e9a4b4cd6f6356a948731e932860691fc08d168ce22f51d4a",
+    "tools/register_E326_composite_refusal_qualification.py": "04843c16ce005bd05ea79a56d74caed1503046091e2bddd3d06ba6cd965209ba"
+  },
+  "inputs": {
+    "src/statistics/finite_profile_inference.py": "bb3940827d399708767326011416b8db57ec430529eec8b238fd4ac5dca0415b",
+    "results/E325/report_artifact_manifest.json": "f14e2d7a483ae9173402dbe41d714ab01fcab79209ba90691aea159967029f5b",
+    "results/E325/v1/validation.json": "620c8c6f30ded07064e0c7ce5466c602a8eb3215ef6b9afa7582a0d5156bb5a2",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "experiments/E326_composite_refusal_qualification_design.md": "acb8515e0027063b1c5695fc6857976ee142078daf7295e825dbb955a4da31ad",
+    "reports/LR026_UNIVERSAL_INFERENCE_METHOD_NOTE.md": "f9bd358ed2b058db574a67a0eff46ff4d97155fb0c4adb2c7618d6a4a457bf75",
+    "data/metadata/LR026_source_receipt_v2.json": "b6b3f2a04a57251f7448802284176eb51c5f54423e161be425f3a7be53158a4e",
+    "data/raw/LR026_sources/Ramdas_etal_SAVI_arxiv2210.01948v2.pdf": "19dfc4e968574a3c487db3bb262373d2c7ffad331171de2f69dba06583fb4a35"
+  },
+  "python": "3.12.14",
+  "before_refusal_test_outcomes": true,
+  "nodes": 982,
+  "conditional_checks": 368,
+  "normalizers": 26,
+  "null_expectations": 52,
+  "threshold_crossing_bindings": 24,
+  "scientific_fixtures": 12,
+  "seconds": 300,
+  "peak_memory_bytes": 536870912,
+  "existing_method_no_novelty_claim": true
+}

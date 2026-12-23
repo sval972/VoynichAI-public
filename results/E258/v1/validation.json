@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "verifier_sha256": "6cf64d87d57c3c22f9e8ff5b33f2423a30e8be551c475a6defbf7ffc97b9101d",
+  "fixtures": 87,
+  "independent_partition_cases": 171990,
+  "independent_barrier_subset_checks": 1175706,
+  "independent_native_records": 6,
+  "independent_native_cuts": 44,
+  "original_both_witness_references": 50,
+  "production_cut_kernel_not_imported_for_expected": true,
+  "prior_unique_hash_checks": 32489,
+  "seconds": 96.53568460000679
+}

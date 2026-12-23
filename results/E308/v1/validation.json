@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all64_tiny_reference_vectors_rechecked": true,
+    "all_historical_source_partitions_empty_marker_moments_valid": true,
+    "all_eight_symbolic_stages_and_prospective_upperbounds_valid": true,
+    "operational_300seconds_1GiB": true
+  },
+  "joint_resource_pass": true,
+  "tiny_cases": 64,
+  "exact_original_terms": 462,
+  "historical_reference_cases": 2,
+  "complete_partition_cells": 72,
+  "symbolic_stages": 8,
+  "symbol_state_bindings": 118436,
+  "symbol_nodes": 15,
+  "deep_nodes": 1,
+  "action_states": 118437,
+  "growth_states": 118436,
+  "action_upper": 118438,
+  "growth_upper": 118437,
+  "no_producer_trie_Aho_backward_or_source_probability_import": true,
+  "approximate_historical_not_certified_global_error": true,
+  "prior_unique_hash_checks": 34952,
+  "numerical_seconds": 12.903798499988625,
+  "total_seconds": 54.122406099995715
+}

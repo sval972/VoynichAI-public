@@ -1,0 +1,632 @@
+{
+  "status": "PASS",
+  "owned_sourcefree_only": true,
+  "no_main_grid_before_freeze": true,
+  "hand_cases": [
+    {
+      "input": {
+        "scores": [
+          0,
+          4,
+          0,
+          2
+        ],
+        "L": 8,
+        "U": 15,
+        "min_len": 1,
+        "max_len": 4
+      },
+      "expected": {
+        "status": "PARTIALLY_DEFINED",
+        "admissible_count": 8,
+        "defined_count": 7,
+        "undefined_count": 1,
+        "minimum": {
+          "ratio": [
+            -10,
+            3
+          ],
+          "mask": 13
+        },
+        "maximum": {
+          "ratio": [
+            3,
+            1
+          ],
+          "mask": 10
+        },
+        "robust_sign": null
+      },
+      "pass_check": true
+    },
+    {
+      "input": {
+        "scores": [
+          0,
+          4,
+          0,
+          2
+        ],
+        "L": 8,
+        "U": 15,
+        "min_len": 2,
+        "max_len": 4
+      },
+      "expected": {
+        "status": "DEFINED",
+        "admissible_count": 2,
+        "defined_count": 2,
+        "undefined_count": 0,
+        "minimum": {
+          "ratio": [
+            2,
+            3
+          ],
+          "mask": 8
+        },
+        "maximum": {
+          "ratio": [
+            3,
+            1
+          ],
+          "mask": 10
+        },
+        "robust_sign": "POSITIVE"
+      },
+      "pass_check": true
+    },
+    {
+      "input": {
+        "scores": [
+          0,
+          4,
+          0,
+          2
+        ],
+        "L": 8,
+        "U": 8,
+        "min_len": 1,
+        "max_len": 4
+      },
+      "expected": {
+        "status": "DEFINED",
+        "admissible_count": 1,
+        "defined_count": 1,
+        "undefined_count": 0,
+        "minimum": {
+          "ratio": [
+            2,
+            3
+          ],
+          "mask": 8
+        },
+        "maximum": {
+          "ratio": [
+            2,
+            3
+          ],
+          "mask": 8
+        },
+        "robust_sign": "POSITIVE"
+      },
+      "pass_check": true
+    },
+    {
+      "input": {
+        "scores": [
+          0,
+          4,
+          0,
+          2
+        ],
+        "L": 15,
+        "U": 15,
+        "min_len": 1,
+        "max_len": 4
+      },
+      "expected": {
+        "status": "UNDEFINED_ONLY",
+        "admissible_count": 1,
+        "defined_count": 0,
+        "undefined_count": 1,
+        "minimum": null,
+        "maximum": null,
+        "robust_sign": null
+      },
+      "pass_check": true
+    },
+    {
+      "input": {
+        "scores": [
+          0,
+          4,
+          0,
+          2
+        ],
+        "L": 10,
+        "U": 15,
+        "min_len": 3,
+        "max_len": 4
+      },
+      "expected": {
+        "status": "INFEASIBLE",
+        "admissible_count": 0,
+        "defined_count": 0,
+        "undefined_count": 0,
+        "minimum": null,
+        "maximum": null,
+        "robust_sign": null
+      },
+      "pass_check": true
+    },
+    {
+      "input": {
+        "scores": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "L": 8,
+        "U": 15,
+        "min_len": 1,
+        "max_len": 4
+      },
+      "expected": {
+        "status": "PARTIALLY_DEFINED",
+        "admissible_count": 8,
+        "defined_count": 7,
+        "undefined_count": 1,
+        "minimum": {
+          "ratio": [
+            0,
+            1
+          ],
+          "mask": 8
+        },
+        "maximum": {
+          "ratio": [
+            0,
+            1
+          ],
+          "mask": 8
+        },
+        "robust_sign": null
+      },
+      "pass_check": true
+    }
+  ],
+  "small_grid_questions": 344,
+  "small_grid_reference_mask_visits": 1256,
+  "transformation_controls": [
+    {
+      "name": "offset",
+      "input": {
+        "scores": [
+          7,
+          11,
+          7,
+          9
+        ],
+        "L": 8,
+        "U": 15,
+        "min_len": 2,
+        "max_len": 4
+      },
+      "output": {
+        "status": "DEFINED",
+        "admissible_count": 2,
+        "defined_count": 2,
+        "undefined_count": 0,
+        "per_k": [
+          {
+            "k": 1,
+            "count": 1,
+            "min_sum": 9,
+            "max_sum": 9,
+            "min_mask": 8,
+            "max_mask": 8
+          },
+          {
+            "k": 2,
+            "count": 1,
+            "min_sum": 20,
+            "max_sum": 20,
+            "min_mask": 10,
+            "max_mask": 10
+          }
+        ],
+        "minimum": {
+          "ratio": [
+            2,
+            3
+          ],
+          "mask": 8
+        },
+        "maximum": {
+          "ratio": [
+            3,
+            1
+          ],
+          "mask": 10
+        },
+        "robust_sign": "POSITIVE"
+      }
+    },
+    {
+      "name": "scale",
+      "input": {
+        "scores": [
+          0,
+          12,
+          0,
+          6
+        ],
+        "L": 8,
+        "U": 15,
+        "min_len": 2,
+        "max_len": 4
+      },
+      "output": {
+        "status": "DEFINED",
+        "admissible_count": 2,
+        "defined_count": 2,
+        "undefined_count": 0,
+        "per_k": [
+          {
+            "k": 1,
+            "count": 1,
+            "min_sum": 6,
+            "max_sum": 6,
+            "min_mask": 8,
+            "max_mask": 8
+          },
+          {
+            "k": 2,
+            "count": 1,
+            "min_sum": 18,
+            "max_sum": 18,
+            "min_mask": 10,
+            "max_mask": 10
+          }
+        ],
+        "minimum": {
+          "ratio": [
+            2,
+            1
+          ],
+          "mask": 8
+        },
+        "maximum": {
+          "ratio": [
+            9,
+            1
+          ],
+          "mask": 10
+        },
+        "robust_sign": "POSITIVE"
+      }
+    },
+    {
+      "name": "negation",
+      "input": {
+        "scores": [
+          0,
+          -4,
+          0,
+          -2
+        ],
+        "L": 8,
+        "U": 15,
+        "min_len": 2,
+        "max_len": 4
+      },
+      "output": {
+        "status": "DEFINED",
+        "admissible_count": 2,
+        "defined_count": 2,
+        "undefined_count": 0,
+        "per_k": [
+          {
+            "k": 1,
+            "count": 1,
+            "min_sum": -2,
+            "max_sum": -2,
+            "min_mask": 8,
+            "max_mask": 8
+          },
+          {
+            "k": 2,
+            "count": 1,
+            "min_sum": -6,
+            "max_sum": -6,
+            "min_mask": 10,
+            "max_mask": 10
+          }
+        ],
+        "minimum": {
+          "ratio": [
+            -3,
+            1
+          ],
+          "mask": 10
+        },
+        "maximum": {
+          "ratio": [
+            -2,
+            3
+          ],
+          "mask": 8
+        },
+        "robust_sign": "NEGATIVE"
+      }
+    },
+    {
+      "name": "negative integer",
+      "input": {
+        "scores": [
+          -3,
+          2,
+          -1,
+          0
+        ],
+        "L": 8,
+        "U": 15,
+        "min_len": 2,
+        "max_len": 4
+      },
+      "output": {
+        "status": "DEFINED",
+        "admissible_count": 2,
+        "defined_count": 2,
+        "undefined_count": 0,
+        "per_k": [
+          {
+            "k": 1,
+            "count": 1,
+            "min_sum": 0,
+            "max_sum": 0,
+            "min_mask": 8,
+            "max_mask": 8
+          },
+          {
+            "k": 2,
+            "count": 1,
+            "min_sum": 2,
+            "max_sum": 2,
+            "min_mask": 10,
+            "max_mask": 10
+          }
+        ],
+        "minimum": {
+          "ratio": [
+            2,
+            3
+          ],
+          "mask": 8
+        },
+        "maximum": {
+          "ratio": [
+            3,
+            1
+          ],
+          "mask": 10
+        },
+        "robust_sign": "POSITIVE"
+      }
+    },
+    {
+      "name": "reversal",
+      "input": {
+        "scores": [
+          2,
+          0,
+          4,
+          0
+        ],
+        "L": 8,
+        "U": 15,
+        "min_len": 2,
+        "max_len": 4
+      },
+      "output": {
+        "status": "DEFINED",
+        "admissible_count": 2,
+        "defined_count": 2,
+        "undefined_count": 0,
+        "per_k": [
+          {
+            "k": 1,
+            "count": 1,
+            "min_sum": 0,
+            "max_sum": 0,
+            "min_mask": 8,
+            "max_mask": 8
+          },
+          {
+            "k": 2,
+            "count": 1,
+            "min_sum": 0,
+            "max_sum": 0,
+            "min_mask": 10,
+            "max_mask": 10
+          }
+        ],
+        "minimum": {
+          "ratio": [
+            -3,
+            1
+          ],
+          "mask": 10
+        },
+        "maximum": {
+          "ratio": [
+            -2,
+            1
+          ],
+          "mask": 8
+        },
+        "robust_sign": "NEGATIVE"
+      }
+    },
+    {
+      "name": "reversal not assumed invariant",
+      "input": {
+        "scores": [
+          2,
+          0,
+          4,
+          0
+        ],
+        "L": 8,
+        "U": 8,
+        "min_len": 1,
+        "max_len": 4
+      },
+      "output": {
+        "status": "DEFINED",
+        "admissible_count": 1,
+        "defined_count": 1,
+        "undefined_count": 0,
+        "per_k": [
+          {
+            "k": 1,
+            "count": 1,
+            "min_sum": 0,
+            "max_sum": 0,
+            "min_mask": 8,
+            "max_mask": 8
+          }
+        ],
+        "minimum": {
+          "ratio": [
+            -2,
+            1
+          ],
+          "mask": 8
+        },
+        "maximum": {
+          "ratio": [
+            -2,
+            1
+          ],
+          "mask": 8
+        },
+        "robust_sign": "NEGATIVE"
+      }
+    }
+  ],
+  "invalid_refusals": [
+    "bool score",
+    "float score",
+    "empty",
+    "overcap",
+    "tuple",
+    "null score",
+    "extra",
+    "missing",
+    "negative mask",
+    "mask overflow",
+    "inclusion",
+    "lastmissing",
+    "possible lastmissing",
+    "bool L",
+    "float U",
+    "zero min",
+    "max cap",
+    "inverted lengths",
+    "bool min",
+    "bool n",
+    "large n",
+    "bad policy",
+    "wrong policy",
+    "negative expected",
+    "bool expected",
+    "unknown spec"
+  ],
+  "corrupted_certificate_refusals": [
+    "total",
+    "defined",
+    "undefined",
+    "status",
+    "sign",
+    "ratio",
+    "nonreduced",
+    "bool ratio",
+    "witness",
+    "bad sum",
+    "k count",
+    "bool k",
+    "bound null",
+    "extra key",
+    "missing krow",
+    "order"
+  ],
+  "fresh_full_final_flows": [
+    {
+      "name": "positive",
+      "final": "results/E959/v1/qualification/core/full_positive/final.json",
+      "P1": "EXACT_TERMINAL_ROLE_RANGES_VERIFIED",
+      "prediction_pass": true
+    },
+    {
+      "name": "negative",
+      "final": "results/E959/v1/qualification/core/full_negative/final.json",
+      "P1": "EXACT_TERMINAL_ROLE_RANGES_CONTRADICTED",
+      "prediction_pass": false
+    },
+    {
+      "name": "refusal",
+      "final": "results/E959/v1/qualification/core/full_refusal/final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "name": "caught_exception",
+      "final": "results/E959/v1/qualification/core/full_caught_exception/final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    }
+  ],
+  "real_actor_partial_controls": [
+    {
+      "role": "A",
+      "kind": "failure",
+      "final": "results/E959/v1/qualification/core/partial_A_failure/final.json"
+    },
+    {
+      "role": "A",
+      "kind": "missing",
+      "final": "results/E959/v1/qualification/core/partial_A_missing/final.json"
+    },
+    {
+      "role": "A",
+      "kind": "deadline",
+      "final": "results/E959/v1/qualification/core/partial_A_deadline/final.json"
+    },
+    {
+      "role": "B",
+      "kind": "failure",
+      "final": "results/E959/v1/qualification/core/partial_B_failure/final.json"
+    },
+    {
+      "role": "B",
+      "kind": "missing",
+      "final": "results/E959/v1/qualification/core/partial_B_missing/final.json"
+    },
+    {
+      "role": "B",
+      "kind": "deadline",
+      "final": "results/E959/v1/qualification/core/partial_B_deadline/final.json"
+    }
+  ],
+  "strict_JSON_refusals": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "duplicate_final_key_refused": true,
+  "standalone_success": true,
+  "all_owned_children_ended": true
+}

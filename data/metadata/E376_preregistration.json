@@ -1,0 +1,137 @@
+{
+  "frozen_utc": "2026-10-09T00:35:43.778836+00:00",
+  "bindings": {
+    "experiments/E376_JOINT_LEXICAL_CONSTRAINT_QUALIFICATION_PROTOCOL.md": "d8902c77b856fa73337d314db25ebfce2585c7cb802e400e567810ff85144f60",
+    "tools/E376_joint_lexical_constraints.py": "d9ee5b3b5424c51174d78ed9820db8562bb778ffe81a205fd8c657370910b8a1",
+    "tests/test_E376_joint_lexical_constraints.py": "e3d4f3f6e667b7265913d16562ca1085af82945cb3853f4164f50da84e1d992e",
+    "tools/register_E376_joint_lexical_constraints.py": "66fc3b3d3acc2d619700f6db89828e177c4304d1996fd4f02b032a16610d5a38",
+    "tools/run_E376_joint_lexical_qualification.py": "152ba601ca16146b8d35601112e4127238cc908f8ccf3a62ad8e56c540b6e1fc",
+    "tools/verify_E376_joint_lexical_qualification.py": "016a8d5e3e5b7f4111fc8d91f9415980b3901c6860534d82810453fa1d41d880"
+  },
+  "plaintext_alphabet": [
+    "x",
+    "y",
+    "z"
+  ],
+  "cipher_alphabet": [
+    "a",
+    "b"
+  ],
+  "dictionary_universe": [
+    "x",
+    "y",
+    "z",
+    "xx",
+    "xy",
+    "xz",
+    "yx",
+    "yy",
+    "yz",
+    "zx",
+    "zy",
+    "zz"
+  ],
+  "query_families": [
+    [
+      "a"
+    ],
+    [
+      "b"
+    ],
+    [
+      "aa"
+    ],
+    [
+      "ab"
+    ],
+    [
+      "ba"
+    ],
+    [
+      "bb"
+    ],
+    [
+      "a",
+      "b"
+    ],
+    [
+      "a",
+      "aa"
+    ],
+    [
+      "a",
+      "ab"
+    ],
+    [
+      "a",
+      "ba"
+    ],
+    [
+      "a",
+      "bb"
+    ],
+    [
+      "b",
+      "aa"
+    ],
+    [
+      "b",
+      "ab"
+    ],
+    [
+      "b",
+      "ba"
+    ],
+    [
+      "b",
+      "bb"
+    ],
+    [
+      "aa",
+      "ab"
+    ],
+    [
+      "aa",
+      "ba"
+    ],
+    [
+      "aa",
+      "bb"
+    ],
+    [
+      "ab",
+      "ba"
+    ],
+    [
+      "ab",
+      "bb"
+    ],
+    [
+      "ba",
+      "bb"
+    ],
+    [
+      "a",
+      "b",
+      "ab"
+    ],
+    [
+      "aa",
+      "ab",
+      "bb"
+    ],
+    [
+      "ab",
+      "ba",
+      "a"
+    ]
+  ],
+  "dictionary_subsets": 4096,
+  "exhaustive_cases": 98304,
+  "scientific_fixtures": 14,
+  "solution_cap": 100,
+  "node_cap": 1000,
+  "math_seconds_cap": 300,
+  "new_artifact_cap_bytes": 157286400,
+  "no_real_corpus_or_native_input": true
+}

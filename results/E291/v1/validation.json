@@ -1,0 +1,61 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/verify_E291_matched_sample_proposals.py": "6fdbb0eaa334af05d3303c492bbd5a55143eb5762051ff7b6503b457870acc56",
+    "tools/register_E291_audit.py": "166d36b2f6400fe915674876c5bc46cd5562ca4513d99ba5f39d9d0d2152fb25"
+  },
+  "exact_reference_fixture_outputs": 18258,
+  "independent_candidate_probability_moment_reconstructions": {
+    "OLD100": 129788,
+    "EXPANDED1000": 245028
+  },
+  "complete_observation_contribution_checks": 3495,
+  "spelling_moment_and_aggregate_checks": 1348566,
+  "all_fold_unit_proposal_checks": 296,
+  "nested_inventory_checks": 20,
+  "groups": {
+    "OLD100": {
+      "entries": 148,
+      "proposed": 50,
+      "abstained": 98,
+      "TOP1_matches": 38,
+      "inventories": {
+        "TOP1": {
+          "rules": 50,
+          "matching_rules": 38
+        },
+        "TOP3": {
+          "rules": 104,
+          "matching_rules": 63
+        }
+      }
+    },
+    "EXPANDED1000": {
+      "entries": 148,
+      "proposed": 85,
+      "abstained": 63,
+      "TOP1_matches": 53,
+      "inventories": {
+        "TOP1": {
+          "rules": 85,
+          "matching_rules": 53
+        },
+        "TOP3": {
+          "rules": 217,
+          "matching_rules": 95
+        }
+      }
+    }
+  },
+  "predictions": {
+    "complete_qualified_extraction_and_conservation_pending_audit": true,
+    "expanded_TOP1_match_gain_ge10": true,
+    "expanded_proposal_gain_ge15": true,
+    "expanded_TOP3_matching_gain_ge10_precision_ge_half": false
+  },
+  "joint_descriptive_pass": false,
+  "prior_unique_hash_checks": 34017,
+  "actual_historical_per_word_moments_not_individually_stored": true,
+  "no_producer_probability_count_ranking_or_summary_kernel": true,
+  "seconds": 89.08972400000494
+}

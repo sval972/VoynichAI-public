@@ -1,0 +1,25 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/E281_independent_reference.py": "31afd83c64f48ecb48aeceb87f7e027e538ef41b85cd20d31d27aa1ba3f9c8db",
+    "tools/verify_E281_shared_lexicon_qualification.py": "a03042b3abe04b6007156f2f6b9492785e9475582e774f084296473ab5e256b5",
+    "tools/register_E281_audit.py": "dd22e9b4025f2d4f8503e34f0f0e170505943468fceb7d1f02b75453a7c241b9"
+  },
+  "observation_statistics_checks": 1502,
+  "conditional_word_posterior_checks": 9654,
+  "exhaustive_paths": 15522,
+  "normalized_models": 6,
+  "EM_likelihood_checks": 61,
+  "EM_Mstep_gradient_checks": 60,
+  "fit_posterior_checks": 20,
+  "fixtures": 25,
+  "predictions": {
+    "independent_exhaustive_agreement": true,
+    "all_six_total_evidences_normalized": true,
+    "penalized_progress_and_improvement": true
+  },
+  "joint_qualification_pass": true,
+  "prior_unique_hash_checks": 33593,
+  "no_producer_kernel_in_expected_reference": true,
+  "seconds": 38.177399000007426
+}

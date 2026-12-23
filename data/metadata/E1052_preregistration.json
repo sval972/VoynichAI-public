@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-22T22:11:25.147051+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_external_call": true,
+  "no_page_or_data_or_native_admission": true,
+  "bindings": {
+    "experiments/E1052_PROPOSED_PEN_STATE_LOCATOR_PROTOCOL.md": "c773ee0f4cd73c4498047b241cba10847bc636e8ec0dce71fb17392c4a34f18f",
+    "tools/register_E1052_OP.py": "d2a1e337983a31b9655dd6b6a794240c9018c5764f83cf5f340459816709aa83",
+    "data/metadata/E1052_input_spec.json": "47504d41a6303487f72afc20a6065220a6bbfc133aeaacb532608b32dcc68826",
+    "data/metadata/E1052_source_review.json": "5f2ed89aff604aa9034db1958ce384dd9b478d65547578d4ddb577368bce8e91",
+    "reports/RESEARCH_DECISION_AFTER_E1051.md": "7818a751ccb808e44e75e37700116d5192231217b8f9855dff01378b339ebccd",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "experiments/E1030_UCI_TRAJECTORY_SEMANTICS_DOCUMENTARY_PROTOCOL.md": "52b0c7078bc5b324c77a29280d032d2dcec61056bd7976dd8f440e498d5ea656",
+    "reports/E999_ANNOTATION_LOCATOR_REPORT.md": "c2d1e0d2c4feae0601e70214a3b5e3357b20a3ec9ce732e3cc2981e5788ff3e7",
+    "reports/RESEARCH_DECISION_AFTER_E1024.md": "02a3f4a30b429aed3a251d2062055b8d3ee3b69cbb573d28f5ffc0eb7045d219",
+    "reports/E1047_RECORD_EXAMPLE_REFUSAL_ADDENDUM.md": "2404c8a3b7d29dbf65a3bf735807aac54bd1e1eb506719a6986ac574c3454b78",
+    "reports/E1050_PERFECT_SERIALIZATION_ALIAS_ADDENDUM.md": "4f6d4765c315fb5b8d005d90440089f1403a26303be26a1bf4927ce47f81890d",
+    "data/metadata/E1052_proposed_namespace_history.json": "2df05f4ae384e2bd71ecc115d3e8651d3f1f880f94838e70402b605ecb7a365e",
+    "data/metadata/E1052_proposed_www_history.json": "83e45d6b97be2b4f31a5a5c74acf5cf2aaf6abb8a7ad976956dc7a78b28ed8eb"
+  }
+}

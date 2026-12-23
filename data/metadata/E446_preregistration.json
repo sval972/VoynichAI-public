@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-10-09T14:06:42.918435+00:00",
+  "bindings": {
+    "experiments/E446_PARTIAL_POLARITY_REGISTRATION_PROTOCOL.md": "06bcf5ce8314f2f539351fb4acc0a4645e3dc0080859bdf04d3e1e15b91305dc",
+    "tools/E446_partial_frames.py": "c949f488058b5238995cbcb67f3ceb8844baf47796149f0ca93781f22f2d0e4a",
+    "tools/E441_synthetic_frames.py": "7e569796d019c805ca77605fc5495d2bf0d837dc87c9f7ab448359173789f629",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tests/test_affine_frame_registration.py": "fdde18f992086085677f8582c972f459697a4e9313e00210344d45cfacf2df04",
+    "tests/test_E446_partial_frames.py": "ee3d08696b5b0a96ca5730b1beb85ea254d2f383c9ace857ad7819df385c1d8f",
+    "tools/build_E446_entrypoints.py": "61778320dfe7f08d37ddadc8eb3da2ec6fa76395d9bfd043061c6f2fa22939a9",
+    "tools/run_E446_partial_registration.py": "3cb926347deac79a820c63be0653b351e22e9e380ae62ee5221382a2a1830a5a",
+    "tools/verify_E446_partial_registration.py": "eb8cb71dfc098a9a017ff6ecb7d810170185b63c68c083e94588809448f5e4bd",
+    "tools/freeze_E446_outputs.py": "502a7053fb12d31c700b937e559112e6f0e887ce3164bedd51922849ba084f47",
+    "tools/register_E446_partial_registration.py": "2a996a7ce5b40099cd91cf43e25c13d9f8002e76a72360f3c668ede42d6619ee",
+    "data/metadata/E441_OpenCV_runtime_v1.json": "4ff812889631d8d68103de1ffb6d71d5d5f33fe112dca402ca5677e1702a9e0e",
+    "results/E445/retention_validation.json": "67460f38628893c1c36da27a340468b0e14d210dcb68000dbb061b08376b194c",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "cases": [
+    "positive_partial1",
+    "positive_partial2",
+    "negative_blank",
+    "negative_unrelated",
+    "negative_repeating"
+  ],
+  "source_free_only": true,
+  "maximum_seconds": 300,
+  "maximum_image_views": 0,
+  "positive_true_max_displacement_limit": 2,
+  "independent_scalar_tolerance": 1e-10
+}

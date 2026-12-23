@@ -1,0 +1,17 @@
+{
+  "status": "pass_execution_TRAIN_geometry_only",
+  "permitted_image_IDs": 77,
+  "admitted_TRAIN_annotation_rows": 640,
+  "TRAIN_images_with_annotations": 77,
+  "geometry_statuses": {
+    "REFUSED_GEOMETRY": 640
+  },
+  "refusal_reasons": {
+    "Expecting property name enclosed in double quotes: line 1 column 2 (char 1)": 640
+  },
+  "candidate_range_flags": {},
+  "body_seconds": 0.28620450000744313,
+  "coordinate_frame": "UNVERIFIED",
+  "protected_geometry_and_all_pixels_not_decoded": true,
+  "no_graph_label_join": true
+}

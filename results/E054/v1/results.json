@@ -1,0 +1,431 @@
+{
+  "status": "complete_pending_independent_verification",
+  "created_utc": "2026-09-23T00:43:41.070324+00:00",
+  "books": [
+    {
+      "candidate": "Hebrew",
+      "book": "GEN",
+      "verses": 1533,
+      "base_word_records": 20612,
+      "event_counts": {
+        "boundary_segment": 4670,
+        "editorial_note": 118
+      },
+      "outside_spans": 1534,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [
+        "01uf2",
+        "01LA6"
+      ],
+      "ketiv_word_ids": [
+        "01Pdv",
+        "0188E",
+        "01gUj",
+        "01UUW",
+        "01vCf",
+        "01ptA",
+        "01dHk",
+        "01MA8",
+        "01VG3",
+        "019bv",
+        "01WTG",
+        "01Mbg",
+        "01v7J",
+        "01qXR",
+        "017zp",
+        "0186h"
+      ],
+      "seconds": 1.3282939998898655
+    },
+    {
+      "candidate": "Hebrew",
+      "book": "EXO",
+      "verses": 1213,
+      "base_word_records": 16713,
+      "event_counts": {
+        "boundary_segment": 3892,
+        "editorial_note": 162
+      },
+      "outside_spans": 1214,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [
+        "02S67",
+        "02QZQ",
+        "02jTj",
+        "02W2d",
+        "02S27",
+        "02EYu",
+        "02qg2",
+        "024Ca",
+        "02ggm",
+        "02gZC",
+        "02qyo",
+        "02fnR"
+      ],
+      "seconds": 13.234307499835268
+    },
+    {
+      "candidate": "Hebrew",
+      "book": "LEV",
+      "verses": 859,
+      "base_word_records": 11950,
+      "event_counts": {
+        "boundary_segment": 2891,
+        "editorial_note": 52
+      },
+      "outside_spans": 860,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [
+        "03KVb",
+        "037d1",
+        "03u5H",
+        "03Ns5",
+        "03qJz"
+      ],
+      "seconds": 13.96493829996325
+    },
+    {
+      "candidate": "Hebrew",
+      "book": "NUM",
+      "verses": 1289,
+      "base_word_records": 16413,
+      "event_counts": {
+        "boundary_segment": 3810,
+        "editorial_note": 88
+      },
+      "outside_spans": 1290,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [
+        "04dns",
+        "04iLp",
+        "04uJ5",
+        "04vvz",
+        "0416d",
+        "043Aj",
+        "04Kr7",
+        "04wbr",
+        "04HVR"
+      ],
+      "seconds": 15.006577199790627
+    },
+    {
+      "candidate": "Hebrew",
+      "book": "DEU",
+      "verses": 959,
+      "base_word_records": 14294,
+      "event_counts": {
+        "boundary_segment": 3117,
+        "editorial_note": 274
+      },
+      "outside_spans": 960,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [
+        "05MDa",
+        "05WQu",
+        "05BBL",
+        "052rB",
+        "05kof",
+        "05XYz",
+        "05dof",
+        "051DL",
+        "05etA",
+        "05y1v",
+        "05BRn",
+        "05KYM",
+        "05ukG",
+        "05FpJ",
+        "05W2r",
+        "05Ucv",
+        "05u6J",
+        "05Vap",
+        "05EPY",
+        "05Y63",
+        "05SnL",
+        "05J3v",
+        "05oon",
+        "05QfD",
+        "05DsT"
+      ],
+      "seconds": 15.8226877998095
+    },
+    {
+      "candidate": "Arabic",
+      "book": "GEN",
+      "verses": 1533,
+      "base_word_records": 0,
+      "event_counts": {
+        "literal": 1766,
+        "paragraph": 233,
+        "section_heading": 28,
+        "verse_label": 1533
+      },
+      "outside_spans": 50,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 16.000722899800166
+    },
+    {
+      "candidate": "Arabic",
+      "book": "EXO",
+      "verses": 1213,
+      "base_word_records": 0,
+      "event_counts": {
+        "literal": 1385,
+        "paragraph": 172,
+        "section_heading": 59,
+        "verse_label": 1213
+      },
+      "outside_spans": 40,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 16.127222399925813
+    },
+    {
+      "candidate": "Arabic",
+      "book": "LEV",
+      "verses": 859,
+      "base_word_records": 0,
+      "event_counts": {
+        "literal": 961,
+        "paragraph": 102,
+        "section_heading": 19,
+        "verse_label": 859
+      },
+      "outside_spans": 27,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 16.214489499805495
+    },
+    {
+      "candidate": "Arabic",
+      "book": "NUM",
+      "verses": 1288,
+      "base_word_records": 0,
+      "event_counts": {
+        "literal": 1464,
+        "paragraph": 176,
+        "section_heading": 34,
+        "verse_label": 1288
+      },
+      "outside_spans": 36,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 16.355164099950343
+    },
+    {
+      "candidate": "Arabic",
+      "book": "DEU",
+      "verses": 959,
+      "base_word_records": 0,
+      "event_counts": {
+        "literal": 1097,
+        "paragraph": 138,
+        "section_heading": 42,
+        "verse_label": 959
+      },
+      "outside_spans": 34,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 16.475308599881828
+    },
+    {
+      "candidate": "English",
+      "book": "GEN",
+      "verses": 1533,
+      "base_word_records": 0,
+      "event_counts": {
+        "footnote": 52,
+        "literal": 32875,
+        "paragraph": 600,
+        "verse_label": 1533,
+        "word_attributes": 32165,
+        "word_close": 32165,
+        "word_open": 32165,
+        "word_surface": 32165
+      },
+      "outside_spans": 50,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 18.21075729979202
+    },
+    {
+      "candidate": "English",
+      "book": "EXO",
+      "verses": 1213,
+      "base_word_records": 0,
+      "event_counts": {
+        "footnote": 63,
+        "literal": 28834,
+        "paragraph": 357,
+        "verse_label": 1213,
+        "word_attributes": 28297,
+        "word_close": 28297,
+        "word_open": 28297,
+        "word_surface": 28297
+      },
+      "outside_spans": 40,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 19.659460399998352
+    },
+    {
+      "candidate": "English",
+      "book": "LEV",
+      "verses": 859,
+      "base_word_records": 0,
+      "event_counts": {
+        "footnote": 34,
+        "literal": 22121,
+        "paragraph": 247,
+        "verse_label": 859,
+        "word_attributes": 21571,
+        "word_close": 21571,
+        "word_open": 21571,
+        "word_surface": 21571
+      },
+      "outside_spans": 27,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 20.799566899891943
+    },
+    {
+      "candidate": "English",
+      "book": "NUM",
+      "verses": 1288,
+      "base_word_records": 0,
+      "event_counts": {
+        "footnote": 39,
+        "literal": 29131,
+        "paragraph": 574,
+        "style_close": 1,
+        "style_open": 1,
+        "verse_label": 1288,
+        "word_attributes": 28337,
+        "word_close": 28337,
+        "word_open": 28337,
+        "word_surface": 28337
+      },
+      "outside_spans": 36,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 22.28603579988703
+    },
+    {
+      "candidate": "English",
+      "book": "DEU",
+      "verses": 959,
+      "base_word_records": 0,
+      "event_counts": {
+        "footnote": 20,
+        "literal": 25572,
+        "paragraph": 417,
+        "verse_label": 959,
+        "word_attributes": 25227,
+        "word_close": 25227,
+        "word_open": 25227,
+        "word_surface": 25227
+      },
+      "outside_spans": 34,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 23.584086999995634
+    },
+    {
+      "candidate": "Latin",
+      "book": "GEN",
+      "verses": 1530,
+      "base_word_records": 0,
+      "event_counts": {
+        "html_surface": 1530,
+        "verse_break": 1530,
+        "verse_label": 1530
+      },
+      "outside_spans": 1531,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 23.74903989979066
+    },
+    {
+      "candidate": "Latin",
+      "book": "EXO",
+      "verses": 1211,
+      "base_word_records": 0,
+      "event_counts": {
+        "html_surface": 1211,
+        "verse_break": 1211,
+        "verse_label": 1211
+      },
+      "outside_spans": 1212,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 23.856065799947828
+    },
+    {
+      "candidate": "Latin",
+      "book": "LEV",
+      "verses": 858,
+      "base_word_records": 0,
+      "event_counts": {
+        "html_surface": 858,
+        "verse_break": 858,
+        "verse_label": 858
+      },
+      "outside_spans": 859,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 23.928791399812326
+    },
+    {
+      "candidate": "Latin",
+      "book": "NUM",
+      "verses": 1288,
+      "base_word_records": 0,
+      "event_counts": {
+        "html_surface": 1288,
+        "verse_break": 1288,
+        "verse_label": 1288
+      },
+      "outside_spans": 1289,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 24.055649999994785
+    },
+    {
+      "candidate": "Latin",
+      "book": "DEU",
+      "verses": 959,
+      "base_word_records": 0,
+      "event_counts": {
+        "html_surface": 959,
+        "verse_break": 959,
+        "verse_label": 959
+      },
+      "outside_spans": 960,
+      "foreign_script_alert_verse_ids": [],
+      "mixed_morphology_word_ids": [],
+      "ketiv_word_ids": [],
+      "seconds": 24.143782699946314
+    }
+  ],
+  "elapsed_seconds": 24.14717369992286,
+  "bytes_before_results": 12812023,
+  "benchmark_ready": false
+}

@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "original_source_line_replays": 438,
+  "complete_label_pairs": 194,
+  "all_uncertainties_and_disagreements_retained": true,
+  "not_independent_handwriting_reading": true,
+  "no_protected_text_parsed": true
+}

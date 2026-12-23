@@ -1,0 +1,79 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all_four_historical_word_searches_complete": false,
+    "at_least_one_rescued_zero_lost": true,
+    "both_longer_queries_complete": false,
+    "all_complete_partial_certificates_and_E311_comparisons_valid": true,
+    "source_preserved_and_all_limits_honest": true,
+    "operational_900seconds_peak1GiB": true
+  },
+  "joint_resource_pass": false,
+  "cases": 4,
+  "complete": 2,
+  "limited": 2,
+  "case_statuses": [
+    "COMPLETE",
+    "COMPLETE",
+    "EXPANSION_LIMIT",
+    "EXPANSION_LIMIT"
+  ],
+  "certificates": [
+    {
+      "index": 0,
+      "status": "COMPLETE",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 1,
+        "scored_path_checks": 1,
+        "prefix_bound_checks": 0,
+        "complete": true
+      }
+    },
+    {
+      "index": 1,
+      "status": "COMPLETE",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 50,
+        "scored_path_checks": 50,
+        "prefix_bound_checks": 5071,
+        "complete": true
+      }
+    },
+    {
+      "index": 2,
+      "status": "EXPANSION_LIMIT",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 515,
+        "scored_path_checks": 1326,
+        "prefix_bound_checks": 65001,
+        "complete": false
+      }
+    },
+    {
+      "index": 3,
+      "status": "EXPANSION_LIMIT",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 557,
+        "scored_path_checks": 1,
+        "prefix_bound_checks": 65001,
+        "complete": false
+      }
+    }
+  ],
+  "rescued": 1,
+  "lost": 0,
+  "common_complete": 1,
+  "independent_no_search_max_or_source_producer_import": true,
+  "no_evidence_posterior_or_native_claim": true,
+  "numerical_seconds": 166.71809969999595,
+  "prior_unique_hash_checks": 35199,
+  "total_seconds": 206.54018159999396
+}

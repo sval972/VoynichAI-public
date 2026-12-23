@@ -1,0 +1,42 @@
+{
+  "utc": "2026-10-17T13:13:33.756009+00:00",
+  "before_source_geometry_or_render_or_views": true,
+  "source_path": "data/raw/external_methods/E800/00_entity.bin",
+  "source_sha256": "dc10689a0cd8d2114b080ed16042d00c745a5eb4a7410fe24d6a98597ebcc4d7",
+  "fixed_PDF_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "DPI": 216,
+  "perpage_pixel_cap": 24000000,
+  "aggregate_RGB_cap": 201326592,
+  "compressed_output_byte_cap": 100663296,
+  "max_working_RAM_bytes": 805306368,
+  "no_network_or_text_extraction": true,
+  "identity_unknown_before_views": true,
+  "no_native_or_protected_or_original_manuscript": true,
+  "bindings": {
+    "experiments/E801_MGH_FIXED_ORIENTATION_READING_PROTOCOL.md": "ec160c34236460c100e24505bbba1183c897ab6ef35b0aee5901c75ea6a21119",
+    "tools/register_E801.py": "642da60982063aa3a3a6cfbfa2c4c9f875c260225160b0fa35dc72c1776013c8",
+    "results/E800/report_artifact_manifest.json": "e5821888819495290f48666d094ba7c25ee3e847d1050d077b30a6eb2d9a80d9",
+    "reports/E800_LITERAL_MGH_PDF_ADMISSION_REPORT.md": "c37b6db77c8fc941cea41372b6b332afbb273b59e7511a84ce0aeb3b4c51298d",
+    "results/E800/v1/independent_audit.json": "2f3c6913987f809aeaf8f5898149f5827cdaef1a516fa31a1d69a8e267b619e3",
+    "results/E800/v1/final_supervisor.json": "8a991d037cef6403a024aac3695d14375aaae0edad4a44c2a6ab0564b22cd3da",
+    "data/raw/external_methods/E800/00_entity.bin": "dc10689a0cd8d2114b080ed16042d00c745a5eb4a7410fe24d6a98597ebcc4d7",
+    "results/E800/v1/admission/container.json": "ba39be3596b24283972897f552450a9dfa64ee824c417ecedc5fe50daf1fe28d",
+    "results/E800/v1/admission/receipt.json": "d6794fe7655458dd2e52b1e6e0dae3bddf1f6949b384fc141f073797b14ffa11",
+    "data/metadata/E800_exposure_log.json": "939ef5d7a0ac4e4d70ee2ce6078b95382d4629fc020f705e47d4a845ea07762e",
+    "results/E800/v1/qualification_v3.json": "5e5530a5a88bdf03242f8913c630a9782e58088e0551d501037b3a8f0a834cb1",
+    "tools/E800_io.py": "dc0525b6eaf6d378c9a6d5746e667b1fb61227ce831b1d3926b7b58b2a12bdb0",
+    "tools/E800_container.py": "7bc5e448e20d160743b8f428ff6d3b2b70ee2903593a333b62a07b798bb7cbb5",
+    "tools/audit_E800_v3.py": "499a1c10da53d2f922f8d1a17b41dd6ddf8544a113ca350d2403c05a1c1bba12",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E799/v1/qualification/source_free.pdf": "577c1522b254c5709f8f6411b079e888a2a1a3880576b323253648014de5c49e"
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "name": "positive",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": true,
+      "P1": "PUBLISHER_LOCATION_LITERAL_ONLY"
+    },
+    {
+      "name": "empty200",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "200_location",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "redirect_no_location",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "status_301",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": true,
+      "P1": "PUBLISHER_LOCATION_LITERAL_ONLY"
+    },
+    {
+      "name": "status_302",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": true,
+      "P1": "PUBLISHER_LOCATION_LITERAL_ONLY"
+    },
+    {
+      "name": "status_303",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": true,
+      "P1": "PUBLISHER_LOCATION_LITERAL_ONLY"
+    },
+    {
+      "name": "status_307",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": true,
+      "P1": "PUBLISHER_LOCATION_LITERAL_ONLY"
+    },
+    {
+      "name": "status_308",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": true,
+      "P1": "PUBLISHER_LOCATION_LITERAL_ONLY"
+    },
+    {
+      "name": "unready_status_201",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": null,
+      "P1": "NOT_READY_SOURCE_STATUS"
+    },
+    {
+      "name": "unready_status_304",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": null,
+      "P1": "NOT_READY_SOURCE_STATUS"
+    },
+    {
+      "name": "unready_status_400",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": null,
+      "P1": "NOT_READY_SOURCE_STATUS"
+    },
+    {
+      "name": "unready_status_403",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": null,
+      "P1": "NOT_READY_SOURCE_STATUS"
+    },
+    {
+      "name": "unready_status_404",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": null,
+      "P1": "NOT_READY_SOURCE_STATUS"
+    },
+    {
+      "name": "unready_status_500",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": null,
+      "P1": "NOT_READY_SOURCE_STATUS"
+    },
+    {
+      "name": "http",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "upperhost",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "barehost",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "credentials",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "port",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "query",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "fragment",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "percent",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "backslash",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "space",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "relative",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "empty_path",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "long",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "unicode",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": false,
+      "P1": "NO_ELIGIBLE_LOCATION_IN_HEAD_METADATA"
+    },
+    {
+      "name": "path240",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": true,
+      "P1": "PUBLISHER_LOCATION_LITERAL_ONLY"
+    },
+    {
+      "name": "mixed_location_name",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": true,
+      "P1": "PUBLISHER_LOCATION_LITERAL_ONLY"
+    },
+    {
+      "name": "duplicate",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": null,
+      "P1": "NOT_READY_LOCATION_MULTIPLICITY"
+    },
+    {
+      "name": "invalid_name",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": null,
+      "P1": "NOT_READY_HEADER_SCHEMA"
+    },
+    {
+      "name": "folded",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": null,
+      "P1": "NOT_READY_HEADER_SCHEMA"
+    },
+    {
+      "name": "transport",
+      "source_status": "TRANSPORT_ERROR",
+      "prediction": null,
+      "P1": "NOT_READY_SOURCE_HEADERS"
+    },
+    {
+      "name": "reported_URL_mismatch",
+      "source_status": "REPORTED_URL_MISMATCH",
+      "prediction": null,
+      "P1": "NOT_READY_SOURCE_HEADERS"
+    },
+    {
+      "name": "overcap",
+      "source_status": "PARTIAL_HEADERS_OVER_CAP",
+      "prediction": null,
+      "P1": "NOT_READY_SOURCE_HEADERS"
+    },
+    {
+      "name": "pair_metadata_cap",
+      "source_status": "HEADER_PAIR_METADATA_OVER_CAP",
+      "prediction": null,
+      "P1": "NOT_READY_SOURCE_HEADERS"
+    },
+    {
+      "name": "close_error",
+      "source_status": "COMPLETE_HEADERS",
+      "prediction": true,
+      "P1": "PUBLISHER_LOCATION_LITERAL_ONLY"
+    }
+  ],
+  "malformed_packet_cases": [
+    "method",
+    "logical_open_calls",
+    "creator_pid",
+    "entity_read_calls",
+    "complete_header_SHA256",
+    "complete_header_bytes",
+    "finished_utc",
+    "no_redirect_follow",
+    "source_status"
+  ],
+  "full_fresh_flows": [
+    "positive",
+    "negative",
+    "nonpass",
+    "refusal"
+  ],
+  "both_position_real_partial_controls": [
+    "producer_failure",
+    "producer_missing",
+    "producer_deadline",
+    "reference_failure",
+    "reference_missing",
+    "reference_deadline"
+  ],
+  "strict_JSON_refusals": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "duplicate_final_refused": true,
+  "standalone_success": true,
+  "owned_HEAD_body_tripwire_never_called": true,
+  "all_owned_children_ended": true,
+  "real_transport_unqualified_by_stubs": true,
+  "no_actual_request": true
+}

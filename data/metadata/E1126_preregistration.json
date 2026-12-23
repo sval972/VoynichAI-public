@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-31T05:15:03.404359+00:00",
+  "before_new_sampling_code": true,
+  "derived_TRAIN_only": true,
+  "new_fit": false,
+  "cohorts": 39,
+  "phase_seconds": 900,
+  "output_cap_bytes": 134217728,
+  "primary": "cross-line exact word collision with generated words/counts/lengths/firstword, shared >=3word eligibility only",
+  "bindings": {
+    "experiments/E1126_FREE_LINE_COLLISION_PROTOCOL.md": "7a4a34c6eac92b43ed1ec9ac872d99114ab9a44386a9eaae68611faad70200bf",
+    "tools/prepare_E1126.py": "0c090150d98d4fd765f7d121e73ea40604b9ded770ddc3ba782dec2e16cb030e",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1125/manifest.json": "c9845618ef2541dddafbd875a7e1c897cb276fb06a62cc056ad33786dc69fcf3",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "data/metadata/E1124_code_freeze.json": "a26eaa4b9b43f3163d156a251b3611f1c46eb39ea97fcb8911273c135ff045fd",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be"
+  }
+}

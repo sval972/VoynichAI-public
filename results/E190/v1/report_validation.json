@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "56c37079889787f106f78dc63587a9b1bace9639ecce24458c17bfb02ef77ece",
+  "writer_and_table_audit_sha256": "925d75a3e0c6e21cb47519064398784ab1ac24dac0933130b7c7329e91b1808e",
+  "rows_verified": 24,
+  "numeric_cells_verified": 136,
+  "scientific_verifier": "tools/verify_E190_pixel_geometry_learning_v2.py",
+  "original_v1_fail_preserved": true
+}

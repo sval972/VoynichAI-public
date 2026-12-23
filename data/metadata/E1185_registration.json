@@ -1,0 +1,22 @@
+{
+  "bindings": {
+    "data/metadata/E1184_exposure_and_closure.json": "cafc7fdf8955eba606c7ad53bb79f9a4b2b2fd1c3137738e7d7ceb4023e2f95f",
+    "data/metadata/E1185_kernel_source_history.json": "4ffee05f8ffc6272119215298607c28b158fd7edbaabb71a1c6e93ba7371bc07",
+    "experiments/E1185_IZUMO_PREDICTIVE_STATES_PROTOCOL.md": "9aa037839ae14adef0afd3c63d10317b8f6b8c457d8a90748def1cde12bbbde1",
+    "logs/research_run_20261026/E1185_fixture_correction.md": "9ae33d1110242e45c09b49fb9d3fadf834310ab3c34f272e99960a8bf9a764be",
+    "logs/research_run_20261026/E1185_scientific_checks.txt": "e139956977d56fe408df075580a42096a089d86886d307fecb755245ff9632b2",
+    "tests/test_shelf_predictive_states.py": "ee139388efd23ce0965470d20da203d72f750c5e09a911a9bb994bd370c44a01",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "tools/E1185.py": "5edcfb226f190e2a1a46898ce446d30c558c85f0a4c10d4f18496ea54749b834"
+  },
+  "passes": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "role": "external documentary fitted kernel, includes f7 contribution. No local corpus or fit.",
+  "sha256": "9544023db18b1cc0dccd3e9a9b797d8cf0d5f3d3c634b5593a9460a2bb1cd9c4",
+  "source": "results/E1184/producer.json.gz",
+  "source_history": "UNKNOWN index, manually verified exact E1184 hash and audited parent",
+  "status": "FROZEN_BEFORE_KERNEL_BODY_READ",
+  "study": "E1185"
+}

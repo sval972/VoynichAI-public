@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-10-05T00:41:55.333971+00:00",
+  "protocol": "experiments/E284_posterior_spelling_proposal_protocol.md",
+  "sha256": "b3bc2f694b52574e8bfbc954fc3aad2116c29f11d3c5c364747c43fb589eeaec",
+  "code": {
+    "src/statistics/latent_expansion_counts.py": "c69e506037765200613308f17bdff5b4708309ca9b2413375acbbb3e1b284a16",
+    "tests/test_latent_expansion_counts.py": "9818a505d6057196ba77c95b654412e9a14bcf145e8b97806ee83d58ebd13f60",
+    "tools/E284_independent_reference.py": "c02027f547e1eb2c9762ea2872e809afb543e8e6595b4eac82868025d4a49382",
+    "tools/run_E284_spelling_qualification.py": "4b3b9e28b88d4f2a83738b49cfcb7fdf473f66082bfc44f6af846e4ee634096f",
+    "tools/run_E284_posterior_spelling_proposals.py": "2d3fb975340f40649e36a1678c9cbf0e17254e3ddd36e3d51609749e2e8edc8e",
+    "tools/register_E284_posterior_spelling_proposals.py": "d879e9249ff44ce243316c70e977f05d1bdafa741e9caee1a3e9540457e2904b"
+  },
+  "inputs": {
+    "src/statistics/wildcard_abbreviation_channel.py": "6deb5148d9893a7fac1de9e4ca218fccb4d7bc8901d263bc02e5b8113c99168b",
+    "tools/E281_control_spec.py": "3a2d9e6ea69b8d07b328d7d8d5062cbb24c839fe37ec240f4822291765f42ed6",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E280/v1/fold_lexicons.jsonl.gz": "832799ad8444a14261f653dd404a05752cf656e841d3b5894e023aef64a0ec75",
+    "results/E280/v1/candidate_rows.jsonl.gz": "0b5093afae28a3e641f6afcda1be69077c16ba3c2bb899fbf27f07989d6da250",
+    "results/E283/v1/fitted_models.jsonl.gz": "b0f75a42e981dee4fa90faa0cb60bf9acb94dc6eb303f0bf393096dc1f530d1d",
+    "results/E267/v1/fold_models.jsonl.gz": "8639138f25a5857b6156c5cc3ed2e15a51e128386226f26dcb5bb6f706cbb4c1",
+    "results/E283/report_artifact_manifest.json": "7f62ff5779aa37b63a71a383467ce630c42df9d08e46f37a2d0bb974b3f5b5db",
+    "experiments/E284_next_architecture_design_brief.md": "90def0ce0c4158c341f964874fa12f9d855f403478bd2b29db08456368554826"
+  },
+  "before_new_counts_or_proposals": true,
+  "no_new_fit_or_target_evaluation": true,
+  "proposal_minimum_unit_expected_count": 0.1,
+  "top_per_unit": 1,
+  "tie_rule": "exact float count ties, lexical order",
+  "annotation_inventory_assessment_after_hashed_proposals": true
+}

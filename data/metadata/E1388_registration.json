@@ -1,0 +1,27 @@
+{
+  "bindings": {
+    "data/metadata/E1387_exposure_and_closure.json": "cf579915f59a932c9123a94d1656674abc5ea928503e12f865292f30b54223cc",
+    "experiments/E1388_EQUAL_JUNCTION_DONOR_BUDGET_PROTOCOL.md": "fc89adeeec2e902188d8c217982cb5c1b3b6b713588b0afdaadbcca961c8b7f8",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1385.py": "6063834b6b4f9dd32ac4c80aa2968618b3b3958116ca6cafab800f9647af8842",
+    "tools/E1386.py": "bb62f3ff2d3c82de4bb851bf007219c9b746e8bb02c3b7d4e7566650dd459526",
+    "tools/E1387.py": "2f7ea3fa5891309efa5383aae8cbaa42a464afa83ea7b3631fce70a031f87e6c",
+    "tools/E1388.py": "69d99d734c97a3eccce83f39ef87b2b3804e118c59e1411279130bf8286f3a24"
+  },
+  "lane": "derived TRAIN equal role-specific junction donor counts",
+  "passes_per_phase": 1,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1387/auditor.json.gz": "bfb9c1ebcff939f3f89e1517eeac62c1cc8e37620881fe6945fc562700d913e5"
+    },
+    "producer": {
+      "results/E1387/producer.json.gz": "6f401c75dfbba8e76a7e7fe4a06004a0f888c727bee2216c702425a7211fb6d3"
+    }
+  },
+  "study": "E1388",
+  "wall_seconds_per_phase": 90
+}

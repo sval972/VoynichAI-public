@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-15T22:49:32.709902+00:00",
+  "bindings": {
+    "experiments/E696_UNANCHORED_SEARCH_QUALIFICATION_PROTOCOL.md": "ccc836c97976729510a482057fdf4e616477d1df5fed761b1ba5643a89545729",
+    "tools/register_E696_unanchored_search.py": "f8dcfbe5cb3330b724d38387b64528e1cca051c8f054a456d051a157e9e098c4",
+    "results/E695/report_artifact_manifest.json": "76f716da2a1c17e4c9b9df342d2e9e82afaa96d3faed3d601bcf10147431d6ac",
+    "src/statistics/anchored_literal_prior.py": "493f1457734b5e56582ea7b7fd5f622e25c22820fe1a808dd35f49238359e88e",
+    "tools/E695_independent_literal_oracle.py": "445f8de995b8fc029974b351543ac52f09f70c94b8175cbb1bca03b4cc0baf47"
+  },
+  "seed": 696,
+  "cases": 512,
+  "restarts": 3,
+  "steps_per_restart": 120,
+  "T_start": 5.0,
+  "T_end": 0.05,
+  "recenter_every": 100,
+  "sourcefree_only": true,
+  "before_new_search_code": true
+}

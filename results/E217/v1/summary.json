@@ -1,0 +1,18 @@
+{
+  "gates": {
+    "small_ratios_exact": true,
+    "large_ratios_exact": true,
+    "accepted_moves_strict": true,
+    "no_repeated_search_keys": true,
+    "all_converged_local_optima": true,
+    "boundaries_count_exact": true
+  },
+  "joint_mathematical_qualification": true,
+  "small_ratios": 4932,
+  "large_ratios": 24288,
+  "searches": 1644,
+  "global_endpoint_failures": 0,
+  "globally_tied_objectives": 996,
+  "source_free": true,
+  "no_true_encryption_key_or_translation_claim": true
+}

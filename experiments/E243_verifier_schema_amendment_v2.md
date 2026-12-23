@@ -1,0 +1,7 @@
+# E243 verifier-only source-schema correction
+
+The original audit stopped before any decoder/recovery outcome because it assumed that all paired fields except truth/kind must occur identically. Original E212 shuffled messages can additionally retain `natural_truth_sha256`, the checksum of their paired original natural truth. The primary preserves full payloads and compares the original identity fields; no source, selection, cipher stream, gate or primary output changes.
+
+Retain original verifier, failure log and guard. Before rerunning, snapshot all existing E243 result and guard files and freeze a new independent verifier. Compare all baseline identity fields, require unchanged character multisets, reject unknown fields, and independently verify every optional shuffled natural-truth checksum. No natural row may carry that shuffle-only field. Seven corruption/schema fixtures plus the original twenty run before audit. All primary outputs and original source hashes must remain byte-identical before and after the full audit. Write only `validation_v2.json`; original validation never existed. The audit rechecks every selection/unit/recursive-support predicate unchanged. This repairs a verifier assumption, not an experiment result.
+
+Same direct-base CPU guard, five-minute cap, no physical storage fault occurred. Preserve and disclose original failure in the plain-language report. No native, CAL/FINAL, public confirmation or recovery/language claim.

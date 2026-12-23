@@ -1,0 +1,64 @@
+{
+  "utc": "2026-10-20T23:13:10.061957+00:00",
+  "protocol_path": "experiments/E907_EXACT_DERIVATIVE_ASSET_BYTES_PROTOCOL.md",
+  "assets": [
+    {
+      "role": "derivative_PDF",
+      "source_index": 3,
+      "URL": "https://archive.org/download/americanmedicina00mill/americanmedicina00mill.pdf",
+      "descriptor": {
+        "name": "americanmedicina00mill.pdf",
+        "source": "derivative",
+        "format": "Text PDF",
+        "size": "44364143",
+        "md5": "eabcdb9e1acc87ce41a78577fdabff0d",
+        "sha1": "85ac55c70d15df123ec6aa3e75f37a1bc528a6ee"
+      },
+      "source_history": "data/metadata/E907_derivative_PDF_source_history.json",
+      "source_history_SHA256": "9be1e5847d1a5ec994d8b7f230e91966eca81c038af8fa2e40127d1700d3d0c6",
+      "history_status": "UNKNOWN_IN_INDEX_COVERAGE"
+    },
+    {
+      "role": "original_scandata_XML",
+      "source_index": 23,
+      "URL": "https://archive.org/download/americanmedicina00mill/americanmedicina00mill_scandata.xml",
+      "descriptor": {
+        "name": "americanmedicina00mill_scandata.xml",
+        "source": "original",
+        "format": "Scandata",
+        "size": "556821",
+        "md5": "3bccd0138d9c23a93226acf26f0e1366",
+        "sha1": "74a907b6a8c01282f2f9710a83a8cee3ba6e77d8"
+      },
+      "source_history": "data/metadata/E907_original_scandata_XML_source_history.json",
+      "source_history_SHA256": "ba769f0edb54c047a43e2255f85a4962fa09723cd48b7de0347cdcdd194b27e4",
+      "history_status": "UNKNOWN_IN_INDEX_COVERAGE"
+    }
+  ],
+  "request_timeout": 125,
+  "byte_checker_timeout": 30,
+  "scope_storage_cap": 134217728,
+  "before_implementation_or_source": true,
+  "reviewed_network_execution_required": true,
+  "prediction": "Both exact listed derivative PDF and original XML bytes match respective provider sizes/MD5/SHA1",
+  "bindings": {
+    "experiments/E907_EXACT_DERIVATIVE_ASSET_BYTES_PROTOCOL.md": "5bc4a513c7fb8d9c754d347b706270f50792517a5dd7cc88e6a90f62ebd04015",
+    "experiments/E907_design_brief.md": "82db5396179ff4812b05d05e4c9b7de8a5f46d10c1b4d90754539a9ec53a7a8c",
+    "tools/register_E907.py": "e18b62fa3f4ae4c932dbd4085cedd917f8babab0dd637ae06c52ef781e60f197",
+    "tools/prepare_E907_exact_assets_OP.py": "afd653c88f8f6de995ec76ed4f998102008d25fae5eef4bf24e0d72dd81065a2",
+    "data/metadata/E907_exact_asset_preparation.json": "7a4f41daa6bd98ac5a451db6e6c67dd2e817fb6dfa119ca733e27deaf34bb8df",
+    "data/metadata/E907_derivative_PDF_source_history.json": "9be1e5847d1a5ec994d8b7f230e91966eca81c038af8fa2e40127d1700d3d0c6",
+    "data/metadata/E907_original_scandata_XML_source_history.json": "ba769f0edb54c047a43e2255f85a4962fa09723cd48b7de0347cdcdd194b27e4",
+    "logs/resume_20261019_checkpoint_122.json": "04c4fcbbad64347dd2fc4fcfd5c2f7d7505506a851fa499a0da79150c8d86740",
+    "results/E906/v1/independent_audit.json": "5815a934f8dc407aac96a05cbee0cd0723aaf0d73a055490c8a2c217117769bd",
+    "results/E906/report_artifact_manifest.json": "a13c044ecf83ba0c357b85d0f470bb52bf11e9ef9e68c9201fb81c5f24bae2d5",
+    "reports/E906_SELECTED_ITEM_METADATA_REPORT.md": "89a94b66e393c5dbbbf081b43b2949a27d2b858b0a6540d415286b55f1d4fae8",
+    "reports/E904_WITHDRAWN_CLASS_REJECTION_REPORT.md": "5590d7dbdb7a2baa2cffb787ecce9d959b67509ab867ab33678b7fef1bd436e4",
+    "tools/LR160_contract.py": "1f32b41f4f1e40b488ac3e63ea709d782dec9c907d5ae53444f6ff2cdf4ff257",
+    "data/metadata/E906_code_freeze.json": "d1b846667e254c9b11a511daad90e2887fd73f94c0d37175fe693b488f11ae6a",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

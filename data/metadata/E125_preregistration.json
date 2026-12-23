@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-10-02T03:15:59.117698+00:00",
+  "protocol": "experiments/E125_anchor_constraints_protocol_v1.md",
+  "sha256": "b0196bf28065eb653b683caea93e569d7f058180941c887547e765242c048fbc",
+  "inputs": {
+    "results/E123/v1/targets.json": "bda9b2eedb14476fd631dd37b6dc7572a2fe37ae5d60f477c91dca455df7164c",
+    "results/E124/v1/visual_review.json": "ec1c47dedf76d96c3e261a26b507c94ce1ffbe62df6b6230034d9c9e69fecc26",
+    "results/E124/report_artifact_manifest.json": "ac5e45ee011f423165f638017e61219d3126a9a6765f48dc51e9c0ef5f07c93e",
+    "literature/notes/L001_bax_juniper_review.md": "3c36a95396bbf462c5b61b621056351bdcbcdaec40e0f7b99e405dc0aa797c8a"
+  },
+  "candidates": [
+    "ABAB",
+    "CDCD",
+    "xyxy",
+    "ערער",
+    "عرعر"
+  ],
+  "levels": [
+    "L0",
+    "L1",
+    "L2"
+  ],
+  "directions": [
+    "forward",
+    "reverse"
+  ],
+  "toy_source": "orptkcdy",
+  "toy_target": "ABCDEFGH",
+  "prior_unique_hash_checks": 7415,
+  "main_holdout_used": false
+}

@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T07:16:59.147808+00:00",
+  "verifier_sha256": "59773a1f24a7fd03cb156ea2bb031ed5cffee097337420aaa190e1c52f07c637",
+  "fixture_tests": 42,
+  "matrices_verified": 512,
+  "singleton_ratios_verified": 14848,
+  "independent_graph_probabilities": 15360,
+  "independent_interval_bounds": 13859,
+  "maximum_ratio_difference": 4.064304448547773e-12,
+  "metrics_verified": 8,
+  "prior_unique_hash_checks": 10496,
+  "CAL_FINAL_author_test_native_exposed": false
+}

@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "630829bce19755f299b41c939ca3e49f29118b9a09c6a8a5d049f6a7203ccff8",
+  "plain_language_complete": true,
+  "adaptive_not_fresh_or_original_failure_rescue": true,
+  "E334_frozen_before_E333_audit": true,
+  "workers_closed_before_seal": true
+}

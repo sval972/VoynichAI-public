@@ -1,0 +1,50 @@
+{
+  "bindings": {
+    "data/metadata/E1354_registration.json": "8b43d68342f88c91173b5a29bccbc9cc289d4605c8d944123a62567a93ae3ab4",
+    "data/metadata/E1357_exposure_and_closure.json": "4d8d0679b587ed2e16b9b97957ad8b686b2ee9930e839d0862f2f5b81e15ed79",
+    "data/metadata/E1358_IT_EVA_source_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1358_ZL_EVA_source_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1358_CONDITIONAL_WORD_BUDGET_PROTOCOL.md": "0652247201dc1c4a04d6784d14c3cc75e67bdfd48f4132a01a15793814640e9d",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1128/manifest.json": "63d3cbad7d7e7d1baf5a090a42063177e1e6b435ffbc0408beb9b10d8bbeb406",
+    "results/E1128/production_output_freeze.json": "f41baaea53cbe90d31dc1577822d0377dc308b65126f3ace3e8e60e0c740ef75",
+    "src/statistics/eligible_line.py": "1884d6007ec52b17f4b208608884bbb3b67629f508510dfc57cb152e72972dd6",
+    "src/statistics/latent_line_budgets.py": "7252703a88e753684ffc6f6bd5f8ce89227c3318f6074ab6020310f606d9bd40",
+    "tests/test_E1358.py": "c37a839514f2c63180f76eb359d676e7f1604b7447002ace8eb24738a0c64f1e",
+    "tools/E1124_line_oracle.py": "381a856c820f9a82af55b6f861187b4ac6eb0fd8accb2dba47d334d8ed8d269e",
+    "tools/E1128_count_oracle.py": "f12e7a787e0246921eff2a3e0474edba2c9921dc8b47a670f7728ca50c997571",
+    "tools/E1358.py": "fe28631245f6ceeae008fff90daf226082e584adc41b0107d452c730238e9222"
+  },
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "scientific_checks": 100,
+  "sources": {
+    "results/E1124/v1/IT_EVA/model_fold0.json.gz": "13883960ace43dd83bcea6693ec4845129c6751b7e629453d60b58b54aef1b16",
+    "results/E1124/v1/IT_EVA/model_fold1.json.gz": "d8c237c01fcdb7b3e739b40a646cdd40ad692d48d718d23cf6c4e23a8523e6b6",
+    "results/E1124/v1/IT_EVA/model_fold2.json.gz": "50ec2e7b0f92c56fc7836e251f66f82f18b2c8e0109fb33432a6312188c33bf3",
+    "results/E1124/v1/IT_EVA/model_fold3.json.gz": "e66eac274b4d7e05527703346102f6be2454ce3eaee5d81d891b77b09dc211f9",
+    "results/E1124/v1/IT_EVA/model_fold4.json.gz": "c03af187d41b0f1f7435ebe12da6882b82c34c829af7d577de469707063a0c86",
+    "results/E1124/v1/ZL_EVA/model_fold0.json.gz": "ac21e86931f9181625027abdb8978dbdeebe96bab25ce8e4d8d84d33daf4cb9c",
+    "results/E1124/v1/ZL_EVA/model_fold1.json.gz": "64195187f9f67d9aea88631a35b6f038c7f186a205f556de6808ed7ddbca4bd5",
+    "results/E1124/v1/ZL_EVA/model_fold2.json.gz": "8d91029ad8fb1739be75af418d408832ff95c09465a3603da5c5d974061756a8",
+    "results/E1124/v1/ZL_EVA/model_fold3.json.gz": "7ace481694cda4cccbd4a2b10334f61333781143b123f0f53eba493ba5e5d45c",
+    "results/E1124/v1/ZL_EVA/model_fold4.json.gz": "12a597278d3d7b4f436a3fe5739b538f710f2baae59ce1252afc73d00aafec79",
+    "results/E1128/v1/IT_EVA/fit_fold0.json": "85d1b04d2235249651392d80a72a5f16096a634d0cd8f7edbb23efe3247144ff",
+    "results/E1128/v1/IT_EVA/fit_fold1.json": "3a7df6ec9bfc5e76457992475100ad143095abadac99297a9f3b896861b0c2e6",
+    "results/E1128/v1/IT_EVA/fit_fold2.json": "8d5a7677bf3be10756c6af5e598cfa00d51ef3056b63dd6f22a46cadd67ab96d",
+    "results/E1128/v1/IT_EVA/fit_fold3.json": "d3d3a11795cb1dccc421d184fa4fdf49d64ea82c016c96aeb566b0e3cac17202",
+    "results/E1128/v1/IT_EVA/fit_fold4.json": "b2601967de7f4cadb1805534310821ddc0f3f81c2f9af6e0b011aa3093b8b53f",
+    "results/E1128/v1/ZL_EVA/fit_fold0.json": "5ae10ad3fde02bba683070c601364e07ec5b06d3dcf6afa540fcd55fe6db40c1",
+    "results/E1128/v1/ZL_EVA/fit_fold1.json": "fb41a21ad62bf8f31826799ff6f0f2a2a0f241aa4d27c4b2e76e3ad5b02fd68d",
+    "results/E1128/v1/ZL_EVA/fit_fold2.json": "6ce35c0c978cb1709aac8e0a260078a50b527f97eb4ff126b22c5b2779427987",
+    "results/E1128/v1/ZL_EVA/fit_fold3.json": "f4b35b2f47fa1ffce961ed8de1357221876bcf786186c0bf00646592b6b1b604",
+    "results/E1128/v1/ZL_EVA/fit_fold4.json": "eabbb1e24416752107b29db104db123e4f812dea18b1feed6097da88ba92890d",
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "status": "FROZEN_BEFORE_CONDITIONAL_COUNT_PROJECTION",
+  "study": "E1358"
+}

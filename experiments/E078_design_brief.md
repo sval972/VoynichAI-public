@@ -1,0 +1,5 @@
+# E078 - Fitting vocabulary expansion, proposed
+
+E077 shows wrong singleton readings caused by missing target vocabulary even when the true key is in every finite pool. Increase the fitting sample from 5,000 to 10,000 eligible tokens per GEN/EXO book, preserving all normalization and original cipher alphabets. Freeze the new dictionary before opening NUM/DEU positions 7000:8000. Compare old and expanded dictionaries under unchanged E076 selected keys and tied-key pools, with true-key results reported only as diagnostic ceilings. Do not search new keys or choose dictionaries using evaluation.
+
+Separate increased target coverage, new ambiguity, false singleton matches and frequency-rank changes. Preserve any fitting words containing characters outside the old alphabet and report them as inaccessible to the frozen bijection rather than silently widening or filtering the source. Require sufficient source support, no query/fit ID overlap and exact reconstruction from frozen normalized source layers. This isolates dictionary readiness; it cannot establish language or historical spelling. Register a complete protocol before new fitting/evaluation selections.

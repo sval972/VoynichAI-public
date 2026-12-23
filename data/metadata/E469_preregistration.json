@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-12T23:42:03.722036+00:00",
+  "bindings": {
+    "experiments/E469_PERIPHERAL_LABEL_CODE_CAPACITY_PROTOCOL.md": "57274ff7321927eebedb42e53729af7f92f4df908e82bcda082dcff9fff7bcc9",
+    "tools/E469_label_capacity.py": "d0949e5596ef1f217b0aa18eb15cde1a616ec9063ae92cf054c4909d61a6a104",
+    "tests/test_E469_label_capacity.py": "d5239f8182748ea1bb816cbaea96883e38031017f5ec37b8387e355295712101",
+    "tools/run_E469_label_capacity.py": "2aaf2dfc8942e5cf044df562190d247a22c0584b3efd558bcd4e8256fae6cb80",
+    "tools/verify_E469_label_capacity.py": "61b17f47231502b0ddcce9aaf3475cc3826cc50f3dca666c767ea070c82e78c7",
+    "tools/freeze_E469_outputs.py": "7cb59b23a1cd9333b92466a98127ac95a34c55898611d2ce97e3e129853a8151",
+    "tools/register_E469_label_capacity.py": "453a7a87e3f3e74144a3d4501ad353596526b0e5460357d809a684bff624343c",
+    "results/E352/v1/paired_label_ledger.json": "da6719c530119291bcbbfd53ea12321ab2656900220be155bdb102fbd4e0330d",
+    "data/metadata/E352_stageB_registration.json": "d830f4b7eaa9a23491829bd1b9d99f2e77ab67cdda01a49ad3572f0b902f8d6f",
+    "results/E329/v1/group_eligibility.json": "b85362c4233e4e0bf8fbca50b7e6cdecfce09a868b3b615e297737b14ea7d43e",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source_ledger": "results/E352/v1/paired_label_ledger.json",
+  "capacities": [
+    1,
+    12,
+    13,
+    30,
+    31
+  ],
+  "maximum_seconds": 300,
+  "maximum_views": 0,
+  "only_reused_exploratory_TRAIN": true,
+  "not_central_caption_or_whole_calendar_claim": true
+}

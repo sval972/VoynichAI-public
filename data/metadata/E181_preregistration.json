@@ -1,0 +1,30 @@
+{
+  "experiment": "E181",
+  "frozen_utc": "2026-10-03T21:18:48.318330+00:00",
+  "protocol": "experiments/E181_source_free_allocation_protocol_v1.md",
+  "sha256": "f894a7331c37b813708e5a40363267fdd737eeb5aed68b22339227fc83447151",
+  "inputs": {
+    "experiments/E181_design_brief.md": "d9cdb5f628019267511bb47ae7f970681f3f1163a02d0aa506377682ac5d5342",
+    "results/E179/report_artifact_manifest.json": "f023b42e88e71113fe9e46d6a5ee6d6c07f5d8363b160ac5ec51a8ba6b849c6e",
+    "results/E179/v1/validation.json": "103f9fbee4a48184f270c66266f2a96090dd2c17c3225bf5a7ed6f0c5b4e2150"
+  },
+  "code": {
+    "src/statistics/page_allocation_controls.py": "d257296afce4c158ff2d4f56ab980be11e8b79f2fc18ef1529c5670e9db5211a",
+    "tests/test_page_allocation_controls.py": "03b40d1b7364263bc49218f88f51cb3d503e9d60dafebf5d37f22c06ed514257",
+    "src/statistics/prequential_cache.py": "bf9df25b9333f187fb1bd0cb1e3d5c5461945d5233855c5f3114f2b9208df3e5",
+    "tests/test_prequential_cache.py": "89c01159cc993a1142e7a6043c55fb4fb791b31faab37be928f0699df6a80a80",
+    "tools/run_E181_source_free_allocation.py": "60463fff9f278cb2d31f0fc952b27c98e6bad60b31a306f10f01d73bb7a387fc",
+    "tools/verify_E181_source_free_allocation.py": "9ac21e0e0834020932e7c8aa1e91f52597e15b5c35fe0c7d39173d5e6f93ea84",
+    "tools/register_E181_source_free_allocation.py": "21a3318a464db5d0c5400b76f05c5b58fc3f7358e47e3078c68c28a5771137f1",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "cases": 5,
+  "unique_allocations": 5062,
+  "normalization_sequences": 20480,
+  "concentration": 20,
+  "score_tolerance": 1e-10,
+  "normalization_tolerance": 1e-12,
+  "tail_tolerance": 1e-12,
+  "manuscript_content_parsed": false,
+  "prior_unique_hash_checks": 12453
+}

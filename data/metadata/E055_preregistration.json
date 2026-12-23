@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-09-23T00:51:19.359585+00:00",
+  "protocol": "experiments/E055_control_views_protocol_v1.md",
+  "sha256": "fa80c172bb67ea4fc8251a646c9be7a0de69c1b4b93365191b95d907a03bd5df",
+  "prior_seal": "results/E054/report_artifact_manifest.json",
+  "prior_seal_sha256": "7662f51334fbaaa46126633c634ad0b229b4dece9eb7e20b8b69c91cffbeb96a",
+  "input_hashes": {
+    "results/E054/v1/Arabic_DEU_verses.jsonl.gz": "e8821dbcbc1ca24ee5567c071b3fc16dfdd46e192886a202bf960350a2fdf51e",
+    "results/E054/v1/Arabic_EXO_verses.jsonl.gz": "e8b50640f91d7a3af9a27b28f72542c17aac88b10c584891cde7c83f797b98ed",
+    "results/E054/v1/Arabic_GEN_verses.jsonl.gz": "fec15e5946fe213b60ba64b1ac5790b1e09b9faa97e783f7a3d3f814caf28412",
+    "results/E054/v1/Arabic_LEV_verses.jsonl.gz": "068371d329b52e737fa7b2249ec05d70157b679272f5bd89bfec443dfc577665",
+    "results/E054/v1/Arabic_NUM_verses.jsonl.gz": "f31be0b05d7565194d67693f25c79c2063b60509be67b877e72ea3a245425a51",
+    "results/E054/v1/English_DEU_verses.jsonl.gz": "6c5d98b0f70103eddbf4db8992f14e25683ff6b8fbeebc4641fbd3d4ba731b83",
+    "results/E054/v1/English_EXO_verses.jsonl.gz": "9d248a4c1d6830649135004ef732a7f8cb47cb37fc8b3ae6d2b0f7372c482029",
+    "results/E054/v1/English_GEN_verses.jsonl.gz": "36d5b007cfbad4c741133c9fd7ae63a76760781fed42c31102a45244128e42e7",
+    "results/E054/v1/English_LEV_verses.jsonl.gz": "d71e405027acabde35c9300602a28ec314d836c16c96a3c6716b3dc337c8dbea",
+    "results/E054/v1/English_NUM_verses.jsonl.gz": "fb4452f6f537fc5050e522fe1d1dca8c8b597fec191abb48aadabd20cce7d6fe",
+    "results/E054/v1/Hebrew_DEU_verses.jsonl.gz": "23fd5f717b49c26839a482b2c7b8ab496c8fc0c4859696422f7e9a1afc7c024e",
+    "results/E054/v1/Hebrew_EXO_verses.jsonl.gz": "64c62603eb79aea7e0d628c9678ba3a9c182bcb83330e14f9c1b7141253208b5",
+    "results/E054/v1/Hebrew_GEN_verses.jsonl.gz": "64dd57bcd5c31443f92a2276850a85c1aa2c31e43efc2b3afcb4cbbf78c99c29",
+    "results/E054/v1/Hebrew_LEV_verses.jsonl.gz": "884d21fa1b788a2cebe4a2c960f8531ce313c5bb603c21fd748b662bce6399ba",
+    "results/E054/v1/Hebrew_NUM_verses.jsonl.gz": "329c98de4b5156b3c0e35e00d5a7747f34e02e4ab46cd451cffa4c32b559a47c",
+    "results/E054/v1/Latin_DEU_verses.jsonl.gz": "32490cf29fa563165d8a09e9b02c463363de50be9197c698316fb4bafdc81b4e",
+    "results/E054/v1/Latin_EXO_verses.jsonl.gz": "7118f462149da11f00a8529dd78ad34428dc1d1b868d9b8b0c82bab481843480",
+    "results/E054/v1/Latin_GEN_verses.jsonl.gz": "f25083326b0f4aa7dcffaf1c294f30259966138fd1c25b35bd64d225add76b8c",
+    "results/E054/v1/Latin_LEV_verses.jsonl.gz": "90d095173fbfe2f3700e82e46fe37beb6040c17ce9256bd70e8f3f59c029409b",
+    "results/E054/v1/Latin_NUM_verses.jsonl.gz": "eb5815f8aff6b5fd2c194d37b7d9dce0eeeea8da96b0c578ee776acf448cf20a"
+  }
+}

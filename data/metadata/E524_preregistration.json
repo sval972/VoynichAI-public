@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-10-14T06:04:58.719857+00:00",
+  "bindings": {
+    "experiments/E524_EQUAL_LENGTH_GROUP_CONTROL_PROTOCOL.md": "af9dbe62eb24cc5d5a9899ab32f275a13f0d095ea2b7010d9b93a28d9fce19f4",
+    "tools/register_E524_control.py": "8f38d656e1677451a88d1380971c9e03939717281c2eba44f523f94f12490d06",
+    "tools/prepare_E524_plan.py": "763abd8865c58fce5975586441b0b25f5da910221f53c77ac7788231aaf2231b",
+    "tools/run_E524_control.py": "2a03a78ab5cc4c57974867b3b9ac099664b0f536e29dd8b08789670cfdb4218b",
+    "tools/verify_E524_control.py": "ea43d92bfc8ef5162bc69a7e7d43254884f317d28a721d138519d404c6ba0bee",
+    "src/statistics/character_swap_control.py": "bdc2ebc831e04c8997f501902c749ca10b8fe9b260d5215351c598175bdf029d",
+    "tests/test_character_swap_control.py": "59d396924319d327627b220cd0b858583e89c41aa11f2f8937b717428a126a0d",
+    "src/statistics/segment_character_prior.py": "e435851f1cbc1d2a20d07f5700562cfa99a37b1631ad0a4a1e77c875977e61a1",
+    "tests/test_segment_character_prior.py": "586aa0f454939c7bd03152a9b4898743f4b5461a1d4a09730013f5dafe284c63",
+    "results/E520/v1/external_scoring_segments.json": "de9d5706802bc2b80395bebb06b6210aa813da9912e7cb765841b4cf9960c5fc",
+    "results/E521/retention_validation.json": "ab5f34a33ec341ecb633704bb6a27a63ab0f22d6da6dc41d86b3cd38c42a7c0c",
+    "results/E523/retention_validation.json": "abc809c1afa7a49023e0cca84aeb0473815ca7f690aae2fd8574475ed257b5f8",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "orders": [
+    0,
+    2,
+    5
+  ],
+  "max_order": 5,
+  "alpha": 0.5,
+  "tau": 5.0,
+  "pair_limit": 64,
+  "min_training_count": 20,
+  "maximum_seconds": 600,
+  "all_ALREADY_EXPOSED_PRIOR_TRAIN": true
+}

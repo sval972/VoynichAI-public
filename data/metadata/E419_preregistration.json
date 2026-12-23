@@ -1,0 +1,41 @@
+{
+  "frozen_utc": "2026-10-09T08:42:22.560803+00:00",
+  "bindings": {
+    "experiments/E419_EXACT_PRETRAINED_READER_ACQUISITION_PROTOCOL.md": "0a943571dc0cc63724f3cb3f540b06cb9486d59358db78a6ddc2860c2425e84b",
+    "tools/E419_exact_assets.py": "8f4cca1117217b7d0e63c99d1c34ec77ffe8cb9ad09c1625f9ee756c9ac5624a",
+    "tests/test_E419_exact_assets.py": "fa1c3563378de5ca4775a8632fa4ae7a77705395d81802ff22cfea9a1e8b0417",
+    "tools/register_E419_exact_acquisition.py": "bae98daf45da2d1bfac346d1e978af587c3bdd7af8bbb75b343dd5293c4bfd6b",
+    "tools/run_E419_exact_acquisition.py": "8b6f5ee3b96a6ac6bcd58b868d4c69575745c40e7e1668b22e8eb24d9b7f7a92",
+    "tools/verify_E419_exact_acquisition.py": "ee614dd8a91d54be0ee19252296d0a052665fce4ad84c0ee7a26a2d851da24ae",
+    "results/LR048/v1/selected_model_metadata.json": "8be2d6f649ceee1a30e5f587a24ed18895d67678852740b92f1f60382a7d7c50",
+    "results/LR048/v1/selected_package_metadata.json": "74587007cc29a82cecdc51cc1e258179740d4e077e1432d24975f64725ce76a9",
+    "results/LR048/retention_validation.json": "5a637aa74a0e5152718f28a898f3a3ef65f2610dcd91efd0d6e0d7d24a925049",
+    "literature/raw/LR048_metadata/zenodo_15030337.response": "90fa53f2631180a1528b370c182cea23e67b16efbacfa62d57e2e1f017e73fb3",
+    "literature/raw/LR048_metadata/pypi_kraken_6_0_0.response": "df998dd1b5ebd6df8f6cd4ea15dbe33d1e7cde6e56713f532ea622ed3d027f8c"
+  },
+  "assets": [
+    {
+      "filename": "catmus-medieval-1.6.0.mlmodel",
+      "path": "models/pretrained_raw/E419/catmus-medieval-1.6.0.mlmodel",
+      "url": "https://zenodo.org/api/records/15030337/files/catmus-medieval-1.6.0.mlmodel/content",
+      "size": 16388487,
+      "digest_kind": "md5",
+      "digest": "326a6ea675661ec9ce0bb6b1958de495"
+    },
+    {
+      "filename": "kraken-6.0.0-py3-none-any.whl",
+      "path": "data/raw/E419_runtime_sources/kraken-6.0.0-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/37/82/c21ca6ec5ebd93f32cfc36abcf0b75f6d8e6a7abb1903f4359a87a325060/kraken-6.0.0-py3-none-any.whl",
+      "size": 4974482,
+      "digest_kind": "sha256",
+      "digest": "5aea2523c3e3a351861854151a90123bd17be6225b9b6401568e9de29206ae15"
+    }
+  ],
+  "total_cap_bytes": 31457280,
+  "total_request_cap": 4,
+  "maximum_seconds": 300,
+  "socket_timeout": 20,
+  "retries": 0,
+  "execution_install_inference": false,
+  "no_native_or_protected_values": true
+}

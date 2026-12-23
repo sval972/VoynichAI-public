@@ -1,0 +1,537 @@
+[
+  {
+    "role": "printed",
+    "threshold": 100,
+    "connectivity": 8,
+    "retained_owner_component_hole_counts": [
+      [
+        10
+      ],
+      [
+        11
+      ],
+      [
+        10
+      ],
+      [
+        20
+      ],
+      [
+        14
+      ],
+      [
+        35
+      ],
+      [
+        48
+      ],
+      [
+        12
+      ],
+      [
+        20
+      ],
+      [
+        3
+      ],
+      [
+        7
+      ],
+      [
+        10
+      ],
+      [
+        1
+      ],
+      [
+        13
+      ],
+      [
+        5
+      ],
+      [
+        1
+      ],
+      [
+        13
+      ],
+      [
+        25
+      ],
+      [
+        1
+      ],
+      [
+        4
+      ],
+      [
+        2
+      ],
+      [
+        15
+      ],
+      [
+        9
+      ]
+    ],
+    "all_component_count": 69,
+    "all_isolated_component_hole_count": 289
+  },
+  {
+    "role": "printed",
+    "threshold": 100,
+    "connectivity": 4,
+    "retained_owner_component_hole_counts": [
+      [
+        1
+      ],
+      [
+        6
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        10
+      ],
+      [
+        7
+      ],
+      [
+        14
+      ],
+      [
+        20
+      ],
+      [
+        6
+      ],
+      [
+        11
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ],
+      [
+        7
+      ],
+      [
+        1
+      ],
+      [
+        8
+      ],
+      [
+        3
+      ],
+      [
+        1
+      ],
+      [
+        7
+      ],
+      [
+        6
+      ],
+      [
+        1
+      ],
+      [
+        4
+      ],
+      [
+        0
+      ],
+      [
+        5
+      ],
+      [
+        4
+      ]
+    ],
+    "all_component_count": 194,
+    "all_isolated_component_hole_count": 129
+  },
+  {
+    "role": "printed",
+    "threshold": 130,
+    "connectivity": 8,
+    "retained_owner_component_hole_counts": [
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "all_component_count": 23,
+    "all_isolated_component_hole_count": 24
+  },
+  {
+    "role": "printed",
+    "threshold": 130,
+    "connectivity": 4,
+    "retained_owner_component_hole_counts": [
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "all_component_count": 23,
+    "all_isolated_component_hole_count": 24
+  },
+  {
+    "role": "printed",
+    "threshold": 160,
+    "connectivity": 8,
+    "retained_owner_component_hole_counts": [
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "all_component_count": 24,
+    "all_isolated_component_hole_count": 24
+  },
+  {
+    "role": "printed",
+    "threshold": 160,
+    "connectivity": 4,
+    "retained_owner_component_hole_counts": [
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        1
+      ],
+      [
+        1
+      ],
+      [
+        0
+      ],
+      [
+        2
+      ],
+      [
+        2
+      ]
+    ],
+    "all_component_count": 24,
+    "all_isolated_component_hole_count": 24
+  },
+  {
+    "role": "word",
+    "threshold": 100,
+    "connectivity": 8,
+    "all_foreground_components": 16,
+    "excluded_small_components": 14,
+    "hole_counts": {
+      "ALL_INK": 4,
+      "AREA12": 4
+    }
+  },
+  {
+    "role": "word",
+    "threshold": 100,
+    "connectivity": 4,
+    "all_foreground_components": 27,
+    "excluded_small_components": 26,
+    "hole_counts": {
+      "ALL_INK": 0,
+      "AREA12": 0
+    }
+  },
+  {
+    "role": "word",
+    "threshold": 130,
+    "connectivity": 8,
+    "all_foreground_components": 7,
+    "excluded_small_components": 4,
+    "hole_counts": {
+      "ALL_INK": 40,
+      "AREA12": 40
+    }
+  },
+  {
+    "role": "word",
+    "threshold": 130,
+    "connectivity": 4,
+    "all_foreground_components": 16,
+    "excluded_small_components": 11,
+    "hole_counts": {
+      "ALL_INK": 15,
+      "AREA12": 15
+    }
+  },
+  {
+    "role": "word",
+    "threshold": 160,
+    "connectivity": 8,
+    "all_foreground_components": 4,
+    "excluded_small_components": 1,
+    "hole_counts": {
+      "ALL_INK": 2,
+      "AREA12": 2
+    }
+  },
+  {
+    "role": "word",
+    "threshold": 160,
+    "connectivity": 4,
+    "all_foreground_components": 4,
+    "excluded_small_components": 1,
+    "hole_counts": {
+      "ALL_INK": 2,
+      "AREA12": 2
+    }
+  }
+]

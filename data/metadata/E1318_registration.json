@@ -1,0 +1,34 @@
+{
+  "bindings": {
+    "data/metadata/E1317_exposure_and_closure.json": "1a84559c2a0077c16d43c8d90a5bab4ca447242be3189d5acd8e9e9c775bcb9e",
+    "data/metadata/E1318_E1317_scalar_source_history.json": "5e4b43167f83034f57f640a885b1bae3121841e478510a83f2d6d33b2f75da29",
+    "experiments/E1318_LENGTH_GATED_COHORT_PROTOCOL.md": "c25624dd825dca8517eca1a3d1e70d727301a9324d83155b4f492f418f6edce2",
+    "logs/research_run_20261026/E1318_scientific_checks.txt": "ce56bfdb27b0bbc6f8323299bb66fbaaa7628f00ca942d8e0be827f11479cf02",
+    "src/statistics/cohort_shape_calibration.py": "0e78903704c2c5256001e481cec0d31f680e805f33c9e170ad14219c2d14ac9a",
+    "src/statistics/continuous_line.py": "851a37ce874940203d32275a56e5c127711ecace22f73b6e462f71c66c5acb48",
+    "tests/test_E1316.py": "6ddc7e12c33923a509875bec471cfb1abd175b3e669446dc8c64deb084c51539",
+    "tests/test_E1317.py": "b3e72d8baa864ce9da951ca4bbbfa813dfa837ca95623830758da848eeb16309",
+    "tests/test_E1318.py": "48bc51730dc29fe11b5b8a35bcaa80ef740da8ed618e9cdd7ea4f4b14f970e96",
+    "tests/test_cohort_shape_calibration.py": "aba9d9695f464792370594fb3e377bccb49385fb98b40082c613a05880e59bae",
+    "tools/E1157_oracle.py": "4f482f8abda1c00334f715a0150504b7b65037faa0885a48246f523f31592752",
+    "tools/E1180_io.py": "e5cf4b636d1992d1c569c00a39e5e57da700ff9e2f03bb3dd7a4efddd8a693b3",
+    "tools/E1316.py": "90d7c4bd5b3a37481620309cc709cd278be1d8b547ee11c103ad66e438b9ab1f",
+    "tools/E1317.py": "a3cf0b00e37d40358b7c09b20423724fc26a01f7ef9dbbc037ab46b59dc06e65",
+    "tools/E1318.py": "f6c8637e123565bb89d525f22f9429d4e6c83674907c259b74576b102877b212"
+  },
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "scientific_checks": 17,
+  "sources": {
+    "auditor": {
+      "results/E1317/auditor.json.gz": "52a0976602e157fd833043ab6d630f11e683860e7a4e368c834c71ad11f84c0a"
+    },
+    "producer": {
+      "results/E1317/producer.json.gz": "52a0976602e157fd833043ab6d630f11e683860e7a4e368c834c71ad11f84c0a"
+    }
+  },
+  "status": "FROZEN_BEFORE_ARCHIVED_TRAIN_OUTPUT_BODY",
+  "study": "E1318"
+}

@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-09-22T22:41:16.503590+00:00",
+  "protocol": "experiments/E041_terminal_trace_protocol_v1.md",
+  "sha256": "87b8d2cb6cbb5dbe0755b60ef3ca5df191bb2dd2da53e669d1cc624a7d989bef",
+  "prior_seal": "results/E040/report_artifact_manifest.json",
+  "prior_seal_sha256": "7f8225ba01db2bd17ae40561bcd44ba1b97587b6446b5beab9980624a86fa7a8",
+  "new_trace_outcomes_inspected": false
+}

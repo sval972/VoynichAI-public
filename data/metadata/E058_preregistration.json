@@ -1,0 +1,11 @@
+{
+  "frozen_utc": "2026-09-23T01:05:06.119185+00:00",
+  "protocol": "experiments/E058_saved_score_frontier_protocol_v1.md",
+  "sha256": "f9ba1495d278a1b7d95c449bfc0fe5dbf8050ec7396b1deea1e139f048efa1f5",
+  "prior_seal": "results/E057/report_artifact_manifest.json",
+  "prior_seal_sha256": "7b0abd8b5a5fc42efa13d1716541427b029d1ad82deae845e387f3cea260bf39",
+  "input_hashes": {
+    "results/E056/v1/results.json": "b756ff092811bb9ee0a56e064daa078d5996d99e5f3bcd5fd21182a425a7a482",
+    "results/E057/v1/results.json": "8ba2ec2c0a7486ef931f8ae65ae0bedc6d570b49e756dcce1af8cc6d2c5e1d90"
+  }
+}

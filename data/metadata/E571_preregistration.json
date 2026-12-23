@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-10-14T15:55:46.785139+00:00",
+  "before_partial_family_matrix": true,
+  "bindings": {
+    "experiments/E571_PARTIAL_INVERSE_KEY_FAMILIES_PROTOCOL.md": "4430a21db66d10eae814a661d32488ff6b897a2e5dff34d6414cb1621424391c",
+    "src/statistics/partial_inverse_code_families.py": "ad01798dfa109dcdb220486a38610cb205ab2c2e85d66c86dad3f4e567431baf",
+    "tests/test_partial_inverse_code_families.py": "65c38274a7b4a2b15b0f641e39e00612596c84aaecef04e7a88ac4689cdc3ab5",
+    "src/statistics/unit_expansion_crib.py": "5ed92b398521234378c3c1860e5bd8cf5eb9c986097c748b25a3314dc39123a4",
+    "tests/test_unit_expansion_crib.py": "0d569807d56a9ca84c7978e6c291957da9057030ce812a0ec75777aec241d834",
+    "research/notes/E571_PARTIAL_FAMILY_SOUNDNESS_NOTE.md": "984e58029f965b96077196c9f42cb40378e7c361baaaebdbbf3d2c5d33b33bcb",
+    "tools/register_E571_families.py": "caa2ca24201d9686a04fc34eafaf5f388b31d183559f0c3ca126bc336bde9d1b",
+    "tools/run_E571_families.py": "3e969fea6f8d8ea6db524c3bb3f0506d0eec81203f83bb4b5f24c27acbb185fc",
+    "tools/freeze_E571_outputs.py": "3e0e7d5686da7b8e7ac71a0f5cf94381463b464edcd88939446c6e1002beeab4",
+    "tools/verify_E571_families.py": "955c66782f68b9e082a04f5a1e2ff59c428da8f477a18b9472a98e47a5153b16",
+    "results/E570/v1/matrix_inputs.json": "76b09d9e752de73d3b46dbddb608e5e92abdeb899504e4b74d1b7f4ff3ff848e",
+    "results/E570/v1/summary.json": "e065531bba8fc2f60474d04bf9c5a16319119391336353e217d36848bbf1b6af",
+    "results/E570/retention_validation.json": "31c8047495c945ed5e8f2eb1a373ce542c37f43b445eeff8f6e9e423c7d6e694"
+  },
+  "input_path": "results/E570/v1/matrix_inputs.json",
+  "expected_cases": 1536,
+  "fixtures": 22,
+  "max_seconds": 120,
+  "checkpoint_every": 100,
+  "bounds": {
+    "max_states": 10000,
+    "max_families": 256,
+    "max_local_calls": 100000,
+    "max_local_nodes": 10000,
+    "max_local_solutions": 256
+  },
+  "source_free_outcome_informed_qualification_not_fresh_validation": true
+}

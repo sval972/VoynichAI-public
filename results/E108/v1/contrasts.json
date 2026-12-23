@@ -1,0 +1,210 @@
+[
+  {
+    "native": "IT_EVA",
+    "generator": "BASE_19_to_55_EVA",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.05407285057976545,
+      "R_minus_A": 0.05567887290579234,
+      "CTX_minus_R": -0.0016060223260268912,
+      "CTX_minus_AR": 0.050182487118894045,
+      "A_minus_AR": -0.0038903634608714087,
+      "R_minus_AR": 0.051788509444920944
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "IT_EVA",
+    "generator": "BASE_55_to_19_EVA",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.054817047712814135,
+      "R_minus_A": 0.055915563068438805,
+      "CTX_minus_R": -0.0010985153556246755,
+      "CTX_minus_AR": 0.05172601745818432,
+      "A_minus_AR": -0.0030910302546298136,
+      "R_minus_AR": 0.05282453281380901
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "IT_EVA",
+    "generator": "NO_SPECIAL_19_to_55_EVA",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.06214333065207402,
+      "R_minus_A": 0.057114378283136494,
+      "CTX_minus_R": 0.005028952368937527,
+      "CTX_minus_AR": 0.05573210734303345,
+      "A_minus_AR": -0.006411223309040573,
+      "R_minus_AR": 0.05070315497409593
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "IT_EVA",
+    "generator": "NO_SPECIAL_55_to_19_EVA",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.060472241233041735,
+      "R_minus_A": 0.058079742260312324,
+      "CTX_minus_R": 0.0023924989727294047,
+      "CTX_minus_AR": 0.05730469145448433,
+      "A_minus_AR": -0.0031675497785574056,
+      "R_minus_AR": 0.05491219248175493
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "IT_STA",
+    "generator": "BASE_19_to_55_STA_IT",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.04831307096102197,
+      "R_minus_A": 0.048489064601772186,
+      "CTX_minus_R": -0.0001759936407502113,
+      "CTX_minus_AR": 0.0447529445253697,
+      "A_minus_AR": -0.003560126435652273,
+      "R_minus_AR": 0.04492893816611991
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "IT_STA",
+    "generator": "BASE_55_to_19_STA_IT",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.050165968263311,
+      "R_minus_A": 0.04955367372882835,
+      "CTX_minus_R": 0.0006122945344826524,
+      "CTX_minus_AR": 0.047089725095390944,
+      "A_minus_AR": -0.0030762431679200635,
+      "R_minus_AR": 0.04647743056090829
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "IT_STA",
+    "generator": "NO_SPECIAL_19_to_55_STA_IT",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.05265579567691503,
+      "R_minus_A": 0.047669678850240906,
+      "CTX_minus_R": 0.004986116826674127,
+      "CTX_minus_AR": 0.04889751023340937,
+      "A_minus_AR": -0.0037582854435056546,
+      "R_minus_AR": 0.04391139340673525
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "IT_STA",
+    "generator": "NO_SPECIAL_55_to_19_STA_IT",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.0560487698193017,
+      "R_minus_A": 0.05262408614000415,
+      "CTX_minus_R": 0.0034246836792975557,
+      "CTX_minus_AR": 0.051763603757001286,
+      "A_minus_AR": -0.004285166062300417,
+      "R_minus_AR": 0.048338920077703726
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "ZL_EVA",
+    "generator": "BASE_19_to_55_EVA",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.05311457357815209,
+      "R_minus_A": 0.050489729667426694,
+      "CTX_minus_R": 0.0026248439107253996,
+      "CTX_minus_AR": 0.05117935785583705,
+      "A_minus_AR": -0.0019352157223150488,
+      "R_minus_AR": 0.04855451394511165
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "ZL_EVA",
+    "generator": "BASE_55_to_19_EVA",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.05385877071120077,
+      "R_minus_A": 0.05072641983007316,
+      "CTX_minus_R": 0.0031323508811276156,
+      "CTX_minus_AR": 0.052722888195127326,
+      "A_minus_AR": -0.0011358825160734535,
+      "R_minus_AR": 0.04959053731399971
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "ZL_EVA",
+    "generator": "NO_SPECIAL_19_to_55_EVA",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.06118505365046066,
+      "R_minus_A": 0.05192523504477084,
+      "CTX_minus_R": 0.009259818605689817,
+      "CTX_minus_AR": 0.056728978079976455,
+      "A_minus_AR": -0.004456075570484214,
+      "R_minus_AR": 0.047469159474286635
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "ZL_EVA",
+    "generator": "NO_SPECIAL_55_to_19_EVA",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.059513964231428365,
+      "R_minus_A": 0.05289059902194668,
+      "CTX_minus_R": 0.006623365209481695,
+      "CTX_minus_AR": 0.058301562191427334,
+      "A_minus_AR": -0.0012124020400010455,
+      "R_minus_AR": 0.05167819698194564
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "ZL_STA",
+    "generator": "BASE_19_to_55_STA_ZL",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.049147948050332284,
+      "R_minus_A": 0.04578891853902423,
+      "CTX_minus_R": 0.0033590295113080596,
+      "CTX_minus_AR": 0.04752848095731784,
+      "A_minus_AR": -0.0016194670930144476,
+      "R_minus_AR": 0.044169451446009776
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "ZL_STA",
+    "generator": "BASE_55_to_19_STA_ZL",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.05100084535262132,
+      "R_minus_A": 0.0468535276660804,
+      "CTX_minus_R": 0.004147317686540923,
+      "CTX_minus_AR": 0.04986526152733908,
+      "A_minus_AR": -0.0011355838252822376,
+      "R_minus_AR": 0.04571794384079816
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "ZL_STA",
+    "generator": "NO_SPECIAL_19_to_55_STA_ZL",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.05349067276622534,
+      "R_minus_A": 0.04496953278749295,
+      "CTX_minus_R": 0.008521139978732398,
+      "CTX_minus_AR": 0.05167304666535751,
+      "A_minus_AR": -0.001817626100867829,
+      "R_minus_AR": 0.043151906686625115
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  },
+  {
+    "native": "ZL_STA",
+    "generator": "NO_SPECIAL_55_to_19_STA_ZL",
+    "native_minus_generator": {
+      "CTX_minus_A": 0.056883646908612015,
+      "R_minus_A": 0.049923940077256194,
+      "CTX_minus_R": 0.006959706831355827,
+      "CTX_minus_AR": 0.054539140188949425,
+      "A_minus_AR": -0.0023445067196625918,
+      "R_minus_AR": 0.0475794333575936
+    },
+    "scope": "Difference of means; distinct native-fold and generated-trajectory sampling, not paired documents"
+  }
+]

@@ -1,0 +1,9 @@
+# E471 — Same ID1 original word-baseline context
+
+AfterE470exact19links, before newviews. Same previouslyfixedID1/source-index0, sourceE438rawvertices and E470linkedsourcea/eendpoints; no source token/class strings, newselection, mapfit, protected/native text or intrinsicunitcounts. E456primarykeypointrefusal/E463failedinclinationconvention unchanged.
+
+Rawreferencecontext is axis-aligned envelope union ofeveryunchangedID1polygonvertex andtwolinkedword-baseline endpoints, expanded39raw-referenceedgepixels andoutwardrounded. Freeze thisgeometry, thenprojectfourintegercorners viaE442∘E455∘E456candidate center→fixededgeconvention andoutwardroundYalecrop. Refuseviewsifclipped/empty; no crop enlargement orreplacementafterview. Source/institutional unmodifiedcrops retained for numericalverification; only institutionaloriginal and its3×two-paneldiagnostic viewed, maximum2views. No enhanced/rotated/resampledworddata yet.
+
+Overlay unchangedmagentaoutline width2displaypixels plusa→elinecyan width2 andgreenstart/blueendcirclesradius3displaypixels. Numericidentification only, no character/wordnames. Exactdisplaycoordinates nearestinteger tiespositive; pixels repeated3×, no interpolation. P1source/chain/crop/segment/pixel audit and33fixtures pass. P2primedobservercoarsebaseline-along-writing associationSUPPORTED/CONTRADICTED/UNKNOWN; physicalwordboundaries/readingdirection/orderedglyphidentity remainUNKNOWN unless independentlysecured. Onecasecannotvalidateall47vectors.
+
+Produceroutputsboundbeforeindependentnumeric/pixel audit andviews. SourceWordVec convention documented butnotphysicaltruth; currentdate/sourceversion/pixel-edge uncertainty retained. CPU<300seconds,tinycrops,physicalguard; no network/GPU/Azure/contact/publication/reset. Next known-source orientedsamplingqualification or source-label availability/readiness before anynativeweak-annotation readercanary. No translation or languageassignment from overlay.

@@ -1,0 +1,39 @@
+{
+  "frozen_utc": "2026-10-02T03:19:53.276697+00:00",
+  "protocol": "experiments/E126_botanical_compatibility_protocol_v1.md",
+  "sha256": "072db6c126936af42044a8f51e9504ddf7f656d852171c5ff30ab4f68e311042",
+  "inputs": {
+    "data/images/E124/originals/f16r.jpg": "1a7e9d3d9e6c647d73899317cf21c2967ded0e30517c5020e7c2093f6d99f265",
+    "results/E124/v1/visual_review.json": "ec1c47dedf76d96c3e261a26b507c94ce1ffbe62df6b6230034d9c9e69fecc26",
+    "results/E125/v1/summary.json": "4398e3e8517b24e8cafa8b1cff0403e3cf37e01c03fbb32396dc1e2cf0a8681c",
+    "research/anchor_assessment/independent_gates_v1.md": "b189a8e80f0279842460e504ace042b3e5d060806810081bd3250178bae4aa9c",
+    "results/E125/report_artifact_manifest.json": "42b06a8db7b1697d379b7eb5edc787e29ee69f7366a380954b686aa1cf718e4f"
+  },
+  "bounds": {
+    "queries": 6,
+    "families": 3,
+    "web_opens": 8,
+    "reference_images": 2,
+    "downloads": 1,
+    "download_bytes": 20971520
+  },
+  "candidates": [
+    "Juniperus oxycedrus",
+    "Cupressus sempervirens",
+    "other",
+    "none",
+    "composite",
+    "uncertain"
+  ],
+  "trait_domains": [
+    "leaf_form",
+    "leaf_arrangement_attachment",
+    "branching",
+    "reproductive_architecture",
+    "fine_diagnostic_characters"
+  ],
+  "prediction": "At least one reference diagnostic character cannot be securely assessed; exact species gate remains open.",
+  "unblinded": true,
+  "main_holdout_used": false,
+  "prior_unique_hash_checks": 7435
+}

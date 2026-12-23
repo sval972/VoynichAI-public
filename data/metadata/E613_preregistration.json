@@ -1,0 +1,33 @@
+{
+  "frozen_utc": "2026-10-15T06:06:54.085731+00:00",
+  "before_positive_extension_fixtures_or_use": true,
+  "bindings": {
+    "experiments/E613_POSITIVE_EXTENSION_TRANSFER_PROTOCOL.md": "85ea1edcf4dc68aad3d0433e9af2f18a7af2c87751fc68fce650b61a29ad5dd8",
+    "src/statistics/positive_constraint_extension.py": "599e6a91df5bd252a819d7ad99a782e4d5e41eac2c524af953e4b5858f091156",
+    "tests/test_positive_constraint_extension.py": "9222243b3bc137c724634bc1b5e12f5b02fe08cc2fec9bd336969cbefa4fbd46",
+    "research/notes/E613_POSITIVE_CONSTRAINT_EXTENSION_PROOF.md": "0c94f0b2c74fb37c5a274116f3dd570be058a5cf555ebc6b65e387bfdbb4d4a4",
+    "src/statistics/codeword_decodability.py": "4bdc9d6abfb10153d6bb2b241a83a68370cf964e8a417a9df3b3095d428ddd6a",
+    "tools/E569_product_automaton_oracle.py": "4fa9a069c7a51c44a07fdafb28d2e615cf2aff3a5087474fa9674edf2fd05142",
+    "results/E598/retention_validation.json": "a1171c15fcc4840ead0214df67a938408f4a45f6a6600c4dbe8495360ef42754",
+    "results/E606/retention_validation.json": "b237d5573273b705da37d3bbb6989a557f0339b806f01a374c866837dffa173a",
+    "results/E598/v1/models.json": "74bbf5ef140a3ac05221fc7237690e4289a81abf6196176fdb67459cc23d68c6",
+    "results/E606/v1/models.json": "8c9f926046db6cf80380f1ef685401d2617551677e09a2f566f01eabd0a02032",
+    "results/E598/v1/queries.jsonl.gz": "65813b7debfb1ddec1a1280ce8792ff8ec639fa80ff3bb39332244198494eaca",
+    "data/metadata/E598_output_freeze.json": "46b0e3575820b558e944df26533c5e9e84242315f14f18627011e936c58c34e5",
+    "data/metadata/E606_output_freeze.json": "c598474b2d2920143cc96a11ff33dc30647fb55b944211a600499ecdab56c7a5",
+    "results/E598/v1/summary.json": "99773b2eda504684eda4bf665b216101f966c92ccc4f23b4d8af81c33e6ac713",
+    "results/E606/v1/summary.json": "6a62b0538fb44db30db6c2fc8d11e926638ae736e6733c9a4c8c7263f3484f52",
+    "tools/register_E613_positive_extension.py": "e85b2b6d10ceef889703bf5f79a3f20aa9658fbef182a85b25954e72e4bfea99",
+    "tools/prepare_E613_positive_extension.py": "564e506a738b50c4229e1a565ab2cb9bb33c4ae0bc06381ff3b5255e1bc3c3ba",
+    "tools/run_E613_positive_extension.py": "33f420cdaf31d4c7372a51ff420c383dbf558b90b308526650155750b289caaf",
+    "tools/freeze_E613_positive_extension.py": "b80546a5c07d8f48154862b9b5d4f6f814355eeae4d1d65f8d0fd33556b061eb",
+    "tools/verify_E613_positive_extension.py": "8c32055e3880731a9914e05fbd12492b730c3398c7f61f8a09ac65cec3dfbc56"
+  },
+  "source_questions_per_phase": 279885,
+  "questions": 1119540,
+  "fixtures": 12,
+  "max_seconds": 600,
+  "audit_seconds": 900,
+  "max_artifact_bytes": 209715200,
+  "no_native_inputs": true
+}

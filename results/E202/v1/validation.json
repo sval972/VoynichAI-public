@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "verifier_sha256": "e39150dd0921ae2c3d28df12b2d1c34872f6ee8f5eaf53dc05db3b0448e994ca",
+  "fixtures": 42,
+  "isolated_controls": 667,
+  "joined_cases": 444889,
+  "independent_character_trie_inverse": true,
+  "independent_stack_expression_parser": true,
+  "independent_published_branch_policy": true,
+  "all_rows_counters_predicates_counterexamples_exact": true,
+  "prior_unique_hash_checks": 16364,
+  "seconds": 39.14465519999794,
+  "new_native_or_corpus_exposure": false
+}

@@ -1,0 +1,11 @@
+# E151: Exact second-source identity and image-acquisition readiness
+
+Use only retained E083original catalogue/ZIP inventory/selection/XML metadata and E100source exposure. Both selected XMLtexts already exposed; sample1image seen, sample2image not acquired. Recent source-only lookup identifies catalogue shelfmarks BnFheb.1349and34and Ashkenazi labels; this is already exposed documentary planning, not a new blind result. No CONTENT statistics, normalization, new pixels or fitting here.
+
+Freeze exact-name joining: original selected two XMLmember paths; Description fileName; original catalogue filename field; original ZIP XML/JPEGmember entries. Require exactly one match per source, matching basename/extension and pixel frame metadata. Preserve raw catalogue row/header/byte spans, all fields including empty dates and original authors train/test designation. Unequal raw shelfmark strings support documentary manuscript distinction only, not independence of scribes/population or pristine text. Do not fill missing dates.
+
+Primary engineering prediction: both exact XML/JPEG/catalognames join uniquely, and sample2JPEGrange recipe is bounded (<10MBcompressed, <20MBdecoded, no encryption, supported ZIPmethod, known total/archive version). Save an immutable acquisition recipe: exact member, CRC, offset/sizes, fixed record URL, header30byte first request then filename/extra+compressed payload. No acquisition yet. Preserve rights/readiness gates and separate source2new-pixel exposure from already exposed text.
+
+Scientific fixtures cover duplicate/missing exact joins, empty fields, byte offsets, XMLnamespace/header metadata and unsafe recipe caps. Independently verify joins/spans against raw bytes and prior hashes. CPU under1minute, artifacts under1MB. Next freeze acquisition/geometry and richer-model strategy before new pixels; no nearby member or current image substitution, no source1overwrite, no native test/GPU/Azure.
+
+Catalogue parsing is exact tab separation with raw header/row bytes and line-ending spans retained; no trimming field values. XML filename/unit whitespace is separately retained raw and explicitly trimmed solely for metadata comparison. Recipe expected filename byte length is checked before payload download; max extra65535bounds requested payload below10MB. No image acquisition or pixel/model outcome here.

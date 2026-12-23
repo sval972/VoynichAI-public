@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-23T16:15:26.889660+00:00",
+  "before_new_implementation_or_owned_execution": true,
+  "forecast": true,
+  "actual_source_APIs": 0,
+  "bindings": {
+    "experiments/E1093_OWNED_CONSOLE_BYTE_DELIVERY_PROTOCOL.md": "b92e3bb27d81abea5ad68bbb985fbbc4c0a5b2c1f89e19b17a304b0c8981e288",
+    "tools/register_E1093_OP.py": "d57ae1a89e78596c38c96e2a65a76df8ee889a37927f9498c4dd37611f3a4e0c",
+    "data/metadata/E1093_input_spec.json": "e5c9b323c1a41b9f8aafd504388c28b29340321540abfdb54a863ee2a906b535",
+    "tools/E1092_partial_preservation.py": "3d2a0af923b7116b0e761ea9643e650c0db7a31e4386901ee935d7cf36aade06",
+    "data/metadata/E1092_process_partial.json": "16a82ef971bbe37e8a1023c5473f77ceb06939c001bdf61132a6d1448ee7cd4f",
+    "results/E1092/report_artifact_manifest.json": "19e759cda5e0f763f8a940ab0199abeca9086cc2c30fce061ad40c920454caa3",
+    "data/metadata/E1087_code_freeze.json": "aa56a404274c7da09d7a87810e0ef5fad9bd7686410b0c175a4fde9a36fd33e7",
+    "tools/E1087_runtime.py": "d178c468c39886a3c7f8159827623cfc6b61ebb34ede7d50509eda1d17b7c5b0",
+    "tools/E1087_io.py": "294bf414e7665a7e5a61e487f0ea573e8854b65656e52a3c7fdf11d95743a9a7"
+  }
+}

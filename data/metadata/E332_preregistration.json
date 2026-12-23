@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-10-08T16:08:31.320029+00:00",
+  "protocol": "experiments/E332_grouped_sequence_qualification_protocol.md",
+  "sha256": "22f785a29f4548eeb0bf80638b77e70c4552f3cc38819e5559d9ec200074e6ac",
+  "code": {
+    "src/statistics/grouped_exact_sequence_probability.py": "64e1ca917aa564ba7d27783cb02d6329019298d6648ab1800e94d615b7c2cdb5",
+    "tests/test_E332_grouped_exact_sequence_probability.py": "48a53501c1caa63f338cfe5e77761eb5ca2b5660d9e187d390a570c4e58d0bdd",
+    "tools/run_E332_grouped_sequence_qualification.py": "70ac9db93e16a9aa5d6e8bed0a76a4b8ae4b86eb96481213ec4b438873df5fc2",
+    "tools/verify_E332_grouped_sequence_qualification.py": "01962596934dd6dfa6af96b7092e430b7841e903850a5d4a0f550212d32f61fc",
+    "tools/register_E332_grouped_sequence_qualification.py": "f58302183597a251310fa11b355ea86f2b8ca4387bf84b39b75aa9a14be1958b"
+  },
+  "inputs": {
+    "results/E324/v1/candidate_profiles.jsonl.gz": "4ae76328aea646d95de1f66e3335e514223850a66fbc0ada2216d71ccacb7060",
+    "results/E324/report_artifact_manifest.json": "9c85ad4a31c1288404d43acd7e10ef6c579bb5fcfc17fb78e8e851d5446b751c",
+    "results/E331/v1/alternative_profiles.jsonl.gz": "37acbc274099c0b47fa1b9c076484414ed07ee64c85ff760f56066926708d74d",
+    "results/E331/report_artifact_manifest.json": "d276edb534bfc4fa0cbcdc80a417b839054331fecd83b8d51b2ca71266a6fd0a",
+    "tools/E326_control_spec.py": "fd19776167305674d1295d1ac1bee3dfa42920bf92fd8ade651d38cea039d221",
+    "src/statistics/finite_profile_inference.py": "bb3940827d399708767326011416b8db57ec430529eec8b238fd4ac5dca0415b",
+    "src/statistics/structured_sequence_refusal.py": "678778c5633f0363eb487a7b1bc7f2781e658fec1ec9fd5a2c9dd90a2cadecaf",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_new_benchmark_outputs": true,
+  "scientific_fixtures": 20,
+  "nodes": 982,
+  "long_sequences": 21,
+  "long_model_records": 42,
+  "main_probability_receipts": 84,
+  "producer_seconds": 300,
+  "independent_seconds": 900,
+  "peak_memory_bytes": 1073741824,
+  "no_native_draws_or_power_claim": true,
+  "independent_auditor_frozen_before_outcomes": true
+}

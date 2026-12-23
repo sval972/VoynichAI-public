@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T04:34:11.521190+00:00",
+  "verifier_sha256": "5fa89725d4ecff599bb51375d45ffaad0223598a14eddde48102ec182596d225",
+  "fixture_tests": 24,
+  "independent_image_replays": 370,
+  "independent_feature_gates": 366,
+  "independent_distances": 4392,
+  "condition_summaries": 24,
+  "prior_unique_hash_checks": 7759,
+  "synthetic_only": true
+}

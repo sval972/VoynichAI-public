@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-17T04:58:25.493660+00:00",
+  "status": "PASS",
+  "P0": "PASS_SCOPED_CORRECTNESS_AND_GUARDS",
+  "P1": "NOT_READY",
+  "P2": "NOT_READY",
+  "P3": "NOT_READY",
+  "checked_bindings": 23,
+  "ordinary_GET_attempts": 1,
+  "retained_bytes": {
+    "metadata": 3038
+  },
+  "entity_admissions": {
+    "metadata": true
+  },
+  "producer_imports": false,
+  "metadata_checks": "Separate standard HTMLParser, exact fields/spans/roundtrip/URL lineage",
+  "PDF_container_check": "Independent Poppler if reached; no content read",
+  "shared_assumptions": "Standard HTMLParser and strict codec runtime; not external peer review or medieval historical truth",
+  "no_native_or_protected_body": true,
+  "views": 0,
+  "scope_closed": true
+}

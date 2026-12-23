@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-31T08:03:29.990777+00:00",
+  "before_new_ordinalpairs_support_effects": true,
+  "derived_TRAIN_only": true,
+  "phase_seconds": 900,
+  "audit_seconds": 900,
+  "output_cap_bytes": 134217728,
+  "allocations": 999,
+  "bindings": {
+    "experiments/20261031_CYCLE7_POSITION_DECISION.md": "95a1eda1c37174014b4f4ed33f5d98d08318adc39ceefd8ecdfdbf476cf4b390",
+    "experiments/E1134_CROSSLINE_ORDINAL_PROTOCOL.md": "c513eeb7abc52e0f78c894c3d53b6435b5cd2a4ef52fbe64681fc4547e9bb559",
+    "tools/prepare_E1134.py": "aa47fe11ad127f1645ed669d29757a65f7729c88392594abaacf8457cf831308",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1108/manifest.json": "8c21aa1ee09840135fd8c647cb4ed08a59344d726a69d7c5999486c74a35334a",
+    "results/E1133/manifest.json": "81e4266cf785f225dc860729bb7486e3c197b9c71f05492df65da61c0ca2cb35",
+    "src/statistics/literal_pair_allocation.py": "c571e6619bbce1e4afb7d54da47af3275424c77f732ccc2ccf8a074e1dda884c",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  }
+}

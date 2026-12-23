@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-22T21:34:02.368584+00:00",
+  "status": "REGISTERED",
+  "primary_forecast": true,
+  "secondary_forecast": true,
+  "source_analysis_runs": 0,
+  "bindings": {
+    "experiments/E1048_RECORDED_GROUP_REPEATABILITY_PROTOCOL.md": "5b89df68231a30b1ea8253b33665e716a1d116b5c6dc594c21076ccc89ec3f18",
+    "tools/register_E1048_OP.py": "080865f1de4d6f82ed16f0a0d999ad4e230b756272d12592f793d03d87a4fc02",
+    "data/metadata/E1048_input_spec.json": "285238c7722d7ad353eac98ad52a04c220f1ac4596a3672bb4e1af018040edbc",
+    "data/metadata/E1040_input_spec.json": "e1b0d37a50b510ccae30dae4cb39bd701fd645c6c36b35171ce8f5203df77494",
+    "data/metadata/E1039_input_spec.json": "412147ed9ba4b43ca0fec3d7ce8ebadb2eedd0a2a2d5603a67e3f7b675452a8c",
+    "reports/E1042_MODEL_AMBIGUITY_PLAIN_LANGUAGE_ADDENDUM.md": "5d501ffc94cb0cc29bb6d4ec4930af0e0cc6bd4dc2fea4082b95d115f7b85ada",
+    "reports/E1045_FAILED_FORECAST_PLAIN_LANGUAGE_ADDENDUM.md": "d27af455ad49235681591e840eb67b0068ecee5146ea2018889a5e9fda595c9d",
+    "reports/E1046_ORACLE_LIMITS_PLAIN_LANGUAGE_ADDENDUM.md": "5e7065ca40e65b478dc77d211e34565b85f983c12894a99c86973f0aa995b467",
+    "reports/E1047_RECORD_EXAMPLE_REFUSAL_ADDENDUM.md": "2404c8a3b7d29dbf65a3bf735807aac54bd1e1eb506719a6986ac574c3454b78",
+    "results/E1039/v1/run/A_records.jsonl.gz": "bfab6a45c3a6db5ed2936b7442b6f0db782473bee97488096a5a6fd52134360f",
+    "results/E1039/v1/run/A_records_receipt.json": "f3f41592c125182ffb330eb65781e3d6b3b9aefc0c59cc23f9b61bb28430a210",
+    "results/E1039/v1/run/B_records.jsonl.gz": "bfab6a45c3a6db5ed2936b7442b6f0db782473bee97488096a5a6fd52134360f",
+    "results/E1039/v1/run/B_records_receipt.json": "f3f41592c125182ffb330eb65781e3d6b3b9aefc0c59cc23f9b61bb28430a210"
+  }
+}

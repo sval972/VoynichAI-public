@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-22T07:37:00.848290+00:00",
+  "protocol_path": "experiments/E1003_CHARACTER_REPOSITORY_IDENTITY_PROTOCOL.md",
+  "source_spec_path": "data/metadata/E1003_source_spec.json",
+  "before_implementation_and_metadata_requests": true,
+  "primary_prediction": true,
+  "primary": "Both reported repository identity and same-literal-branch commit reference qualify",
+  "bindings": {
+    "experiments/E1003_CHARACTER_REPOSITORY_IDENTITY_PROTOCOL.md": "43a9c8aa22c36e4196b588187c2368ab31624b155ccdaa6e2f1b7f6a4deb3c36",
+    "tools/register_E1003.py": "93d054ec4b65d97620f751fd94bfe0142fc21f62cec0f55c487812d49aa126ed",
+    "data/metadata/E1003_repository_history.json": "14f3a654899606807e346b8d9597eafb3484f1680a943a0cbb2346028006bd96",
+    "data/metadata/E1003_branch_ref_history.json": "468142479a34e709e95877bb87a26c20ce90c0b8708d866f9369cc0705f31d11",
+    "reports/E1002_CHARACTER_CONTROL_DOCUMENTARY_REPORT.md": "b1d50a2f181c564d040e7bfc99e0dc3c3efa6b9d64005a0a8757dcd64c62ba2c",
+    "experiments/E1002_PROPOSED_CHARACTER_CONTROL_DOCUMENTARY_PROTOCOL.md": "7656331be646753b96c01b94ca3492b7fcc9dc08db9121123193c7658a5fa83d",
+    "data/metadata/E1002_exposure_log.json": "da36c9bef55afdfb27b44ca7de2de5e8765109febd1fbbe33461fb47ab7c0bc7",
+    "reports/E977_HUMAN_CONTROL_TREE_REPORT.md": "bf0b3334214a017da8f566dc9f6889f556336f42282bc869eafb106bfad2e1a6",
+    "reports/E979_PINNED_CONTROL_METADATA_REPORT.md": "5058184fe761db85b19bc4fa78bb4fd841e3ee44c0493ac826617c8f13e47459",
+    "tools/E977_headers_A.py": "8038d4199f7973401218e9230172b6ae14e916ea2c03dd5761db5558a1536cf5",
+    "tools/E977_headers_B.py": "0e071bddcb035ed93bd9f4cbd35d1fe009d2faeaac4842542912409a64092930",
+    "tools/E977_request.py": "7f7ff4c979de2b6b4931f09efdbdae8e6a3075e71c4f196b9eb9967ec09680f1",
+    "logs/resume_20261019_checkpoint_218.json": "021da5645b4afec8b3b5bba63c23df397a442f5ddffe4349f8223f35a6331645",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "data/metadata/E1003_source_spec.json": "9d894ccdc12077764d27bd0680d1c8d619cff1f608c5ccc9f739db466b4fa054"
+  },
+  "local_input_hash_bindings": {},
+  "actor_seconds": 20,
+  "source_seconds": 50,
+  "scope_storage_cap": 67108864,
+  "reserve": 16777216,
+  "no_retroactive_E1002_version_pin_or_dataset_admission": true
+}

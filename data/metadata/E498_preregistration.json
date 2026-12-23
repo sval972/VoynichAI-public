@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-10-13T03:30:03.708759+00:00",
+  "bindings": {
+    "experiments/E498_FORWARD_COMPLETE_KNOWN_WORDSET_PROTOCOL.md": "6083711d023eb8c76158185e889edb74ee687e055143cf248f169d6fefcaac90",
+    "src/statistics/unit_expansion_dictionary_forward.py": "0d36b4fa556da550211222d417417679d9340ecb596d1b124e7d14854b355e48",
+    "src/statistics/partial_dictionary_relaxation.py": "4dc9e5b86f8e28231a1fb8ce85a433b2eef955556ba11c8532103713137b6201",
+    "tests/test_unit_expansion_dictionary_forward_v2.py": "4ddc6343898daa5c1b7f406d7907b339f48af498bb151a7a467b10c616fa0e2e",
+    "tests/test_unit_expansion_dictionary.py": "c304b0ae6d817f100e6cc27b8385167c4f2ad67695d6452662246faa3a1c575a",
+    "tools/E498_independent_recursive_forward.py": "76faa97afb76e6a5053daee6792d799a64d2b90e67dabe0c1d586ca2a6ab7695",
+    "tools/register_E498_forward_wordset.py": "66e219ed6a262fd659a4f5cc6739eeb0d5d4c487dc5b0bed8c76f265964c403a",
+    "tools/run_E498_forward_wordset.py": "569d4857bae0c0d0083dde246bee35eca4cc67407ae8fd8a1cd18a6620e31d44",
+    "tools/verify_E498_forward_wordset.py": "74a94748647f0877bc07fbcea9393ef6ef9e404a53d215b04180ba5b9d1f163b",
+    "results/E494/v1/inputs.json": "49188f24491861a382f20125af405878d03c265b049c9f39afde39d9ad0ac3f9",
+    "results/E494/retention_validation.json": "57382c350300eab2ce1e0cd3be026517b8eee0982fdf02d5fdc818008c4a69f8",
+    "results/E497/v2/cases.json": "6d9839655f9f5f076406e271b258a4af3ecc927b4e9bd913a295a17ed2f52f2e",
+    "results/E497/v2/deep_case.json": "0262a85d247fa79640e744703efab81b1774c654d2dd8a590a89ea27531c2d9b",
+    "data/metadata/E497_preregistration.json": "017d1c5d0ec2a5ab25276fbfb2bfd5d6e1f1a9257f987e5014bbc01f71692ed7",
+    "results/E497/retention_validation.json": "dd9b38b7ae7e6b055dc7ce14dfa7cef3f8d8d16c925a4a814171baaf7a12dbf7",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "inputs": "results/E494/v1/inputs.json",
+  "bounds": {
+    "max_expansion": 16,
+    "max_nodes": 1000000,
+    "max_word_checks": 250000,
+    "max_solutions": 128,
+    "max_gate_calls": 200000,
+    "gate_cache_entries": 20000
+  },
+  "maximum_seconds": 600,
+  "audit_worker_recursion_limit": 12000
+}

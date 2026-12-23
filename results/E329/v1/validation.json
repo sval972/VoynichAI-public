@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "predictions": {
+    "exclusion_union_compounds_folds_three_fixtures_exact": true,
+    "metadata_five_fold_readiness": false,
+    "operational_60seconds_peak256MiB": true
+  },
+  "joint_readiness_pass": false,
+  "eligible_train_groups": [
+    "f69",
+    "f80",
+    "f88",
+    "f95"
+  ],
+  "eligible_fold_support": {
+    "0": 0,
+    "1": 1,
+    "2": 0,
+    "3": 1,
+    "4": 2
+  },
+  "independent_integer_ranges_and_constituents_no_producer_import": true,
+  "no_token_or_image_read": true,
+  "numerical_seconds": 0.04323909996310249,
+  "prior_unique_hash_checks": 35907,
+  "total_seconds": 293.4846279999474
+}

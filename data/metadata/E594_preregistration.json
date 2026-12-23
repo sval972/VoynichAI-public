@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-10-14T20:14:39.643040+00:00",
+  "before_new_timed_queries": true,
+  "bindings": {
+    "experiments/E594_TIMED_CUSTOM_DECISION_QUALIFICATION_PROTOCOL.md": "f5131b53248486805cf316b02d670a63a1427e3855ff4b4d1d125f5110141d6c",
+    "src/statistics/lazy_inverse_reading_decision_timed.py": "3470ccfb415777ecd985414db1153f72f094e0051d041d1f8934623344bd2fb3",
+    "tests/test_lazy_inverse_reading_decision_timed.py": "2d809cb5403f6876137837b804652559d7cf4916a21da7c5a72a8d591bf2b5f0",
+    "src/statistics/lazy_inverse_reading_decision.py": "e789ca74c9e5d4267e42912f44af95b8fbc4f4f8e4def739597ce64d2b96229f",
+    "research/notes/E594_TIMED_DERIVATIVE_ORIGIN.json": "d5bfaa8b8f3f0ce11cf8195d7b66efc663f6249138010af6f8be0a0fbb0c6080",
+    "research/notes/E594_NATIVE_CHECK_STRATEGY.md": "cdc96104f8a11aa6c540dae3aa9c48087ecef405fe35470aec1b6202dbc78bab",
+    "tools/build_E594_timed_engine.py": "aee7cafea991e922fa481d7f4515546215bcf376811e689dfc3c044a8928b4ec",
+    "tools/register_E594_timed_queries.py": "4a31e64a94caeb77b1b12b6da1223de18e219eba86bc4aef42b2bcb0e65746fe",
+    "tools/prepare_E594_timed_queries.py": "4c0915785538af15454b936b40d82d3a005f9d4c9f03a303c5708d6e8c9502ce",
+    "tools/run_E594_timed_queries.py": "e02fe56a6932841f4c4f9a0520ee4ce5e8f883b2058e25fb757778c97e722e88",
+    "tools/freeze_E594_timed_queries.py": "ab8748e56ee4854f28b08d1e1f928e24beef101cc8dfbeb7d07652e6753ee21a",
+    "tools/verify_E594_timed_queries.py": "6ae9a44c2737d686fecbb9f73a8e728ca08da7ece14477e76e1f6b335af7e73e",
+    "results/E570/v1/matrix_inputs.json": "76b09d9e752de73d3b46dbddb608e5e92abdeb899504e4b74d1b7f4ff3ff848e",
+    "results/E583/v1/demo_model.json": "61b06b635183ffb154038f789632fcada8a03892849f4762bf582038917fecd2",
+    "results/E583/v1/queries.jsonl": "6dcea2eb334f67999589b17fb29352602834b5da71386bec02ba08b10bebe9b6",
+    "results/E580/retention_validation.json": "0992143d1bf9c4ff09e925da6bcf0fc1538785065684f1990cf3c8c4bf7232ee",
+    "results/E592/retention_validation.json": "8b8e9ba69238237a52827fcaec0e0bd599659710a2ee020539efbcc8ff7e09b8"
+  },
+  "fixtures": 20,
+  "questions": 44805,
+  "max_seconds": 600,
+  "max_question_seconds": 5,
+  "max_nodes": 100000,
+  "max_states": 100000,
+  "no_native_inference": true
+}

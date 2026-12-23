@@ -1,0 +1,50 @@
+{
+  "experiment": "E215",
+  "frozen_utc": "2026-10-04T10:57:25.258965+00:00",
+  "protocol": "experiments/E215_component_channel_graph_protocol_v1.md",
+  "sha256": "54bdee315dbaf1796263c190877827dd36c8854d7858b80514e3dccf97fe46b2",
+  "code": {
+    "src/statistics/component_channel_graph.py": "ebfc99502893679d4f186f68a1feeefe19cf36662074ed209d8e866b97da27b2",
+    "tests/test_component_channel_graph.py": "c2f082c1d5dfc72df5ce141ee598701fec488feeddd43cc16ffaed8e757b1e3a",
+    "tools/run_E215_component_channel_graph.py": "a321e0ee74758fe44714a2c228dd0a06b9bc912389418735adcc362647f57186",
+    "tools/verify_E215_component_channel_graph.py": "3c02f4ec877322ea05b22eeacac35cd343ab6e2514d8387db3ed2d938aaf6c94",
+    "tools/register_E215_component_channel_graph.py": "cc7f3af37bb71bcd9b69989737ae456f27afa654e6624ea3bf01b14409cbd3dc"
+  },
+  "inputs": {
+    "results/E211/report_artifact_manifest.json": "fb37675fe20afdef3bce20f39426f957eeb304fd63ecacc3e0a0dc92752bf06b",
+    "results/E211/v1/grid.json": "2b9c2f68921d1ae0d7fad83b0c0b763828cdaacb52e4c569f4f505afb3134885",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "src/statistics/context_reading_graph.py": "5c6e2739a301eb26420a54ed8c2921f86f49e1cb8565614c1c2b0278adcfbb02",
+    "src/statistics/reading_graph.py": "9112bdbdcfa90056393215fe88e5850cf021b20b9c6a4999b04da19fa9ac2e1f",
+    "results/E214/report_artifact_manifest.json": "5e88325bb8964b5277f77aabe8d5675b575ed98ef67e17844903bc43fde54975",
+    "results/E213/report_artifact_manifest.json": "a441d977c9fadbd6c4d3972155e5d6db1eea63a7f7415b3808b8d05aae3f85e5"
+  },
+  "before_generated_channel_grid": true,
+  "fixtures": 20,
+  "cases": 2907,
+  "disabled": 969,
+  "long_lengths": [
+    100,
+    500
+  ],
+  "q": [
+    17,
+    36
+  ],
+  "rates": [
+    [
+      0,
+      1
+    ],
+    [
+      3,
+      100
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "no_corpus_or_E212_plaintext_ciphertext": true,
+  "prior_unique_hash_checks": 17517
+}

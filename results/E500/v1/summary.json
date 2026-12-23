@@ -1,0 +1,9 @@
+{
+  "status": "pass_execution",
+  "pairs": 23871,
+  "admissible_swaps": 1,
+  "nontrivial_reading_swaps": 1,
+  "P2": "SUPPORTED_NON_IDENTIFIABLE_WITH_FIXED_ALPHABET",
+  "body_seconds": 26.279403900029138,
+  "no_native_key_or_translation": true
+}

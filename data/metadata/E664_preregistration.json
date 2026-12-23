@@ -1,0 +1,51 @@
+{
+  "utc": "2026-10-15T17:26:15.078952+00:00",
+  "before_dictionary_extension_implementation_or_medical_outcomes": true,
+  "bindings": {
+    "experiments/E664_DICTIONARY_FORCED_EXTENSION_PROTOCOL.md": "62bfb3508bc6ed8e58144f32681afea1fb452d0c21b8fff6c4baa32d64745f8b",
+    "tools/register_E664_dictionary_extension.py": "c7ef79d09031686288cc80a2ea9bc9dea69e4503816366a210ad779bdf98825e",
+    "results/E663/report_artifact_manifest.json": "eaf24d6e0b43de32b7877c98b04a78d0d142c807568c7e0f9862462901623aa4",
+    "results/E663/v1/RECOVERY/independent_recovery_audit.json": "4690de10695a91b2534bf9aeee7e95491f0951943fee1821906d70b148ecb628",
+    "results/E662/v1/CONTROLS/WORKER_INPUT/probes.jsonl.gz": "5f95b8bf74d6cdeccd7d81c16c2f4dcf682e64ec46242a18d1d275ee4add0c91",
+    "results/E662/v1/CONTROLS/SOURCE_WINDOWS/source_words.jsonl.gz": "9a813757b61665fadc28d86ea97f86da0a232f1ee4b4684d7a9cdf1f81442159",
+    "results/E662/v1/CONTROLS/TRUTH_ONLY/teacher_codebooks.json": "685fdd98d301981f37a69b778d680aff821ad5dc53dc6a25d5457776dfff92f6",
+    "results/E662/v1/CONTROLS/TRUTH_ONLY/probe_answers.jsonl.gz": "1d7624be1e6e0c20ab4af1fb6c0631e186361922488fb9a78e11e52e7f7e1f4d",
+    "results/E653/v1/SOURCE/full_development_vocabulary.jsonl.gz": "88409e2860b9034acd73c9d94d5ff78cfbf475d7403d5083819a1bccd71ec1d9",
+    "results/E663/v1/RECOVERY/queries/C1_K04.json": "1481042f8dd393ce7920f20e35b088fbb2818ef9adc44a25548f098a166ee5d7",
+    "results/E663/v1/RECOVERY/queries/C1_K16.json": "baece3b97be578f370ff1074f4c3ff466eb7324a8c72dc098c68368c6992bd8a",
+    "results/E663/v1/RECOVERY/queries/C2_K04.json": "604e0e5a745d09551c05b349a825fbee62235b117b8af1a1ce70df58cdf407de",
+    "results/E663/v1/RECOVERY/queries/C2_K16.json": "1f818d8b0b79b401cf24252077f06ee3c5ef5cd918d386e00dd031f6e2e68532",
+    "results/E663/v1/RECOVERY/queries/C4_K04.json": "d669dd15ed332841b8cb3ebb004ea6cfb9e065ed3868a0df07aaeb58db69ca78",
+    "results/E663/v1/RECOVERY/queries/C4_K16.json": "ca7334cfae883265f6abdb5b629ff9d072e9d39e3c073c158a5154056268f9a3"
+  },
+  "controls": [
+    "C1",
+    "C2",
+    "C4"
+  ],
+  "seed_clues": [
+    4,
+    16
+  ],
+  "resources": [
+    "FULL_MEDICAL",
+    "DESIGN_ONLY"
+  ],
+  "adaptation_indices": [
+    20000,
+    29999
+  ],
+  "prediction_indices": [
+    30000,
+    39999
+  ],
+  "planned_cases": 12,
+  "qualification_cases": 44032,
+  "max_checks": 5000000,
+  "max_word_steps": 200000,
+  "max_rounds": 64,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E664_STOP_AFTER_CURRENT_CASE",
+  "no_native_or_teacher_values_in_propagation": true
+}

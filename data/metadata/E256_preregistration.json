@@ -1,0 +1,41 @@
+{
+  "experiment": "E256",
+  "frozen_utc": "2026-10-04T18:38:09.867479+00:00",
+  "protocol": "experiments/E256_TRAIN_word_gap_counterfactual_protocol_v1.md",
+  "sha256": "40efa20d1ef53f15247ffffec122155a847ce9490c78e3a7dcca9af97da4cfa0",
+  "code": {
+    "src/statistics/boundary_component_inventory.py": "63a76d3a72142bff7b869f84fe192a5adf63027b0850db36c4a93e6601dbf8e3",
+    "tests/test_boundary_component_inventory.py": "697692bf97c45ddd3ace631f3c351a7b6912cfd10c375d61f8d4b0e560046067",
+    "tools/run_E256_TRAIN_word_gap_counterfactual.py": "6156743b47157ae8225bea5a297d7cb949e4e75c369bc85e29a550e0aba731e7",
+    "tools/verify_E256_TRAIN_word_gap_counterfactual.py": "8337eddf85ced3db7df172f76d82542cfcd9d13e0bd91940029d79d0432edbf5",
+    "tools/register_E256_TRAIN_word_gap_counterfactual.py": "0bb46f3c76886312ae05d7c4ac6baccd1d67b28ecf72d8f0431a4c2402c166f6"
+  },
+  "inputs": {
+    "results/E255/report_artifact_manifest.json": "56c1885baa6a7a11d199d7718b07fe264a0208c38cd7a662f6a78817845f014f",
+    "results/E253/report_artifact_manifest.json": "ca8f1111c90e73cfc78861aa45a57e598808c596e3197acfb5c863ade50a99fb",
+    "results/E253/v1/line_concordance.jsonl.gz": "33183cec7a4d4963378ee21d7672e41a73df671c2ae57fc12cf8b521f579184d",
+    "results/E205/v1/ZL_strict-v1_original_row_references.jsonl.gz": "3e926e3019db04dd7bb3647280e8e8490154050e332a4d8ff55da9a1bbba7aba",
+    "results/E205/v1/IT_strict-v1_original_row_references.jsonl.gz": "67519f65ef8acf08624330ed1557d2e637f1ab72859aaca7fe4addd0a9bf30d8",
+    "results/E205/v1/codebooks.json": "1f2907439a0ca83dd9ed7498c2785a89503db31fefac76949c229524e9b7fb9c",
+    "results/E251/report_artifact_manifest.json": "87e9bc4173b92c2c390fb7044f3dfa6acf6169ca23c4ebdc173c737d9893e393",
+    "results/E251/v1/word_diagnostics.jsonl.gz": "fd89834719a8e6612ad4d12f1b8aef2d7af8a1556d34d68a6713cc7dbb7524d4",
+    "results/E201/v1/unigrams.jsonl": "16704e252613a58ca7af392b5cb90c7d12e99e8a21ba0da370a798036e6002f8",
+    "results/E201/v1/bigrams.jsonl": "2ff5265054b58127c6a852b9e624443642ec5c51fdec533aa09e1695f0a2cb8f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "src/statistics/reading_graph.py": "9112bdbdcfa90056393215fe88e5850cf021b20b9c6a4999b04da19fa9ac2e1f",
+    "tests/test_codebook_failure_diagnostics.py": "125072501655eef2cbca009011870860b68585d9dbcd37ae3f0549a9a508a676",
+    "tests/test_reading_graph.py": "726610a597c1e8fbb8ee440618aee7eae771245c0a23c4f9dcefbacec8ed5495",
+    "tests/test_E205_codebook_contract.py": "812c565b3a8c6d0c19be61ee241965aa58545add1471a1e9abda0375348ff09f",
+    "tools/run_with_storage_base_guard_v2.py": "bf95a6ae0d396540ee5db552b5b225950dc97b16883a07a7230bd5520cf9b54f",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "before_native_line_boundary_outcomes": true,
+  "fixtures": 73,
+  "line_book_records": 4514,
+  "view_lines": 2257,
+  "original_rows": 19933,
+  "TRAIN_only": true,
+  "explicit_counterfactual_no_token_or_table_changes": true,
+  "prior_unique_hash_checks": 32439
+}

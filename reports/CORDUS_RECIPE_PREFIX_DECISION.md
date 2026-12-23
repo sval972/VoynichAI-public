@@ -1,0 +1,28 @@
+# Could an anonymous prefix identify a recipe from the Cordus print?
+
+**The prefix selected the correct recipe in five of six present offers. All six abstained at the independent three-letter check.** In those five cases the print supplied all 15 correct plaintext continuation letters. The prefix assigned cipher identities to eight of the 15, and seven of those eight agreed. One erroneous local OCR mapping survives an exact prefix-pattern match. The difference matters for a cipher whose plaintext is unavailable. Keep the Borg section reserved.
+
+## What the attribution and the edition establish
+
+Örneholm's January 2018 comments, p.1, say that the entries on Borg.lat.898 ff.37v–42v “are found in Valerius Cordus: Novum dispensatorium.” His list gives a work and manuscript span. It supplies no printed edition, chapter numbers, correspondence by recipe or line, or guarantee of verbatim wording. The earlier intake counted 223 nonempty noncomment records and 97 potentially unmarked cipher lines. Those are previously released metadata counts; the bodies, key, corrected text and source-to-line matches were kept out of this reader. The earlier f.2r example and the work attribution are exposed. [Translator's comments](https://www.su.se/download/18.1f09f4df19a7bbe0dfd33a0/1763737426541/Comments%20to%20the%20english%20translationComments.pdf) · [Borg source and exposure history](BORG_LANGUAGE_CONTROL_FEASIBILITY.md)
+
+The BSB digitization identifies **Venice, Valgrisius, 1563**, held by the Staats- und Stadtbibliothek Augsburg, **Med 832**, catalogue BV009120657. The title advertises revisions. The catalogue describes 444 pages; the manifest contains 478 canvases and offers per-canvas hOCR. Its rights statement allows this noncommercial study. Scans 80–92 are an index of uses. On scans 212–216 I checked the six headings against the printed pages and verified the break at the next heading on p.188. These are entries in the printed division *Lenitiva et solutiva*, beginning on p.184. This print sample was chosen without a Borg locator. The catalogue and translator establish no claim that this chapter occurs in the Borg section. [BSB catalogue](https://www.digitale-sammlungen.de/en/details/bsb11268271) · [Manifest and rights](https://api.digitale-sammlungen.de/iiif/presentation/v3/bsb11268271/manifest) · [Beginning of the print section](https://www.digitale-sammlungen.de/en/view/bsb11268271?page=212)
+
+## What the reader was asked to do
+
+Titles and addresses were withheld. There was no fitting. For each fixed recipe the matcher received 12 opaquely renamed normalized letters, searched every offset within each offered body line, and committed its call before the next three signs were graded. The present offer contained the true recipe and its nearest different recipe; the absent offer had the two nearest other recipes. A match required a consistent injection in both directions and a unique recipe. A **verified acceptance** also needed three letters predictable as already mapped opaque signs and confirmed by the sealed continuation. This is a same-edition development exercise on one chapter. The producer saw the print; the algorithm received the prefixes and candidate texts only. [Rules](CORDUS_PRINT_CONTROL_RULES.md) · [Matcher](../tools/cordus_print_control.py) · [Independent address and letter audit](../tools/cordus_prefix_audit.py)
+
+| Print entry, first page | Prefix gives correct recipe alone | Correct printed continuation letters | Individually checkable / confirmed | Final call |
+|---|---:|---:|---:|---|
+| Flores Cassiae, 184 | No match | — | 0 / 0 | Abstain |
+| Diacassia cum manna, 185 | Yes | 3 | 0 / 0 | Abstain |
+| Cassia extracta, without senna, 186 | Yes | 3 | 2 / 2 | Abstain |
+| Cassia extracta, with senna, 186 | Yes | 3 | 2 / 2 | Abstain |
+| Cassia extracta pro clysteribus, 187 | Yes | 3 | 2 / 1 | Abstain |
+| Electuarium lenitivum, 187 | Yes | 3 | 2 / 2 | Abstain |
+
+Four of six actual first 15 normalized print letters agreed exactly with their OCR strings. In the fifth case the historical print and OCR have the same prefix equality pattern despite their different spellings. This is how the right recipe and right printed continuation can still yield a wrong predicted opaque sign. Headings, numbering, running titles, catchwords and independent page order were unavailable to the reader. Its competitors include the two adjacent, separately titled Cassia variants.
+
+All six true-recipe-absent offers and all six whole-work-absent Pliny offers abstained at the prefix. An additional shared-formula challenge used *secundum artem*. Five of six recipes lacked a qualifying within-line continuation in the OCR representation. The remaining present offer had no unanimous complete continuation, and its absent offer had no match. All twelve formula offers abstained. OCR ordering and f/long-s confusion matter here. Absence of a qualifying machine-readable line does not establish absence of a formula in print. All 30 offers, OCR and scan receipts · Per-recipe prefix and continuation audit
+
+**Decision.** Retain the five prefix identifications as a descriptive, same-edition result. They came from a choice of two nearby recipes; none cleared the fixed end-to-end check. E2388 likewise separated source lookup from verification of new characters. A Borg trial would additionally need independent recipe-level addresses and edition/variant adjudication, plus a justified way to verify new cipher signs without accessing the answers during matching. The translator's broad attribution does not settle those points. No target protocol advances. [E2388 decision](E2388_FITTED_KEY_HISTORICAL_DECISION.md)

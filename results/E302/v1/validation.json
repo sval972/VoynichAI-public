@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "all_source_context_probability_entries_checked": 2231061,
+  "word_transform_relations_checked": 38025,
+  "character_rows_checked": 130,
+  "prior_unique_hash_checks": 34694,
+  "predictions": {
+    "original_inventory_context_events_retained": true,
+    "positive_normalized_exact_rows": true,
+    "shared_probability_entries_and_context_pointers_le_35pct": true,
+    "all_transform_relations_mass_retained_not_adopted": true
+  },
+  "joint_descriptive_pass": true,
+  "same_runtime_Unicode_library": true,
+  "no_import_of_producer_or_reverse_kernel": true,
+  "numerical_seconds": 4.1588058000052115,
+  "total_seconds": 43.68817599999602
+}

@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-23T17:05:16.046061+00:00",
+  "before_implementation_or_GET": true,
+  "forecast": true,
+  "outcome_informed_exploratory": true,
+  "byte_projection_declared_before_source": true,
+  "no_Unicode_or_source_identity_admission": true,
+  "bindings": {
+    "tools/register_E1095_OP.py": "e2907ddad8c89e5eb49f61329a6a908bd359f9acf64c911123e094139e69dd22",
+    "experiments/E1095_CASIA_ONLINE_LINK_HREF_PROTOCOL.md": "548a0ac4a5f932180140d5416fa989cd0ba2256ed584f45a06a4410cfa3362bd",
+    "data/metadata/E1095_input_spec.json": "6687a9988f991eb723af181d01e6512cd197df809f5f8abc1e6a60bb77c64500",
+    "data/metadata/E1095_source_history_lookup.json": "66670ca659e988740a1ebe1929f52f14a46ec1e2cfb25bc4360c1b4bc5d26d89",
+    "data/metadata/E1095_prior_source_review.json": "4ba1b54ccf4e332d20ba23431334d10f4b6f1aa28198a5b4fe216a3e03260068",
+    "reports/RESEARCH_DECISION_AFTER_E1094.md": "3839787993098822e9a0c34781eba3692bae3b92d3e2e27eba0c2a8ff6c13650",
+    "results/E1094/report_artifact_manifest.json": "fdb3982615ef95ac63530bfaa054cc944db630cdcd193696d2cefb242347692d",
+    "tools/console_ascii_bytes_v1.py": "7976e0610222f92ef5eb9e471c5bce499ad94913241ad22872a7ba448cd1745d",
+    "data/metadata/E1093_code_freeze.json": "8935fa405a733f6c63cfd4cfb05b5ba56373e16d7d1958ed459bcb5c959a9823",
+    "tools/E1092_partial_preservation.py": "3d2a0af923b7116b0e761ea9643e650c0db7a31e4386901ee935d7cf36aade06",
+    "data/metadata/E1092_process_partial.json": "16a82ef971bbe37e8a1023c5473f77ceb06939c001bdf61132a6d1448ee7cd4f"
+  }
+}

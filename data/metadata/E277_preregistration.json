@@ -1,0 +1,16 @@
+{
+  "frozen_utc": "2026-10-04T23:26:32.381611+00:00",
+  "protocol": "experiments/E277_latent_channel_qualification_protocol.md",
+  "sha256": "41bc1b0e6c24e31287aa6ea307db97e1f156876231109c69a1c4896f190c88c3",
+  "code": {
+    "src/statistics/latent_abbreviation_channel.py": "c9ee629c102e77eb0020575b9d4a6dd522a20f9dc2b1276c7b57bfd0b72d8d14",
+    "tools/E277_control_spec.py": "60465eb41b8e64005ecc63293c1c1035294ecb5c1178e9b340e1e4271eea3060",
+    "tests/test_latent_abbreviation_channel.py": "5c4607d82940e1882d1f788d8f83f49554f56a80dbec4fdc8f2bcbd68cf7bf9c",
+    "src/statistics/opportunity_abbreviation_channel.py": "60291fe411812ec114e73b35a787d88ba525e63cde97a7a8823bff7c144e4037",
+    "tools/run_E277_latent_channel.py": "90de509261ec4dbf544febb987ba203b87df2a3f1ee11ced1153d062f3c40524"
+  },
+  "before_tests_or_new_outputs": true,
+  "source_free_only": true,
+  "EM_iterations": 60,
+  "known_topology_and_prior": true
+}

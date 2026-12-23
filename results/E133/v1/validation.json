@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T04:20:45.230660+00:00",
+  "verifier_sha256": "a1970b9dca97cf7e8e38019a2a00d66e8ddf2f4f4c7f3427b0acbc0d0d49f398",
+  "institutional_selectors": 5,
+  "date_categories": 5,
+  "queries": 4,
+  "conservative_accesses": 6,
+  "original_image_access": false,
+  "prior_unique_hash_checks": 7666,
+  "no_translation": true
+}

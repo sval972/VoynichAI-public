@@ -1,0 +1,56 @@
+{
+  "status": "pass_execution",
+  "source_words": 718,
+  "source_unit_types": 219,
+  "cases": 3,
+  "case_rows": [
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "nodes": 898390,
+      "word_checks": 250000,
+      "vocabulary_distinct": 473,
+      "historical_truth_not_certified": true,
+      "local_relation_truncation_absent": true,
+      "case": 0,
+      "arm": "FULL_SOURCE_DICTIONARY",
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": true,
+      "actual_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "nodes": 898503,
+      "word_checks": 250000,
+      "vocabulary_distinct": 472,
+      "historical_truth_not_certified": true,
+      "local_relation_truncation_absent": true,
+      "case": 1,
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": false,
+      "actual_key_returned": false
+    },
+    {
+      "status": "CENSORED",
+      "solutions_found": 0,
+      "model_unique_key": false,
+      "nodes": 558353,
+      "word_checks": 250000,
+      "vocabulary_distinct": 399,
+      "historical_truth_not_certified": true,
+      "local_relation_truncation_absent": true,
+      "case": 2,
+      "arm": "NEXT_SOURCE_DICTIONARY",
+      "actual_key_in_model": true,
+      "actual_key_fits_assumed_vocabulary": false,
+      "actual_key_returned": false
+    }
+  ],
+  "body_seconds": 603.6218479999807,
+  "source_occurrences_not_deduplicated": true,
+  "no_native_values": true
+}

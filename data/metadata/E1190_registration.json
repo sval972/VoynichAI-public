@@ -1,0 +1,32 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1151_model_freeze.json": "3826673f32783f9bac8e0b031cf860afd198b7c51714c5f700692ffe4c726b60",
+    "data/metadata/E1153_exposure_log.json": "8b39ba8af54ed9c500f4de855279088275a5ef8c048b7643918f5795a2fadbc2",
+    "data/metadata/E1153_preregistration.json": "46462d201831e42026e93b61091fd0bd44f6887691787d7ece7e32b752d0a8ef",
+    "data/metadata/E1190_E1151_prior_history.json": "dda4244b9ecf0ff9ef4195a4ed5cb21f46277c87f164490ef67c19cc25719e61",
+    "data/metadata/E1190_E1153_manifest_history.json": "2e492c14f1ae7d5b784ec1e3527826167894a2517d74c6ed491bec2b5f8ce94b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1190_PROFILE_SWITCHING_PROTOCOL.md": "c30c718c8de701f6307e03f4681a96ba45facc22627c9efbaf64f736016a0f6e",
+    "logs/research_run_20261026/E1190_scientific_checks.txt": "01367555cd1dd667d9ba96491e7ec76068ffc1de1937420aaa632f534a67bc06",
+    "results/E1153/production_output_freeze.json": "0aa96ebb6b606334d5c5ec0a4eb54bfff36733d46d3c1aab166503063401c9d1",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tests/test_profile_switching.py": "2d9cb66a5325e50d2060afef9b24295620026d55197370891a69077bc16bf51d",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1180_io.py": "e5cf4b636d1992d1c569c00a39e5e57da700ff9e2f03bb3dd7a4efddd8a693b3",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1190.py": "0a21f62a8565f2217b184c4a6634ba3ff28ea97ebc0e0630ae2ad3c210db68ba"
+  },
+  "line_packets": 2257,
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "prior_sha256": "8d82bb2b8d3bdf33e0ea0e392ccfb08d52699215535b4caad85548cdd2aa0fcf",
+  "role": "E1153 TRAIN off-fold RESET factors and E1151 fold prior only",
+  "scientific_checks": 4,
+  "status": "FROZEN_BEFORE_NUMERIC_BODY",
+  "study": "E1190"
+}

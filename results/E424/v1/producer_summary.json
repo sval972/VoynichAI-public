@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "body_seconds": 58.35875620000297,
+  "stages": 3,
+  "sampled_new_bytes": 153188752,
+  "source_build_code_executed": true,
+  "reader_CoreML_import_model_inference": false,
+  "no_new_corpus_or_graphics": true,
+  "existing_environments_not_install_targets": true,
+  "shared_prerequisites_explicit": true
+}

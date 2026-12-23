@@ -1,0 +1,20 @@
+{
+  "status": "pass_execution",
+  "external_segments": 522,
+  "external_token_occurrences": 2614,
+  "external_distinct_strings": 1903,
+  "external_accepted_token_occurrences": 2608,
+  "external_fully_admitted_segments": 517,
+  "external_refusal_reasons": {
+    "NONEXACT_ROUNDTRIP": 1,
+    "SOURCE_REPERTOIRE": 5
+  },
+  "known_dictionary_words": 473,
+  "known_dictionary_accepted": 472,
+  "known_dictionary_refusal_reasons": {
+    "SOURCE_REPERTOIRE": 1
+  },
+  "parity_unestablished": true,
+  "body_seconds": 9.427870800020173,
+  "no_scores_or_training": true
+}

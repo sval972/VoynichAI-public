@@ -1,0 +1,106 @@
+{
+  "counts": {
+    "cases": 256,
+    "role_pass": 239,
+    "links": 24,
+    "translations_removed": 5,
+    "blocks": 2003,
+    "nonempty_token_blocks": 1056,
+    "runs": 660,
+    "tokens_before_trimming": 3913,
+    "eligible_paired_tokens": 1072,
+    "eligible_changed_pairs": 99,
+    "group_supported_paired_tokens": 944,
+    "group_supported_run_tails": 852
+  },
+  "token_exclusion_reasons": {
+    "block_edge": 1938,
+    "nonlexical_codepoint": 1756
+  },
+  "barrier_reasons": {
+    "enter:body": 239,
+    "enter:div": 243,
+    "enter:p": 256,
+    "milestone:lb": 878,
+    "intervention:del": 32,
+    "exit:p": 256,
+    "exit:div": 243,
+    "exit:body": 239,
+    "milestone:figure": 114,
+    "choice:changed_whitespace_topology": 109,
+    "intervention:supplied": 2,
+    "intervention:add": 40,
+    "choice:unsupported_choice_family": 29,
+    "intervention:note": 4,
+    "certainty_attribute": 25,
+    "milestone:cb": 23,
+    "intervention:subst": 35,
+    "choice:unsupported_branch_descendant": 52,
+    "unsupported_tag:formula": 1,
+    "choice:certainty_attribute": 2,
+    "milestone:milestone": 6,
+    "milestone:anchor": 6,
+    "milestone:pb": 1
+  },
+  "choice_decisions": {
+    "preserve_orig_gloss_only": 191,
+    "regularize": 337,
+    "changed_whitespace_topology": 109,
+    "unsupported_choice_family": 29,
+    "unsupported_branch_descendant": 52,
+    "certainty_attribute": 2
+  },
+  "windows": 23,
+  "window_groups": 18,
+  "fingerprint": "da6876fb1df8fce3e50fe70b2ad87087995a79a683ea66c1df8c2836b393ca33",
+  "gates": {
+    "S1_roles": false,
+    "S2_windows": false,
+    "S3_prediction_support": false
+  },
+  "fold_support": {
+    "pass": false,
+    "folds": [
+      {
+        "fold": 0,
+        "fitting_windows": 19,
+        "evaluation_windows": 4,
+        "fitting_groups": 14,
+        "evaluation_groups": 4,
+        "pass": false
+      },
+      {
+        "fold": 1,
+        "fitting_windows": 16,
+        "evaluation_windows": 7,
+        "fitting_groups": 14,
+        "evaluation_groups": 4,
+        "pass": false
+      },
+      {
+        "fold": 2,
+        "fitting_windows": 18,
+        "evaluation_windows": 5,
+        "fitting_groups": 14,
+        "evaluation_groups": 4,
+        "pass": false
+      },
+      {
+        "fold": 3,
+        "fitting_windows": 19,
+        "evaluation_windows": 4,
+        "fitting_groups": 15,
+        "evaluation_groups": 3,
+        "pass": false
+      },
+      {
+        "fold": 4,
+        "fitting_windows": 20,
+        "evaluation_windows": 3,
+        "fitting_groups": 15,
+        "evaluation_groups": 3,
+        "pass": false
+      }
+    ]
+  }
+}

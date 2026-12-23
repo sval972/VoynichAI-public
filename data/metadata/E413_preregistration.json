@@ -1,0 +1,38 @@
+{
+  "frozen_utc": "2026-10-09T07:43:19.225336+00:00",
+  "bindings": {
+    "experiments/E413_SOURCE_UNIT_PARSE_RELATION_PROTOCOL.md": "5ed6f2a2ff688d1860d223eca41e6903c7071ce95ce2a90680498e0dbbf60ac7",
+    "tools/E413_unit_parse_relation.py": "7569a0f48ecfc3bd42023d04dbccf8af0d1217551f034bac3851a1beb3d308a4",
+    "tests/test_E413_unit_parse_relation.py": "a51602e2054809a17f8f32e622ffb9240b59f11e931f67de7f9f0053f89a29c7",
+    "tools/run_E413_source_unit_relation.py": "24d7040754ae5e33c97404be18d5362f917f9b1046e23ec0ca35f7d6dd51ef08",
+    "tools/register_E413_source_unit_relation.py": "8803eaa879d881cf84e3869cf78d69f6357ea180e7f9998fde6a1d920fb85b1d",
+    "src/corpus/atomic_units.py": "cff42d936f74730dfb0bf36a1d5d42741e26cb0069d1bc7247a04c52dc626a79",
+    "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+    "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c",
+    "data/metadata/E378_preregistration.json": "c61e9e07841675271d83459debde475463d6d545b6735969889f627821a0dcb0",
+    "results/E378/v1/selected_source_nodes.json": "e4471cd00b2e0a642bac080da0df673b816de3840042f4dc408620c34fa0b017",
+    "results/E378/v1/source_witness_references.json": "6f4f7a0685a5668955581528876249df2f876f8354820a441952658ae4979a5f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "results/E412/retention_validation.json": "c2ff6d3dab3791a6afc3d2ca8ab1387ce84171fe13e1718f434a53f4a74d12b8"
+  },
+  "sources": [
+    "data/raw/E008_sources/STA-Eva_def.bit",
+    "data/raw/E008_sources/STA-EvaT_def.bit"
+  ],
+  "queries": [
+    "okaiin",
+    "otol",
+    "otaiin",
+    "okol",
+    "okaly",
+    "otaldy"
+  ],
+  "finite_cases": 1890,
+  "cap_controls": 10,
+  "path_cap": 10000,
+  "node_cap": 10000,
+  "maximum_phase_seconds": 180,
+  "artifact_cap_bytes": 104857600,
+  "prior_table_inspection_disclosed": true,
+  "no_new_native_or_protected_values": true
+}

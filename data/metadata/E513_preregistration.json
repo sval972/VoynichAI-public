@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-10-14T04:30:39.949812+00:00",
+  "bindings": {
+    "experiments/E513_KNOWN_CONTROL_SOURCE_SCOPE_PROTOCOL.md": "00400956d6545843f936dd5541f6ae89f3db7b88e903383569e38c343dd68135",
+    "tools/register_E513_scope.py": "1dc32ab6846444149adc4e947d558216026544cc564e1d44b74ae5eafed1e53a",
+    "tools/run_E513_scope.py": "955b92d680e7e9471ef4e1905ddb808f74e6a807e21daf8358d6c027f9e2ddee",
+    "tools/verify_E513_scope.py": "975767f2d462bb796b0fa617f8b94abe5ea26c9dd7ad6d143e441e75f49abb4f",
+    "src/corpus/seedling_reference.py": "9b83e9792c1de0bc3b2e83386f5f4228c252e0bfdd0d5385d37b3f3aaa251cdc",
+    "tests/test_seedling_reference.py": "44b2d3259d2d3b17c231e572c5da075a631cb14dae9e8f5a757e2008648e9fcf",
+    "results/E193/v1/reference_records.jsonl.gz": "4cce700f9c78e8f86f4da31e012b356c319636bec1fe1350c977f12a9ca86364",
+    "results/E193/v1/role_manifest.json": "6bfee6dce71740e9ddf2c842e912944bd93ca007b90c278ffeb7ca000822e830",
+    "data/metadata/E193_preregistration.json": "ec70e61266dac220b13f2ee96c1228212e7a74f7ab3741f095f478b0b3e6240b",
+    "results/E494/v1/inputs.json": "49188f24491861a382f20125af405878d03c265b049c9f39afde39d9ad0ac3f9",
+    "results/E499/v1/unit_word_components.json": "f9084dfd33380ec941b0962d45473596827d8550db8789ad665e712a6da2f4dc",
+    "results/E468/v1/document_058.json.gz": "194c1df09cbaa1b8f49d7f134b11605b6ef1c9a343ecd17756341de03ae02e95",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source_name": "udhr-san.txt",
+  "expected_word_count": 718,
+  "known_marker_word_indices": [
+    500,
+    521,
+    540,
+    679
+  ],
+  "closed_source_ranges_must_not_decode": true,
+  "static_source_scope_only": true
+}

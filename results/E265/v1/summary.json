@@ -1,0 +1,23 @@
+{
+  "chosen_pair": null,
+  "support": {
+    "eligible_records": 0,
+    "changed_records": 0,
+    "page_events": 0
+  },
+  "predictions": {
+    "at_least_two_eligible_families": false,
+    "at_least_one_overlap_safe_pair": false,
+    "chosen_pair_predictive_support_ready": false
+  },
+  "joint_readiness_pass": false,
+  "original_records": 63226,
+  "accepted_records": 59158,
+  "marked_spans": 21615,
+  "unique_signs": 31,
+  "unique_sign_expansion_pairs": 210,
+  "ambiguous_signs": 16,
+  "no_model_fit_or_historical_reading_adoption": true,
+  "eligible_families": 0,
+  "qualifying_pairs": 0
+}

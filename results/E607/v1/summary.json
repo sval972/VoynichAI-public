@@ -1,0 +1,22 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "phases": {
+    "BASE": {
+      "processed": 279885,
+      "counts": {
+        "POSSIBLE": 149948,
+        "IMPOSSIBLE": 129937
+      },
+      "seconds": 214.72790529999838
+    },
+    "UD": {
+      "processed": 279885,
+      "counts": {
+        "POSSIBLE": 138136,
+        "IMPOSSIBLE": 141749
+      },
+      "seconds": 227.87742139999682
+    }
+  },
+  "no_native_inference": true
+}

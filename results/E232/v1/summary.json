@@ -1,0 +1,28 @@
+{
+  "gates": {
+    "all_independent_fixedreading_scores_choices": true,
+    "all_inverse_context_channel_factors": true,
+    "all_monotone_reparse_envelopes": true,
+    "all_trajectories_endpoints_exact": true,
+    "conditional_vs_full_global_certificates": true,
+    "zero_empty_tie_cap_fixtures": true
+  },
+  "joint_alternating_qualification": true,
+  "instances": 2070,
+  "searches": 12420,
+  "independent_trajectory_points": 15870,
+  "independent_conditional_proposals": 35298,
+  "full_final_neighbors": 37260,
+  "zero_unreadable_searches": 4104,
+  "global_gaps_by_order": {
+    "2": 590,
+    "3": 740
+  },
+  "conditional_stops_with_full_improvement_by_order": {
+    "2": 484,
+    "3": 616
+  },
+  "accepted_steps_with_strict_reparse_gain": 378,
+  "conditional_not_full_neighborhood_convergence": true,
+  "no_keyrecovery_or_native_claim": true
+}

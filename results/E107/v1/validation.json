@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-01T02:31:57.499008+00:00",
+  "verifier_sha256": "966255782caa338c180946d9b2550fc30ed6482e3f60fe0d5ebc0c63c54749cc",
+  "fits": 320,
+  "boundary_predictions": 40960,
+  "probabilities": 163840,
+  "full_distribution_checks": 6402,
+  "pool_windows": 8280,
+  "tests": 33,
+  "prior_unique_hash_checks": 6580,
+  "main_holdout_used": false
+}

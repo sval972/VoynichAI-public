@@ -1,0 +1,22 @@
+{
+  "status": "documentary_gap_retained",
+  "observations": [
+    "About identifies corpus/version and CC-BY-SA licence but inspected text gives no project-specific literal-bracket convention.",
+    "Bounded search did not locate qualifying primary guidance.",
+    "Linked schema route failed DNS; no schema content read."
+  ],
+  "unknown": [
+    "literal square-bracket semantics",
+    "literal angle-bracket semantics",
+    "quotation-span convention",
+    "project-specific rationale for add and choice/sic/corr"
+  ],
+  "historical_pristine_control_ready": false,
+  "qualified_electronic_control_possible": true,
+  "proposal": "Separate newly registered electronic-text view can support finite representation/prediction diagnostics if unknown editorial notation is flagged and sensitivity views reported; it cannot establish medieval manuscript behavior.",
+  "http_attempts": 2,
+  "search_queries": 6,
+  "page_opens": 0,
+  "acquisition_closed": true,
+  "main_holdout_used": false
+}

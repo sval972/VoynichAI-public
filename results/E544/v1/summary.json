@@ -1,0 +1,8 @@
+{
+  "status": "pass_sourcefree_exact_crop",
+  "fixtures": 12,
+  "source_frames": 64,
+  "integer_crops": 1600,
+  "no_native_images_or_manual_views": true,
+  "shared_Pillow_PNG_codec": true
+}

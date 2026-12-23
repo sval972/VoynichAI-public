@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "report_sha256": "70fc6000a32432b03b9bbd58f37daf6f7b770191dde4cf055fbbead4c8d97f0f",
+  "writer_sha256": "a6761ca7295fd462d4f8a7713f5ee68c43e973608c243896ef289b8a2d26674d",
+  "plain_language": true,
+  "english_prediction": true,
+  "original_resource_cap_and_snapshot_preserved": true,
+  "objective_key_reading_separated": true,
+  "no_normalized_or_global_or_native_claim": true
+}

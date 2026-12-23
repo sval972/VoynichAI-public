@@ -1,0 +1,7 @@
+from tools.E376_joint_lexical_constraints import solve,pattern
+def solve_units(queries,words,solution_cap=100000,node_cap=1000000):
+    if not isinstance(queries,(list,tuple)) or not queries or any(not isinstance(q,(list,tuple)) or not q or any(not isinstance(u,str) or not u for u in q) for q in queries) or len({tuple(q) for q in queries})!=len(queries):raise ValueError('Distinct nonempty atomic unit sequences required')
+    units=sorted({u for q in queries for u in q})
+    if len(units)>6400:raise ValueError('Private-use representation capacity exceeded')
+    encoding={u:chr(0xe000+i) for i,u in enumerate(units)};inverse={p:u for u,p in encoding.items()};encoded=[''.join(encoding[u] for u in q) for q in queries];raw=solve(encoded,words,solution_cap,node_cap);keys=[[[inverse[p],cp] for p,cp in key] for key in raw['partial_keys']];outputs=[[''.join(dict(key)[u] for u in q) for q in queries] for key in keys];vocabulary=sorted(set(words));domains=[[w for w in vocabulary if pattern(w)==pattern(q)] for q in encoded]
+    return dict(raw_result=raw,unit_encoding=[list(z) for z in encoding.items()],unit_queries=[list(q) for q in queries],encoded_queries=encoded,keys=keys,literal_outputs=outputs,root_domains=domains,status=raw['status'],key_count=len(keys),no_match_certified=raw['no_match_only_if_complete'],unique_key_certified=raw['status']=='COMPLETE' and len(keys)==1,historical_truth='UNKNOWN')

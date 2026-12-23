@@ -1,0 +1,47 @@
+{
+  "utc": "2026-10-17T12:26:24.713214+00:00",
+  "before_implementation_or_GET": true,
+  "fixed_queries": [
+    "title:catalogus AND title:latinorum AND creator:bandini AND mediatype:texts",
+    "title:catalogus AND title:mediceae AND title:latinorum AND mediatype:texts"
+  ],
+  "fields": [
+    "identifier",
+    "title",
+    "creator",
+    "volume",
+    "date",
+    "year",
+    "mediatype",
+    "description"
+  ],
+  "rows": 50,
+  "page": 1,
+  "sort": "identifier asc",
+  "max_GETs": 4,
+  "max_metadata_IDs": 2,
+  "byte_cap_each": 2097152,
+  "no_file_or_body_download": true,
+  "no_lead_closes_fixed_direct_Bandini_lookup": true,
+  "old_closed_routes_not_reopened": true,
+  "bindings": {
+    "experiments/E798_BANDINI_DIGITIZER_METADATA_PROTOCOL.md": "64440448eed76d43efbee5078fa24bbc38f26ac45c8e55bbc80a67c496cf2c91",
+    "tools/register_E798.py": "de40fb2ae3a702ab347e7ded4f59e1a6c554809ef68005cd94916c03dc164c39",
+    "results/LR143/report_artifact_manifest.json": "7185ecf723388354d76498bf0bbcf8be320a043c980c5f61745f2778fcf2b9c2",
+    "reports/LR143_BANDINI_CATALOGUE_HOLDING_LOOKUP_REPORT.md": "c20ecceab8732e4ae63cc8e495d6972375c464adfe4e0769f51b228384e67108",
+    "results/LR143/v1/independent_audit.json": "dcf972ea6f8e1d76c2cb378ac09f159dc6d0282be6f1336e52ef106cc2901fa8",
+    "data/raw/external_methods/E797/00_entity.bin": "93cd480aca23198dc04e1018915850fa2c4d8587795d7468b1a4c482735f0bf3",
+    "tools/E781_contract.py": "6ce302017eefc94ae60664e1de704070ea159bd96db91527cdd015f542c09123",
+    "tools/E781_reference.py": "fc64fdbff34ec18592867d5da072cfe88cd118f0d45e82c694a1e52041692184",
+    "tools/E790_contract.py": "73210485b8473793637e5130b8ad76947b71fffea7c278f40349af30e319ef9f",
+    "tools/E790_reference.py": "c13669359ead40e2899c6ace3f4af44d7592e3a3877a150bf2c4e3794c57928e",
+    "tools/E789_contract.py": "7ba2eb117cccce680c3057ad5d4b1b3103d9f6dd909869686e623a3c61d14131",
+    "tools/E789_reference.py": "e213d4979db64dd039e6b8d4a086c04ff4b6688fc6aff494c077006ffb424c2c",
+    "tools/run_E789.py": "4dfe47c4550072b7232c61e2a562f3d8a6b5eec18bcda82701419fbced345cdc",
+    "results/E797/v1/qualification.json": "c8ec954526fd4e9b697384ec41697f263e895034f86ad644f3eb70c401b5d904",
+    "results/E789/v1/qualification.json": "7bebdf7d67a73f8f7e38b392e4ceb59d42f81ec29138a8509e20cad8126c0269",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

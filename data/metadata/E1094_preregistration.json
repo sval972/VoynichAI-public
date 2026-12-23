@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-23T16:37:40.620838+00:00",
+  "before_implementation_or_source_call": true,
+  "forecast": true,
+  "one_semantic_observer": true,
+  "source_guided_not_pristine": true,
+  "bindings": {
+    "tools/register_E1094_OP.py": "f641c4b152703fcb7548d7e8726d6c8c9c284e27c1ad2830e8451728d22c323c",
+    "experiments/E1094_CASIA_ONLINE_DOCUMENTATION_LOCATOR_PROTOCOL.md": "9a0e4274ae00276117e127aa15b325fd5cd8b330a579715191c53f0e16ac397d",
+    "data/metadata/E1094_query_definition.json": "1a94bc6a3e563bd004dfe39e4b2c1a8d760d03d99c104986cdd8241435978639",
+    "data/metadata/E1094_proposed_namespace_history.json": "925eb312d731a8a7ca4dff230f51fe233af791020df0bf847226cad55355803f",
+    "data/metadata/E1094_prior_source_review.json": "e75c991cb7b297daef56d9e5177a125036a13c539cc09ffb1451068830c76b6f",
+    "reports/RESEARCH_DECISION_AFTER_E1093.md": "fa5dc0cb5666fb5342f0b8859ab90e4f20460a7538253d7b8964952dc736a021",
+    "results/E1093/report_artifact_manifest.json": "ede3eb2b098e679230a7b994d87e1eb0ff274d1ff41eae063e259cab3b4f02d0",
+    "tools/console_ascii_bytes_v1.py": "7976e0610222f92ef5eb9e471c5bce499ad94913241ad22872a7ba448cd1745d",
+    "data/metadata/E1093_code_freeze.json": "8935fa405a733f6c63cfd4cfb05b5ba56373e16d7d1958ed459bcb5c959a9823",
+    "tools/E1092_partial_preservation.py": "3d2a0af923b7116b0e761ea9643e650c0db7a31e4386901ee935d7cf36aade06",
+    "data/metadata/E1092_process_partial.json": "16a82ef971bbe37e8a1023c5473f77ceb06939c001bdf61132a6d1448ee7cd4f"
+  }
+}

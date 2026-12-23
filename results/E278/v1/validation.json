@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "verifier_sha256": "890c5e692de8fd58f0773d100c747a30b66394dd3ed086c4fc693773c89e2fa7",
+  "reference_sha256": "8b35527e8f0157ae1db7014f015410ff3fef5e2d6d8b5a5dd43daa876e5233fa",
+  "scientific_fixtures": 27,
+  "selected_training_occurrences": 500,
+  "training_groups": 400,
+  "training_candidate_prior_checks": 30818,
+  "independent_likelihood_trace_checks": 305,
+  "independent_selected_expected_count_gradient_checks": 15,
+  "exact_channel_probability_checks": 32166,
+  "exact_candidate_posterior_checks": 32166,
+  "exact_truth_assessments": 1000,
+  "complete_density_checks": 1000,
+  "summary_scope_groups": 6,
+  "prior_unique_hash_checks": 33462,
+  "math_PASS_predictions_separate": true,
+  "known_topology_source_supervision_preserved": true,
+  "seconds": 595.7495587000012
+}

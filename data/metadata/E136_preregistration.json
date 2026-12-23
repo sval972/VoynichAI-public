@@ -1,0 +1,25 @@
+{
+  "frozen_utc": "2026-10-02T04:32:41.656333+00:00",
+  "protocol": "experiments/E136_glyph_controls_protocol_v1.md",
+  "sha256": "1c6b3bf829015ba1c70d8d8b2ebcd7f37438558ce2bb2e2809c5c826d76076b5",
+  "inputs": {
+    "results/E135/report_artifact_manifest.json": "aa08e0845f54965ef4bab499ef290d82a505f74922f53f64b47d0087d8d88f79"
+  },
+  "code": {
+    "src/imaging/glyph_controls.py": "bc3c99c8a10f98d5427462bba0bbdc158e56c275ff002e358c88f4b06ef24c15",
+    "src/imaging/line_support.py": "dcf98dbf739283fb3cd36545376b07b4076038bcee72909ca31af5a17f2919b1",
+    "tests/test_glyph_controls.py": "c9a0f2b78594f027f9b6e40b6793319bd517a807b8f6f3bd1d17663e699b7450",
+    "tools/run_glyph_controls.py": "6f0e105748a991537e20a532f0a593fe02abfdb99ab0a826a77768fc9e7a4b59"
+  },
+  "prior_unique_hash_checks": 7759,
+  "primary_prediction": "all six blank controls rejected",
+  "factors": {
+    "classes": 4,
+    "translations": 5,
+    "brightness": 3,
+    "texture": 2,
+    "strokes": 3
+  },
+  "synthetic_only": true,
+  "prelock_fixture_exposure": "clean templates and specified correctness transformations/constant blanks; no aggregate factorial or noisy blanks"
+}

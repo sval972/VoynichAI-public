@@ -1,0 +1,15 @@
+{
+  "utc": "2026-10-17T07:12:15.287715+00:00",
+  "status": "PASS",
+  "P0": "PASS_SCOPED_RECORD_AND_BYTE_CHECKS",
+  "P1": "PASS_FIXED_COVERAGE_ONLY_WITH_RECORDED_LOCAL_UNCERTAINTIES",
+  "P2": "EDITORIAL_SOURCE_POLICY_INVENTORY_ONLY",
+  "P3": "NOT_READY_OPERATIONAL_WORD_ENCODER",
+  "checked_bindings": 38,
+  "view_attempts": 16,
+  "observations": 72,
+  "scope_closed": true,
+  "producer_imports": false,
+  "external_peer_review": false,
+  "limits": "Frozen record/source/render/gate/exposure consistency, not independent historical/Latin/paleographic reading or full apparatus transcription. Earlier partial/failed gates unchanged."
+}

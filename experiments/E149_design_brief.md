@@ -1,0 +1,7 @@
+# E149: Known-answer prefix-probability decoder controls
+
+No real source image/text, fitting or native data. Implement a bounded CTC prefix beam that tracks blank-ending and nonblank-ending log masses, correctly handles repeated labels and sums alternative collapsed paths. Without pruning it must equal exhaustive tiny complete-sequence probabilities. With pruning, stored masses are lower bounds and selection is approximate; no language/lexicon/phonetic prior or general reading claim.
+
+Freeze C=2/3,T=0..4 standard-normal logits seed14900+100*C+T, beam256 for unpruned tiny checks, exhaustive collapsed path distributions. Include the exposed known contrast two frames with p(blank)=.6,p(label)=.4: greedy empty path probability .36 versus complete label probability .64. Correct full-label selection is mathematical known-answer behavior, not a new discovery. Include nondefault blank, empty time, repeated-label separation, extreme logits and bounded invalid inputs. Numerical tolerance1e-10 for normal exact probabilities/total mass; extreme log comparisons1e-8. Caps T512,C30,beam256.
+
+Before any later real-image evaluation, freeze beam1/8/32 and exact output-probability auditing on E145 final models with no refit or source/target change. Such a diagnostic is adaptive/exploratory and does not rescue frozen E145/E146readiness claims. Current endpoint is correctness only. CPU under1minute; artifacts under2MB. Verify independently and preserve failures; next exact source2identity/image gate remains necessary before a richer recognition-data experiment.

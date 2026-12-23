@@ -1,0 +1,9 @@
+# E460 — Source-free local-context image-agreement qualification
+
+Registered after E459, before local control values. No native/protected/class/transcription images or views. Reuse all eight preserved E457 controlled worlds; shared source variants and earlier full-frame results explicitly known, not independent samples. Two fixed 512-frame boxes [208,16,304,112] and [400,208,496,304], chosen geometrically on the synthetic annulus. No box/threshold/pose search.
+
+New source-only local selector retains global 16-pixel grid centers with entire32×32patch inside the fixed box and at least512eligible pixels from existing support. All parities eligible because the future question is local coverage, not a new held-out spatial fit. No pose fitting. Candidate and fixed+64target-pixel alternative unchanged. Every patch/undefined record retained.
+
+Local gates: at least2patches, >=90%defined both poses, candidate median patch correlation>=0.60 and median paired patch correlation difference>=0.30. Sparse results UNKNOWN; other failures REFUSE. Correlations not probabilities; overlap dependent. P1 all six positive-context combinations pass; P2 all ten blank/unrelated/wrong/rotation/periodic combinations refuse; P3 12fixtures and independent scalar selection/sampling/correlation/decision agree. Repeating ambiguity must be refused even at high score. Controls failed means no native run under this method.
+
+Freeze code, inputs, boxes/gates and completed outputs before independent audit. Reused numerical correlation/pose routines qualified in E457; independently check new ROI selection and gates. CPU<5minutes, fewMB, physical guards. No network/GPU/Azure/labels/contact/publication. Success qualifies one new TRAIN-only all19 fixed-context diagnosis using unchanged E456working pixels and candidate/shifted/nominal poses, with fit-history/source reuse and exact boundary uncertainty disclosed.

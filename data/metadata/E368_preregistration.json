@@ -1,0 +1,42 @@
+{
+  "frozen_utc": "2026-10-08T23:34:46.728505+00:00",
+  "bindings": {
+    "experiments/E368_TRAIN_label_prose_recurrence_protocol.md": "4542341713aab8f9a92bc93224eae7a377d089b7d0a73fa9d8f1b0ff898ac8ac",
+    "experiments/E368_TRAIN_label_prose_recurrence_design.md": "c080841dee34f48a0e9f03cecab8d97636ebc23d67de7850be97f4159372abd4",
+    "results/E366/v1/TRAIN_source_row_ledger.jsonl.gz": "8f113c1a4e3a525061a456cd9cc798af93b35b38b404439aed4e1974029d10f2",
+    "results/E366/v1/independent_validation.json": "e3e0be5939526e4adfb800fa40941e68711df291c891b58776de1a0cf762ddca",
+    "data/metadata/E366_TRAIN_exposure.json": "be3cf40e94e2e0e029e1e55bbfa7d5d12b4832e5135d0dea9e50920fd50ef4e7",
+    "data/metadata/E367_physical_observations_v1.json": "6b4457f9aae8699faf49daffa12565d27f94d2aa16d401c46392d200e19873f1",
+    "data/metadata/E367_physical_observation_freeze.json": "b6d942efa1a8d2867594b93a0d8cea1e09e410469b5f1f4c1cb7c22b2a99e1ad",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/raw/transcriptions/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "data/raw/transcriptions/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "src/corpus/ivtff.py": "9400fa662fc5b4c7ac64393cade84f4bc5dbf0b02203ef61aa4e847543ec87d1",
+    "results/E329/v1/group_eligibility.json": "b85362c4233e4e0bf8fbca50b7e6cdecfce09a868b3b615e297737b14ea7d43e",
+    "tools/register_E368_label_prose_graph.py": "85164ca2a6ec093a64278c63e7c01f464ac38cace457d824c0defa7e603b89a9",
+    "tools/E368_label_prose_graph.py": "c42f4535f6ec41b8d48e93f4abb249368f8d1a15b900fe7de591ab3cbbbc7dc9",
+    "tests/test_E368_label_prose_graph.py": "04349f14d7d668f0c978133ccd1bce23e6b2c30c8b4100d19c16a97ba1a1c6e4",
+    "tools/run_E368_label_prose_graph.py": "2bdcccf5e75d2aa95a23bad2d5025856087a85ec751f5581db95a27a5b0e435d",
+    "tools/verify_E368_label_prose_graph.py": "aee3aa460d5f1c9a83c50f9ec6af855fd54a5fcb174acf6f794a037c0de76e10"
+  },
+  "TRAIN_ledger": "results/E366/v1/TRAIN_source_row_ledger.jsonl.gz",
+  "fixtures": 13,
+  "math_seconds_cap": 300,
+  "new_artifact_cap_bytes": 104857600,
+  "label_types": [
+    "L0",
+    "L1",
+    "Lz"
+  ],
+  "prose_types": [
+    "P0",
+    "P1"
+  ],
+  "min_label_groups": 2,
+  "min_prose_groups": 2,
+  "min_total_groups": 3,
+  "predicted_candidate_types": 10,
+  "predicted_single_label_candidate_types": 5,
+  "no_new_native_text_or_image": true,
+  "no_protected_content_or_semantics": true
+}

@@ -1,0 +1,131 @@
+{
+  "status": "pass",
+  "finite_cases": 5733,
+  "finite_keys": 480,
+  "all8_native_sets_equal_independent_fixed_order_root_join": true,
+  "native_root_candidates": 13256,
+  "independent_join_nodes": 244,
+  "predictions": {
+    "C1": "PASS",
+    "C2": "PASS",
+    "C3": "PASS",
+    "C4": "PASS",
+    "C5": "PASS"
+  },
+  "table": [
+    {
+      "run_id": "0_AR_LETTERS",
+      "status": "COMPLETE",
+      "keys": 0,
+      "independent_complete_join_keys": 0,
+      "root_counts": [
+        778,
+        23,
+        778,
+        23,
+        669,
+        386
+      ]
+    },
+    {
+      "run_id": "0_EN_LETTERS",
+      "status": "COMPLETE",
+      "keys": 0,
+      "independent_complete_join_keys": 0,
+      "root_counts": [
+        163,
+        9,
+        163,
+        9,
+        187,
+        102
+      ]
+    },
+    {
+      "run_id": "0_HE_FINAL",
+      "status": "COMPLETE",
+      "keys": 0,
+      "independent_complete_join_keys": 0,
+      "root_counts": [
+        898,
+        41,
+        898,
+        41,
+        529,
+        243
+      ]
+    },
+    {
+      "run_id": "0_LA_EXPANDED",
+      "status": "COMPLETE",
+      "keys": 0,
+      "independent_complete_join_keys": 0,
+      "root_counts": [
+        133,
+        11,
+        133,
+        11,
+        208,
+        192
+      ]
+    },
+    {
+      "run_id": "1_AR_LETTERS",
+      "status": "COMPLETE",
+      "keys": 0,
+      "independent_complete_join_keys": 0,
+      "root_counts": [
+        778,
+        23,
+        778,
+        23,
+        669,
+        386
+      ]
+    },
+    {
+      "run_id": "1_EN_LETTERS",
+      "status": "COMPLETE",
+      "keys": 0,
+      "independent_complete_join_keys": 0,
+      "root_counts": [
+        163,
+        9,
+        163,
+        9,
+        187,
+        102
+      ]
+    },
+    {
+      "run_id": "1_HE_FINAL",
+      "status": "COMPLETE",
+      "keys": 0,
+      "independent_complete_join_keys": 0,
+      "root_counts": [
+        898,
+        41,
+        898,
+        41,
+        529,
+        243
+      ]
+    },
+    {
+      "run_id": "1_LA_EXPANDED",
+      "status": "COMPLETE",
+      "keys": 0,
+      "independent_complete_join_keys": 0,
+      "root_counts": [
+        133,
+        11,
+        133,
+        11,
+        208,
+        192
+      ]
+    }
+  ],
+  "protected_source_and_canonical_convention_unchanged": true,
+  "seconds": 0.524715700012166
+}

@@ -1,0 +1,76 @@
+{
+  "frozen_utc": "2026-10-09T03:40:40.267205+00:00",
+  "bindings": {
+    "experiments/E396_BOUNDED_LAYERED_RENDERING_QUALIFICATION_PROTOCOL.md": "80cf33ec098d4a76b8005399d40235315ec654b299bc49563a1f5d6dc9c09de6",
+    "tools/E396_bounded_layered_rendering.py": "0a8659137aaba436e28a5bb3bb63e3ff32b2f960c95320d9757d4aa5be6fb8d0",
+    "tools/E396_bounded_rendering_oracle.py": "0d447f3b961696971b7e73bb542e7927a42582783db79fd242da53a384ab065f",
+    "tools/register_E396_bounded_rendering.py": "9c5da2bd26d09c61e04d5feb12228c86e346c8dd770cd165df92aa33cba6c01f",
+    "tools/run_E396_bounded_rendering.py": "cb27f117e476579771d7ea3369e7d85192af5e53712ca4f0e64e1dee7b74e76d",
+    "tools/verify_E396_bounded_rendering.py": "aed35746ccfc630e5bcc9ab5107be2fe608f1b149fe14494dfc6c7b6a28993e9",
+    "tests/test_E396_bounded_layered_rendering.py": "8bf1259818fc0a9acaf88785c2cc19e4a7ddab54c056c7c92b1597c0e6bea1d5",
+    "tools/E394_layered_rendering.py": "c0495115c45e05a680db96d4a26d19a4a774c8a1cf632c3a263b881bd0e4f10e",
+    "results/E394/v1/all_cases.jsonl": "2cd59bd55826b62101ff41733b91c6594e158fcce13b2cf704ed8b88dac2ec8b",
+    "results/E394/v1/independent_validation.json": "7e2e63b7be59974c22dd7d3931d4a35099fbb94df82e2a78695dac318067988c",
+    "results/E395/v1/independent_validation.json": "1c6c9e245b1a0c3e46cd061bc00e98ccc09f092532357620d73db82e74273236",
+    "tools/refresh_E395_current_strategy.py": "bcf59d9406d2d038f3651de49382c0f01d4a65e419ae49dc0b90de316c2d81ba",
+    "logs/E395_strategy_refresh_receipt.json": "8de354d47eeab84033fc47cf37e24a6247e414b133684708e310348943b62fe8",
+    "logs/E395_strategy_session_log.md": "57f9194ef3cadd4ca653e5a2ee534bdcfd6cd287e1f34e8e4b1122cff5b045e9",
+    "logs/project_state_archives/PROJECT_STATE_pre_E395_strategy_refresh.md": "e2bb33b60144c7bfdf035b4013204dfb97d28622c98b44c70ee74e32b6eade25",
+    "logs/project_state_archives/ROADMAP_pre_E395_strategy_refresh.md": "64be683d4febb0f89545f3f6f774e52c487a9e0988a9a23e3563a8c2893e10e2"
+  },
+  "budgets": [
+    0,
+    1,
+    2
+  ],
+  "gap_laws": [
+    [
+      -1
+    ],
+    [
+      0
+    ],
+    [
+      -1,
+      0,
+      1
+    ]
+  ],
+  "cases": 147456,
+  "zero_budget_cases": 49152,
+  "route_cap": 10000,
+  "state_cap": 200000,
+  "seconds_cap": 600,
+  "artifact_bytes_cap": 209715200,
+  "fixtures": 15,
+  "route_control_masks": [
+    0,
+    1,
+    3,
+    7,
+    15,
+    255
+  ],
+  "route_caps": [
+    0,
+    1,
+    2
+  ],
+  "state_control_masks": [
+    3,
+    15,
+    255
+  ],
+  "state_caps": [
+    1,
+    2,
+    3
+  ],
+  "predictions": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ],
+  "laboratory_error_not_calibrated_handwriting": true
+}

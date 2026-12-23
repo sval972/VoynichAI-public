@@ -1,0 +1,14 @@
+{
+  "all_complete": true,
+  "qualification_model_questions": 2048,
+  "exhaustive_paths": 6363,
+  "actual_model_questions": 3538,
+  "complete_mass_checks": 1918,
+  "partial_checks": 1620,
+  "all_thresholds_and_character_distances_recomputed": true,
+  "source_only_singleton_confidence_one": true,
+  "high_preference_wrong_rows": 3,
+  "independent_original_lattice_residual_union": true,
+  "no_producer_mass_decoder_or_distance_import": true,
+  "independence_limit": "Shares frozen lattice/letter projection and independently audited E684 count model; distinct residual construction, exact weights and distance implementation."
+}

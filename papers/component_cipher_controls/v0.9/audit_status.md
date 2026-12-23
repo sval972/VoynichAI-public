@@ -1,0 +1,1 @@
+PASS internal exact new-claim, inherited-definition, figure-data/display/link audit. Scoped fresh selected inputs, no fresh global archive scan. Original frozen draft/readiness preserved. Unsubmitted/unpublished; no native decipherment, external replication or peer review.

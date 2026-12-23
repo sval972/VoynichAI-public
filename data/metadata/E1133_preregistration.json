@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-31T07:52:38.802420+00:00",
+  "before_new_wordkernel_cache_code": true,
+  "proper_complete_group_laws": true,
+  "newfit": false,
+  "alpha": 20,
+  "phase_seconds": 900,
+  "audit_seconds": 900,
+  "output_cap_bytes": 33554432,
+  "bindings": {
+    "experiments/20261031_CYCLE7_CACHE_DECISION.md": "22edf3970803704491866dd5c4f2f5926a4a07c2d70865ea942b1de0a6e9afe9",
+    "experiments/E1133_WHOLEWORD_CACHE_PROTOCOL.md": "6a8004add50ef90f17ba9b3fee93970e526d4fbbab4475aec370062196c64265",
+    "tools/prepare_E1133.py": "4ebd13b884d2b87bdda3a2efc72415cd14cc1cc84e9d7530ea7d86b84803a9a5",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1128/manifest.json": "63d3cbad7d7e7d1baf5a090a42063177e1e6b435ffbc0408beb9b10d8bbeb406",
+    "results/E1129/manifest.json": "492d9862aeb5fcb0076a71b6c2feb0c6fae8771b3932b7b60f0f7275e17328ce",
+    "results/E1131/manifest.json": "834cfeb5c1934887abdc68037a583a792b2c8a5249610fc3b4f98279e6ccc21b",
+    "results/E1132/manifest.json": "f0e84517948df887792261349400ff041f5deabed27399412784d6170e3be899",
+    "src/statistics/word_budget_sampling.py": "eb06042ed9a8f05ed9e4f4566eeecc7027c8be534dc1875e88d2306e6ed83226",
+    "tools/E1131_sampling_oracle.py": "8767abb1acf7a528daf02fd74a57ef67b89bd1e07e5732a1cbbc2f19262cb1cb",
+    "tools/E1131_inputs.py": "f13fa17f18cf4821fe6ff0cc97e03ad09f460cc7953b159c13268e9ecb5e502f",
+    "src/statistics/prequential_cache.py": "bf9df25b9333f187fb1bd0cb1e3d5c5461945d5233855c5f3114f2b9208df3e5"
+  }
+}

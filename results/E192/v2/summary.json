@@ -1,0 +1,22 @@
+{
+  "source_identity_and_header_inspection_complete": true,
+  "archive_bytes": 5457920,
+  "archive_sha256": "df1f1819b47b21d287d80a6c272994bc14e52cbdabd9fed927c1122e2feeb25e",
+  "Git_blob_SHA1": "2696bc9792fae0d0db2d2d039c89a6f790c74ef4",
+  "members": 389,
+  "regular_files": 388,
+  "directories": 1,
+  "literal_base_ids": 360,
+  "unknown_filename_formats": 0,
+  "duplicate_paths": 0,
+  "identical_payload_groups": 0,
+  "zero_byte_regular_files": 0,
+  "documentary_predictions": {
+    "regular_translation_files_388": true,
+    "literal_base_ids_352": false
+  },
+  "payloads_quarantined_unparsed": true,
+  "text_decoding_extraction_or_features": false,
+  "exact_original_Hauer380_cohort_identified": false,
+  "no_native_or_old_heldout_exposure": true
+}

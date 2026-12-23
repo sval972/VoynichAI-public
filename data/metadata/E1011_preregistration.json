@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-22T11:32:54.736992+00:00",
+  "primary_forecast": true,
+  "secondary_forecast": true,
+  "bindings": {
+    "results/E1010/v1/independent_audit.json": "a0db76ef35b7f7a0a894485c8b71e7f40e3fe7eff45923e519004b33219f0501",
+    "results/E1010/v1/run/A.json": "faa4fc2b5d8c0dd35d1f5b641ada14665a3def5e4109f2a1ad1ce3f45bee3a16",
+    "results/E1010/v1/run/B.json": "7a47e76339f041a3ba0f64043b3e3a6dd468695eab51f2d830189808d9ac004b",
+    "data/metadata/E1010_exposure_log.json": "6644b24ba1fde1236fde08d8bb52dd5a8e6c43afddf1e9d801694c811c61f918",
+    "data/metadata/E1011_strokes_archive_history.json": "c6dc0eaee90c7a5d62fee659cfce2ae76de1d12e513815f4c27141ea2310a9e0",
+    "data/metadata/E1011_visible_document_history.json": "9862ac67df337b5a9474632aeb4392861384019539148d53d49eccb6fc1ad679",
+    "experiments/E1011_EXACT_STROKE_GRAMMAR_PROTOCOL.md": "d8b7a6b86e3e349dae2acd96a56a217e1583f26e991817e0477f5988dcea5618",
+    "results/E1010/v1/run/A_assets/000_1.bin": "93e5f0f10af70574d264311ae82d1328573c491012f027614ca8dc3b9826c3e8",
+    "results/E1010/v1/run/A_assets/001_1.bin": "cb5810cba8c61cff95b0656bc3711802b010a60cc34077e2a560f37c172601f7",
+    "results/E1010/v1/run/A_assets/002_1.bin": "138153fddc17b8ce5a8597628165c0fe1b041da7146860ba8de6684a4e75e7d9",
+    "results/E1010/v1/run/A_assets/003_1.bin": "0d07592c52226e56c4215fea8e2bfc09f6666aad943d826507b40b7e26b694b4",
+    "results/E1010/v1/run/A_assets/004_1.bin": "e6f779112fbb78d4679fd18cbde34fe0831c6167f4a96d2a3825eb2f8d20a827",
+    "results/E1010/v1/run/A_assets/005_1.bin": "ccdddc9fd8221a542f57f934909879eaa8b32bf1c4e5b8e22677e2e8ad646e96",
+    "results/E1010/v1/run/A_assets/006_1.bin": "a8f576a63a3744ee697ed109df5f7de4010db825407245fb3f47a59c042d99ff",
+    "results/E1010/v1/run/A_assets/007_1.bin": "d54f22b54b7409f1dc107841b234ce15dd323499408f7006300ef71ef40e63bc",
+    "results/E1010/v1/run/B_assets/000_1_stdout.bin": "93e5f0f10af70574d264311ae82d1328573c491012f027614ca8dc3b9826c3e8",
+    "results/E1010/v1/run/B_assets/001_1_stdout.bin": "cb5810cba8c61cff95b0656bc3711802b010a60cc34077e2a560f37c172601f7",
+    "results/E1010/v1/run/B_assets/002_1_stdout.bin": "138153fddc17b8ce5a8597628165c0fe1b041da7146860ba8de6684a4e75e7d9",
+    "results/E1010/v1/run/B_assets/003_1_stdout.bin": "0d07592c52226e56c4215fea8e2bfc09f6666aad943d826507b40b7e26b694b4",
+    "results/E1010/v1/run/B_assets/004_1_stdout.bin": "e6f779112fbb78d4679fd18cbde34fe0831c6167f4a96d2a3825eb2f8d20a827",
+    "results/E1010/v1/run/B_assets/005_1_stdout.bin": "ccdddc9fd8221a542f57f934909879eaa8b32bf1c4e5b8e22677e2e8ad646e96",
+    "results/E1010/v1/run/B_assets/006_1_stdout.bin": "a8f576a63a3744ee697ed109df5f7de4010db825407245fb3f47a59c042d99ff",
+    "results/E1010/v1/run/B_assets/007_1_stdout.bin": "d54f22b54b7409f1dc107841b234ce15dd323499408f7006300ef71ef40e63bc",
+    "data/metadata/E1011_input_spec.json": "76831de1cdd7fd59fa261d8acf98dafadb7f7714a04bc52af0957f5d395d79fc"
+  },
+  "prior_exposure": "E1007\u2013E1010 reuse; ordinal0 once human-read, other7 opaque; not pristine or independent",
+  "preserve_all_closed_scopes": true
+}

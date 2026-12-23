@@ -1,0 +1,92 @@
+{
+  "shared_Lz": 194,
+  "selected_raw_records": 438,
+  "physical_groups": [
+    "f71",
+    "f72"
+  ],
+  "pages": {
+    "f71r": {
+      "labels": 15,
+      "both_clear_single": 0,
+      "clear_equal": 0,
+      "categories": {
+        "not_both_clear_single": 15
+      }
+    },
+    "f71v": {
+      "labels": 15,
+      "both_clear_single": 0,
+      "clear_equal": 0,
+      "categories": {
+        "not_both_clear_single": 15
+      }
+    },
+    "f72r1": {
+      "labels": 15,
+      "both_clear_single": 0,
+      "clear_equal": 0,
+      "categories": {
+        "not_both_clear_single": 15
+      }
+    },
+    "f72r2": {
+      "labels": 29,
+      "both_clear_single": 0,
+      "clear_equal": 0,
+      "categories": {
+        "not_both_clear_single": 29
+      }
+    },
+    "f72r3": {
+      "labels": 30,
+      "both_clear_single": 0,
+      "clear_equal": 0,
+      "categories": {
+        "not_both_clear_single": 30
+      }
+    },
+    "f72v1": {
+      "labels": 30,
+      "both_clear_single": 0,
+      "clear_equal": 0,
+      "categories": {
+        "not_both_clear_single": 30
+      }
+    },
+    "f72v2": {
+      "labels": 30,
+      "both_clear_single": 0,
+      "clear_equal": 0,
+      "categories": {
+        "not_both_clear_single": 30
+      }
+    },
+    "f72v3": {
+      "labels": 30,
+      "both_clear_single": 0,
+      "clear_equal": 0,
+      "categories": {
+        "not_both_clear_single": 30
+      }
+    }
+  },
+  "both_clear_single": 0,
+  "clear_equal": 0,
+  "categories": {
+    "not_both_clear_single": 194
+  },
+  "gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "FAIL",
+    "G4": "FAIL"
+  },
+  "joint_readiness": false,
+  "alphabets_separate": [
+    "Eva-",
+    "EvaT"
+  ],
+  "no_physical_or_semantic_identity": true,
+  "protected_content_not_parsed": true
+}

@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-15T18:29:17.781560+00:00",
+  "before_local_neighborhood_aggregation": true,
+  "bindings": {
+    "experiments/E670_RECIPROCAL_LOCAL_NEIGHBORHOOD_PROTOCOL.md": "0535235f79ca433e69dca37dff11104f5bbe8b3738d33cc2473e21eba23efcc8",
+    "tools/register_E670_neighborhoods.py": "cedea190028f34d313a21241a4c7e4d816476f532bc0bcf52efa583ef4e117e9",
+    "results/E669/report_artifact_manifest.json": "aa35fb3ed8b9c27f00753ebe6c437779e456d5a6aa69ead5c4ec67379d8901e8",
+    "results/E669/v1/PROVENANCE/all_train_origins.jsonl.gz": "e1788023f1bee371795c753ccd4011de351a318d94de4c32cba8d4707df71bec",
+    "results/E669/v2/DESCRIPTORS/all_train_descriptors.jsonl.gz": "3c7a12cc0874650a7c143ab9ed2b7158e20bb4927c41c896e67750e7eb949703",
+    "results/E669/v2/DESCRIPTORS/independent_audit.json": "598f647a88a63d4c1af2c7b6365d10bdeb55b3a9cd56cad73dabd09f6134ba14",
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "src/statistics/word_power_necessities.py": "87d1da22894ec88efa915819d908adc43f67fc1ce33643237363ff42b8467563",
+    "results/E660/report_artifact_manifest.json": "6cc5927c4f40d1e7900970068400f2641fcd0b9490a8c50019c0b8e8f625ebf8"
+  },
+  "fixtures": 14,
+  "qualification_pairs": 14400,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 536870912,
+  "stop_marker": "cache/E670_STOP_AFTER_CURRENT_LOCUS",
+  "descriptors": [
+    "CONSERVATIVE_P0P1_LOCAL",
+    "CONSERVATIVE_P0P1_EDGE_SENSITIVITY"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-22T17:59:29.041804+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_request": true,
+  "first_attempt_for_this_literal_not_historical_E1032_retry": true,
+  "transport_policy_informed_by_prior_failure_not_blind_replication": true,
+  "all_member_bodies_DEFAULT_CLOSED": true,
+  "bindings": {
+    "experiments/E1036_UJI_OPAQUE_BUNDLE_DIRECTORY_PROTOCOL.md": "620054c5f690b61cc726b32ac98fa1a832d28cf3f5c4255470d6a04fa505c5e1",
+    "data/metadata/E1036_input_spec.json": "6256eec06f91ad5f2193b61784265b9c4e4ba11a6b8eb97813e9b254961ab671",
+    "data/metadata/E1036_literal_bundle_history.json": "751e0e7e6e006fe303ceef3aa5fdd912b0077eba7e8d7cbcd796b2e364b8f914",
+    "reports/E1035_UJI_LITERAL_BUNDLE_LOCATOR_REPORT.md": "2c7b76a95d83f6746726b29248a78c33d11627f511395001525ab17a1b83fdef",
+    "results/E1035/v1/independent_audit.json": "9b8d37af1a0992be5b40e4769a7e3285b9d92b0c9b5169a6023b9c387500fa88",
+    "reports/E1034_SCOPE_AND_MEASUREMENT_PLAIN_LANGUAGE_ADDENDUM.md": "71164180d0ed2aea1aed41408250b3a881d8b6b5c679940bac5000edc57fa54c",
+    "data/metadata/E1032_no_body_preservation_note.json": "18273a18ec56c8e1e8729214d32c98da3ee966563fd9cc13b90f5cb3a450bd51",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "tools/E1007_zip_A.py": "9c746712f5d4adbd92a9fef95b0e87a54c1d736ccd7ec3fdc4775a77a5d1c1d2",
+    "tools/E1007_zip_B.py": "6bea493cf4135680157f93979d62241a9ba498e8ca9f20fa720d354fd45560f8"
+  }
+}

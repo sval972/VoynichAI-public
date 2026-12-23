@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "report_sha256": "979a0054d18857dc16d57eb1da8497db7f8741fb23a5c5e3e2a167ae07c3b03c",
+  "plain_language_complete": true,
+  "all_workers_closed_before_seal": true,
+  "pending_drafts_preserved": true,
+  "post_audit_updates_only_status": true,
+  "guard_seconds": [
+    2.915271300007589,
+    41.920619099997566
+  ]
+}

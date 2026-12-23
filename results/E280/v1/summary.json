@@ -1,0 +1,72 @@
+{
+  "groups": 400,
+  "completed_groups": 400,
+  "resource_limit_groups": 0,
+  "empty_support_groups": 0,
+  "total_candidate_bindings": 129788,
+  "max_candidates_per_observation": 12675,
+  "training_occurrences": 500,
+  "max_visited_states": 58174,
+  "fold_resources": [
+    {
+      "fold": 0,
+      "observed_groups": 79,
+      "occurrences": 100,
+      "lexicon_words": 12675,
+      "trie_nodes": 30437,
+      "cached_descendant_roots": 27738,
+      "cached_descendant_entries": 163322,
+      "seconds": 1.0839256000035675
+    },
+    {
+      "fold": 1,
+      "observed_groups": 80,
+      "occurrences": 100,
+      "lexicon_words": 11913,
+      "trie_nodes": 28742,
+      "cached_descendant_roots": 20,
+      "cached_descendant_entries": 35994,
+      "seconds": 0.1592403000104241
+    },
+    {
+      "fold": 2,
+      "observed_groups": 78,
+      "occurrences": 100,
+      "lexicon_words": 11815,
+      "trie_nodes": 28390,
+      "cached_descendant_roots": 25909,
+      "cached_descendant_entries": 151563,
+      "seconds": 0.9976464999926975
+    },
+    {
+      "fold": 3,
+      "observed_groups": 83,
+      "occurrences": 100,
+      "lexicon_words": 11593,
+      "trie_nodes": 27754,
+      "cached_descendant_roots": 25408,
+      "cached_descendant_entries": 148087,
+      "seconds": 1.016110700002173
+    },
+    {
+      "fold": 4,
+      "observed_groups": 80,
+      "occurrences": 100,
+      "lexicon_words": 11677,
+      "trie_nodes": 28050,
+      "cached_descendant_roots": 25593,
+      "cached_descendant_entries": 149818,
+      "seconds": 1.0109158999985084
+    }
+  ],
+  "predictions": {
+    "all_400_groups_complete_without_limits": true,
+    "all_selected_training_observations_supported": true,
+    "candidate_budget_max10000_total500000": false
+  },
+  "joint_operational_pass": false,
+  "maximum_consumption_development_informed": true,
+  "known_marker_literal_and_closed_lexicon_supervision": true,
+  "no_fits_target_decoding_or_native_claim": true,
+  "seconds": 7.959325699994224
+}

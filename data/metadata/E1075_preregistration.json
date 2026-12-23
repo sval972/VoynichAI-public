@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-23T07:33:08.254552+00:00",
+  "before_implementation_or_source": true,
+  "primary_forecast": true,
+  "source_status": "AGENT_PROPOSED_UNVERIFIED",
+  "semantic_observers": 1,
+  "physical_pairing_and_recording_contract_unassessed": true,
+  "bindings": {
+    "reports/RESEARCH_DECISION_AFTER_E1074.md": "fdd5f936bb1e1bfc5bae50ca6bc6c70af4fa7935bb9dbcc463df74e1804b1fb9",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E1013_FIXED_SAMPLE_CORRESPONDENCE_REPORT.md": "c0985ea82a8916cf1b75d10245dd6bb7343aa83b337994134f642886e66e6350",
+    "reports/E1021_GROUPING_DOCUMENTARY_REPORT.md": "d91ab3598f315faa2d35474c97eeb44eb777ab8ed98a2a029b07faf8a7d24064",
+    "reports/E1029_IAM_ONLINE_MEASUREMENT_DOCUMENTARY_REPORT.md": "9e183235fd9f814344198c8739161595cfdc48d1df8b833e1dcd85d47107d753",
+    "reports/E1072_HOMUS_DOCUMENTATION_LOCATOR_REPORT.md": "d1cf95f2f9096454bf7a46d7a30569e2029097f52a57b5c9c2de0e69d87fa201",
+    "reports/E1074_ORIGINAL_SOURCE_DELIVERY_PARTIAL_REPORT.md": "818a6c4c940567b64a7ec39486746058a68f65cf61d53ac8af5a261889c80bdf",
+    "experiments/E1075_BIOSECURID_PHYSICAL_PAIRING_LOCATOR_PROTOCOL.md": "c6a125c2ac1a50c06615451bfdf9b6d1a2e0495f8745dc4430e671c14f174958",
+    "tools/register_E1075_OP.py": "e4015da6f06818072d930894bc0fb3a5787171a163e235a33b2c2645707c3730",
+    "data/metadata/E1075_prior_source_review.json": "82353afc09b601c9036bfe6ed791b7058f1de6ac6c0f6cea2ba78c2a7fa7f2a6",
+    "data/metadata/E1075_proposed_namespace_source_history.json": "f992c66a7cd00664c2bf35a75e21823609bdad5450a32fc37f5249e88c4979b6",
+    "data/metadata/E1075_input_spec.json": "778686cf5ce6f44aff3b473574fb617e001650a9b505f10d04f2dc593a6a3384",
+    "data/metadata/E1074_process_partial.json": "c418140869155cf0f2b177556b9680cb700037cad42e81d8623e9a817d90447c",
+    "results/E1074/report_artifact_manifest.json": "2469ecda43a6861ba9a4c1d639cf402d19366f5e98cd7712886f043445412212",
+    "tools/E1074_partial_preservation.py": "687164c900373cc66363dd1603cb954eacd9538809886d213d93245cc65991d8"
+  }
+}

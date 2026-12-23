@@ -1,0 +1,7 @@
+{
+  "returncode": 0,
+  "stdout": "",
+  "stderr": "........................\n----------------------------------------------------------------------\nRan 24 tests in 0.003s\n\nOK\n",
+  "compound_group_fixture": true,
+  "fixtures": 25
+}

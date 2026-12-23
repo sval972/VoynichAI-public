@@ -1,0 +1,176 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-28T04:01:11.375239+00:00",
+  "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+  "prior_unique_hashes": 4694,
+  "tests": 12,
+  "checks": {
+    "LA_PREFIX_PREFIX": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:16.828117+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 6100,
+      "token_predictions": 175000,
+      "group_scores": 700,
+      "ranks": 7
+    },
+    "LA_PREFIX_MIDDLE": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:19.615086+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 6700,
+      "token_predictions": 175000,
+      "group_scores": 700,
+      "ranks": 7
+    },
+    "LA_PREFIX_TAIL": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:22.368179+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 6500,
+      "token_predictions": 175000,
+      "group_scores": 700,
+      "ranks": 7
+    },
+    "LA_BALANCED_PREFIX": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:25.555810+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 6100,
+      "token_predictions": 175000,
+      "group_scores": 700,
+      "ranks": 7
+    },
+    "LA_BALANCED_MIDDLE": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:28.538880+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 6700,
+      "token_predictions": 175000,
+      "group_scores": 700,
+      "ranks": 7
+    },
+    "LA_BALANCED_TAIL": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:31.607853+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 6500,
+      "token_predictions": 175000,
+      "group_scores": 700,
+      "ranks": 7
+    },
+    "LA_BIBLE_PREFIX": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:34.212934+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 6100,
+      "token_predictions": 175000,
+      "group_scores": 700,
+      "ranks": 7
+    },
+    "LA_BIBLE_MIDDLE": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:36.828500+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 6700,
+      "token_predictions": 175000,
+      "group_scores": 700,
+      "ranks": 7
+    },
+    "LA_BIBLE_TAIL": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:39.373455+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 6500,
+      "token_predictions": 175000,
+      "group_scores": 700,
+      "ranks": 7
+    },
+    "EN_PREFIX_PREFIX": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:42.512875+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 9400,
+      "token_predictions": 195000,
+      "group_scores": 6500,
+      "ranks": 65
+    },
+    "EN_PREFIX_MIDDLE": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:45.647785+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 10000,
+      "token_predictions": 195000,
+      "group_scores": 6500,
+      "ranks": 65
+    },
+    "EN_PREFIX_TAIL": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:48.775739+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 7000,
+      "token_predictions": 195000,
+      "group_scores": 6500,
+      "ranks": 65
+    },
+    "EN_BALANCED_PREFIX": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:51.858483+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 9400,
+      "token_predictions": 195000,
+      "group_scores": 6500,
+      "ranks": 65
+    },
+    "EN_BALANCED_MIDDLE": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:54.813600+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 10000,
+      "token_predictions": 195000,
+      "group_scores": 6500,
+      "ranks": 65
+    },
+    "EN_BALANCED_TAIL": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:00:57.688484+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 7000,
+      "token_predictions": 195000,
+      "group_scores": 6500,
+      "ranks": 65
+    },
+    "EN_BIBLE_PREFIX": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:01:00.522122+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 9400,
+      "token_predictions": 195000,
+      "group_scores": 6500,
+      "ranks": 65
+    },
+    "EN_BIBLE_MIDDLE": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:01:03.472410+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 10000,
+      "token_predictions": 195000,
+      "group_scores": 6500,
+      "ranks": 65
+    },
+    "EN_BIBLE_TAIL": {
+      "status": "pass",
+      "created_utc": "2026-09-28T04:01:06.316222+00:00",
+      "verifier_sha256": "7b208d973c679148704535ad69b8fcd82656edbec3530cd8665f96a2daf27f91",
+      "exact_paths": 7000,
+      "token_predictions": 195000,
+      "group_scores": 6500,
+      "ranks": 65
+    }
+  },
+  "exact_paths": 137100,
+  "token_predictions": 3330000,
+  "group_scores": 64800,
+  "rank_rows": 648,
+  "main_holdout_used": false
+}

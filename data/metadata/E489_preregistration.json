@@ -1,0 +1,143 @@
+{
+  "frozen_utc": "2026-10-13T02:29:58.886505+00:00",
+  "bindings": {
+    "experiments/E489_JOINT_DICTIONARY_EXPANSION_QUALIFICATION_PROTOCOL.md": "0bef7c65ba669b30122207ade634e10f114a28bc15e35c93ba4d7361a9ff57e8",
+    "src/statistics/unit_expansion_dictionary.py": "7f60086fa0af70802ca64ac3570f9bc23bac9c6c4edc65dbeb7be73446af8d16",
+    "src/statistics/unit_expansion_crib.py": "5ed92b398521234378c3c1860e5bd8cf5eb9c986097c748b25a3314dc39123a4",
+    "tests/test_unit_expansion_dictionary.py": "c304b0ae6d817f100e6cc27b8385167c4f2ad67695d6452662246faa3a1c575a",
+    "tools/register_E489_dictionary.py": "3f7a81d92529d0d33a584820022f45685d21d133ec1539d0dcfc82a2aa938a79",
+    "tools/run_E489_dictionary.py": "a91570bf9624a5c2da21e4f12a8f7dfd96139cfe726eb1316e7d561959d35bd7",
+    "tools/verify_E489_dictionary.py": "f21a7e2b4b51739c8e3f1666d92194685a1537f1c59c2e70b58cc4852c12fc0c",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "cases": [
+    {
+      "encoded": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "vocabulary": [
+        "ab",
+        "ba",
+        "aabb",
+        "bbaa",
+        "abba",
+        "baab"
+      ]
+    },
+    {
+      "encoded": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "vocabulary": [
+        "aa",
+        "bb",
+        "aaaa",
+        "bbbb",
+        "aabb",
+        "bbaa"
+      ]
+    },
+    {
+      "encoded": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "vocabulary": [
+        "aba",
+        "bab",
+        "abba",
+        "baab",
+        "ab",
+        "ba",
+        "aab",
+        "bba"
+      ]
+    },
+    {
+      "encoded": [
+        [
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "vocabulary": [
+        "a",
+        "b",
+        "aba",
+        "bab",
+        "aabaa",
+        "bbabb"
+      ]
+    },
+    {
+      "encoded": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "vocabulary": [
+        "ab",
+        "ba"
+      ]
+    },
+    {
+      "encoded": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          1
+        ]
+      ],
+      "vocabulary": [
+        "aba",
+        "bab",
+        "aabaa",
+        "bbabb",
+        "abba",
+        "baab"
+      ]
+    }
+  ],
+  "max_expansion": 2,
+  "join_solutions": 1000,
+  "no_source_text_or_values": true
+}

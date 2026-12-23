@@ -1,0 +1,36 @@
+{
+  "utc": "2026-10-17T06:47:22.891089+00:00",
+  "before_new_implementation_and_GET": true,
+  "exact_PDF_URL": "https://dn710709.ca.archive.org/0/items/commentariinotar00schm/commentariinotar00schm_bw.pdf",
+  "lead": {
+    "source": "literature/notes/LR130/04_click2.json",
+    "start": 240,
+    "end": 332,
+    "source_value_field": "result",
+    "role": "literal managed-resolved CDN target, prior fetch inaccessible"
+  },
+  "source_identity_and_completeness_unverified": true,
+  "B_W_not_original_ink": true,
+  "max_ordinary_GETs": 1,
+  "max_redirects_retries": 0,
+  "byte_cap": 67108864,
+  "socket_seconds": 45,
+  "supervisor_seconds": 180,
+  "views": 0,
+  "managed_actions": 0,
+  "bindings": {
+    "experiments/E771_EXACT_CNT_BW_ENTITY_PROTOCOL.md": "7a40b108707c296b23412a429055ff8037c792830231303843a8adcd3e3f11bd",
+    "tools/register_E771.py": "ec5ebc692db0eb59c13cff91846d031806f8b9ab06b6dc69c8ac1d0ff9ee8559",
+    "literature/notes/LR130/04_click2.json": "3415caf2a341b7427395cd9a0523d9aa1c732d50cc8eb3cf7c5728cb708163fa",
+    "literature/notes/LR130/02_open1.json": "ed0ce34fdedc49b6a6d7c28a718e73bc8278425a867b24ce47c787126febf8b6",
+    "results/LR130/v1/independent_audit.json": "2492f7b8fec591f6c452a7a4201d3eef6b9a9bf5ff76c309f856fc797e19ac6f",
+    "reports/LR130_CNT_PRIMARY_ITEM_REPORT.md": "a5eca6808204723ed82f4036f6e78b036c8fd93a34c16162a88646a1207c6d1d",
+    "tools/E765_pdf_gate.py": "90ea8909a5b6defafec159308ae02921157377a7156d4716144e9ffe1a0ad811",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "data/metadata/OP005_code_freeze.json": "a3b581bcbfaa0a4c4cd3d226dcc458e9e5b890e6b37f66f661a018055227a00d",
+    "data/metadata/E767_code_freeze.json": "3d9c2cdf41a1ccfebc0325f28041ba3a6b7facceeaca452fffbe9ee0219751ed",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

@@ -1,0 +1,1 @@
+Internal methods edition audited for exact claims, preserved definitions, displays/links and figure data. Unsubmitted and unpublished. No native language/key/sounds/meanings established. Human responsibility/authorship, novelty, source redistribution and external review unresolved; original fixture-version gap remains explicit.

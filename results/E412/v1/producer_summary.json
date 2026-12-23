@@ -1,0 +1,27 @@
+{
+  "status": "complete_pending_independent_audit",
+  "runs": 12,
+  "queries": [
+    "okaiin",
+    "otol",
+    "otaiin",
+    "okol",
+    "okaly",
+    "otaldy"
+  ],
+  "all6_required_all4_inventories": true,
+  "predictions": {
+    "N1": "PASS",
+    "N2": "UNKNOWN_CENSORED",
+    "N3": "PENDING_AUDIT",
+    "N4": "PASS",
+    "N5": "PENDING_AUDIT"
+  },
+  "complete_scopes": 10,
+  "censored_scopes": 2,
+  "counts_not_language_scores": true,
+  "exploratory_no_adopted_native_key_units_or_meaning": true,
+  "old_false_uniqueness_and_censor_risks_preserved": true,
+  "seconds": 34.4437872999697,
+  "artifact_bytes": 5288486
+}

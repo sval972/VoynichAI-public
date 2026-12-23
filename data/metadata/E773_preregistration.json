@@ -1,0 +1,39 @@
+{
+  "utc": "2026-10-17T06:53:00.874062+00:00",
+  "before_new_pixels": true,
+  "source": "data/raw/external_methods/E772/entity.bin",
+  "selected_PDF_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "max_views": 10,
+  "dpi": 144,
+  "network_requests": 0,
+  "OCR": 0,
+  "explicit_text_extractions": 0,
+  "container_pages": 392,
+  "catalogue_pages": 394,
+  "count_discrepancy_unresolved": true,
+  "B_W_not_original_ink": true,
+  "no_complete_corpus_encoder_or_native_fit": true,
+  "bindings": {
+    "experiments/E773_CNT_OPENING_IDENTITY_MAPPING_PROTOCOL.md": "85f63252b0a9ad04e4c05574cab76b3768c767e7897b74e3a0d0ec02b68760ad",
+    "tools/register_E773.py": "8fa44be3e9026c1350356917e48b42821d89ce0a5dd9380e45c1fa69c065bb04",
+    "data/raw/external_methods/E772/entity.bin": "83b0dd56eb58760bd419798a8049afbbd47b7422f3980cf4e4ea161f2f535bcf",
+    "data/metadata/E772_preregistration.json": "335070e7656619f92dfd45cee1c64f8fb8383e04204f9251e4ca395361af9a2d",
+    "results/E772/v1/independent_audit.json": "e9ef3de4988416552666a87bdd9e2a844b3ac4228428d4635eb538555c35c572",
+    "results/E772/v1/admission/pypdf_container.json": "17b50f011f410429efa862a1e4f35a2806a2d6001397ef9a6c649c46ebbe27e1",
+    "results/E772/v1/admission/Poppler_container.json": "0528621468dd020789c3ba024c30998b1edc645b540e5c632280bdfbbcf90801",
+    "data/metadata/E772_exposure_log.json": "24307b093591575ab4dd2ab90b6aeeae4155088a8591b9496aa6c29cb47fac85",
+    "reports/E772_CNT_NETWORK_PERMISSION_ENTITY_REPORT.md": "664541b0138a4800e8ab1966370c0b51f14af0b150809f27d4b6e3374c941715",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "full_completed": true,
+  "outputs": 1024,
+  "extracted_blocks": 256,
+  "prediction1_pass": true,
+  "prediction2_pass": true,
+  "original_paired_varied_nonempty": [
+    {
+      "base_index": "background:40:horizontal_ramp:64",
+      "predicted_labels": [
+        28
+      ],
+      "greedy_labels": [
+        28
+      ],
+      "nonblank_argmax_frames": 1,
+      "empty_log_probability": -0.868016909337539,
+      "exact_selected_log_probability": -0.7487902148757166,
+      "selected_minus_empty_log_probability": 0.11922669446182244,
+      "all_frames_argmax_blank": false
+    },
+    {
+      "base_index": "background:160:Gaussian_noise:64",
+      "predicted_labels": [
+        18
+      ],
+      "greedy_labels": [
+        18
+      ],
+      "nonblank_argmax_frames": 1,
+      "empty_log_probability": -1.4348102296768839,
+      "exact_selected_log_probability": -0.7856615663420198,
+      "selected_minus_empty_log_probability": 0.6491486633348641,
+      "all_frames_argmax_blank": false
+    },
+    {
+      "base_index": "background:320:Gaussian_noise:64",
+      "predicted_labels": [
+        18
+      ],
+      "greedy_labels": [],
+      "nonblank_argmax_frames": 0,
+      "empty_log_probability": -2.0505000337192127,
+      "exact_selected_log_probability": -1.958041515021457,
+      "selected_minus_empty_log_probability": 0.09245851869775579,
+      "all_frames_argmax_blank": true
+    }
+  ],
+  "repeated_paired_varied_beam_only": [
+    {
+      "base_index": "background:40:Gaussian_noise:64",
+      "repeat": 4,
+      "T": 160,
+      "predicted_labels": [
+        28
+      ],
+      "selected_minus_empty_log_probability": 0.23576635010410962
+    },
+    {
+      "base_index": "background:40:Gaussian_noise:64",
+      "repeat": 8,
+      "T": 320,
+      "predicted_labels": [
+        28,
+        28
+      ],
+      "selected_minus_empty_log_probability": 1.031197500403628
+    }
+  ],
+  "model_updates": 0,
+  "CAL_FINAL_author_test_native_exposed": false
+}

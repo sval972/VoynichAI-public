@@ -1,0 +1,35 @@
+{
+  "experiment": "E192",
+  "frozen_utc": "2026-10-04T06:07:53.258873+00:00",
+  "protocol": "experiments/E192_seedling_archive_protocol_v1.md",
+  "sha256": "f43e0f1fbfdeb3410f28b911dce38e6179516d9fe3bb0a829e0fd81e156a1444",
+  "code": {
+    "src/corpus/quarantined_tar_headers.py": "daa7836c0919d8f3bf5f496c5910b259a6c48df8e591563723ce90825611541a",
+    "tests/test_quarantined_tar_headers.py": "c63bae35ebf96c5ec2e6462be9ee66aec521b831f918bf17e81a9f1416534c51",
+    "tools/run_E192_seedling_archive_headers.py": "3d437f9083d6b622a62b5c8abd1a57006cda005ccb47f001123854acdd9a87b4",
+    "tools/verify_E192_seedling_archive_headers.py": "7fa29c93c9f1e57ea87aa8280d4ed6583eba19160ef2f8055dd0ca1c8703f114",
+    "tools/register_E192_seedling_archive_headers.py": "57c2a5efb60545190c9b7e535aace1472c6c0cb5c681a1b0b5ce15220a94d907",
+    "tools/prepare_E192_header_directory_contract.py": "6b8c600d6be894c3f312ab80613daf44bc3c8f10b327f40005d18eff135b1254",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "inputs": {
+    "results/LR006/report_artifact_manifest.json": "d42b48b8ca52cf7e8d4a4962bdabc6fc28c072fd5a56d6e798a1d87546901d4f",
+    "results/LR006/validation.json": "1ce1fd2428ff04b797de74179058de3d8bd5e0fa5060baf5f8f12795d076b690",
+    "data/processed/LR006_seedling/documentary_inventory.json": "cf8989af30860e9ff1034aafadd801763ded7bc48cd73b1998e6a0c223d9f613",
+    "data/raw/LR006_seedling/head_tree.json": "aa846eb611ac8cd5757b2fbe0622dbda5353c838e39c13f8b5d905e0abdc973f",
+    "data/raw/LR006_seedling/pre2016_tree.json": "725060ed46037be1c823545e2058b9ca12a8b094090b15bae774e89c2561d45e",
+    "data/raw/LR006_seedling/pre2016_commit.json": "db55bbd37c852db3904861c2fa20db3fe7fa3232526454872babe20bfde21389",
+    "experiments/E192_design_brief.md": "e1cdd24f2966eeef300b9c20f8972d74822b059c9d134f2f96291f0be97c7ddf"
+  },
+  "fixture_tests": 12,
+  "source_url": "https://raw.githubusercontent.com/alvations/SeedLing/15b39d62fe954a4f41f3d90ee2af4ca76ead5e0d/seedling/data/udhr/udhr-unicode.tar",
+  "expected_git_blob_SHA1": "2696bc9792fae0d0db2d2d039c89a6f790c74ef4",
+  "expected_source_bytes": 5457920,
+  "documentary_count_predictions": {
+    "regular_translation_files": 388,
+    "literal_base_ids": 352
+  },
+  "count_predicates_not_readiness": true,
+  "payload_text_access": false,
+  "prior_unique_hash_checks": 14288
+}

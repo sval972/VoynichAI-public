@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-17T04:51:33.925290+00:00",
+  "before_new_code_and_requests": true,
+  "exact_metadata_URL": "https://www.jstor.org/stable/4471313",
+  "max_ordinary_GETs": 2,
+  "metadata_GETs": 1,
+  "PDF_GETs_conditional_on_literal_source": 1,
+  "max_managed_actions": 0,
+  "max_views": 0,
+  "HTML_byte_cap": 2097152,
+  "PDF_byte_cap": 16777216,
+  "bindings": {
+    "experiments/E763_ROSE_LITERAL_ENTITY_ADMISSION_PROTOCOL.md": "bf73b9816b04d74e36c79e4007f3696b90f117bdf2bfc5d47598dffd3cf39ed6",
+    "tools/register_E763.py": "008c3ee54ec89303fb3134509cba81b4a3c8ab6d996b9ffda924bf45df34455d",
+    "data/metadata/LR120_preregistration.json": "a25b92b91e73faa1886c6b1f76f4cd8ad4ee0c3e563b89dfb56dd211dfa446c5",
+    "results/LR120/v1/independent_audit.json": "f9f37c9d3cf877485e411e4e2e07a2808cc501a04c464fd5a6459cd74c5dfd21",
+    "literature/notes/LR120/04_article_metadata.json": "417088fc77241c8b3905af1aaf9880eced80a31401e0d9aad47e378ab96609c3",
+    "reports/LR120_ROSE_PARTIAL_EDITION_TRACE_REPORT.md": "9edb21ec9143f6ca9d29cd64615474dfeba9ba394e9b86b41a2b8124ed147f74",
+    "src/corpus/inert_html_document.py": "a5fd60207687d3585ed05b3b012e85619bca9277149016f656bcfe82880dbd9d",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "tests/test_inert_html_document.py": "5608bbeeb2dead622ff1c1fe2a414dfadd5386131e7248f330e2f940c472102b",
+    "logs/LR114_inert_document_tests.json": "d4e7239aeea7756b06f911bd82a19221c6e92c1b3d90803487d777108f9233ab",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

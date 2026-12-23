@@ -1,0 +1,1051 @@
+{
+  "utc": "2026-10-20T23:06:59.775476+00:00",
+  "status": "PASS",
+  "source_free_no_network": true,
+  "normalizer_cases": [
+    {
+      "name": "base",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "null_vs_missing",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "every_unknown_field",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "field_limit",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "bad_identity_identifier4",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "bad_identity_title5",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "bad_identity_creator6",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "bad_identity_title7",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "bad_identity_creator8",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "bad_identity_title9",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "bad_identity_creator10",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "title_11",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "title_12",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "title_13",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "unicode_casefold",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_15",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_16",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_17",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_18",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_19",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_20",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_21",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_22",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_23",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_24",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_25",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_26",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_dark_27",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_28",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_29",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_30",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_31",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_32",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_33",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_34",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_35",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_36",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_37",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_38",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_39",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_is_restricted_40",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_41",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_42",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_43",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_44",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_45",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_46",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_47",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_48",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_49",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_50",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_51",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_52",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_access-restricted-item_53",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_54",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_55",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_56",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_57",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_58",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_59",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_60",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_61",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_62",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_63",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_64",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_65",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_root_restricted_66",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_67",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_68",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_69",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_70",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_71",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_72",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_73",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_74",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_75",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_76",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_77",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_78",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_dark_79",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_80",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_81",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_82",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_83",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_84",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_85",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_86",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_87",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_88",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_89",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_90",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_91",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_is_restricted_92",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_93",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_94",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_95",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_96",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_97",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_98",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_99",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_100",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_101",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_102",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_103",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_104",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_access-restricted-item_105",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_106",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_107",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_108",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_109",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_110",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_111",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_112",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_113",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_114",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_115",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_116",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_117",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "restriction_metadata_restricted_118",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_119",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_120",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_121",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_122",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_123",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_124",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_125",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_126",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_127",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_128",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_129",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_130",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_131",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_132",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_133",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "file_restriction_134",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_135",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_136",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_137",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_138",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_139",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_140",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_141",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_142",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_143",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_144",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_145",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_146",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_bad_147",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_good_148",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_good_149",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_good_150",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_good_151",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "size_good_152",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "descriptor_153",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "descriptor_154",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "descriptor_155",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "descriptor_156",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "descriptor_157",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "descriptor_158",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "descriptor_159",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "descriptor_160",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "first_eligible_order",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "null_error_okay",
+      "valid_expected": true,
+      "pass_": true
+    },
+    {
+      "name": "schema_bad_163",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "schema_bad_164",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "schema_bad_165",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "schema_bad_166",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "schema_bad_167",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "schema_bad_168",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "schema_bad_169",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "schema_bad_170",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "schema_bad_171",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "schema_bad_172",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "json_bad_173",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "json_bad_174",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "json_bad_175",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "json_bad_176",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "json_bad_177",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "json_bad_178",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "json_bad_179",
+      "valid_expected": false,
+      "pass_": true
+    },
+    {
+      "name": "json_bad_180",
+      "valid_expected": false,
+      "pass_": true
+    }
+  ],
+  "HTTP_capture_cases": [
+    {
+      "index": 0,
+      "expected_success": true,
+      "pass_": true
+    },
+    {
+      "index": 1,
+      "expected_success": true,
+      "pass_": true
+    },
+    {
+      "index": 2,
+      "expected_success": false,
+      "pass_": true
+    },
+    {
+      "index": 3,
+      "expected_success": false,
+      "pass_": true
+    },
+    {
+      "index": 4,
+      "expected_success": false,
+      "pass_": true
+    },
+    {
+      "index": 5,
+      "expected_success": false,
+      "pass_": true
+    },
+    {
+      "index": 6,
+      "expected_success": false,
+      "pass_": true
+    },
+    {
+      "index": 7,
+      "expected_success": false,
+      "pass_": true
+    },
+    {
+      "index": 8,
+      "expected_success": false,
+      "pass_": true
+    }
+  ],
+  "fresh_processes": [
+    {
+      "script": "tools/E906_extract.py",
+      "args": [
+        "producer",
+        "results/E906/v1/qualification/v2/good.bin",
+        "results/E906/v1/qualification/v2/good_producer.json"
+      ],
+      "pid": 61684,
+      "returncode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "seconds": 0.13734630000544712
+    },
+    {
+      "script": "tools/E906_extract.py",
+      "args": [
+        "reference",
+        "results/E906/v1/qualification/v2/good.bin",
+        "results/E906/v1/qualification/v2/good_reference.json"
+      ],
+      "pid": 70568,
+      "returncode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "seconds": 0.13199700001860037
+    },
+    {
+      "script": "tools/E906_extract.py",
+      "args": [
+        "producer",
+        "results/E906/v1/qualification/v2/bad.bin",
+        "results/E906/v1/qualification/v2/bad_producer.json"
+      ],
+      "pid": 59144,
+      "returncode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "seconds": 0.14538639999227598
+    },
+    {
+      "script": "tools/E906_extract.py",
+      "args": [
+        "reference",
+        "results/E906/v1/qualification/v2/bad.bin",
+        "results/E906/v1/qualification/v2/bad_reference.json"
+      ],
+      "pid": 72560,
+      "returncode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "seconds": 0.12451910000527278
+    }
+  ],
+  "owned_controller_cases": [
+    {
+      "script": "tools/E906_owned_child.py",
+      "args": [
+        "success"
+      ],
+      "pid": 68332,
+      "returncode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "seconds": 0.06765230000019073
+    },
+    {
+      "script": "tools/E906_owned_child.py",
+      "args": [
+        "failure"
+      ],
+      "pid": 46784,
+      "returncode": 7,
+      "timed_out": false,
+      "reaped": true,
+      "seconds": 0.11017709999578074
+    },
+    {
+      "script": "tools/E906_owned_child.py",
+      "args": [
+        "timeout"
+      ],
+      "pid": 71848,
+      "returncode": 1,
+      "timed_out": true,
+      "reaped": true,
+      "seconds": 0.12300730001879856
+    }
+  ],
+  "renderer_small_scalars": 4064,
+  "renderer_large_behavior": "REFUSED_OVERSIZED_ORIGINAL_NO_SHORTENING",
+  "no_actual_source_body_or_request": true
+}

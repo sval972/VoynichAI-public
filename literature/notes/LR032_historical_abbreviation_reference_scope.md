@@ -1,0 +1,12 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../../EDITION.md)._
+
+# LR032: bounded primary historical-abbreviation reference review
+
+Register before queries/source access. Investigate Cappelli's published abbreviation reference, preferably a public original institutional scan or its explicitly identified scholarly translation. The lead is the project's H003shorthand hypothesis and the human's terminal-form clue; no native shape or sound is fitted to it. Earlier paired historical representations and shorthand controls remain confounded/known-source; this review seeks a source-specific future physical prediction, not another statistical language guess.
+
+Budget: maximum3searchqueries,6webopens/clicks total,2finds,2ordinary public metadata/document requests; at most1PDF body,50MiBcap plus retainedoversizeprefix,120sdownload. Public primary institutional/library/publisher sources only; record exact edition, author/translator, source/scan dates, access/license qualifiers, checksum and missing pages. Do not silently substitute editions or translators. Failure/accesserror retained; no login/paywall/TLS bypass, no contact/publication/Azure/reset.
+
+Consult title/edition and the complete relevant introductory method pages, at most10pages after a separately frozen page-selection receipt. Do not bulk read/reproduce a dictionary of examples, expand to phonetic inventories, or adopt unrelated source hits. PDFskill: visually inspect complete relevant pages including footnotes/legends; text extraction alone not shape evidence. Original retained unchanged; render boundedpages, save source/code/preview hashes and actual consultation order. Primary-source summary at most180words, verbatim<=25words across source; factual bibliographic/location metadata separately recorded. Research inference labeled explicitly. A modern reference or translation is not a verified fifteenth-century manuscript witness.
+
+Review questions: distinguishes letter-based contraction/suspension from conventional graphic signs? Positions/functions context-dependent? Named examples traceable to dated historical witnesses or broad compiled tradition? Can one propose a physical falsifiable relation independent of Voynich words/plant guesses, without generic terminal-form language attribution? Preserve unsupported/ambiguous observations. No native pages, figures, transcriptions, unitstrings, targetwords, sound/key/mapping adoption or protected data accessed under this scope.
+

@@ -1,0 +1,27 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-16T16:16:30.568036+00:00",
+  "fixtures": 6,
+  "exhaustive_fixture_rectangles": 150,
+  "source_bytes": 2165186,
+  "source_dimensions": [
+    2714,
+    3735
+  ],
+  "view_dimensions": [
+    2278,
+    3435
+  ],
+  "RGB_values_checked": 23474790,
+  "all_extracted_pixels_equal_original_approved_envelope": true,
+  "source_mapping_rectangles": 5,
+  "requests": 0,
+  "views": 1,
+  "P1": "PASS_DESCRIPTIVE_ZONE_SEPARATION",
+  "P2": "UNKNOWN",
+  "P3": "NOT_READY",
+  "no_physical_literal_taxon_or_meaning_certified": true,
+  "source_previously_exposed": true,
+  "scope_closed": true,
+  "limits": "Independent NumPy pixel slicing/source-binding/coordinate and budget replay; not independent visual, palaeographic, botanical or semantic certification."
+}

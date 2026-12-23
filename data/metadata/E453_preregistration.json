@@ -1,0 +1,87 @@
+{
+  "frozen_utc": "2026-10-09T14:39:06.598489+00:00",
+  "bindings": {
+    "experiments/E453_FIXED_NATIVE_ELIGIBILITY_PROTOCOL.md": "219b3b11d6656913be9ce663b94d29dd4a3abc24d02b976598a7347214094281",
+    "src/imaging/eligible_affine_registration.py": "285f528dce07bac78b62e334b77e08c03664f1638f8bc15447827553c49e96c5",
+    "tests/test_eligible_affine_registration.py": "10a0e2094186c04ebec14a8de919c9babf81a9991999bcc8c959980676a17d52",
+    "src/imaging/feature_support_coverage.py": "629eac8fa931afe1918aacff2efe2fc06243aee581764faaad8450ac69826a59",
+    "tools/E453_working_eligibility.py": "afbc1f4aec4cbb07cad04a93ebd700d1dddac8ca0c035f055ccb232e6a3d6d65",
+    "tests/test_E453_working_eligibility.py": "6ad2ef29fcbbccaad04a4825ae9ee4ae40f85abbcb21aba8cbd5be5f1cc21414",
+    "tools/E453_mask_audit.py": "5958cc8e301cfca3c5756bfb2e179855f118bf4bca6c83e1fae441be231d5eb3",
+    "tests/test_E453_mask_audit.py": "d3ee8feca37b860e58cd4165c25d21ff9ddc31e0870b65d71b637e7da3be0a18",
+    "tools/E447_reference_frames.py": "c2ae053462f39658f0eb8727ef81e87c7e3560d64519594d03df5eced6fdf053",
+    "tools/E442_image_frames.py": "d9385eb3bbd36dbc81909719a5373f1d46bc50e7a89e7fca8532331e8c1b035c",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tests/test_affine_frame_registration.py": "fdde18f992086085677f8582c972f459697a4e9313e00210344d45cfacf2df04",
+    "tools/build_E453_entrypoints.py": "2ada88a0a753674343c631f2899f64b9b895475ba0c61e677b919643ae3e26c4",
+    "tools/run_E453_native_eligible_registration.py": "6c01d9dee398b432ca8ffb0fbcc6888cf6e8215c28034aaeb3f632cb0989e7b8",
+    "tools/verify_E453_native_eligible_registration.py": "160ea354562cf8d8f4e9dc21bde17f91dcc63ea367420af5c5c4fb33ea174ecd",
+    "tools/freeze_E453_outputs.py": "cbe1963bfc888756a9d2259b0c543f73b588da16373978154a72bebd68d82046",
+    "tools/register_E453_native_eligible_registration.py": "cfc8d3a882ad3b5131f4984f74242ef074e1332882bd13c4058d2ebb60b72a87",
+    "data/raw/E444_TRAIN_reference/P1_uv_reference.jpg": "e2ce4f8a0b3aa42488ea3810f7829e7e8b7db5f8d1fff468ef0996639456ee87",
+    "data/raw/E440_Yale_TRAIN/foldout.jpg": "4b08afeee514691b0a511099ca299aed544d6fd1782b7dee8df163dfc06354ed",
+    "results/E440/v1/image_binding.json": "43e8af38d4aa1b92f1ff0a73b1ecfb76e02df03e2b403090af76bed66ae16227",
+    "results/E451/v1/reference_support.npy": "d00ec6333e40d91b8c62e126f8172ee17a26c922581aca8fbf488ece38c6fe61",
+    "results/E451/v1/nominal_reference_center_to_Yale_center.json": "2e3085be6fa33f1c857a5a75069c36c3453d251a1992ddfadc81417cd9409f42",
+    "results/E452/retention_validation.json": "218aa16bb7abcf5d4258385391dfd7987f4983c1945643804ff03630c2ed343c",
+    "data/metadata/E447_preregistration.json": "fca9df588ab8346d44b7d027fcf0d700810eef25ccaa36f2937126c8baf04db1",
+    "data/metadata/E441_OpenCV_runtime_v1.json": "4ff812889631d8d68103de1ffb6d71d5d5f33fe112dca402ca5677e1702a9e0e",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "source": {
+    "path": "data/raw/E444_TRAIN_reference/P1_uv_reference.jpg",
+    "size": [
+      3600,
+      3551
+    ]
+  },
+  "target": {
+    "path": "data/raw/E440_Yale_TRAIN/foldout.jpg",
+    "size": [
+      7925,
+      7268
+    ]
+  },
+  "target_context": {
+    "nominal_projected_corners_fraction": [
+      [
+        "158043415030929643775722761/50000000000000000000000",
+        "24747594538541996606977851/10000000000000000000000"
+      ],
+      [
+        "1048271981720591539605205461567/192350000000000000000000000",
+        "95204627302808821411423792797/38470000000000000000000000"
+      ],
+      [
+        "3144813124618376457177465509701/577050000000000000000000000",
+        "182066893652727687486423792797/38470000000000000000000000"
+      ],
+      [
+        "1823976232328560857177465509701/577050000000000000000000000",
+        "182066262539689927022043792797/38470000000000000000000000"
+      ]
+    ],
+    "box": [
+      2960,
+      2274,
+      5650,
+      4933
+    ],
+    "margin_target_pixels": 200,
+    "size": [
+      2690,
+      2659
+    ],
+    "selection_nominal_only_not_physical_truth": true
+  },
+  "maximum_working_side": 1536,
+  "minimum_cyclic_median_gap": 20,
+  "reference_support_source": "results/E451/v1/reference_support.npy",
+  "nominal_reference_center_map": "results/E451/v1/nominal_reference_center_to_Yale_center.json",
+  "target_margin_original_pixels": 200,
+  "maximum_views": 0,
+  "no_annotation_transfer": true
+}

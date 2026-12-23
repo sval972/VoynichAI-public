@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-14T13:57:26.007908+00:00",
+  "before_child_metadata_requests": true,
+  "preliminary_root_structure_and_ID_inspection_disclosed": true,
+  "bindings": {
+    "experiments/E557_MSI_DIRECTORY_METADATA_INVENTORY_PROTOCOL.md": "f96f3068c3b1078fa5c148d2175f6b0d98f1fb299d1e0f321cee2fac7ac277dc",
+    "src/corpus/public_drive_metadata_rows.py": "360568c28b24b8d094c8d1544fdaacd82d0ffa72efe66d358e6f1d60a3308371",
+    "tests/test_public_drive_metadata_rows.py": "48771b8b5d07344e10c389c671283e0d8ba01cfaf13047a74c9cc70257259567",
+    "tools/register_E557_inventory.py": "460af7e14fda6fe32539ba19ad8e14439dd4e468fd7356635b17677fd04d1b4c",
+    "tools/prepare_E557_requests.py": "ed1bf30cdffcb1a65e5ba5af077b06996225afe44f25cc72ef1869087720d4fd",
+    "tools/acquire_E557_metadata.py": "8cbc6c34829cb4a55e1aa9acb19a49af0de68a7537c4900afc06d08dd50511b9",
+    "tools/freeze_E557_inventory.py": "fc03908914fee82a82b6dc2d0a0a48530df3315d7cee00d65fae4bb18e1ffb50",
+    "tools/verify_E557_inventory.py": "79091d6d7676bae86686eade462cad90926bb4260b221723dac66741533e9582",
+    "literature/raw/LR061/ordinary_metadata_v1/author_linked_MSI_folder.body": "926df0fbc8f6e639e3ab5ea148a05ea28ee5b754c96b6fd1972361858104855a",
+    "data/metadata/LR061_wording_scope_correction.json": "b03d5944294fa98f1fe556a8f7026611aee47935ab06b52571e2b960f68c52b2",
+    "results/LR061/retention_validation.json": "284f9e43b825ae6e42fa4b5c2590790d85388979ccf81597d6bc15e41521efef"
+  },
+  "max_requests": 4,
+  "max_bytes_each": 4194304,
+  "max_seconds_each": 60,
+  "no_native_payload": true,
+  "root_path": "literature/raw/LR061/ordinary_metadata_v1/author_linked_MSI_folder.body"
+}

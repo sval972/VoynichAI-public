@@ -1,0 +1,8 @@
+{
+  "protocol": "experiments/E045_competing_image_protocol_v1.md",
+  "sha256": "35323b99740e688fb14d214a4b908217e8e04c1ad1b7b2cede73a9586cd3c3cb",
+  "prior_seal": "results/E044/report_artifact_manifest.json",
+  "prior_seal_sha256": "ee3f5e1de0ee80c877f8bf4de30aa4950ee53e9eb0dfccc7b36a72307b430417",
+  "frozen_utc": "2026-09-22T23:13:36.515460+00:00",
+  "new_selection_counts_or_pixels": false
+}

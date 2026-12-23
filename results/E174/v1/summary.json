@@ -1,0 +1,19 @@
+{
+  "qualification_complete": true,
+  "qualification_gate_pass": true,
+  "full_inference_completed": true,
+  "rows": 85,
+  "ready_rows": 78,
+  "conditional_outputs_expected": 1248,
+  "outputs": 1248,
+  "transport_prediction_pass": true,
+  "source_fit_prediction_pass": false,
+  "matched_white_refusal_prediction_pass": true,
+  "primary_engineering_prediction_pass": false,
+  "accuracy_evaluated": true,
+  "model_updates": 0,
+  "thresholds_selected": 0,
+  "source_labels_changed": false,
+  "CAL_used_for_fitting": false,
+  "FINAL_unselected_author_test_native_exposed": false
+}

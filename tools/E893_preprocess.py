@@ -1,0 +1,13 @@
+import hashlib
+def produce(image,reg,Image,np,torch):
+ from tools.E892_layout import fit
+ if image.mode!='RGB':raise ValueError('RGB_ONLY')
+ w,h=image.size;nw,nh,x,y,pr,pb=fit(w,h);canvas=Image.new('RGB',(224,224),(255,255,255));canvas.paste(image.resize((nw,nh),Image.Resampling.BICUBIC),(x,y));values=np.asarray(canvas).transpose(2,0,1).astype(np.float32)/np.float32(255);values=(values-np.asarray(reg['primary_mean'],dtype=np.float32)[:,None,None])/np.asarray(reg['primary_std'],dtype=np.float32)[:,None,None];tensor=torch.from_numpy(np.ascontiguousarray(values));return tensor,dict(fit=[nw,nh,x,y,pr,pb],pixel_SHA256=hashlib.sha256(canvas.tobytes()).hexdigest())
+def reference(image,reg,Image,np,torch):
+ from tools.E892_layout_reference import fit
+ if image.mode!='RGB':raise ValueError('RGB_ONLY')
+ dims=fit(*image.size);canvas=Image.new('RGB',(224,224),'white');canvas.paste(image.resize(tuple(dims[:2]),resample=Image.Resampling.BICUBIC),(dims[2],dims[3]));tensor=torch.frombuffer(bytearray(canvas.tobytes()),dtype=torch.uint8).reshape(224,224,3).permute(2,0,1).float().div(255);tensor=tensor.sub(torch.tensor(reg['primary_mean'],dtype=torch.float32).reshape(3,1,1)).div(torch.tensor(reg['primary_std'],dtype=torch.float32).reshape(3,1,1)).contiguous();return tensor,dict(fit=dims,pixel_SHA256=hashlib.sha256(canvas.tobytes()).hexdigest())
+def secondary_manual(image,reg,Image,torch):
+ w,h=image.size;dims=[224,224];long=0 if w>h else 1;dims[long]=[w,h][long]*224//min(w,h);offset=[round((n-224)/2)for n in dims];canvas=image.resize(tuple(dims),Image.Resampling.BICUBIC).crop((offset[0],offset[1],offset[0]+224,offset[1]+224));values=torch.frombuffer(bytearray(canvas.tobytes()),dtype=torch.uint8).reshape(224,224,3).permute(2,0,1).float().div(255);values=values.sub(torch.tensor(reg['primary_mean'],dtype=torch.float32).reshape(3,1,1)).div(torch.tensor(reg['primary_std'],dtype=torch.float32).reshape(3,1,1)).contiguous();return values,dict(resize=dims,crop=offset,pixel_SHA256=hashlib.sha256(canvas.tobytes()).hexdigest())
+def secondary_producer(image,reg,Image,np,torch):
+ w,h=image.size;sw,sh=(224,h*224//w)if w<=h else(w*224//h,224);x=round((sw-224)/2);y=round((sh-224)/2);canvas=image.resize((sw,sh),Image.Resampling.BICUBIC).crop((x,y,x+224,y+224));a=np.asarray(canvas).transpose(2,0,1).astype(np.float32)/np.float32(255);a=(a-np.asarray(reg['primary_mean'],dtype=np.float32)[:,None,None])/np.asarray(reg['primary_std'],dtype=np.float32)[:,None,None];return torch.from_numpy(np.ascontiguousarray(a)),dict(resize=[sw,sh],crop=[x,y],pixel_SHA256=hashlib.sha256(canvas.tobytes()).hexdigest())

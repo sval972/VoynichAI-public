@@ -1,0 +1,14 @@
+# A shared key still reads the exposed French and Latin practice fragments
+
+One key learned from twelve separate 40-letter fragments released all four full-menu offers in each language. On the four later 36-letter fragments per offer it recovered **573/576** French letters and **567/576** Latin letters. All 24 negative offers were refused. This passes the frozen practice rule on two previously used authors.
+
+| Author | Full-menu releases | Correct letters by trial, of 144 | Correct / wrong / abstained | Continuous correct | Frequency correct |
+|---|---:|---|---|---:|---:|
+| Guizot, French | 4/4 | 142, 143, 144, 144 | 573 / 1 / 2 | 573 | 0 |
+| Sallust, Latin | 4/4 | 143, 144, 144, 136 | 567 / 8 / 1 | 564 | 0 |
+
+The frequency reader refused every offer. The table charges all its abstentions against the 576-letter denominator. Both readers saw the same letter counts. Trigram releases on the correct-only menus were 4/4 per author, compared with 4/4 and 3/4 in the continuous comparison. The fragment reader refused eight switched keys, eight wrong-only menus, four shuffled offers and four outside-language Villani offers. The continuous trigram reader also refused all 24. The full-menu predictions on Sallust trial 4 gained three correct letters. The fragment and continuous calculations used independently reconstructed reference floors. All 80 fragment calls and grade rows · Continuous replay
+
+The adapter was committed at 44f71615d9 before comparison. Each segment kept its original letter order. After splitting reference and query segments, 456 within-fragment trigrams contributed to a 480-letter fit and 136 to a 144-letter admission. The continuous totals were 478 and 142. The reference floor was the second-lowest of the same fifteen admission-sized reference windows per language. The continuous version reproduced the original key, call and forecast file hashes, both reference floors and all grade rows. An independent scalar calculation compared 8,748 small sequence/permutation/width combinations with the array calculation. Keys were locked on the prefix before admission and grades. [Frozen practice rule](../experiments/FRAGMENT_PRACTICE_GEOMETRY.md) · [Adapter and fixtures](../tools/fragment_reader_practice.py)
+
+E223 had established a benefit from pooling four 120-letter messages with a common key, using separate trigram counts. The present check also tests later release, ordered recovery and refusal after shorter fragments. The positive authors and controls were already exposed. The measured IT allocations use more and differently sized fragments than 12/4/4. A claim about that specific geometry would require its own test, and a manuscript reading would need an external answer. [E223](E223_SHARED_KEY_INFORMATION_REPORT.md) · [Measured geometry](SEPARATED_LINE_CAPACITY.md)

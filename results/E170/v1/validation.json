@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T19:03:27.812407+00:00",
+  "verifier_sha256": "10d4277330b9d4a2dcd6581479d8de8e9ac418b4fd4275e330b6a89c6d4ccb26",
+  "fixture_tests": 33,
+  "independent_DOM_rows": 194,
+  "original_raw_spans_verified": 194,
+  "independent_qualification_rows": 194,
+  "old_eligible_rows_retained": 92,
+  "added_rows_verified": 84,
+  "documentary_anchor_spans_verified": 5,
+  "documentary_judgments_not_machine_certified": true,
+  "prior_unique_hash_checks": 11303,
+  "source_labels_changed": false,
+  "model_updates": 0,
+  "CAL_source_CONTENT_or_pixels_parsed": false
+}

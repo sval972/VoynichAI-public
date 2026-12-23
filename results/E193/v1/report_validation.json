@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "506f11e6a0edf35e48f8d27a0217dbc6117d12132fa99a368076133b27829bfb",
+  "reference_count_rows": 2,
+  "empty_reference_rows": 8,
+  "all_reference_nonempty_gate_failed_retained": true,
+  "closed_text_decoded": false
+}

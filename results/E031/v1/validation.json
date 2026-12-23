@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "verified_utc": "2026-09-20T20:51:17.087080+00:00",
+  "result_sha256": "d08cd1b2d89877f1c58192174a5359e47eab08c88eb6f6e040cf2bf5215bfc04",
+  "verifier_sha256": "1c756fa4f52470f66d0bb61d9f57c3bcf9fd95d3fb5d62b402d6d21ba82dce41",
+  "tests_sha256": "55b493627281084cfebf188268e024e331eda567604b1fd6bc16210cce455dba",
+  "configurations": 128,
+  "candidates": 11847,
+  "transformations": 1202,
+  "independent_spans": 12586,
+  "strata": 87795,
+  "overlapping_membership_entries": 192544,
+  "prior_seal_entries": 372,
+  "main_holdout_used": false,
+  "seconds": 4.713517899974249
+}

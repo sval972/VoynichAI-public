@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-17T06:20:31.617247+00:00",
+  "before_new_pixels": true,
+  "exploratory_outcome_conditioned": true,
+  "does_not_relabel_prior_failed_gates": true,
+  "source": "data/raw/external_methods/E752/source_entity.bin",
+  "selected_PDF_pages": [
+    1,
+    2
+  ],
+  "max_views": 2,
+  "dpi": 144,
+  "network_requests": 0,
+  "OCR": 0,
+  "explicit_text_extractions": 0,
+  "bindings": {
+    "experiments/E769_EXPLORATORY_CORPUS_REFERENCE_READING_PROTOCOL.md": "f84ce0c6fc7ccb480102434523a52e8a6fd17ae764fcff5928684a26251e40bc",
+    "tools/register_E769.py": "2f1535c6d956332d679c945887436de18696010c78c81f7285b866261824d2f9",
+    "data/raw/external_methods/E752/source_entity.bin": "9ea09b12e0c0e0683698f8703a4bc7de793bd0df7ccead0c009f7f170cde7ef7",
+    "data/metadata/E752_exposure_log.json": "409d32177a11f93f4fb747ea3b960aa3f456d2b8d71ca59801f9742e87ffe51d",
+    "data/metadata/E766_exposure_log.json": "7a27266cc890b962e025706e2df1cc1b3026e24d9f21d9cdfe90b299630732fb",
+    "results/E766/v1/visual_observations.json": "2715bc9437833c5c15f0896204fe547679a20a5039a494105c4b85fe8b027f27",
+    "results/E766/v1/independent_audit.json": "7d2a9ae4035768c21dae798173ecd07e620cc6db553844251c079c8d245482b2",
+    "reports/E766_MENTZ_TABLE_CONTEXT_READING_REPORT.md": "f0d4794d5f6802c70bef2dab2b0b15ea4c877c484a340f529d6b7966439de7e6",
+    "reports/E768_MUSEUM_LITERAL_DIGITIZATION_ROUTE_REPORT.md": "25e365fc985337a6e08fdfc17d5dbf0613d4397a0a1189b42d4c551102322d8a",
+    "results/E768/v1/independent_audit.json": "6226580d99f71f11251b2942f092db75dede7cb2eb7f9f89509523f0d698bc50",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

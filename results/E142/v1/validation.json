@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T05:24:25.133170+00:00",
+  "verifier_sha256": "b1831bbf327a441c1affe7a7ca8c9c3ed0f0202950bbff0589ba98ec8b98d120",
+  "fixture_tests": 40,
+  "source_polygons": 65,
+  "full_masks_independently_reconstructed": 65,
+  "raster_pixel_comparisons": 8042076,
+  "pair_intersections": 63,
+  "baseline_vertices": 527,
+  "baseline_vertices_inside": 462,
+  "baseline_lines_with_exactly_one_outside_vertex": 65,
+  "source_and_preview_links_verified": true,
+  "prior_unique_hash_checks": 9182,
+  "primary_scientific_prediction_pass": false
+}

@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-10-02T04:13:18.553564+00:00",
+  "protocol": "experiments/E133_persian_chronology_protocol_v1.md",
+  "sha256": "864ca8cedb78357ac09f8d55f7be9d1761ffd91b75d70ec8545e637879cf94e9",
+  "inputs": {
+    "results/E132/report_artifact_manifest.json": "2a6a59202a126c165923d2bb869376b8225b505a43d93403c5061ada1d6e004c",
+    "results/E131/v1/web_002.json": "d66ae2a4e71d598ffe7fae3835122af81d06adacbb026a6f20c52a987498dc0c",
+    "literature/notes/L001_bax_juniper_review.md": "3c36a95396bbf462c5b61b621056351bdcbcdaec40e0f7b99e405dc0aa797c8a"
+  },
+  "bounds": {
+    "queries": 4,
+    "accesses": 8,
+    "candidates": 2,
+    "downloaded_metadata_files": 3
+  },
+  "candidate_shelfmark": "A.F.340 unverified bibliographic lead",
+  "prediction": "Holding-library record ties cited facsimile to one identifiable older surviving copy with stated date",
+  "prior_unique_hash_checks": 7666,
+  "source_only": true,
+  "original_manuscript_images_or_headwords": false,
+  "native_final_test_used": false
+}

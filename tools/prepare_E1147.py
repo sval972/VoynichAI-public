@@ -1,0 +1,8 @@
+"""Register a new fixed across-page dependence, not a profile or count refit."""
+import json,hashlib
+from pathlib import Path
+from datetime import datetime,timezone
+R=Path(__file__).resolve().parents[1]
+ps=['experiments/20261031_CYCLE10_PAGE_LEAF_DECISION.md','experiments/E1147_PAGE_LEAF_PROFILE_PROTOCOL.md','tools/prepare_E1147.py','results/E1122/manifest.json','results/E1124/manifest.json','results/E1128/manifest.json','results/E1129/manifest.json','results/E1142/manifest.json','results/E1144/v1/complete.json','results/E1144/audit.json','reports/E1133_WHOLEWORD_CACHE_REPORT.md','reports/E1129_SHARED_WORD_EXTENT_REPORT.md','reports/E1142_PERSISTENT_SPELLING_PROFILE_REPORT.md','reports/E1144_COUNT_STYLE_COUPLING_REPORT.md','reports/E1146_PHYSICAL_WRAP_FEASIBILITY_REPORT.md','src/statistics/persistent_profiles.py','src/statistics/shared_word_extent.py','tools/E1142_profile_oracle.py','tools/E1144_io.py','tools/E1144_oracle.py']
+with (R/'data/metadata/E1147_preregistration.json').open('x',encoding='utf-8') as f:json.dump(dict(utc=datetime.now(timezone.utc).isoformat(),before_new_support_PAGE_scores=True,TRAIN_only=True,newfit=False,models=['GROUP_PROFILE','PAGE_PROFILE'],same_page_marginals=True,minimum_multipage_groups_per_view=10,point_margin_bits_per_group=.10,bootstrap_draws=2000,phase_seconds=300,audit_seconds=300,qualification_forecast_cap=120,output_cap_bytes=16777216,original_metadata_reads_authorized=False,protected_or_image_reads_authorized=False,bindings={p:hashlib.sha256((R/p).read_bytes()).hexdigest() for p in ps}),f,indent=2);f.write('\n')
+print('E1147 registered before support/effects; no newteacher/profile/count/image/VAL')

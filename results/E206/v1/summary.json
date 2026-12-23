@@ -1,0 +1,17 @@
+{
+  "status": "complete_pending_independent_verification",
+  "qualified_small_pairs": 225,
+  "endpoint_rows": 2048,
+  "FIT_rows": 1408,
+  "background_rows": 640,
+  "ambiguous_endpoint_alignments": 1177,
+  "group_summary_rows": 80,
+  "class_summary_rows": 2560,
+  "position_summary_rows": 2776,
+  "substitution_pair_rows": 7424,
+  "uniform_optimal_alignment_is_diagnostic_not_physical_posterior": true,
+  "no_new_training_or_decoder_selection": true,
+  "exploratory_after_endpoint_metrics_seen": true,
+  "CAL_FINAL_native_exposed": false,
+  "seconds": 5.173807699997269
+}

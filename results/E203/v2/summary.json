@@ -1,0 +1,20 @@
+{
+  "witness_cases": 20,
+  "distinct_alternative_plans": 56,
+  "source_encoder_runs": 112,
+  "source_versions": [
+    "v1",
+    "v2"
+  ],
+  "gates": {
+    "twenty_fixed_witness_cases": true,
+    "every_case_multiple_distinct_streams": true,
+    "all_plans_source_reachable": true,
+    "all_selected_paths_positive_mass": true,
+    "all_shared_decoder_outputs_match": true
+  },
+  "outcome_informed_constructive_verification": true,
+  "empirical_frequency_or_language_posterior": false,
+  "new_native_or_corpus_exposure": false,
+  "joint_constructive_pass": true
+}

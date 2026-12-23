@@ -1,0 +1,25 @@
+{
+  "frozen_utc": "2026-10-09T01:20:48.117587+00:00",
+  "bindings": {
+    "tools/register_E381_advertised_asset.py": "97343ff21a97d38c92c74cdb1b0276824958dd49c1a0b22df8ca1312c5421075",
+    "tools/acquire_E381_advertised_asset.py": "cad71a433ea77af17368ca1301af70827cf439c1a7fad377befb83c2dd9966da",
+    "experiments/E381_ADVERTISED_KNOWN_FOLIO_ASSET_QUALIFICATION_PROTOCOL.md": "d48085169b55d18289f8addd4a4dab8da2bba9313bdf303f3ef97da7fdf84542",
+    "literature/raw/LR041/first_folio_metadata.html": "844e3915a8dde9bf913b341d513ea2561fdbfa04639171daed90e9f3d17bf440",
+    "results/LR041/v1/selected_reference.json": "ef0eb054719788e2d6aa3b0218929cfa67efcf7103c68dc555be65f20d7fce1e",
+    "results/E380/acquisition_receipt.json": "dec744e73a61ff441de0ae9e4389c191bf6d94eb55d49f239569fc51b49cda83",
+    "data/metadata/E380_physical_observations_v1.json": "2c46b5c82ab4217f0f97246211803ac0412bb089d2159874a3cd164cb3f8d539",
+    "results/E380/v1/retention_validation.json": "9eb19ffc56df95b9ffce39a2daa44738244723d1635172cb712c9df2a3ba6430"
+  },
+  "document_base": "https://ica.themorgan.org",
+  "literal_image_src": "icaimages/8/m873.001ra.jpg",
+  "advertised_url": "https://ica.themorgan.org/icaimages/8/m873.001ra.jpg",
+  "target_path": "data/images/E381/M873_first_advertised_additional_response.bin",
+  "max_requests": 1,
+  "max_bytes": 15728640,
+  "timeout_seconds": 60,
+  "max_image_views": 0,
+  "primary_pixels": 238800,
+  "min_additional_pixels": 955200,
+  "source_content_unknown_without_view": true,
+  "no_native_or_other_asset_probe": true
+}

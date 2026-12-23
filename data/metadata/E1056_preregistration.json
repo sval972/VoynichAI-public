@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-22T23:40:28.456708+00:00",
+  "before_dependency_install_implementation_or_new_role_parse": true,
+  "primary_forecast": true,
+  "bindings": {
+    "reports/E838_KNOWN_PASTICHE_PDF_ACQUISITION_REPORT.md": "4497a986bece6377669c7c080d0fe0677a4fedce7aaece2c21a7ed871ebaa227",
+    "reports/E846_GENERATOR_COMPLETENESS_REVIEW_REPORT.md": "2d4b623f9dd6e90453a30782f41a5773f6dd847a831069a8ba1a16a85230500e",
+    "data/metadata/E838_exposure_log.json": "75fc5475fda7e0a49eb59dbbaada56ef3753fef3eb5c528e0000198c11cb065f",
+    "data/metadata/E846_exposure_log.json": "184a8ac2f2b11d52b83034bf84cec500b08246a8ec7a11dd07c851477f6f7f7e",
+    "reports/E1053_ORIGINAL_DELIVERY_PARTIAL_REPORT.md": "e4d6850cc3b70d21a01e86daea4df1b74f897c6c96fc11d3b56f0ff6194ac62c",
+    "experiments/E1053_ORIGINAL_DELIVERY_STOP_ADDENDUM.md": "6569dab79b0fa6e8efb895fb8c29a18da78063f5286259246437d6f3bf6bdce7",
+    "data/metadata/E1056_main_PDF_hash_history.json": "c08b6c829fe878c22c6131a7dc3d4a444bb4eafbdc34d4fdadcc252d26a9790b",
+    "experiments/E1056_PDF_EMBEDDED_DIRECTORY_PROTOCOL.md": "a477f976372224cf41535945b48fbb8138707444c9c9c41dd14b35c04e74ea27",
+    "tools/register_E1056_OP.py": "7bc682a383d66a1529e1cc4c2efdb1f9b57d4ef40c0c20759233452fc1a6d3a6",
+    "data/metadata/E1056_prior_source_review.json": "fea5e3993f6260a00fc079f779ef7fc5b95f43d99ca1203274db544992108fcd",
+    "data/metadata/E1056_input_spec.json": "e3491cb359ac7a323db081abddeb72ba57b60d617f8a01febd61226c5c8f8cc4"
+  },
+  "local_input_hash_bindings": {
+    "data/raw/external_methods/E838/00_entity.bin": "40eeb61e00b794c05748e03a85107ea4edef24793efe13fe05c07b7ff964bcb0"
+  },
+  "new_page_views": 0,
+  "network_source_requests": 0,
+  "dependency_download_separately_declared": true
+}

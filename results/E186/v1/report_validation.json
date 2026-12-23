@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "ca9db2adc5abf6c72cca7a5e69d59bc496de6bc32ad1d3f5a5bd81996a6e7b8d",
+  "writer_and_table_audit_sha256": "7f5340b29c35966b47f60b0cfcb9856598d32b0a8d6191613b756ef779832d6c",
+  "rows_verified": 20,
+  "numeric_or_na_cells_verified": 120,
+  "scientific_verifier": "tools/verify_E186_synthetic_learnability.py"
+}

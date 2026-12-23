@@ -1,0 +1,46 @@
+{
+  "frozen_utc": "2026-10-05T06:27:05.056818+00:00",
+  "protocol": "experiments/E320_hidden_literal_key_identifiability_protocol.md",
+  "sha256": "9432cd22ef18b01588faba9ff3dad45bff0f75450fa064d4c25bb268d8321b03",
+  "code": {
+    "tools/E320_hidden_key_reference.py": "15b12df236acbe96670c9356c702477d8c08fdac39da0b295e3d53adfc47704b",
+    "tools/generate_E320_hidden_key_inputs.py": "aeb2efcbe118811d18aa8e392afdd5d5c1a30f0a7d343c7a442211aad9f6c98b",
+    "tools/run_E320_hidden_literal_key_search.py": "17fd541de371e9852669b3bbdd8f5d0f2faa2269c8b2acb4a523f6920a621ad0",
+    "tools/verify_E320_hidden_literal_key_search.py": "47aca0a8b5985564b2dfb2bf5595442c7919d4670b69eae7197b1a60cc06e16c",
+    "tools/register_E320_hidden_literal_key_identifiability.py": "0f20afa4db2bd221e1811af691865bc1926980640db8e72c2c45a36d4891e2dc"
+  },
+  "inputs": {
+    "src/statistics/literal_map_output_view.py": "406638c11acf9edd89ea2e43a5e27d797ea1fbb89928af0f2e72ec2d1b54defe",
+    "src/statistics/compact_source_reverse_evidence.py": "2f888e16edfe80f25dfa2d2e8235f32ce45750b6796e2f9476ddcd8b5598cd5a",
+    "src/statistics/immutable_source_rows.py": "3499f2d8275b11cd5eaa9306366111e50144c494f9fd965ae89d18c71284f2d6",
+    "src/statistics/shared_growth_reverse_evidence.py": "aba361e9e3c3a662a0679c081eb5f6cf33dbc059b0b246fec3e43e15140b9d97",
+    "src/statistics/reverse_open_spelling_evidence.py": "1966c8b0b89efe5fcc6989302e5582db361de125ace16b52f9ec5b4d678e2f23",
+    "src/statistics/open_vocabulary_channel_decoder.py": "00441e28095c9f3a574817ea00e1d24b276ed9d169bf9767975f78b59b7c9594",
+    "tools/E295_control_spec.py": "808f017cd651fcbaec02fbc6a3dd18c766a216aac16c68458b42e4280f204262",
+    "tools/E285_control_spec.py": "d4a0f7a4957fda3867933a42b7c6eb35420d615b238bc94779d5ec890b8e1500",
+    "tools/E295_forward_reference.py": "557530212f0a3ced42221ecb6e9f07c076e967c0892e183ae9e4d16fb1b42faf",
+    "tools/E319_raw_mapped_forward_reference.py": "abc3da39962a48404e2e03e62afb76b9a3f82d082ec0477b425a307bb181c932",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E319/report_artifact_manifest.json": "6cb7695f79434687bb49079c98c06d358728955ccde5400e038402fc06bf263a"
+  },
+  "python": "3.12.14",
+  "before_hidden_literal_key_outcomes": true,
+  "candidate_profiles": 8,
+  "bins": 120,
+  "worlds": 12,
+  "decisions": 36,
+  "train_sizes": [
+    1,
+    8,
+    64
+  ],
+  "heldout_closed": true,
+  "worker_observed_seconds": 300,
+  "peak_memory_bytes": 536870912,
+  "audit_math_seconds": 300,
+  "independent_auditor_frozen_before_outcomes": true,
+  "no_native_or_general_key_claim": true
+}

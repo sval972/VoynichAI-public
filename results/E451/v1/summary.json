@@ -1,0 +1,28 @@
+{
+  "status": "pass_execution",
+  "D1": "PASS_6_FIXTURES_AND_FROZEN_SOURCE_SCOPE",
+  "D2": "SUPPORTED_STRONG_NOMINAL_COMPETITION",
+  "registered_prediction_met": true,
+  "rows": [
+    {
+      "role": "source",
+      "keypoints": 2584,
+      "nominal_support_members": 2287,
+      "nominal_support_fraction": 0.885061919504644,
+      "nominal_out_of_frame": 0
+    },
+    {
+      "role": "target",
+      "keypoints": 3000,
+      "nominal_support_members": 74,
+      "nominal_support_fraction": 0.024666666666666667,
+      "nominal_out_of_frame": 346
+    }
+  ],
+  "support_pixels": 1523273,
+  "total_reference_pixels": 12783600,
+  "reference_support_fraction": 0.11915837479270315,
+  "nominal_coordinate_history_unknown": true,
+  "no_new_features_fit_views_or_glyph_truth": true,
+  "body_seconds": 0.6697373999631964
+}

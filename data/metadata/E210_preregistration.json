@@ -1,0 +1,35 @@
+{
+  "experiment": "E210",
+  "frozen_utc": "2026-10-04T09:39:23.691778+00:00",
+  "protocol": "experiments/E210_five_bit_null_protocol_v1.md",
+  "sha256": "d2cdb0a1c58cc13057f5c33e67c99dcecbd85c7ea4e731818a7a3932861818e9",
+  "code": {
+    "src/statistics/five_bit_null.py": "4044397c84d751423afe436344e29f2f6cffd64c7f21b0d54e5047102ec2e7dd",
+    "tests/test_five_bit_null.py": "10e7adc6e05ca775af145a2a27211832db1aaad266677172cbbabcad8310e164",
+    "tools/run_E210_five_bit_null.py": "6eb9227154a05ce71c30d852f3b2c33a26d652c9c3fb1e42ad4854b96c541a5b",
+    "tools/verify_E210_five_bit_null.py": "944ed0803eb95130abf6357ae29232c551da65d49d424f855ad4df633d550723",
+    "tools/register_E210_five_bit_null.py": "d4bdb5d4877acdbc71d6b3155d753244c88314a2d55e831e8b23a2740aa0d8d0"
+  },
+  "inputs": {
+    "results/LR009/report_artifact_manifest.json": "d0bec1b8635b0d5a2601e601a4962212e3ba9fb5464be12b94ced01a96928224",
+    "results/LR009/v1/validation.json": "ac4e78a96af1aeb1c8b190b73d3b2b5a63690d0999cb6c86b204c79ed4eb7385",
+    "data/raw/LR009_naibbe_methods/v2/supplement.pdf": "badd602dd3a5f831fe79ed434ee7bada9da35b435531bfa979f5a85c9848bf0e",
+    "data/processed/LR009_naibbe_methods/supplement_pages.json": "6abf208cde13a54b2017a5d248ad589a31b2940da1edfa2a6fa34a5ed98e573d",
+    "data/metadata/LR009_documentary_exposure_v2.json": "5706af40536474f087cdafb63ba4acf4227a2c6678e1a8ca3b96bf434886d91c"
+  },
+  "before_generated_null_outcomes": true,
+  "fixture_tests": 12,
+  "exact_window_cases": 30,
+  "simulation_cells": 105,
+  "seeds": [
+    210003,
+    210004,
+    210005,
+    210006,
+    210007
+  ],
+  "codebooks": 3,
+  "no_native_reference_or_heldout": true,
+  "known_answer_diagnostic_not_manuscript_test": true,
+  "prior_unique_hash_checks": 16700
+}

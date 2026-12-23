@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-16T00:28:39.316049+00:00",
+  "bindings": {
+    "experiments/E707_UNKNOWN_ASSOCIATION_CRIB_PROTOCOL.md": "aebbf7877fec8e82ee9bfe253bf57abca728abbc391c10759464dd7322cf64ac",
+    "tools/register_E707_unknown_association.py": "38ee226560508b4ea108e900fad43c99a042c02d06dd907ea62cb7cbacdf774a",
+    "reports/E650_WORD_IDENTITY_INFORMATION_REPORT.md": "fada5151da3972a3d094f9966ae95379d648d5754116b8b3699164c9724b80a8",
+    "reports/E480_COMPLETE_KEY_ANCHOR_REFINEMENT_REPORT.md": "cd8f80f0e6b0fee79144a8159ea349c875127519b3908e479517fa638f0cd58f",
+    "reports/LR090_BOTANICAL_METHODS_REVIEW_REPORT.md": "dae56145e34f3802f4dcc0c8c4d3549954a67f38fe608e824b4465cde13988d5"
+  },
+  "seed": 707,
+  "cases": 512,
+  "max_nodes": 100000,
+  "phase_seconds": 600,
+  "output_byte_cap": 134217728,
+  "before_code_and_results": true,
+  "no_actual_source_or_native_inputs": true
+}

@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-31T04:51:59.924298+00:00",
+  "before_new_analysis_code": true,
+  "derived_TRAIN_only": true,
+  "phase_seconds": 900,
+  "output_cap_bytes": 134217728,
+  "primary": "proper full-line probability, no glyph/length/count oracle",
+  "bindings": {
+    "experiments/E1124_FULL_LINE_PROCESS_PROTOCOL.md": "403582ea6bc3c7821ef579907e9a3b6134911d5103034c35cef730cad3057129",
+    "tools/prepare_E1124.py": "7f2be00b26de5cca4f14c50d4532886391cb9e1d611f3e6a8cd938eb59ed56fd",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1123/manifest.json": "20ebf7e6546925e4f9341769f5953d658ed52d1e18ab1062c018c99fcd36b284",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be",
+    "tools/audit_E1112.py": "6a34af1a02f910b3399389383c2b7060554a424394a555b67340644527ca749d",
+    "data/metadata/E1122_code_freeze.json": "697328742bf98087e062e3c39d1a403e96af427d2095edb5000a1f8a75c94655"
+  }
+}

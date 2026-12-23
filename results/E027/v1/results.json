@@ -1,0 +1,87 @@
+{
+  "status": "complete",
+  "provenance": {
+    "experiments/E027_comparison_protocol_v1.md": "df7b8114bcd94134278d4acac3e42800c0cba539c3438239dd92d973e609dad2",
+    "tools/run_generator_comparison.py": "d07568567bca22b7be5dc78f765eed2025a2bb04796babe4b1ddd606ba313337",
+    "src/statistics/window_benchmark.py": "03b2bb6906177a62fc842257a286fc0fa5cc7ac696d225c2a1debf7d78b85c7a",
+    "src/statistics/edge_coupling.py": "aa1232323167a0b014943453839204a7089f23f03f2022325d9356e16223350c",
+    "src/statistics/development_models.py": "14c9293081cdc284852dc8443010554c00b6351223b35f69e71c38163f2b3e48",
+    "src/corpus/atomic_units.py": "cff42d936f74730dfb0bf36a1d5d42741e26cb0069d1bc7247a04c52dc626a79",
+    "results/E015/v1/statistics.json": "73674fa37daba93b04007a1ec774333053d9fe3f243be918b569e99399151293",
+    "results/E015/v1/results.json": "c69352e9cc016cb1141e28bca05651255339d742247c284a01f2f3f1ed8daecc",
+    "results/E008/v1/mapping_inventory.json": "bb91fd7b68e1042eda554b7802ffbda08fd7bea5cab95c06729bee2e1455a746",
+    "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c",
+    "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+    "results/E026/v1/primary_19/generated_only.txt": "4d533cea2a89853bee74821a89a81c0ce879e1e63719fc3aa9afaad048ec9dc2",
+    "results/E026/v1/primary_55/generated_only.txt": "b0422d23b8243cc09bc993d943147e5bf8c67e30b2f956f33a3f7603c22f7d6f"
+  },
+  "families": {
+    "19": {
+      "fingerprint": "9067bb14d4c1fe5a05ec9f3f28073ef47fc9c7022de5c8af944a1b8eb8beba06",
+      "support": {
+        "source_segments": 1199,
+        "source_tokens": 10823,
+        "candidate_windows": 2186,
+        "candidate_tokens": 8744,
+        "tail_tokens": 2079,
+        "source_groups_with_windows": 1,
+        "pass": false
+      },
+      "fixed_artifact_support_pass": true
+    },
+    "55": {
+      "fingerprint": "8d612c04b9d43071d5cac4982d37669735d1cf838ff9008b2ac33386499a1c0e",
+      "support": {
+        "source_segments": 1199,
+        "source_tokens": 10468,
+        "candidate_windows": 2162,
+        "candidate_tokens": 8648,
+        "tail_tokens": 1820,
+        "source_groups_with_windows": 1,
+        "pass": false
+      },
+      "fixed_artifact_support_pass": true
+    }
+  },
+  "configurations": [
+    "19|EVA",
+    "19|STA_IT",
+    "19|STA_ZL",
+    "55|EVA",
+    "55|STA_IT",
+    "55|STA_ZL"
+  ],
+  "sample_analyses": 384,
+  "reference_tables": 38400,
+  "contrast_groups": 48,
+  "elapsed_seconds": 40.81349450000562,
+  "main_holdout_used": false,
+  "artifacts": {
+    "contrasts.json": "82c271a584b8ddb4c5c2603976a14942430acb1365bcd0290af600d9f0a97a76",
+    "pool_19.json": "b7d97b43b0fea578b695334bbceda28755d728b64fadb9e586091a903092707f",
+    "pool_55.json": "0964753710f5e41d2a4d2fa427014f0adcc4622cd4b9422946c9c89b36ca9494",
+    "progress.json": "373b587f941f3858a7ab98c1822c56a04ffa22e4e0be4eec76829ad955dd3d18",
+    "provenance.json": "3b26cd2f86cffcb9452310a53f59c1e3b03fb260c9c224b92f52a3a25f98284f",
+    "samples_19.json": "c2b4de76a8c244a68d8c6d946573f9c49124ebf80cdea0ecd8fe96d7d3fa4ea4",
+    "samples_55.json": "76a4dd25170304fdaa1e8acf1c9f16d320e555ccce145e363d7444e6e1b85079",
+    "statistics.json": "b3332bb099c3d065c326634964b900b53cc163c6306b8ef6d5e173933bb00f45",
+    "19_EVA/coverage.json": "0f2920bf1b552a2e4ed5937340d666046cbc0cd9b0c77eeb8305f7800936f279",
+    "19_EVA/sample_results.jsonl.gz": "b1558f0d490f57856760434804fbee4711fd2a0d53a8ec09d31c72c0b65d03b0",
+    "19_EVA/summary.json": "263bd9563964043528ab2a7b8364e7f06fcbae52ff5bd5c55f8e1648d1e9ba10",
+    "19_STA_IT/coverage.json": "600bbaddc36a9c4131b393d6c9b3e3d3fbc03ec47152648792ae0a8961692fe9",
+    "19_STA_IT/sample_results.jsonl.gz": "0a87e9ed502ad928751f98ce3f3e926ec27931f244ef9c3b00128c2e76200b93",
+    "19_STA_IT/summary.json": "752191e51d3146001f2fb2ceedb651fda217db911526f138ea9d9f97c3ec65e4",
+    "19_STA_ZL/coverage.json": "600bbaddc36a9c4131b393d6c9b3e3d3fbc03ec47152648792ae0a8961692fe9",
+    "19_STA_ZL/sample_results.jsonl.gz": "0a87e9ed502ad928751f98ce3f3e926ec27931f244ef9c3b00128c2e76200b93",
+    "19_STA_ZL/summary.json": "752191e51d3146001f2fb2ceedb651fda217db911526f138ea9d9f97c3ec65e4",
+    "55_EVA/coverage.json": "81ff65705b21f16dc97bc540881c0e94f877fdfb208391f528d9dd6243efbf0c",
+    "55_EVA/sample_results.jsonl.gz": "a903f7410d18be4de6e7ff789c1f2a414320381ad120c98c63ee644c0da0c59d",
+    "55_EVA/summary.json": "254977bffd341451bf41fe8e4b478d1c47843f52dd8b85d7993d034fa040534b",
+    "55_STA_IT/coverage.json": "5970df3eb289c23d6f8f6229e200f28739213eb7676e3c4d5c91eef38fd69c17",
+    "55_STA_IT/sample_results.jsonl.gz": "25b29a3a72b2e59cd210f9a69d210ae7234132649bbe4ca57382f9adc49d6457",
+    "55_STA_IT/summary.json": "b35918efc0c4c46c0c1a6e09cbb070dc8571f684df97dd2f3ec2b3bd9616c588",
+    "55_STA_ZL/coverage.json": "5970df3eb289c23d6f8f6229e200f28739213eb7676e3c4d5c91eef38fd69c17",
+    "55_STA_ZL/sample_results.jsonl.gz": "25b29a3a72b2e59cd210f9a69d210ae7234132649bbe4ca57382f9adc49d6457",
+    "55_STA_ZL/summary.json": "b35918efc0c4c46c0c1a6e09cbb070dc8571f684df97dd2f3ec2b3bd9616c588"
+  }
+}

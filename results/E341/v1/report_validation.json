@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "42ae5ba64cd73109025be31579a372c68c41249dcd92bf614a7be6204bf751fd",
+  "plain_language_complete": true,
+  "failed_below_half_prediction_retained": true,
+  "no_power_or_native_calibration_claim": true,
+  "workers_closed_before_seal": true
+}

@@ -1,0 +1,9 @@
+# E419 exact pretrained-reader acquisition
+
+Registered before any binary GET. Question: can the two exact LR048-selected public files be acquired and independently verified without execution or source substitution?
+
+Freeze the selected CATMuS1.6.0 model and Kraken6.0.0 universal wheel metadata, URLs, sizes and advertised checksums. Stream one attempt per asset in fixed model/wheel order. HTTPS hosts restricted to zenodo.org/files.pythonhosted.org; at most four HTTP requests including redirects; no retries or source fallback. Preserve headers, redirects, partial bytes and any failure. Write project-only raw paths, finalize only after exact size and advertised digest match, retain local SHA256/MD5. No installation, archive extraction, model import, inference or manual image view.
+
+Predictions: A1 both exact sizes and advertised digests match; A2 independent byte hashes/receipts match; A3 every prerequisite binding stays exact; A4 no execution, additional corpus or protected exposure. A failure is acquisition incompleteness, not scientific evidence against the model or a language. Model MD5 is the published integrity marker, not strong authenticity proof. Native language/key/meaning remains unknown. The later known-line canary may overlap upstream training and cannot establish generalization.
+
+Budget: CPU/stdlib only, 1MiB chunks, <=30MiB bytes / four requests / 300seconds cooperative body cap with 20second socket timeout. Expected under one minute; no GPU/Azure. Hard wall deadline is not guaranteed during one blocking socket operation. Check between chunks, preserve .partial on interruption/failure; no indefinite retries. Run seven network-free correctness fixtures before registration. Independent auditor checks raw bytes and frozen metadata, not package functionality. All artifacts remain in VoynichAI. Report includes plain-language explanation.

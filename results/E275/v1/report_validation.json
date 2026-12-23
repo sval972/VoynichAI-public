@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "writer_sha256": "df463e8efa979e000a71b2ed20d05ef20673226f5cf47fae484c1c2e10dfa607",
+  "report_sha256": "7ddde435ab885a45b3ade27fb507ee416fc2bdc729deb2a5fef4e926d353e69b",
+  "manuscript_sha256": "901f20937de217541140cee72a499f8b9794d11f0b721b0cb13750783427582a",
+  "claims": 83,
+  "links": 122,
+  "audit_version": 2,
+  "old_edition_unchanged": true,
+  "plain_language_complete": true,
+  "internal_unpublished": true
+}

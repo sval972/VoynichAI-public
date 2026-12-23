@@ -1,0 +1,148 @@
+{
+  "utc": "2026-10-19T01:37:57.098630+00:00",
+  "status": "PASS",
+  "case_count": 56,
+  "cases": [
+    "selection-valid",
+    "selection-PDF_page1",
+    "selection-PDF_page2",
+    "selection-path3",
+    "selection-sha2564",
+    "selection-sha2565",
+    "selection-pixels6",
+    "selection-pixels7",
+    "selection-pixels8",
+    "selection-shape9",
+    "selection-shape10",
+    "selection-shape11",
+    "selection-shape12",
+    "selection-shape13",
+    "annotation-valid",
+    "sequence-complete",
+    "annotation-PDF_page",
+    "annotation-path",
+    "annotation-view_status",
+    "annotation-prior_rendered_unviewed",
+    "annotation-section_id",
+    "annotation-observations",
+    "annotation-inferences",
+    "annotation-unknowns",
+    "annotation-visible_literals",
+    "annotation-visible_literals",
+    "stop-PARTIAL",
+    "missing-stop-PARTIAL",
+    "stop-UNREADABLE",
+    "missing-stop-UNREADABLE",
+    "stop-TRUNCATED",
+    "missing-stop-TRUNCATED",
+    "pending",
+    "unfinished",
+    "post-stop",
+    "wrong-time",
+    "candidate-valid",
+    "candidate-null",
+    "candidate-section_id38",
+    "candidate-input39",
+    "candidate-operation40",
+    "candidate-output41",
+    "candidate-restrictions42",
+    "candidate-rule_refs43",
+    "candidate-example_refs44",
+    "candidate-complete_rule_high_attested45",
+    "candidate-linked_example_high_attested46",
+    "candidate-rule_refs47",
+    "candidate-rule_refs48",
+    "candidate-rule_refs49",
+    "candidate-rule_refs50",
+    "candidate-rule_refs51",
+    "medium",
+    "cross-section",
+    "incomplete",
+    "exclusive-before-launch"
+  ],
+  "stage_cases": [
+    {
+      "mode": "complete",
+      "expected_final_acceptance": true,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    },
+    {
+      "mode": "candidate",
+      "expected_final_acceptance": true,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    },
+    {
+      "mode": "stopped",
+      "expected_final_acceptance": true,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    },
+    {
+      "mode": "corrupt-PNG",
+      "expected_final_acceptance": true,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    },
+    {
+      "mode": "wrong-dimensions",
+      "expected_final_acceptance": true,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    },
+    {
+      "mode": "pending",
+      "expected_final_acceptance": false,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    },
+    {
+      "mode": "post-stop",
+      "expected_final_acceptance": false,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    },
+    {
+      "mode": "premature",
+      "expected_final_acceptance": false,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    },
+    {
+      "mode": "missing-stop",
+      "expected_final_acceptance": false,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    },
+    {
+      "mode": "cross-section",
+      "expected_final_acceptance": false,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    },
+    {
+      "mode": "medium",
+      "expected_final_acceptance": false,
+      "actual_checker_functions": true,
+      "synthetic_guards_views_history": true,
+      "no_actual_source_or_display": true
+    }
+  ],
+  "owned_process_cases": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "no_source_body_or_actual_image_views": true
+}

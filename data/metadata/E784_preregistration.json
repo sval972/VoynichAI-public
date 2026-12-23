@@ -1,0 +1,51 @@
+{
+  "utc": "2026-10-17T09:07:03.186337+00:00",
+  "before_GET_parse_render_views": true,
+  "identifier": "hermeswies08wies",
+  "literal_filename": "hermeswies08wies.pdf",
+  "metadata_file_entry": {
+    "name": "hermeswies08wies.pdf",
+    "source": "derivative",
+    "pdf_module_version": "0.0.25",
+    "pdf_degraded": "invalid-jp2-headers",
+    "format": "Text PDF",
+    "original": "hermeswies08wies_page_numbers.json",
+    "mtime": "1717333811",
+    "size": "24674631",
+    "md5": "905ceeb9093a0c2d397846c576e0dfcd",
+    "crc32": "8a4ce711",
+    "sha1": "4288fe43f77e42e9ed5d4e425b5460ec7c03c15b"
+  },
+  "metadata_source": "data/raw/external_methods/E783/02_entity.bin",
+  "metadata_JSON_pointer": "/files/3",
+  "initial_URL_hypothesis": "https://archive.org/download/hermeswies08wies/hermeswies08wies.pdf",
+  "delivery_URL_is_constructed_hypothesis_not_literal_link": true,
+  "max_GETs": 2,
+  "max_normal_redirects": 1,
+  "response_byte_cap": 33554432,
+  "selected_PDF_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "dpi": 144,
+  "source_role": "Separate derivative known-script historical DEVELOPMENT, not native/heldout",
+  "bindings": {
+    "experiments/E784_HERMES_SCAN_ADMISSION_IDENTITY_PROTOCOL.md": "c4044576d5f7fed19cd5a7d7c53ea8713ec27dfc5a2dd25840ea44041ea42d9e",
+    "tools/register_E784.py": "0926db4e5e05e00484b4139b397f0252c27dc23218e27df67173ae58a2364da2",
+    "data/raw/external_methods/E783/02_entity.bin": "71b669618c10424ef75f860f142f747ab75f437c1e793932b14c6f9fd6f69342",
+    "results/E783/report_artifact_manifest.json": "09b778c2e7a8c482198b7d367b3ebb76e2d9d1892f97e0c537e2ec6de188cc8d",
+    "tools/E765_pdf_gate.py": "90ea8909a5b6defafec159308ae02921157377a7156d4716144e9ffe1a0ad811",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

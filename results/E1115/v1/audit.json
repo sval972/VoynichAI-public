@@ -1,0 +1,34 @@
+{
+  "passed": true,
+  "seconds": 2.6355374000268057,
+  "configurations": [
+    {
+      "configuration": "ZL_EVA",
+      "blocks": 19,
+      "variable_blocks": 14
+    },
+    {
+      "configuration": "ZL_STA",
+      "blocks": 19,
+      "variable_blocks": 14
+    },
+    {
+      "configuration": "IT_EVA",
+      "blocks": 251,
+      "variable_blocks": 209
+    },
+    {
+      "configuration": "IT_STA",
+      "blocks": 251,
+      "variable_blocks": 209
+    }
+  ],
+  "labeled_blocks": 540,
+  "exact_orders": 6212,
+  "exact_normalized_densities": 18636,
+  "bootstrap_contrast_draws": 16000,
+  "original_line_admission_rebuilt": true,
+  "all_withinline_words_preserved": true,
+  "no_production_analysis_imports": true,
+  "protected_text": false
+}

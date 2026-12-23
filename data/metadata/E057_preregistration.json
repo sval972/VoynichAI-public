@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-09-23T01:00:46.325633+00:00",
+  "protocol": "experiments/E057_rank_frequency_protocol_v1.md",
+  "sha256": "41c90376abeeff55c27ab8a910632dcf2b6f6bb89aab16aea51957a1763d2417",
+  "prior_seal": "results/E056/report_artifact_manifest.json",
+  "prior_seal_sha256": "e9b0d686a373be9f30752474ef31a9dc2d799fc9ff85dfdae34c7a1f6e55af8f",
+  "input_hashes": {
+    "results/E055/v1/selected_blocks.jsonl.gz": "0692008a282563844c3b6d6344c8b5cdd56054147647c87855629aad40e234c5",
+    "results/E055/v1/Arabic_DEU_tokens.jsonl.gz": "b0fd7f80c0de30633f256337eec8a0b80751a65e5722dce2a41cbd09702ed234",
+    "results/E055/v1/Arabic_LEV_tokens.jsonl.gz": "82299f5da9c5d40485b0be173fff647b46b58ef177c1b4b01271949e26d15d87",
+    "results/E055/v1/Arabic_NUM_tokens.jsonl.gz": "b8d38c38ab77315fe73a91ebdcbcf612f11ed2cb9e82e56583037e16d0b518fe",
+    "results/E055/v1/English_DEU_tokens.jsonl.gz": "274ea73b5fea634b3d83e17cf4e819286b1c2d7800a1578baa6650dbfea4c030",
+    "results/E055/v1/English_LEV_tokens.jsonl.gz": "c1c8f7b747f46158a164525f0d78f7cfe4e490f53816d991d281c30be9df1047",
+    "results/E055/v1/English_NUM_tokens.jsonl.gz": "690ba8662327dc6a5132a474ee40d3917222df3182824ad891a5e6c1b4ce09cc",
+    "results/E055/v1/Hebrew_DEU_tokens.jsonl.gz": "56e1c7b55da65cc6ed7cc169c8cc818cce2e736e8cf9d49f69135e7e063f7fd9",
+    "results/E055/v1/Hebrew_LEV_tokens.jsonl.gz": "2b963f2d4b8f5082fabc01a64de7e588f69b3e163e6381083590b6adfddc4350",
+    "results/E055/v1/Hebrew_NUM_tokens.jsonl.gz": "5cabf4ad190e8d5849b45f6bbb35ac4dcb1c0a3cc3f34385e555018ea2e7a446",
+    "results/E055/v1/Latin_DEU_tokens.jsonl.gz": "01b995746fb96f8d2c9f559abf1d143b12c76f3a089fc958bed6ef7a640be90e",
+    "results/E055/v1/Latin_LEV_tokens.jsonl.gz": "6bef8f37cb47e707225d6ef69c93efd6ff7d2688c83e47176aaace5b051923b5",
+    "results/E055/v1/Latin_NUM_tokens.jsonl.gz": "d5e5e16161f2624520000fdc6afd6ed3e4d2407921baca1fc5131888dcf06bae"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "processed": 16,
+  "counts": {
+    "POSSIBLE": 8,
+    "UNKNOWN_CENSORED": 8
+  },
+  "table_counts": {
+    "COMPLETE": 16
+  },
+  "case_paths": [
+    "results/E626/v1/cases/U0000.jsonl.gz",
+    "results/E626/v1/cases/U0001.jsonl.gz",
+    "results/E626/v1/cases/U0002.jsonl.gz",
+    "results/E626/v1/cases/U0003.jsonl.gz",
+    "results/E626/v1/cases/U0004.jsonl.gz",
+    "results/E626/v1/cases/U0005.jsonl.gz",
+    "results/E626/v1/cases/U0006.jsonl.gz",
+    "results/E626/v1/cases/U0007.jsonl.gz",
+    "results/E626/v1/cases/U0008.jsonl.gz",
+    "results/E626/v1/cases/U0009.jsonl.gz",
+    "results/E626/v1/cases/U0010.jsonl.gz",
+    "results/E626/v1/cases/U0011.jsonl.gz",
+    "results/E626/v1/cases/U0012.jsonl.gz",
+    "results/E626/v1/cases/U0013.jsonl.gz",
+    "results/E626/v1/cases/U0014.jsonl.gz",
+    "results/E626/v1/cases/U0015.jsonl.gz"
+  ],
+  "cache_entries": 1378,
+  "cache_hits": 764598,
+  "artifact_bytes": 10898891,
+  "fixtures": 27,
+  "seconds": 229.63874270000088,
+  "no_old_or_supplied_word_seed": true
+}

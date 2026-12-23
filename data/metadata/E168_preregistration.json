@@ -1,0 +1,38 @@
+{
+  "experiment": "E168",
+  "frozen_utc": "2026-10-03T08:19:08.013446+00:00",
+  "protocol": "experiments/E168_literal_export_protocol_v1.md",
+  "sha256": "1c3c00f15f0c123ef8ea5d07830cd3ed6b4e3bb6990458e28ca9284c88cfcc13",
+  "inputs": {
+    "data/raw/E160_sources/fit01_xml.xml": "9083e582e1acfe7d7315ecac90d9150383b888e6e8f50bebe003c254be514a75",
+    "data/raw/E160_sources/fit02_xml.xml": "a7ae4c6f572215d76e7a6be11dda4d2c8f99bf0e81cb80009404d396dc38dafa",
+    "data/raw/E160_sources/fit03_xml.xml": "82a84fcab0a124f6376a3db1dc0f39f38b594eee2862695c1b9a29cf0976a154",
+    "data/raw/E160_sources/fit04_xml.xml": "9902b7db1c0a23617fefa2117594c29ed126e4559c354cd07acd5cd3b3fb8d92",
+    "results/E160/v1/acquired_sources.json": "10c2a3849596aa267dd59dfc0f2dd433b6b1e495dcb078f082498b0c70ed0d89",
+    "results/E160/v1/fit01/line_contract.json": "66e76163a6a447ba70f01d0517b05f24fc4507e47366e97cb32c2f1ac7629a75",
+    "results/E160/v1/fit02/line_contract.json": "565f371fc914f2510c60292fdb0add4dcfcf41a75b1e7340940764232a26dec9",
+    "results/E160/v1/fit03/line_contract.json": "67c586fe18f3f14b7fcb98674cfae87ca9fa55c0904a49f7ab62ff649bea1e90",
+    "results/E160/v1/fit04/line_contract.json": "2d5febc9d0fa82518a8648d276268701934fc272123a9bd20f2cc93b312d7c9f",
+    "results/E167/report_artifact_manifest.json": "3472a996b97f2246329fdd923927405db0de259601b13b6acca68d818409bbf8",
+    "results/E167/v1/summary.json": "332dbb690d0bf50fe2dc604abaaf41e44cbbfd217c1f5596128db1683b565aa1",
+    "results/E167/v1/validation.json": "334982955be7f4ebdc95b0cac2c7ffdc6c996f86ae7fc3fc14d9ed0301a3861c"
+  },
+  "code": {
+    "src/corpus/literal_export_inventory.py": "3264ef7d9abf828b52bbd763fe3f35faf174c676ed15bebcc27bdbae4f5dd6dd",
+    "src/corpus/alto_markup.py": "3e92452a431f4cb515ccf014df4a5d2e06bd7b30c3f3236f879655f81f8dc09c",
+    "src/imaging/qualified_lines.py": "22e323d8347a6fe5c5b8f8ced3037dc32d657cff445e3a5dba7c330ac0dbacae",
+    "tests/test_literal_export_inventory.py": "7f714a4db7cdc8d6e43acfd6303a07d513a32b24e62fdf983783c3bd20f3fe2d",
+    "tools/run_E168_literal_export.py": "f9454def378dc6005da96af7b54012f504e70322c5c33bee6b65d5d83e462a50"
+  },
+  "fixture_modules": [
+    "tests.test_literal_export_inventory",
+    "tests.test_alto_markup",
+    "tests.test_qualified_lines"
+  ],
+  "unicode_database_version": "15.0.0",
+  "prediction": "At least one excluded one-String FIT row has a declared letter and only punctuation/separator outside codepoints, without <>[] editorial delimiters.",
+  "prior_unique_hash_checks": 11093,
+  "model_updates": 0,
+  "CAL_content_pixels_permitted": false,
+  "FINAL_unselected_author_test_native_exposure_permitted": false
+}

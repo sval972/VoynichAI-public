@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "report_sha256": "ae297b2929f7186c47c5c6a1c7176b18419077515284bf814e919155413d29c0",
+  "writer_sha256": "5d312acdc88fb1efb63b83318b1929deaf76960914f2744fbee3e896e5629177",
+  "registered_predictions": {
+    "OPEN_positive_at_least_8_of_11_absent_truths": true,
+    "mixture_exact_at_least_old_87": true,
+    "mixture_wrong_ge99pct_no_more_than_old_1": true
+  },
+  "OPEN_exact": 94,
+  "mixture_exact": 95,
+  "all_11_absent_truths_supported": true,
+  "all_67_changed_permutations_supported": true,
+  "no_native_or_calibrated_confidence_claim": true
+}

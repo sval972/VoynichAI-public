@@ -1,0 +1,9 @@
+# E150: Exploratory frozen-weight probability decoder audit
+
+E145 final60epoch paired/mispaired weights and exact features only. No fitting, preprocessing/alphabet/source/target change, word lexicon, phonetic prior or native data. Preserve original greedy scores and all prior failures. All targets/images are previously exposed one-page development; this is a registered exploratory diagnostic, not pristine validation or retroactive readiness rescue.
+
+Freeze beam1/8/32; actual images for both models/all42eligible rows, plus paired blank-image23development rows retaining time/bias. Preserve returned sequences, all retained beam hypotheses, pruned log mass and exact returned-sequence CTC probability from the verified forward recurrence. Compare exact probability with greedy output and original source target probability. Stored pruned mass must not exceed exact sequence probability. More probability does not imply correct reading.
+
+Primary diagnostic predictions: at least one paired-development beam32 returned sequence has strictly higher exact probability than greedy by>1e-10 in log units; paired-development beam32 total edits below329and decoded total above47. Report both separately and joint, plus all1/8/32/mispaired/blank metrics without selecting a winning width. No extra beams, decoder rescoring or training rescue. CER includes spaces and may exceed100%; report exact-line counts and every output.
+
+Preflight branch-work sum(T)*sum(beams)*nonblank_classes across all fixed views <=40million; capT512unchanged. CPU expected1-5minutes, wall cap10minutes checked after complete decoded row. Save progress every10outputs and on stop; cap failure/partial endpoint explicit. Artifacts under10MB. Notify before execution; no GPU/Azure. Independently replay selected hypotheses/metrics, exact probabilities, preflight and prior hashes. Next exact source2identity/image gate before any richer recognition-data experiment.

@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "seconds": 48.73491510003805,
+  "configurations": [
+    {
+      "configuration": "ZL_EVA",
+      "n": 5000,
+      "groups": 43
+    },
+    {
+      "configuration": "ZL_STA",
+      "n": 5000,
+      "groups": 43
+    },
+    {
+      "configuration": "IT_EVA",
+      "n": 12676,
+      "groups": 45
+    },
+    {
+      "configuration": "IT_STA",
+      "n": 12676,
+      "groups": 45
+    }
+  ],
+  "exact_full_word_probabilities": 141408,
+  "generated_words_replayed": 282816,
+  "generation_batches": 160,
+  "bootstrap_contrast_draws": 24000,
+  "no_production_analysis_imports": true,
+  "no_protected_text_opened": true
+}

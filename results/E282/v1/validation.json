@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/E282_independent_word_reference.py": "8af6ee9abe96b1e1480e6d75aaab344eb9cdb343599e47676ca266b66469eb90",
+    "tools/verify_E282_historical_graph_resources.py": "9cdad8926432e4a59de7d946c73a10736a8fa175ff6619f2e49eab2517ad8624",
+    "tools/register_E282_audit.py": "39cf21a0964d237597afc54011764ddeebfd16aacc1a495fddba493e94ff3f06"
+  },
+  "independent_word_reference_fixture_checks": 9654,
+  "complete_observations": 400,
+  "word_probability_posterior_moment_checks": 129788,
+  "aggregate_fold_checks": 5,
+  "fixtures": 25,
+  "predictions": {
+    "all_400_compile_and_score_under_caps": true,
+    "same_complete_candidates_and_normalized_evidence": true,
+    "warm_pass_le30s_and_peak_le3GiB": true
+  },
+  "joint_operational_pass": true,
+  "prior_unique_hash_checks": 33631,
+  "no_producer_statistics_graph_kernel_in_reference": true,
+  "seconds": 54.29026900000463
+}

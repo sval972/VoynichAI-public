@@ -1,0 +1,39 @@
+{
+  "frozen_utc": "2026-10-08T20:04:21.792378+00:00",
+  "before_inventory_crop_annotation_or_arithmetic": true,
+  "bindings": {
+    "experiments/E348_historical_paired_glyph_inventory_protocol.md": "2f64a90d86c25cf317acd4349ed612d24d60ecae375ea7ee6b423ef541510654",
+    "tools/inspect_E348_fixed_row_crop.py": "70c4466557578fc3b20229414fed1439d931f89e6760cbc564f4e67256705c4a",
+    "reports/LR034_HISTORICAL_KEY_ALIGNMENT_READINESS_REPORT.md": "0683384becbe2729241735f0b30c713660ce6fece2302d99b61e9357457a157c",
+    "results/LR034/readiness_predictions.json": "197d994a1aaeb8fb9546bfac9ef8cfad4d19c8827651f681c16e8556602e9c54",
+    "literature/raw/LR034/bsb00013084_original1v.jpg": "295ae2fa4a1ad1a2d16278a3a28bab823f6515e0e88520e767661dc7d1691e7f",
+    "literature/raw/LR033/bsb00015141_folio1r.jpg": "48695491c68a884e34a5573d945e93aa65ce4f8f98be26d8b6c255d61672b6d7",
+    "data/metadata/LR034_scope_registration.json": "9ed88e5b5ba5258ec0b22c8791cc8216429f267c6a954dbadff0d72c36e9fd45",
+    "data/metadata/LR033_page_selection_v1.json": "0d50407b9f1ae8298186e362939ed41bc0a54d6c54a58e24f8faee390ced2c15",
+    "literature/raw/LR034/ordinary_request1.json": "e1117c00e4f7d4486cb355e3a73d3b5a05ac65981ac76bd4172b5bd4b1989314",
+    "literature/raw/LR033/ordinary_request4.json": "51a101a66d57df0673e18349e5c80463dca9332024a3f9efa0bff58811801b58"
+  },
+  "plaintext_words": [
+    "Aperta",
+    "in",
+    "anteriori",
+    "parte",
+    "super",
+    "fortem",
+    "lignum"
+  ],
+  "crop_normalized": [
+    0.15,
+    0.3,
+    0.9,
+    0.47
+  ],
+  "max_glyph_slots": 50,
+  "max_words": 10,
+  "max_uncertain_slots": 16,
+  "max_alternatives_per_slot": 2,
+  "max_complete_variants": 4096,
+  "development_primed_single_agent": true,
+  "no_Voynich_access": true,
+  "unknown_G4_prediction": true
+}

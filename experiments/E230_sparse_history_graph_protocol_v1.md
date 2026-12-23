@@ -1,0 +1,11 @@
+# E230 frozen protocol — exact reachable-history parser
+
+Qualify new sparse backward parser while preserving sealed E227/E228. Propagate every positive-edge history reachable from initialemptycontext, then exactbackwardcount/mass/bestpath/count/lexextremes on ONLYthose states; fulllegal reachable states retained, no beam/threshold/greedy/approximation. Exact positivecontext factors, qualified E215edges, perinstancecache, separatetarget-constrained selectedmass. Empty/unknown/impossible/invalidcases unchanged; no weights/caches/returnedrecords mutationduringrun.
+
+ReplayALL7752short E227cases (5814enabled/1938disabled),ALL12longcases andALL64sealedE228fullcipheroutputs. Models/book/tokens/roles/contextweights unchanged; compareEVERYgraphfield (same descriptivescope)/truthmass; independentlycomputeoldedit/exactmetrics. PreserveE227independentlargelexextrema limit; matchingitsoldoutputdoesnotadd independentlargelexproof.
+
+18newfixtures+23E227+10E228cache=51beforefreeze/audit. Independentoracle importsno productiongraph/reach/edges: literalcatalog fullprefix enumeration reconstructsshortreachablehistories; literalcatalog historysets reconstructlong/64source histories. Positivechanneltopology qin(0,1), rate0forbidsinternalcomponentboundaries, rate1forbidsobservednonfinalbarriers, all otherpositiveedges retained. Verify everyhistoryset/nodecount/densebound; at leastonenonemptyshort strictlyreducesstates andALL64sourcecasesstrictlyreduce. Recordsourceaggregate reachable/dense/cachecounts; timingdescriptive only, not uncontrolledsignificantbenchmark.
+
+SixgatesALLrequired: allshortdensefields;alllongdensefields;allsourcefields/truth/editmetrics;independentreachabletopology;no possiblestatepruned;strictreduction+fixtures. Exactequivalencelicenses optimizationonly, no newknownanswer/key/native/language/meaningclaim. E228completionreportmanifestrequiredBEFOREregistration, code/test/protocol/inputhashes/localcommit beforeexecution. Preserveeveryfailedsource/scientificvariant.
+
+CPUminutes/<50MBresults/phasecap1200seconds/perstageprogress/incompletegatesunscored/storageguard/nocomputechildren. SamealreadyexposedFITreplayonly, no newsource/native/CAL/FINAL/GPU/Azure/reset/download/publication/contact. Plainlanguage question/approach/findings/limits/nextstep innewreport; localseal/commit. Laterjointunknownkeyknownanswerbenchmarkseparateprotocol.

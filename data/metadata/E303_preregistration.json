@@ -1,0 +1,41 @@
+{
+  "frozen_utc": "2026-10-05T04:12:21.179282+00:00",
+  "protocol": "experiments/E303_compact_source_qualification_protocol.md",
+  "sha256": "df15a38aefff6e6083d3b94a21d030a8be1072078d0ea507e62d26343eab42f1",
+  "code": {
+    "src/statistics/immutable_source_rows.py": "3499f2d8275b11cd5eaa9306366111e50144c494f9fd965ae89d18c71284f2d6",
+    "src/statistics/compact_source_reverse_evidence.py": "2f888e16edfe80f25dfa2d2e8235f32ce45750b6796e2f9476ddcd8b5598cd5a",
+    "tests/test_compact_source_reverse_evidence.py": "fd191b8b002ed03d2da10f9c6bd26c42eb2cc4a2cf7939153e1689837ae36d43",
+    "tools/prepare_E303_compact_source_files.py": "104346632e2c190287b02733902a61c9a6d93d7c261cb52acefe7931b377bba6",
+    "tools/run_E303_compact_source_qualification.py": "c12027fd162b6aafab25150cf91fbb8e1033725b56413fd1499b0aedcad8015f",
+    "tools/register_E303_compact_source_qualification.py": "96fc67bb86b6b1393bf474984e18d1ca1b6c2480cd7dda085f979c7c51907cba"
+  },
+  "inputs": {
+    "src/statistics/shared_growth_reverse_evidence.py": "aba361e9e3c3a662a0679c081eb5f6cf33dbc059b0b246fec3e43e15140b9d97",
+    "src/statistics/reverse_open_spelling_evidence.py": "1966c8b0b89efe5fcc6989302e5582db361de125ace16b52f9ec5b4d678e2f23",
+    "src/statistics/open_vocabulary_channel_decoder.py": "00441e28095c9f3a574817ea00e1d24b276ed9d169bf9767975f78b59b7c9594",
+    "tests/test_reverse_open_spelling_evidence.py": "3279d11cc6e51a85b159aa6b57d4d7bd3c6f12922bd44f43204ce0a2af772342",
+    "tests/test_shared_growth_reverse_evidence.py": "a58c7c8441ef87dc7e2d343ac9912b24d6d888f8464181b503115a9cc4b78a71",
+    "tools/E295_control_spec.py": "808f017cd651fcbaec02fbc6a3dd18c766a216aac16c68458b42e4280f204262",
+    "tools/E295_forward_reference.py": "557530212f0a3ced42221ecb6e9f07c076e967c0892e183ae9e4d16fb1b42faf",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E297/v1/observation_records.jsonl.gz": "1773e00590ae945927b4eebaf7ead1b4eaad688a836aeb6a110a2ea0f11e6d72",
+    "results/E297/report_artifact_manifest.json": "89e001b308e66fe8743979a55ce07101fef1baf3ce63159e751f4c4224518732",
+    "results/E301/report_artifact_manifest.json": "c83dfb5ad3dce2a8fc357f169b0f3bc01b9ab5fa50e591d39368e5d3069a7ec4",
+    "results/E302/report_artifact_manifest.json": "c9700f583353294593f94ebe8d26ad16fb5a9910722152d08b3ed5432a56d452"
+  },
+  "python": "3.12.14",
+  "before_E303_scientific_execution": true,
+  "selected_after_independent_E301_and_E302_audits": true,
+  "scientific_fixtures": 26,
+  "observations": 692,
+  "original_terms": 70048,
+  "source_boundaries": 254,
+  "source_transition_bindings": 42,
+  "producer_cap_seconds": 300,
+  "audit_mathematical_cap_seconds": 900,
+  "no_corpus_or_word_mode": true
+}

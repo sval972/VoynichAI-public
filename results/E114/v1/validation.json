@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T02:14:52.493990+00:00",
+  "verifier_sha256": "36ac2b4cc71a1bf1f7a2dcc235e1d0468a4375426acd0a49845ed8c71c03319b",
+  "http_attempts": 2,
+  "downloaded_bytes": 5941,
+  "search_queries": 6,
+  "anchors": 2,
+  "prior_unique_hash_checks": 6878,
+  "main_holdout_used": false,
+  "limits": "Absence of located documentation is a bounded search result, not proof no documentation exists."
+}

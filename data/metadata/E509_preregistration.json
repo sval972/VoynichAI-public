@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-10-14T04:07:25.437062+00:00",
+  "bindings": {
+    "experiments/E509_PINNED_DCS_METADATA_PROTOCOL.md": "a151b25075cf961f8b7ab72c48aa8b16c9dc499105b01b05701ac9f58ec6ac09",
+    "tools/register_E509_dcs_metadata.py": "d19b2415403d2b87cbef5f5ffca8054d16913305b4877cc7db60c7f8ac2f7304",
+    "tools/acquire_E509_dcs_metadata.py": "253b6ef95ec82b9d3be59edf0c4f2bd5bf88d18a5ab286e0ca6cc60281793a37",
+    "tools/verify_E509_dcs_metadata.py": "3ed01dc87428489f664c6346fa8ea61defcd79b1418e381282d890bafbfe8ba8",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "tests/test_E464_capped_metadata.py": "04163b7ffa20dc5cfc8e87be59fa2734fb242a2c4f494acb53136f54b7248eac",
+    "results/LR059/retention_validation.json": "4395ef31230fbe81e5132df7ed44be2770348ed79631f7494a5b4277ea17e54c",
+    "results/LR059/primary_metadata_records.json": "4065df12f5e90011ca8a2820cf2c0ebad7d926b52ece66a7636424a906252683",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "repository": "OliverHellwig/sanskrit",
+  "branch": "master",
+  "base_path": "dcs/data/conllu",
+  "max_requests": 4,
+  "ref_cap": 262144,
+  "listing_cap": 2097152,
+  "readme_cap": 262144,
+  "maximum_seconds": 120,
+  "GitHub_contents_limit": 1000,
+  "metadata_only": true
+}

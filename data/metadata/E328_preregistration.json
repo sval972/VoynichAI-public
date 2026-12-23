@@ -1,0 +1,33 @@
+{
+  "frozen_utc": "2026-10-08T15:33:33.173776+00:00",
+  "protocol": "experiments/E328_backoff_surface_qualification_protocol.md",
+  "sha256": "d1c0f83874459bd6b489ab964ae3b88ef26a3b09238d44ad25f2369cf646c230",
+  "code": {
+    "src/statistics/backoff_canonical_surface_probability.py": "360ca83ed45f89a46a11300d7f4a44a1e804d85eaf0e59234d559b7cb70681a8",
+    "tests/test_E328_backoff_canonical_surface.py": "ed7aa43391fea24a20762cab9b7f08a3efa2530d6c36e48b464df4612114d4b7",
+    "tools/E328_control_spec.py": "7c2a5635631edc982f65d404543c8da2b7a6fa5373053bc3d3bd67b364dd7afc",
+    "tools/run_E328_backoff_surface_qualification.py": "e39eb3983c55a319b9cd499fddba986a66e2654eca3e39eb3ffce2ec555e500f",
+    "tools/verify_E328_backoff_surface_qualification.py": "3b3c0c37558c71075906e4a0d4199696fdd711f9e85966b143f1ae892b71e8c7",
+    "tools/register_E328_backoff_surface_qualification.py": "69db5ae710e3f273cc2ad58555eedee8d4407b3507b0ce16b777f48644019ae4"
+  },
+  "inputs": {
+    "experiments/E328_E329_native_representation_backoff_design.md": "894be4b07b2dbce1cefe6ae5f74aed1862cdd23ecd09702b28b910153ee55a14",
+    "src/statistics/canonical_surface_probability.py": "ce00cf14dff9525b5c0916889be06c17598dd9b382208c6296acfc2b0485d0c4",
+    "results/E263/report_artifact_manifest.json": "1c64725fe2181e52a3dd12e3e71b2a50bea353b950b7975c18881ce8dc796f03",
+    "results/E264/report_artifact_manifest.json": "31e6b4aca1a764d243630bed61df514e0e857ee0469487696ea15ecb2007d766",
+    "results/E327/report_artifact_manifest.json": "81ae1a2a68412c00e447d763ddc097fc1e1c8d55faa572fcb469b7a43ed844e9",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_any_backoff_probability_qualification": true,
+  "complete_words": 1198,
+  "surviving_prefixes": 4640,
+  "conditional_contexts": 254,
+  "scientific_fixtures": 16,
+  "seconds": 300,
+  "peak_memory_bytes": 536870912,
+  "no_native_scoring": true
+}

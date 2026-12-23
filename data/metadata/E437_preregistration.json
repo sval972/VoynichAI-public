@@ -1,0 +1,42 @@
+{
+  "frozen_utc": "2026-10-09T12:04:07.618583+00:00",
+  "bindings": {
+    "experiments/E437_PINNED_TRAIN_TRACING_METADATA_PROTOCOL.md": "9df441fd14f397386aa2db043f3c1b65334fe42a388737ec025faaac917544b4",
+    "tools/build_E437_tracing_entrypoints.py": "2f5ecdccd85924e064b999355ff4ab451d28034746fac31e37cd3525293feb42",
+    "tools/register_E437_tracing_metadata.py": "bb58ff697a19df04d07428edcc2fe53319a41e87184e7156cba9ef0e8f12e03e",
+    "tools/acquire_E437_tracing_metadata.py": "49fdb06ecfb627a805193e738fa276145b71e8b363cb48ab459750439cbfbd5a",
+    "tools/freeze_E437_acquisition.py": "44cdaa242846adf1165ab05ceab29fbaae43358c0bfa8c52c8bcfac4c154ff48",
+    "tools/verify_E437_tracing_metadata.py": "8500dad181712e0aa0bf0b8061554306c5ee040e3e4557a37f575dc1449fad5f",
+    "tools/inventory_E437_structure.py": "4c032525432202d425976730bc3b0bb6274bf6c10229bc8daabba969c9773c37",
+    "tools/verify_E437_structure.py": "aa99128b335bb9a6c5c85c8ff189057dfb38472cb38c603fbbe48348b74ef78b",
+    "data/metadata/E437_entrypoint_derivation.json": "853f79653e76827f4869b6a0d7006fad1001f136f574e7f1a00f84809238a13d",
+    "tools/E433_git_blob.py": "d933c91521f1c02879f0ab28b6bf0196ad0f77422f1d96d6918ea0fac8ab0aa4",
+    "tests/test_E433_git_blob.py": "bbf192505f86c4a6602c3700764c729be62e6a39aa7113968617f41ffcac67db",
+    "results/LR049/metadata/commit_tree.response": "5c1bb4c79294df994a3a5881eb06e2eeb7c5e1bbd1f4c3e1c76e8cad5ce3598f",
+    "results/E436/retention_validation.json": "dbff8a724173cdd8043c4ec82dc92701d5861bbc82b616e48a69e21746ebd181",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "selected_commit": "7580dafa624cf23a63665f4819022003f8d128ef",
+  "selected_files": [
+    {
+      "path": "rosettes/gallows/f85v_86r_P1.json",
+      "size": 43655,
+      "git_blob_sha1": "1e5f9b77c521fc368132393213c5909f0ff9dffc",
+      "url": "https://raw.githubusercontent.com/alessandroplaca-uro/voynich-spatial-data/7580dafa624cf23a63665f4819022003f8d128ef/rosettes/gallows/f85v_86r_P1.json"
+    },
+    {
+      "path": "rosettes/poly_transforms_f85v_86r.csv",
+      "size": 1923,
+      "git_blob_sha1": "e9b7d58600164457e759ea26d8c6b98bd1ce1a12",
+      "url": "https://raw.githubusercontent.com/alessandroplaca-uro/voynich-spatial-data/7580dafa624cf23a63665f4819022003f8d128ef/rosettes/poly_transforms_f85v_86r.csv"
+    }
+  ],
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "maximum_bytes_each": 65536,
+  "maximum_total_bytes": 131072,
+  "maximum_seconds": 300,
+  "maximum_requests": 2,
+  "no_linguistic_features_or_glyph_truth_adoption": true
+}

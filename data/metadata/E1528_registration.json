@@ -1,0 +1,72 @@
+{
+  "authority": "Current user explicitly authorizes routine new scoped research; no closed native/pass reopened, no protected/external expansion",
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1527_exposure_and_closure.json": "d1d3dd2e82505238c6776a758ce602209192584c34890db1ab51579fd6dcbac4",
+    "data/metadata/E1527_source_history.json": "dba66fd42835e11aec38f8ab5b0e441bc0fca234fa9f84c7bce043ed4b94dfd4",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1527_CROSS_LINE_PROFILE_SCALE_PROTOCOL.md": "232c9155d1e847bc447ec72b7d6b37f95be4a2ec36a8a1b35cf8b2fb00cc0982",
+    "experiments/E1528_CROSS_LINE_PROFILE_SCALE_PROTOCOL.md": "796248cfd353f78d62dc27a526667139f57c3da1a4bdb218e91023b3f79e3c7a",
+    "reports/E1319_ONE_LINE_SPELLING_CALIBRATION_REPORT.md": "32bf3396d14e7c740d30f9aeac5eb93d6882c02b2888fa607ab1a679fecdca25",
+    "reports/E1421_Q_COUNT_PERSISTENCE_SCALE_REPORT.md": "bfe84044801a67550bee8de55ae3e3f062ef29d41167d424275222eecd17e927",
+    "reports/E1480_PROFILE_PAIR_REPORT.md": "60f2c2132e853dad74985edece2100ef97840d8bb6b86985fd00db73ac4ddbbd",
+    "reports/E1491_LEXICAL_PROFILE_REPORT.md": "ca55be789eaa7b420b444bdf31be39a09039a10b3d54d594bdcf1242a5462597",
+    "reports/E1500_DIRECTED_REVERSIBLE_REPORT.md": "6a66949e227872730494934bde3f99ead4dde7e52426669fc7ce9e4a42804bcc",
+    "reports/E1505_CONDITIONAL_ORDER_REPORT.md": "991a260cc08eecaf64c03c0f5c895a76edbbebc9c45d93ac72f68ee19b2e8071",
+    "reports/E1512_MATCHED_CUE_ROLE_REPORT.md": "75775f511b0d9ed913200f723fb155f720ef2c7d7fb83fe04b0984bdcead0f7b",
+    "reports/E1523_POSITION_NEIGHBOR_ORDER_REPORT.md": "d08aed40196ce4c20ed23871b426c50dd40d38c641168b50ce8d8f1d0fe71f0e",
+    "reports/E1527_CROSS_LINE_PROFILE_SCALE_REPORT.md": "5e3160ac418ac815c1dce997e5e158c12793390ec2a6238f252001796d434a9c",
+    "results/E1527/owned_integration_qualification.json": "2a39a7637fe8c9c30925f2d3db8aabefe29c70946621542b1b832da16b4b799f",
+    "results/E1527/owned_qualification.json": "4d8b5e4355550b840542c5b3b96f2222242e4a90207f57da2d53364338dccd91",
+    "results/E1528/owned_qualification.json": "506322e35a3ec23a9eebd42048fb6f23525a7d30c9fb50bb183c86ec7def3cbd",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1505_math.py": "42b3019132f26610f399b64e7a8649bc7e29a983681661de442b706eb86e8f72",
+    "tools/E1519_cost.py": "ae98ba83ff23596796b24edc28ba265d97b9c684175fa8a909dda5886a700260",
+    "tools/E1520.py": "b3eec0dc5b14bd19e24d0d5f1ff26fad9dcbbec417c8d9b1f003445a5aecff70",
+    "tools/E1527.py": "bfee9b5b56fd616be1b591d5106558e5babe51ed52837e897f2658b763f3faa7",
+    "tools/E1527_integration_qualify.py": "243f9977ab7e10f596ced67e97cd418a4911f98a3e6d2bf98a0ff744354f301f",
+    "tools/E1528.py": "13f5f67340e30b105b5d1b69d256cc9f18c9b8b2b6548d718908425d297d2b84"
+  },
+  "inherited_scientific_design": "E1527 exact models/cohort/gates/decisions/seeds unchanged; correct only archived numerator-minus-baseline invariant",
+  "limits": {
+    "decoded_input_bytes": 8388608,
+    "memory_bytes": 1073741824,
+    "progress_bytes": 8388608,
+    "result_bytes": 16777216,
+    "seconds": 120
+  },
+  "no_further_scale_replacement": true,
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "previous_study_closed_failed": true,
+  "qualification": {
+    "absolute_score_negative_control": true,
+    "component_density_reconstruction": true,
+    "exact_ratio_schema_pairs": 16,
+    "full_native_JSON_roundtrip": true,
+    "independent_prequential_bootstrap_replay": true,
+    "inherited_finite_1024_normalization_not_rerun": true,
+    "maximum_delta": 6.938893903907228e-17,
+    "role_fold_fit_barriers": true,
+    "seconds": 0.20875029999297112,
+    "source_reads": 0
+  },
+  "sources": {
+    "results/E1505/producer.json.gz": "6c90e4254171e4a5e674878bf21326eecfec304ca65958431e924328c3a4294d"
+  },
+  "sources_read_so_far": 0,
+  "stage": "FROZEN_BEFORE_TWO_NEW_OWNED_NUMERIC_PASSES",
+  "study": "E1528",
+  "support": {
+    "absolute_within_line_class_log_odds": 1e-09,
+    "both_views": true,
+    "groups": 15,
+    "min_lines_per_page": 2,
+    "min_nonzero_class_odds_lines": 2,
+    "pages": 20
+  }
+}

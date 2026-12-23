@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-10-05T01:21:42.622370+00:00",
+  "protocol": "experiments/E287_fixed_prior_signature_ceiling_protocol.md",
+  "sha256": "e814992162ebd518d3315e73f3c62b7687894e6790a33ecc280b143049960792",
+  "code": {
+    "src/statistics/fixed_prior_signature_bounds.py": "dd737b304b6198402b2d0d4be117b5d92992d5bdcb5244bf918e8aabf6c3d25e",
+    "tests/test_fixed_prior_signature_bounds.py": "d79b3421797ec8aa220fd3aa76de4c79e6be6aeeebcbcce7d804f81b1cd3c280",
+    "tools/run_E287_signature_ceiling.py": "9e0033e12874ea9278dc259b31794579517db302ddec772dff921a2ac66ff10f",
+    "tools/register_E287_signature_ceiling.py": "b82b66b471b6a7fee6034dd33b3857c8b91d1586ad19b1fd443d39604c9d145a"
+  },
+  "inputs": {
+    "src/statistics/sparse_spelling_rule_channel.py": "bb19adf22eb3cb2d818f4c89f78a5e8cb9fd04c8dea0cf15c72fdedda796f28c",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E280/v1/fold_lexicons.jsonl.gz": "832799ad8444a14261f653dd404a05752cf656e841d3b5894e023aef64a0ec75",
+    "results/E284/v1/proposals.jsonl.gz": "3da9a4b7ab0f83d2e6eea569889104a28cbd2bf60d25cb497a69d2a114ea3d09",
+    "results/E267/v1/fold_models.jsonl.gz": "8639138f25a5857b6156c5cc3ed2e15a51e128386226f26dcb5bb6f706cbb4c1",
+    "results/E286/v1/observation_vectors.jsonl.gz": "3ab9ce052d5e39d6cbb3922594a998cc255db2424fb590a2b37630c57dff651a",
+    "results/E286/v1/case_records.jsonl.gz": "edc3d2f4b1e985dd41768725fab84e81b8232d1d58589283448b57f366c82f0b",
+    "results/E286/report_artifact_manifest.json": "3e6ef36cbdf43c0c67a65c98b200de57e80b1abdd4f1ce5de3e51ca008e5cb2f"
+  },
+  "before_new_exclusions_or_ceiling_outcomes": true,
+  "families": 3,
+  "case_family_diagnostics": 1500,
+  "tie_allowance": 1e-12,
+  "posterior_sum_allowance": 1e-10,
+  "ratio_rounding_allowance_machine_eps_multiple": 16,
+  "extra_gap_margin": 1e-14,
+  "answer_informed_diagnostic": true,
+  "no_fitting_or_new_native_source": true
+}

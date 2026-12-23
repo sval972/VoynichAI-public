@@ -1,0 +1,19 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../../EDITION.md)._
+
+# Stage E | A single differing letter and nearby division opportunities
+
+
+## Earlier exposure and overlap
+
+Bounded check of [registry](../../EXPERIMENTS.md), [hypothesis log](../../HYPOTHESES.md), [campaign map](../../literature/notes/CAMPAIGN_EVIDENCE_MAP_2026-11-23.md), [U review](../length_stock/U.md) and local reports.
+
+* [E1698](../E1698_REPEATED_TYPE_DISAGREEMENT_REPORT.md) compared models of dependence between repeated aligned spellings. E1807–09 bounded copying comparisons under alternative transcription and equivalence choices. E1810–12 asked about substitution preferences, page joins and transfer from matched disagreements. They do not isolate two distances to a single differing letter.
+* E1899–1903 removed spaces, predicted complete partitions and tested spelling, edge categories and cross-reading transfer on agreed lines. [E2307](../E2307_TRANSCRIPTION_CUT_ALIGNMENT_REPORT.md) bounded correspondence across all cheapest alignments in a different reading pair. Its transferable warning concerns nonunique alignment. E2311 bounded the memory needed to reproduce divisions.
+* [E2416](../E2416_RECORDED_UNCERTAINTY_DECISION.md) predicted whether a row contains uncertainty. [E2427](../E2427_REPEATED_DIVISIONS_DECISION.md) conditioned on opposite IT readings within repeated eight-letter windows across sheets. [E2445](../E2445_EXCLUSIVE_DIVISIONS_DECISION.md) paired neighboring exclusive cuts on rows agreeing in every letter. Its 1,288 rows are excluded here. The 523 unequal rows were already screened for eligibility. Other development studies may overlap at addresses and content. No new independent credit.
+* No exact predecessor found for comparing the two positions touching one differing letter with the two three steps farther away on the same line. [Shared processing and lineage](../cut_inventory/limitations.md) could affect selection as well as transcription. This describes documentation, without deciding which reading is right or whether two indexed letters represent the same physical mark.
+
+## Fixed opportunity rule
+
+2. Apply [U](../length_stock/U.md) exactly up to whole-letter equality. Verify every aggregate in memory using its pure eligibility functions on this batch, without repeating the earlier job. Fail closed on address duplication, source or denominator mismatch. Report missing partner, locator/type conflict, quality and stratum losses before classifying letter differences. Retain strict/strict separately from every spacing-only combination. An uncertain row is a global category. Do not locate doubtful gaps, extract indicators at any offset or retain letters, words, keys or individual example rows.
+3. Match page and original number only. Keep both whole letter strings in memory with separators erased. Partition into exact, different lengths, multiple differences at equal length (with or without adjacent differing letters), and one differing letter. For the latter let i and j be the counts of letters on its left and right. Report edge loss on the left, right or both where fewer than four. Admit iff both ≥4. Primary both strict. No other condition. Adjacent differences are indexed differences, never attributed errors.
+4. In a line of n letters, offsets count preceding letters. Near offsets i and i+1, far i−3 and i+4. Require four distinct internal positions with one near and one far on each side. Give exact edge support for min(i,j)=4,5,6,≥7 and counts with left or right comparator outermost, including simultaneous. These are diagnostics, never filters. Count unique rows, original faces, sheets, gatherings, splits, exclusions, all single-sheet omissions and omission of q20. One comparison per row with four slots, no independent-site assumption.

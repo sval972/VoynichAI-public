@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T19:06:07.395824+00:00",
+  "verifier_sha256": "1c3e95a63daeb196827d5308aa52d566b2c4c0ec1fb7721108bd7eddd8a658f9",
+  "fixture_tests": 16,
+  "score_matrices_verified": 9,
+  "target_cases_verified": 48,
+  "infeasible_targets_verified": 15,
+  "independent_graph_sequence_probabilities": 89661,
+  "finite_difference_derivatives": 3360,
+  "maximum_finite_difference_error": 2.0901928104999357e-10,
+  "beam_hypothesis_bounds_verified": 288,
+  "prior_unique_hash_checks": 11340,
+  "manuscript_inputs": 0
+}

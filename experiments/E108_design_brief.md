@@ -1,0 +1,5 @@
+# E108 design brief: copying-generator q/y control
+
+Use the fixed E107 distance diagnostic unchanged on the preserved E026 BASE and E068 NO_SPECIAL texts, seeds19/55, EVA and both STA maps. Do not rerun or tune the generator. Treat each saved trajectory as one document. Fit512 windows from one seed and evaluate64 from the other, reverse direction,16 fixed sampling repetitions. This supplies disjoint trajectory evaluation without pretending generated lines are independent source groups.
+
+Retain A/R/AR/CTX, the same two targets per four-word window, backoff20, alpha1/2, train-only vocabulary and q/y spellings. Keep all counts and unknown outcomes. Compare source means descriptively with sealed E107 native means; no fold pairing or independent population inference. Predictions may use prior E027/E068 evidence of weak generator boundary dependence, but specify them before the new diagnostic. BASE and NO_SPECIAL diverge, so differences are whole-trajectory comparisons, not paired word effects. Shared starting material/configuration and only two seeds constrain generality. Do not extend seeds or alter rules in response to outcomes.

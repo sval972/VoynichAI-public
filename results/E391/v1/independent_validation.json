@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "thresholds": 3,
+  "all_candidate_intervals": 12882,
+  "all_normalized_patterns": 12273,
+  "all_base_score_entries": 282279,
+  "all_omission_score_entries": 497992,
+  "source_mask_checks": 6,
+  "omission_cases": 4,
+  "wrong_key_cases": 3,
+  "final_predictions": {
+    "W1": "PASS",
+    "W2": "FAIL",
+    "W3": "FAIL",
+    "W4": "PASS",
+    "W5": "PASS"
+  },
+  "independent_original_source_masks_and_grid_row_overlap": true,
+  "independent_scores_forward_graphs_and_emission_sets": true,
+  "no_production_reader_decider_graph_or_spelling_import": true,
+  "source_physical_truth_unestablished": true,
+  "seconds": 21.281650999968406
+}

@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite VoynichAI whenever you use its research, software or results, regardless of outcome."
+title: "VoynichAI"
+type: software
+authors:
+  - family-names: Altoukhov
+    given-names: Alex
+version: "2026.12.23"
+abstract: "Tests of structural and interpretive hypotheses about the Voynich manuscript."
+license: BSD-3-Clause
+repository-code: "https://github.com/sval972/VoynichAI-public"

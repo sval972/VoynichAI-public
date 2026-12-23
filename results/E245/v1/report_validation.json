@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "e181a41d613ebec68a902bb7526dd50054497ee46e631c15c2507f8c81e79632",
+  "writer_sha256": "7ba4418bd922c51868e99a3de62b1c2dc1cfd0f4a19d3df1dcaadbcbbf708214",
+  "plain_language": true,
+  "search_failures_preserved": true,
+  "no_length_inference_K23_performance_or_native_claim": true
+}

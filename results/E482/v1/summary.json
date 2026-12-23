@@ -1,0 +1,63 @@
+{
+  "status": "pass_execution",
+  "source_words": 718,
+  "models": 3,
+  "summaries": [
+    {
+      "arm": "correct",
+      "retained_ordinal": 0,
+      "original_key_index": 20,
+      "differing_expansions": [],
+      "non_anchor_counts": {
+        "UNSEEN_UNIT_ABSTAIN": 624,
+        "IDENTICAL_KEY_VALUES": 78
+      }
+    },
+    {
+      "arm": "correct",
+      "retained_ordinal": 1,
+      "original_key_index": 32,
+      "differing_expansions": [
+        {
+          "unit": 119,
+          "true_expansion": "प",
+          "candidate_expansion": "पर"
+        },
+        {
+          "unit": 163,
+          "true_expansion": "रि",
+          "candidate_expansion": "ि"
+        }
+      ],
+      "non_anchor_counts": {
+        "UNSEEN_UNIT_ABSTAIN": 624,
+        "DIFFERENCES_NOT_EXERCISED": 78
+      }
+    },
+    {
+      "arm": "wrong_first_coherent_false",
+      "retained_ordinal": 0,
+      "original_key_index": 22,
+      "differing_expansions": [
+        {
+          "unit": 122,
+          "true_expansion": "पि",
+          "candidate_expansion": "ि"
+        },
+        {
+          "unit": 139,
+          "true_expansion": "म",
+          "candidate_expansion": "मप"
+        }
+      ],
+      "non_anchor_counts": {
+        "UNSEEN_UNIT_ABSTAIN": 624,
+        "DIFFERENCES_NOT_EXERCISED": 77,
+        "BOUNDARY_SHIFT_MASKED_IN_WORD": 1
+      }
+    }
+  ],
+  "P2": "SUPPORTED_ALL78_SUCCESSES_ACCOUNTED_FOR",
+  "physical_glyph_or_sound_truth": false,
+  "body_seconds": 0.26569320005364716
+}

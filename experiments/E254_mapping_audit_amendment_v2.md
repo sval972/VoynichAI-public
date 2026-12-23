@@ -1,0 +1,5 @@
+# E254 audit amendment v2 — Source permutation list indexing
+
+2026-10-04. Original independent audit stopped before any baseline/candidate numeric comparison on TypeError: the E223 plaintext_to_symbol source field is a list of23integer targetindices, not a characterdictionary. Source reconstruction must use letters[permutation[rank[character]]]. This is the unchanged source schema already reconstructed in E249, not a different permutation or cipherbook.
+
+Original registered protocol/code, failurelog/guard and all510primary evaluations remain unchanged and hashed. Version2only corrects that source reconstruction expression and adds snapshot/selfhash assertions. The complete157fixture/full506candidate/2040numericrecord/24qualifiedlexical replay audit repeats. No candidate outcome was inspected before correction. No source, score, selection, scientificprediction, metric, count, gate or bound changes. Failure is a softwarecontract error; guard found no storagefault. The original v1reg remains authoritative for all frozeninputs/code. Version2is separately frozen before any successful independent candidate interpretation.

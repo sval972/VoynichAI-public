@@ -1,0 +1,133 @@
+{
+  "cohorts": {
+    "ZL": {
+      "rows": 2817,
+      "qualified_rows": 1407,
+      "qualified_original_types": {
+        "Cc": 2,
+        "L0": 160,
+        "La": 4,
+        "Lc": 15,
+        "Lf": 88,
+        "Ln": 14,
+        "Lp": 1,
+        "Ls": 69,
+        "Lt": 14,
+        "Lx": 1,
+        "Lz": 163,
+        "P0": 696,
+        "P1": 6,
+        "Pb": 64,
+        "Pc": 8,
+        "Pr": 5,
+        "Pt": 4,
+        "Ri": 43,
+        "Ro": 50
+      },
+      "qualified_role_loci": {
+        "ILLUSTRATION": 368,
+        "PROSE": 702,
+        "NEUTRAL_SHORT": 160,
+        "EXTRANEOUS": 1,
+        "OTHER": 176
+      },
+      "role_occurrences": {
+        "ILLUSTRATION": 392,
+        "PROSE": 5751,
+        "NEUTRAL_SHORT": 202,
+        "EXTRANEOUS": 2
+      },
+      "all_surface_types": 2302,
+      "cross_illustration_prose_types": 103,
+      "candidate_types": 11,
+      "candidate_complete_single_illustration_types": 10,
+      "candidate_single_spanning_multiple_illustration_types": 8
+    },
+    "IT": {
+      "rows": 2647,
+      "qualified_rows": 2335,
+      "qualified_original_types": {
+        "Cc": 24,
+        "L0": 70,
+        "La": 3,
+        "Lc": 12,
+        "Lf": 95,
+        "Ln": 15,
+        "Ls": 76,
+        "Lt": 18,
+        "Lz": 191,
+        "P0": 1593,
+        "P1": 10,
+        "Pb": 92,
+        "Pc": 10,
+        "Pr": 5,
+        "Pt": 4,
+        "Ri": 59,
+        "Ro": 58
+      },
+      "qualified_role_loci": {
+        "ILLUSTRATION": 410,
+        "PROSE": 1603,
+        "NEUTRAL_SHORT": 70,
+        "EXTRANEOUS": 0,
+        "OTHER": 252
+      },
+      "role_occurrences": {
+        "ILLUSTRATION": 472,
+        "PROSE": 14406,
+        "NEUTRAL_SHORT": 115,
+        "EXTRANEOUS": 0
+      },
+      "all_surface_types": 4066,
+      "cross_illustration_prose_types": 160,
+      "candidate_types": 22,
+      "candidate_complete_single_illustration_types": 13,
+      "candidate_single_spanning_multiple_illustration_types": 11
+    },
+    "PAIR": {
+      "rows": 843,
+      "qualified_rows": 843,
+      "qualified_original_types": {
+        "Cc": 1,
+        "L0": 41,
+        "La": 2,
+        "Lc": 6,
+        "Lf": 69,
+        "Ln": 10,
+        "Ls": 51,
+        "Lt": 14,
+        "Lz": 115,
+        "P0": 432,
+        "P1": 6,
+        "Pb": 33,
+        "Pc": 5,
+        "Pr": 3,
+        "Pt": 4,
+        "Ri": 32,
+        "Ro": 19
+      },
+      "qualified_role_loci": {
+        "ILLUSTRATION": 267,
+        "PROSE": 438,
+        "NEUTRAL_SHORT": 41,
+        "EXTRANEOUS": 0,
+        "OTHER": 97
+      },
+      "role_occurrences": {
+        "ILLUSTRATION": 280,
+        "PROSE": 3392,
+        "NEUTRAL_SHORT": 56,
+        "EXTRANEOUS": 0
+      },
+      "all_surface_types": 1483,
+      "cross_illustration_prose_types": 71,
+      "candidate_types": 6,
+      "candidate_complete_single_illustration_types": 6,
+      "candidate_single_spanning_multiple_illustration_types": 4
+    }
+  },
+  "reused_exact_E368_pairing": true,
+  "outcome_informed_corrective_role_view": true,
+  "old_E368_results_unchanged": true,
+  "no_semantic_or_intrinsic_unit_identity": true
+}

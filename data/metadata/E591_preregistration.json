@@ -1,0 +1,62 @@
+{
+  "frozen_utc": "2026-10-14T19:10:14.934650+00:00",
+  "before_image_GETs_or_views": true,
+  "bindings": {
+    "experiments/E591_FIXED_HISTORICAL_LEAF_READINESS_PROTOCOL.md": "67999f1d87cb99e5e86d6c6f26ad7e8ea206b844fea24579574fce74ea041c18",
+    "tools/register_E591_historical_leaves.py": "a90908232af4b20e85cdfc0169f30d8598eb372626b211cb35a21662acda4e9d",
+    "tools/acquire_E591_historical_leaves.py": "fea95fa046dce6adecf974f46b9562b5fe283782597698f5d008a92d3e1c7dc0",
+    "tools/freeze_E591_historical_leaves.py": "03590ef20b94d6fc48aa0fe8ba5716b21ae7bd069e0ca43b4281a79b3c758c4e",
+    "tools/verify_E591_historical_leaves.py": "b3c09eb562c37f4f2d63ec7aa1f0654b18136c8af93636a7c11612d655c2f4ba",
+    "results/LR065/v1/manifest_metadata_summary.json": "365640c0996a3545dbd776a6b3740d9d38c7b5f638b149517e0f9791ddf4e0ed",
+    "results/LR065/v1/independent_complete_trace_audit.json": "706a79450a6cb11816b6bf8e9e0915af66577a830674babb87946fc22a770988",
+    "results/LR065/retention_validation.json": "7d666d8be19610c43544ca4aadc6aaf637cfe0e0a7ac066b7fbad109a4371487",
+    "literature/raw/LR065/object_0_manifest.body": "81d51c9785d75fd78c8c81a8e3b23c02694ba498d28ceab5eff2e5f8c2770eb2",
+    "literature/raw/LR065/object_1_manifest.body": "dd6b4f141d0655f1d2f1147d1497353f6401b97b82f913cd51295433071540b3",
+    "reports/LR057_HISTORICAL_INDIC_METADATA_COMPARATORS_REPORT.md": "21aa7bbbb23a66768c28f513b22448347b2e3f7d21e7634fc21e00a03ed85633"
+  },
+  "sources": [
+    {
+      "source_index": 0,
+      "object_id": "2b276db3-7815-4ec3-b3a4-e3cdf7058621",
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/12d7922f-ef8d-4f3b-86f9-2faf0bd2cb87.json",
+      "label": {
+        "en": [
+          "fol. 2r"
+        ]
+      },
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/image/12d7922f-ef8d-4f3b-86f9-2faf0bd2cb87/full/max/0/default.jpg",
+      "width": 8213,
+      "height": 7400,
+      "source_manifest_path": "literature/raw/LR065/object_0_manifest.body",
+      "canvas_path": [
+        "items",
+        10
+      ]
+    },
+    {
+      "source_index": 1,
+      "object_id": "f6e2a7fa-dba5-44fc-accb-3d376ea29106",
+      "canvas_id": "https://iiif.bodleian.ox.ac.uk/iiif/canvas/f0c1a23b-1eb2-4b2f-a8b8-903f833c8dcb.json",
+      "label": {
+        "en": [
+          "1r"
+        ]
+      },
+      "url": "https://iiif.bodleian.ox.ac.uk/iiif/image/f0c1a23b-1eb2-4b2f-a8b8-903f833c8dcb/full/max/0/default.jpg",
+      "width": 11096,
+      "height": 6756,
+      "source_manifest_path": "literature/raw/LR065/object_1_manifest.body",
+      "canvas_path": [
+        "items",
+        0
+      ]
+    }
+  ],
+  "max_bytes_per_image": 33554432,
+  "preview_box": [
+    1800,
+    1800
+  ],
+  "manual_views_max": 4,
+  "no_native_pixels": true
+}

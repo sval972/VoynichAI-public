@@ -1,0 +1,14 @@
+{
+  "outputs": 1504,
+  "strata": 64,
+  "categories": {
+    "inconclusive_tie": 360,
+    "score_defect": 1128,
+    "search_defect": 16
+  },
+  "truth_majority_certificates": 0,
+  "primary_score_defect_each_matching_source_version": true,
+  "all_consistency_conditions": true,
+  "adaptive_fixed_E212_FIT_only": true,
+  "not_original_encoder_likelihood_or_semantic_confidence": true
+}

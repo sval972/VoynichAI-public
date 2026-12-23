@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-17T06:17:46.740559+00:00",
+  "status": "PASS",
+  "P0": "PASS_SCOPED_CORRECTNESS_AND_PROVENANCE",
+  "P1": "NOT_READY",
+  "P2": "NOT_READY",
+  "checked_bindings": 30,
+  "HTTP_status": null,
+  "retained_bytes": 0,
+  "source_free_policy_cases": 25,
+  "source_free_transport_cases": 15,
+  "failed_pre_request_helper_version_preserved": true,
+  "ordinary_GET_attempts": 1,
+  "target_pointer_requests": 0,
+  "views": 0,
+  "producer_imports": false,
+  "scope_closed": true,
+  "no_native_or_protected_body": true,
+  "limits": "Shared HTMLParser/urlsplit/runtime assumptions; static link text not CSS-rendered truth; no target bytes or historical/physical reading certification"
+}

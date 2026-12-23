@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-25T00:28:01.780107+00:00",
+  "verifier_sha256": "492f78ef7c9f6cb38318eb5cccdf35492030cbab7a6617e33eca35e9a7db0130",
+  "job_verifier_sha256": "c9fe79b8074c8fffc33890bfb6a069ac00d2d7bc058792e695d703bf0e2f131a",
+  "replay_sha256": "d45cc5c38caa46801dbed3e44f6484e382e4f6b28904428b59d25a364ebf6ee3",
+  "tests": 36,
+  "prior_unique_hash_checks": 3012,
+  "token_ids": 20000,
+  "candidate_keys": 36,
+  "prediction_rows": 180000,
+  "prediction_checks_including_blocks": 360000,
+  "block_rows": 360,
+  "search_starts": 32,
+  "replay": {
+    "proposals": 1600000,
+    "greedy": 10902,
+    "accepted": 527949,
+    "bag_types": 24372,
+    "rejected_draws": 363942
+  },
+  "main_holdout_used": false
+}

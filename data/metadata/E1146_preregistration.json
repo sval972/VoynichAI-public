@@ -1,0 +1,41 @@
+{
+  "utc": "2026-10-31T18:24:49.868885+00:00",
+  "before_retrieval_or_pixels": true,
+  "source_page": "f103r",
+  "source_group": "f103",
+  "split": "TRAIN",
+  "url": "https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg",
+  "expected_dimensions": [
+    2688,
+    3805
+  ],
+  "request_attempt_cap": 2,
+  "request_seconds": 30,
+  "entity_cap": 8388608,
+  "derived_cap": 33554432,
+  "navigation_views": 1,
+  "original_pixel_windows": 10,
+  "paragraph": "topmost eligible,first5physicalrows",
+  "gap_fraction": 0.05,
+  "spare_fraction": 0.01,
+  "min_uncertainty_pixels": 6,
+  "required_clear_fits": 2,
+  "source_SHA_unknown": true,
+  "f105r_acquisition_authorized": false,
+  "protected_reads_authorized": false,
+  "bindings": {
+    "experiments/20261031_CYCLE10_PHYSICAL_WRAP_DECISION.md": "45e98692fb411071d6b8124b271ba092b4c2dd25457768aa4d3991325cf50b9d",
+    "experiments/E1146_PHYSICAL_WRAP_FEASIBILITY_PROTOCOL.md": "7d71e8430616212bde5bc45f09e27536ec2995f587ba0fcab5c4632a18a3af5f",
+    "tools/prepare_E1146.py": "2cfc07a8c2812b3b1ab9a79135051b4f1b6cc638448a31022d6cfeb995a18680",
+    "data/metadata/E1146_f103r_source_history.json": "13e55488267be30de8f2de3976e047b7aa15b0de5576931b3eaa65f0330e7b6d",
+    "data/metadata/E1146_f105r_source_history.json": "86a31a3f57d1b27f4dedf85929c9767ff148e1e15195bd8af5406bc2882b5ad5",
+    "data/metadata/yale_canvases.json": "502adcf4c277b8269c779166290a34baf1376866f57e15165c08377aa3c518f5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "reports/LR106_CORRIDOR_PRIOR_ART_REPORT.md": "fe10d36c85d63c4fa71d16391444ad1826c53d6c9e685678cb1d3b6a833039c2",
+    "reports/E740_CORRIDOR_STATIC_METHODS_REPORT.md": "5ff4ee7381d6fb232a78fc5e0d53268cd0f46cddefc4b9f65e6e163de81fdfdf",
+    "reports/E741_TRAIN_GRAPHIC_GAP_SUPPORT_REPORT.md": "c9c8549470023f70395ed3243d8191d5626c208172e378492f848441e5d12889",
+    "reports/E1130_F78R_PHYSICAL_REPORT.md": "cb47e59158d8d1d2fc0b7e1c94b3dcfb48d4ab2a673e66271c0a5de27cc000f1",
+    "reports/E1145_WORD_WRAP_POSITION_REPORT.md": "ae0059b40ba2b258699a8e944c0692b600bab76e7966dcff6c27146a80a7d3cd",
+    "results/E1145/manifest.json": "47748e1f68b671db2907c6400d6721735e8507b20baa81de64a95172df63d7cd"
+  }
+}

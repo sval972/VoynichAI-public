@@ -1,0 +1,32 @@
+{
+  "bindings": {
+    "data/metadata/E1387_exposure_and_closure.json": "cf579915f59a932c9123a94d1656674abc5ea928503e12f865292f30b54223cc",
+    "data/metadata/E1388_exposure_and_closure.json": "baaec6df463c38c78c15dfdecb915e847d1b0bc45bb59859b6c28c273e11b202",
+    "data/metadata/E1389_exposure_and_closure.json": "dcd99f563a36261f46b18db166368aecbd6679bb62259d25ae6313b89b774eec",
+    "experiments/E1390_SAME_SIZE_JUNCTION_POOLS_PROTOCOL.md": "524c19de711412820b7bd0198e33f75e9547906f9ec5c4119650b2eb1258fd64",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1387.py": "2f7ea3fa5891309efa5383aae8cbaa42a464afa83ea7b3631fce70a031f87e6c",
+    "tools/E1388.py": "69d99d734c97a3eccce83f39ef87b2b3804e118c59e1411279130bf8286f3a24",
+    "tools/E1389.py": "f36ccf8ea4ed2e9e839adbba382686f8d6520838c6ce789ae4979eba54b49062",
+    "tools/E1390.py": "cc29d6743adb640944b9cacb38c94d826f9429c6179c118d610e8dcafedb6c12"
+  },
+  "lane": "derived TRAIN same-size Currier opening pools",
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1387/auditor.json.gz": "bfb9c1ebcff939f3f89e1517eeac62c1cc8e37620881fe6945fc562700d913e5",
+      "results/E1388/auditor.json.gz": "76cd8bcbb7e0095d6634ad5719f1d0d0fadea7a5fcd624f26e9286c4b4126327",
+      "results/E1389/auditor.json.gz": "f4212c41396d1942023d44c806cc66621aaf3b5867420fc90834f7eef43f4069"
+    },
+    "producer": {
+      "results/E1387/producer.json.gz": "6f401c75dfbba8e76a7e7fe4a06004a0f888c727bee2216c702425a7211fb6d3",
+      "results/E1388/producer.json.gz": "008db3fcb270f93a3ca1bdfb24f0760caf9089718da9b1cb9df238f4d005d93a",
+      "results/E1389/producer.json.gz": "c8abb1937ab1dd8f149ed5b7c3525ebb32e85c6f1e9a0c8f73d8c9f2a213360d"
+    }
+  },
+  "study": "E1390",
+  "wall_seconds_per_phase": 90
+}

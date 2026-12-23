@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-10-14T06:30:49.155251+00:00",
+  "bindings": {
+    "experiments/E526_ARCHIVE_SCHEMA_READINESS_PROTOCOL.md": "539086b549bbc44cd72117c6ca9d5dc5dba29a9bb13bfd2712b10ce4072d1f1b",
+    "tools/register_E526_schema.py": "d1ca660778578649591674402c5775d8d58d161db6ac11e2a24b2fc7ce932e50",
+    "tools/run_E526_schema.py": "951ef0ecf2be9c38fb1b6e6aeee7ac30fd6ce1a67cdfcca19975cdcc2e0166d6",
+    "tools/verify_E526_schema.py": "7f3d71844f0481cc25574fdb8ed28d41e7932cef266ddcb13ff4cbbbb81b6954",
+    "src/corpus/archive_schema_guard.py": "26a366da15052ed65c40c86a61a65e61c7fd5ccb4c1e48efeecfe129553653e9",
+    "tests/test_archive_schema_guard.py": "7c27eb6d456fa4f3326853b0c64ddf407ab50447a8dbb274a6ae36b9aa96fb80",
+    "literature/raw/LR060/zenodo_record_18827108.json": "709425243cca8697cfabee6e6781b8772ea7ff110d99da548abd9d1bd0d2b518",
+    "literature/raw/LR060/README.md": "ca3b016fa251971945cd78833339d85c2549debb22bdfd2c224e7dd41ee73af3",
+    "results/LR060/retention_validation.json": "87d53eb85b329d315a55b88c8040edd8d04536ebc94b2e1d9ca7d774f87cc1ab",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "file": {
+    "id": "92d5b334-d09e-4dc6-aeda-47ceeb488656",
+    "key": "archetype-voynich-palaeography-project.tar.gz",
+    "size": 2324622,
+    "checksum": "md5:9b19b4ebe0384bb78c440e64a23e90ff",
+    "links": {
+      "self": "https://zenodo.org/api/records/18827108/files/archetype-voynich-palaeography-project.tar.gz/content"
+    }
+  },
+  "maximum_seconds": 120,
+  "maximum_members": 2000,
+  "maximum_declared_bytes": 134217728,
+  "maximum_schema_prefix_bytes": 524288,
+  "no_native_values": true
+}

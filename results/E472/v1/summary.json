@@ -1,0 +1,39 @@
+{
+  "status": "pass",
+  "cases": [
+    {
+      "name": "identity",
+      "outcome": "pass",
+      "maximum_analytic_error": 0.0
+    },
+    {
+      "name": "quarter_turn",
+      "outcome": "pass",
+      "maximum_analytic_error": 0.0
+    },
+    {
+      "name": "oblique",
+      "outcome": "pass",
+      "maximum_analytic_error": 2.842170943040401e-14
+    },
+    {
+      "name": "reverse",
+      "outcome": "pass",
+      "maximum_analytic_error": 0.0
+    },
+    {
+      "name": "outside",
+      "outcome": "refuse",
+      "reason": "Sampling rectangle reaches outside pixel-center support"
+    },
+    {
+      "name": "degenerate",
+      "outcome": "refuse",
+      "reason": "Expected orthonormal sampling axes"
+    }
+  ],
+  "fixtures": 8,
+  "manual_views": 0,
+  "native_values": false,
+  "body_seconds": 0.4891006000107154
+}

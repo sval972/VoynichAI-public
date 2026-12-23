@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-15T21:47:56.022983+00:00",
+  "bindings": {
+    "experiments/E690_SOURCE_BOUNDARY_STRESS_PROTOCOL.md": "df19592fa5aac5b1c4436a4a2ea6521ed3905062fc27bfe3d63225bd451d6688",
+    "tools/register_E690_boundary_stress.py": "4235dbe2552f778284a5d99ae794eed8e7c87fec6690b3d91083d9becb83304c",
+    "results/E689/report_artifact_manifest.json": "59ef7f915c9301d58d8c9017e5305717f9701e538a7585acd1ef8a2e83ab49c7",
+    "results/E689/v1/INPUT/all_role_questions.jsonl.gz": "6e5bb118d38d53363e7932becbfb9c1fa4860bc55a3f9122c69a8298107dc9f4",
+    "results/E689/v1/INPUT/all_word_union_questions.json": "3b835ec5b5c451c22cad1773bb31a399970b7138132cf511db0ae402ce18e1e2",
+    "results/E689/v1/ANALYSIS/all_word_unions.json": "c8be25cbc10c898eb970e520aca8f1dd60425a5b3317c2ab03df0c82d16f34f4",
+    "results/E689/v1/INPUT/all_targets_copy.json": "a3d647c23843e634a704ac371f30e0763d1c386ec5452c6b3de95822aff3995d",
+    "results/E651/v1/SOURCE/all_spans.jsonl.gz": "9952888047c0c3341e857beb721405cccd9ee23298cd5825184663ad7235597f",
+    "results/E653/v1/SOURCE/all_word_projection_ledger.jsonl.gz": "da1c9dafeb88f3c38f56293f0f32586e979a870b8ba3e57f9c2dcb0457981705",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862",
+    "results/E651/v1/SOURCE/summary.json": "839edd3ae53c9aa9193d57044d09cd658c9edc419b143d4bb664c0c4d839ccc5",
+    "tools/E689_independent_nullable.py": "d162ec51b22a93fe5214aec8c023f9637d4d03da7c317538294f4b0fb339e6e5"
+  },
+  "before_new_source_runs_or_window_statistics": true,
+  "source_role": "EXTERNAL_DEVELOPMENT_ENTIRE_WORK",
+  "projection": "Existing E653 literal-unchanged AR_LETTERS",
+  "vocabulary_view": "MED_AR_LETTERS_FULL_V1",
+  "strata": [
+    "WHOLE_WORD",
+    "INTRA_WORD_FRAGMENT",
+    "WHITESPACE_CROSSING"
+  ],
+  "qualification_cases": 1024,
+  "seed": 690,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E690_STOP_AFTER_CURRENT_RUN",
+  "not_a_new_native_dictionary_or_key_search": true
+}

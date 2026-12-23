@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-25T00:52:22.260049+00:00",
+  "verifier_sha256": "f5a4356cc1368ab083572c9ddb4fd5649cd08c3518ed0ff14d330c5f6a385231",
+  "prior_unique_hash_checks": 3501,
+  "numeric_selectors": 147,
+  "tables": 5,
+  "manuscript_pdf_text_checks": 90,
+  "pdf_pages": 7,
+  "source_papers": 5,
+  "documentary_anchors": 11,
+  "new_corpus_computation": false,
+  "visual_qa": "pass"
+}

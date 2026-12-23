@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "verifier_sha256": "6828f9cfe012ffe7b01fd5e75d654fb1bec1e5bb5089f3a0dcce1a573432628c",
+  "fixture_tests": 45,
+  "exhaustive_smallword_subset_cases": 2904,
+  "reference_only_members": 388,
+  "encoded_role_feature_cases": 3880,
+  "scalar_scores_verified": 2258160,
+  "configuration_summaries_verified": 15,
+  "paired_comparisons_verified": 12,
+  "maximum_scalar_difference": 3.635980405647388e-15,
+  "bit_exact_length_matrices": 5,
+  "independent_codepoint_segmentation_encoding_integer_counts": true,
+  "all_source_selections_and_role_ranges_exact": true,
+  "prior_unique_hash_checks": 16231,
+  "CAL_FINAL_native_used": false,
+  "seconds": 93.9489358000028
+}

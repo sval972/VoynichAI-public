@@ -1,0 +1,285 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "name": "owned_new_pointer",
+      "ready": true,
+      "selected": "https://www.unifr.ch/inf/hisdb.html",
+      "pass_": true
+    },
+    {
+      "name": "first_order",
+      "ready": true,
+      "selected": "https://www.unifr.ch/inf/hisdb.html",
+      "pass_": true
+    },
+    {
+      "name": "dedup",
+      "ready": true,
+      "selected": "https://www.unifr.ch/inf/hisdb.html",
+      "pass_": true
+    },
+    {
+      "name": "empty",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "normal_error",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "old_closed",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "old_slash",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "old_then_new",
+      "ready": true,
+      "selected": "https://www.unifr.ch/inf/hisdb.html",
+      "pass_": true
+    },
+    {
+      "name": "exception",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "content_blocks",
+      "ready": true,
+      "selected": "https://www.unifr.ch/inf/hisdb.html",
+      "pass_": true
+    },
+    {
+      "name": "canonical_json",
+      "ready": true,
+      "selected": "https://www.unifr.ch/inf/hisdb.html",
+      "pass_": true
+    },
+    {
+      "name": "wrong_domain",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "http",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "no_name",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "query",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "fragment",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "percent",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "colon_suffix",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "semicolon_suffix",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "at_suffix",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "backslash_suffix",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "too_long_path",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "bad_label",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "long_label",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "credentials",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "port",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "bad_prefix",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "query_nested",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "encoded_slashes",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "subdomains",
+      "ready": true,
+      "selected": "https://a.b.unifr.ch/hisdb/v1",
+      "pass_": true
+    },
+    {
+      "name": "case_path",
+      "ready": true,
+      "selected": "https://unifr.ch/DIVA-HisDB",
+      "pass_": true
+    },
+    {
+      "name": "remainder",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "cut_pointer",
+      "ready": true,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "full_end",
+      "ready": true,
+      "selected": "https://www.unifr.ch/inf/hisdb.html",
+      "pass_": true
+    },
+    {
+      "name": "five_candidates",
+      "ready": true,
+      "selected": "https://www.unifr.ch/inf/hisdb.html0",
+      "pass_": true
+    },
+    {
+      "name": "six_candidates",
+      "ready": false,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "twentyone_occurrences",
+      "ready": false,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "index",
+      "ready": false,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "bool_index",
+      "ready": false,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "wrong_args",
+      "ready": false,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "bool_flag",
+      "ready": false,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "backwards",
+      "ready": false,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "nonUTC",
+      "ready": false,
+      "selected": null,
+      "pass_": true
+    },
+    {
+      "name": "cap",
+      "ready": false,
+      "selected": null,
+      "pass_": true
+    }
+  ],
+  "owned_synthetic_only": true,
+  "network_requests": 0,
+  "fresh_entry_cases": [
+    "producer/good",
+    "reference/good",
+    "producer/empty",
+    "reference/empty",
+    "producer/refusal",
+    "reference/refusal"
+  ],
+  "owned_controls": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "complete_refusal_and_positive_negative_entries_qualified": true
+}

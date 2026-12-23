@@ -1,0 +1,39 @@
+{
+  "utc": "2026-10-19T10:46:01.266661+00:00",
+  "before_implementation_or_requests": true,
+  "URLs": [
+    "https://archive.org/download/botanicalmagazi00unkngoog/botanicalmagazi00unkngoog.pdf",
+    "https://archive.org/download/botanicalmagazi00unkngoog/botanicalmagazi00unkngoog_scandata.xml"
+  ],
+  "max_assets": 2,
+  "max_GETs": 6,
+  "max_checked_redirects_per_asset": 2,
+  "expected_sizes": [
+    4008040,
+    68828
+  ],
+  "expected_MD5": [
+    "2483765bcc14ddb9b1d9b1ea7649504c",
+    "02afbdedd83e58e86ec35ccb86106100"
+  ],
+  "expected_SHA1": [
+    "5997d23c33e83cd2efcaeb2f0a84a4bf8ffd3f1a",
+    "ce7f16a340155fd1dfaf5a6dcfdbb95890d57392"
+  ],
+  "display_cap": 8192,
+  "no_document_parse_text_pixels_model_or_native": true,
+  "bindings": {
+    "experiments/E850_BOTANICAL_PDF_SCANDATA_BYTE_ACQUISITION_PROTOCOL.md": "a17e9b9a63128ea426a1fc2a26a26797c5b9362733ec603166f0ec0cf955dbb6",
+    "tools/register_E850.py": "1050aaa2456048f77eada02b6b9d2dba9305a9d0e0523033cc63f358174e762d",
+    "data/metadata/E850_PDF_history_lookup.json": "8aaf692e268cb44089476b8dfe7f786ee68cbb483af2ec7b6d4f2c111ad5560d",
+    "data/metadata/E850_scandata_history_lookup.json": "dde19e1829b9f9c4622a46a4d6a241b3f5a02837cf866e992e7d318c52bf9687",
+    "reports/LR160_SELECTED_BOTANICAL_ITEM_METADATA_REPORT.md": "7b72e48c8671379e4a51106950e626658cea91dfba5964825c6bcac4bcdcdd60",
+    "results/LR160/v1/independent_audit.json": "ae3fd978b4f6b17b9c697915fcbd23a67d90dcb1550ad00783de7b01dd427480",
+    "results/LR160/report_artifact_manifest.json": "a6d9143b0b4064636980f542716ea42a50732c589e3bcd8dca83c82b347cd5c7",
+    "data/metadata/LR160_exposure_log.json": "e8299c283e0a3140490efcd8f722197c553b32b58edb17e5c2054e604604f44e",
+    "reports/LR159_BOTANICAL_PLATE_CATALOGUE_SEED_REPORT.md": "a0005ecfafd83e4e3593857b91106af50f0f91c172de70d120add933edcd06da",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29"
+  }
+}

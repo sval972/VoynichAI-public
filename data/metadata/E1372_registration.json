@@ -1,0 +1,22 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1371_exposure_and_closure.json": "e6b23ed715c9de3e2340698dd274b5138d9a64028cdac29214897edff35678ec",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1372_PROJECTED_FAMILY_GENERATION_PROTOCOL.md": "3885825dbe0febdbc246d8162193d620528517cccbee34bba842c9872a71b4e8",
+    "tools/E1367.py": "c28c1e86521e5f5ee298d6ccc9442aecb92c2c2ed05dfe45ad4ba29185e7e0ae",
+    "tools/E1368.py": "1403ce75c0304d235861dab57e1ffa8e075552b45b3a046f9e881a51b156b18c",
+    "tools/E1371.py": "b95cc4301271bc019f2496819320d593836a5baacc1db121016e205043eb4fea",
+    "tools/E1372.py": "74c67e188bdff03968da98e234878b9596e69fd99541c78daf65c1053e26a60c"
+  },
+  "lane": "adaptive TRAIN projected generation calibration",
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+    "results/E1371/producer.json.gz": "3b4597299d24c9c0445707d6987272044d9b48d23d6801722878f88f76bc4be2"
+  },
+  "study": "E1372",
+  "wall_seconds_per_phase": 180
+}

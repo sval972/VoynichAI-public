@@ -1,0 +1,13 @@
+# E041 design — Observe terminal edits through unchanged emission
+
+Not yet a frozen execution protocol. Follow E039 static source audit and E040 fixed-output terminal inventory. First assess instrumentation feasibility against the pinned E026 restricted build. Keep E029 prefix lineage distinct; do not silently combine studies.
+
+Question: which line-budget terminal lookup events lead to accepted spellings, and which of those are physically last in their emitted line? Separate original lookup, additional shortening, rejection, accepted position and later line continuation. Endings alone cannot answer this.
+
+Before execution, freeze a small observation-only sidecar trace for exactly E026 seeds19/55. Use stable loop/event indices and original string snapshots; never alter GlyphGroup equality, hash, collection iteration, random draws or proposal decisions. Prefer recording inline primitive snapshots at the actual trim and append branches, with emitted group indices and a final line-complete event. Record every attempted trim including unchanged lookups and rejected groups; separate direct terminal substitutions from other routes to an m ending. Fail closed on ambiguous linkage. Preserve original parent candidate and proposed-list indices when available. No new seed search or altered rules.
+
+Require byte-identical generated text and generated-only hashes to E026 for both seeds, plus an independent replay or suitable trace-disabled control. Source substitutions and logging must be reviewed before running. A short local CPU run is expected from E026 history, but estimate resources first and notify the user if unexpectedly long. Cap trace growth and preserve failed equivalence runs in versioned directories. No optional dictionaries or original full-manuscript source tables.
+
+Predefine counts: trim attempts, mapped lookups by input/output pair, lookup survival through shortening, rejection, accepted final/nonfinal status, m-ending emitted words with directly observed lookup ancestry versus other/unresolved origins. Do not infer a no-rule counterfactual from a trace. Determine whether copying ancestry can be excluded from the first study; direct-event attribution may be sufficient and easier to validate. Never label untraced copied history as no causal influence.
+
+Independent checks should reconstruct emitted lines from trace events, verify stable event and positional linkage, test multi-group proposals, exact-fit separator overshoot, rejected trims and later continuation. Preserve all discrepancies; no partial trace reported as a complete census. Compare no new native cohort. A later intervention or historically faithful final-form corpus is a separate registered study. Every report needs a plain-language explanation.

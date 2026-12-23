@@ -1,0 +1,10 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# LR051 — Period handwritten Indic comparator availability
+
+Metadata-only source curation registered before search. H012is an untested visual joining/composition clue, not language/origin claim. Prefer institutional digitized manuscripts with explicit script and date near1250–1650, source image access and identifier/rights/citation. Keep modern printed-font illustrations as engineering controls only, not substitutes for period handwriting. Retain existing known medieval European material as comparison controls; metadata/date/script labels do not certify comparable genre, hand or physical units.
+
+At most4primary-oriented queries,6substantivecatalog/document opens and4finds, plus2ordinarypublicmetadataJSONGETs<=1MiBif needed. Queries fixed: `site.cudl.lib.cam.ac.uk Sanskrit Devanagari fifteenth century manuscript`; `site.library.upenn.edu Sanskrit Nagari manuscript fifteenth century digitized`; `site.bl.uk Sanskrit Devanagari manuscript fifteenth century digitised`; `site.gallica.bnf.fr sanscrit devanagari quinzieme manuscrit`. No search for pleasing individual glyphs or matching native words. Select at most2source records: first search-ranked institutional candidate with explicit eligible date/script and digitization; an optional different script/source if equally documented. Fail/UNKNOWNif metadata missing rather than replacing with undatedfont.
+
+No manuscript pixels, full image downloads, OCR/model, source transcription extraction, native/protected/class/token values or new angle convention. Catalog/title/language/date/shelfmark/rights/links permitted; incidental page examples retained as primed documentation, not fresh semantic anchors. No embedded script execution/auth/contact/provisioning. Preserve full web arguments/results; provider representation hashes are not original HTTP/image hashes. Source-derived paraphrases<=120words per new primarysource, quotes0. If reliable dated candidates available, later exact bounded image acquisition and known-shape controls need separate protocols.
+

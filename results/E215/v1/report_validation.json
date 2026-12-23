@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "report_sha256": "a1c96848408203df31f2983d3b29cb592b88e0f839713587029899de7c6ce3a5",
+  "writer_sha256": "56d26afe47453bada746f1c9f55f4d2393e297284a59cf37150a760f89e95406",
+  "numeric_facts": {
+    "fixtures": 20,
+    "cases": 2907,
+    "disabled": 969,
+    "positive_paths": 30951,
+    "long": [
+      100,
+      500
+    ],
+    "gates": 6
+  },
+  "plain_language": true,
+  "long_best_fields_not_independent_claim": true
+}

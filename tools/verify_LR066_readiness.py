@@ -1,0 +1,7 @@
+from pathlib import Path
+import sys,json
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+for p in ['data/metadata/LR066_preregistration.json','data/metadata/LR066_output_freeze.json']:verify_bindings(load(p)['bindings'])
+out=Path('results/LR066/v1');ledger=load(out/'request_ledger.json');decision=load(out/'documentary_role_decision.json');p=load('data/metadata/LR066_preregistration.json');assert len(ledger)==p['max_page_opens']==2 and ledger[0]['url']==p['first_url'] and ledger[1]['url']==p['fallback_second_url'];texts=[json.dumps(load(r['snapshot'])) for r in ledger];assert 'not accessible' in texts[0] and 'Timeout' in texts[1];assert decision['status']=='NOT_READY_SOURCE_ACCESS' and all(decision[k] is None for k in ['selected_leaf','supporting_primary_text_clause','manifest_canvas_match']) and decision['page_open_attempts']==2 and decision['image_requests']==decision['manual_views']==0;assert decision['E593_original_ornament_and_exhausted_budget_unchanged'] and decision['H012_native_comparison_still_untested'];dump(out/'independent_readiness_budget_audit.json',dict(status='pass_preserved_source_access_failure',P1=True,P2=True,P3=True,P4=True,role_admission='NOT_READY',page_opens=2,images=0,views=0,no_new_leaf_or_language_claim=True));print(dict(status='AUDITED_SOURCE_ACCESS_NOT_READY'))

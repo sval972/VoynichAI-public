@@ -1,0 +1,40 @@
+{
+  "frozen_utc": "2026-10-05T03:52:13.109333+00:00",
+  "protocol": "experiments/E301_historical_open_resource_protocol.md",
+  "sha256": "7503e22166767418c8aafc8e2c777663d9de634afc36b11905eaefa0a60af717",
+  "code": {
+    "tools/E301_control_spec.py": "3c7a9e00d965a6c647e7cad6903a3093a7fef73358e13bc5debec302917b5c0a",
+    "tools/E301_fixed_word_reference.py": "b4108fc6500c0409eddae6eb45a8e617c37e3f961fcbe27d4c808b29192fffc0",
+    "tools/run_E301_historical_open_resource.py": "4e67e2a6605859e5a7f885d69d53497ac9e6c3c49c73e7236572feebfa08e3f6",
+    "tools/register_E301_historical_open_resource.py": "1cf063faf9682459291e50f2edf311c54626dc91f89a937eddba006a248cee80"
+  },
+  "inputs": {
+    "src/statistics/reverse_open_spelling_evidence.py": "1966c8b0b89efe5fcc6989302e5582db361de125ace16b52f9ec5b4d678e2f23",
+    "src/statistics/shared_growth_reverse_evidence.py": "aba361e9e3c3a662a0679c081eb5f6cf33dbc059b0b246fec3e43e15140b9d97",
+    "src/statistics/open_vocabulary_channel_decoder.py": "00441e28095c9f3a574817ea00e1d24b276ed9d169bf9767975f78b59b7c9594",
+    "tools/E295_forward_reference.py": "557530212f0a3ced42221ecb6e9f07c076e967c0892e183ae9e4d16fb1b42faf",
+    "tools/E285_control_spec.py": "d4a0f7a4957fda3867933a42b7c6eb35420d615b238bc94779d5ec890b8e1500",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E300/report_artifact_manifest.json": "1cbdef32acecaa6b63dcc7112885f7252eaabfa7a17a9aa9df05b426d5e9aad7",
+    "results/E269/v1/canonical_source_models.jsonl.gz": "e1d3aebe9a0a27f5bb93d0622166f636ef2c9c3e701f7348009999ac46ac457a",
+    "results/E280/v1/fold_lexicons.jsonl.gz": "832799ad8444a14261f653dd404a05752cf656e841d3b5894e023aef64a0ec75",
+    "results/E280/v1/candidate_rows.jsonl.gz": "0b5093afae28a3e641f6afcda1be69077c16ba3c2bb899fbf27f07989d6da250",
+    "results/E291/v1/rule_inventories.jsonl.gz": "22ba944d055443b5b7010990e204766598324357baa5f5d95240234a222ab317",
+    "data/metadata/E301_study_input.json": "45bfe50b82089fa367cf34cdbb2ffaee57b73809645afe77761168a584ddeac2"
+  },
+  "python": "3.12.14",
+  "before_reference_tests_and_probability_resource_outcomes": true,
+  "cases": 12,
+  "reference_checks": 10540,
+  "per_case_seconds": 120,
+  "worker_cap_seconds": 1800,
+  "working_set_cap_bytes": 536870912,
+  "action_cap": 60000,
+  "growth_cap": 200000,
+  "source_snapshot_exactly_matches_E269": true,
+  "one_known_language_training_fold_only": true,
+  "no_fitting_targets_native_or_word_mode": true
+}

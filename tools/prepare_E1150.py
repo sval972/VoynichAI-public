@@ -1,0 +1,8 @@
+"""Register normalized noninitial-record law, no firstword or protected I/O."""
+import json,hashlib
+from pathlib import Path
+from datetime import datetime,timezone
+R=Path(__file__).resolve().parents[1]
+ps=['experiments/20261031_CYCLE11_NONINITIAL_RECORD_DECISION.md','experiments/E1150_NONINITIAL_MARGINAL_PROTOCOL.md','tools/prepare_E1150.py','results/E1122/manifest.json','results/E1124/manifest.json','results/E1128/manifest.json','results/E1129/manifest.json','results/E1142/manifest.json','results/E1149/manifest.json','results/research_cycle10/manifest.json','src/statistics/word_budget_sampling.py','src/statistics/emission_main_effect.py','tools/E1149_oracle.py','tools/E1149_io.py','tools/E1131_sampling_oracle.py','tools/E1128_count_oracle.py','src/statistics/q_prefix_validation.py','src/statistics/shared_count_transport.py','tests/test_word_budget_sampling.py']
+with (R/'data/metadata/E1150_preregistration.json').open('x',encoding='utf-8') as f:json.dump(dict(utc=datetime.now(timezone.utc).isoformat(),before_native_projection_score=True,TRAIN_only=True,newfit=False,models=['FULL_PROFILE','EMISSION_MAIN_EFFECT'],observation='noninitialtail+totalK;firstwordmarginalized',firstword_or_ybit_or_length_given=False,primary_denominator='observedtailglyphs',point_margin=.005,phase_seconds=900,audit_seconds=900,qualification_forecast_cap=750,output_cap_bytes=67108864,protected_or_image_or_source_rule_reads_authorized=False,bindings={p:hashlib.sha256((R/p).read_bytes()).hexdigest() for p in ps}),f,indent=2);f.write('\n')
+print('E1150registered before nativeprojection; firstwordintegratednotinvented')

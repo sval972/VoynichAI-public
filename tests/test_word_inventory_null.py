@@ -1,0 +1,37 @@
+import unittest
+from fractions import Fraction as F
+from src.statistics.word_inventory_null import permutation_moments as calc,category_score as score,combine_independent_moments as combine,cantelli_reference_bound as bound,encode_moments,decode_moments
+class InventoryTests(unittest.TestCase):
+    def test_empty_free(self):self.assertEqual(calc([0,0,0,0])['variance'],0)
+    def test_one_free(self):self.assertEqual(calc([0,0,0,1])['mean'],0)
+    def test_mixed_two(self):self.assertEqual(calc([0,1,1,0]),dict(mean=F(1,2),second_moment=F(1,2),variance=F(1,4)))
+    def test_fixed_two(self):self.assertEqual(calc([0,1,1,0],(1,1))['mean'],F(3,2));self.assertEqual(calc([0,1,1,0],(1,1))['variance'],F(1,4))
+    def test_all_both(self):self.assertEqual(calc([0,0,0,5])['mean'],4)
+    def test_all_both_variance(self):self.assertEqual(calc([0,0,0,5])['variance'],0)
+    def test_all_both_fixed(self):self.assertEqual(calc([0,0,0,5],(1,1))['mean'],6)
+    def test_all_neither(self):self.assertEqual(calc([5,0,0,0],(1,1))['mean'],0)
+    def test_all_start(self):self.assertEqual(calc([0,5,0,0])['mean'],0)
+    def test_all_end(self):self.assertEqual(calc([0,0,5,0])['mean'],0)
+    def test_fixed_empty(self):self.assertEqual(calc([0,0,0,0],(1,1))['mean'],1)
+    def test_fixed_one(self):self.assertEqual(calc([0,0,0,1],(1,1)),dict(mean=F(2),second_moment=F(4),variance=F(0)))
+    def test_fixed_one_start(self):self.assertEqual(calc([0,1,0,0],(1,1))['mean'],1)
+    def test_reversal(self):self.assertEqual(calc([2,3,4,1]),calc([2,4,3,1]))
+    def test_fixed_reversal(self):self.assertEqual(calc([2,3,4,1],(1,0)),calc([2,4,3,1],(0,1)))
+    def test_compound(self):r=combine([calc([0,1,1,0])]*2);self.assertEqual((r['mean'],r['variance']),(1,F(1,2)))
+    def test_score(self):self.assertEqual(score([2,1]),1)
+    def test_fixed_score(self):self.assertEqual(score([1,2],(1,1)),2)
+    def test_bound_mean(self):self.assertEqual(bound(F(1,2),F(1,4),0),1)
+    def test_bound_upper(self):self.assertEqual(bound(F(1,2),F(1,4),1),F(1,2))
+    def test_bound_lower(self):self.assertEqual(bound(F(1,2),F(1,4),0,'lower'),F(1,2))
+    def test_bound_degenerate(self):self.assertEqual(bound(F(0),F(0),1),0)
+    def test_roundtrip(self):r=calc([3,4,5,6],(1,0));self.assertEqual(decode_moments(encode_moments(r)),r)
+    def test_bad_counts(self):
+        with self.assertRaises(ValueError):calc([1,-1,0,0])
+    def test_bool_counts(self):
+        with self.assertRaises(ValueError):calc([True,0,0,0])
+    def test_bad_shape(self):
+        with self.assertRaises(ValueError):calc([0,0,1])
+    def test_bad_flags(self):
+        with self.assertRaises(ValueError):calc([0,0,0,0],(2,0))
+    def test_bad_category(self):
+        with self.assertRaises(ValueError):score([4])

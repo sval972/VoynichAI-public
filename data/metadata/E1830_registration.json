@@ -1,0 +1,15 @@
+{
+  "bindings": {
+    "data/metadata/20261108_E1830_Menota_1005_history.json": "020e568e14e1a861a340a95f0c3d5c82a23e9608b7e31dd7b5dc80559519428d",
+    "experiments/E1830_INDEPENDENT_EXPANSION_EDITION_PROTOCOL.md": "630307ea941f7c7c4e930498e0d4fe9dbefcc1c04cf8221de6b0e5127a875de4",
+    "results/E1830/owned/qualification.json": "b7449952a16302d923a012027b96a4c18b803dc4459530dcce3e246070cfb6ef",
+    "tools/E1830_catalogue.py": "ee1eab2ccee9a70a7d30535e9d5466a51632e76bb677a11121625853a75f8942"
+  },
+  "elapsed_seconds": 60,
+  "max_bytes": 1048576,
+  "protected_access": 0,
+  "redirects": false,
+  "requests": 1,
+  "socket_timeout_seconds": 25,
+  "url": "https://clarino.uib.no/korpuskel-api/rest?command=list-catalogue-documents&session-id=null&no-login=true&corpus=menota&start=0&end=9&sort-key=documentId&sort-reversed=false&filter=&doc-filter=1005"
+}

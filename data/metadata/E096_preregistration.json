@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-09-28T04:34:28.752508+00:00",
+  "protocol": "experiments/E096_decoder_synthesis_protocol_v1.md",
+  "sha256": "652b6e0c9bf9b357c59f2bd81156ea51f767973464f3ffccac333ad050cff5ad",
+  "input_hashes": {
+    "papers/decoder_controls/v0.1/manuscript.md": "4c56859146e09a9c39ad64ac119d85c4ffbbb173f9621985200df1cdab1fc063",
+    "experiments/E096_design_brief.md": "33cea4193dd15d2203a2d0f520da330d765fbf43e1da3a1fbb2df4d8b364adcb",
+    "results/E095/report_artifact_manifest.json": "32159e81c29700ed36dd2ddf2f89592a6f400277347ff96a856e3bb12e5ec069",
+    "results/E080/v1/numeric_evidence.json": "beee7779ec0095f6c36d1941f0ebde86b19dde2ce5f9c9d573099400fb2f7c3e"
+  },
+  "prior_unique_hash_checks": 5219,
+  "new_corpus_computation": false
+}

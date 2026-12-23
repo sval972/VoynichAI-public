@@ -1,0 +1,45 @@
+{
+  "frozen_utc": "2026-10-14T14:52:29.449974+00:00",
+  "before_new_label_prefixes_or_pixels": true,
+  "bindings": {
+    "experiments/E568_TWO_ADDITIONAL_RAW_LABELS_PROTOCOL.md": "950cf444555b3f1cbc5d19bb21127e15996a1f500f34be7b8ee6455efbfe281a",
+    "tools/register_E568_headers.py": "df5ec7c3fa3f471139422cfa8700cd2ec41caadd6ea85796623b701e249482bd",
+    "tools/acquire_E568_prefixes.py": "68d203dfaed9b7b2676422f781cc7afcde6a6b060953a91936a771c8ff5dae04",
+    "tools/freeze_E568_headers.py": "eeea5270d2cc533bcfe77c3c2a2561f5c0dff45c6f7383a504ac51d94171ce57",
+    "tools/verify_E568_headers.py": "484c5985b440d3c41d5563cfebaa992c572b29d631da7ceba4d76c9122a035a4",
+    "src/imaging/bounded_classic_tiff_directory.py": "bc3604741cca9905f98565871dfd1d22e43bb529301bc1fda404b8068a9b21f7",
+    "src/imaging/bounded_tiff_text_fields.py": "35173a3c7a42bb23909f7c9b370b7d0a0cd7505ad9be48ce92e236d2e3aac256",
+    "src/imaging/single_strip_u16.py": "cb5ef361806786f13e5d4efe17f9193b8231b2feb1b5355b41d1cad0641b7b2c",
+    "results/E558/observed_child_metadata.json": "21ec892aca88fb7bcbf0139e6faf001c8cd9d3a0832b802b1120d9fc64838a21",
+    "results/E559/public_file_metadata_observations.json": "7df44e583f34051d92c5897ced2004a2c25cb421a6bb2e2a28b96ca717076df7",
+    "results/LR062/retention_validation.json": "3e46b2d9846b222a9cc726068f243b1573e3ac367fcc31e5d376b6a4a930d8d3",
+    "results/E567/retention_validation.json": "b5f03ddd45f64fd119d131c18f91d541f87c23d463a7badb2b55c6ee40a21621"
+  },
+  "requests": [
+    {
+      "identity": "MB365UV_007",
+      "expected_filename": "Voynich_1r+MB365UV_007_F.tif",
+      "doc_id": "1V8-m1nJcI2mB47F470jMZI5yHupqd_cU",
+      "URL": "https://drive.usercontent.google.com/uc?id=1V8-m1nJcI2mB47F470jMZI5yHupqd_cU&export=download",
+      "URL_basis": "EXPLICIT_OBSERVED_PUBLIC_TEMPLATE_PLUS_OBSERVED_FILE_ID_NOT_NEW_LITERAL_LINK"
+    },
+    {
+      "identity": "MB940IR_012",
+      "expected_filename": "Voynich_1r+MB940IR_012_F.tif",
+      "doc_id": "1l7kSaRhEzr16tCBP04-K8BpiZozzvTrg",
+      "URL": "https://drive.usercontent.google.com/uc?id=1l7kSaRhEzr16tCBP04-K8BpiZozzvTrg&export=download",
+      "URL_basis": "EXPLICIT_OBSERVED_PUBLIC_TEMPLATE_PLUS_OBSERVED_FILE_ID_NOT_NEW_LITERAL_LINK"
+    }
+  ],
+  "max_prefix_bytes": 65536,
+  "max_prefix_seconds": 60,
+  "max_total_bytes": 134217728,
+  "max_additional_labels": 2,
+  "expected_dimensions": [
+    8176,
+    6132
+  ],
+  "fixed_target": "1603",
+  "stage_code_bindings_before_dependent_actions": true,
+  "no_replacement_or_band_expansion": true
+}

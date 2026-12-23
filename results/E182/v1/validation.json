@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T23:37:14.840506+00:00",
+  "verifier_sha256": "a52abcaaca2c23a2b5594ccf0ed8c1ec664bdc4211531fdf14b1b143e266b75e",
+  "fixture_tests": 43,
+  "views_verified": 6,
+  "distinct_fingerprints": 4,
+  "allocations_independently_verified": 2388,
+  "maximum_score_difference": 2.9103830456733704e-11,
+  "maximum_base_invariance_difference": 0.0,
+  "prior_unique_hash_checks": 13769,
+  "TRAIN_archive_only": true,
+  "held_out_text_parsed": false,
+  "model_fitting": false
+}

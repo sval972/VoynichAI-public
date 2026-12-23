@@ -1,0 +1,780 @@
+{
+ "IT": {
+  "attrition": {
+   "gap": 136,
+   "kept": 870,
+   "multiple marks": 211,
+   "no mark": 754,
+   "placement": 352,
+   "short interior": 56
+  },
+  "counts": {
+   "all-both": {
+    "largest_mark": 4,
+    "largest_sheet": 109,
+    "marks": 332,
+    "roles": {
+     "across": {
+      "ending": 202,
+      "intact": 6642,
+      "left_intact": 869,
+      "lost": 5,
+      "opening": 223,
+      "right_intact": 868,
+      "width": 8387
+     },
+     "center": {
+      "ending": 261,
+      "intact": 6219,
+      "left_intact": 869,
+      "lost": 4,
+      "opening": 271,
+      "right_intact": 868,
+      "width": 7963
+     },
+     "same": {
+      "ending": 163,
+      "intact": 6527,
+      "left_intact": 868,
+      "lost": 7,
+      "opening": 179,
+      "right_intact": 868,
+      "width": 8274
+     }
+    },
+    "rows": 1556,
+    "scored_rows": 1483,
+    "shared_rows": 890,
+    "sheets": 38,
+    "sides": 78,
+    "windows": 870
+   },
+   "all-earlier": {
+    "largest_mark": 2,
+    "largest_sheet": 54,
+    "marks": 282,
+    "roles": {
+     "across": {
+      "ending": 44,
+      "intact": 3563,
+      "left_intact": 441,
+      "lost": 1,
+      "opening": 180,
+      "right_intact": 441,
+      "width": 4446
+     },
+     "center": {
+      "ending": 261,
+      "intact": 2677,
+      "left_intact": 440,
+      "lost": 3,
+      "opening": 0,
+      "right_intact": 439,
+      "width": 3562
+     },
+     "same": {
+      "ending": 0,
+      "intact": 3648,
+      "left_intact": 439,
+      "lost": 7,
+      "opening": 179,
+      "right_intact": 439,
+      "width": 4537
+     }
+    },
+    "rows": 1329,
+    "scored_rows": 1204,
+    "shared_rows": 119,
+    "sheets": 36,
+    "sides": 73,
+    "windows": 441
+   },
+   "all-later": {
+    "largest_mark": 2,
+    "largest_sheet": 55,
+    "marks": 275,
+    "roles": {
+     "across": {
+      "ending": 158,
+      "intact": 3079,
+      "left_intact": 428,
+      "lost": 4,
+      "opening": 43,
+      "right_intact": 427,
+      "width": 3941
+     },
+     "center": {
+      "ending": 0,
+      "intact": 3542,
+      "left_intact": 429,
+      "lost": 1,
+      "opening": 271,
+      "right_intact": 429,
+      "width": 4401
+     },
+     "same": {
+      "ending": 163,
+      "intact": 2879,
+      "left_intact": 429,
+      "lost": 0,
+      "opening": 0,
+      "right_intact": 429,
+      "width": 3737
+     }
+    },
+    "rows": 1293,
+    "scored_rows": 1169,
+    "shared_rows": 118,
+    "sheets": 32,
+    "sides": 69,
+    "windows": 429
+   },
+   "train-both": {
+    "largest_mark": 4,
+    "largest_sheet": 87,
+    "marks": 181,
+    "roles": {
+     "across": {
+      "ending": 119,
+      "intact": 3790,
+      "left_intact": 493,
+      "lost": 5,
+      "opening": 129,
+      "right_intact": 492,
+      "width": 4783
+     },
+     "center": {
+      "ending": 147,
+      "intact": 3573,
+      "left_intact": 493,
+      "lost": 4,
+      "opening": 150,
+      "right_intact": 492,
+      "width": 4565
+     },
+     "same": {
+      "ending": 82,
+      "intact": 3795,
+      "left_intact": 493,
+      "lost": 6,
+      "opening": 88,
+      "right_intact": 492,
+      "width": 4789
+     }
+    },
+    "rows": 909,
+    "scored_rows": 874,
+    "shared_rows": 502,
+    "sheets": 25,
+    "sides": 49,
+    "windows": 494
+   },
+   "train-earlier": {
+    "largest_mark": 2,
+    "largest_sheet": 44,
+    "marks": 155,
+    "roles": {
+     "across": {
+      "ending": 26,
+      "intact": 2028,
+      "left_intact": 251,
+      "lost": 1,
+      "opening": 104,
+      "right_intact": 251,
+      "width": 2531
+     },
+     "center": {
+      "ending": 147,
+      "intact": 1541,
+      "left_intact": 250,
+      "lost": 3,
+      "opening": 0,
+      "right_intact": 249,
+      "width": 2046
+     },
+     "same": {
+      "ending": 0,
+      "intact": 2101,
+      "left_intact": 250,
+      "lost": 6,
+      "opening": 88,
+      "right_intact": 249,
+      "width": 2609
+     }
+    },
+    "rows": 765,
+    "scored_rows": 700,
+    "shared_rows": 53,
+    "sheets": 24,
+    "sides": 46,
+    "windows": 251
+   },
+   "train-later": {
+    "largest_mark": 2,
+    "largest_sheet": 43,
+    "marks": 152,
+    "roles": {
+     "across": {
+      "ending": 93,
+      "intact": 1762,
+      "left_intact": 242,
+      "lost": 4,
+      "opening": 25,
+      "right_intact": 241,
+      "width": 2252
+     },
+     "center": {
+      "ending": 0,
+      "intact": 2032,
+      "left_intact": 243,
+      "lost": 1,
+      "opening": 150,
+      "right_intact": 243,
+      "width": 2519
+     },
+     "same": {
+      "ending": 82,
+      "intact": 1694,
+      "left_intact": 243,
+      "lost": 0,
+      "opening": 0,
+      "right_intact": 243,
+      "width": 2180
+     }
+    },
+    "rows": 741,
+    "scored_rows": 676,
+    "shared_rows": 53,
+    "sheets": 23,
+    "sides": 44,
+    "windows": 243
+   },
+   "validation-both": {
+    "largest_mark": 4,
+    "largest_sheet": 109,
+    "marks": 151,
+    "roles": {
+     "across": {
+      "ending": 83,
+      "intact": 2852,
+      "left_intact": 376,
+      "lost": 0,
+      "opening": 94,
+      "right_intact": 376,
+      "width": 3604
+     },
+     "center": {
+      "ending": 114,
+      "intact": 2646,
+      "left_intact": 376,
+      "lost": 0,
+      "opening": 121,
+      "right_intact": 376,
+      "width": 3398
+     },
+     "same": {
+      "ending": 81,
+      "intact": 2732,
+      "left_intact": 375,
+      "lost": 1,
+      "opening": 91,
+      "right_intact": 376,
+      "width": 3485
+     }
+    },
+    "rows": 647,
+    "scored_rows": 609,
+    "shared_rows": 388,
+    "sheets": 19,
+    "sides": 29,
+    "windows": 376
+   },
+   "validation-earlier": {
+    "largest_mark": 2,
+    "largest_sheet": 54,
+    "marks": 127,
+    "roles": {
+     "across": {
+      "ending": 18,
+      "intact": 1535,
+      "left_intact": 190,
+      "lost": 0,
+      "opening": 76,
+      "right_intact": 190,
+      "width": 1915
+     },
+     "center": {
+      "ending": 114,
+      "intact": 1136,
+      "left_intact": 190,
+      "lost": 0,
+      "opening": 0,
+      "right_intact": 190,
+      "width": 1516
+     },
+     "same": {
+      "ending": 0,
+      "intact": 1547,
+      "left_intact": 189,
+      "lost": 1,
+      "opening": 91,
+      "right_intact": 190,
+      "width": 1928
+     }
+    },
+    "rows": 564,
+    "scored_rows": 504,
+    "shared_rows": 66,
+    "sheets": 17,
+    "sides": 27,
+    "windows": 190
+   },
+   "validation-later": {
+    "largest_mark": 2,
+    "largest_sheet": 55,
+    "marks": 123,
+    "roles": {
+     "across": {
+      "ending": 65,
+      "intact": 1317,
+      "left_intact": 186,
+      "lost": 0,
+      "opening": 18,
+      "right_intact": 186,
+      "width": 1689
+     },
+     "center": {
+      "ending": 0,
+      "intact": 1510,
+      "left_intact": 186,
+      "lost": 0,
+      "opening": 121,
+      "right_intact": 186,
+      "width": 1882
+     },
+     "same": {
+      "ending": 81,
+      "intact": 1185,
+      "left_intact": 186,
+      "lost": 0,
+      "opening": 0,
+      "right_intact": 186,
+      "width": 1557
+     }
+    },
+    "rows": 552,
+    "scored_rows": 493,
+    "shared_rows": 65,
+    "sheets": 15,
+    "sides": 25,
+    "windows": 186
+   }
+  },
+  "joins": {
+   "break": 358,
+   "inside": 1989,
+   "placement": 424
+  }
+ },
+ "ZL": {
+  "attrition": {
+   "gap": 132,
+   "kept": 775,
+   "multiple marks": 196,
+   "no mark": 721,
+   "placement": 450,
+   "short interior": 106
+  },
+  "counts": {
+   "all-both": {
+    "largest_mark": 4,
+    "largest_sheet": 106,
+    "marks": 315,
+    "roles": {
+     "across": {
+      "ending": 162,
+      "intact": 5244,
+      "left_intact": 642,
+      "lost": 990,
+      "opening": 210,
+      "right_intact": 604,
+      "width": 7784
+     },
+     "center": {
+      "ending": 229,
+      "intact": 4866,
+      "left_intact": 641,
+      "lost": 919,
+      "opening": 253,
+      "right_intact": 614,
+      "width": 7335
+     },
+     "same": {
+      "ending": 143,
+      "intact": 5109,
+      "left_intact": 633,
+      "lost": 1023,
+      "opening": 172,
+      "right_intact": 610,
+      "width": 7682
+     }
+    },
+    "rows": 1439,
+    "scored_rows": 1340,
+    "shared_rows": 775,
+    "sheets": 34,
+    "sides": 70,
+    "windows": 775
+   },
+   "all-earlier": {
+    "largest_mark": 2,
+    "largest_sheet": 55,
+    "marks": 262,
+    "roles": {
+     "across": {
+      "ending": 36,
+      "intact": 2768,
+      "left_intact": 323,
+      "lost": 550,
+      "opening": 167,
+      "right_intact": 301,
+      "width": 4110
+     },
+     "center": {
+      "ending": 229,
+      "intact": 2167,
+      "left_intact": 332,
+      "lost": 368,
+      "opening": 0,
+      "right_intact": 332,
+      "width": 3327
+     },
+     "same": {
+      "ending": 0,
+      "intact": 2834,
+      "left_intact": 318,
+      "lost": 585,
+      "opening": 172,
+      "right_intact": 305,
+      "width": 4211
+     }
+    },
+    "rows": 1233,
+    "scored_rows": 1083,
+    "shared_rows": 105,
+    "sheets": 32,
+    "sides": 68,
+    "windows": 396
+   },
+   "all-later": {
+    "largest_mark": 2,
+    "largest_sheet": 51,
+    "marks": 254,
+    "roles": {
+     "across": {
+      "ending": 126,
+      "intact": 2476,
+      "left_intact": 319,
+      "lost": 440,
+      "opening": 43,
+      "right_intact": 303,
+      "width": 3674
+     },
+     "center": {
+      "ending": 0,
+      "intact": 2699,
+      "left_intact": 309,
+      "lost": 551,
+      "opening": 253,
+      "right_intact": 282,
+      "width": 4008
+     },
+     "same": {
+      "ending": 143,
+      "intact": 2275,
+      "left_intact": 315,
+      "lost": 438,
+      "opening": 0,
+      "right_intact": 305,
+      "width": 3471
+     }
+    },
+    "rows": 1190,
+    "scored_rows": 1032,
+    "shared_rows": 105,
+    "sheets": 27,
+    "sides": 60,
+    "windows": 379
+   },
+   "train-both": {
+    "largest_mark": 4,
+    "largest_sheet": 79,
+    "marks": 167,
+    "roles": {
+     "across": {
+      "ending": 97,
+      "intact": 3019,
+      "left_intact": 373,
+      "lost": 528,
+      "opening": 117,
+      "right_intact": 332,
+      "width": 4417
+     },
+     "center": {
+      "ending": 127,
+      "intact": 2798,
+      "left_intact": 369,
+      "lost": 523,
+      "opening": 136,
+      "right_intact": 335,
+      "width": 4191
+     },
+     "same": {
+      "ending": 70,
+      "intact": 2979,
+      "left_intact": 364,
+      "lost": 551,
+      "opening": 84,
+      "right_intact": 340,
+      "width": 4400
+     }
+    },
+    "rows": 825,
+    "scored_rows": 778,
+    "shared_rows": 430,
+    "sheets": 22,
+    "sides": 43,
+    "windows": 435
+   },
+   "train-earlier": {
+    "largest_mark": 2,
+    "largest_sheet": 39,
+    "marks": 143,
+    "roles": {
+     "across": {
+      "ending": 19,
+      "intact": 1590,
+      "left_intact": 190,
+      "lost": 283,
+      "opening": 94,
+      "right_intact": 163,
+      "width": 2315
+     },
+     "center": {
+      "ending": 127,
+      "intact": 1225,
+      "left_intact": 190,
+      "lost": 217,
+      "opening": 0,
+      "right_intact": 184,
+      "width": 1884
+     },
+     "same": {
+      "ending": 0,
+      "intact": 1639,
+      "left_intact": 182,
+      "lost": 292,
+      "opening": 84,
+      "right_intact": 169,
+      "width": 2373
+     }
+    },
+    "rows": 698,
+    "scored_rows": 614,
+    "shared_rows": 49,
+    "sheets": 22,
+    "sides": 43,
+    "windows": 221
+   },
+   "train-later": {
+    "largest_mark": 2,
+    "largest_sheet": 40,
+    "marks": 136,
+    "roles": {
+     "across": {
+      "ending": 78,
+      "intact": 1429,
+      "left_intact": 183,
+      "lost": 245,
+      "opening": 23,
+      "right_intact": 169,
+      "width": 2102
+     },
+     "center": {
+      "ending": 0,
+      "intact": 1573,
+      "left_intact": 179,
+      "lost": 306,
+      "opening": 136,
+      "right_intact": 151,
+      "width": 2307
+     },
+     "same": {
+      "ending": 70,
+      "intact": 1340,
+      "left_intact": 182,
+      "lost": 259,
+      "opening": 0,
+      "right_intact": 171,
+      "width": 2027
+     }
+    },
+    "rows": 663,
+    "scored_rows": 594,
+    "shared_rows": 48,
+    "sheets": 19,
+    "sides": 37,
+    "windows": 214
+   },
+   "validation-both": {
+    "largest_mark": 4,
+    "largest_sheet": 106,
+    "marks": 148,
+    "roles": {
+     "across": {
+      "ending": 65,
+      "intact": 2225,
+      "left_intact": 269,
+      "lost": 462,
+      "opening": 93,
+      "right_intact": 272,
+      "width": 3367
+     },
+     "center": {
+      "ending": 102,
+      "intact": 2068,
+      "left_intact": 272,
+      "lost": 396,
+      "opening": 117,
+      "right_intact": 279,
+      "width": 3144
+     },
+     "same": {
+      "ending": 73,
+      "intact": 2130,
+      "left_intact": 269,
+      "lost": 472,
+      "opening": 88,
+      "right_intact": 270,
+      "width": 3282
+     }
+    },
+    "rows": 614,
+    "scored_rows": 562,
+    "shared_rows": 345,
+    "sheets": 17,
+    "sides": 27,
+    "windows": 340
+   },
+   "validation-earlier": {
+    "largest_mark": 2,
+    "largest_sheet": 55,
+    "marks": 119,
+    "roles": {
+     "across": {
+      "ending": 17,
+      "intact": 1178,
+      "left_intact": 133,
+      "lost": 267,
+      "opening": 73,
+      "right_intact": 138,
+      "width": 1795
+     },
+     "center": {
+      "ending": 102,
+      "intact": 942,
+      "left_intact": 142,
+      "lost": 151,
+      "opening": 0,
+      "right_intact": 148,
+      "width": 1443
+     },
+     "same": {
+      "ending": 0,
+      "intact": 1195,
+      "left_intact": 136,
+      "lost": 293,
+      "opening": 88,
+      "right_intact": 136,
+      "width": 1838
+     }
+    },
+    "rows": 535,
+    "scored_rows": 469,
+    "shared_rows": 56,
+    "sheets": 15,
+    "sides": 25,
+    "windows": 175
+   },
+   "validation-later": {
+    "largest_mark": 2,
+    "largest_sheet": 51,
+    "marks": 118,
+    "roles": {
+     "across": {
+      "ending": 48,
+      "intact": 1047,
+      "left_intact": 136,
+      "lost": 195,
+      "opening": 20,
+      "right_intact": 134,
+      "width": 1572
+     },
+     "center": {
+      "ending": 0,
+      "intact": 1126,
+      "left_intact": 130,
+      "lost": 245,
+      "opening": 117,
+      "right_intact": 131,
+      "width": 1701
+     },
+     "same": {
+      "ending": 73,
+      "intact": 935,
+      "left_intact": 133,
+      "lost": 179,
+      "opening": 0,
+      "right_intact": 134,
+      "width": 1444
+     }
+    },
+    "rows": 527,
+    "scored_rows": 438,
+    "shared_rows": 57,
+    "sheets": 13,
+    "sides": 23,
+    "windows": 165
+   }
+  },
+  "joins": {
+   "break": 345,
+   "inside": 1956,
+   "placement": 472
+  }
+ },
+ "comparison": {
+  "eligible_change_both": 0,
+  "eligible_change_either": 23,
+  "geometry_equal": 1488,
+  "identical_mark": 728,
+  "ids_equal": 54,
+  "join_status": {
+   "break/break": 333,
+   "break/inside": 17,
+   "break/placement": 8,
+   "inside/break": 9,
+   "inside/inside": 1930,
+   "inside/placement": 50,
+   "placement/break": 3,
+   "placement/inside": 7,
+   "placement/placement": 414
+  },
+  "joint_geometry": 1569,
+  "joint_window": 728,
+  "same_direction": 728,
+  "sheets": 34,
+  "sides": 69,
+  "widths_equal": 255
+ }
+}

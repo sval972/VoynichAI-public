@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-22T09:17:57.967759+00:00",
+  "protocol_path": "experiments/E1006_PINNED_LICENSE_DOCUMENT_PROTOCOL.md",
+  "source_spec_path": "data/metadata/E1006_source_spec.json",
+  "before_implementation_and_request": true,
+  "primary_prediction": true,
+  "secondary_documentary_prediction": true,
+  "bindings": {
+    "experiments/E1006_PINNED_LICENSE_DOCUMENT_PROTOCOL.md": "9142757753891e5ed0036796b5dfd24349b6ca5aad9695d04a1c3b266c99c44a",
+    "data/metadata/E1006_source_spec.json": "63405b65b04544d6585008dbdefcfafdaf0853f7c7326b5f6171d00b7ea9f8fa",
+    "data/metadata/E1006_license_history.json": "479f0ebf86ca803ba54f19d9002d982da9e6c30c0000e3d341eca306b5b2de76",
+    "tools/register_E1006.py": "af001c68dffc3a9925abadb1a48bd5f8338935d04785fac0000350e4eb3af8ee",
+    "results/E1005/v1/independent_audit.json": "f7942098f724fb73112f98716339e81fd94f5c5a6f8282dd5100449b7b006fe2",
+    "reports/E1005_PINNED_TREE_OBJECT_INVENTORY_REPORT.md": "d708d39e66d1a2fd7d1d96458b3c496bc0af127fc73c34cee68ec1951002fcaa",
+    "data/metadata/E1005_exposure_log.json": "d32b05b66f956c1d73cc73dd8f77fe6e45cf9f96da627c3e8e12836819fe1dab",
+    "reports/E1003_CHARACTER_REPOSITORY_IDENTITY_REPORT.md": "444471b93aa04efb950332d36872ec9f26b85e7012e82996aa984901d85ec4dd",
+    "reports/E1002_CHARACTER_CONTROL_DOCUMENTARY_REPORT.md": "b1d50a2f181c564d040e7bfc99e0dc3c3efa6b9d64005a0a8757dcd64c62ba2c",
+    "data/metadata/E1002_exposure_log.json": "da36c9bef55afdfb27b44ca7de2de5e8765109febd1fbbe33461fb47ab7c0bc7",
+    "logs/resume_20261019_checkpoint_221.json": "df6cec29bd3c2c13c091b2bdf2a0a57254d219edab2db3fd9adeec41274b33f7",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  },
+  "local_input_hash_bindings": {},
+  "actor_seconds": 20,
+  "source_seconds": 50,
+  "scope_storage_cap": 67108864,
+  "reserve": 16777216,
+  "semantic_observers": 1,
+  "no_archive_or_native_admission": true
+}

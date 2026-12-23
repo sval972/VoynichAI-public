@@ -1,0 +1,21 @@
+{
+  "predictions": {
+    "sourcefree_positive_minimum_without_individual_mandatory": true,
+    "sourcefree_mandatory_exists": true,
+    "sourcefree_zero_path_exists": true,
+    "fixed_v2_pilot_has_gap_only_support": true
+  },
+  "joint_descriptive_pass": true,
+  "integrity_pass": true,
+  "sourcefree_cases": 171990,
+  "native_records": 6,
+  "native_cut_records": 44,
+  "native_original_both_witness_references": 50,
+  "sourcefree_totals": {
+    "mandatory_cuts": 40704,
+    "optional_cuts": 69248,
+    "never_cuts": 98208,
+    "zero_path_cuts": 193276,
+    "positive_minimum_no_mandatory_cases": 1772
+  }
+}

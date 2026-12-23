@@ -1,0 +1,13 @@
+from pathlib import Path
+import sys,hashlib
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import read,write,sha,now
+assert not(R/'logs/resume_20261019_checkpoint_303.json').exists()
+old='tools/checkpoint_selected_scopes_target1_v44_stream.py';s=(R/old).read_text();anchor='def selected_runtime_records(scope):\n';assert s.count(anchor)==1
+s=s.replace(anchor,anchor+" if scope=='E1090':\n  from tools.E1090_checkpoint_runtime_adapter import inherited,PARENT\n  return inherited(read('data/metadata/E1090_code_freeze.json'),read(PARENT),sha(PARENT))\n")
+(R/'tools/checkpoint_selected_scopes_target1_v46_stream.py').open('x',encoding='utf8',newline='\n').write(s)
+s=(R/'tools/checkpoint_selected_scopes_target1_v45_stream.py').read_text();assert s.count('checkpoint_selected_scopes_target1_v44_stream')==2;s=s.replace('checkpoint_selected_scopes_target1_v44_stream','checkpoint_selected_scopes_target1_v46_stream');(R/'tools/checkpoint_selected_scopes_target1_v47_stream.py').open('x',encoding='utf8',newline='\n').write(s)
+s=(R/'tools/checkpoint_next_closed_scope_OP_v28.py').read_text().replace('checkpoint_selected_scopes_target1_v45_stream','checkpoint_selected_scopes_target1_v47_stream');anchor="q=read('data/metadata/E1086_partial_checkpoint_qualification.json')";assert s.count(anchor)==1
+s=s.replace(anchor,"bridge=read('data/metadata/E1090_checkpoint_bridge_qualification.json');assert bridge['status']=='PASS'\nfrom tools.project_stream_hash_OP import sha\nfor p,h in bridge['bindings'].items():assert sha(p)==h\nfrom tools.E1089_io import guard\nguard('OP_E1090_checkpoint_bridge_qualification_v1')\n"+anchor);(R/'tools/checkpoint_next_closed_scope_OP_v29.py').open('x',encoding='utf8',newline='\n').write(s)
+s=(R/'tools/checkpoint_E1090_OP.py').read_text().replace('checkpoint_next_closed_scope_OP_v28','checkpoint_next_closed_scope_OP_v29');(R/'tools/checkpoint_E1090_v2_OP.py').open('x',encoding='utf8',newline='\n').write(s)
+write('data/metadata/E1090_checkpoint_schema_incident.json',dict(utc=now(),failed_guard='OP_E1090_checkpoint303_v1',error='KeyError runtime_files before checkpoint303/state/session writes',original_freeze_and_result_unchanged=True,scientific_reruns=0,new_original_P0_partial=False,selected_parent='data/metadata/E1089_code_freeze.json',parent_is_exactly_pinned_by_E1090_freeze=True,old_helpers_unchanged={p:sha(p)for p in [old,'tools/checkpoint_selected_scopes_target1_v45_stream.py','tools/checkpoint_next_closed_scope_OP_v28.py']}));print('E1090 narrow parent-runtime adapter and additive checkpoint streams prepared; all old helpers unchanged.')

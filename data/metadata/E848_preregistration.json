@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-19T09:54:27.709075+00:00",
+  "before_new_implementation_or_raw_analysis": true,
+  "network_requests": 0,
+  "changed_filename_rule_exploratory_not_original_gate_repair": true,
+  "prediction": "ORIGINAL_COMPONENT_RULE_FAILS_REVISED_SAFE_DOTFILE_RULE_PASSES",
+  "bindings": {
+    "experiments/E848_OFFLINE_MODEL_METADATA_PREDICATE_AUDIT_PROTOCOL.md": "6144806c54f54987db8678aba333ca6e820e9469db3456249306ec83616ac181",
+    "tools/register_E848.py": "58ce1b29c072208b32a41da611b3f2fe2100721a939a1d45364090d52c6170f2",
+    "data/metadata/E848_history_lookup.json": "e6bc574c6602f9388b3897060e01a16390de8c14b3542b8d593786cf4063877a",
+    "data/raw/external_methods/LR156/00_entity.bin": "a214993949ee198afd1152bf2af829087b80ac120ba16e3cb5e8ee12bc8dbe10",
+    "tools/LR156_contract.py": "fd1a2308c7df3bfbebb61ca58992e12f9d4449eca762a7b8b0b24e2bed4dc443",
+    "tools/LR156_reference.py": "e0ee90188d35a31f6970c53091a30dc0ab807623be341c7341eade4a55f05630",
+    "results/LR156/v1/independent_audit.json": "92285899a8a687da0450804238785a66d25d85e6d2d0fb44ab91849a3b62b463",
+    "results/LR156/report_artifact_manifest.json": "a1340cf71ed56f306872c38d93fac848a1d14c7cc72098e902e7346496ba8375",
+    "reports/LR156_BOTANICAL_WEIGHT_REPOSITORY_METADATA_REPORT.md": "aaff9d7ac22a81fcfac131d48b50dfd7e4b4e87060a1b746cfb5240bcad9b046",
+    "data/metadata/LR156_exposure_log.json": "e28fa499134cad3b75148bca3288e7914e344ecd89e78ecf893625a7fb07bc57",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8"
+  }
+}

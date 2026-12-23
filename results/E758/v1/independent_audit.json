@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-17T04:07:53.380523+00:00",
+  "status": "PASS",
+  "P0": "PASS",
+  "P1": "PASS_LOCALIZATION_ONLY_SINGLE_OBSERVER",
+  "P2": "FAIL_PRIMARY_TRANSFER_GATE",
+  "P3": "FAIL_SENSITIVITY_TRANSFER_GATE",
+  "stable_all_three": false,
+  "components_checked": 82,
+  "ink_memberships_checked": 35989,
+  "detail_context_channel_values_checked": 99000,
+  "checked_bindings": 29,
+  "max_normalized_float_error": 1.1102230246251565e-16,
+  "float_tolerance": 1e-12,
+  "producer_imports": false,
+  "metadata_TRAIN_gate_before_decoding": true,
+  "native_TRAIN_image_views": 2,
+  "protected_body_reads": 0,
+  "point_function": "UNKNOWN",
+  "external_peer_review": false,
+  "inherited_original_to_PNG_fidelity": true,
+  "scope_closed": true
+}

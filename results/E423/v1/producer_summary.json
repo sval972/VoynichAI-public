@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "body_seconds": 0.47818350000306964,
+  "source_archive_bytes": 1512677,
+  "tar_entries": 706,
+  "tar_declared_bytes": 9274268,
+  "selected_bytes": 137467,
+  "no_execution_install_inference": true,
+  "no_new_corpus_or_graphics": true
+}

@@ -1,0 +1,22 @@
+{
+  "all_complete": true,
+  "sourcefree_cases": 1024,
+  "sourcefree_windows": 34172,
+  "source_spans": 763320,
+  "source_words": 363618,
+  "source_runs": 53644,
+  "source_characters": 1592820,
+  "matched_windows": 25454,
+  "scanned_window_positions": 15485262,
+  "matching_windows_by_stratum": {
+    "INTRA_WORD_FRAGMENT": 11173,
+    "WHITESPACE_CROSSING": 14151,
+    "WHOLE_WORD": 130
+  },
+  "all_raw_bytes_and_projection_words_checked": true,
+  "all_window_positions_independently_enumerated": true,
+  "all_72_medical_word_questions_and_24_group_cells_checked": true,
+  "WHOLE_WORD_baseline_exact": true,
+  "no_producer_run_origin_feature_or_evaluator_import": true,
+  "seconds": 125.79464720000396
+}

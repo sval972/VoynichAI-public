@@ -1,0 +1,9 @@
+# E487 — Two fixed whole-page observations, exploratory historical feature readiness
+
+Outcome-informed source readiness afterE486; no confirmation hypothesis. Inspect only its two saved fixed leaves in order, using their actual decoded dimensions. This does not overrideE486's second exact-width refusal. No full-source coordinate projection fromthe3999raster. Neither was previously viewed. Single primed observer knows institutional script labels; no blindedclassification or expertise claim.
+
+Exactlytwo whole-raster RGBviews: each downsampled uniformly to1800width withPillowLANCZOS; height nearestinteger preservingactualaspect, no crops/rotation/contrast/enhancement. Save source/outputdimensions/checksums, no editing ofrawJPEG. Noletters/wordtranscription, inventedphonetics/native/protecteddata; no new downloads. Viewimageoriginaldetail toavoidimplicittoolsizechange, recordanyresizewarning.
+
+Record only atthisresolution: visiblehandwrittenprimary-textpage SUPPORTED/UNKNOWN/REFUSED; severephysicaldamagevisible; recurrenthorizontalupperstroke ascoarse observation(notnumberofjoinedcharacters); upperstrokecontinuity acrossspaces UNKNOWNunlessclearly visible. Globalreadingdirection andphysicalsymbol-boundaries UNKNOWNwithoutindep evidence. Iftextnotlegible, markUNKNOWNratherthanselectbetterleaf/crop. No changeofsourcebyresemblance.
+
+P1exactderivativepixelanddisplaydimensionaudit; nostatisticalpvalue/classifier/languagecomparison. P2bothsourcesreadyforlaterfixedfeaturestudy onlyifhandwrittenprimarytextcoarselyvisible. H012nativecomposition remainsuntestedbecause no matchednative/control measurementhere. One weakprototype cannotrepresentascriptfamily/date/region. Reportplainlanguagequestion/approach/findings/limitations/nextstep. CPUshort/<15MBnewdisk,freezeviewsbeforeobservationandpreserveobserverrecord.

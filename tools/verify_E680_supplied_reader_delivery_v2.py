@@ -1,0 +1,7 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys,runpy
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+verify_bindings(load('data/metadata/E680_audit_code_freeze.json')['bindings']);verify_bindings(load('data/metadata/E678_code_freeze.json')['bindings']);g=load('logs/storage_resume_2026_10_03/E680_INDEPENDENT_SUPPLIED_READER_AUDIT_guard.json');assert g['worker_returncode']==1 and not g['storage_events'] and not g['stop_reason'];assert not Path('results/E680/v1/independent_audit.json').exists();paths=['tools/E680_independent_supplied.py','tools/E678_independent_supplied.py','tools/verify_E680_supplied_reader_delivery_v2.py','logs/storage_resume_2026_10_03/E680_INDEPENDENT_SUPPLIED_READER_AUDIT_guard.json','logs/storage_resume_2026_10_03/E680_INDEPENDENT_SUPPLIED_READER_AUDIT.log'];p=Path('data/metadata/E680_auditor_delivery_v2.json');assert not p.exists();dump(p,dict(utc=datetime.now(timezone.utc).isoformat(),bindings={x:sha(x) for x in paths},repair='Supply explicit compatibility module reexporting the original frozen E678 independent oracle after aggressive experiment-ID derivation renamed its import. Frozen auditor and all scientific functions/outcomes unchanged.',first_import_failure_preserved=True));runpy.run_path('tools/verify_E680_supplied_reader.py',run_name='__main__')

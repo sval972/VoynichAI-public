@@ -1,0 +1,8 @@
+{
+  "cases": 98304,
+  "total_partial_key_entries": 144384,
+  "no_solution_cases": 28880,
+  "max_nodes": 16,
+  "seconds": 8.856725200021174,
+  "case_archive_sha256": "c732177ae3d643567a747b9ecc08a2f79fdfe59f249d93be6f10c81b5462c180"
+}

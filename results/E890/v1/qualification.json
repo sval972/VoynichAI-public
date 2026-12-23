@@ -1,0 +1,68 @@
+{
+  "utc": "2026-10-20T04:17:20.091071+00:00",
+  "status": "PASS",
+  "sourcefree_fake_font_and_owned_values": true,
+  "case_count": 29,
+  "cases": [
+    "independent_geometry_732_1254",
+    "independent_geometry_1254_732",
+    "independent_geometry_1_1",
+    "independent_geometry_2_3",
+    "independent_geometry_3_2",
+    "independent_1681_small_geometries",
+    "invalid_or_zero_edge_geometry_refused_0_1",
+    "invalid_or_zero_edge_geometry_refused_-1_2",
+    "invalid_or_zero_edge_geometry_refused_True_3",
+    "invalid_or_zero_edge_geometry_refused_1.5_2",
+    "invalid_or_zero_edge_geometry_refused_1_1000000",
+    "fake_font_compile_7",
+    "fake_font_compile_19",
+    "fake_font_compile_27",
+    "invalid_or_overwide_fake_heading_refused_0",
+    "invalid_or_overwide_fake_heading_refused_2",
+    "invalid_or_overwide_fake_heading_refused_4",
+    "invalid_or_overwide_fake_heading_refused_3",
+    "invalid_or_overwide_fake_heading_refused_100",
+    "scalar_normalization_constants_inverse_checks",
+    "staged_good",
+    "staged_recipe_mismatch",
+    "staged_normalization_error",
+    "staged_font_changed",
+    "staged_actual_control",
+    "staged_audit_denied",
+    "staged_caught_refusal",
+    "summary_omits_error_cache_and_pixel_paths",
+    "summary_cap_refused"
+  ],
+  "staged_failures": [
+    {
+      "mode": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "corrupt_receipt",
+      "corrupt_receipt_refused": true
+    }
+  ],
+  "actual_font_parses_target_imports_or_control_rasters": 0,
+  "all_owned_children_ended": true,
+  "reused_E865_E883_E888_NOTfresh": true,
+  "reused_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc",
+    "results/E883/v1/qualification_adapter_v3.json": "9ea1b64ff6d7a6756e0fd67461f8adbe492a00436c5437f2a3667a630ed77132",
+    "results/E888/v1/qualification_tiny_runtime.json": "888a300b52620d571a2f18646226e8d6cb371335f63152d380f8f0c1c5aa6160"
+  }
+}

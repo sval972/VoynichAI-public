@@ -1,0 +1,229 @@
+{
+  "frozen_utc": "2026-10-13T02:38:38.947236+00:00",
+  "bindings": {
+    "experiments/E491_ON_DEMAND_DICTIONARY_QUALIFICATION_PROTOCOL.md": "3eb17a0297b498bf5970b1458a50584c96bb55802a56ba4a6828a6e1154b34e6",
+    "src/statistics/unit_expansion_dictionary_on_demand.py": "1670272f48e488eaec3a3c3b94f1df81e57fddca5891b3b9d3c10ee326d09873",
+    "tests/test_unit_expansion_dictionary_on_demand.py": "4b28ee2fe59e63230ae83875743f23c68401fde77c428d9670ad1d6deac93920",
+    "tests/test_unit_expansion_dictionary.py": "c304b0ae6d817f100e6cc27b8385167c4f2ad67695d6452662246faa3a1c575a",
+    "tools/register_E491_on_demand.py": "00b6fc73a5c5ea62a2bffa3a9f200e0d48f84ddf4ae418aee668e86796a2fa11",
+    "tools/run_E491_on_demand.py": "9320ff9dfce1b531c1bba96072dde67d4c354e54b554050a679bf6daf32772c4",
+    "tools/verify_E491_on_demand.py": "0b82a14ffe0f4706c61a41f3fd7c3776502ee116ac678f2a3ceeef120ca9f81d",
+    "results/E489/v1/cases.json": "37f0e9f07eabc3c3fb427667d18d43edfbed8484f36d6f8d4f56c28d529f5288",
+    "results/E490/retention_validation.json": "215566583a51acbe5326016da52d4b9fc9b0568e270a9696df835fa35d7a8c01",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "cases": [
+    {
+      "arm": "exhaustive_binary",
+      "input": {
+        "encoded": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "vocabulary": [
+          "ab",
+          "ba",
+          "aabb",
+          "bbaa",
+          "abba",
+          "baab"
+        ]
+      }
+    },
+    {
+      "arm": "exhaustive_binary",
+      "input": {
+        "encoded": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "vocabulary": [
+          "aa",
+          "bb",
+          "aaaa",
+          "bbbb",
+          "aabb",
+          "bbaa"
+        ]
+      }
+    },
+    {
+      "arm": "exhaustive_binary",
+      "input": {
+        "encoded": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "vocabulary": [
+          "aba",
+          "bab",
+          "abba",
+          "baab",
+          "ab",
+          "ba",
+          "aab",
+          "bba"
+        ]
+      }
+    },
+    {
+      "arm": "exhaustive_binary",
+      "input": {
+        "encoded": [
+          [
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "vocabulary": [
+          "a",
+          "b",
+          "aba",
+          "bab",
+          "aabaa",
+          "bbabb"
+        ]
+      }
+    },
+    {
+      "arm": "exhaustive_binary",
+      "input": {
+        "encoded": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "vocabulary": [
+          "ab",
+          "ba"
+        ]
+      }
+    },
+    {
+      "arm": "exhaustive_binary",
+      "input": {
+        "encoded": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "vocabulary": [
+          "aba",
+          "bab",
+          "aabaa",
+          "bbabb",
+          "abba",
+          "baab"
+        ]
+      }
+    },
+    {
+      "arm": "known_compound_unique",
+      "input": {
+        "encoded": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "vocabulary": [
+          "abab",
+          "aba",
+          "a"
+        ]
+      }
+    },
+    {
+      "arm": "wrong_vocabulary",
+      "input": {
+        "encoded": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "vocabulary": [
+          "baba",
+          "bab",
+          "b"
+        ]
+      }
+    },
+    {
+      "arm": "empty_vocabulary",
+      "input": {
+        "encoded": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            1
+          ]
+        ],
+        "vocabulary": []
+      }
+    }
+  ],
+  "max_expansion": 2,
+  "max_nodes": 500000,
+  "max_word_checks": 500000,
+  "max_solutions": 1000
+}

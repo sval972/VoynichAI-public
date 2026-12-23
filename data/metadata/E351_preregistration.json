@@ -1,0 +1,42 @@
+{
+  "frozen_utc": "2026-10-08T20:46:17.563737+00:00",
+  "bindings": {
+    "experiments/E351_TRAIN_calendar_label_witness_protocol.md": "66e2859ee00cac0a054a122fe6fe3304c3a826607d2f44d4c09956de23d5cd3c",
+    "tools/E351_label_readiness.py": "11f14da3114d11cd290e11a578c7ac485dfd6b22a8297c30d00f09ff32d9cd6e",
+    "tests/test_E351_label_readiness.py": "455cddfdeabb97d638d499e6cbd7601fa8dc4e6797a2ed35ed6b692c17f0b174",
+    "tools/register_E351_calendar_labels.py": "ee8aedb8ac346bfcee647a9a044ce12af2143a983a70b8377717d3d468353ac8",
+    "tools/run_E351_calendar_labels.py": "55f15bbe6bb53b7c6504751bd15e27f5517fc3d82a3fb9c2a9849ae9e0bb3a01",
+    "tools/verify_E351_calendar_labels.py": "ebdc1bb9824ac1c51aa9ab8bee7ccacd215b459dd1c73658599b9b2452e4b1d9",
+    "tools/run_anchor_transcription.py": "b22de4e9f006187ba20b75d032f9c1df022919e27751ddaae39e411043d4a452",
+    "src/corpus/ivtff.py": "9400fa662fc5b4c7ac64393cade84f4bc5dbf0b02203ef61aa4e847543ec87d1",
+    "data/raw/transcriptions/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "data/raw/transcriptions/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E007_annotation_definitions.json": "bcea6ce31a55b64344ce0e5e7b41ee66b2c78a3fcd11447967cc82e3a083ac1c",
+    "results/E349/v1/shared_locus_records.json": "35cdc378a169c732fe0578071210d3f4db8e2f7273e43aff36ab8fb7a7193e37",
+    "results/LR035/readiness_predictions.json": "1b38b7ae72a05dd451a8538af0fc6ab983715927fd0665051f8df1bca4e865dd"
+  },
+  "allowed_pages": [
+    "f71r",
+    "f71v",
+    "f72r1",
+    "f72r2",
+    "f72r3",
+    "f72v1",
+    "f72v2",
+    "f72v3"
+  ],
+  "expected_shared_records": 219,
+  "expected_shared_Lz": 194,
+  "clear_single_minimum": {
+    "numerator": 9,
+    "denominator": 10
+  },
+  "clear_equal_minimum": {
+    "numerator": 4,
+    "denominator": 5
+  },
+  "no_name_or_physical_glyph_assignment": true,
+  "witnesses_not_merged": true,
+  "explicit_new_label_eligibility_old_line_policy_unchanged": true
+}

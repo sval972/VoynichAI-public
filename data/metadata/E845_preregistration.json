@@ -1,0 +1,117 @@
+{
+  "utc": "2026-10-19T08:04:20.560164+00:00",
+  "before_literal_context_creation_or_reading": true,
+  "locations": [
+    {
+      "paragraph": "/TEI[1]/text[1]/body[1]/div[3]/div[1]/div[1]/div[2]/div[1]/p[1]",
+      "first_ordinal": 181,
+      "last_ordinal": 188,
+      "length": 8,
+      "initial_codepoint": 1575,
+      "normalized_token_SHA256": [
+        "c3ccaa3c62c6a06702ca1a5b90d3abbdef2c0d126c6f0075b38b7bab3415a0be",
+        "f08cdec959cc41b17c477204b1d6a35ab93c66868804fa7a318dcd326ca38c67",
+        "9d85087e0ef5affe7e52616d66116dfeb20d90cc01899de66c54773eb08f83fb",
+        "f08cdec959cc41b17c477204b1d6a35ab93c66868804fa7a318dcd326ca38c67",
+        "9487927367bf9102bfc455f899eb1346ebfba5e9add8d4a3f93b39238b1e29c9",
+        "f08cdec959cc41b17c477204b1d6a35ab93c66868804fa7a318dcd326ca38c67",
+        "81fd24d6eca284e5cd58c4a04ac2e434596ff72488b6dd74515318e6126ee984",
+        "5cadf09b75b13e7648ee64dc0b11f8ebfbd241ba6088641a11316e20c0e39bd2"
+      ],
+      "views": [
+        "UNMARKED_PARAGRAPHS",
+        "INCLUSIVE"
+      ]
+    },
+    {
+      "paragraph": "/TEI[1]/text[1]/body[1]/div[3]/div[13]/div[3]/div[10]/p[1]",
+      "first_ordinal": 34,
+      "last_ordinal": 43,
+      "length": 10,
+      "initial_codepoint": 1608,
+      "normalized_token_SHA256": [
+        "7bb5312bff6dfc982e5957a2138544d47bfb7530055d8767f84ac8c235a55dcd",
+        "038b34cfc390335ac8303323a47101939fa77bd0488c30df5b899169cd8fe2e5",
+        "c52ab202f875ffe165660593fea7f92fed6e40370155c88a02d61c937223ac7c",
+        "79fba188a490f10b938261b8ebfd11b3f433ea2cd1c4b305d5cdfdd21ebc73fd",
+        "6fc76006850b22b29f44e52829dce13a22853cd9c8fc4d94e64748949c55cc84",
+        "32ff335480898a2bc63e0be65a75f9338c28a8d0f331f2777a95a00aee75975b",
+        "00b860c3a5425bff3e98a5f3018f39618fd589f5a682168e0229cf9d70c3584e",
+        "7d8b9d2cc4b1db62347731d63729420ff395602113ce19ebf6640992b88660ea",
+        "79c9b83836621140f9509fd045d004a856739cadf77532c95eb88795e3a3a0c8",
+        "de1045971506761403dd5c65e66c8405055655d19ca68d7750fae3adf60943e9"
+      ],
+      "views": [
+        "UNMARKED_PARAGRAPHS"
+      ]
+    },
+    {
+      "paragraph": "/TEI[1]/text[1]/body[1]/div[3]/div[13]/div[3]/div[11]/p[1]",
+      "first_ordinal": 55,
+      "last_ordinal": 62,
+      "length": 8,
+      "initial_codepoint": 1608,
+      "normalized_token_SHA256": [
+        "b299144a8da87d6922eb3ef729dcb224e934b16038aecc7778fea8dfaac5f112",
+        "a5a49b521a517625e64150436f2a4cde8732f97e992ead9be356531182cf97b2",
+        "8e7b1c9c08e921a206e3f4a2f6af38cc3689c7a068d5821ebd9848861825ced3",
+        "d39a5e3f6a3328b5d157fb4a8d8ff1b7b88a7994f55e2c6ee5847ebd5888981d",
+        "93f0cad46bae2f27b29e0eff5aa1994dd4cad027c4d5e3a2331338610f5efd88",
+        "5653b05c400775169f2ad1b2a83ad56e8a76d7ee15be54c6f93557db51200887",
+        "038b34cfc390335ac8303323a47101939fa77bd0488c30df5b899169cd8fe2e5",
+        "79fba188a490f10b938261b8ebfd11b3f433ea2cd1c4b305d5cdfdd21ebc73fd"
+      ],
+      "views": [
+        "UNMARKED_PARAGRAPHS"
+      ]
+    },
+    {
+      "paragraph": "/TEI[1]/text[1]/body[1]/div[3]/div[1]/div[5]/div[1]/p[1]",
+      "first_ordinal": 870,
+      "last_ordinal": 878,
+      "length": 9,
+      "initial_codepoint": 1575,
+      "normalized_token_SHA256": [
+        "9de92d63d9c3fdbaa52aae5d8d35a6e435f54861aeb15a61c76361b2929fe6f4",
+        "7f7c5914cb0551a0eb65ccecacfcebfbeb0ea186d6661bb5688c0306e8c19465",
+        "f08cdec959cc41b17c477204b1d6a35ab93c66868804fa7a318dcd326ca38c67",
+        "81479abffb12ce4e1ee00629d09a925c946f566f958fadc0765673a9b5eafd58",
+        "cf7548274c31a1d5dea17014c55498dd9cf4f97a1160ab873837bdcc912e86ce",
+        "f08cdec959cc41b17c477204b1d6a35ab93c66868804fa7a318dcd326ca38c67",
+        "bf00bb386d4c1db4cf9d15d23e1aaed010e8bf42ac5836adb2da13e60dd7f1bb",
+        "f08cdec959cc41b17c477204b1d6a35ab93c66868804fa7a318dcd326ca38c67",
+        "5cfd6abaab3e71f1ae1be496810d891887171c1b6ade4d85581efc08e6c68f2b"
+      ],
+      "views": [
+        "INCLUSIVE"
+      ]
+    }
+  ],
+  "context_each_side": 10,
+  "max_tokens": 120,
+  "max_display_scalars": 8192,
+  "source_book_role": "E115FITbook3",
+  "source_history": "Known E111/E115/E130/E844 manual review; index UNKNOWN not independence",
+  "existing_hash_uniqueness_check_is_dependency_visible": true,
+  "new_semantic_question_single_observer": true,
+  "bindings": {
+    "experiments/E845_FIXED_RUN_CONTEXT_PROTOCOL.md": "e83bd60d3192ebef5ae7f9fabe12c5c02d27fe7103f1b5da0a2957c1a15f5673",
+    "tools/register_E845.py": "3ea1e42f4155a31193c2c625968411e178617a3865e92d1f236d7b996c59f74c",
+    "data/metadata/E845_source_history_lookup.json": "bb7aaac201a7d03d2f407b606c93560105ddf35f8d36b5e79ac62ad1fe64f011",
+    "data/metadata/E844_source_role_review.json": "fefc46b7557a66ea3ce6d915b2e38aaa538e1ae7fb7523cb0bd8e3cac071e653",
+    "data/metadata/E844_exposure_log.json": "647acb53ddff39339273f6b59fb39dc71bd6b687d731248ac9a5751389f08a42",
+    "data/metadata/E844_preregistration.json": "445d200044a155e68d4c7406f329a58e2376aec43cfab9c08f23903ea6fbfaba",
+    "data/metadata/E844_code_freeze.json": "3739dd984cb8f86691f240def693d6adf8598b19358680b9ae8666af92a70782",
+    "results/E844/v1/independent_audit.json": "cd18906a084e5427a21c8ecfc6fc822b2639042b371e6bf125f54e3a6ce3eb97",
+    "results/E844/v1/presentation_summary.json": "5e027514959f7116140e630c9672224ec517f48cd2cf2d667691fc192cf6555b",
+    "results/E844/v1/run/producer/complete.json": "ffa8d706872ca469fd7cde2845a43460e0a181217f25c58cfaef0f03d8b12f50",
+    "results/E844/v1/run/reference/complete.json": "eef932e991752f110299eb307d50d8b36c7979e6b02d469a97b782d4227c69f5",
+    "results/E844/report_artifact_manifest.json": "149434500bf76dc05e9547c2b91accb5e9250cfcba72f954ebbefb9a3cb09c16",
+    "reports/E844_AUTHENTIC_INITIAL_RUN_REPORT.md": "4b5c9ca10cfce103af8aae244c85c2c453b22aedbdba2d9e4c5b3123a46774a4",
+    "data/raw/E111_sources/canon_current.xml": "4b28ffd17a2612dc557d7f53bb7e217b4e6d218ab300df54dca01acad53970bc",
+    "data/metadata/E115_preregistration.json": "dc5f287a79e7b617c4e9573f6277c99a72fef1f5d1444f70c5b5a77813f7058c",
+    "tools/E844_io.py": "7834f458fdb92d078b1ad421e5942ecd79319683946e6ca56e68beb8d21c0e55",
+    "tools/E844_reference.py": "61ab97d5d4354bbdfdee5626ca899e6e3d23bf1789b713216311fddae6c88d45",
+    "tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae"
+  }
+}

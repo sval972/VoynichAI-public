@@ -1,0 +1,114 @@
+{
+  "individual": {
+    "ZL": {
+      "complete_pair": {
+        "candidate_hits": 1,
+        "qualified_hits": 1,
+        "qualified_groups": [
+          "f71"
+        ],
+        "qualified_locus_types": {
+          "Lz": 1
+        }
+      },
+      "oteos": {
+        "candidate_hits": 13,
+        "qualified_hits": 2,
+        "qualified_groups": [
+          "f43",
+          "f71"
+        ],
+        "qualified_locus_types": {
+          "Lz": 1,
+          "P0": 1
+        }
+      },
+      "arar": {
+        "candidate_hits": 5,
+        "qualified_hits": 3,
+        "qualified_groups": [
+          "f103",
+          "f71",
+          "f85_f86"
+        ],
+        "qualified_locus_types": {
+          "L0": 1,
+          "Lz": 1,
+          "P0": 1
+        }
+      }
+    },
+    "IT": {
+      "complete_pair": {
+        "candidate_hits": 1,
+        "qualified_hits": 1,
+        "qualified_groups": [
+          "f71"
+        ],
+        "qualified_locus_types": {
+          "Lz": 1
+        }
+      },
+      "oteos": {
+        "candidate_hits": 18,
+        "qualified_hits": 8,
+        "qualified_groups": [
+          "f102",
+          "f43",
+          "f67",
+          "f68",
+          "f69",
+          "f71",
+          "f72"
+        ],
+        "qualified_locus_types": {
+          "Cc": 3,
+          "L0": 1,
+          "Lz": 1,
+          "P0": 2,
+          "Ri": 1
+        }
+      },
+      "arar": {
+        "candidate_hits": 5,
+        "qualified_hits": 4,
+        "qualified_groups": [
+          "f103",
+          "f106",
+          "f31",
+          "f71"
+        ],
+        "qualified_locus_types": {
+          "Lz": 1,
+          "P0": 3
+        }
+      }
+    }
+  },
+  "shared": {
+    "complete_pair": {
+      "candidate_positions": 1,
+      "corroborated_positions": 1,
+      "corroborated_groups": [
+        "f71"
+      ]
+    },
+    "oteos": {
+      "candidate_positions": 22,
+      "corroborated_positions": 2,
+      "corroborated_groups": [
+        "f43",
+        "f71"
+      ]
+    },
+    "arar": {
+      "candidate_positions": 7,
+      "corroborated_positions": 1,
+      "corroborated_groups": [
+        "f71"
+      ]
+    }
+  },
+  "no_semantic_or_phonetic_assignment": true,
+  "whole_locus_rule_is_conservative": true
+}

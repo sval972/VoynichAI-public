@@ -1,0 +1,52 @@
+{
+  "utc": "2026-10-17T14:55:27.079014+00:00",
+  "before_source_geometry_or_render_or_views": true,
+  "source_path": "data/raw/external_methods/E805/01_entity.bin",
+  "source_sha256": "a11b4ac97ec4797bd5b274c765d9cf4b41b20d79eaf63c5a55544114af3f2a05",
+  "expected_page_count": 49,
+  "fixed_PDF_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    46,
+    47,
+    48,
+    49
+  ],
+  "ranges": [
+    [
+      1,
+      8
+    ],
+    [
+      46,
+      49
+    ]
+  ],
+  "DPI": 216,
+  "perpage_pixel_cap": 24000000,
+  "aggregate_RGB_cap": 402653184,
+  "compressed_output_byte_cap": 167772160,
+  "max_working_RAM_bytes": 1073741824,
+  "no_network_or_text_extraction": true,
+  "identity_status_before_views": "CATALOGUE_CANDIDATE_ONLY_PRINTED_UNVERIFIED",
+  "no_native_or_protected_or_original_manuscript": true,
+  "bindings": {
+    "experiments/E806_WILLIS_FIXED_READINESS_PROTOCOL.md": "ce6af42d532b913f37877b1bf115ed91149c84d7eb77511882eecf43ef5c47f1",
+    "tools/register_E806.py": "59c7be2c25d6531302fe8f5bb5b3aedbd64bd406256914cd8a96f8ec23c41e63",
+    "logs/source_history_lookups/E806_fixed_pages_v1.json": "c3accfa7b71ba13cd0edf9e7ec571f04020568652a0091999ad491f49d0c9363",
+    "logs/source_history_lookups/E806_manual_history_v1.json": "c56094d2c2d85508d07447ca09f8a5397726f776e7024909ae1bc2a41e0de95d",
+    "results/E805/report_artifact_manifest.json": "1affdf0a7f1306139b6f677b29574993432f778fc08c6bde4cf3cefd01e02bec",
+    "reports/E805_WILLIS_1638_PDF_ADMISSION_REPORT.md": "3f8ba27148f2cb250f8b407690189b44c6cf4f28643b9bfc89089a596808208b",
+    "results/E805/v1/independent_audit.json": "c9cb9563f211fc7cb67f393909efd20487c5c3b75b0048c53a8caa537bcbe92d",
+    "data/metadata/E805_exposure_log.json": "2c12106a53c5a42991b72a6b7cd56f78852361a4a6151ff4078549c11dfcbb22",
+    "data/raw/external_methods/E805/01_entity.bin": "a11b4ac97ec4797bd5b274c765d9cf4b41b20d79eaf63c5a55544114af3f2a05",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "reports/E801_MGH_FIXED_ORIENTATION_READING_REPORT.md": "74ecdf0a9c1dae5961122493be880f8fb2a97609b90ce8bcff01bc56c9b6130f"
+  }
+}

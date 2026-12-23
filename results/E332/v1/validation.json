@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all20_fixtures_982_nodes_weighted_group_bindings_exact": true,
+    "all21_long_sequences_84_main_probability_receipts_exact": true,
+    "operational_producer300_independent900_peak1GiB": true
+  },
+  "joint_qualification_pass": true,
+  "nodes": 982,
+  "scientific_fixtures": 20,
+  "long_sequences": 21,
+  "long_model_records": 42,
+  "main_probability_receipts": 84,
+  "individual_direct_row_likelihoods": 12044,
+  "independent_direct_Fraction_products_no_grouped_or_inference_import": true,
+  "exact_receipts_reconstructible_from_preserved_inputs": true,
+  "display_log_tolerance_bits": 1e-08,
+  "numerical_seconds": 49.54672009998467,
+  "prior_unique_hash_checks": 36560,
+  "total_seconds": 94.13171099999454
+}

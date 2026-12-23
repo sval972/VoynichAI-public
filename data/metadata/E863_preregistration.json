@@ -1,0 +1,109 @@
+{
+  "utc": "2026-10-19T14:58:42.844219+00:00",
+  "before_implementation_parser_qualification_or_alternative_source_evaluation": true,
+  "exploratory_after_original_LR162_negative": true,
+  "source_path": "data/raw/external_methods/LR162/04_entity.bin",
+  "expected_SHA256": "b12cb0f874ca687a2ed6a5fce33f4bfab35ec850c74dd64b4b9a8c1510cd4537",
+  "expected_bytes": 100252,
+  "expected_source_files": 110,
+  "target_distribution": "safetensors",
+  "target_version": "0.4.2",
+  "target_runtime": "CPython3.12_WIN_AMD64",
+  "ordered_tag_subset": [
+    [
+      "cp312",
+      "cp312",
+      "win_amd64"
+    ],
+    [
+      "cp312",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "cp311",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "cp310",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "cp39",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "cp38",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "cp37",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "cp36",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "cp35",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "cp34",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "cp33",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "cp32",
+      "abi3",
+      "win_amd64"
+    ],
+    [
+      "py3",
+      "none",
+      "any"
+    ]
+  ],
+  "requires_unique_minimum_rank": true,
+  "max_displayed_candidates": 16,
+  "parser_tooling_inventory": "results/operations/packaging263_tooling_identity_20261019/inventory.json",
+  "packaging_version": "26.3",
+  "prediction": "UNIQUE_RANK0_CP312_CP312_WIN_AMD64_DESCRIPTOR",
+  "no_request_package_bytes_install_model_or_native": true,
+  "bindings": {
+    "experiments/E863_CONSERVATIVE_SAFETENSORS_TAG_SELECTION_PROTOCOL.md": "e62f2880b2e70900aa5c24aeaea4452ddbc27e73e251a7835f06d58a935e5271",
+    "tools/register_E863.py": "74ba6306531f2411fec10d5d625c4184d0cf0e39b5e62f812cf0dab49816cedc",
+    "data/metadata/E863_source_history_lookup.json": "f2ac180d78e7fba13ab28318d47e530898e5154568ed5bea5581f4569fb37ddf",
+    "data/raw/external_methods/LR162/04_entity.bin": "b12cb0f874ca687a2ed6a5fce33f4bfab35ec850c74dd64b4b9a8c1510cd4537",
+    "reports/E862_FIXED_SAFETENSORS_SELECTION_AUDIT_REPORT.md": "0d5fda61d85d1f88b66912fb75697b61e06cbfd465c614b0e53c719391a81ded",
+    "results/E862/v1/independent_audit.json": "7bd4b84dda9a996b69579465cc60a4a2449f46af5b37a00a6aa605c530225ce2",
+    "results/E862/report_artifact_manifest.json": "5c28f07295e2b954832ed7d02d8a8e4a2a5f2b8769c2a720f967fe92aca32799",
+    "data/metadata/E862_exposure_log.json": "6369859ba5af859f4a48b6293aa99d3846be528ef1edb2a018d9cd2872812033",
+    "reports/LR162_PINNED_DEPENDENCY_METADATA_REPORT.md": "ec08bc80f40e38065aa518ee49d26e5a9184cf105b3fa0818b7527364310b195",
+    "reports/LR162_COMPUTATIONAL_INVENTORY_SCOPE_CLARIFICATION.md": "9aab590ef1ff23cef2ffa495f6e76ed22a53db86f9aa0ba7e5817d6e054ef78a",
+    "results/LR162/v1/independent_audit.json": "7174db4190c10f26824526ace1fbc3f64c4fc42493f4fce61c6163e19530a8a5",
+    "results/operations/packaging263_tooling_identity_20261019/inventory.json": "db13292483e39e53587061049fd06d7f330ffd448184bfb4fc28ac37417e3643",
+    "results/operations/packaging263_tooling_identity_20261019/artifact_manifest.json": "53a22901fc8d0cc23b3b85f7a9687c90f5c031b026334e314c05d7d10bcf4795",
+    "reports/PACKAGING263_ANALYSIS_TOOLING_IDENTITY_NOTE.md": "5690baf5a9d4d76ebaaf5e9e51a46ffa18c90919e5240b2806baaa12c60b6574",
+    "tools/inventory_packaging263_tooling_OP.py": "b8cbdbe03d1e021233b56a1898cab94eedd8823b90ba530fcaf0af47119fcf79",
+    "logs/storage_resume_2026_10_03/OP_packaging263_tooling_inventory_v1.log": "5b56e50201271d9d0ecfc56f440ffb98659ea6550e2469ce6c85bc671cb9266d",
+    "logs/storage_resume_2026_10_03/OP_packaging263_tooling_inventory_v1_guard.json": "431c626c9d05ca2b903aa99b163cfd0aa5aead726e88fac12f796c9073ccd429",
+    "reports/E861_LOCAL_CPU_NUMERIC_READINESS_REPORT.md": "ade536000f1c8092b869c4ca2b1a1fd650e3721fc7adea0c6327d8bef4467c12",
+    "reports/E856_KNOWN_SOURCE_CONTROL_DESIGN_REPORT.md": "9cdfddcca3f6dd95431df5e977834fb4ab518f13984e15720c409be1b7bdc907",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "data/metadata/E855_process_partial.json": "02035a6c6a1c11698b0ba41d5c9dd52dc8bec072660d8fb79a7c272c057aa423",
+    "logs/resume_20261019_checkpoint_78.json": "9ff2a830daec33aa2232072981cb805b51d2b134f85793fae33c3047536424ed"
+  }
+}

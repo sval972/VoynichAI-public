@@ -1,0 +1,105 @@
+{
+  "utc": "2026-10-19T06:44:21.613144+00:00",
+  "status": "PASS",
+  "cases": [
+    "actual-two-parser-good",
+    "actual-two-parser-named",
+    "actual-two-parser-empty",
+    "actual-two-parser-unknown",
+    "actual-two-parser-wrong_count",
+    "actual-two-parser-long_title",
+    "actual-two-parser-too_many",
+    "actual-two-parser-too_deep",
+    "actual-two-parser-total_titles",
+    "projection-agree",
+    "projection-different_title",
+    "projection-different_page",
+    "projection-unknown",
+    "projection-boolean_index",
+    "projection-boolean_level",
+    "projection-bad_page",
+    "projection-false_complete",
+    "projection-title_bound",
+    "partial-no-ledger",
+    "reading-cap",
+    "actual-preflight-contract",
+    "preflight-reject-script",
+    "preflight-reject-worker_returncode",
+    "preflight-reject-storage_events",
+    "preflight-reject-stop_reason",
+    "preflight-reject-started_utc"
+  ],
+  "case_count": 26,
+  "actual_stage_driver_cases": [
+    {
+      "case": "good",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_pipeline_final_functions": true,
+      "synthetic_guards": true,
+      "transport_injected_for_negative_branch": false,
+      "actual_two_owned_parser_workers": true
+    },
+    {
+      "case": "empty",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_pipeline_final_functions": true,
+      "synthetic_guards": true,
+      "transport_injected_for_negative_branch": false,
+      "actual_two_owned_parser_workers": true
+    },
+    {
+      "case": "disagreement",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_pipeline_final_functions": true,
+      "synthetic_guards": true,
+      "transport_injected_for_negative_branch": true,
+      "actual_two_owned_parser_workers": false
+    },
+    {
+      "case": "producer_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_UNRUN",
+      "actual_pipeline_final_functions": true,
+      "synthetic_guards": true,
+      "transport_injected_for_negative_branch": true,
+      "actual_two_owned_parser_workers": false
+    },
+    {
+      "case": "reference_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_UNRUN",
+      "actual_pipeline_final_functions": true,
+      "synthetic_guards": true,
+      "transport_injected_for_negative_branch": true,
+      "actual_two_owned_parser_workers": false
+    },
+    {
+      "case": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_UNRUN",
+      "actual_pipeline_final_functions": true,
+      "synthetic_guards": true,
+      "transport_injected_for_negative_branch": true,
+      "actual_two_owned_parser_workers": false
+    },
+    {
+      "case": "missing_stage",
+      "P0": "FINAL_REJECTED_MISSING_STAGE",
+      "actual_pipeline_final_functions": true,
+      "synthetic_guards": true,
+      "transport_injected_for_negative_branch": true,
+      "actual_two_owned_parser_workers": false
+    }
+  ],
+  "actual_reader_cases": [
+    "small",
+    "empty",
+    "partial_stop"
+  ],
+  "real_owned_process_controls": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "negative_final_branches_qualified": true,
+  "source_free": true,
+  "no_network_or_source_body": true,
+  "synthetic_receipts_disclosed": true
+}

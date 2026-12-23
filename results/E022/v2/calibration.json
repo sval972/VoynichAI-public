@@ -1,0 +1,49 @@
+{
+  "pass": true,
+  "scopes": {
+    "FOLIO": {
+      "independent": {
+        "datasets": 16,
+        "mean_residuals": {
+          "equal": 0.0055460056981335255,
+          "one": -0.0045869694454414925,
+          "near": 0.0009590362526920373
+        },
+        "variable_reference": true,
+        "pass": true
+      },
+      "copy": {
+        "datasets": 16,
+        "mean_residuals": {
+          "equal": 0.4132345600771716,
+          "one": -0.23122448178391963,
+          "near": 0.18201007829325194
+        },
+        "variable_reference": true,
+        "pass": true
+      }
+    },
+    "LOCUS": {
+      "independent": {
+        "datasets": 16,
+        "mean_residuals": {
+          "equal": 0.006702036970567123,
+          "one": -0.0019103609565685777,
+          "near": 0.004791676013998568
+        },
+        "variable_reference": true,
+        "pass": true
+      },
+      "copy": {
+        "datasets": 16,
+        "mean_residuals": {
+          "equal": 0.23442827979181624,
+          "one": -0.12947269831299354,
+          "near": 0.10495558147882267
+        },
+        "variable_reference": true,
+        "pass": true
+      }
+    }
+  }
+}

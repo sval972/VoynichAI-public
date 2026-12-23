@@ -1,0 +1,9 @@
+from pathlib import Path
+p=Path('tools/run_balanced_budget_continuation.py');assert not p.exists();s=Path('tools/run_balanced_multisource_fit.py').read_text(encoding='utf-8-sig');s=s.replace('from src.imaging.balanced_fit import', 'from src.imaging.ctc_checkpoint_state import restore_arm\nfrom src.imaging.balanced_fit import');s=s.replace("O=Path('results/E161/v1');r=load('data/metadata/E161_preregistration.json')", "O=Path('results/E162/v1');r=load('data/metadata/E162_preregistration.json')")
+s=s.replace('rounds=200,updates_per_arm=12800,','rounds=600,cumulative_updates_per_arm=38400,new_updates_per_arm=25600,')
+a=s.index('base=initialize(seed=20261003);');b=s.index('\ndef checkpoint',a)
+s=s[:a]+'''arms=('paired_white','mispaired_white','paired_varied','mispaired_varied');assert sha(r['starting_checkpoint'])==r['starting_checkpoint_sha256'];archive=np.load(r['starting_checkpoint']);restored={a:restore_arm(archive,a) for a in arms};P={a:v[0] for a,v in restored.items()};opts={a:v[1] for a,v in restored.items()};assert all(o.steps==12800 for o in opts.values());sampler=BalancedCycles(groups)
+for _ in range(200):sampler.next()
+epochs=[];cps=[];counts=load('results/E161/v1/sample_counts.json');assert set(counts)==set(rows);(O/'checkpoints').mkdir();started=time.perf_counter();occurrence=6400
+''' +s[b:]
+s=s.replace('checkpoint(0);completed=0','checkpoint(200);completed=200').replace('for round in range(1,201):','for round in range(201,601):').replace('full=completed==200 and','full=completed==600 and').replace('updates_per_arm=opts[arms[0]].steps,outputs=', 'updates_per_arm=opts[arms[0]].steps,new_updates_per_arm=opts[arms[0]].steps-12800,outputs=');s=s.replace("weight_updates_finished=True,CAL_FINAL", "weight_updates_finished=True,parent_checkpoint=r['starting_checkpoint'],parent_checkpoint_sha256=r['starting_checkpoint_sha256'],CAL_FINAL");p.write_text(s,encoding='utf-8')

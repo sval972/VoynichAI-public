@@ -1,0 +1,44 @@
+{
+  "math_graphs": 63145,
+  "math_reason_counts": {
+    "NO_PATH": 2640,
+    "SUPPORTED_UNIQUE_SPELLING": 10848,
+    "SEQUENCE_AMBIGUITY": 49402,
+    "BLANK": 255
+  },
+  "base_transfer": [
+    {
+      "threshold": 100,
+      "cases": 69,
+      "supported_correct": 61,
+      "supported_wrong": 0,
+      "refused": 8,
+      "supported_with_multiple_graph_partitions": 30
+    },
+    {
+      "threshold": 130,
+      "cases": 69,
+      "supported_correct": 69,
+      "supported_wrong": 0,
+      "refused": 0,
+      "supported_with_multiple_graph_partitions": 35
+    },
+    {
+      "threshold": 160,
+      "cases": 69,
+      "supported_correct": 69,
+      "supported_wrong": 0,
+      "refused": 0,
+      "supported_with_multiple_graph_partitions": 34
+    }
+  ],
+  "omission_cases": 92,
+  "omission_pattern_rows": 115591,
+  "omission_reason_counts": {
+    "NO_PATH": 92
+  },
+  "omission_false_supported_spellings": 0,
+  "alias_cases": 23,
+  "wrong_key_cases": 69,
+  "seconds": 48.457570200029295
+}

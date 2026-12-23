@@ -1,0 +1,1 @@
+PASS independent exact claim/document/figure-data audit:746 bindings,508 inherited unchanged,24 plotted values. [Validation](../../../results/E356/v1/validation.json). Internal, unsubmitted and unpublished; not external replication, novelty assessment, peer review or decipherment.

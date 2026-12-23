@@ -1,0 +1,11 @@
+{
+  "predictions": {
+    "improving_full_swap_at_loss": false,
+    "improving_full_swap_at_zero": false,
+    "chosen_reduces_errors_both": false
+  },
+  "joint_diagnostic_prediction_pass": false,
+  "all_integrity_checks_pass": true,
+  "candidates": 506,
+  "no_global_cycle_climb_or_native_claim": true
+}

@@ -1,0 +1,663 @@
+{
+  "utc": "2026-10-16T18:51:51.712658+00:00",
+  "retrospective_completed_outcomes": true,
+  "no_new_experiment": true,
+  "inherited_claims": 1204,
+  "new_claims": 47,
+  "claims": [
+    {
+      "id": "C1205",
+      "label": "SOUND_KEYS",
+      "source": "results/E730/v2/summary.json",
+      "path": [
+        "sound_keys"
+      ],
+      "expected": 50,
+      "description": "Selected source sound keys",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1206",
+      "label": "MARKER_KEYS",
+      "source": "results/E730/v2/summary.json",
+      "path": [
+        "marker_keys"
+      ],
+      "expected": 2,
+      "description": "Selected source marker keys",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1207",
+      "label": "RULES",
+      "source": "results/E730/v2/summary.json",
+      "path": [
+        "generated_rows"
+      ],
+      "expected": 1468,
+      "description": "Source-derived ordered literal joining rules",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1208",
+      "label": "UNFLAGGED_IDENTITY_BLOCKS",
+      "source": "results/E731/v1/summary.json",
+      "path": [
+        "disposition_blocks",
+        "READY_IDENTITY"
+      ],
+      "expected": 29,
+      "description": "Complete-unflagged ready identity blocks",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1209",
+      "label": "UNFLAGGED_CHANGED_BLOCKS",
+      "source": "results/E731/v1/summary.json",
+      "path": [
+        "ready_changed_blocks"
+      ],
+      "expected": 0,
+      "description": "Complete-unflagged ready changed blocks",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1210",
+      "label": "READY",
+      "source": "results/E732/v1/summary.json",
+      "path": [
+        "disposition_blocks",
+        "READY"
+      ],
+      "expected": 526,
+      "description": "Ready supplied-annotation blocks",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1211",
+      "label": "CHANGED",
+      "source": "results/E732/v1/summary.json",
+      "path": [
+        "ready_changed_blocks"
+      ],
+      "expected": 466,
+      "description": "Ready changed blocks",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1212",
+      "label": "CHANGED_COMPATIBLE",
+      "source": "results/E732/v1/summary.json",
+      "path": [
+        "actual_compatible_changed"
+      ],
+      "expected": 147,
+      "description": "Fixed-provider compatible changed blocks",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1213",
+      "label": "FIXED_ACTUAL",
+      "source": "results/E733/v1/summary.json",
+      "path": [
+        "categories",
+        "MATCH_CORE_COMPATIBLE"
+      ],
+      "expected": 207,
+      "description": "All fixed-provider compatible actual streams",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1214",
+      "label": "FIXED_FAILED",
+      "source": "results/E733/v1/summary.json",
+      "path": [
+        "changed_failure_categories",
+        "FAIL_MANDATORY_CORE_ABSENT"
+      ],
+      "expected": 319,
+      "description": "Changed fixed-provider failures with absent mandatory core",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1215",
+      "label": "PREFIX_REJECTED_ALL",
+      "source": "results/E733/v1/summary.json",
+      "path": [
+        "subsets",
+        "ALL_READY",
+        "negative_prefix_rejected"
+      ],
+      "expected": 524,
+      "description": "Ready first-sound mutations rejected by protected-prefix condition",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1216",
+      "label": "PREFIX_REJECTED_MATCHED",
+      "source": "results/E733/v1/summary.json",
+      "path": [
+        "subsets",
+        "CHANGED_MATCHED",
+        "negative_prefix_rejected"
+      ],
+      "expected": 146,
+      "description": "Matched changed mutations already rejected by protected prefix",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1217",
+      "label": "FIXED_NEGATIVE",
+      "source": "results/E734/v1/inverse_queries.jsonl.gz",
+      "path": [
+        "old_provider_sequence_count"
+      ],
+      "expected": 0,
+      "description": "Fixed-provider admitted mutated streams across the same ready population",
+      "operation": "count_positive_filtered",
+      "filters": {
+        "scope": "EXPOSED_TRAIN_TYPES_ORACLE",
+        "target_kind": "FROZEN_NEGATIVE"
+      }
+    },
+    {
+      "id": "C1218",
+      "label": "GLOBAL_TYPES",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "global_word_types"
+      ],
+      "expected": 2257,
+      "description": "Exposed TRAIN type-oracle vocabulary size",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1219",
+      "label": "LOCAL_ACTUAL",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "scopes",
+        "LOCAL_TYPES_ORACLE",
+        "counts",
+        "ACTUAL_positive"
+      ],
+      "expected": 208,
+      "description": "LOCAL oracle actual",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1220",
+      "label": "LOCAL_NEGATIVE",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "scopes",
+        "LOCAL_TYPES_ORACLE",
+        "counts",
+        "FROZEN_NEGATIVE_positive"
+      ],
+      "expected": 2,
+      "description": "LOCAL oracle negative",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1221",
+      "label": "LOCAL_PROVIDER_ALTERNATIVES",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "scopes",
+        "LOCAL_TYPES_ORACLE",
+        "counts",
+        "previously_compatible_with_alternative_sequence"
+      ],
+      "expected": 5,
+      "description": "LOCAL oracle provider alternatives",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1222",
+      "label": "LOCAL_NEW_COMPATIBLE",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "scopes",
+        "LOCAL_TYPES_ORACLE",
+        "counts",
+        "previously_incompatible_now_positive"
+      ],
+      "expected": 1,
+      "description": "LOCAL oracle new compatible",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1223",
+      "label": "LOCAL_PROVIDER_UNIQUE",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "scopes",
+        "LOCAL_TYPES_ORACLE",
+        "counts",
+        "provider_sequence_unique_relative_to_oracle"
+      ],
+      "expected": 202,
+      "description": "LOCAL oracle provider unique",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1224",
+      "label": "GLOBAL_ACTUAL",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "scopes",
+        "EXPOSED_TRAIN_TYPES_ORACLE",
+        "counts",
+        "ACTUAL_positive"
+      ],
+      "expected": 247,
+      "description": "GLOBAL oracle actual",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1225",
+      "label": "GLOBAL_NEGATIVE",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "scopes",
+        "EXPOSED_TRAIN_TYPES_ORACLE",
+        "counts",
+        "FROZEN_NEGATIVE_positive"
+      ],
+      "expected": 47,
+      "description": "GLOBAL oracle negative",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1226",
+      "label": "GLOBAL_PROVIDER_ALTERNATIVES",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "scopes",
+        "EXPOSED_TRAIN_TYPES_ORACLE",
+        "counts",
+        "previously_compatible_with_alternative_sequence"
+      ],
+      "expected": 163,
+      "description": "GLOBAL oracle provider alternatives",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1227",
+      "label": "GLOBAL_NEW_COMPATIBLE",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "scopes",
+        "EXPOSED_TRAIN_TYPES_ORACLE",
+        "counts",
+        "previously_incompatible_now_positive"
+      ],
+      "expected": 40,
+      "description": "GLOBAL oracle new compatible",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1228",
+      "label": "GLOBAL_PROVIDER_UNIQUE",
+      "source": "results/E734/v1/summary.json",
+      "path": [
+        "scopes",
+        "EXPOSED_TRAIN_TYPES_ORACLE",
+        "counts",
+        "provider_sequence_unique_relative_to_oracle"
+      ],
+      "expected": 44,
+      "description": "GLOBAL oracle provider unique",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1229",
+      "label": "ACTUAL_LABEL_AMBIGUOUS",
+      "source": "results/E732/v1/independent_audit.json",
+      "path": [
+        "actual_ambiguous_blocks"
+      ],
+      "expected": 5,
+      "description": "Fixed-provider actual streams with multiple labelled rule analyses",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1230",
+      "label": "HIDDEN_STREAM_LENGTH",
+      "source": "results/E735/v1/selection_receipt.json",
+      "path": [
+        "unit_length"
+      ],
+      "expected": 40,
+      "description": "Single hidden-key control length in supplied units",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1231",
+      "label": "HIDDEN_VISIBLE_LABELS",
+      "source": "results/E735/v1/selection_receipt.json",
+      "path": [
+        "visible_symbols"
+      ],
+      "expected": 21,
+      "description": "Single hidden-key visible labels",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1232",
+      "label": "KNOWN_KEYS",
+      "source": "results/E735/v1/known/summary.json",
+      "path": [
+        "exact_key_count"
+      ],
+      "expected": 1,
+      "description": "Known-map control exact visible keys",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1233",
+      "label": "KNOWN_ANALYSES",
+      "source": "results/E735/v1/known/summary.json",
+      "path": [
+        "exact_analysis_count"
+      ],
+      "expected": 1,
+      "description": "Known-map control exact labelled analyses",
+      "operation": "integer_string",
+      "filters": null
+    },
+    {
+      "id": "C1234",
+      "label": "HIDDEN_STATES",
+      "source": "results/E735/v1/unknown/summary.json",
+      "path": [
+        "states"
+      ],
+      "expected": 10000,
+      "description": "Hidden-key retained states",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1235",
+      "label": "HIDDEN_EDGES",
+      "source": "results/E735/v1/unknown/summary.json",
+      "path": [
+        "edges"
+      ],
+      "expected": 10222,
+      "description": "Hidden-key retained edges",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1236",
+      "label": "HIDDEN_EXPANDED",
+      "source": "results/E735/v1/unknown/summary.json",
+      "path": [
+        "expanded_states"
+      ],
+      "expected": 0,
+      "description": "Hidden-key fully expanded states",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1237",
+      "label": "HIDDEN_ACCEPTED_LOWER",
+      "source": "results/E735/v1/unknown/summary.json",
+      "path": [
+        "valid_key_count_lower_bound"
+      ],
+      "expected": 0,
+      "description": "Hidden-key valid accepted-key lower bound",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1238",
+      "label": "ROOT_EDGES",
+      "source": "results/E736/v2/summary.json",
+      "path": [
+        "counts",
+        "labelled_root_edges"
+      ],
+      "expected": 11045,
+      "description": "Full first-layer labelled edges",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1239",
+      "label": "ROOT_CHILDREN",
+      "source": "results/E736/v2/summary.json",
+      "path": [
+        "counts",
+        "distinct_child_states"
+      ],
+      "expected": 10778,
+      "description": "Full distinct first-layer children",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1240",
+      "label": "ROOT_RETAINED_CHILDREN",
+      "source": "results/E736/v2/summary.json",
+      "path": [
+        "counts",
+        "retained_distinct_child_states"
+      ],
+      "expected": 9999,
+      "description": "Retained distinct children",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1241",
+      "label": "ROOT_REFERENCE_COMPATIBLE",
+      "source": "results/E736/v2/summary.json",
+      "path": [
+        "counts",
+        "reference_consistent_edges"
+      ],
+      "expected": 1,
+      "description": "Posthoc reference-compatible first-layer edges",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1242",
+      "label": "ROOT_SUCCESS_RETAINED",
+      "source": "results/E736/v2/summary.json",
+      "path": [
+        "counts",
+        "retained_known_successful_first_edges"
+      ],
+      "expected": 1,
+      "description": "Known successful first edges already retained",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1243",
+      "label": "ROOT_KNOWN_ORDINAL",
+      "source": "results/E736/v2/summary.json",
+      "path": [
+        "known_first_edge_details",
+        0,
+        "ordinal"
+      ],
+      "expected": 6014,
+      "description": "Zero-based known successful first-edge ordinal",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1244",
+      "label": "FORECAST_TARGETS",
+      "source": "results/E725/v1/summary.json",
+      "path": [
+        "overall",
+        "ID",
+        "targets"
+      ],
+      "expected": 356,
+      "description": "Earlier forward-forecast supplied targets",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1245",
+      "label": "FORECAST_CHANGES",
+      "source": "results/E725/v1/summary.json",
+      "path": [
+        "overall",
+        "ID",
+        "changed_targets"
+      ],
+      "expected": 32,
+      "description": "Earlier forward-forecast changed targets",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1246",
+      "label": "FORECAST_CHANGE_CORRECT",
+      "source": "results/E725/v1/summary.json",
+      "path": [
+        "overall",
+        "END_CONTEXT",
+        "changed_correct"
+      ],
+      "expected": 0,
+      "description": "Context forward forecasts correct on changed targets",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1247",
+      "label": "FORECAST_ID_CORRECT",
+      "source": "results/E725/v1/summary.json",
+      "path": [
+        "overall",
+        "ID",
+        "correct"
+      ],
+      "expected": 324,
+      "description": "Identity forward forecasts correct",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1248",
+      "label": "FORECAST_CONTEXT_CORRECT",
+      "source": "results/E725/v1/summary.json",
+      "path": [
+        "overall",
+        "END_CONTEXT",
+        "correct"
+      ],
+      "expected": 320,
+      "description": "Context forward forecasts correct",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1249",
+      "label": "GAP_EVENTS",
+      "source": "results/E741/v1/summary.json",
+      "path": [
+        "paired_gap_events"
+      ],
+      "expected": 20,
+      "description": "Separate native gap-support events",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1250",
+      "label": "GAP_GROUPS",
+      "source": "results/E741/v1/summary.json",
+      "path": [
+        "paired_gap_physical_groups"
+      ],
+      "expected": 11,
+      "description": "Separate native gap-support groups",
+      "operation": "value",
+      "filters": null
+    },
+    {
+      "id": "C1251",
+      "label": "GAP_CONTROL_EVENTS",
+      "source": "results/E741/v1/summary.json",
+      "path": [
+        "same_page_control_supported_events"
+      ],
+      "expected": 1,
+      "description": "Separate native same-page-supported gap events",
+      "operation": "value",
+      "filters": null
+    }
+  ],
+  "bindings": {
+    "experiments/E742_INTERNAL_V015_ORACLE_SYNTHESIS_PROTOCOL.md": "80b7ef97a38b974a53c5a3ecf69337c60a3bc9ef8104a9accc912d8008f5e4ff",
+    "papers/component_cipher_controls/v0.14/claim_table.md": "e098b196c10d148e0b9edfc50022a577daf88a66021f269b99427bcb19f1d9a4",
+    "papers/component_cipher_controls/v0.14/derived_displays.json": "260953a318167be100a8a18615445cdc5dbcbe84865c92d03bf0a77e808dd0c0",
+    "papers/component_cipher_controls/v0.14/manuscript.md": "ed55f46051cc77dd5c4094072ae4f12b9696eabef4c198f0295d848bfe18a1a0",
+    "results/E706/v1/claims.json": "a2230fc18b2fb4a29188a272b69535e1e8f4a2380eb01174e9a396d2ec698f43",
+    "results/E725/report_artifact_manifest.json": "69ab016f7d6fe098242788134b71e1eb79267858c4e705a5a982e97f4561ba07",
+    "results/E725/v1/summary.json": "0cfc87660f8c649c79d4b8efdadd2a2bc541ea223e3d66d6af2ebcdc75d82777",
+    "results/E730/report_artifact_manifest.json": "030e66957108bc97efc05cfdbf6d0052098fbc3ddfdf29b41627485da0136173",
+    "results/E730/v2/summary.json": "e05b273664779214cd8bfa5a12c9aa93b8eaf65e7b4dd5f0e5325c2006851bf4",
+    "results/E731/report_artifact_manifest.json": "6be52cb93bce36ec7323bfabea3c7647dd2bd9167d638eac3a9a2631ea3d47af",
+    "results/E731/v1/summary.json": "4a43960e4b995da41575d7f3fcbf0296990bba163ed87520d0e87673c34e4e98",
+    "results/E732/report_artifact_manifest.json": "8d982a580032ee0fcee55bd3c6e7cd14e3a49ba08126898bd4ad2b44ae21b18d",
+    "results/E732/v1/block_consistency.jsonl.gz": "66def47b72246e4fd6f084a947d96f76563da9cfdd347f4afbd36664b7da7371",
+    "results/E732/v1/independent_audit.json": "8d5bbac2526df7e7294ecf69518930dd7e9a31614c7ab5e2baff40a5b899b37e",
+    "results/E732/v1/summary.json": "a90af9f1bef3d479d07efc82b9de5cd56b58303fc29cc94c93bd224c94912476",
+    "results/E733/report_artifact_manifest.json": "5872d7614855f15e52bed806565527ceec5392ad07c25244d50c076d050843d5",
+    "results/E733/v1/summary.json": "8e2fe69a8b5b8616f9439c4792f9d44e6df2d9577acfb6f0c3cfe15e74aad22c",
+    "results/E734/report_artifact_manifest.json": "8f863eb0c6b3415024cb6b2c738a7dee0eb7cc9791cf5446c085edd4ea6ef038",
+    "results/E734/v1/inverse_queries.jsonl.gz": "74a9b7fc1f5d8def97888852e7b8272fa2901a20c8c39c206a3832e4fc3d269d",
+    "results/E734/v1/summary.json": "d7d1001b52804787d097e9314ffcd74dd1868617dc12a4165da55f543069de8b",
+    "results/E735/report_artifact_manifest.json": "c4610219f22059eabba684fa8bfb791a7b93661920404aa422b180142eb3098e",
+    "results/E735/v1/known/summary.json": "064058fcd237abaaaf4c228a4c8cf94dce56155668db7f05301342fdd2bb33ba",
+    "results/E735/v1/selection_receipt.json": "4296357529ba8e270c57e07eed5ac473c00d9c5d0b32942dedf42e947b6b696b",
+    "results/E735/v1/unknown/summary.json": "6065c458d5ab13cfb8caf113540d0b24d78c7368d6003d52201c0aa28e82446b",
+    "results/E736/report_artifact_manifest.json": "564cd8fb5d84cd0e04b420dccbfb4a419737e61acfdb0cd49b8c4afe7ca72462",
+    "results/E736/v2/summary.json": "7064f3fd5b69ff68f8191531fb68217959b60ecf8dc2d76422a47020e760e757",
+    "results/E741/report_artifact_manifest.json": "264cd53324068425cf219f90533b8176efdaf76ec03d0366bea3fd8be3baa931",
+    "results/E741/v1/summary.json": "49a1926a437fd484cc0f753f0022a41bed5dab08c75745a53e073f2bedeeb7c9",
+    "tools/E742_claim_specs.py": "e51ddc17096542f98e342cca6b7b0a84e76287ebdc3994d883e76c7ae591865f",
+    "tools/register_E742_paper.py": "24ee86ea1fc43f10adce940762894fcba2f9fa29127918bdc42a163b81bf67eb"
+  }
+}

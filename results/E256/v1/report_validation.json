@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "report_sha256": "bc7138185b5b565248957b64722a4e271978f754a52a9c51fe9093e4a5a072e1",
+  "writer_sha256": "d548a80520e141eb161a51ed5b4a8a52d0322df94378cdd19ca76881c8a0e805",
+  "table_rows": 4,
+  "line_book_records": 4514,
+  "category_totals": {
+    "ORIGINAL_WORD_BOUNDARIES_SUPPORTED": 2857,
+    "SUPPORTED_ONLY_WITH_COMPONENTS_SPANNING_GAPS": 760,
+    "UNSUPPORTED_EVEN_WITH_GAP_SPANNING": 897
+  },
+  "plain_language": true,
+  "no_token_repair_or_mandatory_selected_cut_or_historical_family_claim": true
+}

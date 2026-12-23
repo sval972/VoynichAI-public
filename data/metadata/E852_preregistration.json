@@ -1,0 +1,47 @@
+{
+  "utc": "2026-10-19T11:37:46.856762+00:00",
+  "before_implementation_render_or_views": true,
+  "source_path": "data/raw/external_articles/E850/book.pdf",
+  "expected_PDF_page_count": 229,
+  "fixed_PDF_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "DPI": 144,
+  "max_frame_pixels": 6000000,
+  "max_edge": 4096,
+  "max_RGB_bytes": 41943040,
+  "max_compressed_bytes": 25165824,
+  "PDF_geometry_producer": "results/E851/v1/run/pypdf.json",
+  "PDF_geometry_reference": "results/E851/v1/run/all_pdfinfo_stdout.bin",
+  "predicted_title_PDF_page": 6,
+  "predictions": [
+    "visible title withinPDF1\u20138",
+    "HIGH physical volume and date"
+  ],
+  "no_OCR_text_extraction_model_or_native": true,
+  "bindings": {
+    "experiments/E852_BOTANICAL_FRONTMATTER_PHYSICAL_REVIEW_PROTOCOL.md": "ec22637f3038e772aec153d37437cb5a4254dccda8a4754a8e7e1d92e1b09815",
+    "tools/register_E852.py": "b2c83b603ae69c3abc83cec556a898d254bd9ea7d56da683cc6b278bc642e89c",
+    "data/metadata/E852_source_history_lookup.json": "8e6d9eed983dd726282209cb4614b44d5dfe7718005af02e44b5ece2428b084d",
+    "data/raw/external_articles/E850/book.pdf": "9470222a4ef0123c0fe3b8dabee6214c49f42494f2f00e9fc016123b01af4b3f",
+    "reports/E851_BOTANICAL_PDF_XML_METADATA_REPORT.md": "fa1ae6b7d6e4f8887006df61c5743a24bccae43e51d95a236ccedccf7a51c13e",
+    "results/E851/report_artifact_manifest.json": "7657f3e00b6305f203738f30cff1472d47284fb84f6a0e628e61b67f4386128a",
+    "results/E851/v1/independent_audit.json": "ff4d0c94330c9e778950aa61c4e3cb881b50a6b754897071fa943e43f1d99e9a",
+    "results/E851/v1/run/pypdf.json": "d00146bc317f0b76f8b95177b99d509259a7eb00d50963d175bfa9edca441ff3",
+    "results/E851/v1/run/all_pdfinfo_stdout.bin": "199941420582d3dc32da0f28f0edf5c13f7af596a972298d29efd295000da1c0",
+    "logs/resume_20261019_checkpoint_66.json": "8bebcfad34bf6749d546daae42c9b1b40c18256dbf4c8f69dadbbef0dc613a92",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "tools/E841_render_process.py": "20c116245d8296dd7a09f75cbda88810d3e7d3181fd29b1065f1c52192bf4d32",
+    "data/metadata/E847_code_freeze.json": "ab9dd9f8946d8b3845adc0e2636baa5036da7744c291475227b96bde3894f9ec",
+    "results/E851/v1/qualification/v2/actual_20/pypdf.json": "12adee3bacb63886eba0eac9eed97fb54aa4b1a2e1edcd25a1fb0ee0d00c7592",
+    "results/E851/v1/qualification/v2/actual_20/all_pdfinfo_stdout.bin": "3582c9a2f15467dda8cba72020f955d2eb88a5f1422fdd933c6c3a1dd3dfbe21",
+    "results/E847/v1/qualification/v2/count_20.pdf": "e93ebeedc2d39339cc2e390d396864b998a976a66f41835d4a23fbd7621dda43"
+  }
+}

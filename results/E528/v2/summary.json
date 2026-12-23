@@ -1,0 +1,17 @@
+{
+  "status": "pass_execution_serialization_view_only",
+  "TRAIN_rows": 640,
+  "geometry_statuses": {
+    "FINITE_CLOSED_RING_CANDIDATE": 640
+  },
+  "serialization_kinds": {
+    "BOUNDED_PYTHON_LITERAL": 640
+  },
+  "candidate_range_flags": {
+    "DECLARED_POSITIVE_XY_RECTANGLE": 640
+  },
+  "body_seconds": 0.502871899981983,
+  "v1_640_JSON_refusals_unchanged": true,
+  "coordinate_frame": "UNVERIFIED",
+  "no_new_SQL_or_pixel_or_label_reads": true
+}

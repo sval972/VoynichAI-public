@@ -1,0 +1,33 @@
+{
+  "experiment": "E204",
+  "frozen_utc": "2026-10-04T08:40:03.663151+00:00",
+  "protocol": "experiments/E204_reading_graph_protocol_v1.md",
+  "sha256": "2008eebc7428e3ac66cf7cde2edc1abcb3da0fcbbf52126007bb775a1ef88f8a",
+  "code": {
+    "src/statistics/reading_graph.py": "9112bdbdcfa90056393215fe88e5850cf021b20b9c6a4999b04da19fa9ac2e1f",
+    "tests/test_reading_graph.py": "726610a597c1e8fbb8ee440618aee7eae771245c0a23c4f9dcefbacec8ed5495",
+    "tools/run_E204_reading_graph.py": "3adcf294eec72b15b0c69f0ca9aa16b7eb90bb2f7d39630d36a440add3273033",
+    "tools/verify_E204_reading_graph.py": "2c286b4f78525cc32b4d8dc037d6e996d760b4b1e3c73be7a8a614582389bbc4",
+    "tools/register_E204_reading_graph.py": "60053f4303e2ed770fa9f6b3f5a001f28462bfe5536a393794f458968ee9c75d"
+  },
+  "inputs": {
+    "results/E201/v1/unigrams.jsonl": "16704e252613a58ca7af392b5cb90c7d12e99e8a21ba0da370a798036e6002f8",
+    "results/E201/v1/bigrams.jsonl": "2ff5265054b58127c6a852b9e624443642ec5c51fdec533aa09e1695f0a2cb8f",
+    "results/E201/report_artifact_manifest.json": "edeb62935fee1e3ceb27a9ab0d19281d6ae367fe56b7e8a3200d2bdd48017a74",
+    "results/E203/v2/witnesses.json": "7a5eda084eeaec8da15160f315d8913fd93474d2bc24c85c45bd3022d2f650c1",
+    "results/E203/v2/validation.json": "4882c86d9a51604b9b46a9dcef1739f1b5cab0316e8a94b6ee5e42d32359d1fd",
+    "results/E203/report_artifact_manifest.json": "2225ccdef764268f53ee0b28067aeeb8385170f4f570115ef26101794ab8cf32",
+    "experiments/E204_design_brief.md": "853b5126c0e86f6a4443cf1d6748e2efff3157d211f1b4978eedd4495c07df27"
+  },
+  "fixture_tests": 18,
+  "registered_before_exhaustive_reading_graph_outcomes": true,
+  "short_query_graphs": 1022,
+  "bijection_pairs": 511,
+  "long_queries": [
+    100,
+    500
+  ],
+  "source_witnesses": 20,
+  "source_code_execution": false,
+  "prior_unique_hash_checks": 16436
+}

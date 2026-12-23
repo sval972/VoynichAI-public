@@ -1,0 +1,35 @@
+{
+  "frozen_utc": "2026-10-02T02:32:59.195230+00:00",
+  "protocol": "experiments/E118_arabic_curve_protocol_v1.md",
+  "sha256": "09f16afdfb2cf2a847759457a35faac3789f8780566e30e761056ad484931431",
+  "inputs": {
+    "results/E116/report_artifact_manifest.json": "71df701b548812556406212631ce1d70e593c9e445efba16d8661cc2d0ae28e0",
+    "results/E117/report_artifact_manifest.json": "bf97f0d50868d85a6b0a16467e8ebf6b107724887bf6d7f07c128bd869abc36a",
+    "src/statistics/matched_prediction.py": "908957520ab5c386ef310aabcd6e25527b0579b35fadf92b2b0e659d0d75bd18",
+    "src/statistics/nested_curve.py": "41114d257ae1cd1fdf794157049712878df98fa46cc3392a8a6c99a9f6284315",
+    "tests/test_nested_curve.py": "725658170043bb708396a96de1d1b9ebfd07444708c396d9eeada17e187bdb83",
+    "results/E115/v1/INCLUSIVE_pool.jsonl.gz": "366233f443424c0544e750fe875cde47c1667ff0113c080678bc9c894252e767",
+    "results/E115/v1/UNMARKED_PARAGRAPHS_pool.jsonl.gz": "0f421483002b9b8d23ccabade031f4ae7b42709472b03988494ba14b848aeae3",
+    "results/E116/v1/INCLUSIVE/calibration_pool.jsonl.gz": "68d75ca23f44c729397c4a3942885fd1e7fabd1552aea07a634acd16a840e0a9",
+    "results/E116/v1/INCLUSIVE/draws.jsonl.gz": "c063f0c6ecc59cdb54c6188b6ac3e191d78f0650b650b32f28cdfac8b8a7beb4",
+    "results/E116/v1/INCLUSIVE/models.jsonl.gz": "cc35562b49190b2670e37ee11dab63362230b67a793f9a40da7987953812ad9a",
+    "results/E116/v1/INCLUSIVE/predictions.jsonl.gz": "9a3e4a0507670ef685fa54bbb1113f389947d1aabd44284f51cf081c89abf033",
+    "results/E116/v1/INCLUSIVE/scores.jsonl.gz": "ccd3aaeee6324c4bc6b00468215f89b3e79f2d5c07123509ea0ad62ac13d77fa",
+    "results/E116/v1/UNMARKED_PARAGRAPHS/calibration_pool.jsonl.gz": "6f5800f5206c703e23ec92028b790bee01522c8f251863605a51a60f9a88799f",
+    "results/E116/v1/UNMARKED_PARAGRAPHS/draws.jsonl.gz": "0806e14406c6b67ddf6afca2823add49930fbc49f1b97129c23884b529e30244",
+    "results/E116/v1/UNMARKED_PARAGRAPHS/models.jsonl.gz": "4b996d6ccbaa3c341828ce1469561dc526f4ca5b952c6321111d81d0b65452ef",
+    "results/E116/v1/UNMARKED_PARAGRAPHS/predictions.jsonl.gz": "95dd9563cda875a76b72d5637a8a1c21c886a3fa75daf9b5d6bed8c01115c07a",
+    "results/E116/v1/UNMARKED_PARAGRAPHS/scores.jsonl.gz": "4512c8d913dc0afe15d5d98bd2a5c8c0507c58e4d77850870e6ede3217453129"
+  },
+  "budgets": [
+    32,
+    128,
+    512,
+    2048,
+    8192
+  ],
+  "prior_unique_hash_checks": 7204,
+  "prediction": "Absolute CTX and EDGE mean loss8192 <512 in each view.",
+  "main_holdout_used": false,
+  "new_book_exposure": false
+}

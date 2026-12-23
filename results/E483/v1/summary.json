@@ -1,0 +1,57 @@
+{
+  "status": "pass_execution",
+  "source_words": 718,
+  "models": [
+    {
+      "model_index": 0,
+      "arm": "correct",
+      "original_key_index": 20,
+      "actual_truth_key": true,
+      "all_word_classes": {
+        "FEASIBLE_LOCAL_WITNESS": 718
+      },
+      "previously_abstained_non_anchor": 624,
+      "previously_abstained_non_anchor_classes": {
+        "FEASIBLE_LOCAL_WITNESS": 624
+      },
+      "nodes": 4766
+    },
+    {
+      "model_index": 1,
+      "arm": "correct",
+      "original_key_index": 32,
+      "actual_truth_key": false,
+      "all_word_classes": {
+        "FEASIBLE_LOCAL_WITNESS": 695,
+        "INFEASIBLE_COMPLETE_LOCAL": 23
+      },
+      "previously_abstained_non_anchor": 624,
+      "previously_abstained_non_anchor_classes": {
+        "FEASIBLE_LOCAL_WITNESS": 601,
+        "INFEASIBLE_COMPLETE_LOCAL": 23
+      },
+      "nodes": 5248
+    },
+    {
+      "model_index": 2,
+      "arm": "wrong_first_coherent_false",
+      "original_key_index": 22,
+      "actual_truth_key": false,
+      "all_word_classes": {
+        "FEASIBLE_LOCAL_WITNESS": 676,
+        "INFEASIBLE_COMPLETE_LOCAL": 42
+      },
+      "previously_abstained_non_anchor": 624,
+      "previously_abstained_non_anchor_classes": {
+        "FEASIBLE_LOCAL_WITNESS": 583,
+        "INFEASIBLE_COMPLETE_LOCAL": 41
+      },
+      "nodes": 5535
+    }
+  ],
+  "all_word_model_cases": 2154,
+  "P2": "SUPPORTED_TRUE_PARTIAL_KEY_NEVER_REFUSED",
+  "P3": "SUPPORTED_FALSE_KEY_UNSEEN_WORD_REFUSAL",
+  "body_seconds": 0.3543189000338316,
+  "no_global_key_or_native_inference": true
+}

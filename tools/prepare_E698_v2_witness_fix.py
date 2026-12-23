@@ -1,0 +1,12 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings,check_guard
+verify_bindings(load('data/metadata/E698_code_freeze.json')['bindings']);check_guard('E698_PRESERVED_V1_WITNESS_DIAGNOSIS');paths=['experiments/E698_V2_WITNESS_ORDER_CORRECTION.md','tools/prepare_E698_v2_witness_fix.py','results/E698/v1/FAILURE_DIAGNOSTIC/first_witness_mismatch.json'];dest=Path('data/metadata/E698_v2_correction_binding.json');assert not dest.exists();dump(dest,dict(utc=datetime.now(timezone.utc).isoformat(),bindings={p:sha(p) for p in paths},before_v2_code_and_rerun=True,only_partial_witness_order_changed=True))
+old=Path('src/statistics/soft_boundary_prior.py').read_text(encoding='utf8');needle="row['witnesses']=sorted(set(row['witnesses']+witnesses))[:2]";assert old.count(needle)==1;new=old.replace(needle,"row['witnesses']=sorted(set(row['witnesses']+witnesses),key=lambda cuts:cuts+(len(text),))[:2]");p=Path('src/statistics/soft_boundary_prior_v2.py');assert not p.exists();p.write_text(new,encoding='utf8')
+old=Path('tests/test_soft_boundary_prior.py').read_text(encoding='utf8');new=old.replace('from src.statistics.soft_boundary_prior import','from src.statistics.soft_boundary_prior_v2 import');regression="""    def test_preserved_case17_prefix_witness_order(self):
+        p=SoftBoundaryPrior(fit_prior(['AA','BAAB'],2,['A','B',' ']));r=p.exact('AAAAAAA');self.assertEqual(r['best_rendering_count'],16);self.assertEqual(r['best_cut_witnesses'],[[2,3,4,5,7],[2,3,4,7]])
+""";new=new.replace("if __name__=='__main__':",regression+"if __name__=='__main__':");p=Path('tests/test_soft_boundary_prior_v2.py');assert not p.exists();p.write_text(new,encoding='utf8')
+old=Path('tools/run_E698_boundary_qualification.py').read_text(encoding='utf8');new=old.replace('from src.statistics.soft_boundary_prior import','from src.statistics.soft_boundary_prior_v2 import').replace("['preregistration','code_freeze']","['preregistration','code_freeze','v2_code_freeze']").replace('test_soft_boundary_prior.py','test_soft_boundary_prior_v2.py').replace('countTestCases()==25','countTestCases()==26').replace('fixtures=25','fixtures=26').replace('v1/QUALIFICATION','v1/QUALIFICATION_V2');p=Path('tools/run_E698_boundary_qualification_v2.py');assert not p.exists();p.write_text(new,encoding='utf8');verify_bindings(load('data/metadata/E698_code_freeze.json')['bindings'])

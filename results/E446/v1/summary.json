@@ -1,0 +1,14 @@
+{
+  "status": "pass_execution",
+  "K1": "PASS_13_FIXTURES",
+  "K2": "PASS_BOTH_KNOWN_POSITIVES",
+  "K3": "PASS_ALL_THREE_NEGATIVE_REFUSALS",
+  "joint_registered_control_readiness": true,
+  "cases": 5,
+  "positive_cases": 2,
+  "negative_cases": 3,
+  "body_seconds": 5.07407609996153,
+  "source_free_only": true,
+  "no_native_or_knownscript_source_values_or_image_views": true,
+  "cv2_version": "4.13.0"
+}

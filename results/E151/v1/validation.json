@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T06:18:04.970438+00:00",
+  "verifier_sha256": "5574330c2227d97c0be1d215c46fea59c56ef413b275ada86b3599fb4b90c7aa",
+  "fixture_test_output": "..................\n----------------------------------------------------------------------\nRan 18 tests in 0.003s\n\nOK\n",
+  "source_joins": 2,
+  "exact_catalogue_spans": 2,
+  "central_directory_entries_independently_checked": 4,
+  "source_metadata_headers": 2,
+  "bounded_recipe_pass": true,
+  "missing_dates_preserved": true,
+  "prior_unique_hash_checks": 9564,
+  "new_pixels": false,
+  "model_fitted": false
+}

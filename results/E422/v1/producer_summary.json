@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "metadata_status": "DOCUMENTED",
+  "body_seconds": 1.4690918999840505,
+  "source_members": 66,
+  "source_bytes": 761274,
+  "no_execution_install_inference": true,
+  "no_new_corpus_or_graphics": true
+}

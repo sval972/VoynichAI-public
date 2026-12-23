@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-10-02T07:02:06.993884+00:00",
+  "protocol": "experiments/E158_manuscript_inventory_protocol_v1.md",
+  "sha256": "0bffeea19d7305ec468a34c17c8bad30e2bf31619f46d47e19ba3b26b653967b",
+  "inputs": {
+    "results/E157/report_artifact_manifest.json": "c57a4210fbf9c74208916228851f2b1f0a99edaaee72ce9dd7803845f001b8db",
+    "data/raw/E083_sources/biblia_catalogue.txt": "c6eeb6295d21e496e4511a9da3facb9208cd439f3c004ce07a91cceeb7d3ff4b",
+    "results/E083/v1/biblia_inventory.json": "66def25b086c31667956fc611101c911ce44d721ca41c218597aa5031c385535",
+    "results/E151/v1/source_identities.json": "44fd439e5c301626334b1566bc75384601c3f7aaa7909323a6a8dbb2bddfa212",
+    "data/metadata/E153_exposure.json": "e31febed13825c484939a454d4f837c092b31c372fbbee337b98a8e127b76ab3",
+    "data/metadata/E154_exposure.json": "ef344f60a4fd51827b998ee174b5ea00ccbc047c2179baee12b7fcee0e46353c"
+  },
+  "code": {
+    "src/corpus/manuscript_inventory.py": "f55eb0c7eb0d7c6f6ce035faf81a0cc36b55153d81452952152450da1740e78d",
+    "src/corpus/source_pair_identity.py": "3348012b0c5526c1d79b22258aa1582d008b2d0ce1b17dde0af8e982ae771ced",
+    "tools/run_manuscript_inventory.py": "869fb4280850e105708103a47288dd605affc2bd8c709375e192ec131e52944e"
+  },
+  "primary": "Atleast4additional exact documentary groups exclusivelyauthortrain with uniqueXML/JPEGpairs, excluding2exposed groups",
+  "metadata_only": true,
+  "external_requests": 0,
+  "new_native_data": false,
+  "author_test_CONTENT_or_pixels_exposed": false,
+  "prior_unique_hash_checks": 9893
+}

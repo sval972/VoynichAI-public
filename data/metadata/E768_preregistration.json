@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-17T06:10:41.517659+00:00",
+  "before_new_implementation_and_GET": true,
+  "exact_metadata_URL": "https://berlpap.smb.museum/01610/",
+  "source": "literature/notes/LR127/03_Mentz_record1.json",
+  "source_URL_field": "args.open[0].ref_id",
+  "selected_label_after_whitespace_normalization": "472 dpi",
+  "image_pointer_previously_unvisited": true,
+  "max_ordinary_GETs": 1,
+  "max_redirects_retries": 0,
+  "byte_cap": 8388608,
+  "socket_seconds": 45,
+  "supervisor_seconds": 90,
+  "target_pointer_requests": 0,
+  "views": 0,
+  "managed_actions": 0,
+  "bindings": {
+    "experiments/E768_MUSEUM_LITERAL_DIGITIZATION_ROUTE_PROTOCOL.md": "a15296084a8e5083ba598c02a1ad8da755683c31536d20b3eeade31c83d9c0f4",
+    "tools/register_E768.py": "073dc8dcbac6c926300f3a6db73f7a98dd6d8499eeddb88b3ca343688a64cbc6",
+    "literature/notes/LR127/03_Mentz_record1.json": "a526b0b7482f14029b79af24f842acf6f36452bfbb35a448011ae53335ca5496",
+    "literature/notes/LR127/05_Mentz_record2.json": "6df3f5457113ad40c73f2bc5a76d65fbab2096c4da557c68b8e80f7809a659e3",
+    "results/LR127/v1/independent_audit.json": "ab49227b7133bd7515c075cdfbc47a89795f679f1ae805202468dfd5b2a254ae",
+    "reports/LR127_KNOWN_SCRIPT_MANUAL_IDENTITY_REPORT.md": "0114278a2cb2678b8e22d700694edda2705bd8ece6ea5d45546f74d403b889ac",
+    "reports/E767_LITERAL_IAS_PDF_ENTITY_REPORT.md": "ede348fa043f0074b67d3089c8fe8a9d3b4edebcd505519e34612287394c8325",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

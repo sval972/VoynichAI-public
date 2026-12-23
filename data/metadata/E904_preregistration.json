@@ -1,0 +1,54 @@
+{
+  "utc": "2026-10-20T22:29:49.683464+00:00",
+  "protocol_path": "experiments/E904_WITHDRAWN_CLASS_REJECTION_PROTOCOL.md",
+  "source_path": "results/E895/v1/run/producer.json",
+  "configuration_path": "data/metadata/E895_completed_configuration.json",
+  "plate_order": [
+    361,
+    362,
+    363,
+    364
+  ],
+  "primary_row_indices": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "original_model_role_indices": [
+    0,
+    1
+  ],
+  "fixed_margin": 1e-07,
+  "prediction": "At least one omitted-truth UNKNOWN accepted in each original model role",
+  "worker_timeout": 20,
+  "source_byte_cap": 8388608,
+  "scope_storage_cap": 16777216,
+  "summary_scalar_cap": 12000,
+  "before_intervention_implementation_and_arithmetic": true,
+  "bindings": {
+    "experiments/E904_WITHDRAWN_CLASS_REJECTION_PROTOCOL.md": "6420a9a82645cc13c95e102af9827a7c82e0279709db43b30bb2d32ff362dcb1",
+    "experiments/E904_design_brief.md": "c6e82a5afec4a16bfa1c33393a6c78a9f039290014131509fb763aa50b1eafab",
+    "data/metadata/E904_preparation.json": "72f87103540361cc34c49937c881b9507132f63b2017c6648e59456c26cb30ce",
+    "tools/register_E904.py": "14ddcc51e5aacffb8f84d85461fb0420ffe059f3a3a75697f6257d8bb68eda8c",
+    "tools/prepare_marginalia_decline_and_E904_OP.py": "f8783baeaaf905a1d85903749798404268dbcea4aa23fa2a2edf071ba3ab8914",
+    "results/E895/v1/run/producer.json": "1882f8f2e897c89b6e2e4162cb3884b6f15196fe5d3a2ee2a91e08cbedf49dc3",
+    "data/metadata/E895_completed_configuration.json": "a123deb88df1373e63465ef2182e18da4f3c0780ab84dff31d0f1734a1ec2d42",
+    "results/E895/report_artifact_manifest.json": "acb6c1e3ab6767f5ed0ca8034d3e9e5bc5ff070228110abd733955a1f47a6c73",
+    "results/E895/v1/independent_audit.json": "1c360b9a496277ad921ccc9aef71331f315df4d25f4689bed7ff5d377be99c5c",
+    "reports/E895_RETAINED_CONTROL_SCHEMA_COMPLETION_REPORT.md": "cf8f56be68de678cad4b898fea7169872135d350bad9e2776d4724b7c1f261fc",
+    "results/E893/v1/independent_audit.json": "6f53243c5fe7748acd239f05d318739fb765d656c882b17bf3300409653580da",
+    "results/E900/report_artifact_manifest.json": "c2ee197c7a1c357fc8d45e60b6f51649ac7cc027078532ee1fec20f05c812ade",
+    "reports/E900_ANONYMOUS_REORDERED_IMAGE_FEATURE_REPORT.md": "6426887b26ab498c6451b9b0d879e3d332b8aa9281550b28c58055a66d5b2091",
+    "logs/resume_20261019_checkpoint_119.json": "6b506fb0248346efdf186840896347943ce030628cd29d69950f5c843d15f1a7",
+    "logs/marginalia_proposal_declined_20261020.json": "aac41286d74b0da6a35455becb4bd233b5d92138d18bc70304a71d8b1224703a",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

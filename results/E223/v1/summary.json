@@ -1,0 +1,23 @@
+{
+  "gates": {
+    "pooled_matching_ninety_percent_each": true,
+    "one_exact_pooled_request_each": true,
+    "pooled_matching_above_other_each": true,
+    "pooled_matching_above_short_each": true,
+    "all_restarts_converged": true
+  },
+  "joint_shared_key_gate": true,
+  "requests": 32,
+  "arms": 64,
+  "restarts": 256,
+  "proposal_evaluations": 982652,
+  "source_messages_per_language": 4,
+  "key_permutations_per_language": 4,
+  "repeated_sources_not_independent_texts": true,
+  "objective_categories_natural_pooled_matching": {
+    "observed_correct": 8
+  },
+  "supplied_family_structure_language": true,
+  "prior_exposed_FIT": true,
+  "no_native_or_language_acceptance": true
+}

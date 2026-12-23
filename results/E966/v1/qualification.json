@@ -1,0 +1,231 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "name": "white.tif",
+      "expected": true
+    },
+    {
+      "name": "DARK.tif",
+      "expected": true
+    },
+    {
+      "name": "calib.tif",
+      "expected": true
+    },
+    {
+      "name": "CALIBRATION.tif",
+      "expected": true
+    },
+    {
+      "name": "reference.tif",
+      "expected": true
+    },
+    {
+      "name": "reflector.tif",
+      "expected": true
+    },
+    {
+      "name": "flatfield.tif",
+      "expected": true
+    },
+    {
+      "name": "flat-field.tif",
+      "expected": true
+    },
+    {
+      "name": "flat_field.tif",
+      "expected": true
+    },
+    {
+      "name": "flat field.tif",
+      "expected": true
+    },
+    {
+      "name": "flat___field.tif",
+      "expected": true
+    },
+    {
+      "name": "flat____field.tif",
+      "expected": false
+    },
+    {
+      "name": "flat\tfield.tif",
+      "expected": false
+    },
+    {
+      "name": "flat\nfield.tif",
+      "expected": false
+    },
+    {
+      "name": "flat\u00a0field.tif",
+      "expected": false
+    },
+    {
+      "name": "darkroom.tif",
+      "expected": false
+    },
+    {
+      "name": "whitening.tif",
+      "expected": false
+    },
+    {
+      "name": "xwhite.tif",
+      "expected": false
+    },
+    {
+      "name": "white4.tif",
+      "expected": false
+    },
+    {
+      "name": "4dark.tif",
+      "expected": false
+    },
+    {
+      "name": "\u00e9white.tif",
+      "expected": true
+    },
+    {
+      "name": "WH\u0130TE.tif",
+      "expected": false
+    },
+    {
+      "name": "ordinary.tif",
+      "expected": false
+    },
+    {
+      "name": "image_reference_01.tif",
+      "expected": true
+    },
+    {
+      "name": "white-dark.tif",
+      "expected": true
+    },
+    {
+      "name": "source order",
+      "expected": true
+    },
+    {
+      "name": "duplicate IDs retained",
+      "expected": true
+    },
+    {
+      "name": "separate groups retained",
+      "expected": true
+    },
+    {
+      "name": "empty rows",
+      "expected": false
+    },
+    {
+      "name": "16 occurrences",
+      "expected": true
+    },
+    {
+      "name": "17 occurrences",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "64 rows",
+      "expected": false
+    },
+    {
+      "name": "65 rows",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "800 label",
+      "expected": false
+    },
+    {
+      "name": "801 label",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "missing root",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "extra root",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "groups type",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "zero groups",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "group status",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "row type",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "row errors",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "candidate bool",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "ID mismatch",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "ID empty",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "ID invalid",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "name type",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "empty name",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "surrogate",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "root bool",
+      "expected": "REFUSED"
+    }
+  ],
+  "fresh_full_outer_flows": [
+    "positive",
+    "negative",
+    "refusal",
+    "empty"
+  ],
+  "real_both_position_partial_controls": [
+    "producer_failure",
+    "producer_missing",
+    "producer_deadline",
+    "reference_failure",
+    "reference_missing",
+    "reference_deadline"
+  ],
+  "strict_JSON_refusals": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "duplicate_final_refused": true,
+  "standalone_success": true,
+  "owned_only": true,
+  "new_source_or_pixel_requests": 0,
+  "actual_inventory_predicate_not_run": true,
+  "all_owned_children_ended": true
+}

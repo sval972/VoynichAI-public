@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "report_sha256": "6c70d65d5be3245720e4b4be582fa0c22c6ae1317bdd036341b651ac591a3e64",
+  "writer_sha256": "ed8c1c111c946c456a2e14670b7a8b66ca961fa931d7c8d6bd8bd372659ad68f",
+  "plain_language": true,
+  "table_rows": 2,
+  "new_exact_trials": 21,
+  "all72metrics_retained": true,
+  "no_new_full_neighborhood_or_native_claim": true
+}

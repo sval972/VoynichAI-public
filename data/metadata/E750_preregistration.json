@@ -1,0 +1,358 @@
+{
+  "utc": "2026-10-16T19:50:21.266460+00:00",
+  "retrospective_completed_outcomes": true,
+  "no_new_experiment": true,
+  "inherited_claims": 1251,
+  "new_claims": 28,
+  "claims": [
+    {
+      "id": "C1252",
+      "label": "ALPHABET",
+      "source": "results/E743/v1/independent_audit.json",
+      "path": [
+        "alphabet_units"
+      ],
+      "expected": 52,
+      "description": "Supplied literal unit alphabet",
+      "operation": "value"
+    },
+    {
+      "id": "C1253",
+      "label": "ACTIVE",
+      "source": "results/E743/v1/independent_audit.json",
+      "path": [
+        "active_units"
+      ],
+      "expected": 51,
+      "description": "Active units in finite presentation",
+      "operation": "value"
+    },
+    {
+      "id": "C1254",
+      "label": "TYPES",
+      "source": "results/E743/v1/independent_audit.json",
+      "path": [
+        "word_types"
+      ],
+      "expected": 2257,
+      "description": "Exposed TRAIN word-type oracle",
+      "operation": "value"
+    },
+    {
+      "id": "C1255",
+      "label": "RULES",
+      "source": "results/E743/v1/independent_audit.json",
+      "path": [
+        "rule_triples_with_multiplicity"
+      ],
+      "expected": 1468,
+      "description": "Supplied literal rule triples with multiplicity",
+      "operation": "value"
+    },
+    {
+      "id": "C1256",
+      "label": "PRESENTATION_ORDER",
+      "source": "results/E743/v1/independent_audit.json",
+      "path": [
+        "exact_full_presentation_group_order"
+      ],
+      "expected": 1,
+      "description": "Exact finite presentation group order",
+      "operation": "integer_string"
+    },
+    {
+      "id": "C1257",
+      "label": "PAIRS_BEFORE",
+      "source": "results/E745/v1/pruning/summary.json",
+      "path": [
+        "initial_domain_pairs"
+      ],
+      "expected": 988,
+      "description": "E745 initial label/unit pairs",
+      "operation": "value"
+    },
+    {
+      "id": "C1258",
+      "label": "PAIRS_AFTER",
+      "source": "results/E745/v1/pruning/summary.json",
+      "path": [
+        "domain_pairs"
+      ],
+      "expected": 850,
+      "description": "E745 certified fixed-point label/unit pairs",
+      "operation": "value"
+    },
+    {
+      "id": "C1259",
+      "label": "BASE_ROOT",
+      "source": "results/E745/v1/base/root_summary.json",
+      "path": [
+        "distinct_children"
+      ],
+      "expected": 5052,
+      "description": "E745 base full-root distinct children",
+      "operation": "value"
+    },
+    {
+      "id": "C1260",
+      "label": "BASE_EXPANDED",
+      "source": "results/E745/v1/base/summary.json",
+      "path": [
+        "expanded_states"
+      ],
+      "expected": 4883,
+      "description": "E745 base expanded states",
+      "operation": "value"
+    },
+    {
+      "id": "C1261",
+      "label": "BASE_KEY_LOWER",
+      "source": "results/E745/v1/base/summary.json",
+      "path": [
+        "valid_key_count_lower_bound"
+      ],
+      "expected": 0,
+      "description": "E745 base accepted-key lower bound under censor",
+      "operation": "value"
+    },
+    {
+      "id": "C1262",
+      "label": "FILTERED_ROOT",
+      "source": "results/E745/v1/filtered/root_summary.json",
+      "path": [
+        "distinct_children"
+      ],
+      "expected": 4822,
+      "description": "E745 filtered full-root distinct children",
+      "operation": "value"
+    },
+    {
+      "id": "C1263",
+      "label": "FILTERED_EXPANDED",
+      "source": "results/E745/v1/filtered/summary.json",
+      "path": [
+        "expanded_states"
+      ],
+      "expected": 5151,
+      "description": "E745 filtered expanded states",
+      "operation": "value"
+    },
+    {
+      "id": "C1264",
+      "label": "FILTERED_KEY_LOWER",
+      "source": "results/E745/v1/filtered/summary.json",
+      "path": [
+        "valid_key_count_lower_bound"
+      ],
+      "expected": 0,
+      "description": "E745 filtered accepted-key lower bound under censor",
+      "operation": "value"
+    },
+    {
+      "id": "C1265",
+      "label": "STATE_CAP",
+      "source": "results/E745/v1/base/summary.json",
+      "path": [
+        "states"
+      ],
+      "expected": 10000,
+      "description": "E745 retained assignment states at state cap",
+      "operation": "value"
+    },
+    {
+      "id": "C1266",
+      "label": "TINY_MAPS",
+      "source": "results/E746/v1/independent_audit.json",
+      "path": [
+        "full_injective_assignments_checked"
+      ],
+      "expected": 35,
+      "description": "E746 exhaustive injective maps",
+      "operation": "value"
+    },
+    {
+      "id": "C1267",
+      "label": "TINY_KEYS",
+      "source": "results/E746/v1/independent_audit.json",
+      "path": [
+        "valid_reference_keys"
+      ],
+      "expected": 12,
+      "description": "E746 valid reference keys",
+      "operation": "value"
+    },
+    {
+      "id": "C1268",
+      "label": "CHECKED_PROOFS",
+      "source": "results/E746/v1/independent_audit.json",
+      "path": [
+        "proofs_checked"
+      ],
+      "expected": 58,
+      "description": "E746 independently checked solver answers including censors",
+      "operation": "value"
+    },
+    {
+      "id": "C1269",
+      "label": "FRESH_UNITS",
+      "source": "results/E749/v1/independent_audit.json",
+      "path": [
+        "unit_length"
+      ],
+      "expected": 41,
+      "description": "E749 fresh constructed target length",
+      "operation": "value"
+    },
+    {
+      "id": "C1270",
+      "label": "FRESH_LABELS",
+      "source": "results/E749/v1/independent_audit.json",
+      "path": [
+        "visible_symbols"
+      ],
+      "expected": 17,
+      "description": "E749 fresh target distinct anonymous labels",
+      "operation": "value"
+    },
+    {
+      "id": "C1271",
+      "label": "GRAPH_EDGES",
+      "source": "results/E749/v1/independent_audit.json",
+      "path": [
+        "complete_relaxed_edges"
+      ],
+      "expected": 348543,
+      "description": "E749 first complete uniform-domain graph edges",
+      "operation": "value"
+    },
+    {
+      "id": "C1272",
+      "label": "CNF_VARIABLES",
+      "source": "results/E749/v1/independent_audit.json",
+      "path": [
+        "CNF_variables"
+      ],
+      "expected": 350708,
+      "description": "E749 Boolean variables",
+      "operation": "value"
+    },
+    {
+      "id": "C1273",
+      "label": "CNF_CLAUSES",
+      "source": "results/E749/v1/independent_audit.json",
+      "path": [
+        "CNF_clauses"
+      ],
+      "expected": 2216011,
+      "description": "E749 Boolean clauses",
+      "operation": "value"
+    },
+    {
+      "id": "C1274",
+      "label": "CANDIDATE_STEPS",
+      "source": "results/E749/v1/independent_audit.json",
+      "path": [
+        "candidate_original_word_rule_witness_edges"
+      ],
+      "expected": 23,
+      "description": "E749 independently checked nonreference candidate witness edges",
+      "operation": "value"
+    },
+    {
+      "id": "C1275",
+      "label": "REFERENCE_STEPS",
+      "source": "results/E749/v1/independent_audit.json",
+      "path": [
+        "reference_original_word_rule_witness_edges"
+      ],
+      "expected": 7,
+      "description": "E749 independently checked reference witness edges",
+      "operation": "value"
+    },
+    {
+      "id": "C1276",
+      "label": "KEY_LOWER",
+      "source": "results/E749/v1/independent_audit.json",
+      "path": [
+        "distinct_key_count_lower_bound"
+      ],
+      "expected": 2,
+      "description": "E749 certified distinct visible-key lower bound",
+      "operation": "value"
+    },
+    {
+      "id": "C1277",
+      "label": "REFERENCE_ANALYSES",
+      "source": "results/E749/v1/independent_audit.json",
+      "path": [
+        "known_inverse_analyses"
+      ],
+      "expected": 24,
+      "description": "E749 known literal-stream labelled analyses",
+      "operation": "integer_string"
+    },
+    {
+      "id": "C1278",
+      "label": "SOLVER_CALLS",
+      "source": "results/E749/v1/unknown/summary.json",
+      "path": [
+        "solver_calls"
+      ],
+      "expected": 1,
+      "description": "E749 registered hidden-key solver calls",
+      "operation": "value"
+    },
+    {
+      "id": "C1279",
+      "label": "FOUND_CANDIDATES",
+      "source": "results/E749/v1/unknown/summary.json",
+      "path": [
+        "complete_candidate_keys"
+      ],
+      "expected": 1,
+      "description": "E749 first complete hidden-key candidate",
+      "operation": "value"
+    }
+  ],
+  "bindings": {
+    "experiments/E750_INTERNAL_V016_GLOBAL_CONSISTENCY_PROTOCOL.md": "be90ab714ef06213468accd734216d0b1f3f14fd2b2e205ceeb07df866f68fbf",
+    "papers/component_cipher_controls/v0.15/claim_table.md": "c9bb60eae12b5be177dd928888c9b4fcd6c02dd94467f55fd9bf47bdd647ddc6",
+    "papers/component_cipher_controls/v0.15/compatibility_counts.png": "65b94de91643242a244a457984b1b34e8e8520880607e7e61b76cb061aa464f2",
+    "papers/component_cipher_controls/v0.15/compatibility_counts.svg": "8852072a83a1b0544c1561f838a049fd4f3223d8d5d5780dd9d93ea75f2c39fb",
+    "papers/component_cipher_controls/v0.15/compatibility_plot_data.json": "c0a46e136c74bfb7044f1523f9d30863324d90344c3914541edc980fabab1db7",
+    "papers/component_cipher_controls/v0.15/derived_displays.json": "260953a318167be100a8a18615445cdc5dbcbe84865c92d03bf0a77e808dd0c0",
+    "papers/component_cipher_controls/v0.15/earlier_addendum_v014.md": "ed55f46051cc77dd5c4094072ae4f12b9696eabef4c198f0295d848bfe18a1a0",
+    "papers/component_cipher_controls/v0.15/inherited_claims_v014.json": "a2230fc18b2fb4a29188a272b69535e1e8f4a2380eb01174e9a396d2ec698f43",
+    "papers/component_cipher_controls/v0.15/manuscript.md": "77a81c513f3ce188f46e0778eaed3b47ffb6e6bb4f208ee68c669908ff1185ec",
+    "papers/component_cipher_controls/v0.15/manuscript_pre_spacing.md": "d0555cdc8348365d2b1e5fa5891f3ee4d5c7d6d703204a41ad0a36cbb1a3086a",
+    "papers/component_cipher_controls/v0.15/readiness_audited.md": "cdb3a3073ab45af2b78787b5fc752f5321de28f5f8c9dec2f6f7bde9bb738214",
+    "results/E735/v1/selection_receipt.json": "4296357529ba8e270c57e07eed5ac473c00d9c5d0b32942dedf42e947b6b696b",
+    "results/E742/v1/claims.json": "3273c824f724619d44de91993be595596cddcb93bc899ea7ff54a48c8e5026c4",
+    "results/E743/report_artifact_manifest.json": "f90733f8cab484ad1c4a7ac99aa746ead34f5e004d24e98e72e926c2092a46c2",
+    "results/E743/v1/independent_audit.json": "8579f130c675ca5b45c0aabb09135533e192bfc8f1b0abf435c2339c2dffe8ef",
+    "results/E744/report_artifact_manifest.json": "1d5e0913598d3fb09e499166a12288e8d16bc47b8699449bcd90ecdb63515eb1",
+    "results/E744/v1/independent_audit.json": "11b280175d00030ae304acd1cae0df942cab3a960fb375ff4a0ba54bebe1a6bc",
+    "results/E745/report_artifact_manifest.json": "602151d8bc6cde5641198851a2ae8991c1913b8eeb3f1565e34a07af9ae97a7b",
+    "results/E745/v1/base/root_summary.json": "9897290d91655e622cb3fe881873336c72796493a93ed7e368e97d8c11c9128b",
+    "results/E745/v1/base/summary.json": "af6253a4ea9e6fdd87c5c193bda4188f7e5140d10a57a033f0ee18b9f4886d4d",
+    "results/E745/v1/filtered/root_summary.json": "9172e57253e18b9d204bd313a3871efe9f75d131dbaffdd49b3891beaca5eef1",
+    "results/E745/v1/filtered/summary.json": "d829ac3e53fbe7019e8022726fc968e0ce34b20a02a3649617bf58b7cd4ad93b",
+    "results/E745/v1/independent_audit.json": "6c012c3637f063a2d0402e3289ea6d06c52e00b171ef441487c0bcd91a1badad",
+    "results/E745/v1/pruning/summary.json": "2bdf2909d047704fd8c7cee18db58e36baace566c5652cbe741304fec358bebf",
+    "results/E745/v1/selection_receipt.json": "f22a95ea38c15c52c8f0ee9799ebaefde09d71f7acff5906e3bed5c3d0a1e296",
+    "results/E746/report_artifact_manifest.json": "7313326e38c3d21ce0059200bb3b4aa0a4c428ad3be754a0a73ef9e9bfdf13e8",
+    "results/E746/v1/independent_audit.json": "456131a91a19f733f588257738a4ab5ee7da0b5364ffe5dd571d61e82fb29d0e",
+    "results/E747/report_artifact_manifest.json": "87f94a0f936dcce9e4af0ab18a2321b59f306d8714a997ffec615f84d94efd20",
+    "results/E747/v1/qualification_gate.json": "f7a5a1e9dfff12d10bb9b9ee654449dd0674f93c6b46774eea65e39af9bb5fba",
+    "results/E748/report_artifact_manifest.json": "ac87915a216b48615eebd6a2b8b112195c5da1a29698a9339319090c8076d6cf",
+    "results/E748/v1/backend_gate.json": "246bcb718ef7998d5545b3e5a587828b543d05dd6a7c9f13643c107a8eca8449",
+    "results/E748/v1/independent_audit.json": "afe86baeaa2ce84669f9ce93dee734bbcf7a39795060aa428677b195f142ee7c",
+    "results/E749/report_artifact_manifest.json": "e96d6cc364008be8e0541dbf978a7bdc2eb1afe46606a561655d8a96b6d72c63",
+    "results/E749/v1/evaluation.json": "4ca28c3ed3c232b3e39fc89c5b7ba35ce738bed5ba9f784b26189c9a5b4d9757",
+    "results/E749/v1/independent_audit.json": "f0d5348c81ed96869064950de8e8659fc1c61ae110b166d3515b3eca921ac803",
+    "results/E749/v1/selection_receipt.json": "29de1ab65b7fe101cddd7697cee04b347305abc4b2d906cf97ff5e06693f2f12",
+    "results/E749/v1/unknown/summary.json": "790274a50f122b19f4f321328a9aa29dc1d418957ddff7264259aa2b110d4834",
+    "tools/E750_claim_specs.py": "37368061709f2d2d5b226ac88c14b1be5c79b6ebc5572410a6207c8fa785a623",
+    "tools/register_E750_paper.py": "1b6dcfb397f1200f8070be5c9b823b48b70dde6ddbeba11367777f9fe163230b"
+  }
+}

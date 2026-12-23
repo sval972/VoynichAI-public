@@ -1,0 +1,9 @@
+# E470 — Numeric linkage to documented word-baseline vectors
+
+AfterE463orientationfailure/E469roleconstraints, before newvectorlinkresults. SameE437rawJSON TRAINf85_f86/E438IDs19; no images/native/protectedtext/class/attribute/review/shape/token/source-label strings. Numericwhitelist gallowid/tokenIdx/wordVec and tokenVecs tokenIdx/gallowId/a/e only. Keepall47vector source indices andall19gallow rows, duplicate/unknown matchesretained, no nearest-neighbor or angle-offset rescue.
+
+Match by exactgallowId ANDtokenIdx; a successfulsource link is exactlyonematchingtokenVec row and exactfour-number wordVec=[a0,a1,e0,e1]. Zero/multiple/nonfinite/degenerate rows UNKNOWN/REFUSED, no source deletion. Additional tokenIdx-only candidateindices diagnostic, notsubstitutematch. E433pinnedplacementsource documentsa→e angle for tokenbaseline; numericmatching canbindthisrepresentation towordVec, not certifyphysical readingdirection/strokeorder/sourceversion. E463inclination-as-baseline0/19failureunchanged.
+
+P1sixsource-linkfixtures/exactDecimal-to-rational fields andindependentJSONlink audit pass; P2>=17of19haveunambiguous/exactwordVec linkage, elseNOT_READY. P3deriveatan2(e−a)direction only forlinkednonzero vectors and exactE442∘E455∘E456candidate projectedendpoints; preserveestimatedcoefficients/edgeconvention/role limits. Independentcomplex-phase comparison<=1e-10degrees. E456keypointrefusalunchanged, E458/E461pixel evidence additional only. No newwordcrop/rotation or mapfit yet.
+
+Complete sourceindices/endpointcontaining bounds andinputhashesretained, outputsboundbeforeaudit. CPU<300seconds/tinyJSON/physicalguard,no network/GPU/Azure/contact/publication/reset. Next iflinkqualified: freezeonebounded baseline overlay or known-source orientedword-crop controls beforeusinganyhintin nativeweaklabel/imagecanary. Source directionconvention is not underlyinglanguage or phonetics.

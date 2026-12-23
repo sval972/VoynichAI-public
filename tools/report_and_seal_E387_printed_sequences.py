@@ -1,0 +1,17 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings,check_guard,seal
+reg=load('data/metadata/E387_preregistration.json');verify_bindings(reg['bindings']);freeze=load('data/metadata/E387_case_freeze.json');verify_bindings(freeze['bindings']);mem=load('data/metadata/E387_memory_deviation.json');verify_bindings(mem['bindings']);monitor=load('data/metadata/E387_memory_monitor_freeze.json');verify_bindings(monitor['bindings'])
+for tag in ['E387_printed_sequences_constructor_v1','E387_printed_sequences_producer_v1','E387_printed_sequences_independent_v1']:check_guard(tag)
+v=load('results/E387/v1/independent_validation.json');assert v['status']=='pass' and v['all_intervals_with_aliases']==393863 and v['base_score_entries']==4478353 and v['final_predictions']==dict(R1='PASS',R2='PASS',R3='FAIL',R4='PASS',R5='PASS')
+s=load('results/E387/v1/summary.json');assert [(r['threshold'],r['true_partition_in_graph'],r['accepted_correct'],r['accepted_wrong'],r['refused']) for r in s['transfer']]==[(100,61,31,0,38),(130,69,34,0,35),(160,69,35,0,34)]
+m=load('logs/E387_independent_memory_monitor.json');assert m['worker_pid']==load('logs/storage_resume_2026_10_03/E387_printed_sequences_independent_v1_guard.json')['worker_pid']==10396 and m['status']=='worker_exited' and m['maximum_sampled_working_set_bytes']==1384177664<=m['ceiling_bytes']==4*1024**3 and mem['producer_original_memory_target_status']=='EXCEEDED'
+records=load('results/E387/v1/all_positive_summary_records.json');assert max(r['exact_route_count'] for r in records)==5 and sum(r['exact_route_count'] for r in records)==380 and sum(r['exact_route_count'] for r in records if r['threshold']==130)==133
+report='reports/E387_PRINTED_SEQUENCE_CONTROL_REPORT.md';text=Path(report).read_text(encoding='utf8');assert all('**'+k+'.**' in text for k in ('Question','Approach','Findings','Limitations','Next step'))
+dump(Path('results/E387/retention_validation.json'),dict(status='pass',all_source_constructions_intervals_patterns_alternatives_routes_preserved=True,strict_reader_failed_unchanged=True,memory_target_status='EXCEEDED',independent_sampled_memory_and_ceiling_recorded=True,no_handwriting_or_native_reading=True))
+bindings=dict(reg['bindings']);bindings.update(freeze['bindings']);bindings.update(mem['bindings']);bindings.update(monitor['bindings'])
+for f in ['data/metadata/E387_preregistration.json','data/metadata/E387_case_freeze.json','data/metadata/E387_memory_deviation.json','data/metadata/E387_memory_monitor_freeze.json']:bindings[f]=sha(f)
+note='E387 known printed sequences:R1/R2/R4/R5PASS,R3FAIL. Primary69truth partitions retained/34strict accepted/35same-spelling ambiguities/0wrong; singles23,repeats11,adjacentpairs0accepted. All393863intervals/194711patterns/4478353base scores/36fixtures independently replay; guards clean. Producer1GiBRAMtargetEXCEEDED preserved,4GiBauditor ceiling sampledmax1.289GiB. No handwriting/native readiness; next E389pixel/score diagnosis, no gate regrade.'
+extras=['tests/test_E387_interval_reader.py','logs/project_state_archives/PROJECT_STATE_pre_E387_research_refresh.md','logs/project_state_archives/ROADMAP_pre_E387_research_refresh.md'];print(dict(status='sealed',paths=seal('E387',report,note,extras,'Unforced related-print interval sequence controls with failed strict boundary coverage and disclosed RAM-target overrun',bindings)))

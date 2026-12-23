@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "report_sha256": "f6d8158d8e452fa7c5d79cb51590c55094a5a75e52d7ca801cdcddff1a78fa26",
+  "writer_sha256": "65eb98f6863e2d24731d67b9a2d378c681d696b12cb36766850f96d2f95b3431",
+  "counts": [
+    {
+      "scale": [
+        1,
+        23
+      ],
+      "relations": {
+        "tie": 38,
+        "truth_above": 26
+      },
+      "changed": 26
+    },
+    {
+      "scale": [
+        1,
+        1
+      ],
+      "relations": {
+        "tie": 38,
+        "selected_above": 26
+      },
+      "changed": 0
+    },
+    {
+      "scale": [
+        23,
+        1
+      ],
+      "relations": {
+        "tie": 38,
+        "selected_above": 26
+      },
+      "changed": 0
+    }
+  ],
+  "plain_language": true,
+  "no_new_recovery_claim": true
+}

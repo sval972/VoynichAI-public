@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-17T04:29:54.399784+00:00",
+  "before_request_and_navigation": true,
+  "max_ordinary_GETs": 1,
+  "exact_initial_URL": "https://www.ccc.ox.ac.uk/about-corpus/library-and-archives/special-and-historic-collections/catalogues-and-special",
+  "max_conditional_managed_opens": 8,
+  "max_finds": 2,
+  "max_searches": 0,
+  "max_views": 0,
+  "byte_cap": 2097152,
+  "prior_E759_failure_and_guard_deviation_unchanged": true,
+  "bindings": {
+    "experiments/E760_EXACT_CATALOGUE_ENTITY_PROTOCOL.md": "e5e04463635bb51b8628c39dfa6c45d233dbfecac762a1c66b11bfd67ce06f0e",
+    "tools/register_E760.py": "6ce93297b46122c02a61398bd3f4d2f3f5f436d2ded1e6982bc68a8151c36277",
+    "results/E759/v1/catalogue_link_evidence.json": "ed190c15b5e129ef40abb2bb468fd041e4a96156b9a306f427ba5516c05fddd0",
+    "results/E759/v1/metadata01_receipt.json": "c187854bcdd5fd0bf9773ddd5b4677aba0ee57db862ed99800fc34f7abb7ad19",
+    "data/raw/external_methods/E759/metadata01_entity.bin": "e4526c78225ce546bec080b19bb22d825b521678939f686108a0440ea241f605",
+    "reports/E759_OXFORD_CATALOGUE_NAVIGATION_REPORT.md": "58c6798e7b943dfb7936a64343e8f61bb4924b6a5a9bbdfc90001ec524b699ef",
+    "results/E759/v1/independent_audit.json": "dcbeb729578917e24a5fe057649f47354b89cb671fe8d58fb17978a0bb06c58e",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "src/corpus/inert_html_document.py": "a5fd60207687d3585ed05b3b012e85619bca9277149016f656bcfe82880dbd9d",
+    "tests/test_inert_html_document.py": "5608bbeeb2dead622ff1c1fe2a414dfadd5386131e7248f330e2f940c472102b",
+    "logs/LR114_inert_document_tests.json": "d4e7239aeea7756b06f911bd82a19221c6e92c1b3d90803487d777108f9233ab"
+  }
+}

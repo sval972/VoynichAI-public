@@ -1,0 +1,47 @@
+{
+  "experiment": "E196",
+  "frozen_utc": "2026-10-04T07:11:14.323003+00:00",
+  "protocol": "experiments/E196_context_numerical_protocol_v1.md",
+  "sha256": "68c3027cd7d1ea0d9b3f9202d68ab2c370ea3e3439a0e7db81ad713de40a25d0",
+  "code": {
+    "src/imaging/context_pixel_reader.py": "e1fa2ac7a02ac922dde255bc4d45cb5b7cfee6ff36429abc5753cca9164ae31c",
+    "src/imaging/context_pixel_reference.py": "1d0fa8836a9b0babba5247e5613a38063780c500c146aafdbeff899e5ae4bbf9",
+    "tests/test_context_pixel_reader.py": "aa39b0241d2f18fc4f74b42abb3a91f668b6e14c330b5d4bc4ddb859920ae149",
+    "tools/run_E196_context_numerical.py": "f23db42b5807e42125f1c9b04ef982d3a7114cdf156e13b5d5e45f134dd92e7d",
+    "tools/verify_E196_context_numerical.py": "cf01b781fd8e1bf7a1d4d8312e9558a67e84fbb33c56833c34291385718d7ab3",
+    "tools/register_E196_context_numerical.py": "51ad1d29867bd7d4dbb67e5f2dbb8534715726d8ecc5c39b0ceed860a9859463",
+    "src/imaging/local_pixel_reader.py": "7fc202765bebe4fe8607732a5c8918184ae0f59fdabe7354be0870d9343cb545",
+    "src/imaging/recurrent_numerical_audit.py": "10fa00d2d64685d35192ec2040bded0e15cf6aba23c4b4bf66adfb1545315e0f",
+    "src/imaging/native_checkpoint_io.py": "5ac9c64495392c3055939c51d33b024f125a08b082f83d1c81c334ef3ba8b903",
+    "tools/E189_pixel_runtime_helpers.py": "25e9dd052b3bc547880ffc518bb68b3112c008eb8b9458fdd7d984fa9856e59e",
+    "tools/E190_pixel_geometry_helpers.py": "0e1372259687e3f41110f0aa61d3ed6749a6db8182a62b126e6d9f959cecb0fe",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "inputs": {
+    "results/E195/report_artifact_manifest.json": "3dd95a71bfb2e93fd6b8fddd4caeeff20b166984e846bfe39ba748904fc8646c",
+    "results/E195/v1/validation.json": "1b307432b609e7ec8560247e240e66d743c3636fa434e64b95cc24f1955fabbc",
+    "results/E189/report_artifact_manifest.json": "1c46ce42f7dd61c46a7e892b5d903683ae226411df35f142267c72da5143a4ec",
+    "results/E190/report_artifact_manifest.json": "621727d2748a7c8cb8b51293245f690eb966c242f4a01ac811ccaaf89ab917ef",
+    "experiments/E196_design_brief.md": "90108eb2436309edcc23d4bb6bac576acca99713794d4261113b0cdb3a58d90c"
+  },
+  "fixture_modules": [
+    "tests.test_context_pixel_reader",
+    "tests.test_pixel_chain_reference",
+    "tests.test_recurrent_numerical_audit",
+    "tests.test_torch_pixel_chain"
+  ],
+  "fixture_tests": 20,
+  "registered_before_full_point_grid_and_GPU_qualification_updates": true,
+  "CPU_double_points": 12,
+  "GPU_float32_points": 12,
+  "finite_directions": 48,
+  "qualification_optimizer_updates": 18,
+  "global_states": 4,
+  "parameter_count": 7696,
+  "double_tolerance": 1e-10,
+  "float32_tolerance": 1e-05,
+  "finite_scaled_tolerance": 1e-06,
+  "source_free_only": true,
+  "CPU_CTC_only": true,
+  "prior_unique_hash_checks": 16110
+}

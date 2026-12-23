@@ -1,0 +1,112 @@
+{
+  "status": "complete",
+  "provenance": {
+    "created_at": "2026-09-19T22:08:53.118153+00:00",
+    "python": "3.13.15",
+    "hashes": {
+      "experiments/E014_variant_protocol_v1.md": "784ef3f3b61e50e02e8516bbdbe60d7f6480849b2566577b8519529c212fe086",
+      "src/statistics/variant_placement.py": "6a6fcbaa62010921fc6ba5118d30f34ea520952a084532761747ef020b138578",
+      "tests/test_variant_placement.py": "a59470e4aa0979e04cde1c3e5de8ea283eed67f569da0c85a1f41d4b7505f697",
+      "tools/run_variant_placement.py": "b69af79bd16ecc91ef1c11c0a92c49d08a789a6902c73f67cfacb53be9d36600",
+      "src/statistics/edge_coupling.py": "aa1232323167a0b014943453839204a7089f23f03f2022325d9356e16223350c",
+      "src/statistics/development_models.py": "14c9293081cdc284852dc8443010554c00b6351223b35f69e71c38163f2b3e48",
+      "results/E013/report_artifact_manifest.json": "e867f5ed634a2a44435287cebf6c0777b5d96cc89dc51e2a88911bc6657b9c88",
+      "results/E013/v1/results.json": "3da833d6186881e03d46a7d5a945d52e92abf744422839bbe8eaa6b7ac29c94f",
+      "data/processed/E013/v1/aligned_records.jsonl.gz": "3d3d6105a13b3292b78e3bbbcc7cbc29cf49b2fe352dd9365ed57cad0a8f1d8d",
+      "results/E013/v1/runs.jsonl.gz": "654a1961b45e8bf9e6caf771cde5350b5d2da0642bb71712d09841ffa382057f",
+      "results/E013/v1/edge_summary.json": "0e801bc8371b642ab3b99ea16b06efb9de7f428154de14b34d084715911a8231"
+    },
+    "main_holdout_used": false,
+    "source_sha256": "3df94b55c898e588d277baf6de173f34e02ef37466d3f17a0db3910e5b960c54",
+    "codepoint_policy": "Same exact E013 forms"
+  },
+  "source_occurrences": 59158,
+  "runs": 11347,
+  "pairs": 47811,
+  "observed_raw_mi": 0.08460865416512726,
+  "expanded_raw_mi": 0.056457852760539835,
+  "schemes": {
+    "W": {
+      "support": {
+        "cells": 13957,
+        "full_variant_mutable_cells": 557,
+        "full_variant_mutable_occurrences": 19655,
+        "endpoint_mutable_cells": 346,
+        "endpoint_mutable_occurrences": 16895,
+        "affected_pairs": 18655,
+        "pass": true
+      },
+      "summary": {
+        "references": 200,
+        "mean_raw_mi": 0.08316994662913842,
+        "sd_raw_mi": 0.0004874531791271612,
+        "mean_mc_se": 3.446814484717565e-05,
+        "minimum": 0.08183777321991903,
+        "maximum": 0.08458380400846406,
+        "reference_q025": 0.08223059601832236,
+        "reference_q975": 0.08421045128845199,
+        "observed_minus_mean": 0.001438707535988848,
+        "observed_minus_expanded": 0.02815080140458743,
+        "mean_minus_expanded": 0.02671209386859858
+      },
+      "artifacts": {
+        "W/assignment_format.json": "64908f04260364254708b5dd1f62c49cfd1070d65f357b34a4b1335f8a4cfe99",
+        "W/cells.jsonl.gz": "ca71f32326234dba1307708770bf249dc8aace793b05df86d07c262b816996eb",
+        "W/donors.u32le.gz": "8d124754b0d6956d8df281404c57b173bd5716c77bc250bbdd8be164907db9f3",
+        "W/joint_tables.jsonl.gz": "6b6fdb636aef0a8142f8b15d0587b60cb3ddf692f24d45170d471b1460f6c091",
+        "W/references.json": "36788a3c115ed1843a25da56fae359241cc01d4ae0609a4c8f341b39f0f8a1cf",
+        "W/summary.json": "66cee91634eaec62566837256362f4f94a8c710afb88c5d213d8bef3a823636f"
+      }
+    },
+    "WP": {
+      "support": {
+        "cells": 35148,
+        "full_variant_mutable_cells": 803,
+        "full_variant_mutable_occurrences": 6129,
+        "endpoint_mutable_cells": 687,
+        "endpoint_mutable_occurrences": 5613,
+        "affected_pairs": 5190,
+        "pass": true
+      },
+      "summary": {
+        "references": 200,
+        "mean_raw_mi": 0.08382191360607534,
+        "sd_raw_mi": 0.00036994325909138915,
+        "mean_mc_se": 2.6158938715777317e-05,
+        "minimum": 0.08286123138142382,
+        "maximum": 0.08510537639910934,
+        "reference_q025": 0.0831874207844761,
+        "reference_q975": 0.08456174412349697,
+        "observed_minus_mean": 0.0007867405590519239,
+        "observed_minus_expanded": 0.02815080140458743,
+        "mean_minus_expanded": 0.027364060845535505
+      },
+      "artifacts": {
+        "WP/assignment_format.json": "a39a29269b4c9aa45c7a76a2342e74acb909d9f4822d31ee2f13b9ae42337d2d",
+        "WP/cells.jsonl.gz": "bc4a02333e170a8734b30cf01adc723eb5d977d3e0a1d96b528424f5eaa0a583",
+        "WP/donors.u32le.gz": "6a969dc2c01afad35805355cc4166763a1961fb0e7b4d5afbeb9923074c55cdc",
+        "WP/joint_tables.jsonl.gz": "485ecbad9ac24fff15ff542da8b3d2baa579b2550988758f375ab914dbd034a8",
+        "WP/references.json": "d291c22722b9dab2544db2e181c38ac7d9439ea58ff7da97572bfec34faba2e0",
+        "WP/summary.json": "b119e1ce9408e1b40c2a24a316ef3d39bfcb4990a8182d46f98581d5d3d3148a"
+      }
+    }
+  },
+  "elapsed_seconds": 36.653985999990255,
+  "artifacts": {
+    "observed.json": "294dc2be80fb1b6adb3f9057eb3c0c7949c208bf8e3c8fe6553401ef710b70eb",
+    "occurrence_order.json": "bcb3f55ddd4b30170a3c10b86f22a7fb6e45cec961c75e47060bbda042b101d0",
+    "provenance.json": "308de134ef085009cd08c5eaae15a2f5cad8746e68e7888cc39a53f4a7563103",
+    "W/assignment_format.json": "64908f04260364254708b5dd1f62c49cfd1070d65f357b34a4b1335f8a4cfe99",
+    "W/cells.jsonl.gz": "ca71f32326234dba1307708770bf249dc8aace793b05df86d07c262b816996eb",
+    "W/donors.u32le.gz": "8d124754b0d6956d8df281404c57b173bd5716c77bc250bbdd8be164907db9f3",
+    "W/joint_tables.jsonl.gz": "6b6fdb636aef0a8142f8b15d0587b60cb3ddf692f24d45170d471b1460f6c091",
+    "W/references.json": "36788a3c115ed1843a25da56fae359241cc01d4ae0609a4c8f341b39f0f8a1cf",
+    "W/summary.json": "66cee91634eaec62566837256362f4f94a8c710afb88c5d213d8bef3a823636f",
+    "WP/assignment_format.json": "a39a29269b4c9aa45c7a76a2342e74acb909d9f4822d31ee2f13b9ae42337d2d",
+    "WP/cells.jsonl.gz": "bc4a02333e170a8734b30cf01adc723eb5d977d3e0a1d96b528424f5eaa0a583",
+    "WP/donors.u32le.gz": "6a969dc2c01afad35805355cc4166763a1961fb0e7b4d5afbeb9923074c55cdc",
+    "WP/joint_tables.jsonl.gz": "485ecbad9ac24fff15ff542da8b3d2baa579b2550988758f375ab914dbd034a8",
+    "WP/references.json": "d291c22722b9dab2544db2e181c38ac7d9439ea58ff7da97572bfec34faba2e0",
+    "WP/summary.json": "b119e1ce9408e1b40c2a24a316ef3d39bfcb4990a8182d46f98581d5d3d3148a"
+  }
+}

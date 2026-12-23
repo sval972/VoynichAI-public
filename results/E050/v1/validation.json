@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-23T00:15:31.041105+00:00",
+  "prior_unique_hash_checks": 1576,
+  "contradictory_disjoint_pairs": 4811,
+  "upper_group_decisions": 5205,
+  "retained_words_sorted_checked": 12719,
+  "folio_rows": 172,
+  "tests": 26,
+  "verifier_sha256": "0f1bd954625783a683ab6667996202261d87778b58225bfe7f310c018a4bc8ad",
+  "scope": "Deterministic packing replay, independent incremental reachability and explicit feasible orders; bounds not optima",
+  "main_holdout_used": false
+}

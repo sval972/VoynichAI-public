@@ -1,0 +1,44 @@
+{
+  "frozen_utc": "2026-10-09T01:57:15.410647+00:00",
+  "bindings": {
+    "tools/E386_sequence_graph.py": "6f67b809f9ad60a631b7f4550ce625bce027e7afd11290f2302198cf0bfcfea7",
+    "tests/test_E386_sequence_graph.py": "175a9505b295681a992f7daa2d1487b47fd91f85bf5a6269759af5130e832a55",
+    "tools/E386_graph_oracle.py": "041f3356800855bd0cbc4aadc175145077c03cf199c795b85491abe5dca9f3b2",
+    "tools/run_E386_sequence_graph.py": "b4975ae9444c96a52fbf23f9727c8b99d9ac462d76943fd747b6f29dcc2580a0",
+    "tools/verify_E386_sequence_graph.py": "a2e7386e17de825a6bc2b12ab3efd721d76b333e9e4ae77d5c40ace75b0c9d92",
+    "tools/register_E386_sequence_graph.py": "ac98995e4d8711ef13c1976b8449133aa3b0d1a06163f0a254d8f89c6ccd3b87",
+    "experiments/E386_EXACT_SEQUENCE_GRAPH_PROTOCOL.md": "aa89503084ba9f06f6357c67cf118ac7848743b7a13437876d70975f917413a2",
+    "results/E385/v1/independent_validation.json": "59c7e310e1bd91d141075920906cde6db02fb855eda38df9ee129509e3474263"
+  },
+  "cases": [
+    {
+      "n": 4,
+      "states": [
+        "absent",
+        "a",
+        "b"
+      ],
+      "cases": 59049
+    },
+    {
+      "n": 3,
+      "states": [
+        "absent",
+        null,
+        "a",
+        "b"
+      ],
+      "cases": 4096
+    }
+  ],
+  "fixture_count": 14,
+  "seconds_cap": 900,
+  "artifact_bytes_cap": 104857600,
+  "synthetic_only": true,
+  "predictions": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+  ]
+}

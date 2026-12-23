@@ -1,0 +1,27 @@
+{
+  "status": "pass",
+  "support_ready": true,
+  "predictions": {
+    "full_fixture_profile_stream_score_agreement": true,
+    "hybrid_infamily_atmost8": true,
+    "hybrid_strong_source_joint_atleast72_and_each24": true,
+    "all_alias_relative_confidence_exact": true,
+    "operational": true
+  },
+  "joint_fresh_control_pass": true,
+  "outside_profiles": 72,
+  "original_word_terms": 398952,
+  "matched_writing_paths": 514152,
+  "worlds": 240,
+  "draws": 122880,
+  "checkpoints": 1200,
+  "numerator_records": 3600,
+  "scientific_fixtures": 44,
+  "no_old_seed_reuse": true,
+  "independent_raw_forward_sampling_Fraction_sequence_reference": true,
+  "no_grouped_or_class_diagnostic_probability_import": true,
+  "close48_excluded_only_from_declared_strong_power_gate_not_overall144_outside_rate": true,
+  "numerical_seconds": 4001.8606850000215,
+  "prior_unique_hash_checks": 37095,
+  "total_seconds": 4045.5370516999974
+}

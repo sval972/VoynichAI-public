@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-16T18:35:33.376695+00:00",
+  "before_new_member_reads": true,
+  "members": [
+    "Zenodo_Reproducibility/CODEBOOK.md",
+    "Zenodo_Reproducibility/SOURCE_DATA.md",
+    "Zenodo_Reproducibility/validation/VALIDATION_INSTRUCTIONS.txt"
+  ],
+  "no_other_members_authorized": true,
+  "bindings": {
+    "experiments/E739_CORRIDOR_MEASUREMENT_DOCUMENTS_PROTOCOL.md": "2ed3e2162173c0b2e47bdbc44a0ff742345f5a24d8ee136061c7d873d6043546",
+    "tools/register_E739_measurement_docs.py": "2b09822665bccadc953936302b71fd2d095f81d80bd3ba43f68693113fabffcf",
+    "data/raw/external_methods/E737/v2/response_body.bin": "587fd963f1e507712b3b4d0add5f25ddb00a85ad89d0fcc9108a22851cefa597",
+    "results/E737/v2/header_inventory.json": "ea482662e148550708de6c8d438bfef32bbea38f6140cb29e2b37c548b0d991f",
+    "literature/raw/E738/README.md": "1172ba9c50a5cb4474971b5eac42a7664bddec1bbd2f8494a692d23f290fa45b",
+    "literature/raw/E738/LICENSE.md": "e20ececc82f5cd75b46cf300094cfb6e521eac0954eb8d7f808e9d776c622f64",
+    "data/metadata/download_manifest.json": "b818b91374c02d3bbd4f7304a0bcd9a6320ef4c7ec177687e37b8726738ce914"
+  }
+}

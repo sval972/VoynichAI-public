@@ -1,0 +1,11 @@
+# E594 — Qualify a timer-only derivative of the exact custom decision engine
+
+Register before new query packaging or outcomes. Original E580 code/tests/results remain unchanged. src/statistics/lazy_inverse_reading_decision_timed.py is copied with origin checksum; changes are wall-budget validation, checks at search boundaries/word-choice loops and elapsed receipts. No lexical/branch order, equations, injectivity, query semantics, dictionary, node/state budget or seed-binding parameter changes.
+
+P1 twenty fixtures pass: seventeen original correctness/resource cases plus expired wall budget -> UNKNOWN, invalid time controls -> refusal, elapsed/limit receipts. Preserve 128-reading/128-unit-position fixtures and generator cleanup. No complete negative can arise merely from timeout.
+
+P2 use the exact 44,805 E583 query structures and E570 1,536 models plus five demo queries, bijectively render binary observed atoms to PUA U+E200/U+E201. Dictionary/inventory/order unchanged. Each model domain has six values/three units. Producer imports no old answers. Independently enumerate all 120 full injective target rules and compare every completed answer. Predict 6,489 possible/38,316 impossible if all complete. A complete mismatch halts dependent work.
+
+P3 every positive partial assignment admits all reported completions satisfying every observation and shared query; count equals P(6-s,3-s). Preserve codeword-domain, node/state/equation/time records, cap reasons and no-key/message-uniqueness flags. UNKNOWN remains unresolved, not a negative. Existing words/raw types only, common unrestricted injective nonempty encoder; no unique-decodability/language prior/pin restrictions.
+
+Budget: 100,000 nodes/states, five seconds per question capped by remaining 600-second phase, checkpoints128. Expected under one minute production, under two minutes independent audit; local CPU/<100MB storage/<1GB RAM. Notify before launch. Freeze outputs before audit, preserve limits/failures/no retries, plain-language report and local commit. No native inference, protected text, source images, GPU/Azure/network/contact/publication/reset. E592 auxiliary domains permit later native transfer only after qualification.

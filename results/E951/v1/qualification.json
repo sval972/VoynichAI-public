@@ -1,0 +1,812 @@
+{
+  "utc": "2026-10-21T10:51:30.795647+00:00",
+  "status": "PASS",
+  "pure_text_cases": [
+    {
+      "name": "positive",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "case_whitespace",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "missing_title",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "missing_Basilis Gatos",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "missing_Nikolaos Stamatopoulos",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "missing_Georgios Louloudis",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "missing_Giorgos Sfikas",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "missing_George Retsinas",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "missing_Vassilis Papavassiliou",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "missing_Fotini Simistira",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "missing_Vassilis Katsouros",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "punctuation_not_repaired",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "missing_heading",
+      "ready": false,
+      "prediction_pass": null
+    },
+    {
+      "name": "nonstring",
+      "ready": false,
+      "prediction_pass": null
+    },
+    {
+      "name": "empty_prefix",
+      "ready": false,
+      "prediction_pass": null
+    },
+    {
+      "name": "surrogate",
+      "ready": false,
+      "prediction_pass": null
+    },
+    {
+      "name": "longtext",
+      "ready": false,
+      "prediction_pass": null
+    },
+    {
+      "name": "longprefix",
+      "ready": false,
+      "prediction_pass": null
+    },
+    {
+      "name": "line_boundary_'\\n'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "line_boundary_'\\r'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "line_boundary_'\\r\\n'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "line_boundary_'\\x0b'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "line_boundary_'\\x0c'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "line_boundary_'\\x1c'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "line_boundary_'\\x1d'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "line_boundary_'\\x1e'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "line_boundary_'\\x85'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "line_boundary_'\\u2028'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "line_boundary_'\\u2029'",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "heading_at_EOF",
+      "ready": true,
+      "prediction_pass": true
+    },
+    {
+      "name": "first_heading_wins",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "prefix_boundary_4095",
+      "ready": true,
+      "prediction_pass": false
+    },
+    {
+      "name": "prefix_boundary_4096",
+      "ready": false,
+      "prediction_pass": null
+    }
+  ],
+  "pure_outline_cases": [
+    {
+      "name": "positive",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_I",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_II",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_III",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_IV",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_V",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_VI",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_VII",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_VIII",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_IX",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_X",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_XI",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_XII",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_XIII",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_XIV",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_XV",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_XVI",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_XVII",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_XVIII",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_XIX",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "roman_XX",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "literal_' I .\\tGROUND TRUTH \\n'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "literal_'\\xa0II.DATABASE\\xa0'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "literal_'III. ANNOTATION MEASURES'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "literal_'IV. ANNOTATION (A/B & C), 12: METHODS-TEST'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "mixedcase",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "noRoman",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "invalidRoman",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "XXI",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "Roman_internalspace",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "lowerRoman",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "Unicode",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "querypunct",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "underscore",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "first_digit",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "semicolon",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "interiorNBSP",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "onechar",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "no_keyword",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "empty",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "first_order",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "repeated_alias",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\n'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\r'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\r\\n'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\x0b'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\x0c'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\x1c'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\x1d'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\x1e'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\x85'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\u2028'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "lines_'\\u2029'",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "title140",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "title141",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "trim160",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trim161",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "8perpage",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "9perpage",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "12total",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "13total",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "20000scalars",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "20001scalars",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "surrogate",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "nonstring",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "zeropages",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "sevenpages",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "tuple",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "onepage",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "sixpages_valid",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    }
+  ],
+  "header_cases": [
+    {
+      "name": "positive",
+      "eligible": true
+    },
+    {
+      "name": "uppercase",
+      "eligible": true
+    },
+    {
+      "name": "redirect",
+      "eligible": false
+    },
+    {
+      "name": "URL",
+      "eligible": false
+    },
+    {
+      "name": "boolstatus",
+      "eligible": false
+    },
+    {
+      "name": "duplicate",
+      "eligible": false
+    },
+    {
+      "name": "JSON",
+      "eligible": false
+    },
+    {
+      "name": "charset",
+      "eligible": false
+    },
+    {
+      "name": "gzip",
+      "eligible": false
+    },
+    {
+      "name": "lengthcap",
+      "eligible": false
+    },
+    {
+      "name": "lengthspace",
+      "eligible": false
+    },
+    {
+      "name": "lengthUnicode",
+      "eligible": false
+    },
+    {
+      "name": "lengthdigits",
+      "eligible": false
+    },
+    {
+      "name": "TE_length",
+      "eligible": false
+    },
+    {
+      "name": "CRLF",
+      "eligible": false
+    },
+    {
+      "name": "rowcap",
+      "eligible": false
+    },
+    {
+      "name": "chunked",
+      "eligible": true
+    },
+    {
+      "name": "length_zero",
+      "eligible": true
+    }
+  ],
+  "owned_PDF_fixtures": [
+    "results/E951/v1/qualification/v1/positive.pdf",
+    "results/E951/v1/qualification/v1/negative.pdf",
+    "results/E951/v1/qualification/v1/missing_heading.pdf",
+    "results/E951/v1/qualification/v1/long_prefix.pdf",
+    "results/E951/v1/qualification/v1/encrypted.pdf",
+    "results/E951/v1/qualification/v1/missing_name.pdf",
+    "results/E951/v1/qualification/v1/no_outline.pdf",
+    "results/E951/v1/qualification/v1/one_page.pdf",
+    "results/E951/v1/qualification/v1/seven_pages.pdf",
+    "results/E951/v1/qualification/v1/zero_pages.pdf"
+  ],
+  "capture_cases": [
+    {
+      "name": "positive",
+      "success": true,
+      "retained_bytes": 2561
+    },
+    {
+      "name": "negative",
+      "success": true,
+      "retained_bytes": 2525
+    },
+    {
+      "name": "missing_heading",
+      "success": true,
+      "retained_bytes": 2537
+    },
+    {
+      "name": "long_prefix",
+      "success": true,
+      "retained_bytes": 7902
+    },
+    {
+      "name": "encrypted",
+      "success": true,
+      "retained_bytes": 2960
+    },
+    {
+      "name": "missing_name",
+      "success": true,
+      "retained_bytes": 2570
+    },
+    {
+      "name": "no_outline",
+      "success": true,
+      "retained_bytes": 2560
+    },
+    {
+      "name": "one_page",
+      "success": true,
+      "retained_bytes": 1093
+    },
+    {
+      "name": "seven_pages",
+      "success": true,
+      "retained_bytes": 2864
+    },
+    {
+      "name": "zero_pages",
+      "success": true,
+      "retained_bytes": 311
+    },
+    {
+      "name": "invalid_PDF",
+      "success": true,
+      "retained_bytes": 9
+    },
+    {
+      "name": "headerless",
+      "success": false,
+      "retained_bytes": 0
+    },
+    {
+      "name": "bad_MIME",
+      "success": false,
+      "retained_bytes": 0
+    },
+    {
+      "name": "status",
+      "success": false,
+      "retained_bytes": 0
+    },
+    {
+      "name": "length_mismatch",
+      "success": false,
+      "retained_bytes": 5
+    },
+    {
+      "name": "cap",
+      "success": false,
+      "retained_bytes": 4194304
+    },
+    {
+      "name": "declared_length",
+      "success": true,
+      "retained_bytes": 2561
+    }
+  ],
+  "fresh_full_final_entries": [
+    {
+      "name": "positive",
+      "final": "results/E951/v1/qualification/v1/run_positive_final.json"
+    },
+    {
+      "name": "negative",
+      "final": "results/E951/v1/qualification/v1/run_negative_final.json"
+    },
+    {
+      "name": "missing_heading",
+      "final": "results/E951/v1/qualification/v1/run_missing_heading_final.json"
+    },
+    {
+      "name": "long_prefix",
+      "final": "results/E951/v1/qualification/v1/run_long_prefix_final.json"
+    },
+    {
+      "name": "encrypted",
+      "final": "results/E951/v1/qualification/v1/run_encrypted_final.json"
+    },
+    {
+      "name": "missing_name",
+      "final": "results/E951/v1/qualification/v1/run_missing_name_final.json"
+    },
+    {
+      "name": "no_outline",
+      "final": "results/E951/v1/qualification/v1/run_no_outline_final.json"
+    },
+    {
+      "name": "one_page",
+      "final": "results/E951/v1/qualification/v1/run_one_page_final.json"
+    },
+    {
+      "name": "seven_pages",
+      "final": "results/E951/v1/qualification/v1/run_seven_pages_final.json"
+    },
+    {
+      "name": "zero_pages",
+      "final": "results/E951/v1/qualification/v1/run_zero_pages_final.json"
+    },
+    {
+      "name": "invalid_PDF",
+      "final": "results/E951/v1/qualification/v1/run_invalid_PDF_final.json"
+    },
+    {
+      "name": "headerless",
+      "final": "results/E951/v1/qualification/v1/run_headerless_final.json"
+    },
+    {
+      "name": "bad_MIME",
+      "final": "results/E951/v1/qualification/v1/run_bad_MIME_final.json"
+    },
+    {
+      "name": "status",
+      "final": "results/E951/v1/qualification/v1/run_status_final.json"
+    },
+    {
+      "name": "length_mismatch",
+      "final": "results/E951/v1/qualification/v1/run_length_mismatch_final.json"
+    },
+    {
+      "name": "cap",
+      "final": "results/E951/v1/qualification/v1/run_cap_final.json"
+    }
+  ],
+  "declared_length_positive_final": "results/E951/v1/qualification/v1/declared_final.json",
+  "real_PDF_partial_controls_BOTH_positions": [
+    {
+      "role": "A",
+      "kind": "failure",
+      "final": "results/E951/v1/qualification/v1/control_A_failure_final.json"
+    },
+    {
+      "role": "A",
+      "kind": "missing",
+      "final": "results/E951/v1/qualification/v1/control_A_missing_final.json"
+    },
+    {
+      "role": "A",
+      "kind": "deadline",
+      "final": "results/E951/v1/qualification/v1/control_A_deadline_final.json"
+    },
+    {
+      "role": "B",
+      "kind": "failure",
+      "final": "results/E951/v1/qualification/v1/control_B_failure_final.json"
+    },
+    {
+      "role": "B",
+      "kind": "missing",
+      "final": "results/E951/v1/qualification/v1/control_B_missing_final.json"
+    },
+    {
+      "role": "B",
+      "kind": "deadline",
+      "final": "results/E951/v1/qualification/v1/control_B_deadline_final.json"
+    }
+  ],
+  "real_request_partial_controls": [
+    "results/E951/v1/qualification/v1/request_failure/final.json",
+    "results/E951/v1/qualification/v1/request_missing/final.json",
+    "results/E951/v1/qualification/v1/request_deadline/final.json"
+  ],
+  "receipt_refusals": [
+    "boolGET",
+    "reverse",
+    "naive",
+    "bool_seconds"
+  ],
+  "headerless_completefailure_and_bodyclock_pass": true,
+  "positive_input_root": "results/E951/v1/qualification/v1/source_positive",
+  "positive_input_raw": "results/E951/v1/qualification/v1/source_positive/entity.bin",
+  "all_owned_children_ended": true,
+  "network_requests": 0,
+  "no_actual_source_or_pixel_processing": true
+}

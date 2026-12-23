@@ -1,0 +1,268 @@
+{
+  "status": "PASS",
+  "owned_fixtures_only": true,
+  "historical_repository_blob_retrievals": 0,
+  "map_cases": [
+    {
+      "name": "exact old-to-new",
+      "refused": false,
+      "matches": 1
+    },
+    {
+      "name": "CRLF map",
+      "refused": false,
+      "matches": 1
+    },
+    {
+      "name": "no final newline",
+      "refused": false,
+      "matches": 1
+    },
+    {
+      "name": "header only",
+      "refused": false,
+      "matches": 0
+    },
+    {
+      "name": "unmatched",
+      "refused": false,
+      "matches": 0
+    },
+    {
+      "name": "ambiguous prefix",
+      "refused": false,
+      "matches": 2
+    },
+    {
+      "name": "swapped header",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "quoted header",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "uppercase oid",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "duplicate old",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "duplicate new",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "extra column",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "short oid",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "long oid",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "bare CR",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "extra blank",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "space",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "BOM",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "nonASCII",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "oversized",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "491 rows",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "bool prefix",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "uppercase prefix",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "short prefix",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "long prefix",
+      "refused": true,
+      "matches": null
+    },
+    {
+      "name": "bad prefix",
+      "refused": true,
+      "matches": null
+    }
+  ],
+  "fresh_full_prepare_and_compare_flows": [
+    {
+      "kind": "positive",
+      "frame": "results/E960/v1/qualification/core/flow_positive/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_positive/final.json",
+      "P1": "RECORDED_CODE_SNAPSHOT_MATCH",
+      "prediction_pass": true
+    },
+    {
+      "kind": "mismatch",
+      "frame": "results/E960/v1/qualification/core/flow_mismatch/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_mismatch/final.json",
+      "P1": "RECORDED_CODE_SNAPSHOT_MISMATCH",
+      "prediction_pass": false
+    },
+    {
+      "kind": "current_changed",
+      "frame": "results/E960/v1/qualification/core/flow_current_changed/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_current_changed/final.json",
+      "P1": "RECORDED_CODE_SNAPSHOT_MATCH",
+      "prediction_pass": true
+    },
+    {
+      "kind": "CRLF_mismatch",
+      "frame": "results/E960/v1/qualification/core/flow_CRLF_mismatch/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_CRLF_mismatch/final.json",
+      "P1": "RECORDED_CODE_SNAPSHOT_MISMATCH",
+      "prediction_pass": false
+    },
+    {
+      "kind": "unmatched",
+      "frame": "results/E960/v1/qualification/core/flow_unmatched/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_unmatched/final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "kind": "ambiguous",
+      "frame": "results/E960/v1/qualification/core/flow_ambiguous/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_ambiguous/final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "kind": "malformed_map",
+      "frame": "results/E960/v1/qualification/core/flow_malformed_map/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_malformed_map/final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "kind": "bad_split",
+      "frame": "results/E960/v1/qualification/core/flow_bad_split/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_bad_split/final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "kind": "unknown_hash_path",
+      "frame": "results/E960/v1/qualification/core/flow_unknown_hash_path/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_unknown_hash_path/final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "kind": "bad_hash",
+      "frame": "results/E960/v1/qualification/core/flow_bad_hash/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_bad_hash/final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "kind": "artifact_link",
+      "frame": "results/E960/v1/qualification/core/flow_artifact_link/raw/frame.json",
+      "final": "results/E960/v1/qualification/core/flow_artifact_link/final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    }
+  ],
+  "corrupted_frame_refusals": [
+    "unknown field",
+    "unknown code path",
+    "unknown binding",
+    "wrong bound hash",
+    "bad version",
+    "wrong mapped new",
+    "swapped map direction",
+    "unknown source status"
+  ],
+  "real_actor_partial_controls": [
+    {
+      "role": "A",
+      "fault": "failure",
+      "final": "results/E960/v1/qualification/core/partial_A_failure/final.json"
+    },
+    {
+      "role": "A",
+      "fault": "missing",
+      "final": "results/E960/v1/qualification/core/partial_A_missing/final.json"
+    },
+    {
+      "role": "A",
+      "fault": "deadline",
+      "final": "results/E960/v1/qualification/core/partial_A_deadline/final.json"
+    },
+    {
+      "role": "B",
+      "fault": "failure",
+      "final": "results/E960/v1/qualification/core/partial_B_failure/final.json"
+    },
+    {
+      "role": "B",
+      "fault": "missing",
+      "final": "results/E960/v1/qualification/core/partial_B_missing/final.json"
+    },
+    {
+      "role": "B",
+      "fault": "deadline",
+      "final": "results/E960/v1/qualification/core/partial_B_deadline/final.json"
+    }
+  ],
+  "strict_JSON_refusals": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "duplicate_final_key_refused": true,
+  "standalone_success": true,
+  "all_owned_children_ended": true,
+  "no_processed_corpus_or_actual_code_comparison": true
+}

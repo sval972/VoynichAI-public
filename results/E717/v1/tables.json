@@ -1,0 +1,1219 @@
+{
+  "T1": {
+    "headers": [
+      "Source",
+      "Actual gain",
+      "Reference mean",
+      "Rank numerator",
+      "Denominator"
+    ],
+    "rows": [
+      [
+        "IT_EVA",
+        "0.129462",
+        "-0.047459",
+        "1",
+        "100"
+      ],
+      [
+        "IT_STA",
+        "0.066656",
+        "-0.062579",
+        "1",
+        "100"
+      ],
+      [
+        "ZL_EVA",
+        "0.104924",
+        "-0.049531",
+        "1",
+        "100"
+      ],
+      [
+        "ZL_STA",
+        "0.073029",
+        "-0.059764",
+        "1",
+        "100"
+      ],
+      [
+        "LA",
+        "-0.097707",
+        "-0.119453",
+        "18",
+        "100"
+      ],
+      [
+        "EN",
+        "-0.066455",
+        "-0.118736",
+        "1",
+        "100"
+      ]
+    ]
+  },
+  "T2": {
+    "headers": [
+      "Configuration",
+      "Positive contribution",
+      "Negative contribution",
+      "Net gain"
+    ],
+    "rows": [
+      [
+        "IT_EVA",
+        "0.281214",
+        "-0.180545",
+        "0.100670"
+      ],
+      [
+        "IT_STA",
+        "0.248122",
+        "-0.195773",
+        "0.052349"
+      ],
+      [
+        "ZL_EVA",
+        "0.282754",
+        "-0.185850",
+        "0.096903"
+      ],
+      [
+        "ZL_STA",
+        "0.258435",
+        "-0.199204",
+        "0.059232"
+      ]
+    ]
+  },
+  "T3": {
+    "headers": [
+      "Configuration",
+      "CTX - QY",
+      "CTX - YEND",
+      "CTX - EDGE",
+      "QY - EDGE"
+    ],
+    "rows": [
+      [
+        "IT_EVA",
+        "0.050811",
+        "0.068069",
+        "0.100670",
+        "0.049859"
+      ],
+      [
+        "IT_STA",
+        "0.046512",
+        "0.032809",
+        "0.052349",
+        "0.005837"
+      ],
+      [
+        "ZL_EVA",
+        "0.056584",
+        "0.077266",
+        "0.096903",
+        "0.040319"
+      ],
+      [
+        "ZL_STA",
+        "0.053659",
+        "0.045770",
+        "0.059232",
+        "0.005572"
+      ]
+    ]
+  },
+  "T4": {
+    "headers": [
+      "Configuration",
+      "CTX - A",
+      "CTX - R",
+      "R - A",
+      "A - AR"
+    ],
+    "rows": [
+      [
+        "IT_EVA",
+        "0.053990",
+        "-0.000731",
+        "0.054721",
+        "-0.004204"
+      ],
+      [
+        "IT_STA",
+        "0.048938",
+        "0.001017",
+        "0.047922",
+        "-0.003926"
+      ],
+      [
+        "ZL_EVA",
+        "0.053031",
+        "0.003499",
+        "0.049532",
+        "-0.002249"
+      ],
+      [
+        "ZL_STA",
+        "0.049773",
+        "0.004552",
+        "0.045221",
+        "-0.001985"
+      ]
+    ]
+  },
+  "T5": {
+    "headers": [
+      "Configuration",
+      "CTX - A",
+      "R - A",
+      "A - AR"
+    ],
+    "rows": [
+      [
+        "BASE_19_to_55_EVA",
+        "-0.000083",
+        "-0.000958",
+        "-0.000314"
+      ],
+      [
+        "BASE_19_to_55_STA_IT",
+        "0.000625",
+        "-0.000568",
+        "-0.000366"
+      ],
+      [
+        "BASE_19_to_55_STA_ZL",
+        "0.000625",
+        "-0.000568",
+        "-0.000366"
+      ],
+      [
+        "BASE_55_to_19_EVA",
+        "-0.000827",
+        "-0.001194",
+        "-0.001113"
+      ],
+      [
+        "BASE_55_to_19_STA_IT",
+        "-0.001227",
+        "-0.001632",
+        "-0.000850"
+      ],
+      [
+        "BASE_55_to_19_STA_ZL",
+        "-0.001227",
+        "-0.001632",
+        "-0.000850"
+      ],
+      [
+        "NO_SPECIAL_19_to_55_EVA",
+        "-0.008154",
+        "-0.002393",
+        "0.002207"
+      ],
+      [
+        "NO_SPECIAL_19_to_55_STA_IT",
+        "-0.003717",
+        "0.000252",
+        "-0.000167"
+      ],
+      [
+        "NO_SPECIAL_19_to_55_STA_ZL",
+        "-0.003717",
+        "0.000252",
+        "-0.000167"
+      ],
+      [
+        "NO_SPECIAL_55_to_19_EVA",
+        "-0.006483",
+        "-0.003359",
+        "-0.001037"
+      ],
+      [
+        "NO_SPECIAL_55_to_19_STA_IT",
+        "-0.007110",
+        "-0.004703",
+        "0.000359"
+      ],
+      [
+        "NO_SPECIAL_55_to_19_STA_ZL",
+        "-0.007110",
+        "-0.004703",
+        "0.000359"
+      ]
+    ]
+  },
+  "T6": {
+    "headers": [
+      "Configuration",
+      "Lines",
+      "Tokens",
+      "Boundaries",
+      "Observed %",
+      "FREE %",
+      "FIXED %",
+      "FREE excess pp",
+      "FIXED excess pp",
+      "FREE upper bound",
+      "FIXED upper bound"
+    ],
+    "rows": [
+      [
+        "ZL / native / EVA",
+        "682",
+        "5682",
+        "5000",
+        "84.460000",
+        "83.167015",
+        "84.281353",
+        "1.292985",
+        "0.178647",
+        "0.023775",
+        "0.190067"
+      ],
+      [
+        "ZL / native / STA",
+        "682",
+        "5682",
+        "5000",
+        "83.140000",
+        "80.434930",
+        "82.875219",
+        "2.705070",
+        "0.264781",
+        "0.006390",
+        "0.112933"
+      ],
+      [
+        "ZL / witness_matched / EVA",
+        "679",
+        "5647",
+        "4968",
+        "84.460548",
+        "83.182709",
+        "84.275717",
+        "1.277839",
+        "0.184830",
+        "0.024499",
+        "0.180222"
+      ],
+      [
+        "ZL / witness_matched / STA",
+        "679",
+        "5647",
+        "4968",
+        "83.132045",
+        "80.451325",
+        "82.860526",
+        "2.680720",
+        "0.271519",
+        "0.006554",
+        "0.108420"
+      ],
+      [
+        "IT / native / EVA",
+        "1575",
+        "14251",
+        "12676",
+        "83.693594",
+        "82.523836",
+        "83.320443",
+        "1.169758",
+        "0.373151",
+        "0.011549",
+        "0.026046"
+      ],
+      [
+        "IT / native / STA",
+        "1575",
+        "14251",
+        "12676",
+        "81.926475",
+        "79.730537",
+        "81.513185",
+        "2.195938",
+        "0.413290",
+        "0.003814",
+        "0.025644"
+      ],
+      [
+        "IT / witness_matched / EVA",
+        "679",
+        "5702",
+        "5023",
+        "84.630699",
+        "83.294795",
+        "84.434979",
+        "1.335904",
+        "0.195720",
+        "0.022169",
+        "0.167259"
+      ],
+      [
+        "IT / witness_matched / STA",
+        "679",
+        "5702",
+        "5023",
+        "83.018117",
+        "80.294140",
+        "82.700880",
+        "2.723977",
+        "0.317237",
+        "0.006368",
+        "0.087667"
+      ]
+    ],
+    "claim_ids": [
+      [
+        "T6:ZL / native / EVA:loci",
+        "T6:ZL / native / EVA:tokens",
+        "T6:ZL / native / EVA:boundaries",
+        "T6:ZL / native / EVA:observed_pct",
+        "T6:ZL / native / EVA:free_pct",
+        "T6:ZL / native / EVA:fixed_pct",
+        "T6:ZL / native / EVA:free_excess_pp",
+        "T6:ZL / native / EVA:fixed_excess_pp",
+        "T6:ZL / native / EVA:free_upper",
+        "T6:ZL / native / EVA:fixed_upper"
+      ],
+      [
+        "T6:ZL / native / STA:loci",
+        "T6:ZL / native / STA:tokens",
+        "T6:ZL / native / STA:boundaries",
+        "T6:ZL / native / STA:observed_pct",
+        "T6:ZL / native / STA:free_pct",
+        "T6:ZL / native / STA:fixed_pct",
+        "T6:ZL / native / STA:free_excess_pp",
+        "T6:ZL / native / STA:fixed_excess_pp",
+        "T6:ZL / native / STA:free_upper",
+        "T6:ZL / native / STA:fixed_upper"
+      ],
+      [
+        "T6:ZL / witness_matched / EVA:loci",
+        "T6:ZL / witness_matched / EVA:tokens",
+        "T6:ZL / witness_matched / EVA:boundaries",
+        "T6:ZL / witness_matched / EVA:observed_pct",
+        "T6:ZL / witness_matched / EVA:free_pct",
+        "T6:ZL / witness_matched / EVA:fixed_pct",
+        "T6:ZL / witness_matched / EVA:free_excess_pp",
+        "T6:ZL / witness_matched / EVA:fixed_excess_pp",
+        "T6:ZL / witness_matched / EVA:free_upper",
+        "T6:ZL / witness_matched / EVA:fixed_upper"
+      ],
+      [
+        "T6:ZL / witness_matched / STA:loci",
+        "T6:ZL / witness_matched / STA:tokens",
+        "T6:ZL / witness_matched / STA:boundaries",
+        "T6:ZL / witness_matched / STA:observed_pct",
+        "T6:ZL / witness_matched / STA:free_pct",
+        "T6:ZL / witness_matched / STA:fixed_pct",
+        "T6:ZL / witness_matched / STA:free_excess_pp",
+        "T6:ZL / witness_matched / STA:fixed_excess_pp",
+        "T6:ZL / witness_matched / STA:free_upper",
+        "T6:ZL / witness_matched / STA:fixed_upper"
+      ],
+      [
+        "T6:IT / native / EVA:loci",
+        "T6:IT / native / EVA:tokens",
+        "T6:IT / native / EVA:boundaries",
+        "T6:IT / native / EVA:observed_pct",
+        "T6:IT / native / EVA:free_pct",
+        "T6:IT / native / EVA:fixed_pct",
+        "T6:IT / native / EVA:free_excess_pp",
+        "T6:IT / native / EVA:fixed_excess_pp",
+        "T6:IT / native / EVA:free_upper",
+        "T6:IT / native / EVA:fixed_upper"
+      ],
+      [
+        "T6:IT / native / STA:loci",
+        "T6:IT / native / STA:tokens",
+        "T6:IT / native / STA:boundaries",
+        "T6:IT / native / STA:observed_pct",
+        "T6:IT / native / STA:free_pct",
+        "T6:IT / native / STA:fixed_pct",
+        "T6:IT / native / STA:free_excess_pp",
+        "T6:IT / native / STA:fixed_excess_pp",
+        "T6:IT / native / STA:free_upper",
+        "T6:IT / native / STA:fixed_upper"
+      ],
+      [
+        "T6:IT / witness_matched / EVA:loci",
+        "T6:IT / witness_matched / EVA:tokens",
+        "T6:IT / witness_matched / EVA:boundaries",
+        "T6:IT / witness_matched / EVA:observed_pct",
+        "T6:IT / witness_matched / EVA:free_pct",
+        "T6:IT / witness_matched / EVA:fixed_pct",
+        "T6:IT / witness_matched / EVA:free_excess_pp",
+        "T6:IT / witness_matched / EVA:fixed_excess_pp",
+        "T6:IT / witness_matched / EVA:free_upper",
+        "T6:IT / witness_matched / EVA:fixed_upper"
+      ],
+      [
+        "T6:IT / witness_matched / STA:loci",
+        "T6:IT / witness_matched / STA:tokens",
+        "T6:IT / witness_matched / STA:boundaries",
+        "T6:IT / witness_matched / STA:observed_pct",
+        "T6:IT / witness_matched / STA:free_pct",
+        "T6:IT / witness_matched / STA:fixed_pct",
+        "T6:IT / witness_matched / STA:free_excess_pp",
+        "T6:IT / witness_matched / STA:fixed_excess_pp",
+        "T6:IT / witness_matched / STA:free_upper",
+        "T6:IT / witness_matched / STA:fixed_upper"
+      ]
+    ]
+  },
+  "T7": {
+    "headers": [
+      "Configuration / reference",
+      "Total observed",
+      "Total mean",
+      "Total excess",
+      "Within observed",
+      "Within mean",
+      "Within excess",
+      "Upper numerator",
+      "Denominator"
+    ],
+    "rows": [
+      [
+        "ZL / native / EVA / FREE",
+        "0.209049",
+        "0.037013",
+        "0.172035",
+        "0.186618",
+        "0.028852",
+        "0.157766",
+        "1",
+        "1025"
+      ],
+      [
+        "ZL / native / EVA / FIXED_EDGE",
+        "0.209049",
+        "0.038021",
+        "0.171028",
+        "0.186618",
+        "0.029842",
+        "0.156776",
+        "1",
+        "1025"
+      ],
+      [
+        "ZL / native / STA / FREE",
+        "0.236521",
+        "0.060318",
+        "0.176203",
+        "0.201491",
+        "0.047094",
+        "0.154397",
+        "1",
+        "1025"
+      ],
+      [
+        "ZL / native / STA / FIXED_EDGE",
+        "0.236521",
+        "0.062225",
+        "0.174296",
+        "0.201491",
+        "0.049083",
+        "0.152408",
+        "1",
+        "1025"
+      ],
+      [
+        "ZL / witness_matched / EVA / FREE",
+        "0.209367",
+        "0.036843",
+        "0.172523",
+        "0.186777",
+        "0.028793",
+        "0.157984",
+        "1",
+        "1025"
+      ],
+      [
+        "ZL / witness_matched / EVA / FIXED_EDGE",
+        "0.209367",
+        "0.037935",
+        "0.171432",
+        "0.186777",
+        "0.029775",
+        "0.157002",
+        "1",
+        "1025"
+      ],
+      [
+        "ZL / witness_matched / STA / FREE",
+        "0.237621",
+        "0.060598",
+        "0.177023",
+        "0.202366",
+        "0.047214",
+        "0.155152",
+        "1",
+        "1025"
+      ],
+      [
+        "ZL / witness_matched / STA / FIXED_EDGE",
+        "0.237621",
+        "0.062524",
+        "0.175097",
+        "0.202366",
+        "0.049213",
+        "0.153152",
+        "1",
+        "1025"
+      ],
+      [
+        "IT / native / EVA / FREE",
+        "0.208024",
+        "0.019231",
+        "0.188793",
+        "0.186737",
+        "0.015222",
+        "0.171515",
+        "1",
+        "1025"
+      ],
+      [
+        "IT / native / EVA / FIXED_EDGE",
+        "0.208024",
+        "0.021291",
+        "0.186733",
+        "0.186737",
+        "0.016996",
+        "0.169741",
+        "1",
+        "1025"
+      ],
+      [
+        "IT / native / STA / FREE",
+        "0.230324",
+        "0.034507",
+        "0.195817",
+        "0.194029",
+        "0.027402",
+        "0.166627",
+        "1",
+        "1025"
+      ],
+      [
+        "IT / native / STA / FIXED_EDGE",
+        "0.230324",
+        "0.037161",
+        "0.193163",
+        "0.194029",
+        "0.029491",
+        "0.164538",
+        "1",
+        "1025"
+      ],
+      [
+        "IT / witness_matched / EVA / FREE",
+        "0.210728",
+        "0.034722",
+        "0.176006",
+        "0.192958",
+        "0.029608",
+        "0.163349",
+        "1",
+        "1025"
+      ],
+      [
+        "IT / witness_matched / EVA / FIXED_EDGE",
+        "0.210728",
+        "0.036407",
+        "0.174321",
+        "0.192958",
+        "0.031209",
+        "0.161748",
+        "1",
+        "1025"
+      ],
+      [
+        "IT / witness_matched / STA / FREE",
+        "0.240147",
+        "0.059057",
+        "0.181090",
+        "0.200966",
+        "0.046725",
+        "0.154241",
+        "1",
+        "1025"
+      ],
+      [
+        "IT / witness_matched / STA / FIXED_EDGE",
+        "0.240147",
+        "0.061818",
+        "0.178329",
+        "0.200966",
+        "0.049245",
+        "0.151721",
+        "1",
+        "1025"
+      ]
+    ],
+    "claim_ids": [
+      [
+        "T7:ZL / native / EVA / FREE:total_observed",
+        "T7:ZL / native / EVA / FREE:total_reference_mean",
+        "T7:ZL / native / EVA / FREE:total_signed_excess",
+        "T7:ZL / native / EVA / FREE:within_fixed_classes_observed",
+        "T7:ZL / native / EVA / FREE:within_fixed_classes_reference_mean",
+        "T7:ZL / native / EVA / FREE:within_fixed_classes_signed_excess",
+        "T7:ZL / native / EVA / FREE:rank_n",
+        "T7:ZL / native / EVA / FREE:rank_d"
+      ],
+      [
+        "T7:ZL / native / EVA / FIXED_EDGE:total_observed",
+        "T7:ZL / native / EVA / FIXED_EDGE:total_reference_mean",
+        "T7:ZL / native / EVA / FIXED_EDGE:total_signed_excess",
+        "T7:ZL / native / EVA / FIXED_EDGE:within_fixed_classes_observed",
+        "T7:ZL / native / EVA / FIXED_EDGE:within_fixed_classes_reference_mean",
+        "T7:ZL / native / EVA / FIXED_EDGE:within_fixed_classes_signed_excess",
+        "T7:ZL / native / EVA / FIXED_EDGE:rank_n",
+        "T7:ZL / native / EVA / FIXED_EDGE:rank_d"
+      ],
+      [
+        "T7:ZL / native / STA / FREE:total_observed",
+        "T7:ZL / native / STA / FREE:total_reference_mean",
+        "T7:ZL / native / STA / FREE:total_signed_excess",
+        "T7:ZL / native / STA / FREE:within_fixed_classes_observed",
+        "T7:ZL / native / STA / FREE:within_fixed_classes_reference_mean",
+        "T7:ZL / native / STA / FREE:within_fixed_classes_signed_excess",
+        "T7:ZL / native / STA / FREE:rank_n",
+        "T7:ZL / native / STA / FREE:rank_d"
+      ],
+      [
+        "T7:ZL / native / STA / FIXED_EDGE:total_observed",
+        "T7:ZL / native / STA / FIXED_EDGE:total_reference_mean",
+        "T7:ZL / native / STA / FIXED_EDGE:total_signed_excess",
+        "T7:ZL / native / STA / FIXED_EDGE:within_fixed_classes_observed",
+        "T7:ZL / native / STA / FIXED_EDGE:within_fixed_classes_reference_mean",
+        "T7:ZL / native / STA / FIXED_EDGE:within_fixed_classes_signed_excess",
+        "T7:ZL / native / STA / FIXED_EDGE:rank_n",
+        "T7:ZL / native / STA / FIXED_EDGE:rank_d"
+      ],
+      [
+        "T7:ZL / witness_matched / EVA / FREE:total_observed",
+        "T7:ZL / witness_matched / EVA / FREE:total_reference_mean",
+        "T7:ZL / witness_matched / EVA / FREE:total_signed_excess",
+        "T7:ZL / witness_matched / EVA / FREE:within_fixed_classes_observed",
+        "T7:ZL / witness_matched / EVA / FREE:within_fixed_classes_reference_mean",
+        "T7:ZL / witness_matched / EVA / FREE:within_fixed_classes_signed_excess",
+        "T7:ZL / witness_matched / EVA / FREE:rank_n",
+        "T7:ZL / witness_matched / EVA / FREE:rank_d"
+      ],
+      [
+        "T7:ZL / witness_matched / EVA / FIXED_EDGE:total_observed",
+        "T7:ZL / witness_matched / EVA / FIXED_EDGE:total_reference_mean",
+        "T7:ZL / witness_matched / EVA / FIXED_EDGE:total_signed_excess",
+        "T7:ZL / witness_matched / EVA / FIXED_EDGE:within_fixed_classes_observed",
+        "T7:ZL / witness_matched / EVA / FIXED_EDGE:within_fixed_classes_reference_mean",
+        "T7:ZL / witness_matched / EVA / FIXED_EDGE:within_fixed_classes_signed_excess",
+        "T7:ZL / witness_matched / EVA / FIXED_EDGE:rank_n",
+        "T7:ZL / witness_matched / EVA / FIXED_EDGE:rank_d"
+      ],
+      [
+        "T7:ZL / witness_matched / STA / FREE:total_observed",
+        "T7:ZL / witness_matched / STA / FREE:total_reference_mean",
+        "T7:ZL / witness_matched / STA / FREE:total_signed_excess",
+        "T7:ZL / witness_matched / STA / FREE:within_fixed_classes_observed",
+        "T7:ZL / witness_matched / STA / FREE:within_fixed_classes_reference_mean",
+        "T7:ZL / witness_matched / STA / FREE:within_fixed_classes_signed_excess",
+        "T7:ZL / witness_matched / STA / FREE:rank_n",
+        "T7:ZL / witness_matched / STA / FREE:rank_d"
+      ],
+      [
+        "T7:ZL / witness_matched / STA / FIXED_EDGE:total_observed",
+        "T7:ZL / witness_matched / STA / FIXED_EDGE:total_reference_mean",
+        "T7:ZL / witness_matched / STA / FIXED_EDGE:total_signed_excess",
+        "T7:ZL / witness_matched / STA / FIXED_EDGE:within_fixed_classes_observed",
+        "T7:ZL / witness_matched / STA / FIXED_EDGE:within_fixed_classes_reference_mean",
+        "T7:ZL / witness_matched / STA / FIXED_EDGE:within_fixed_classes_signed_excess",
+        "T7:ZL / witness_matched / STA / FIXED_EDGE:rank_n",
+        "T7:ZL / witness_matched / STA / FIXED_EDGE:rank_d"
+      ],
+      [
+        "T7:IT / native / EVA / FREE:total_observed",
+        "T7:IT / native / EVA / FREE:total_reference_mean",
+        "T7:IT / native / EVA / FREE:total_signed_excess",
+        "T7:IT / native / EVA / FREE:within_fixed_classes_observed",
+        "T7:IT / native / EVA / FREE:within_fixed_classes_reference_mean",
+        "T7:IT / native / EVA / FREE:within_fixed_classes_signed_excess",
+        "T7:IT / native / EVA / FREE:rank_n",
+        "T7:IT / native / EVA / FREE:rank_d"
+      ],
+      [
+        "T7:IT / native / EVA / FIXED_EDGE:total_observed",
+        "T7:IT / native / EVA / FIXED_EDGE:total_reference_mean",
+        "T7:IT / native / EVA / FIXED_EDGE:total_signed_excess",
+        "T7:IT / native / EVA / FIXED_EDGE:within_fixed_classes_observed",
+        "T7:IT / native / EVA / FIXED_EDGE:within_fixed_classes_reference_mean",
+        "T7:IT / native / EVA / FIXED_EDGE:within_fixed_classes_signed_excess",
+        "T7:IT / native / EVA / FIXED_EDGE:rank_n",
+        "T7:IT / native / EVA / FIXED_EDGE:rank_d"
+      ],
+      [
+        "T7:IT / native / STA / FREE:total_observed",
+        "T7:IT / native / STA / FREE:total_reference_mean",
+        "T7:IT / native / STA / FREE:total_signed_excess",
+        "T7:IT / native / STA / FREE:within_fixed_classes_observed",
+        "T7:IT / native / STA / FREE:within_fixed_classes_reference_mean",
+        "T7:IT / native / STA / FREE:within_fixed_classes_signed_excess",
+        "T7:IT / native / STA / FREE:rank_n",
+        "T7:IT / native / STA / FREE:rank_d"
+      ],
+      [
+        "T7:IT / native / STA / FIXED_EDGE:total_observed",
+        "T7:IT / native / STA / FIXED_EDGE:total_reference_mean",
+        "T7:IT / native / STA / FIXED_EDGE:total_signed_excess",
+        "T7:IT / native / STA / FIXED_EDGE:within_fixed_classes_observed",
+        "T7:IT / native / STA / FIXED_EDGE:within_fixed_classes_reference_mean",
+        "T7:IT / native / STA / FIXED_EDGE:within_fixed_classes_signed_excess",
+        "T7:IT / native / STA / FIXED_EDGE:rank_n",
+        "T7:IT / native / STA / FIXED_EDGE:rank_d"
+      ],
+      [
+        "T7:IT / witness_matched / EVA / FREE:total_observed",
+        "T7:IT / witness_matched / EVA / FREE:total_reference_mean",
+        "T7:IT / witness_matched / EVA / FREE:total_signed_excess",
+        "T7:IT / witness_matched / EVA / FREE:within_fixed_classes_observed",
+        "T7:IT / witness_matched / EVA / FREE:within_fixed_classes_reference_mean",
+        "T7:IT / witness_matched / EVA / FREE:within_fixed_classes_signed_excess",
+        "T7:IT / witness_matched / EVA / FREE:rank_n",
+        "T7:IT / witness_matched / EVA / FREE:rank_d"
+      ],
+      [
+        "T7:IT / witness_matched / EVA / FIXED_EDGE:total_observed",
+        "T7:IT / witness_matched / EVA / FIXED_EDGE:total_reference_mean",
+        "T7:IT / witness_matched / EVA / FIXED_EDGE:total_signed_excess",
+        "T7:IT / witness_matched / EVA / FIXED_EDGE:within_fixed_classes_observed",
+        "T7:IT / witness_matched / EVA / FIXED_EDGE:within_fixed_classes_reference_mean",
+        "T7:IT / witness_matched / EVA / FIXED_EDGE:within_fixed_classes_signed_excess",
+        "T7:IT / witness_matched / EVA / FIXED_EDGE:rank_n",
+        "T7:IT / witness_matched / EVA / FIXED_EDGE:rank_d"
+      ],
+      [
+        "T7:IT / witness_matched / STA / FREE:total_observed",
+        "T7:IT / witness_matched / STA / FREE:total_reference_mean",
+        "T7:IT / witness_matched / STA / FREE:total_signed_excess",
+        "T7:IT / witness_matched / STA / FREE:within_fixed_classes_observed",
+        "T7:IT / witness_matched / STA / FREE:within_fixed_classes_reference_mean",
+        "T7:IT / witness_matched / STA / FREE:within_fixed_classes_signed_excess",
+        "T7:IT / witness_matched / STA / FREE:rank_n",
+        "T7:IT / witness_matched / STA / FREE:rank_d"
+      ],
+      [
+        "T7:IT / witness_matched / STA / FIXED_EDGE:total_observed",
+        "T7:IT / witness_matched / STA / FIXED_EDGE:total_reference_mean",
+        "T7:IT / witness_matched / STA / FIXED_EDGE:total_signed_excess",
+        "T7:IT / witness_matched / STA / FIXED_EDGE:within_fixed_classes_observed",
+        "T7:IT / witness_matched / STA / FIXED_EDGE:within_fixed_classes_reference_mean",
+        "T7:IT / witness_matched / STA / FIXED_EDGE:within_fixed_classes_signed_excess",
+        "T7:IT / witness_matched / STA / FIXED_EDGE:rank_n",
+        "T7:IT / witness_matched / STA / FIXED_EDGE:rank_d"
+      ]
+    ]
+  },
+  "T8": {
+    "headers": [
+      "Configuration",
+      "Observed MI",
+      "Column mean",
+      "Column excess",
+      "FREE mean",
+      "FREE excess",
+      "FIXED mean",
+      "FIXED excess",
+      "Column draws",
+      "Word draws"
+    ],
+    "rows": [
+      [
+        "ZL / native / EVA",
+        "0.209049",
+        "0.037548",
+        "0.171500",
+        "0.037013",
+        "0.172035",
+        "0.038021",
+        "0.171028",
+        "100",
+        "1024"
+      ],
+      [
+        "ZL / native / STA",
+        "0.236521",
+        "0.062415",
+        "0.174105",
+        "0.060318",
+        "0.176203",
+        "0.062225",
+        "0.174296",
+        "100",
+        "1024"
+      ],
+      [
+        "IT / native / EVA",
+        "0.208024",
+        "0.021669",
+        "0.186354",
+        "0.019231",
+        "0.188793",
+        "0.021291",
+        "0.186733",
+        "100",
+        "1024"
+      ],
+      [
+        "IT / native / STA",
+        "0.230324",
+        "0.037762",
+        "0.192563",
+        "0.034507",
+        "0.195817",
+        "0.037161",
+        "0.193163",
+        "100",
+        "1024"
+      ]
+    ],
+    "claim_ids": [
+      [
+        "T8:ZL / native / EVA:observed",
+        "T8:ZL / native / EVA:column_mean",
+        "T8:ZL / native / EVA:column_excess",
+        "T8:ZL / native / EVA:word_mean",
+        "T8:ZL / native / EVA:word_excess",
+        "T8:ZL / native / EVA:fixed_mean",
+        "T8:ZL / native / EVA:fixed_excess",
+        "T8:ZL / native / EVA:column_draws",
+        "T8:ZL / native / EVA:word_draws"
+      ],
+      [
+        "T8:ZL / native / STA:observed",
+        "T8:ZL / native / STA:column_mean",
+        "T8:ZL / native / STA:column_excess",
+        "T8:ZL / native / STA:word_mean",
+        "T8:ZL / native / STA:word_excess",
+        "T8:ZL / native / STA:fixed_mean",
+        "T8:ZL / native / STA:fixed_excess",
+        "T8:ZL / native / STA:column_draws",
+        "T8:ZL / native / STA:word_draws"
+      ],
+      [
+        "T8:IT / native / EVA:observed",
+        "T8:IT / native / EVA:column_mean",
+        "T8:IT / native / EVA:column_excess",
+        "T8:IT / native / EVA:word_mean",
+        "T8:IT / native / EVA:word_excess",
+        "T8:IT / native / EVA:fixed_mean",
+        "T8:IT / native / EVA:fixed_excess",
+        "T8:IT / native / EVA:column_draws",
+        "T8:IT / native / EVA:word_draws"
+      ],
+      [
+        "T8:IT / native / STA:observed",
+        "T8:IT / native / STA:column_mean",
+        "T8:IT / native / STA:column_excess",
+        "T8:IT / native / STA:word_mean",
+        "T8:IT / native / STA:word_excess",
+        "T8:IT / native / STA:fixed_mean",
+        "T8:IT / native / STA:fixed_excess",
+        "T8:IT / native / STA:column_draws",
+        "T8:IT / native / STA:word_draws"
+      ]
+    ]
+  },
+  "T9": {
+    "headers": [
+      "Artificial case",
+      "total",
+      "coarse",
+      "mixed_x_to_D_given_C",
+      "mixed_C_to_y_given_D",
+      "within_fixed_classes",
+      "residual",
+      "chain_sum"
+    ],
+    "rows": [
+      [
+        "MIXED_C_TO_Y",
+        "1.000000",
+        "0.000000",
+        "0.000000",
+        "1.000000",
+        "0.000000",
+        "1.000000",
+        "1.000000"
+      ],
+      [
+        "MIXED_X_TO_D",
+        "1.000000",
+        "0.000000",
+        "1.000000",
+        "0.000000",
+        "0.000000",
+        "1.000000",
+        "1.000000"
+      ],
+      [
+        "PURE_WITHIN",
+        "2.000000",
+        "1.000000",
+        "0.000000",
+        "0.000000",
+        "1.000000",
+        "1.000000",
+        "2.000000"
+      ]
+    ],
+    "claim_ids": [
+      [
+        "T9:MIXED_C_TO_Y:total",
+        "T9:MIXED_C_TO_Y:coarse",
+        "T9:MIXED_C_TO_Y:mixed_x_to_D_given_C",
+        "T9:MIXED_C_TO_Y:mixed_C_to_y_given_D",
+        "T9:MIXED_C_TO_Y:within_fixed_classes",
+        "T9:MIXED_C_TO_Y:residual",
+        "T9:MIXED_C_TO_Y:chain_sum"
+      ],
+      [
+        "T9:MIXED_X_TO_D:total",
+        "T9:MIXED_X_TO_D:coarse",
+        "T9:MIXED_X_TO_D:mixed_x_to_D_given_C",
+        "T9:MIXED_X_TO_D:mixed_C_to_y_given_D",
+        "T9:MIXED_X_TO_D:within_fixed_classes",
+        "T9:MIXED_X_TO_D:residual",
+        "T9:MIXED_X_TO_D:chain_sum"
+      ],
+      [
+        "T9:PURE_WITHIN:total",
+        "T9:PURE_WITHIN:coarse",
+        "T9:PURE_WITHIN:mixed_x_to_D_given_C",
+        "T9:PURE_WITHIN:mixed_C_to_y_given_D",
+        "T9:PURE_WITHIN:within_fixed_classes",
+        "T9:PURE_WITHIN:residual",
+        "T9:PURE_WITHIN:chain_sum"
+      ]
+    ]
+  },
+  "T10": {
+    "headers": [
+      "Synthetic operational question",
+      "Numerator",
+      "Denominator"
+    ],
+    "rows": [
+      [
+        "Undeclared tokenizer fallback",
+        "504",
+        "512"
+      ],
+      [
+        "Whole gate verdict differs",
+        "234",
+        "2400"
+      ],
+      [
+        "MI component differs",
+        "480",
+        "2400"
+      ],
+      [
+        "Bilateral component differs",
+        "1200",
+        "2400"
+      ]
+    ],
+    "claim_ids": [
+      [
+        "T10:Undeclared tokenizer fallback:numerator",
+        "T10:Undeclared tokenizer fallback:denominator"
+      ],
+      [
+        "T10:Whole gate verdict differs:numerator",
+        "T10:Whole gate verdict differs:denominator"
+      ],
+      [
+        "T10:MI component differs:numerator",
+        "T10:MI component differs:denominator"
+      ],
+      [
+        "T10:Bilateral component differs:numerator",
+        "T10:Bilateral component differs:denominator"
+      ]
+    ]
+  },
+  "T11": {
+    "headers": [
+      "Configuration",
+      "total",
+      "coarse",
+      "mixed_x_to_D_given_C",
+      "mixed_C_to_y_given_D",
+      "within_fixed_classes",
+      "residual",
+      "chain_sum"
+    ],
+    "rows": [
+      [
+        "ZL / native / EVA",
+        "0.209049",
+        "0.000833",
+        "0.013783",
+        "0.007815",
+        "0.186618",
+        "0.208216",
+        "0.209049"
+      ],
+      [
+        "ZL / native / STA",
+        "0.236521",
+        "0.001792",
+        "0.015368",
+        "0.017869",
+        "0.201491",
+        "0.234728",
+        "0.236521"
+      ],
+      [
+        "ZL / witness_matched / EVA",
+        "0.209367",
+        "0.000813",
+        "0.013991",
+        "0.007786",
+        "0.186777",
+        "0.208554",
+        "0.209367"
+      ],
+      [
+        "ZL / witness_matched / STA",
+        "0.237621",
+        "0.001791",
+        "0.015474",
+        "0.017990",
+        "0.202366",
+        "0.235830",
+        "0.237621"
+      ],
+      [
+        "IT / native / EVA",
+        "0.208024",
+        "0.001406",
+        "0.010774",
+        "0.009106",
+        "0.186737",
+        "0.206617",
+        "0.208024"
+      ],
+      [
+        "IT / native / STA",
+        "0.230324",
+        "0.002941",
+        "0.013106",
+        "0.020248",
+        "0.194029",
+        "0.227383",
+        "0.230324"
+      ],
+      [
+        "IT / witness_matched / EVA",
+        "0.210728",
+        "0.000259",
+        "0.011355",
+        "0.006157",
+        "0.192958",
+        "0.210469",
+        "0.210728"
+      ],
+      [
+        "IT / witness_matched / STA",
+        "0.240147",
+        "0.002469",
+        "0.015542",
+        "0.021170",
+        "0.200966",
+        "0.237678",
+        "0.240147"
+      ]
+    ],
+    "claim_ids": [
+      [
+        "T11:ZL / native / EVA:total",
+        "T11:ZL / native / EVA:coarse",
+        "T11:ZL / native / EVA:mixed_x_to_D_given_C",
+        "T11:ZL / native / EVA:mixed_C_to_y_given_D",
+        "T11:ZL / native / EVA:within_fixed_classes",
+        "T11:ZL / native / EVA:residual",
+        "T11:ZL / native / EVA:chain_sum"
+      ],
+      [
+        "T11:ZL / native / STA:total",
+        "T11:ZL / native / STA:coarse",
+        "T11:ZL / native / STA:mixed_x_to_D_given_C",
+        "T11:ZL / native / STA:mixed_C_to_y_given_D",
+        "T11:ZL / native / STA:within_fixed_classes",
+        "T11:ZL / native / STA:residual",
+        "T11:ZL / native / STA:chain_sum"
+      ],
+      [
+        "T11:ZL / witness_matched / EVA:total",
+        "T11:ZL / witness_matched / EVA:coarse",
+        "T11:ZL / witness_matched / EVA:mixed_x_to_D_given_C",
+        "T11:ZL / witness_matched / EVA:mixed_C_to_y_given_D",
+        "T11:ZL / witness_matched / EVA:within_fixed_classes",
+        "T11:ZL / witness_matched / EVA:residual",
+        "T11:ZL / witness_matched / EVA:chain_sum"
+      ],
+      [
+        "T11:ZL / witness_matched / STA:total",
+        "T11:ZL / witness_matched / STA:coarse",
+        "T11:ZL / witness_matched / STA:mixed_x_to_D_given_C",
+        "T11:ZL / witness_matched / STA:mixed_C_to_y_given_D",
+        "T11:ZL / witness_matched / STA:within_fixed_classes",
+        "T11:ZL / witness_matched / STA:residual",
+        "T11:ZL / witness_matched / STA:chain_sum"
+      ],
+      [
+        "T11:IT / native / EVA:total",
+        "T11:IT / native / EVA:coarse",
+        "T11:IT / native / EVA:mixed_x_to_D_given_C",
+        "T11:IT / native / EVA:mixed_C_to_y_given_D",
+        "T11:IT / native / EVA:within_fixed_classes",
+        "T11:IT / native / EVA:residual",
+        "T11:IT / native / EVA:chain_sum"
+      ],
+      [
+        "T11:IT / native / STA:total",
+        "T11:IT / native / STA:coarse",
+        "T11:IT / native / STA:mixed_x_to_D_given_C",
+        "T11:IT / native / STA:mixed_C_to_y_given_D",
+        "T11:IT / native / STA:within_fixed_classes",
+        "T11:IT / native / STA:residual",
+        "T11:IT / native / STA:chain_sum"
+      ],
+      [
+        "T11:IT / witness_matched / EVA:total",
+        "T11:IT / witness_matched / EVA:coarse",
+        "T11:IT / witness_matched / EVA:mixed_x_to_D_given_C",
+        "T11:IT / witness_matched / EVA:mixed_C_to_y_given_D",
+        "T11:IT / witness_matched / EVA:within_fixed_classes",
+        "T11:IT / witness_matched / EVA:residual",
+        "T11:IT / witness_matched / EVA:chain_sum"
+      ],
+      [
+        "T11:IT / witness_matched / STA:total",
+        "T11:IT / witness_matched / STA:coarse",
+        "T11:IT / witness_matched / STA:mixed_x_to_D_given_C",
+        "T11:IT / witness_matched / STA:mixed_C_to_y_given_D",
+        "T11:IT / witness_matched / STA:within_fixed_classes",
+        "T11:IT / witness_matched / STA:residual",
+        "T11:IT / witness_matched / STA:chain_sum"
+      ]
+    ]
+  }
+}

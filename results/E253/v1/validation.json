@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "verifier_sha256": "11f637470db33a4ef6ab25df925d9e6d496e9fb6055c47aeeea5ea8f423851ad",
+  "fixtures": 69,
+  "original_reference_rows": 19933,
+  "independent_line_records": 1578,
+  "independent_concordant_positions": 3344,
+  "independent_literal_word_book_diagnoses": 2502,
+  "all47_groups": true,
+  "no_production_concordance_or_diagnosis_import_for_expected": true,
+  "prior_unique_hash_checks": 32246,
+  "seconds": 114.35347570000158
+}

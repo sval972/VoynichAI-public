@@ -1,0 +1,42 @@
+from pathlib import Path
+import sys,os,subprocess
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools import E1026_io as io
+from tools.E1010_process_tree_v2 import stop_tree
+def run(config,out,owned=False):
+ c=io.read(config)
+ if owned:assert io.local(config).is_relative_to(io.local(io.BASE+'/qualification')) and io.local(out).is_relative_to(io.local(io.BASE+'/qualification'))
+ else:io.source();assert c==dict(source=io.SOURCE) and config==io.BASE+'/actual_config.json' and out==io.BASE+'/run'
+ io.local(out).mkdir(exist_ok=False);before={p.relative_to(R).as_posix():io.sha(p.relative_to(R).as_posix()) for p in io.local(c['source']).parent.iterdir() if p.is_file()};actors=[];values=[]
+ for role in ['A','B']:
+  dest=out+'/'+role+'.json';fault=c.get('faults',{}).get(role) if owned else None;timeout=False;cleanup=None
+  with io.local(out+'/'+role+'.stdout').open('xb') as stdout,io.local(out+'/'+role+'.stderr').open('xb') as stderr:
+   child=subprocess.Popen([sys.executable,'-B','-X','utf8',str(R/'tools/E1026_worker.py'),role,config,dest]+(['OWNED'] if owned else []),cwd=R,stdout=stdout,stderr=stderr,creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+   try:code=child.wait(timeout=.1 if fault=='deadline' else 20)
+   except subprocess.TimeoutExpired:timeout=True;cleanup=stop_tree(child,io.local(out+'/'+role+'_cleanup'));code=child.wait(timeout=2)
+  tp=out+'/'+role+'_terminal.json';io.write(tp,dict(parent_pid=os.getpid(),child_pid=child.pid,child_ended=child.poll() is not None,returncode=code,timeout=timeout,cleanup=cleanup));ok=code==0 and not timeout and io.local(dest).is_file() and io.local(dest).stat().st_size<=2**20;actors.append(dict(role=role,result=dest,terminal=tp,success=ok))
+  if ok:
+   v=io.read(dest);assert v['role']==role and v['pid']==child.pid and v['parent_pid']==os.getpid();values.append(v)
+  p=io.local(out+'/'+role+'_ledger.jsonl')
+  if fault=='ledger_missing':p.unlink()
+  elif fault=='ledger_mutation':
+   with p.open('ab') as f:f.write(b'owned')
+  elif fault=='ledger_truncation':
+   with p.open('r+b') as f:f.truncate(p.stat().st_size-1)
+  elif fault=='input_mutation':
+   with io.local(c['source']).open('ab') as f:f.write(b'owned')
+ P0='PASS_SCOPED_PROVENANCE';P1='NOT_READY_HEAD_METADATA_CONTRACT';projection=None;equal=None
+ if len(values)!=2:P0='PARTIAL_REQUIRED_ACTOR';P1='UNASSESSED'
+ elif values[0]['status']!=values[1]['status'] or values[0]['projection']!=values[1]['projection']:P0='NOT_READY_ACTOR_DISAGREEMENT';P1='UNASSESSED'
+ elif values[0]['status']=='COMPLETE':
+  try:
+   full=[]
+   for v in values:
+    e=v['ledger'];path=io.local(e['path']);assert path.is_relative_to(io.local(out)) and path.stat().st_size==e['bytes']<=65536 and io.sha(e['path'])==e['SHA256'];raw=path.read_bytes();assert io.canonical(v['projection'])==raw and v['source_bindings']==before;full.append(raw)
+   assert full[0]==full[1] and all(io.sha(p)==h for p,h in before.items());equal=True;projection=values[0]['projection'];P1=projection['P1']
+  except (AssertionError,OSError,ValueError,KeyError,TypeError):P0='NOT_READY_ACTOR_DISAGREEMENT';P1='UNASSESSED'
+ if not owned:io.source()
+ paths=[config]+list(before)+[p.relative_to(R).as_posix() for p in io.local(out).rglob('*') if p.is_file()];bindings={p:io.sha(p) for p in paths}
+ if not owned:bindings.update(io.read(io.FREEZE)['bindings']);bindings.update({p:io.sha(p) for p in [io.FREEZE,io.BASE+'/launch_permit.json',io.BASE+'/tool_intent.json']})
+ return dict(utc=io.now(),P0=P0,P1=P1,prediction_pass=None if projection is None else projection['primary'],projection=projection,complete_ledgers_identical=equal,actors=actors,bindings=bindings,all_owned_children_ended=True,no_body_reference_role_or_native_admission=True)
+if __name__=='__main__':io.write(io.BASE+'/independent_audit.json',run(io.BASE+'/actual_config.json',io.BASE+'/run'));print('E1026 HEAD metadata audit ended; raw headers/private errors/body remain undisplayed.')

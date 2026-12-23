@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "verifier_sha256": "944ed0803eb95130abf6357ae29232c551da65d49d424f855ad4df633d550723",
+  "fixture_tests": 12,
+  "exhaustive_window_cases": 30,
+  "complete_block_paths": 16436,
+  "covariance_rows": 123,
+  "long_variance_rows": 3000,
+  "regenerated_source_arrays": 10,
+  "independent_convolution_simulation_cells": 105,
+  "all_exact_Fraction_or_integer": true,
+  "all_predicates_verified": 6,
+  "no_native_corpus_or_heldout": true,
+  "prior_unique_hash_checks": 16700,
+  "seconds": 26.48108830000274
+}

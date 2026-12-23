@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-01T02:37:57.251028+00:00",
+  "verifier_sha256": "0802437b0c11409699bd25fb50cf41ecaa067c764c8a283303676ee61b283b1d",
+  "fits": 192,
+  "boundary_predictions": 24576,
+  "probabilities": 98304,
+  "full_distribution_checks": 3684,
+  "pool_windows": 26016,
+  "tests": 37,
+  "prior_unique_hash_checks": 6629,
+  "main_holdout_used": false,
+  "STA_pools_identical": {
+    "BASE_19": true,
+    "BASE_55": true,
+    "NO_SPECIAL_19": true,
+    "NO_SPECIAL_55": true
+  },
+  "contrasts": 16
+}

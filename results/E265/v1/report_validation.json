@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "report_sha256": "146b0111cba95d201d5bd8c961a8b868c1ba181d6da1775fba6b360708f70ee6",
+  "writer_sha256": "75bdf1d0a983b6916c8e07b649f658325e4d5cba1397ce235453d155d5454068",
+  "all_registered_readiness_predictions_failed": true,
+  "no_model_fit_or_historical_adoption": true
+}

@@ -1,0 +1,20 @@
+{
+  "gates": {
+    "all_v2_zero_exact": true,
+    "matching_below_E212_each": true,
+    "ten_percent_each": true,
+    "all_truth_retained": true,
+    "matching_below_other_each": true
+  },
+  "joint_recovery_gate": true,
+  "messages": 94,
+  "units": 376,
+  "outputs": 1504,
+  "strata": 64,
+  "exact_messages": 948,
+  "known_key_supplied": true,
+  "adaptive_previously_exposed_FIT": true,
+  "no_encoder_or_source_role_change": true,
+  "not_full_original_encoder_likelihood_or_native_translation": true,
+  "seconds": 444.71314939999866
+}

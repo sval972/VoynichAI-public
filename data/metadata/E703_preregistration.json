@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-15T23:36:59.309752+00:00",
+  "bindings": {
+    "experiments/E703_VITERBI_ONLY_BOUNDARY_PROTOCOL.md": "e11c7a1a32cc560894b33ae7d35efbfd7839e91370ba7cd306bf6c4019968792",
+    "tools/register_E703_viterbi_adapter.py": "98bcdc2fb52b0ce0197a9fb20d2a1ee70a065af89d876f8ce7fd2973e7046bfd",
+    "results/E698/report_artifact_manifest.json": "06b6d7ed58fc6ef96844bc1d5f2db3c3b6cae0a952c1342ddaddec51d9fafece",
+    "src/statistics/soft_boundary_prior_v2.py": "985a9c044f41049eb30243246659551e4d4e7a58a22b00eb01e7e904401d2f77",
+    "src/statistics/soft_boundary_prior_v3.py": "ba6162938ec9166bd1566d4a35758b8d46e5a7c252973370b54a0ca4dcd3b55c",
+    "src/statistics/exact_char_prior.py": "769315130ed4c741811a3283095bba8724ca08660b855699b9fb96e96ca469cc",
+    "tools/E695_independent_literal_oracle.py": "445f8de995b8fc029974b351543ac52f09f70c94b8175cbb1bca03b4cc0baf47",
+    "results/E698/v1/QUALIFICATION_V3/all_cases_and_renderings.jsonl.gz": "e8c12bc70c1e1edaaccf1967075d7e4fc207f48b1388c0d4d68db9ccd10a1145"
+  },
+  "cases": 1024,
+  "uniform_lengths": [
+    64,
+    4096
+  ],
+  "synthetic_seed": 703,
+  "timing_lengths": [
+    64,
+    256
+  ],
+  "before_viterbi_adapter_code": true,
+  "sourcefree_only": true,
+  "independent_of_active_E702_outcomes": true
+}

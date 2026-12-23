@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-28T04:25:39.258931+00:00",
+  "verifier_sha256": "73b99a158fc1806d3ba63aad92de8a8e0b94fbaa8c71729bd0059d588e44ec78",
+  "prior_unique_hashes": 5169,
+  "tests": 15,
+  "configurations": 32,
+  "feasible_profiles": 1309,
+  "dominance_comparisons": 41254,
+  "control_words": 22041,
+  "main_holdout_used": false
+}

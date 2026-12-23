@@ -1,0 +1,1 @@
+Internal methods addendum audited, unsubmitted/unpublished. Human authorship/responsibility, novelty, source redistribution and external review unresolved before submission. Every prior edition unchanged. No native translation or percentage-of-decipherment claim.

@@ -1,0 +1,48 @@
+{
+  "bindings": {
+    "data/metadata/E1155_preregistration.json": "4a09fb61954a94733531fde107eb637520d4ed94db1dc88369b9c3ffc51ca665",
+    "data/metadata/E1316_registration.json": "543cc26529c547b810a95a5371ed80a591f140a215079cb3c984f43efbb6d891",
+    "data/metadata/E1317_exposure_and_closure.json": "1a84559c2a0077c16d43c8d90a5bab4ca447242be3189d5acd8e9e9c775bcb9e",
+    "data/metadata/E1319_E1150_source_history.json": "d12b72a0b9dbc23f40d9665b7ac691f5a3c623fb027ff3934a71546290957748",
+    "data/metadata/E1319_E1155_source_history.json": "b2a1b1b330c7cb28b96b5bcd376d076c891dcf9e4882c34c5a54c7a10fa203c8",
+    "data/metadata/E1319_E1317_source_history.json": "5e4b43167f83034f57f640a885b1bae3121841e478510a83f2d6d33b2f75da29",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1319_ONE_LINE_SPELLING_CALIBRATION_PROTOCOL.md": "a445fc86a090b988dbcfa90f247abd7d7c405fffef8d7289f9a7275f6a6f5b88",
+    "logs/research_run_20261026/E1319_scientific_checks.txt": "5160118c76c4afd287f13c0e1cc816bd77bbfce61f341448dd71674c37295801",
+    "src/statistics/cohort_shape_calibration.py": "0e78903704c2c5256001e481cec0d31f680e805f33c9e170ad14219c2d14ac9a",
+    "src/statistics/continuous_line.py": "851a37ce874940203d32275a56e5c127711ecace22f73b6e462f71c66c5acb48",
+    "tests/test_E1316.py": "6ddc7e12c33923a509875bec471cfb1abd175b3e669446dc8c64deb084c51539",
+    "tests/test_E1319.py": "a0318ac8f79b787b9e0ac94c8a0ba308269e697380a4ee3f3f6a3b16530aface",
+    "tests/test_cohort_shape_calibration.py": "aba9d9695f464792370594fb3e377bccb49385fb98b40082c613a05880e59bae",
+    "tools/E1157_oracle.py": "4f482f8abda1c00334f715a0150504b7b65037faa0885a48246f523f31592752",
+    "tools/E1180_io.py": "e5cf4b636d1992d1c569c00a39e5e57da700ff9e2f03bb3dd7a4efddd8a693b3",
+    "tools/E1316.py": "90d7c4bd5b3a37481620309cc709cd278be1d8b547ee11c103ad66e438b9ab1f",
+    "tools/E1317.py": "a3cf0b00e37d40358b7c09b20423724fc26a01f7ef9dbbc037ab46b59dc06e65",
+    "tools/E1318.py": "f6c8637e123565bb89d525f22f9429d4e6c83674907c259b74576b102877b212",
+    "tools/E1319.py": "d8321f10602904c542e5f6daec7bc9eb2534b62dbba5885185f9664a83f44c67"
+  },
+  "files_per_phase": 179,
+  "manifest_sha256": {
+    "E1150": "172c828e8261fbef8db235e2764ebb5d20b329746ab46d6ddc25618567f65d65",
+    "E1155": "10359440982b80f0f62c981bcbffd790bd90957dded9c404a63083645625ced0"
+  },
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "scientific_checks": 15,
+  "sources": {
+    "auditor": {
+      "results/E1155/v1/IT_EVA/length_frame.json.gz": "a7d88ad850623b5fe98f4e27ef373147498b8caec6fcd2152a553f68995b1a69",
+      "results/E1155/v1/ZL_EVA/length_frame.json.gz": "7a9ba663f3a1878c47ea1d3cc66a1c4a255b382992871a8ab36138b68b801635",
+      "results/E1317/auditor.json.gz": "52a0976602e157fd833043ab6d630f11e683860e7a4e368c834c71ad11f84c0a"
+    },
+    "producer": {
+      "results/E1155/v1/IT_EVA/length_frame.json.gz": "a7d88ad850623b5fe98f4e27ef373147498b8caec6fcd2152a553f68995b1a69",
+      "results/E1155/v1/ZL_EVA/length_frame.json.gz": "7a9ba663f3a1878c47ea1d3cc66a1c4a255b382992871a8ab36138b68b801635",
+      "results/E1317/producer.json.gz": "52a0976602e157fd833043ab6d630f11e683860e7a4e368c834c71ad11f84c0a"
+    }
+  },
+  "status": "FROZEN_BEFORE_ARCHIVED_TRAIN_OUTPUT_BODY",
+  "study": "E1319"
+}

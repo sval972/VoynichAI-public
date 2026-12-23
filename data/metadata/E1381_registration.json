@@ -1,0 +1,25 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1350_exposure_and_closure.json": "0c1fabd693679826c505e79ea74f21b0bcb30d79a0ac4550ee041b791a2826af",
+    "data/metadata/E1350_registration.json": "240625c2154b1ee28663990ce565b494d31ff279b1470821089dde197773eb11",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1381_HISTORICAL_SUBSTITUTION_CONCENTRATION_PROTOCOL.md": "7c1c6cb9d1f5971c97656dfd5892b0cc6e38ee1a4a02a8c0ac040989248c0f75",
+    "tools/E1265.py": "44b9576d4a9cdb22cd5326b42f15439ac283e0e295dab452f5d0bbd49d6d5db9",
+    "tools/E1339.py": "659b9bed30db2c5fa3a8ae2977f6e9156bf755828e546ff1bc994a33b9da0148",
+    "tools/E1350.py": "19b6ccf596c0fcd1912e6333bbcb08a0876af84c7f0c664d1286acadd8dc900b",
+    "tools/E1368.py": "1403ce75c0304d235861dab57e1ffa8e075552b45b3a046f9e881a51b156b18c",
+    "tools/E1381.py": "5848d7ebfd8de3dca658f23a479f01e67c9564895d429c582ac4efee7cff3961"
+  },
+  "lane": "adaptive TRAIN and archived known-writing comparison",
+  "passes_per_phase": 4,
+  "protected_access": false,
+  "sources": {
+    "data/processed/E013/v1/aligned_records.jsonl.gz": "3d3d6105a13b3292b78e3bbbcc7cbc29cf49b2fe352dd9365ed57cad0a8f1d8d",
+    "results/E013/v1/runs.jsonl.gz": "654a1961b45e8bf9e6caf771cde5350b5d2da0642bb71712d09841ffa382057f",
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "study": "E1381",
+  "wall_seconds_per_phase": 90
+}

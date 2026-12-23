@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-09-22T22:19:33.552367+00:00",
+  "protocol": "experiments/E039_terminal_mechanism_protocol_v1.md",
+  "sha256": "ddfc8dd07f0badd61aa28226979e03aaa4586010a975a3c0e4576725906d0cca",
+  "prior_seal": "results/E038/report_artifact_manifest.json",
+  "prior_seal_sha256": "0710304dd32b49baa1352bb965c61d228414ab176f86c15ffab84b3b9a689d1c",
+  "new_terminal_rule_details_inspected": false
+}

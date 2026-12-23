@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-22T19:56:08.922088+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_external_call": true,
+  "semantic_observers": 1,
+  "no_physical_native_or_data_admission": true,
+  "bindings": {
+    "experiments/E1043_UNIT_UNCERTAINTY_DOCUMENTARY_PROTOCOL.md": "2b60b345337be59406fca420c23ec54adf309948a936cf2386e4927cd5a0426b",
+    "data/metadata/E1043_input_spec.json": "54f47e16d3213004f38afd7bbc5f68d01fabc4aff4c594fc53951a65691274d8",
+    "data/metadata/E1043_prior_scope_review.json": "2217a1fd41c810a97d4445ff4ed5a54a571d923a2baefc3d9138e1b3b691afe5",
+    "experiments/E963_SELENUS_COMPENDIUM_POINTER_PROTOCOL.md": "ecbde1a9e673b92dad406783037eabd79172ea434916255767836bb86e482e45",
+    "experiments/E964_SINGULION_UNIT_METHOD_READINESS_PROTOCOL.md": "d97b82460cf00c831522da5c6b7e82f458e45a87ceae0617bc1331039a8b83e0",
+    "experiments/E972_MAXIMILIAN_DECRYPT_LOCATOR_PROTOCOL.md": "0c77552853149c252339ac9b68457d88de4f2ce270120ce2dbd376819d600615",
+    "reports/LR062_PRIMARY_OPTICAL_INTERPRETATION_REPORT.md": "58f270c19c3bde70fd65b23443de0155b488545d5f49a243e22798bd6b873d3f",
+    "reports/E1042_MODEL_AMBIGUITY_PLAIN_LANGUAGE_ADDENDUM.md": "5d501ffc94cb0cc29bb6d4ec4930af0e0cc6bd4dc2fea4082b95d115f7b85ada",
+    "reports/E1042_SOURCE_FREE_GROUPING_ARGUMENT.md": "87134f7903f2717b9b00eee64fa14785d7f6ca806e2640b510f1622d380f7620",
+    "data/metadata/E1043_proposed_domain_history.json": "89809ce58abe7567e48e8544776bf3ec75f02491aea557b8490a4e67fa72efdd",
+    "data/metadata/E1032_no_body_preservation_note.json": "18273a18ec56c8e1e8729214d32c98da3ee966563fd9cc13b90f5cb3a450bd51",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d"
+  }
+}

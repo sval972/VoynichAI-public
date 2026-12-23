@@ -1,0 +1,130 @@
+{
+  "predictions": {
+    "v1": {
+      "at_least_one_known_character_failure": true,
+      "known_character_failures_at_least_two_groups": true
+    },
+    "v2": {
+      "at_least_one_known_character_failure": true,
+      "known_character_failures_at_least_two_groups": true
+    }
+  },
+  "joint_descriptive_pass": true,
+  "known_character_failure_paired_positions": {
+    "v1": 116,
+    "v2": 156
+  },
+  "known_character_failure_groups": {
+    "v1": [
+      "f1",
+      "f100",
+      "f102",
+      "f103",
+      "f105",
+      "f106",
+      "f108",
+      "f11",
+      "f111",
+      "f116",
+      "f14",
+      "f15",
+      "f16",
+      "f18",
+      "f2",
+      "f20",
+      "f22",
+      "f23",
+      "f24",
+      "f26",
+      "f27",
+      "f28",
+      "f32",
+      "f36",
+      "f43",
+      "f5",
+      "f56",
+      "f58",
+      "f67",
+      "f68",
+      "f69",
+      "f76",
+      "f77",
+      "f78",
+      "f80",
+      "f85_f86",
+      "f90",
+      "f95"
+    ],
+    "v2": [
+      "f1",
+      "f100",
+      "f102",
+      "f103",
+      "f105",
+      "f106",
+      "f108",
+      "f11",
+      "f111",
+      "f116",
+      "f14",
+      "f15",
+      "f16",
+      "f18",
+      "f2",
+      "f20",
+      "f22",
+      "f23",
+      "f24",
+      "f26",
+      "f27",
+      "f28",
+      "f29",
+      "f31",
+      "f32",
+      "f36",
+      "f43",
+      "f5",
+      "f56",
+      "f58",
+      "f67",
+      "f68",
+      "f69",
+      "f76",
+      "f77",
+      "f78",
+      "f80",
+      "f85_f86",
+      "f88",
+      "f90",
+      "f95"
+    ]
+  },
+  "coverage": {
+    "line_statuses": {
+      "identical": 423,
+      "different": 256,
+      "left_only": 3,
+      "right_only": 896
+    },
+    "original_row_counts": {
+      "ZL_strict-v1": 5682,
+      "IT_strict-v1": 14251
+    },
+    "identical_line_paired_positions": 3344,
+    "categories": {
+      "v1": {
+        "SUPPORTED": 3228,
+        "OUTSIDE_CHARACTER_INVENTORY": 0,
+        "KNOWN_CHARACTERS_BLOCKED_AT_START": 89,
+        "KNOWN_CHARACTERS_DEAD_END": 27
+      },
+      "v2": {
+        "SUPPORTED": 3188,
+        "OUTSIDE_CHARACTER_INVENTORY": 0,
+        "KNOWN_CHARACTERS_BLOCKED_AT_START": 89,
+        "KNOWN_CHARACTERS_DEAD_END": 67
+      }
+    }
+  },
+  "no_independent_witness_ground_truth_or_historical_cipher_claim": true
+}

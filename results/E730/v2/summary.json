@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-16T17:21:13.289338+00:00",
+  "all_complete": true,
+  "scientific_fixtures": 32,
+  "sound_keys": 50,
+  "marker_keys": 2,
+  "literal_aliases": 57,
+  "conversion_queries": 6555,
+  "generated_rows": 1468,
+  "unique_literal_triples": 1468,
+  "spaced_results": 1427,
+  "empty_right_rows": 1,
+  "source_commit": "8da2f90bee3ce1c07505fa432fc3729e3f7e02ea",
+  "corpus_queries": 0,
+  "original_Rust_executed": false,
+  "seconds": 0.41574610001407564
+}

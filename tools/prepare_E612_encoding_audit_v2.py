@@ -1,0 +1,8 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+from tools.research_checkpoint_helpers import registration_commit
+verify_bindings(load('data/metadata/E612_output_freeze.json')['bindings']);g=load('logs/storage_resume_2026_10_03/E612_INDEPENDENT_INTERNAL_V011_AUDIT_guard.json');assert g['worker_returncode']==1 and not g['storage_events'] and not g['stop_reason'];original=Path('tools/verify_E612_paper.py');target=Path('tools/verify_E612_paper_v2.py');assert not target.exists();text=original.read_text(encoding='utf8');assert text.count("encoding='utf8-sig'")==1 and b'\xef\xbb\xbf{}'.decode('utf-8-sig')=='{}';target.write_text(text.replace("encoding='utf8-sig'","encoding='utf-8-sig'"),encoding='utf8');paths=[target.as_posix(),'tools/prepare_E612_encoding_audit_v2.py','logs/storage_resume_2026_10_03/E612_INDEPENDENT_INTERNAL_V011_AUDIT.log','logs/storage_resume_2026_10_03/E612_INDEPENDENT_INTERNAL_V011_AUDIT_guard.json'];p=Path('data/metadata/E612_encoding_audit_amendment_v2.json');assert not p.exists();dump(p,dict(frozen_utc=datetime.now(timezone.utc).isoformat(),before_v2_editorial_audit=True,reason='V1used nonexistent codec alias utf8-sig; V2uses standard utf-8-sig',original_auditor_sha256=sha(original),producer_manuscript_claims_and_acceptance_checks_unchanged=True,source_free_BOM_decode_check_passed=True,bindings={s:sha(s) for s in paths}));registration_commit('E612_AUDIT_V2',paths+[p.as_posix()],'Preserve editorial audit encoding-alias failure and freeze literal correction');print(dict(status='ENCODING_ONLY_AUDIT_CORRECTION_FROZEN'))

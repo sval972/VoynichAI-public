@@ -1,0 +1,1 @@
+Internal addendum audited, unsubmitted/unpublished. Thirty new claims plus971unchanged inherited definitions; one generated figure checked. Human responsibility/authorship, novelty, source redistribution and external review unresolved. No native language/key/translation. Original draft readiness.md preserved.

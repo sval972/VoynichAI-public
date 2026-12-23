@@ -1,0 +1,39 @@
+{
+  "utc": "2026-10-16T00:34:18.849548+00:00",
+  "bindings": {
+    "experiments/E708_KNOWN_LABEL_ASSOCIATION_TRANSFER_PROTOCOL.md": "0b74ef9937dd55cd1ffc360ef281aa252fd712070ad785806aa1fd335f1e4580",
+    "tools/register_E708_label_transfer.py": "83b3cdc30470fe85ef52c4e54ff5c68165afd18387d59055fadcbcccec732c1e",
+    "src/statistics/unlocalized_cribs.py": "308e4a4012bc7889fd66186dde9788823d0993bcfee4361f5d8694252bd580f9",
+    "tools/E707_full_key_oracle.py": "b72f7c6e834ed19a26c380221067b7fe17daffe5ba141408eb82ca5632cbfa48",
+    "results/E707/retention_validation.json": "80261864d0ee3cb9275df162ec678c9f5331cf0e0341491463edf0eec0db6f2c",
+    "results/E702/v1/DESIGN/private_codebooks.json": "911f6c1b6e1a69cd75d8f32e1f3c8cd18a0abf5a8f2719ee6b6b6691a11a5f96",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862",
+    "results/E653/v1/SOURCE/all_word_projection_ledger.jsonl.gz": "da1c9dafeb88f3c38f56293f0f32586e979a870b8ba3e57f9c2dcb0457981705",
+    "reports/E480_COMPLETE_KEY_ANCHOR_REFINEMENT_REPORT.md": "cd8f80f0e6b0fee79144a8159ea349c875127519b3908e479517fa638f0cd58f",
+    "reports/E663_MEDICAL_ANCHOR_RECOVERY_REPORT.md": "f7cd3b16f81cd8527ecd4e763177f3858786c5d15d203c2f4bc98636d7a2f149"
+  },
+  "seed": 708,
+  "qualification_cases": 512,
+  "source_starts": [
+    280000,
+    300000
+  ],
+  "K": [
+    1,
+    2,
+    4
+  ],
+  "associations": [
+    "ORACLE_ROW_START",
+    "UNKNOWN_ROW_OFFSET"
+  ],
+  "identity_arms": [
+    "TRUE_WORDS",
+    "COHERENT_SHIFT"
+  ],
+  "queries": 24,
+  "max_nodes": 10000,
+  "phase_seconds": 600,
+  "output_byte_cap": 134217728,
+  "before_code_or_selected_source_values": true
+}

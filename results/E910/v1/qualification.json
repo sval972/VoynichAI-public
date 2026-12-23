@@ -1,0 +1,52 @@
+{
+  "utc": "2026-10-21T00:01:59.051580+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "cases": [
+    "actual32page_independent_selected16_pixelplan",
+    "bad_plan_DPI",
+    "bad_plan_DPI",
+    "bad_plan_fixed_PDF_pages",
+    "bad_plan_expected_PDF_page_count",
+    "actual_RGB_Pillow_and_independent_PNG_checks",
+    "PNG_refusal_signature",
+    "PNG_refusal_CRC",
+    "PNG_refusal_truncated",
+    "PNG_refusal_trailing",
+    "complete_independent_bound_gate_actual_entry",
+    "gate_binding_corruption_refused",
+    "gate_actual_changed_frame_refused",
+    "complete16frame_sequence_and_negative_inventory",
+    "corrupted_recorded_observation_refused"
+  ],
+  "actual_fixture_page_count": 32,
+  "actual_rendered_fixture_frames": 16,
+  "actual_stage_cases": [
+    "good",
+    "renderer_failed",
+    "png_failed",
+    "missing_png_audit",
+    "corrupt_PNG",
+    "deadline"
+  ],
+  "actual_recorder_cases": [
+    "COMPLETE",
+    "PARTIAL",
+    "UNREADABLE",
+    "TRUNCATED",
+    "RESIZED",
+    "BAD_UTF8",
+    "BAD_EXTENSION",
+    "WRONG_PAGE"
+  ],
+  "owned_renderer_controls": [
+    "success",
+    "failure",
+    "timeout",
+    "output_cap"
+  ],
+  "independent_gate_and_corruption_cases": true,
+  "actual_book_source_render_or_views": 0,
+  "network_requests": 0,
+  "external_visual_verification": false
+}

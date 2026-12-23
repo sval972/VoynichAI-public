@@ -1,0 +1,153 @@
+{
+  "utc": "2026-10-19T06:22:38.365960+00:00",
+  "status": "PASS",
+  "checks": [
+    "actual-registered-cap-URL",
+    "positive",
+    "changed-interior-no-external-hash-oracle",
+    "entity-statusTrue",
+    "entity-status403",
+    "entity-status302",
+    "entity-resolved_urlhttps://arxiv.org/pdf/2609.20835v1/",
+    "entity-content_typetext/html",
+    "entity-content_encodinggzip",
+    "entity-errorouter",
+    "stream-complete",
+    "stream-eof_seen",
+    "stream-termination",
+    "stream-declared_length_matches",
+    "stream-declared_length_matches",
+    "stream-exception",
+    "bytes-trailing-nonwhite",
+    "bytes-cap",
+    "bytes-empty",
+    "isolated-envelope-header",
+    "isolated-envelope-trailer",
+    "terminal-whitespace-21",
+    "terminal-whitespace-22",
+    "terminal-whitespace-23",
+    "plan-reject-max_GETs",
+    "plan-reject-byte_cap",
+    "plan-reject-no_redirect",
+    "plan-reject-url",
+    "plan-reject-extra",
+    "plan-positive",
+    "prospective-clean-guards",
+    "prospective-reject-script",
+    "prospective-reject-worker_returncode",
+    "prospective-reject-storage_events",
+    "prospective-reject-stop_reason",
+    "prospective-reject-started_utc"
+  ],
+  "actual_stage_driver_cases": [
+    {
+      "case": "good",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "interior_bytes",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "trailing_nonwhite",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "bad_header",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "bad_trailer",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "denial",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "redirect",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "HTML",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "cap",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "length",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "outer_error",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "worker_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_UNRUN",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "checker_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_UNRUN",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    },
+    {
+      "case": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_UNRUN",
+      "actual_staged_functions": true,
+      "synthetic_child_guards_and_receipts": true
+    }
+  ],
+  "actual_owned_process_controls": [
+    {
+      "case": "success",
+      "returncode": 0,
+      "timeout": false,
+      "child_ended": true
+    },
+    {
+      "case": "failure",
+      "returncode": 7,
+      "timeout": false,
+      "child_ended": true
+    },
+    {
+      "case": "timeout",
+      "returncode": 1,
+      "timeout": true,
+      "child_ended": true
+    }
+  ],
+  "negative_final_branches_qualified": true,
+  "no_network": true,
+  "no_source_or_native_data": true,
+  "no_external_hash_oracle_invented": true,
+  "shared_stdlib_and_injected_process_limits": true
+}

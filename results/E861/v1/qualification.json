@@ -1,0 +1,82 @@
+{
+  "utc": "2026-10-19T14:00:54.501874+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 19,
+  "cases": [
+    "hand_calculated_matrix",
+    "analytic_zero_row_identical_cosine",
+    "opposite_orthogonal_cosine",
+    "IEEE_float32_round_even",
+    "synthetic_receipt_all_pass",
+    "wrong_value",
+    "wrong_shape",
+    "wrong_device",
+    "wrong_dtype",
+    "nonfinite",
+    "wrong_version",
+    "wrong_origin",
+    "repeat_failed",
+    "network_attempt",
+    "RGB_exact_wrong",
+    "RGB_noncontiguous",
+    "RGB_normalization_wrong",
+    "operation_missing",
+    "ragged_values"
+  ],
+  "actual_staged_driver_cases": [
+    {
+      "mode": "good",
+      "complete": true,
+      "P1": "SELECTED_CPU_NUMERICS_PASS"
+    },
+    {
+      "mode": "failed_worker",
+      "complete": false,
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "missing_result",
+      "complete": false,
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "timeout",
+      "complete": false,
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "deadline",
+      "complete": false,
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "corrupt_result",
+      "corruption_rejected": true
+    },
+    {
+      "mode": "import_refusal",
+      "complete": true,
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "network_receipt",
+      "complete": true,
+      "P1": "NOT_READY"
+    }
+  ],
+  "real_owned_process_controls": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "actual_reader_cases": [
+    "COMPLETE",
+    "PARTIAL",
+    "TRUNCATED",
+    "BAD_UTF8",
+    "BAD_SCALAR"
+  ],
+  "no_target_imports_or_numeric_runtime_observations": true,
+  "synthetic_receipts_not_Torch_results": true
+}

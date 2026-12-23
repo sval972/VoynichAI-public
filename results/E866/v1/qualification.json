@@ -1,0 +1,75 @@
+{
+  "utc": "2026-10-19T15:37:55.638976+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 21,
+  "cases": [
+    "media_refusal_retained_identity",
+    "status_403",
+    "status_True",
+    "status_None",
+    "status_200",
+    "media_application/octet-stream",
+    "media_application/zip",
+    "media_application/x-wheel+zip",
+    "media_binary/octet-stream",
+    "media_None",
+    "transfer_complete",
+    "transfer_eof_seen",
+    "transfer_termination",
+    "transfer_exception",
+    "transfer_declared_length_matches",
+    "wrong_size",
+    "wrong_signature",
+    "wrong_expected_hash",
+    "finish_18",
+    "finish_19",
+    "finish_20"
+  ],
+  "actual_staged_driver_cases": [
+    {
+      "mode": "good",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "RETAINED_BYTES_VERIFIED"
+    },
+    {
+      "mode": "failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "wrong_expected_hash",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "corrupt_native",
+      "missing_or_corrupt_rejected": true
+    },
+    {
+      "mode": "missing_edition",
+      "missing_or_corrupt_rejected": true
+    },
+    {
+      "mode": "missing_supervisor",
+      "missing_or_corrupt_rejected": true
+    }
+  ],
+  "reused_E865_native3_HTTP13_reader5_controls3_releasegate10_not_fresh": true,
+  "reused_qualification_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc"
+  },
+  "actual_source_receipt_or_body_semantic_parse": false,
+  "new_requests": 0
+}

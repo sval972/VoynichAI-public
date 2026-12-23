@@ -1,0 +1,27 @@
+{
+  "unique_exact_source_joins": 2,
+  "samples": 2,
+  "documentary_shelfmarks": [
+    "BnF héb. 1349",
+    "BnF héb. 34"
+  ],
+  "documentary_shelfmarks_distinct": true,
+  "source_script_labels": [
+    "Ashkenazi",
+    "Ashkenazi"
+  ],
+  "source_date_fields": [
+    "",
+    ""
+  ],
+  "original_authors_split": [
+    "train",
+    "train"
+  ],
+  "sample2_compressed_bytes": 2314271,
+  "sample2_image_bytes": 2325964,
+  "sample2_image_acquired": false,
+  "primary_identity_recipe_prediction_pass": true,
+  "no_new_CONTENT_statistics": true,
+  "rights_or_G3_G5_upgraded": false
+}

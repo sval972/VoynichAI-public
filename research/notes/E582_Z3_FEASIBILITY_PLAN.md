@@ -1,0 +1,7 @@
+# E582 prospective dependency/independent-solver feasibility
+
+Before external lookups, evaluate official Z3/Python-package primary sources with at most two searches and four page opens, then at most one exact PyPI metadata GET and one selected Windows wheel GET. Save representations/receipts and published wheel hashes. No source text, semantic evidence or manuscript page is involved. No Azure resource or paid service. Candidate version/hash/URL must be bound from observed metadata before download/install; every environment/cache/temp file stays in this project.
+
+If an authentic compatible package is available, plan a project-local pinned installation with no dependencies/global changes, verify exact wheel hash and installed file inventory, then register source-free finite-model tests before any corpus solver use. Prefer an independent SMT string/finite-domain formulation over another custom complete-family enumerator, preserving exact dictionary/observed-word conjunction, shared injectivity, nonempty length bounds, common domain and unused-unit capacity. Timeout/unknown must remain UNKNOWN. No language fit, novelty or decoding claim from dependency success.
+
+If unavailable or unsuitable, preserve the bounded failure and continue with the already qualified independent literal-relations path; do not substitute unverified downloads or claim that a new solver is required for decipherment.

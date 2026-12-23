@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-15T21:20:05.547742+00:00",
+  "bindings": {
+    "experiments/E687_WORD_RESET_COPY_OPERATOR_PROTOCOL.md": "0db0afadb0234b76b3fc258e70ecdfa0b0a14c837d4cdec098dea174a3b156a5",
+    "tools/register_E687_copy_reset.py": "7c5ac1a788a4ac801a8a676f23c08dc06e63ec0896d7966f0818e98db74f9c37",
+    "results/E671/report_artifact_manifest.json": "b588835082f173bae46936de90ac278867b7d0c50c2c4e8a9248d0ae50759cc3",
+    "results/E671/v1/INPUT/native_types.jsonl.gz": "40feb0b867b5421de0aebc787ffe941c2d582a452b8a443d21b2201e80703a6a",
+    "results/E671/v1/INPUT/questions.json": "fb23114acba5ce8c8acbf0e65c9737fe9d086b727a3b8ce57de4d09901d92eb9",
+    "results/E671/v1/ANALYSIS/summary.json": "555741959b239c0fff822642b1aebf9a2e6ac4df6dbf3565d718284f5f618f8c",
+    "results/E683/report_artifact_manifest.json": "2ab09d407084a3ec276bd5b8f816e940f6ddc35460eca7097bd49db833daf56b",
+    "results/E685/report_artifact_manifest.json": "bdf2a37466958ed0a39323545c8a7e3a05a5014debacbf83fc1326f3ad6fb914",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/E660_independent_powers.py": "0a75f7f298d67883b92765b6e31bc77ca3d56122e16b897fe39577dea4174d7b",
+    "results/E670/v1/NATIVE/all_matched_center_types.json": "d36e0f204cf076a0d9e66b3915acc3a213b6546b968c431d2b3ab6e7161e5109"
+  },
+  "before_new_COPY0_implementation_or_native_initial_inventory": true,
+  "models": 1344,
+  "questions": 249984,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E687_STOP_AFTER_CURRENT_MODEL",
+  "native_scope": "Existing E671 TRAIN only, no new protected exposure",
+  "transfer_family": "NATIVE_TO_PLAIN_ALLOW_COLLISIONS only; no UD inference"
+}

@@ -1,0 +1,12 @@
+{
+  "created_utc": "2026-10-02T04:24:27.487331+00:00",
+  "primary_readiness_prediction_pass": false,
+  "isolated_lines": 0,
+  "total_lines": 3,
+  "stable_segmentation_counts": 0,
+  "image_word_labels_certified": false,
+  "primary_evidence": "primed manual exact-crop review",
+  "secondary_evidence": "fixed global Otsu and all3cutoffs; no ground truth",
+  "branch": "automatic global rectangular word segmentation unready",
+  "next": "manual uncertainty-preserving word/boundary annotation on selected training images"
+}

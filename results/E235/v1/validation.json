@@ -1,0 +1,47 @@
+{
+  "status": "pass",
+  "verifier_sha256": "3a94fc09b069ef3084de414db9e077a5b4220f2f7724d0d04ee78d80dc4a65f7",
+  "fixtures": 73,
+  "graph_replays": 64,
+  "independent_forward": [
+    {
+      "case_id": "00_0",
+      "all_numeric_and_target_masses_exact": true
+    },
+    {
+      "case_id": "00_0.03",
+      "all_numeric_and_target_masses_exact": true
+    },
+    {
+      "case_id": "01_0",
+      "all_numeric_and_target_masses_exact": true
+    },
+    {
+      "case_id": "01_0.03",
+      "all_numeric_and_target_masses_exact": true
+    },
+    {
+      "case_id": "08_0",
+      "all_numeric_and_target_masses_exact": true
+    },
+    {
+      "case_id": "08_0.03",
+      "all_numeric_and_target_masses_exact": true
+    },
+    {
+      "case_id": "09_0",
+      "all_numeric_and_target_masses_exact": true
+    },
+    {
+      "case_id": "09_0.03",
+      "all_numeric_and_target_masses_exact": true
+    }
+  ],
+  "exact_scaling_certificates": 128,
+  "normalized_rows": 1106,
+  "shared_qualified_graph": true,
+  "independent_large_lex_extrema": false,
+  "metrics_strata_gates_exact": true,
+  "prior_unique_hash_checks": 24874,
+  "seconds": 50.38262630000099
+}

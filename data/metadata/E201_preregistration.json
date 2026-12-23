@@ -1,0 +1,36 @@
+{
+  "experiment": "E201",
+  "frozen_utc": "2026-10-04T08:13:39.154705+00:00",
+  "protocol": "experiments/E201_naibbe_table_protocol_v1.md",
+  "sha256": "995bd3c3d4f34fb4e4afe0876e0489fb3fd4246be375e2cc30612cb6b516e309",
+  "code": {
+    "src/statistics/naibbe_table_audit.py": "72bbe63d4bfdb11f07094ede3c86ce7c1c6ebf8e77688636c7c1f055ee36eaa0",
+    "tests/test_naibbe_table_audit.py": "15030e6feae731a489628229bb810cd20b7dd8c1fa4d5a17f208b7a772d51b97",
+    "tools/run_E201_naibbe_table_audit.py": "2367e4e24ad58befb6ff97a71e0ccb7950fc52799dca22c4d8d66f7e22985847",
+    "tools/verify_E201_naibbe_table_audit.py": "2288d2689dcec6af8d0421effd95e4c0cc452de3cc911cac91100751003ddaed",
+    "tools/register_E201_naibbe_table_audit.py": "a8757db631b7d120448527b1452aac3f17a82a303d115b8b36118bbb8d87a11a"
+  },
+  "inputs": {
+    "data/raw/LR007_naibbe/v2_sources/04_README.md": "b9e78e849a3478341d1c3167b7c3ae960e18f57b4857a0297d296adfe480ec99",
+    "data/raw/LR007_naibbe/v2_sources/05_LICENSE": "e8fb5c1110aaa38618eab2013d1e7c5cae343efd21ea9859478df4930f7746bc",
+    "data/raw/LR007_naibbe/v2_sources/06_naibbe.py": "3f5e353d2c50f4e6a6b81567ca31cee4f0537a490b6346d054d26661648a6003",
+    "data/raw/LR007_naibbe/v2_sources/07_naibbe_v2.py": "8a28fc7677a9a117ad79e8060b42059eb17069bea58d82ccf7ef1f0747ea06b7",
+    "data/raw/LR007_naibbe/v2_sources/08_naibbe_cv_vc_reuse.py": "097b7130484dcd95ec3ffdac9f01bf0c8297a9837cb72723eb4d1cf8ec2b922d",
+    "data/raw/LR007_naibbe/v2_sources/09_decrypt_naibbe.py": "1c18514bbaba914989f1961f41a3930b7c1afe81d6db37b07b1dd7d9e6ea3b49",
+    "data/raw/LR007_naibbe/v2_sources/10_references__naibbe_tables.csv": "4e7cfd54b7ec66515d39a51e11ec97e8e19b643b0b189124eebc3982e707dcec",
+    "data/metadata/LR007_source_inventory_v2.json": "346d69261b8a6d95d3e2e9be3f669bb9e90bb48bfe597f5f5ff6777ce03e9a85",
+    "results/LR007/report_artifact_manifest.json": "c065ff62684b6324f838ae2b844b1e813c8f5343ca2e671ebf8663a99d291e4f",
+    "results/LR007/v2/validation_v3.json": "f56d967f0a3cd609a9f2bcc573e0165cd3ecbbea9fc1283f7e01e742690a9239",
+    "reports/LR007_NAIBBE_SOURCE_REVIEW.md": "5fa6a755a62015596fc1ef0d810b404ae8a62830b4b128869d15e3ed443dc8ec"
+  },
+  "fixture_tests": 22,
+  "registered_before_table_catalog_outcomes": true,
+  "prototype_letters": 26,
+  "canonical_letters": 23,
+  "unigrams": 156,
+  "bigrams": 24336,
+  "canonical_pairs": 529,
+  "primary_predicates": 6,
+  "source_execution_scope": "selected function AST only; no top-level/file/encryption/imports",
+  "prior_unique_hash_checks": 16321
+}

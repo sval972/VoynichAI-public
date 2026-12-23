@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-23T00:47:39.007186+00:00",
+  "before_implementation_or_request": true,
+  "primary_forecast": true,
+  "bindings": {
+    "reports/LR003_TOPIC_AND_PASTICHE_ABSTRACT_SCREEN.md": "c38ff458642fab2c4d096eb4109d6a1a8a26ffd72613fa22e128691400ea586d",
+    "data/metadata/LR003_abstract_sources.json": "7dff794d4d9c3d931bbc60d1124d7d550a3cc48d3b7897f7ffb07b995dda3b5c",
+    "reports/E838_KNOWN_PASTICHE_PDF_ACQUISITION_REPORT.md": "4497a986bece6377669c7c080d0fe0677a4fedce7aaece2c21a7ed871ebaa227",
+    "reports/E839_PASTICHE_OPENING_METHOD_REVIEW_REPORT.md": "be29831a51aa80afcd3c4f85abdf25be0457e5b8a7df2b1e9e1f1dfa3cacee44",
+    "data/metadata/E839_preregistration.json": "846d0d674d6fc4783251c31c3b55a4d9c058898bfff7d629a884271f2424cb7e",
+    "reports/E846_GENERATOR_COMPLETENESS_REVIEW_REPORT.md": "2d4b623f9dd6e90453a30782f41a5773f6dd847a831069a8ba1a16a85230500e",
+    "reports/E1053_ORIGINAL_DELIVERY_PARTIAL_REPORT.md": "e4d6850cc3b70d21a01e86daea4df1b74f897c6c96fc11d3b56f0ff6194ac62c",
+    "experiments/E1053_ORIGINAL_DELIVERY_STOP_ADDENDUM.md": "6569dab79b0fa6e8efb895fb8c29a18da78063f5286259246437d6f3bf6bdce7",
+    "reports/E1056_PDF_EMBEDDED_DIRECTORY_REPORT.md": "5f64efe6df2628a5a87ef2a8cb16e0ff9e7e52687087d0c6599257284ef81269",
+    "data/metadata/E1057_exact_API_source_history.json": "ff46d65ae8b15a937c42ca03c4f66c02ca5182cab70e167f1fe617fd720874f9",
+    "experiments/E1057_VERSION_RECORD_METADATA_PROTOCOL.md": "aa06837ec5d57fddef4efc935607d18071fdf99aa36bc6fb00cdf776875fe2c1",
+    "tools/register_E1057_OP.py": "3ea279a0061ca4d3f59d61349af1b99a75df6f809d8e1e5600b19488aff954bd",
+    "data/metadata/E1057_prior_source_review.json": "ceb1f8d67ba5b8a5cd11fc8934bc35ee98b24f6b0a5d02ceb414fe9e137d157d",
+    "data/metadata/E1057_input_spec.json": "4df42b728a440985b5575596b6396f1949f2409cdc48da214f60d17247875c67"
+  },
+  "source_page_views_permitted": 0,
+  "source_followups_permitted": 0
+}

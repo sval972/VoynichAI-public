@@ -1,0 +1,9 @@
+{
+  "status": "pass_execution",
+  "finite_cases": 560,
+  "complete_codebooks": 4320,
+  "empty_seed_regressions": 14,
+  "cap_cases": 4,
+  "body_seconds": 1.3870124999666587,
+  "no_native_inputs": true
+}

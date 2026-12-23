@@ -1,0 +1,27 @@
+{
+  "status": "pass_execution",
+  "external_segments": 517,
+  "external_words": 2574,
+  "external_refused_original_segments": [
+    0,
+    413,
+    418,
+    419,
+    425
+  ],
+  "legacy_scoring_segments": 52,
+  "legacy_scoring_words": 714,
+  "legacy_uncertainty_words": 4,
+  "legacy_all_words": 718,
+  "shared_distinct_windows": {
+    "1": 24,
+    "3": 0,
+    "5": 0
+  },
+  "duplicate_external_sequences": 1,
+  "cross_group_duplicate_sequences": 0,
+  "independence": "NOT_CERTIFIED",
+  "parity": "UNESTABLISHED",
+  "body_seconds": 0.3783162999898195,
+  "no_scores": true
+}

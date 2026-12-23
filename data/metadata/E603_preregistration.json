@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-15T04:31:05.075971+00:00",
+  "before_dictionary_graph_use": true,
+  "bindings": {
+    "experiments/E603_FINITE_DICTIONARY_GRAPH_QUALIFICATION_PROTOCOL.md": "6bcd5b4dc83d49e4abd11d3a75eee6fcf9925005c022755c683cc64236bbf1ca",
+    "src/statistics/finite_dictionary_dag.py": "e4bff9628cc66d0262f7f941e3848554a6abcc08e38b844500f1eaab7216d035",
+    "tests/test_finite_dictionary_dag.py": "7d228f2ed449504e379b141eccaef55c5cb1d3e9ef00e0399a34c141bf71bf64",
+    "research/notes/E603_FINITE_DICTIONARY_GRAPH_PROOF.md": "5e043988bc42eb48f10d1827121b0c4ad9f1adbf9fd132b9135e9fec1a435440",
+    "tools/register_E603_dictionary_graph.py": "1d6aba115e732f790061deeadaa7d48e4badddb44255418b9689085ba785497f",
+    "tools/prepare_E603_dictionary_graph.py": "4de22225570f44d4d80f5523c3605390a2bf2f72a6e766a966aeeaac313d61fc",
+    "tools/run_E603_dictionary_graph.py": "0560fe00cd5f0fafe1c4c6c484b0aab2ea993172df7b34679d5997d4fad673b0",
+    "tools/freeze_E603_dictionary_graph.py": "301baa62846140b730b3e73863a62e10d5c039e11940915ca96708a33556d23f",
+    "tools/verify_E603_dictionary_graph.py": "374d0dfc7cf7e5bfa87aa94481f067d2ecb10496aa117f9d7a60dd0d96020b5c"
+  },
+  "fixtures": 12,
+  "small_questions": 3901440,
+  "scale_questions": 5000,
+  "max_seconds": 600,
+  "max_trie_nodes": 100000,
+  "max_match_states": 100000,
+  "max_artifact_bytes": 52428800,
+  "no_native_or_real_language_values": true
+}

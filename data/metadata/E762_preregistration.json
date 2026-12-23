@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-17T04:41:20.774998+00:00",
+  "before_new_code_fixtures_and_pixels": true,
+  "printed_sources": 5,
+  "photometric_conditions": 5,
+  "additional_controls_per_source": 2,
+  "native_image_or_body_reads_permitted": 0,
+  "views_permitted": 0,
+  "bindings": {
+    "experiments/E762_PHOTOMETRIC_COMPONENT_CONTROL_PROTOCOL.md": "ce2c7e13e2ba085c89ab6e356165be673aedf0fe5e7663a54b52d7b6aa0c6b2f",
+    "tools/register_E762.py": "df7bdbccf8e923a0f59432949c39fc8d022310ff6ea9f43e3cab0f5a278844a6",
+    "data/metadata/E757_annotation_freeze.json": "58c9b286255a14190f61744495634fcbb4faf3c83e23c04542cf2d15a4356856",
+    "data/metadata/E757_code_freeze.json": "00e766158bf2ddc5a30bc68660f1d9c5d2dd19f2ad7ef650d874295f7ca2bddb",
+    "src/corpus/spatial_components.py": "e2d87e1b0277879ef58f6e560e61b1be31f5eeaca66da9d02df259c8236d8775",
+    "tools/spatial_component_oracle.py": "c554178ed53edd38edccd8523f65e3f6bd3cb1f741e172b7f8b8eecb82998a62",
+    "reports/E758_RETAINED_TRAIN_POINT_MEASUREMENT_REPORT.md": "3a6e2439aadecbad6700b6ead45034864f5f5f30f660ba8ba396c1b831d7a1ae",
+    "results/E758/v1/independent_audit.json": "4e2924773daf6f6644f14844707eed2542754e12c925559d1d277732a891f4aa",
+    "results/E757/v1/crops/row_01.png": "ba69a3153b369f9ec05dbd5be9686bc50205a84ffe224fcf62196a1722398e48",
+    "results/E757/v1/crops/row_02.png": "bc33d573b901cbcd7866fc2f59197d1c4ec4965422a5c84fa15a99be822cf5e3",
+    "results/E757/v1/crops/row_03.png": "5fd2882c76cd3a0d36a2cace97c4e771176da8ca8d3b523253f9d72e28a32c6c",
+    "results/E757/v1/crops/row_04.png": "0751fe983339588a38b84d113a231cb4a9f6f6d1278f5a31aa88f0559298e8cd",
+    "results/E757/v1/crops/row_05.png": "480ec5362a3f752dd5fed9fa797183ef6f7081de304f3e3626b7265ce0775911"
+  }
+}

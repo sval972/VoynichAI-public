@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-14T05:55:28.953921+00:00",
+  "bindings": {
+    "experiments/E522_EXTERNAL_PRIOR_KNOWN_STRESS_PROTOCOL.md": "3680e05ce731c1199f9a9d96efd18a23bdaf104e29456d0df879df37d5e08a23",
+    "tools/register_E522_stress.py": "ae1b8ce1ca03ab80ef22810ca34c124d2208a2e83d1832209dcf459ed1a23779",
+    "tools/run_E522_stress.py": "f70f8aa93702585d61d506d1ac647c03a90279677b5a9826359a88ee4c362ff8",
+    "tools/verify_E522_stress.py": "be8125c93724dfe72200a856de2e73e04dcca685580f1ae4cc14b3d09da2fe1d",
+    "src/statistics/segment_character_prior.py": "e435851f1cbc1d2a20d07f5700562cfa99a37b1631ad0a4a1e77c875977e61a1",
+    "tests/test_segment_character_prior.py": "586aa0f454939c7bd03152a9b4898743f4b5461a1d4a09730013f5dafe284c63",
+    "results/E521/retention_validation.json": "ab5f34a33ec341ecb633704bb6a27a63ab0f22d6da6dc41d86b3cd38c42a7c0c",
+    "results/E520/v1/external_scoring_segments.json": "de9d5706802bc2b80395bebb06b6210aa813da9912e7cb765841b4cf9960c5fc",
+    "results/E520/v1/legacy_scoring_segments.json": "8c34c6319c5e1d58efe1fbc737d6f2754d175f7283bf89e1e329216eafd5019c",
+    "results/E520/retention_validation.json": "37b3e73851b0e0ee76a3090288043728b6aa9fb4fdbc9ac047722a67df599b18",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f",
+    "results/E500/v1/admissible_countermodels.json": "6d95fabbf46951646283208ee90dfec6a8d07e1e745e6cc33de806810b811cda",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "alpha": 0.5,
+  "tau": 5.0,
+  "max_order": 5,
+  "orders": [
+    0,
+    2,
+    5
+  ],
+  "tie_tolerance": 1e-08,
+  "maximum_seconds": 180,
+  "no_protected_or_native_values": true
+}

@@ -1,0 +1,33 @@
+{
+  "experiment": "E255",
+  "frozen_utc": "2026-10-04T18:21:49.486977+00:00",
+  "protocol": "experiments/E255_TRAIN_concordant_failure_image_protocol_v1.md",
+  "sha256": "ade607b1de98bf5c7103a32007a54568fea586c7ac3b8b9c341cfaecc4aaa5cd",
+  "code": {
+    "src/statistics/concordant_image_selection.py": "98b4611838263c0342127ecf44faff176a987b3c97314eb1ef8c30a6f99a744a",
+    "tests/test_concordant_image_selection.py": "2f47f2a18e88b0dd3dc867b37f5f07d56d277dca74f000dd9bcaeb49c153aab7",
+    "tools/prepare_E255_concordant_failure_images.py": "e76768f55c0351b9837aa7fa6ae0b972ea8fb6743feb16f93dbd17acf5fc01e7",
+    "tools/register_E255_concordant_failure_images.py": "e506e86ad8dc9dcfbbb9e3badb9e00d2b5763a58fdb7cc2bb4ee8b8b3d5f4b6e"
+  },
+  "inputs": {
+    "results/E253/report_artifact_manifest.json": "ca8f1111c90e73cfc78861aa45a57e598808c596e3197acfb5c863ade50a99fb",
+    "results/E253/v1/identical_line_token_diagnoses.jsonl.gz": "bc329e8aecbb838a0f206556a10cb6bf0ab507b80e3fdded9a78ec5bf8cd096f",
+    "results/E253/v1/line_concordance.jsonl.gz": "33183cec7a4d4963378ee21d7672e41a73df671c2ae57fc12cf8b521f579184d",
+    "data/metadata/image_pilot_manifest.json": "8dd9c9d6bf7ca5d95495cb8939bf80251ca1fe3926f4ab8a1bf0ac3f5f3e72b9",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f",
+    "data/images/yale/f106r.jpg": "1aad6bd53b227df51ba6f9b19812558a8b4f4313f97dd1a8b272ee4c60fefb31",
+    "data/images/yale/f106v.jpg": "41e4c5cd7a0b171517dea7724fc3b858ffe38293f043f317061e93a99c47ffc5",
+    "data/images/yale/f78v.jpg": "9c574f3a564cc55252633174784745a075689be93a9c7249f381f71434f282e0"
+  },
+  "pages": [
+    "f106r",
+    "f106v",
+    "f78v"
+  ],
+  "before_selection_and_new_question_pixelreview": true,
+  "fixtures": 11,
+  "source_guided_known_exposure": true,
+  "no_downloads_or_native_ground_truth": true,
+  "prior_unique_hash_checks": 32278
+}

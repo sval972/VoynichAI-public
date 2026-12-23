@@ -1,0 +1,15 @@
+from pathlib import Path
+import sys,subprocess
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import read,write,sha,now
+from tools.E1074_partial_preservation import check
+assert check();assert read('data/metadata/E1084_process_outcome.json')['primary']is True and read('results/E1084/v1/reading/return.json')['status']=='COMPLETE'
+a=read('results/E1084/v1/independent_audit.json');p=a['projection']['summary']['selected'];assert p['literal_href']=='/images/bliss-rules.pdf'and p['URI_reference_kind']=='ROOT_RELATIVE_LITERAL'
+bases=p['raw_base_elements'];assert len(bases)==1 and bases[0]['raw_quoted_href_lexemes']==bases[0]['parsed_href_values']==['https://www.blissymbolics.org/index.php/other-resources']
+url='https://www.blissymbolics.org/images/bliss-rules.pdf';out='data/metadata/E1085_proposed_derived_document_history.json'
+subprocess.run([sys.executable,'-B','-X','utf8',str(R/'tools/lookup_source_history.py'),'--url',url,'--output',out],cwd=R,check=True)
+e=read('results/E1084/v1/acquisition.json')['entity']
+write('data/metadata/E1085_known_reference_context.json',dict(utc=now(),literal_href=p['literal_href'],literal_supplied_base=bases[0]['raw_quoted_href_lexemes'][0],parent_index_URL=read('data/metadata/E1084_input_spec.json')['url'],parent_selected_anchor_indices=p['matching_anchor_indices'],parent_index_entity_path=e['path'],parent_index_entity_SHA256=e['sha256'],proposed_derived_URL=url,absolute_URL_is_proposed_derivation_not_literal_source_string=True,reference_resolution_not_executed_here=True,parent_audit_SHA256=sha('results/E1084/v1/independent_audit.json'),parent_complete_view_SHA256=sha('results/E1084/v1/reading/common_ascii.txt'),parent_closure_SHA256=sha('results/E1084/report_artifact_manifest.json'),no_new_HTML_parse_or_unselected_pointer_mining=True))
+review=['reports/E1084_EXACT_RULES_INDEX_HREF_REPORT.md','experiments/E1084_EXACT_RULES_INDEX_HREF_PROTOCOL.md','reports/E1083_BLISSYMBOLICS_RULE_DOCUMENT_LOCATOR_REPORT.md','reports/E1073_PRE_REQUEST_RUNTIME_PERMISSION_STOP_REPORT.md','reports/E1074_ORIGINAL_SOURCE_DELIVERY_PARTIAL_REPORT.md','experiments/E1074_HOMUS_PAPER_STAGE_RUNTIME_PROTOCOL.md','reports/E1056_PDF_EMBEDDED_DIRECTORY_REPORT.md','tools/E1074_io.py','tools/E1073_io.py','tools/E1056_io.py','tools/E1054_io.py']
+write('data/metadata/E1085_prior_source_review.json',dict(utc=now(),history_SHA256=sha(out),completed_review_bindings={x:sha(x)for x in review},no_first_use_pristine_or_independence_claim=True,known_prior_caller_PDF_GETs=0,known_prior_document_text_or_pixel_views=0,prior_index_search_and_selected_href_exposure=True,no_E1074_or_E1053_private_result_replay=True,preserved_stage_runtime_requirement='network E1067 only in reviewed context; complete E1073 selected PDF footprint including console launcher in ordinary decoder context, all used dependencies preserved',source_identity_and_version_unverified=True))
+print('E1085 proposed derived exact URL history and literal root-reference context retained before registration; no resolver, document request or parse executed.')

@@ -1,0 +1,42 @@
+[
+  {
+    "arm": "paired_coarse",
+    "constructions": 80,
+    "all_frame_blank": 80,
+    "greedy_nonempty": 0,
+    "beam_nonempty": 0,
+    "positive_singleton": 0,
+    "positive_singleton_despite_all_frame_blank": 0,
+    "beam_exact_beats_empty": 0
+  },
+  {
+    "arm": "mispaired_coarse",
+    "constructions": 80,
+    "all_frame_blank": 80,
+    "greedy_nonempty": 0,
+    "beam_nonempty": 0,
+    "positive_singleton": 0,
+    "positive_singleton_despite_all_frame_blank": 0,
+    "beam_exact_beats_empty": 0
+  },
+  {
+    "arm": "paired_fine",
+    "constructions": 80,
+    "all_frame_blank": 77,
+    "greedy_nonempty": 3,
+    "beam_nonempty": 3,
+    "positive_singleton": 3,
+    "positive_singleton_despite_all_frame_blank": 0,
+    "beam_exact_beats_empty": 3
+  },
+  {
+    "arm": "mispaired_fine",
+    "constructions": 80,
+    "all_frame_blank": 80,
+    "greedy_nonempty": 0,
+    "beam_nonempty": 0,
+    "positive_singleton": 0,
+    "positive_singleton_despite_all_frame_blank": 0,
+    "beam_exact_beats_empty": 0
+  }
+]

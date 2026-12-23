@@ -1,0 +1,9 @@
+# E466 — Complete source-order catalog candidate ledger
+
+Registered before extraction/date outputs from E465exactstaticHTML. Metadata-only, no images/transcriptions/shape/class/native/protected values. Preserve all document rows in original source order and every field/rejection. Extract only item-id, item-origin, browse andTEIlinks; title strings do not enter selection or output. HTML entity decoding/inline text concatenation documented; noUnicode/case/spacing normalization of storedsourcefields.
+
+Candidates are explicit India/Nepal in first comma-separated originplace field and a wholly1250–1650reportedCEdate interval. Sourceestimated dates/places preserve qualifiers; reportedinterval notindependentdating orconfidenceinterval. Accept fixedsimpledatefieldforms:4digityear,optionalca./circa prefix,4digityear-range,between4digityearand4digityear, ordinalcentury. Foreignera markers(A.H.,V.S.,Samvatetc), mixed/ambiguous/unparseddatefields areUNKNOWN, not silentlyconverted. Reject broadintervals crossingwindow. No visual/name preference orpost-outcomeparserexpansion toadmitanitem.
+
+Admit at mostfirst3source-order period/place candidates for latermetadata lookup, irrespective of title/native resemblance. This is a geographic/date shortlist, not chosenIndic comparator: explicitindividualscript/access/rights stillrequired. Keep allremainingcandidate ordinals anduncertainties. E464Indic-index membership distinct andcheckedonlywhenclaimed. Noactualword/codebook/source-scriptclassification here.
+
+P1sixdate/HTMLselectionfixtures andindependentrow/date/link checks pass; P2at least1unambiguousperiod/place candidate, elseNOT_READY. Freeze completedoutputs beforeindependentregex/differentdate predicate audit. Do notturn availabilitycountintoanalysisofmanuscriptdistribution. CPU<300seconds,<fewMB,physicalguard/no network/GPU/Azure/contact/publication/reset. Nextspecificitemmetadata acquisitionbeforeimagecomparison, allnot-ready/gaprecordsretained.

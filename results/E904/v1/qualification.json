@@ -1,0 +1,272 @@
+{
+  "status": "PASS",
+  "rank_cases": [
+    {
+      "name": "known_correct",
+      "ready": true,
+      "expected_accepted": true,
+      "expected_selected": 1
+    },
+    {
+      "name": "unknown_accepted",
+      "ready": true,
+      "expected_accepted": true,
+      "expected_selected": 1
+    },
+    {
+      "name": "exact_tie",
+      "ready": true,
+      "expected_accepted": false,
+      "expected_selected": null
+    },
+    {
+      "name": "exact_margin_boundary",
+      "ready": true,
+      "expected_accepted": false,
+      "expected_selected": 1
+    },
+    {
+      "name": "adjacent_above_boundary",
+      "ready": true,
+      "expected_accepted": true,
+      "expected_selected": 1
+    },
+    {
+      "name": "adjacent_below_boundary",
+      "ready": true,
+      "expected_accepted": false,
+      "expected_selected": 1
+    },
+    {
+      "name": "signed_zero_tie",
+      "ready": true,
+      "expected_accepted": false,
+      "expected_selected": null
+    },
+    {
+      "name": "paired_permutation_012",
+      "ready": true,
+      "expected_accepted": true,
+      "expected_selected": 1
+    },
+    {
+      "name": "paired_permutation_021",
+      "ready": true,
+      "expected_accepted": true,
+      "expected_selected": 1
+    },
+    {
+      "name": "paired_permutation_102",
+      "ready": true,
+      "expected_accepted": true,
+      "expected_selected": 1
+    },
+    {
+      "name": "paired_permutation_120",
+      "ready": true,
+      "expected_accepted": true,
+      "expected_selected": 1
+    },
+    {
+      "name": "paired_permutation_201",
+      "ready": true,
+      "expected_accepted": true,
+      "expected_selected": 1
+    },
+    {
+      "name": "paired_permutation_210",
+      "ready": true,
+      "expected_accepted": true,
+      "expected_selected": 1
+    },
+    {
+      "name": "too_few",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    },
+    {
+      "name": "mismatch",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    },
+    {
+      "name": "duplicate",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    },
+    {
+      "name": "bool_label",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    },
+    {
+      "name": "bool_truth",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    },
+    {
+      "name": "bool_score",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    },
+    {
+      "name": "NaN",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    },
+    {
+      "name": "Inf",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    },
+    {
+      "name": "range",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    },
+    {
+      "name": "bool_cut",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    },
+    {
+      "name": "NaN_cut",
+      "ready": false,
+      "expected_accepted": null,
+      "expected_selected": null
+    }
+  ],
+  "exhaustive_owned_confidence_grids": 81,
+  "confidence_metrics_per_grid": 2,
+  "synthetic_role_cases": 32,
+  "source_contract_refusals": [
+    "bad_primary_metadata",
+    "untrusted_positive_flags",
+    "wrong_role_count"
+  ],
+  "full_fresh_process_activation": [
+    {
+      "role": "producer",
+      "fixture": "valid",
+      "status": "DERIVATION_COMPLETE",
+      "process": {
+        "script": "tools/E904_worker.py",
+        "args": [
+          "producer",
+          "fixture",
+          "results/E904/v1/qualification/owned_valid.json",
+          "results/E904/v1/qualification/producer_valid.json"
+        ],
+        "pid": 70484,
+        "returncode": 0,
+        "timed_out": false,
+        "reaped": true,
+        "seconds": 0.19165170000633225
+      }
+    },
+    {
+      "role": "producer",
+      "fixture": "invalid",
+      "status": "NOT_READY",
+      "process": {
+        "script": "tools/E904_worker.py",
+        "args": [
+          "producer",
+          "fixture",
+          "results/E904/v1/qualification/owned_invalid.json",
+          "results/E904/v1/qualification/producer_invalid.json"
+        ],
+        "pid": 65352,
+        "returncode": 0,
+        "timed_out": false,
+        "reaped": true,
+        "seconds": 0.18684530002065003
+      }
+    },
+    {
+      "role": "reference",
+      "fixture": "valid",
+      "status": "DERIVATION_COMPLETE",
+      "process": {
+        "script": "tools/E904_worker.py",
+        "args": [
+          "reference",
+          "fixture",
+          "results/E904/v1/qualification/owned_valid.json",
+          "results/E904/v1/qualification/reference_valid.json"
+        ],
+        "pid": 76140,
+        "returncode": 0,
+        "timed_out": false,
+        "reaped": true,
+        "seconds": 0.12779359996784478
+      }
+    },
+    {
+      "role": "reference",
+      "fixture": "invalid",
+      "status": "NOT_READY",
+      "process": {
+        "script": "tools/E904_worker.py",
+        "args": [
+          "reference",
+          "fixture",
+          "results/E904/v1/qualification/owned_invalid.json",
+          "results/E904/v1/qualification/reference_invalid.json"
+        ],
+        "pid": 18324,
+        "returncode": 0,
+        "timed_out": false,
+        "reaped": true,
+        "seconds": 0.1578076999867335
+      }
+    }
+  ],
+  "controller": [
+    {
+      "script": "tools/E904_owned_child.py",
+      "args": [
+        "success"
+      ],
+      "pid": 72656,
+      "returncode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "seconds": 0.05666119995294139
+    },
+    {
+      "script": "tools/E904_owned_child.py",
+      "args": [
+        "failure"
+      ],
+      "pid": 64964,
+      "returncode": 7,
+      "timed_out": false,
+      "reaped": true,
+      "seconds": 0.049712900014128536
+    },
+    {
+      "script": "tools/E904_owned_child.py",
+      "args": [
+        "timeout"
+      ],
+      "pid": 75324,
+      "returncode": 1,
+      "timed_out": true,
+      "reaped": true,
+      "seconds": 0.1213137999875471
+    }
+  ],
+  "real_retained_score_analysis": false,
+  "owned_synthetic_only": true
+}

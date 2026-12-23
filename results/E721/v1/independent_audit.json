@@ -1,0 +1,25 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-16T16:12:19.408594+00:00",
+  "fixtures": 8,
+  "exact_first_candidate": "f88r.13",
+  "page": "f88r",
+  "TRAIN_group": "f88",
+  "canvas_index": 160,
+  "expected_dimensions": [
+    2714,
+    3735
+  ],
+  "request_attempts": 1,
+  "HTTP_response_received": false,
+  "body_created": false,
+  "local_socket_permission_failure": true,
+  "views": 0,
+  "image_admitted": false,
+  "P1": "NOT_RUN",
+  "P2": "NOT_RUN",
+  "P3": "NOT_RUN",
+  "no_physical_disk_failure": true,
+  "scope_closed": true,
+  "limits": "Selection/source-cue preservation checked, not network availability or visual/semantic truth. No image inspection occurred."
+}

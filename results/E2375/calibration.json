@@ -1,0 +1,466 @@
+{
+  "all_pass": true,
+  "failures": [],
+  "panels": {
+    "Aldhelm_Maxima": {
+      "-1": {
+        "forward": {
+          "arrangements": 1013652872382194597263366656000000,
+          "best": 13,
+          "hits": 2,
+          "n": 38,
+          "qualifies": false,
+          "repeats": 26,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 1013652872382194597263366656000000,
+          "best": 14,
+          "hits": 2,
+          "n": 38,
+          "qualifies": false,
+          "repeats": 26,
+          "tail": null
+        }
+      },
+      "0": {
+        "forward": {
+          "arrangements": 1013652872382194597263366656000000,
+          "best": 16,
+          "hits": 3,
+          "n": 38,
+          "qualifies": false,
+          "repeats": 26,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 1013652872382194597263366656000000,
+          "best": 38,
+          "hits": 26,
+          "n": 38,
+          "qualifies": true,
+          "repeats": 26,
+          "tail": 576
+        }
+      },
+      "1": {
+        "forward": {
+          "arrangements": 1013652872382194597263366656000000,
+          "best": 16,
+          "hits": 2,
+          "n": 38,
+          "qualifies": false,
+          "repeats": 26,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 1013652872382194597263366656000000,
+          "best": 14,
+          "hits": 3,
+          "n": 38,
+          "qualifies": false,
+          "repeats": 26,
+          "tail": null
+        }
+      }
+    },
+    "Bern671_74v": {
+      "-1": {
+        "forward": {
+          "arrangements": 64864800,
+          "best": 10,
+          "hits": 3,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 64864800,
+          "best": 9,
+          "hits": 3,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        }
+      },
+      "0": {
+        "forward": {
+          "arrangements": 64864800,
+          "best": 12,
+          "hits": 6,
+          "n": 13,
+          "qualifies": true,
+          "repeats": 7,
+          "tail": 144
+        },
+        "reverse": {
+          "arrangements": 64864800,
+          "best": 11,
+          "hits": 5,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        }
+      },
+      "1": {
+        "forward": {
+          "arrangements": 64864800,
+          "best": 9,
+          "hits": 4,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 64864800,
+          "best": 10,
+          "hits": 4,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        }
+      }
+    },
+    "Dante_Par19": {
+      "0": {
+        "forward": {
+          "arrangements": 52203731580,
+          "best": 7,
+          "hits": 4,
+          "n": 27,
+          "qualifies": false,
+          "repeats": 16,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 52203731580,
+          "best": 6,
+          "hits": 5,
+          "n": 27,
+          "qualifies": false,
+          "repeats": 16,
+          "tail": null
+        }
+      }
+    },
+    "Dante_Par19_tercets": {
+      "0": {
+        "forward": {
+          "arrangements": 1260,
+          "best": 6,
+          "hits": 2,
+          "n": 9,
+          "qualifies": false,
+          "repeats": 6,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 1260,
+          "best": 6,
+          "hits": 3,
+          "n": 9,
+          "qualifies": false,
+          "repeats": 6,
+          "tail": null
+        }
+      }
+    },
+    "Dante_Purg12": {
+      "0": {
+        "forward": {
+          "arrangements": 534827438852026320,
+          "best": 9,
+          "hits": 7,
+          "n": 39,
+          "qualifies": false,
+          "repeats": 24,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 534827438852026320,
+          "best": 8,
+          "hits": 6,
+          "n": 39,
+          "qualifies": false,
+          "repeats": 24,
+          "tail": null
+        }
+      }
+    },
+    "Dante_Purg12_tercets": {
+      "0": {
+        "forward": {
+          "arrangements": 102960,
+          "best": 8,
+          "hits": 6,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 10,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 102960,
+          "best": 6,
+          "hits": 0,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 10,
+          "tail": null
+        }
+      }
+    },
+    "Sedulius_Belisarius": {
+      "-1": {
+        "forward": {
+          "arrangements": 54486432000,
+          "best": 9,
+          "hits": 0,
+          "n": 16,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 54486432000,
+          "best": 8,
+          "hits": 0,
+          "n": 16,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        }
+      },
+      "0": {
+        "forward": {
+          "arrangements": 54486432000,
+          "best": 16,
+          "hits": 7,
+          "n": 16,
+          "qualifies": true,
+          "repeats": 7,
+          "tail": 576
+        },
+        "reverse": {
+          "arrangements": 54486432000,
+          "best": 10,
+          "hits": 2,
+          "n": 16,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        }
+      },
+      "1": {
+        "forward": {
+          "arrangements": 54486432000,
+          "best": 9,
+          "hits": 0,
+          "n": 16,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 54486432000,
+          "best": 11,
+          "hits": 3,
+          "n": 16,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        }
+      }
+    },
+    "Sedulius_Belisarius_masked": {
+      "-1": {
+        "forward": {
+          "arrangements": 64864800,
+          "best": 7,
+          "hits": 0,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 5,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 389188800,
+          "best": 7,
+          "hits": 0,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 5,
+          "tail": null
+        }
+      },
+      "0": {
+        "forward": {
+          "arrangements": 129729600,
+          "best": 13,
+          "hits": 5,
+          "n": 13,
+          "qualifies": true,
+          "repeats": 5,
+          "tail": 144
+        },
+        "reverse": {
+          "arrangements": 64864800,
+          "best": 8,
+          "hits": 1,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 5,
+          "tail": null
+        }
+      },
+      "1": {
+        "forward": {
+          "arrangements": 129729600,
+          "best": 8,
+          "hits": 0,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 5,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 64864800,
+          "best": 10,
+          "hits": 3,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 5,
+          "tail": null
+        }
+      }
+    },
+    "Sedulius_Liber": {
+      "-1": {
+        "forward": {
+          "arrangements": 54486432000,
+          "best": 9,
+          "hits": 0,
+          "n": 16,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 54486432000,
+          "best": 8,
+          "hits": 0,
+          "n": 16,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        }
+      },
+      "0": {
+        "forward": {
+          "arrangements": 54486432000,
+          "best": 16,
+          "hits": 7,
+          "n": 16,
+          "qualifies": true,
+          "repeats": 7,
+          "tail": 576
+        },
+        "reverse": {
+          "arrangements": 54486432000,
+          "best": 10,
+          "hits": 2,
+          "n": 16,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        }
+      },
+      "1": {
+        "forward": {
+          "arrangements": 54486432000,
+          "best": 9,
+          "hits": 0,
+          "n": 16,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 54486432000,
+          "best": 11,
+          "hits": 3,
+          "n": 16,
+          "qualifies": false,
+          "repeats": 7,
+          "tail": null
+        }
+      }
+    },
+    "Sedulius_Liber_masked": {
+      "-1": {
+        "forward": {
+          "arrangements": 64864800,
+          "best": 7,
+          "hits": 0,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 5,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 389188800,
+          "best": 7,
+          "hits": 0,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 5,
+          "tail": null
+        }
+      },
+      "0": {
+        "forward": {
+          "arrangements": 129729600,
+          "best": 13,
+          "hits": 5,
+          "n": 13,
+          "qualifies": true,
+          "repeats": 5,
+          "tail": 144
+        },
+        "reverse": {
+          "arrangements": 64864800,
+          "best": 8,
+          "hits": 1,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 5,
+          "tail": null
+        }
+      },
+      "1": {
+        "forward": {
+          "arrangements": 129729600,
+          "best": 8,
+          "hits": 0,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 5,
+          "tail": null
+        },
+        "reverse": {
+          "arrangements": 64864800,
+          "best": 10,
+          "hits": 3,
+          "n": 13,
+          "qualifies": false,
+          "repeats": 5,
+          "tail": null
+        }
+      }
+    }
+  }
+}

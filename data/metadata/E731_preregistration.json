@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-16T17:25:04.767208+00:00",
+  "before_new_readiness_aggregates": true,
+  "bindings": {
+    "experiments/E731_COMPLETE_TRAIN_BLOCK_READINESS_PROTOCOL.md": "940b5e8bcbc692ca95e5993e69747439d31a7286d661844319ffaf3e4bf3da74",
+    "tools/register_E731_readiness.py": "d49f33e1631bd70b61563df8c6e7cf901fc7e20b9b5152b6e4090a98267df06f",
+    "tools/commit_E731_registration.py": "0921ca168a9776f5277371ed1b2a319a9e80e5003cd62d9205a5838ee077923c",
+    "results/E723/v1/outer_token_pairs.jsonl.gz": "98dbae74d0ebc51754de023d3ab77a9b94007c92898c9c486b179e215d13f880",
+    "results/E723/v1/block_dispositions.json": "a5c887470f699fa4823100f9256111f825a7b623348e197c47fe90cf6678edae",
+    "results/E723/v1/summary.json": "ad9f1eca0f944638304788be15236c94d032fa369a844cdf97e7f1faec28ce07",
+    "results/E723/report_artifact_manifest.json": "473deb9fd3fe8efdbef80d8e08c1dde39fe23c3d74542c8c7802e9c5ebad9e3f",
+    "results/E730/v2/mapping_ledger.json": "3ae4b5eac72d3c9909e4b04862b9a6e97d17f42ad54e6ab6d18aba6e87e5d59f",
+    "results/E730/report_artifact_manifest.json": "030e66957108bc97efc05cfdbf6d0052098fbc3ddfdf29b41627485da0136173",
+    "src/corpus/source_sound_lexer.py": "6baff6bd2272f1cf82c1c4bb408619e91b0c09783c8fc8a41c321573f3b99efb",
+    "literature/raw/E729/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-lipi/src/autogen_schemes.rs": "cd66a1e81a1ffe31c60bc81f0fffa12fc918c6698189c768ccf7a011653e8305"
+  },
+  "expected_pairs": 2743,
+  "expected_accepted_blocks": 534,
+  "minimum_ready_changed_blocks": 1,
+  "no_rule_compatibility_or_new_corpus": true,
+  "source_QA_and_word_boundaries": "SUPPLIED_ORACLE_WRITTEN_DERIVED_AVAILABILITY",
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864
+}

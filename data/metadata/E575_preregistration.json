@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-10-14T16:26:17.349789+00:00",
+  "before_automorphism_enumeration": true,
+  "bindings": {
+    "experiments/E575_KNOWN_PAIR_SYMMETRY_PROTOCOL.md": "d96938afdc2ec1572ece7685675cdfe743dc2a15b41d46eadcaa31784684c2d0",
+    "src/statistics/lexical_unit_automorphisms.py": "61c67ebfb001282866c7453bf249908471df6f42106fd9cc6ff0d5e9dd54c423",
+    "tests/test_lexical_unit_automorphisms.py": "27bfe15e515d30a7aa514e447e3b5a47600ab3aa83fa3797d5e4ff93980e999b",
+    "research/notes/E575_LEXICAL_SYMMETRY_NOTE.md": "59abafdf2b81279ab02c45999aa43d408ac65b81e37efbcc52a907ddbea5b3ee",
+    "tools/register_E575_symmetry.py": "ba0a0587db923c3f9d0fd2cca34ceadac6fd0e6bbdc58d519199dc4a04e463b8",
+    "tools/run_E575_symmetry.py": "1d2885687aa32988b68e6f7ea56f699eebf5053b311248811ef9ed01b126a0e4",
+    "tools/freeze_E575_symmetry.py": "bf4a751de7dc42ea07a511192f1399979a2ff6bf3c5b0910a4cb0108cc9a7fdf",
+    "tools/verify_E575_symmetry.py": "26cb83655c6992797bdb8208905515eda9b3bc557ae8f0c37e38d9aa9e5ee8d7",
+    "results/E574/v1/solver_inputs.json": "aed378899c9de7e479076c8eb1385f206f9263bed4e98b715d5f2f9a735d1866",
+    "results/E574/v1/audit_truth.json": "8ebe24d72cfeb99c26453bba5ca4fa27e5d376767ece94b2b30a4c7da51f2df9",
+    "results/E574/v1/selection.json": "b23091e135d71ee1a0a9b1c42b224e77ad6c2df7b268261f0cc66edd6ed37b06",
+    "results/E574/retention_validation.json": "53035e4df0126ff238c52bc477b171e4c4a3a66d501d4e3bc2afb3618b96ceda"
+  },
+  "max_permutations": 100000,
+  "max_seconds": 120,
+  "expected_key_records": 72,
+  "fixtures": 8
+}

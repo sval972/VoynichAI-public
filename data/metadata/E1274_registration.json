@@ -1,0 +1,57 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1273_exposure_and_closure.json": "ca88efb23db0bdacc750ed42c737c7e8999666afb71fb9439b3ff722b2629efd",
+    "data/metadata/E1274_IT_frame_history.json": "6eb87be13cda1e6ded33e7ab672793d6ac01f10d80699ad0610b45f279eb9c9c",
+    "data/metadata/E1274_ZL_frame_history.json": "99cb5427f69adeadce4d1fa636649c1c186d3cbb9fce8c0a5e129aaa30f05d04",
+    "data/metadata/E1274_f24v_source_history.json": "69ef01c4945da526d1bd568bad98872d1f8a1d48b2c77b291b72a43408fb8e84",
+    "data/metadata/E1274_f43r_source_history.json": "312a37a200ca9d20ee13141f1a9c3a31ae82735518fd757e225a9a2e16a2f15b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/yale_canvases.json": "502adcf4c277b8269c779166290a34baf1376866f57e15165c08377aa3c518f5",
+    "experiments/E1274_SINGLE_CUT_PHYSICAL_PROTOCOL.md": "205a1e73097bf710323de259486b57cd4e4ff4f36fd529c449d89fed4a4a9576",
+    "logs/research_run_20261026/E1274_scientific_checks.txt": "af0e2c31c2879f6029d1d698c5a8f4a68ec26df3e80608439058066e9e434b04",
+    "tests/test_single_cut_physical.py": "df130608f469221457f71c17ebdd633868fc653f96e293a8149b49b0e8c78b46",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1268.py": "149dcb79a0014eff318dcd1e387a987c625e9a12a8db3eaa403ac4272a52f9aa",
+    "tools/E1274.py": "220b04f9e10d8ea976794592781de3f9af31f1e9f3fd740468338e85291a0395"
+  },
+  "cases": {
+    "f24v": {
+      "cut": 12,
+      "extra": "ZL_EVA",
+      "group": "f24",
+      "locus": "f24v.9",
+      "oid": 1006121,
+      "size": [
+        2864,
+        3771
+      ],
+      "span": [
+        9,
+        14
+      ]
+    },
+    "f43r": {
+      "cut": 53,
+      "extra": "IT_EVA",
+      "group": "f43",
+      "locus": "f43r.2",
+      "oid": 1006158,
+      "size": [
+        2837,
+        3751
+      ],
+      "span": [
+        50,
+        54
+      ]
+    }
+  },
+  "frame_sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "one_request_per_page": true,
+  "study": "E1274"
+}

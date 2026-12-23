@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-19T02:38:50.545356+00:00",
+  "before_implementation_or_actual_comparison": true,
+  "source_inputs": [
+    "results/E822/v1/observations/25_observation.json",
+    "results/E822/v1/independent_audit.json",
+    "results/E822/report_artifact_manifest.json",
+    "data/metadata/E822_exposure_log.json"
+  ],
+  "known_source_informed_not_blind": true,
+  "expected_cases": 4,
+  "expected_distinct_input_keys": 1,
+  "expected_distinct_required_outputs": 2,
+  "expected_constant_scores": {
+    "u": 2,
+    "i": 2,
+    "other": 0
+  },
+  "no_new_raw_body_or_source_view": true,
+  "bindings": {
+    "experiments/E823_WILLIS_UI_CONTEXT_CERTIFICATE_PROTOCOL.md": "890070565611cc909f4623f454ee690a03d11518c61ce229acd1332b080b8c2f",
+    "tools/prepare_E823_registration.py": "07a4a3cdac8f8f0bcdd4ffd50269ffb003a3f364f469348929ff69d88adc3ddc",
+    "results/E822/v1/observations/25_observation.json": "0c7f1b4deae252a63d588abe648dbc6459ca158fee584c558794a5f74949a33d",
+    "results/E822/v1/independent_audit.json": "63f49847fa4314d94dfd3474e6103d1a8ffaa507294fd623d1840eec8f22b21c",
+    "results/E822/report_artifact_manifest.json": "f6f9ecd34b0f897232a1cf70ca6a64e2266ecb77373e8c9d6bcc650787bab0d1",
+    "data/metadata/E822_exposure_log.json": "7f07f0f6c88cce623a21ea070604d46d91dc70a60aa24b5f8cd4cb300a946c3c"
+  }
+}

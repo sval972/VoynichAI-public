@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-15T20:08:21.610371+00:00",
+  "bindings": {
+    "experiments/E680_ONE_FONT_ALIAS_SUPPLIED_READER_PROTOCOL.md": "59ff3792bb4adc6c194e265c98561e88ce7fbe798e8118df2949721b69cb246f",
+    "tools/register_E680_alias_reader.py": "e44e41c01f86395381eb42af977370fc5c2ccad63d22bc651cf797cc843582d5",
+    "results/E679/v1/COMPARISON_V2/qualified_program_aliases.json": "2d3e98caacf7708d36eceae85d0e5a7ef2307e264fe031285ed20500faac8ddc",
+    "results/E679/v1/FONTS_V2/all_used_units.jsonl.gz": "c563b8577fb6ca9cf65ce9beb3ab20b4d1087edfb025c9532a5f466c2be17cc0",
+    "results/E679/report_artifact_manifest.json": "a0d292cd97850a5c3571db7cbb7aebab58035df252c9d50922b17c262a263854",
+    "results/E676/v1/ASSOCIATION_V2/supplied_bridge.json": "28101cb8f536d10de43a40c1e34dd9dbd666e6e205311fa2614dd3880d9504ff",
+    "results/E676/v1/ASSOCIATION_V2/source_key_rows.json": "fa84ea2da2dcc4088357ac679beb2b96d59521a69acd1df701c0fad1847be0d8",
+    "results/E678/report_artifact_manifest.json": "990d19c952c434af34086f4699a0e2d4575be9ae1037e391075b802686a0baa7",
+    "src/corpus/supplied_context_lattice.py": "9ff94bbdd6c1446fa675a053d4004c937dcc3b0c9d3442c17c1a5bb7bf297848",
+    "src/statistics/answer_count_projection.py": "680e0516455d73daf0bb1d9db77dd9d250d80978b85e08fffdc87504957e6da9"
+  },
+  "before_alias_extension_or_reader_rerun": true,
+  "source_only_before_targets": true,
+  "qualification_cases": 1024,
+  "seed": 680,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E680_STOP_AFTER_CURRENT_LINE",
+  "all_old_results_and_failed_umlaut_gates_preserved": true
+}

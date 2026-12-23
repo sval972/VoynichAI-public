@@ -1,0 +1,8 @@
+{
+  "status": "pass_execution",
+  "fixtures": 25,
+  "finite_cases": 242,
+  "all_raw_sources_roundtrip": true,
+  "all_surface_tokens_and_strings_exact": true,
+  "no_natural_corpus_parsed": true
+}

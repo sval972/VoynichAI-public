@@ -1,0 +1,9 @@
+{
+  "status": "incomplete",
+  "body_seconds": 20.219993599981535,
+  "total_bytes_written": 0,
+  "http_requests": 1,
+  "assets_verified": 0,
+  "no_installation_execution_inference": true,
+  "no_native_or_protected_values": true
+}

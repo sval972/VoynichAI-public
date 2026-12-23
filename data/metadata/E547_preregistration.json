@@ -1,0 +1,70 @@
+{
+  "frozen_utc": "2026-10-14T11:10:48.029105+00:00",
+  "bindings": {
+    "experiments/E547_PRIMARY_F1R_FIXED_FRAME_COMPARISON_PROTOCOL.md": "aaf616cf2ed7abd0c4a847bed98410adcc7bad3869e4d8c45ced8f5120a488c2",
+    "src/imaging/fixed_frame_comparison.py": "127241109ee9037f3e69a8101c6693adcd2bae6d522f0f90b63524ee833ecbb4",
+    "tests/test_fixed_frame_comparison.py": "67f97a384a235bb169042b113d63710dfb248b9259cac7273455ab5efc543616",
+    "tools/register_E547_comparison.py": "8579798501ff1ae7a7aa56303d7b13ceb0933cd85a7385f63dbec05607771898",
+    "tools/qualify_E547_comparison.py": "8e47fe756024ab4d22d850d00ba084990c6a6a5b598c94fa83010da0a3f2a5a9",
+    "tools/acquire_E547_primary.py": "f5f2a38ca130890f8e267a7f96c3e86396bd90e2a54e79f6f957edd7238b626c",
+    "tools/bind_E547_pair_inputs.py": "2f77c9857eb6189228244cd2c9f48b5f50a87cd2ca585e28fb6a137dfcb9e7b6",
+    "tools/run_E547_pair.py": "504291713acd12cbdc106718310d57f7a4832d63a94e5106f59738ddb50b3593",
+    "tools/verify_E547_comparison.py": "9a42daf62d60095c2aef133dfef514597529bf6d9af1ac1a1aafab327e7e80cb",
+    "tools/freeze_E547_stage.py": "3d1c8906e045846e02b3e492c5354f72fc7d11ee7d84f44e93428831ca308360",
+    "src/imaging/fixed_base_tiff.py": "7b97c016cc1d39e2b2ff575fbb1d1dd86810c8ec519756ab4112fa7fc0e85a58",
+    "results/E546/retention_validation.json": "5a67b550ba645e199f885aa5f398b0e4f771b5784b272b67e94abde4d6aeae93",
+    "data/metadata/yale_canvases.json": "502adcf4c277b8269c779166290a34baf1376866f57e15165c08377aa3c518f5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E543_native_exposure_record.json": "382f00158ae1b9d8d08ef73645d550e04b7c4b7320c0eccbe9ba4f00a1cb092f",
+    "results/E543/v1/f71r_OBJECT_1_fixed_context.png": "4651ce7d0aa817a0956dac9e88fa2d6da087c1d8b19b13e9d499f80445cc8b69",
+    "results/E543/v1/f71v_f72r_compound_OBJECT_1_fixed_context.png": "a7f3de218636ca4ac2af78bbf1995df9531de7babe5383781ef587e3853235c6",
+    "results/E543/v1/f71v_f72r_compound_OBJECT_3_fixed_context.png": "7630461a00d788492cd2293a9e2e1149f3362ff615fe75eddfbd7463918c9dbe",
+    "results/E543/v1/f71v_f72r_compound_OBJECT_4_fixed_context.png": "fcdeb16bcd28e310b0e883711d139a1391a343fce7c70c6656928195fc5faac2"
+  },
+  "primary_URL": "https://collections.library.yale.edu/iiif/2/1006076/full/full/0/default.jpg",
+  "primary_canvas": {
+    "index": 2,
+    "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006076",
+    "label": {
+      "none": [
+        "1r"
+      ]
+    },
+    "width": 2972,
+    "height": 3766,
+    "images": [
+      {
+        "id": "https://collections.library.yale.edu/iiif/2/1006076/full/full/0/default.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "height": 3766,
+        "width": 2972,
+        "service": [
+          {
+            "@id": "https://collections.library.yale.edu/iiif/2/1006076",
+            "@type": "ImageService2",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          }
+        ]
+      }
+    ]
+  },
+  "dimensions": [
+    2972,
+    3766
+  ],
+  "control_images": [
+    "results/E543/v1/f71r_OBJECT_1_fixed_context.png",
+    "results/E543/v1/f71v_f72r_compound_OBJECT_1_fixed_context.png",
+    "results/E543/v1/f71v_f72r_compound_OBJECT_3_fixed_context.png",
+    "results/E543/v1/f71v_f72r_compound_OBJECT_4_fixed_context.png"
+  ],
+  "stride": 8,
+  "offset": 8,
+  "correlation_threshold": 0.98,
+  "margin_threshold": 0.02,
+  "unknown_underlay_control_excluded_before_outcomes": true,
+  "native_TIFF_pixels_unseen": true,
+  "primary_acquisition_max_requests": 1,
+  "primary_acquisition_max_bytes": 33554432
+}

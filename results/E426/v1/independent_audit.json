@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "predictions": {
+    "L1": "PASS",
+    "L2": "PASS_EXACT_FIELDS",
+    "L3": "PASS_PRIVATE_RECORD_HASHES",
+    "L4": "PASS"
+  },
+  "parameters": 34,
+  "values": 4093916,
+  "each_field_assembled_independently": true,
+  "protobuf_parser_shared_not_independent": true,
+  "no_kraken_loader_called_by_auditor": true,
+  "no_numerical_forward_or_recognition_claim": true
+}

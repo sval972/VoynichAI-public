@@ -1,0 +1,79 @@
+{
+  "frozen_utc": "2026-10-12T23:18:42.989376+00:00",
+  "bindings": {
+    "experiments/E467_STRUCTURED_GEOGRAPHIC_CATALOG_METADATA_PROTOCOL.md": "0ee295e24cc3cd09d1e4069edcc66fae6fcb5983b504876065035febebb349f7",
+    "tools/E467_structured_metadata.py": "af2be1a98fda0b637d99e3f6a42c4083808b09b89ec5c041df4c0fd78f4b70f5",
+    "tests/test_E467_structured_metadata.py": "585ad868cc57ca9a02012dd3d6e7f5448922ac43330abb41818f06dedf7ad448",
+    "tools/acquire_E467_structured_sources.py": "1fc0275ecf0e1430f5c6179ae5314f406a4565a69095f02a3122e073429bb98b",
+    "tools/verify_E467_structured_sources.py": "5ef53371a6d33030b88b224f2a16276598b882c77857b4c7a078307fb8828d0d",
+    "tools/freeze_E467_metadata.py": "4498b89ebf5be991c2531f85a2940314fef64a8edcc339c0699aa1be252e9618",
+    "tools/register_E467_structured_sources.py": "167282336cd57a35883a4f97ddeed341631f7ec00027ed9f90b5a62197c516d7",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "tests/test_E464_capped_metadata.py": "04163b7ffa20dc5cfc8e87be59fa2734fb242a2c4f494acb53136f54b7248eac",
+    "results/E466/v2/complete_metadata_ledger.json": "57d1dd53c9fde28cdeeeefb847468890b556bb972f56411ab16325691db370a2",
+    "results/E466/retention_validation.json": "a0b9c28e1c90aee9e6d7ac447dd755cdd3dd03b22150bfa41e2054068d31820a",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "selected": [
+    {
+      "source_ordinal": 96,
+      "item_id_text": "LJS 222:",
+      "origin_text": "(India, 1854, Written in India in 1854 (the year Cautley left India), with later additions to 1860 (Volume 2, p. 1451).)",
+      "place_field": "India",
+      "date_field": "1854",
+      "date_parse": {
+        "status": "parsed",
+        "interval": [
+          1854,
+          1854
+        ],
+        "qualifier": null
+      },
+      "geographic_candidate": true,
+      "eligible": false,
+      "status": "EXCLUDED_PLACE_OR_PERIOD",
+      "browse_url": "https://openn.library.upenn.edu/Data/0001/html/ljs222.html",
+      "tei_url": "https://openn.library.upenn.edu/Data/0001/ljs222/data/ljs222_TEI.xml"
+    },
+    {
+      "source_ordinal": 229,
+      "item_id_text": "LJS 44:",
+      "origin_text": "(India?, before 1756, Copy completed before 1756 or 1757 (date of 1170 A.H. in ownership stamp, f. 1r) by Muḥammad ʻAlī walad Qāsim ibn Mawlānā Muḥammad Riḍā (f. 351r), possibly in India.)",
+      "place_field": "India?",
+      "date_field": "before 1756",
+      "date_parse": {
+        "status": "UNKNOWN_DATE_FORMAT",
+        "interval": null,
+        "qualifier": null
+      },
+      "geographic_candidate": true,
+      "eligible": false,
+      "status": "UNKNOWN_DATE",
+      "browse_url": "https://openn.library.upenn.edu/Data/0001/html/ljs44.html",
+      "tei_url": "https://openn.library.upenn.edu/Data/0001/ljs44/data/ljs44_TEI.xml"
+    },
+    {
+      "source_ordinal": 305,
+      "item_id_text": "Oversize LJS 63:",
+      "origin_text": "(Hyderabad, India, A.H. 1214-1219 (1799-1804), Written in the former princely state of Hyderabad in the Deccan region of India (Nizam of Hyderabad pictured on f. 2r), in 1799 (f. 24v, 43v), with the miniatures added by 1804 (dated signature, f. 24r).)",
+      "place_field": "Hyderabad",
+      "date_field": "India",
+      "date_parse": {
+        "status": "UNKNOWN_DATE_FORMAT",
+        "interval": null,
+        "qualifier": null
+      },
+      "geographic_candidate": false,
+      "eligible": false,
+      "status": "EXCLUDED_PLACE_OR_PERIOD",
+      "browse_url": "https://openn.library.upenn.edu/Data/0001/html/ljs63.html",
+      "tei_url": "https://openn.library.upenn.edu/Data/0001/ljs63/data/ljs63_TEI.xml"
+    }
+  ],
+  "maximum_each_bytes": 262144,
+  "maximum_total_bytes": 786432,
+  "maximum_seconds": 120,
+  "maximum_views": 0,
+  "reference_metadata_only": true,
+  "geographic_leads_not_admitted_period_script_samples": true
+}

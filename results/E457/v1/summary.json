@@ -1,0 +1,11 @@
+{
+  "status": "pass_execution",
+  "K1": "PASS_8_FIXTURES_SOURCE_FREE_SCOPE",
+  "K2": "PASS_THREE_KNOWN_POSITIVES",
+  "K3": "PASS_FIVE_NEGATIVE_OR_AMBIGUOUS_REFUSALS",
+  "joint_registered_control_readiness": true,
+  "cases": 8,
+  "body_seconds": 3.5808811000315472,
+  "no_native_values_or_views": true,
+  "shared_world_cases_not_independent_samples": true
+}

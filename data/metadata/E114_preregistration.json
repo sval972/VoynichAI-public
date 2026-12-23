@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-10-02T02:12:49.602586+00:00",
+  "protocol": "experiments/E114_editorial_audit_protocol_v1.md",
+  "sha256": "e4597fa5adf7c64f8aefce4ea616247a8b1a89c59b43f4169f8687bb169d40f6",
+  "inputs": {
+    "results/E113/report_artifact_manifest.json": "144bbe4c875b0ecd17c587709a3bcfb612f191ae4cb16f78f185c1a2b0fbe00a",
+    "data/raw/E085_sources/alcorpus_identity.html": "d847efd6715f001505a693841cf001697657e10e86dd8d563bcdb23d11cce436",
+    "data/raw/E111_sources/canon_current.xml": "4b28ffd17a2612dc557d7f53bb7e217b4e6d218ab300df54dca01acad53970bc",
+    "results/E111/v1/xml_summary.json": "9234ab5156a83a88b3c695af6e1e513f067fc230f59b805d311a7d5a15eebdfd",
+    "results/E112/v1/annotations.json": "c6fc4b5f812ae859eb63c5260c865ad32ca8e7a9a5e8638fba4f734639f8388b",
+    "results/E113/v1/summary.json": "5cbcf65d60afa43b50d42aae44dcd8e0bc7d4bf025e311aa798943105e232bf2"
+  },
+  "prior_unique_hash_checks": 6878,
+  "limits": {
+    "http_attempts": 8,
+    "search_queries": 6,
+    "page_opens": 6,
+    "per_file_bytes": 10485760,
+    "total_bytes": 31457280
+  },
+  "main_holdout_used": false
+}

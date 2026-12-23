@@ -1,0 +1,210 @@
+{
+  "INCLUSIVE": {
+    "status": "complete",
+    "support": {
+      "pool_windows": 24160,
+      "evaluation_windows": 256,
+      "sampled_paragraphs": 183,
+      "evaluation_groups": [
+        "/TEI[1]/text[1]/body[1]/div[2]"
+      ],
+      "pass_gate": true
+    },
+    "losses": {
+      "U": 3.6500916233974587,
+      "CTX": 3.499118710109596,
+      "EDGE": 3.554849773704073
+    },
+    "gain_mean": -0.055731063594477104,
+    "gain_min": -0.10925623400589164,
+    "gain_max": -0.0030681920437369095,
+    "positive_models": 0,
+    "known_only_gain_mean": -0.055731063594477104,
+    "model_unknown_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "unseen_model_counts": {
+      "unseen_control": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unseen_edge_context": [
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unseen_ending": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "alphabet_sizes": [
+      32,
+      33,
+      34
+    ],
+    "macro_paragraph_gain_mean": -0.06432684346854589,
+    "unique_evaluation_targets": 768,
+    "model_target_occurrences": 12288,
+    "prediction_passed": false
+  },
+  "UNMARKED_PARAGRAPHS": {
+    "status": "complete",
+    "support": {
+      "pool_windows": 4149,
+      "evaluation_windows": 256,
+      "sampled_paragraphs": 144,
+      "evaluation_groups": [
+        "/TEI[1]/text[1]/body[1]/div[2]"
+      ],
+      "pass_gate": true
+    },
+    "losses": {
+      "U": 3.713192584373979,
+      "CTX": 3.5369199652177197,
+      "EDGE": 3.577324368382055
+    },
+    "gain_mean": -0.04040440316433532,
+    "gain_min": -0.07527642126916827,
+    "gain_max": -0.013625601422430597,
+    "positive_models": 0,
+    "known_only_gain_mean": -0.04040440316433532,
+    "model_unknown_counts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "unseen_model_counts": {
+      "unseen_control": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "unseen_edge_context": [
+        3,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1
+      ],
+      "unseen_ending": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "alphabet_sizes": [
+      32
+    ],
+    "macro_paragraph_gain_mean": -0.055881698568423864,
+    "unique_evaluation_targets": 768,
+    "model_target_occurrences": 12288,
+    "prediction_passed": false
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "report_sha256": "f8d55d4fa1a6f2710ab98ea9d1802636d320957c3228a83764488cffbf490774",
+  "writer_sha256": "015f168178ad901b1a68f474a9422b68be853cbf1aa10fbb9a7de66a267c65d4",
+  "table_rows": 4,
+  "numeric_table_cells": 20,
+  "exact_figure_variance_points_checked": 3000,
+  "figure_covariances_checked": 33,
+  "visual_layout_inspected": true,
+  "original_method_limit_explicit": true
+}

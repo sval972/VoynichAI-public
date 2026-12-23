@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-10-05T04:03:51.053174+00:00",
+  "protocol": "experiments/E302_training_source_inventory_protocol.md",
+  "sha256": "7bc544d44fe528c4280dc1fad8ec5a3f8494a33e51e21d2b8e61e312895d670b",
+  "code": {
+    "tools/run_E302_training_source_inventory.py": "3dbfe059a9aa994ed16b7167726daad77f99562fd2614d7d3e3752839c8b0e5e",
+    "tools/register_E302_training_source_inventory.py": "2eb3409760474421129e5d759d35a6241de4f7162790e1c349a4d8cd8e9011cc"
+  },
+  "inputs": {
+    "data/metadata/E301_study_input.json": "45bfe50b82089fa367cf34cdbb2ffaee57b73809645afe77761168a584ddeac2",
+    "data/metadata/E301_preregistration.json": "ac6d6b8f23833e90605bcd7bc1710ec108897a358550926357e1ca6d923c5a25",
+    "results/E269/v1/canonical_source_models.jsonl.gz": "e1d3aebe9a0a27f5bb93d0622166f636ef2c9c3e701f7348009999ac46ac457a",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_census_outcomes": true,
+  "shared_entry_ratio_gate": 0.35,
+  "all_transformations_not_adopted": true,
+  "no_E301_evolving_results_or_protected_text": true
+}

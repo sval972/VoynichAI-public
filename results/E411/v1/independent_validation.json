@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "runs": 112,
+  "answer_indices_partitioned_and_sorted_independently": 2476269,
+  "every_group_member_reading_truth_flag_and_certification_exact": true,
+  "classification_counts": {
+    "CENSORED": 63,
+    "TRUE_UNIQUE_READING": 2,
+    "NO_MATCH": 16,
+    "AMBIGUOUS_INCLUDING_TRUE": 5,
+    "AMBIGUOUS_EXCLUDING_TRUE": 26
+  },
+  "runs_with_multiple_keys_same_literal_reading": 49,
+  "real_complete_false_unique_readings": 0,
+  "toy_false_unique_reading_despite3_keys": true,
+  "censoring_unchanged_no_uniqueness_certified_from_partial_sets": true,
+  "predictions": {
+    "T1": "PASS",
+    "T2": "PASS",
+    "T3": "PASS",
+    "T4": "PASS",
+    "T5": "PASS"
+  },
+  "no_native_or_semantic_language_claim": true,
+  "seconds": 111.10268730000826
+}

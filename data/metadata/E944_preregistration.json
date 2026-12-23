@@ -1,0 +1,92 @@
+{
+  "utc": "2026-10-21T08:32:55.484358+00:00",
+  "protocol_path": "experiments/E944_EVALUATION_SECTION_READINESS_PROTOCOL.md",
+  "before_implementation_sectionconstruction_or_reading": true,
+  "source_PDF_path": "data/raw/external_methods/E942/entity.bin",
+  "source_PDF_SHA256": "bc1324df12378fab4faf648891f117a2e2d92ffa9c08eefc199d8e4470f4f786",
+  "URL": "https://users.iit.demokritos.gr/~bgat/ICFHR_2016_DIBCO.pdf",
+  "physical_PDF_pages": [
+    3
+  ],
+  "role_sources": [
+    {
+      "role": "A",
+      "source_path": "results/E943/v1/run/A/text/p3.txt",
+      "source_SHA256": "ba7aefcb39854b15941166e133ca59e89e2808671758b9c4b5d3bb014e1d7003",
+      "source_page_text_scalars": 4876,
+      "start_after_heading": 2349,
+      "end_at_page3_EOF": 4876,
+      "selected_section_scalars": 2527,
+      "next_section_boundary": {
+        "PDF_page": 4,
+        "Roman": "IV",
+        "start": 0
+      },
+      "prior_fullpage_machine_processed_not_human_body_read": true
+    },
+    {
+      "role": "B",
+      "source_path": "results/E943/v1/run/B/text/p3.txt",
+      "source_SHA256": "d40e39cf76f16c457d45e90473f6864b8b3d5bea10267b35db1d4b6731385790",
+      "source_page_text_scalars": 4890,
+      "start_after_heading": 2383,
+      "end_at_page3_EOF": 4890,
+      "selected_section_scalars": 2507,
+      "next_section_boundary": {
+        "PDF_page": 4,
+        "Roman": "IV",
+        "start": 0
+      },
+      "prior_fullpage_machine_processed_not_human_body_read": true
+    }
+  ],
+  "prior_known_paper_coverage_premise": "results/E942/v1/independent_audit.json:P1FIRST_PAGE_TEXT_LITERAL_COVERAGE_ONLY/True; not authorship-edition-DOI authentication",
+  "max_slice_scalars": 4096,
+  "summary_scalar_cap": 32000,
+  "global_literal_word_cap": 25,
+  "worker_timeout": 20,
+  "controller_timeout": 60,
+  "scope_storage_cap": 33554432,
+  "prediction": "Evaluation prose alone will not establish same-release TRAIN; anticipated secondaryFalse. Explicit ink-reference support assessed without assumption.",
+  "bindings": {
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E917_process_partial.json": "cbe671099367538b17d4af5bdb4382fa13f00d5be5fb3f55110e6d41e1e6402a",
+    "data/metadata/E933_pre_source_gate_stop.json": "5433bc890e153e8da7e25d56eba84648def992b37be06a40e9ce678b19af0750",
+    "data/metadata/E936_exposure_log.json": "7efcef979fb084c27be5970648991461334e07d1f88e5db789b5ab8e86e79f2d",
+    "data/metadata/E937_exposure_log.json": "0c0bc2cb10eec8af553ba563c177d431e5d37c2a18118dc003a28f50f1e67d23",
+    "data/metadata/E939_exposure_log.json": "78fe7bf9da898e67f9d369ba9a2e2f6823e810dd3d07efa19c0d5cfe1245ef8c",
+    "data/metadata/E940_exposure_log.json": "5950bcf81de3d93d95316abd74e48e82a9ff25c5b6173f95e8f80fa20ee6f3ef",
+    "data/metadata/E942_exposure_log.json": "b5e00e30fa106827cbfb838cbab71790ec3e9b520fc0cff287460b3e9063b8a1",
+    "data/metadata/E942_postclosure_lint_exposure_addendum.json": "dccd485ce2187fbcee38d3fa61d0383cdf86aba95451ae86c03879f9fe4734cd",
+    "data/metadata/E942_prior_E928_DOI_reconciliation.json": "360101768ef88b199bcccf1fdd26b768ac58b41fc40a7c6194aefc4e76adbed3",
+    "data/metadata/E943_exposure_log.json": "00c6364109c5ddfab6eda3e27327703cfb8504bc24d5b557d5bfbadbd5121bac",
+    "data/metadata/E944_exact_PDF_page3_history.json": "493baa7bfc90c339676f3143e9bb75a50a53e88a73ed47bf2f079ef73c988d79",
+    "data/metadata/E944_section_history_preparation.json": "8a5ef60cf5c16b5095951cf09dfd14310e06d9c2f84db68601ec2a303c20389c",
+    "experiments/E944_EVALUATION_SECTION_READINESS_PROTOCOL.md": "7e6da9b52945e69ceea59c476c4e7db0475075ef10911420237da9f192c3c7f4",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "logs/resume_20261019_checkpoint_159.json": "e4622a84be478e67ab8cf72459247c016f33d828a9b8bd9ed69202f1d5e47672",
+    "reports/E937_DISTINCT_2016_METADATA_UNAVAILABLE_REPORT.md": "7916f9b2f73455d3e5243192205263e3352e9ff5e8b41332174e00e48ff436de",
+    "reports/E942_FIRST_PAGE_TEXT_COVERAGE_REPORT.md": "99bdf32eff7d7e5137488d7cb2ec011f24e893ea8bd166f76f3fbba175c242d7",
+    "reports/E942_POSTCLOSURE_LINT_EXPOSURE_ADDENDUM.md": "a49eba8b63babe3852a76aa6fd97fd1011ea142803f00dc5e4ac1e7ff7e2086c",
+    "reports/E943_RETAINED_PDF_SECTION_OUTLINE_REPORT.md": "b3f7033c9d13b12b92ca30df14aa7bb7c934aae148d5dfd466e41bb9845bdb85",
+    "results/E942/postclosure_lint_addendum_manifest.json": "f7d6519e9cef99e03c3a5b428097f3764951b56a335cb632accb132f3e0948db",
+    "results/E943/report_artifact_manifest.json": "7f741e8e0d1ce99b8eb41adab10759f28af703b6706a3d9f0c9dff1d33d19611",
+    "results/E943/v1/independent_audit.json": "6db9e4b81e84568945f9d3116e9cbc771011001606a458814f6b7cda3a3e19e3",
+    "results/E943/v1/run/A/text/p3.txt": "ba7aefcb39854b15941166e133ca59e89e2808671758b9c4b5d3bb014e1d7003",
+    "results/E943/v1/run/B/text/p3.txt": "d40e39cf76f16c457d45e90473f6864b8b3d5bea10267b35db1d4b6731385790",
+    "tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "tools/E844_io.py": "7834f458fdb92d078b1ad421e5942ecd79319683946e6ca56e68beb8d21c0e55",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "tools/E918_controller.py": "f858d105a0c61f97f6e73f27347b460804a19f2ea52cb467a01094e9cb083c8c",
+    "tools/E918_io.py": "f6cb4332d12014f3bff0bc20e9a6c0d940e2ff428ab2d45159061f5aed805eab",
+    "tools/E937_claims.py": "f657ae5f36cd3e9f8b20016a44ca2fb575b592b30517af3a8c30642ed6f8a700",
+    "tools/E937_claims_reference.py": "a2d891547a001694077374182f9e50f654e3e702d863ebd54b480170bfb90ebc",
+    "tools/check_staged_whitespace_metadata_OP.py": "f8b985f8af5848ac96c8e905d7cadef0fc005a8eece7fa5b028c5ba7955857c5",
+    "tools/checkpoint_selected_scopes_target1_v14_stream.py": "34fa30c20c53669c3edff855a1125c62d8d65521bb270450546f96b3ad150126",
+    "tools/note_scope_preserved_whitespace_OP.py": "0fd05d9916fd6b4e21009a9b645fdce2f98b61c02e10d7a47f8716b685506a02",
+    "tools/prepare_E944_section_history_OP.py": "008711fa9f8d826f6560b126b085c3f82ace254bd61264a87d4f015ea231a3e2",
+    "tools/register_E944.py": "e61825d42a3fa7b22238f9a131b85bf85b2eae8074a204f9091e199024c7d98c"
+  }
+}

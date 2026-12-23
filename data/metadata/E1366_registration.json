@@ -1,0 +1,24 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1365_exposure_and_closure.json": "0a571030df6fc3a3b3f92714fb9da6ad9f62a37ce639b103cd91dc4b9fa09093",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1366_BOUNDARY_COUNT_PREDICTION_PROTOCOL.md": "a55e79bfaa72f70aee2fd007fff6ae3decfe5eb19000dfa8676e4318178a48bd",
+    "src/statistics/shared_word_extent.py": "a9937de822a3cde717a8b7c1542b55fe2444586f81d85e64d0646bd8e57d7df8",
+    "tools/E1365.py": "e6485a131dd76904acfbeaa4b1496b55a8a84cd9af7f1e53d656467a11a8e81e",
+    "tools/E1366.py": "3ab060414bcfbb9ad4a30dd65fe9dfb9e57ea85edef85122bb94e56aa5aa6ce7"
+  },
+  "lane": "adaptive TRAIN boundary count prediction",
+  "passes_per_phase": 1,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1365/auditor.json.gz": "8b23d8271b0bbfec4f8e52faf32ad96ea3505c89675aded5bdfe15814b678acc"
+    },
+    "producer": {
+      "results/E1365/producer.json.gz": "d04c54329df789928faa67ea0921fd5bfd040a3a2093ba8eb899508345679d0c"
+    }
+  },
+  "study": "E1366",
+  "wall_seconds_per_phase": 60
+}

@@ -1,0 +1,7 @@
+# E464 — One exact public Indic catalog index
+
+New ordinary HTTP acquisition after LR051web index timeout; not a retry inside its closed source/search budget. Exactly1GET https://openn.library.upenn.edu/html/indic_contents.html, redirects<=2same exactHTTPSresource,30second socket, maximum90seconds total and3MiBbody. Preserve receipt/headers/HTTPstatus/full orpartialbytes/checksum. No authentication, alternateURL/version, querysearch, JavaScript/code execution or image request.
+
+Metadata index only. After UTF8 decoding, record raw length, header title and link counts but no manuscript text/transcription/pixels or native/protected/class values. Availability gate:HTTP200text/html/validUTF8plus declared collection marker and at least1sameinstitutionData item link. A robot/errorHTMLbody is not accepted as a catalog. Current snapshot immutable by acquired checksum, not historicalversion or source dating. No item selection or script/age similarity test yet; date1250–1650andexplicitscript criteria remain unchanged.
+
+Four capped-stream/resource-boundary scientific fixtures before request; independent raw SHA256/length/status/charset and static-link scope audit after completedsourcebinding. A failure is incomplete availability, not language evidence or diskfault. CPU/networkexpectedunder1minute,<=3MiB, physicalguard. No image downloads/views, model/GPU/Azure/contact/publication/reset. Next only ifavailable: freeze metadata selection from the catalog then specificitem date/script checks before any manuscript image comparison.

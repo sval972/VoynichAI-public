@@ -1,0 +1,39 @@
+{
+  "utc": "2026-10-19T02:09:54.448018+00:00",
+  "before_implementation_source_geometry_or_pixels": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "source_bytes": 67216752,
+  "source_pages": 105,
+  "fixed_PDF_pages": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "ranges": [
+    [
+      9,
+      14
+    ],
+    [
+      15,
+      20
+    ]
+  ],
+  "DPI": 216,
+  "bindings": {
+    "experiments/E820_WILLIS_VOWEL_PLACES_PROTOCOL.md": "c1ee776f1454659685556771c2e4bb3ae9ff7ff6301efa4eebba2192ef744e5b",
+    "logs/source_history_lookups/E820_places_v1.json": "4e1e0e14089e5cd89506fc3fd62163afe3e37a40a299a5a68c01ffb358fe30d6",
+    "logs/source_history_lookups/E820_manual_history_v1.json": "73bc0c9675646c6c0077ad11b8fd36b5e47788a34eb15442cb3fd60751a544aa",
+    "tools/prepare_E820_registration.py": "19d9872c44dcb4b6aab0be0bdf238d1e686a4e52c30b939e91cbb6a85b501f6d"
+  }
+}

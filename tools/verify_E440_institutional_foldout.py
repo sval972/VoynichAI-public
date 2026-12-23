@@ -1,0 +1,16 @@
+from pathlib import Path
+import sys,json,hashlib
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+p=load('data/metadata/E440_preregistration.json');f=load('data/metadata/E440_acquired_sources_binding_v1.json');verify_bindings(p['bindings']);verify_bindings(f['bindings']);o=Path('results/E440/v1');assert not (o/'independent_source_audit.json').exists();rows=load(o/'receipts.json');s=load(o/'producer_summary.json');assert len(rows)==s['requests']<=2;total=0
+for i,r in enumerate(rows):
+    assert r['url']==[p['selection']['source_info_url'],p['selection']['source_image_url']][i] and r['redirects']<=2;path=Path(r['raw_path']) if r['status']=='pass' else Path(r['partial_path']);data=path.read_bytes() if path.exists() else b'';assert len(data)==r['received_bytes'];total+=len(data)
+    if r['status']=='pass':assert hashlib.sha256(data).hexdigest()==r['sha256'] and r['HTTP_status']==200
+    else:assert 'error' in r and r['partial_sha256']==(sha(path) if path.exists() else None)
+assert total==s['received_bytes'];full=s['status']=='pass';g=load('logs/storage_resume_2026_10_03/E440_INSTITUTIONAL_ACQUISITION_guard.json');assert not g['storage_events'] and not g['stop_reason'];assert (g['worker_returncode']==0)==full;assert 'Ran 6 tests' in (o/'fixtures.stderr.txt').read_text(encoding='utf8');assert load('data/metadata/folio_split.json')['f85_f86']['split']=='train'
+if not full:dump(o/'independent_source_audit.json',dict(status='pass_preserved_incomplete_acquisition',I1='INCOMPLETE',I2='NOT_EVALUATED',I3='PASS_RETAINED_BYTE_SCOPE',bytes=total,requests=len(rows),views=0));print('Incomplete source preserved');raise SystemExit(0)
+assert len(rows)==2 and all(r['status']=='pass' for r in rows);inventory=json.loads(Path('data/metadata/yale_canvases.json').read_bytes());selected=[c for c in inventory['canvases'] if c['label'].get('none')==['85v and 86r (foldout)']];assert len(selected)==1;canvas=selected[0];assert canvas['index']==157 and canvas['images'][0]['id']==rows[1]['url'];info=json.loads(Path(rows[0]['raw_path']).read_bytes());assert info['@id']=='https://collections.library.yale.edu/iiif/2/1006231';b=load(o/'image_binding.json')
+from PIL import Image
+with Image.open(rows[1]['raw_path']) as im:im.load();size=list(im.size);mode=im.mode;fmt=im.format;digest=hashlib.sha256(im.tobytes()).hexdigest()
+assert size==b['decoded_size'] and mode==b['mode'] and fmt==b['format'] and digest==b['decoded_native_mode_pixel_bytes_sha256'];assert b['current_info_size']==[info['width'],info['height']];match=size==[info['width'],info['height']]==[canvas['width'],canvas['height']]==[7925,7268] and mode=='RGB' and fmt=='JPEG';assert b['I2']==('PASS_DECLARED_SERVICE_AND_DECODED_DIMENSIONS' if match else 'FAIL_OR_UNKNOWN');assert load(o/'exposure_log.json')['manual_views']==0;verify_bindings(f['bindings']);dump(o/'independent_source_audit.json',dict(status='pass',I1='PASS_SOURCE_ROLES_AND_FIXTURES',I2=b['I2'],I3='PASS_EXACT_BYTES_DECODED_PIXEL_HASH_AND_SCOPE',bytes=total,requests=2,decoded_size=size,manual_views=0,shared_Pillow_decoder_explicit=True,annotation_frame_original_camera_and_glyph_truth='UNKNOWN'));print(load(o/'independent_source_audit.json'))

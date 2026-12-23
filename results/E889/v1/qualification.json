@@ -1,0 +1,64 @@
+{
+  "utc": "2026-10-20T04:10:38.605120+00:00",
+  "status": "PASS",
+  "source_free_owned_arbitrary_bytes": true,
+  "case_count": 27,
+  "cases": [
+    "staged_good",
+    "staged_missing_source",
+    "staged_wrong_size",
+    "staged_wrong_hash",
+    "staged_cap",
+    "existing_destination_refused",
+    "source_changed_refused",
+    "stream_growth",
+    "stream_cap",
+    "stream_exact_cap",
+    "stream_empty",
+    "short_write_refused_preserved_partial",
+    "producer_receipt_ready_refused",
+    "producer_receipt_diagnostic_refused",
+    "producer_receipt_denied_audit_attempts_refused",
+    "producer_receipt_source_cache_pyc_count_refused",
+    "producer_receipt_no_font_parse_or_glyphs_refused",
+    "reference_receipt_ready_refused",
+    "reference_receipt_diagnostic_refused",
+    "reference_receipt_denied_audit_attempts_refused",
+    "reference_receipt_source_cache_pyc_count_refused",
+    "reference_receipt_no_font_parse_or_glyphs_refused",
+    "summary_omits_font_paths_and_contents",
+    "tainted_diagnostic_omitted",
+    "summary_cap_refused",
+    "missing_parents_refused_without_scope_creation",
+    "parent_preparation_then_readiness"
+  ],
+  "staged_failures": [
+    {
+      "mode": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "corrupt_receipt",
+      "corrupt_receipt_refused": true
+    }
+  ],
+  "actual_font_copies_parses_glyphs_or_target_imports": 0,
+  "all_owned_children_ended": true,
+  "reused_E865_reader_process_gate_NOTfresh": true,
+  "reused_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc"
+  }
+}

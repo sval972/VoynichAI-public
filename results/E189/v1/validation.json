@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "verifier_sha256": "5b9626200bfb0f011b068804580d7aef7e050ac48851d3dbb2c71aed8ca9323f",
+  "fixture_tests": 12,
+  "finite_CTC_cases_verified": 11,
+  "expected_infeasibility_policy_cases": 1,
+  "pixel_chains_recomputed": 6,
+  "saved_numeric_arrays_verified": 64,
+  "maximum_double_reference_difference": 2.55351295663786e-15,
+  "maximum_float32_reference_difference": 1.488462286758363e-07,
+  "prior_unique_hash_checks": 14150,
+  "CPU_CTC_only": true,
+  "GPU_pixel_operations_fixed_cases_only": true,
+  "source_free_only": true
+}

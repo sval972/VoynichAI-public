@@ -1,0 +1,415 @@
+{
+  "utc": "2026-10-21T06:07:17.910129+00:00",
+  "status": "PASS",
+  "pure_cases": [
+    {
+      "name": "opaque",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "opaque_changed",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "opaque_missing_detail",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "opaque_number_detail",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "opaque_different_detail",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "PNG",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "PNG_changed",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "PNG_missing_detail",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "PNG_number_detail",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "PNG_different_detail",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "null",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "array",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "str",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "nested",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "extra",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "conflicting",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "missing",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "number",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "jpeg",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "upper",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "extra_parameter",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "bad_coding",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "whitespace",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "noncanonical",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "truncated",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "Unicode",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "empty",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "badCRC",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "trailing",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "decodedcap",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "raised",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "bool_index",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "bad_call",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "nonUTC",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "reverse",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "int_raised",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "surrogate",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "rawcap",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "badexpected_bytes_bool",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "badexpected_bytes_float",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "badexpected_dimensions_list",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "badexpected_SHA256_str",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "depth",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "nodes",
+      "status": "REFUSED",
+      "prediction_pass": null
+    }
+  ],
+  "fresh_full_driver_entries": [
+    {
+      "name": "opaque",
+      "final": "results/E935/v1/qualification/fresh_0_final.json",
+      "P1": "OWNED_OPAQUE_PAYLOAD_EXACT_PNG_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "opaque_changed",
+      "final": "results/E935/v1/qualification/fresh_1_final.json",
+      "P1": "OWNED_OPAQUE_PAYLOAD_DIFFERS",
+      "prediction_pass": false
+    },
+    {
+      "name": "opaque_missing_detail",
+      "final": "results/E935/v1/qualification/fresh_2_final.json",
+      "P1": "OWNED_OPAQUE_PAYLOAD_EXACT_PNG_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "PNG",
+      "final": "results/E935/v1/qualification/fresh_3_final.json",
+      "P1": "OWNED_OPAQUE_PAYLOAD_EXACT_PNG_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "PNG_changed",
+      "final": "results/E935/v1/qualification/fresh_4_final.json",
+      "P1": "OWNED_OPAQUE_PAYLOAD_DIFFERS",
+      "prediction_pass": false
+    },
+    {
+      "name": "PNG_missing_detail",
+      "final": "results/E935/v1/qualification/fresh_5_final.json",
+      "P1": "OWNED_OPAQUE_PAYLOAD_EXACT_PNG_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "null",
+      "final": "results/E935/v1/qualification/fresh_6_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "array",
+      "final": "results/E935/v1/qualification/fresh_7_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "str",
+      "final": "results/E935/v1/qualification/fresh_8_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "nested",
+      "final": "results/E935/v1/qualification/fresh_9_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "extra",
+      "final": "results/E935/v1/qualification/fresh_10_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "conflicting",
+      "final": "results/E935/v1/qualification/fresh_11_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "missing",
+      "final": "results/E935/v1/qualification/fresh_12_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "number",
+      "final": "results/E935/v1/qualification/fresh_13_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "whitespace",
+      "final": "results/E935/v1/qualification/fresh_14_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "badCRC",
+      "final": "results/E935/v1/qualification/fresh_15_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "raised",
+      "final": "results/E935/v1/qualification/fresh_16_final.json",
+      "P1": "NOT_READY_OPAQUE_PAYLOAD",
+      "prediction_pass": null
+    },
+    {
+      "name": "bool_index",
+      "final": "results/E935/v1/qualification/fresh_17_final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "name": "bad_call",
+      "final": "results/E935/v1/qualification/fresh_18_final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "name": "nonUTC",
+      "final": "results/E935/v1/qualification/fresh_19_final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "name": "reverse",
+      "final": "results/E935/v1/qualification/fresh_20_final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "name": "int_raised",
+      "final": "results/E935/v1/qualification/fresh_21_final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    }
+  ],
+  "strict_raw_refusals": [
+    {
+      "name": "duplicate",
+      "final": "results/E935/v1/qualification/strict_duplicate_final.json"
+    },
+    {
+      "name": "nonfinite",
+      "final": "results/E935/v1/qualification/strict_nonfinite_final.json"
+    },
+    {
+      "name": "UTF8",
+      "final": "results/E935/v1/qualification/strict_UTF8_final.json"
+    },
+    {
+      "name": "surrogate",
+      "final": "results/E935/v1/qualification/strict_surrogate_final.json"
+    }
+  ],
+  "real_actor_partial_controls": [
+    {
+      "role": "A",
+      "kind": "failure",
+      "final": "results/E935/v1/qualification/control_A_failure_final.json"
+    },
+    {
+      "role": "A",
+      "kind": "missing",
+      "final": "results/E935/v1/qualification/control_A_missing_final.json"
+    },
+    {
+      "role": "A",
+      "kind": "deadline",
+      "final": "results/E935/v1/qualification/control_A_deadline_final.json"
+    },
+    {
+      "role": "B",
+      "kind": "failure",
+      "final": "results/E935/v1/qualification/control_B_failure_final.json"
+    },
+    {
+      "role": "B",
+      "kind": "missing",
+      "final": "results/E935/v1/qualification/control_B_missing_final.json"
+    },
+    {
+      "role": "B",
+      "kind": "deadline",
+      "final": "results/E935/v1/qualification/control_B_deadline_final.json"
+    }
+  ],
+  "missing_input_control_final": "results/E935/v1/qualification/control_absent_final.json",
+  "all_owned_children_ended": true,
+  "no_actual_retained_payload_decode": true,
+  "no_new_tool_call": true,
+  "no_image_emitted": true
+}

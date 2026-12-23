@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "47cd030057c71b4e267c7ff5e7fed1308a0a1f7b8695501c79bedd8b387dc84e",
+  "fixture_tests": 15,
+  "independent_tarfile_header_rows": 389,
+  "independent_payload_byte_hashes": 388,
+  "archive_git_blob_identity_verified": true,
+  "payload_text_decode_or_extraction": false,
+  "all_payloads_remain_quarantined": true,
+  "documentary_predictions_recomputed": true,
+  "prior_unique_hash_checks": 14288
+}

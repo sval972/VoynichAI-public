@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "verifier_sha256": "747c23a8aa596c68840709c5b872576bf9f43143854995b315c4038d3ef5ebfb",
+  "fixtures": 26,
+  "requests_ledgers_labels_starts_independently_rebuilt": true,
+  "source_model_versions_preserved": true,
+  "restarts_exact": 256,
+  "shared_qualified_complete_proposal_replay": true,
+  "independent_literal_trajectory_scores": 3884,
+  "independent_literal_final_neighbors": 64768,
+  "endpoint_selection_truth_metrics_gates_exact": true,
+  "solver_inputs_exclude_truth": true,
+  "prior_unique_hash_checks": 18253,
+  "seconds": 551.735257399996
+}

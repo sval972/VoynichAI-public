@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-10-13T04:20:27.231016+00:00",
+  "bindings": {
+    "experiments/E500_ALPHABET_PRESERVING_SWAP_PROTOCOL.md": "4771734cd596290235b817953e686518ec37929517781477fb1b7abfbd80a9d3",
+    "src/statistics/unit_value_swap.py": "a250c92af0074a9c6352e4b4e9b3624c27f60515b33538a7e3e5c4261cd73287",
+    "tests/test_unit_value_swap.py": "accc5c12a1b60e459d9913c648cadeb6722cd29eea789cc96281435890504cd7",
+    "tools/register_E500_swaps.py": "91c757a7b0e6dcee21a8b8458327894fb3a5942a159721f5ccbfa59ac516fb36",
+    "tools/run_E500_swaps.py": "80804479921cfe092ce0fccda5d46970d8eec6b705b554e458224e23787740fb",
+    "tools/verify_E500_swaps.py": "203a422f7b5454957deae5a88d0a51a7b14a9cf3a39b06138684eacb1126c2e9",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f",
+    "results/E499/retention_validation.json": "5985bc6dba042e2b9df659244207a43e6c75762dfbb440439b27d1409ecfbbd2",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source": "results/E498/v1/case_0.json",
+  "maximum_expansion": 16,
+  "expected_units": 219,
+  "expected_pairs": 23871,
+  "oracle_informed_countermodels": true
+}

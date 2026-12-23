@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T22:03:56.962432+00:00",
+  "result_sha256": "3da833d6186881e03d46a7d5a945d52e92abf744422839bbe8eaa6b7ac29c94f",
+  "verification_script_sha256": "9eed645c777ab5505659b235e7971e20d02eac4162773d908f1c9b543df0d6c4",
+  "test_output_sha256": "d3c75d1cf0693ee62fae6d520e02acdd19dd8e6234c4de6b5bdc208d6e339081",
+  "records_verified": 63226,
+  "accepted_pairs": 59158,
+  "source_runs_verified": 11347,
+  "aligned_spans_verified": 21615,
+  "edge_tables_verified": 202,
+  "checks": [
+    "All prior/source/result hashes preserved",
+    "Independent ElementTree and lexical source-span scan reconstruct every alignment/exclusion",
+    "Independent boundary epochs reconstruct every source event and run",
+    "All sufficient counts and alternative entropy formulae agree; all paired permutation tables replay",
+    "108 scientific tests pass; no Voynich holdout access"
+  ]
+}

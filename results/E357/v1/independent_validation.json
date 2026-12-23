@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "windows": 32,
+  "records": 192,
+  "all_components_compared": 2737,
+  "foreground_membership_entries_compared": 350342,
+  "all_noise_and_unknown_reference_retained": true,
+  "independent_row_run_algorithm_and_scalar_gray": true,
+  "no_production_analysis_import": true,
+  "not_independent_physical_glyph_interpretation": true,
+  "seconds": 3.2919877999811433,
+  "source_hashes_unchanged": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "independent_audit_pass",
+  "scientific_joint_pass": true,
+  "gates": {
+    "mathematical_qualification": true,
+    "identical_sources_folds_settings_exposure": true,
+    "minimum_supported_pairs": true,
+    "independent_arithmetic_and_preservation": true,
+    "ordinary_language_pool_benefit_bound": true
+  },
+  "models": 8,
+  "MAP_fits": 16,
+  "MAP_updates": 256,
+  "evaluation_pairs": 1024,
+  "exact_density_checks": 11264,
+  "old_E339_density_identity_matches": 5120,
+  "numerical_scalar_comparisons": 27584,
+  "maximum_numerical_absolute_error_across_quantities": 1.8189894035458565e-12,
+  "Decimal_precision": 80,
+  "tolerated_negative_objective_changes": 0,
+  "all_arms_groups_support_fallback_and_negative_results_retained": true,
+  "no_native_or_copying_identification": true,
+  "source_FIT_folds_exposed_not_fresh": true,
+  "shared_Decimal_forward_backward_mathematics_disclosed": true,
+  "math_seconds": 366.1133314999752,
+  "total_seconds": 411.4132748999982,
+  "prior_unique_hash_checks": 37734
+}

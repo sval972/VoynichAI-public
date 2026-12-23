@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "7378f98365da489f0701357ea04f29f27f0edb021ec9f81bbfdb2b59bd90e10c",
+  "writer_sha256": "40f854e6527ff6cbe56c85ef879c56977b63a2cde777d01db32431a9f7622c17",
+  "all_diagnostic_predictions_pass": true,
+  "oracle_not_decoder_explicit": true,
+  "no_repair_or_native_claim": true
+}

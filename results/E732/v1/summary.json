@@ -1,0 +1,59 @@
+{
+  "utc": "2026-10-16T17:35:37.400742+00:00",
+  "all_complete": true,
+  "fixtures": 38,
+  "blocks": 534,
+  "pairs": 2743,
+  "disposition_blocks": {
+    "READY": 526,
+    "NOT_RUN_INCOMPLETE": 4,
+    "NOT_RUN_INPUT_CONVERSION": 4
+  },
+  "strata": {
+    "ALL_COMPLETE_UNFLAGGED|EXACT": {
+      "READY": 29,
+      "identity": 29,
+      "source_only_EXACT": 29,
+      "source_only_compatible": 29,
+      "actual_EXACT": 29,
+      "actual_compatible": 29,
+      "negative_EXACT": 29,
+      "NOT_RUN_INPUT_CONVERSION": 4
+    },
+    "COMPLETE_FLAG_PRESENT|EXACT": {
+      "READY": 485,
+      "changed": 456,
+      "source_only_EXACT": 485,
+      "source_only_compatible": 485,
+      "actual_EXACT": 485,
+      "negative_EXACT": 485,
+      "actual_compatible": 176,
+      "identity": 29
+    },
+    "COMPLETE_FLAG_PRESENT|MISMATCH": {
+      "READY": 12,
+      "identity": 2,
+      "source_only_EXACT": 12,
+      "source_only_compatible": 12,
+      "actual_EXACT": 12,
+      "actual_compatible": 2,
+      "negative_EXACT": 12,
+      "changed": 10
+    },
+    "INCOMPLETE|EXACT": {
+      "NOT_RUN_INCOMPLETE": 4
+    }
+  },
+  "ready_changed_blocks": 466,
+  "actual_compatible_changed": 147,
+  "paired_exact_changed": 466,
+  "paired_actual_compatible": 147,
+  "paired_negative_compatible": 0,
+  "P1": "PENDING_INDEPENDENT_AUDIT",
+  "P2": "PASS",
+  "P3": "PASS",
+  "ground_truth_accuracy_claimed": false,
+  "source_QA_and_words_are_oracles": true,
+  "E731_gate_unchanged": true,
+  "seconds": 2.970264200004749
+}

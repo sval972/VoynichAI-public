@@ -1,0 +1,61 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1526_PAGE_LINE_FAMILY_PROTOCOL.md": "6e1a43c7d66224bfc50381bcf361d06f631bf71d0026e5ba9d335d8a029772c5",
+    "reports/E022_CONDITIONAL_SIMILARITY_REPORT.md": "f09d5947c68050af912a3fd5f2e886dae4d6ab41f57f23b51367d6d5f7ab2fc3",
+    "reports/E023_EXACT_SUPPORT_REPORT.md": "3c07fa984952250f951a0d32bad59167ed8c2b46ffcc9c8d95f22f4c9d5a55f0",
+    "reports/E1367_NEAR_EDIT_COMPOSITION_REPORT.md": "e43ceb86368234d5503efcec1a6e90c5212e3e92b3519b6cd535fb55365acd30",
+    "reports/E1368_GROUP_NEAR_EDIT_REPORT.md": "e91af1000c6d45ecfd7a1547f334c1fab7598173ba30fadd8518c652f83834db",
+    "reports/E1369_SUBSTITUTION_SITE_TRIADS_REPORT.md": "884606fd834af1728d8ab9759f94ff3b453f6cd86101b19095aad120343370c0",
+    "reports/E1524_FACING_COUNT_CURRENT_REPORT.md": "46c48bd76695580454669221355fbbd7ba6587bb0d15b4cc1905e6625bdd1652",
+    "reports/E188_TRAIN_NESTED_REPETITION_REPORT.md": "c40fc83b51dba468b1592bb221cbdf2c93748798b5161db2539919cd468f41f1",
+    "results/E1526/owned_qualification.json": "66148ec49bcecca991ab8b3bc85d9f733fe18f93f14431526d2fa99e8232a122",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1367.py": "c28c1e86521e5f5ee298d6ccc9442aecb92c2c2ed05dfe45ad4ba29185e7e0ae",
+    "tools/E1368.py": "1403ce75c0304d235861dab57e1ffa8e075552b45b3a046f9e881a51b156b18c",
+    "tools/E1519_cost.py": "ae98ba83ff23596796b24edc28ba265d97b9c684175fa8a909dda5886a700260",
+    "tools/E1520.py": "b3eec0dc5b14bd19e24d0d5f1ff26fad9dcbbec417c8d9b1f003445a5aecff70",
+    "tools/E1526.py": "9e54b8fd21e1cc5d8d3e4cd1833640d7f5f9ac96c4cf75bb32bd5c085827b4d9",
+    "tools/E1526_math.py": "78648fe2ac2c9856a5bc14cda6a07aa400541a4a743817e24b18bc01092829c3",
+    "tools/E1526_qualify.py": "f05607bbbafcf9d8f0ec5e2ac47dac47f3eb3c5dd671616a9e2378d8fe70d3ef"
+  },
+  "bootstrap_draws": 2000,
+  "closed_old_passes": true,
+  "first_manuscript_word": "decoded in source, excluded from statistic/pools/permutations",
+  "memory_cap_bytes": 1073741824,
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "qualification": {
+    "finite_mean_enumeration_previous_invocation": {
+      "helper_commit": "aa92b7dc03",
+      "labeled_allocations": 144,
+      "not_rerun": true,
+      "status": "PASS"
+    },
+    "maximum_delta": 0.0,
+    "native_permutation_mean_group_bootstrap_replay": true,
+    "role_barriers": true,
+    "seconds": 0.1272727000177838,
+    "source_reads": 0,
+    "status": "PASS"
+  },
+  "reference_draws": 199,
+  "source_history": "Inherited exact E030/E1165/E1367/E1368/E1520 frame identities, UNKNOWN index plus manual lineage review; not first-use or independent. New derived TRAIN passes, no retrieval/page reading.",
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "stage": "FROZEN_BEFORE_FOUR_NEW_TRAIN_PASSES",
+  "study": "E1526",
+  "support": {
+    "both_views_required": true,
+    "variable_groups": 10,
+    "variable_lines": 30
+  },
+  "time_cap_seconds": 600
+}

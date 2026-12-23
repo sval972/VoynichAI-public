@@ -1,0 +1,26 @@
+# Thirty entries cannot supply all eight panels even with a private alphabet on each
+
+The 99 agreed clear captions require **at least 35** entries. Giving every multiword caption an unrestricted explanation still leaves **at least 31** entries for 92 single captions. These are corollaries of released tables. Each panel may change its alphabet by any bijection, reorder every caption's letters, permute its slots and omit entries. Uncertain slots may take any spelling. A list entry may occur at most once per panel, and different entries may have the same spelling.
+
+| Transcription and units | Clear of 194 | Certified contribution by length alone | Certified contribution by repetition profile | Interval for common list capacity |
+|---|---:|---:|---:|---:|
+| Agreed, joined | 99 | 23 | 35 | 35–94 |
+| Agreed, single | 92 | 20 | 31 | 31–88 |
+| IT, joined | 191 | 25 | 42 | 42–185 |
+| IT, single | 151 | 23 | 32 | 32–146 |
+| ZL, joined | 145 | 23 | 36 | 36–138 |
+| ZL, single | 131 | 22 | 32 | 32–125 |
+
+Thirty nominal slots on the longest panel also impose a physical floor of 30. The length contributions alone fall short. The upper endpoint is the existing E2315 fixed-spelling construction with identity maps, padding the unknown positions from unused entries. The lower endpoints allow every existing unreadable or excused caption to be completed favorably. There are 95 such positions in the agreed full analysis and 102 in its single-word sensitivity. The eight counts for joined captions are 9, 8, 7, 19, 12, 22, 13 and 9. For single words they are 8, 6, 5, 18, 11, 22, 13 and 9. [E2315](E2315_CALENDAR_CAPTION_INVENTORY_REPORT.md) · [E2316](E2316_POSITIONAL_CAPTION_CYCLES_REPORT.md)
+
+## Certificate from previously released inventories
+
+A word with three occurrences of one letter and two of another keeps the profile (3,2) under both operations. For each profile the list needs at least the greatest number of slots with that profile on any one panel. These requirements add, because no entry has two different profiles. The archive does not tabulate the exact per-panel profile maxima. Its earlier inventory certificates suffice to lower-bound their sum.
+
+In any released group of *g* panels, every selected copy of each spelling in an optimal stock was required somewhere in that group. If the stock contains *s* copies with a particular profile, at least one panel has at least ⌈*s/g*⌉ such captions. If one spelling has *m* selected copies, some panel has at least *m* instances. Finally, if the stock covered *t* captions on one panel and has only *r* entries outside the profile, that panel needs at least *t−r* entries of the profile. Take the greatest of these bounds across all released stocks for that profile, then add across profiles. This uses no new association between spellings and panel positions. The archive field named *optimal_inventory* actually contains pooled EVA strings. A schema preview displayed some already released spellings. Both calculations reduced these stocks to anonymous marginal counts, with no exemplars selected from the preview. The certificate names only profiles, groups and aggregate numbers. Per-profile certificates
+
+Independent replay used the archived auditor inventories, scanning integer capacities until all three necessary inequalities held. All twelve sums matched the producer. For the stronger two-panel test, write *U* for a certified upper bound on the number of pairs of distinct physical slots that can share an entry under a single relative bijection. At least *n₁+n₂−U* entries are necessary. A particular matching proves only that its cardinality is attainable and cannot lower the proven capacity of a common list. Since the profile bound already excludes 30, the relative keys of manuscript panels were never fitted.
+
+In 225 invented two-panel comparisons, explicit matching over distinct positions and all letter permutations agreed with the bag-intersection optimization. Another control realized an actual 30-entry list on the eight agreed panel sizes with missing words, private keys, internal rearrangements and permuted slots. In an incompatible 22-by-19 control, all words had length two and profile (1,1). Every first-panel bag contained the same letter, whereas any second-panel letter could cover at most two positions. The best possible matching was at most two, forcing at least 39 entries. This is an obstruction from one common relative key even when the profile ceiling for matches is 19. [Controls and safe projection](../tools/panel_list_bounds.py) · [Independent replay](../tools/audit_panel_list_floor.py)
+
+**Scope.** This uses the literal character units of the earlier joined-caption computation. Recoding compounds as single historical glyphs could change their multiplicities. E2316 and E2339 addressed different numeral models. The evidence comes from eight exposed panels on two TRAIN physical groups, f71 and f72. The E329 exclusion, E363 clock restriction and closed E719 source admissions stand. No image, raw locus, clock annotation or native pairwise fit was opened. This closes the finite list question in these representations. No entry has been identified as a particular name or assigned a meaning.

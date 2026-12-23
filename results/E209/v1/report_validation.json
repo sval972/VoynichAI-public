@@ -1,0 +1,54 @@
+{
+  "status": "pass",
+  "report_sha256": "eba0065ea9e4e9f460e7a2f7ca0a54b42481ec44dfb3ae1ebe706381d121dc42",
+  "writer_sha256": "83e86485f5a8a0c3561edda2e8464b7575d9297ede07db6e1ee3155781b695d8",
+  "table_rows": [
+    {
+      "source": "fit01",
+      "values": [
+        "35.214827",
+        "35.130581",
+        "-0.084246"
+      ]
+    },
+    {
+      "source": "fit02",
+      "values": [
+        "45.454545",
+        "48.437500",
+        "+2.982955"
+      ]
+    },
+    {
+      "source": "fit03",
+      "values": [
+        "43.402778",
+        "43.865741",
+        "+0.462963"
+      ]
+    },
+    {
+      "source": "fit04",
+      "values": [
+        "18.340611",
+        "20.524017",
+        "+2.183406"
+      ]
+    }
+  ],
+  "source_macro_from_archive": [
+    {
+      "arm": "paired_zero",
+      "mode": "beam32",
+      "source_macro_CER": 0.35603190470434615
+    },
+    {
+      "arm": "paired_length",
+      "mode": "beam32",
+      "source_macro_CER": 0.36989459876344505
+    }
+  ],
+  "improved_sources": 1,
+  "all_failed_gates_retained": true,
+  "plain_language": true
+}

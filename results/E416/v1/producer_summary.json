@@ -1,0 +1,16 @@
+{
+  "status": "complete_pending_independent_audit",
+  "native_runs": 8,
+  "all6_required": true,
+  "allfour_inventories_and_both_source_tables": true,
+  "predictions": {
+    "S1": "PASS",
+    "S2": "PENDING_AUDIT",
+    "S3": "PENDING_AUDIT",
+    "S4": "PENDING_AUDIT",
+    "S5": "PASS"
+  },
+  "no_native_key_language_or_meaning_established": true,
+  "seconds": 21.762723400024697,
+  "artifact_bytes": 143588
+}

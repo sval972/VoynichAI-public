@@ -1,0 +1,28 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1379_exposure_and_closure.json": "8fbd4d5602b48c97f1d2234a8de2c9808d363d52389299d2ed4fc83dfcc32b43",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1380_CORE_LENGTH_ATTRIBUTION_PROTOCOL.md": "b71ce11cfe891dc2afe12eb36530c15abad44173fc8508e8ae91d00fd01fb7a3",
+    "tools/E1378.py": "0ed0f2c95f5df364358f78824b121d9ba0d1ff6e7fb688cd748ee130bd56be30",
+    "tools/E1379.py": "fb263bf33896b0b9c4a5f43fb28aeae2f1f7682b82185ef4438bc0b0f6ae3255",
+    "tools/E1380.py": "c27a6043397e9d7d1d00d16e9f428d688cb6267e59ab4b824bfc8483a680fc96"
+  },
+  "lane": "adaptive TRAIN fixed core score attribution",
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1379/auditor.json.gz": "b43988860850afde6131fe3c834fe9d7c136307766dc0defa5af269337a61c35"
+    },
+    "producer": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1379/producer.json.gz": "a52db17cc43b4630db1f17ec038107df7e3fdc077421d91fcd9f56d0cd47c7fb"
+    }
+  },
+  "study": "E1380",
+  "wall_seconds_per_phase": 150
+}

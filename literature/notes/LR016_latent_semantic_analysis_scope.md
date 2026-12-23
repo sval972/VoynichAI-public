@@ -1,0 +1,9 @@
+# LR016 — Bounded primary review of Layfield/Davis latent semantic analysis
+
+2026-10-04. Existing research_map backlog lead: Layfield and Davis, The Application of Latent Semantic Analysis to the Voynich Manuscript (2026), reported DOI10.63744/2ezxpskcezq4. The original map did not evaluate its methods. This review complements E251native syntax mismatches and E247source/key ambiguity; no article conclusion assumed beforehand.
+
+At most4discovery queries,8primary sourceopens/clicks and4cachedfinds, officialconference/publisher/DOI/author repositories onlyfor relied-on claims. Retain exact tool-return strings with ordered chunks/accessdate/SHA256 and citationURLs. No paywall/challenge bypass, login, researchercontact or new corpus/download/solver. Only metadata/methods/limitations/results of this article and linked primary supporting methodology ifwithinbudget; no breadth crawl.
+
+Extract what textual units/normalization/selection are used, whether section/hand/source confounds and matched nulls are controlled, how axes/clusters are chosen, whether claims are structural/semantic, and what genuinely unused predictions are tested. Record access/reading limits. Published native word examples remain documentary discovery and must not become fresh features, anchors or confirmation. No local manuscript parsing/statistic, model fitting, threshold/key/glyph/table change or CAL/FINALtext input. Do not adopt LSAclusters as decoded meanings.
+
+The central decision is whether this source justifies a separately registered discriminating question with stronger controls, not whether attractive plots identify a language. E007confounded support failure and E224fixed-rule topic-drift control remainpreserved. Plain-language report with claim/source/inference distinctions; preservealloldversions; retention validation,seal/localcommit. No GPU/Azure/reset/publication/contact; continueuserallowancetargetabout5%remaining.

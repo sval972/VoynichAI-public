@@ -1,0 +1,15 @@
+{
+  "short_queries": 1022,
+  "distinct_queries": 511,
+  "bijection_invariant_pairs": 511,
+  "long_queries": [
+    100,
+    500
+  ],
+  "source_witnesses": 20,
+  "known_source_plans": 56,
+  "prediction_bijection_invariants_pass": true,
+  "all_known_source_plans_present": true,
+  "exponential_plaintext_sets_enumerated_by_production": false,
+  "new_native_or_corpus_exposure": false
+}

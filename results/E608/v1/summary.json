@@ -1,0 +1,24 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "phases": {
+    "BASE": {
+      "processed": 512,
+      "counts": {
+        "UNKNOWN_CENSORED": 229,
+        "POSSIBLE": 67,
+        "IMPOSSIBLE": 216
+      },
+      "seconds": 1839.3894500999995
+    },
+    "UD": {
+      "processed": 512,
+      "counts": {
+        "UNKNOWN_CENSORED": 267,
+        "POSSIBLE": 23,
+        "IMPOSSIBLE": 222
+      },
+      "seconds": 1850.215275300001
+    }
+  },
+  "ordinary_and_formal_UD_are_separate_questions": true
+}

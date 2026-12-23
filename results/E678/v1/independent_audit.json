@@ -1,0 +1,23 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-15T19:57:02.015596+00:00",
+  "qualification_cases": 2048,
+  "qualification_exhaustive_paths": 5191,
+  "body_rows": 1769,
+  "source_fields": 74860,
+  "arcs": 82218,
+  "context_source_fields": 1313,
+  "status_counts": {
+    "ABSTAIN_PARTIAL": 1551,
+    "SUPPLIED_LITERAL_RELATION_COMPATIBLE": 175,
+    "SUPPLIED_LITERAL_RELATION_MISMATCH": 43
+  },
+  "singleton_counts": {
+    "EXACT": 18,
+    "MISMATCH": 6
+  },
+  "singletons_checked_by_all_path_count_vs_baseline_match": true,
+  "all_source_and_target_bytes_replayed": true,
+  "no_producer_reader_or_matcher_imported": true,
+  "no_rules_changed": true
+}

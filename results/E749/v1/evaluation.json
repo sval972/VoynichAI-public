@@ -1,0 +1,13 @@
+{
+  "utc": "2026-10-16T19:48:05.251904+00:00",
+  "status": "DISTINCT_VALID_KEY_CANDIDATE",
+  "P0": "PENDING_INDEPENDENT_AUDIT",
+  "P1": "CANDIDATE_PENDING_AUDIT",
+  "P2": "FAIL",
+  "reference_key_found": false,
+  "nonuniqueness_pending_independent_certificate": true,
+  "distinct_keys_lower_bound": 2,
+  "exact_key_count": null,
+  "unknown_output_freeze_sha256": "d48196a284c4a308506f61b5a25fee043bc13b6d11be797ac1cbb231493f881a",
+  "no_native_language_sound_or_meaning_claim": true
+}

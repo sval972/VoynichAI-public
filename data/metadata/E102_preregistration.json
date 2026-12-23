@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-01T01:55:47.432914+00:00",
+  "protocol": "experiments/E102_transition_certificate_protocol_v1.md",
+  "sha256": "fb49482076a37aa658a2707aae09bbd09c4ff677688b02678f1232a66f4df9fb",
+  "input_hashes": {
+    "results/E101/report_artifact_manifest.json": "a1a3b594e1fe0282e0eab5b6f6616f5e458aad6a690268495d120046c8d00e4e",
+    "results/E079/v1/models.json": "18f30ae530a1457edbda7d93342ad68f36c043b80f318ee6258e1e33e15941c7",
+    "results/E097/v1/requests/AR_LETTERS_U.jsonl.gz": "0c817fd1078e3a907854eaa35a3df0832eec4f65f7d7f13fcf8bd4f810327f57",
+    "results/E097/v1/AR_LETTERS_U_ALL/paths.jsonl.gz": "81a129dded72446f18fae3c3070aff5d5a83dc2422e8a2c352e48d0fed89d0fa",
+    "results/E078/v1/fitting_AR_LETTERS.jsonl.gz": "0cb10cab556c83be79c8b3399b426c0dd87a1906b4516eb1b10aac5c2e9c0308",
+    "results/E097/v1/requests/EN_LETTERS_U.jsonl.gz": "7cd28a2d286b7e4c379f23a6a3c0fabca3ca884628543fd1a9913ccbe8443c77",
+    "results/E097/v1/EN_LETTERS_U_ALL/paths.jsonl.gz": "db846465cdcbda2c7693e791425a7b5919e1cd54718d918116d09335625b6265",
+    "results/E078/v1/fitting_EN_LETTERS.jsonl.gz": "294e873895fac28a5443120d819ee63ea2af7f2d907265c0b57c72875361f6e8",
+    "results/E097/v1/requests/HE_FINAL_U.jsonl.gz": "a7fc173a1df36ada213b1e925f2339602e49fb2a104787458b1f39a20af95da7",
+    "results/E097/v1/HE_FINAL_U_ALL/paths.jsonl.gz": "32af7a64d0344b047e0b01e96a2aaf8b481c2faf6f4370a330b786820ade4108",
+    "results/E078/v1/fitting_HE_FINAL.jsonl.gz": "accb2458b362de73034a5e0d729d4725ab83b746f84372a764f1cdbd661b7412",
+    "results/E097/v1/requests/LA_EXPANDED_U.jsonl.gz": "88bafee56569db0d76940dc62add63c98445ccf98566c7a5b516833ff1487882",
+    "results/E097/v1/LA_EXPANDED_U_ALL/paths.jsonl.gz": "d392a57c2f61c7a89a7258f32f9901989a892e65332e4d323316d9a38afe13d8",
+    "results/E078/v1/fitting_LA_EXPANDED.jsonl.gz": "c6a63d0a89f51a533a421fda145e063768ede0c494253c1fd55cdf06b0ea044c"
+  },
+  "prior_unique_hash_checks": 6121,
+  "main_holdout_used": false
+}

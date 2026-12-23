@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "c73d3b9440b7dad2bfd7b7eaf9e20a8a3ecd0b9c27d2fc018b65ac8e5f0e9df7",
+  "fixtures": 20,
+  "independent_literal_positions_and_exhaustive_small_search": true,
+  "production_kernel_imported": false,
+  "small_ratios": 9864,
+  "large_ratios": 48576,
+  "searches": 3288,
+  "prior_unique_hash_checks": 18094,
+  "seconds": 57.36734289999731
+}

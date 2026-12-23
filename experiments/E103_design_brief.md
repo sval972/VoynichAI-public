@@ -1,0 +1,13 @@
+# E103 design brief Broader source controls for neighboring word prediction
+
+The local decoding-score branch has a clear specificity limit (E097–E102). Return to the registered compact structural baseline rather than adding another coherence threshold.
+
+Question: does the earlier positive Voynich preceding-ending prediction gain remain distinctive against the already prepared non-Biblical Latin and English source controls? This is a fixed-predictor source comparison, not language identification. Latin Pliny and the later Culpeper edition are normalized printed/editorial text controls, not certified medieval handwriting or independent population samples.
+
+Propose only E087 fitting-group text, with its exact named views, preserving paragraph boundaries and breaks at ineligible spans. No E087 calibration/evaluation expansion, new source acquisition, Hebrew historical gap substitution, new native scoring or main holdout opening. Source groups are Latin books and English herbal entries; they are not physical folios. Reuse E017's 4-word disjoint windows, five source-group folds, 128/512 fitting-window budgets,64 evaluation windows,16 draws/fold, and unchanged U/CTX/EDGE models (lengths capped at3, within-window boundary index, preceding final unit; half-count/20 backoff). Use one codepoint representation for each source's already fixed ASCII view. Register exact window construction and SHA-based folds before outcome computation.
+
+Require the same support gates (fit512/eval64 windows, >=4/2 groups per fold). Preserve ineligible-token breaks, incomplete tails, empty groups, fitting vocabulary and unknown bucket. No text filtering to improve gains. Check how hyphen-adjacent spans were previously handled and freeze one explicit rule, without pretending it recovers historical word boundaries.
+
+Reconstruct new predictions independently using E017's integer-rational reference, save draws/probabilities/coverage and fold outcomes. Compare descriptively to sealed E017 native gains for every representation/spacing alternative, keeping unequal alphabets, editorial practices and group identity visible. Do not present nominal fold/sample-index differences as paired manuscripts or population significance. Synthetic calibration from E017 remains a fixed warning about capacity penalties, not a subtractable correction.
+
+No predictor tuning if signs differ. The result should decide whether broader structural controls weaken or reinforce a specific source contrast, and what remains needed before genuine held-out testing. Register final choices, source hashes and directional expectations before scoring; run relevant scientific correctness tests. CPU minutes, bounded outputs, no GPU/Azure expected.

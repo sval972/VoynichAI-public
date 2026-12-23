@@ -1,0 +1,15 @@
+{
+  "exhaustive_logit_cases": 10,
+  "exact_sequence_probabilities": 44,
+  "pruning_cases": 4,
+  "extreme_cases": 2,
+  "max_normal_log_error": 8.881784197001252e-16,
+  "max_normal_MAP_gap": 1.1102230246251565e-16,
+  "max_total_mass_error": 2.220446049250313e-16,
+  "max_extreme_log_error": 4.547473508864641e-13,
+  "known_contrast_labels": [
+    1
+  ],
+  "known_contrast_probability": 0.6400000000000001,
+  "primary_correctness_prediction_pass": true
+}

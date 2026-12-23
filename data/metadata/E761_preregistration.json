@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-17T04:37:38.390210+00:00",
+  "before_navigation": true,
+  "max_managed_opens": 8,
+  "max_finds": 2,
+  "max_search_engine_queries": 0,
+  "max_ordinary_GETs": 0,
+  "max_views": 0,
+  "entrypoints": [
+    "http://bit.ly/CorpusDB",
+    "https://digital.bodleian.ox.ac.uk/"
+  ],
+  "bindings": {
+    "experiments/E761_OXFORD_DIGITAL_COLLECTION_PROTOCOL.md": "f4e077c2e79c394f701f932ec43e6c760146dcceb5d77516593b35e2eab50ae0",
+    "tools/register_E761.py": "9511ac1c50fd4c524d5a78b959245e723a9ff3e7e596e93dbab2d207c68aba68",
+    "results/E760/v1/catalogue_link_evidence.json": "660154a24d13099faf6c2def2e492ddb22bb4d5d414e9ee4089617a2972b120b",
+    "results/E760/v1/admission/entity_receipt.json": "5dc714f32f638d6f23e47bfccd0417f66fe41ed4e126c37241798f62b13e781b",
+    "data/raw/external_methods/E760/catalogue_entity.bin": "f4d3a51bb6d5b8d21bb3cff713d665095ede9a28830831cd2eeffa755b636589",
+    "results/E760/v1/independent_audit.json": "3c00db55a25006041867c295e7ce7c3a141af3358012ffee52a5ce24b183050c",
+    "reports/E760_EXACT_CATALOGUE_ENTITY_REPORT.md": "bb27170556a7c2ad512b32ca17aeb56c002a8336cdb8acaee116ba4c9af37648"
+  }
+}

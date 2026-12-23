@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-28T02:59:11.926594+00:00",
+  "verifier_sha256": "2fa3139a0fe145ae69b102e61b81a9e70e62007f734c51f733de58c662a45201",
+  "certificate_sha256": "e393f40b3986f8182aeb3f04639f411302b6a352257d2f685fdc3d534b868b83",
+  "prior_unique_hash_checks": 3894,
+  "tests": 18,
+  "configurations": 32,
+  "eligible_five_combinations": 1140837,
+  "independent_clique_states": 1617,
+  "main_holdout_used": false,
+  "scope": "Every graph, witness, five-set, maximum, support, denominator and capacity endpoint; intermediate independence-polynomial coefficients only checked on small fixtures."
+}

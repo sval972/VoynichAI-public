@@ -1,0 +1,17 @@
+{
+  "frozen_utc": "2026-10-02T03:47:12.750478+00:00",
+  "protocol": "experiments/E129_synthesis_protocol_v1.md",
+  "sha256": "d97ed2d31883d82066cd62603bf10ada8179d325e5c2edfc98ec4908e760cd00",
+  "inputs": {
+    "papers/boundary_prediction/v0.1/manuscript.md": "c60c0c9b3c7082a0ddcacf896cab81162c656b6b469ea20dde7786e1fdf3e800",
+    "papers/boundary_prediction/companions/arabic_v0.1.md": "cc726427dc050bcdd96b7e1fd1c582f89686f03a30d83b6de5f5a414cf894e30",
+    "results/E128/report_artifact_manifest.json": "0ba95cb5317f0ffcafa86be0ae0d1dda6926ec2ec9a29595c4fc9de391970b51",
+    "results/E128/v1/summary.json": "8e4dba210ae74fc3af2bc602d43cda1fb1805afc7a7e2329d937fc7adbbfa8fd",
+    "results/E128/v1/prospective_summary.png": "cb23e69539b21470bf7564267dd03d0e3c6bfcdc7e390fcf1b9968b99455f4e2",
+    "results/E128/v1/decision.json": "77ec5c2da8ef97036e8a852f7cca9f4f4f008a2c101d6095a2ceee24e03a14c3",
+    "results/E128/v1/exposure.json": "334bb15bfdd29a649461398bc77d991c914d4589db6b263ff203f6727f0b585a",
+    "results/E127/v1/evaluation_lock.json": "c249435d7d22b2e9f175591188393d3c1231ca217b38221192732f539d869d5a"
+  },
+  "prior_unique_hash_checks": 7542,
+  "new_text_exposure": false
+}

@@ -1,0 +1,49 @@
+{
+  "frozen_utc": "2026-10-15T06:38:01.034535+00:00",
+  "before_native_constructive_formal_family_check": true,
+  "bindings": {
+    "experiments/E614_NATIVE_FORMAL_FAMILY_CONSISTENCY_PROTOCOL.md": "a4389b82a89b0afcddf6e3e7672a06522f0c53fb49fad4c4f0655770f8fdaab5",
+    "src/statistics/positive_constraint_extension.py": "599e6a91df5bd252a819d7ad99a782e4d5e41eac2c524af953e4b5858f091156",
+    "tests/test_positive_constraint_extension.py": "9222243b3bc137c724634bc1b5e12f5b02fe08cc2fec9bd336969cbefa4fbd46",
+    "src/statistics/codeword_decodability.py": "4bdc9d6abfb10153d6bb2b241a83a68370cf964e8a417a9df3b3095d428ddd6a",
+    "tools/E569_product_automaton_oracle.py": "4fa9a069c7a51c44a07fdafb28d2e615cf2aff3a5087474fa9674edf2fd05142",
+    "results/E613/retention_validation.json": "ca9b7bfc072fe87bef599c6f9fea048b5a08ff5916fdd2dc2929efc109a1065d",
+    "data/metadata/E608_output_freeze.json": "12bcedc78b8949e7dcb9d4fd0e147ea4cefabc792ba471b4c6e49ddd2a6a2ead",
+    "data/metadata/E608_delayed_reference_freeze.json": "b7961cbb1dbb56b3405a3cb1251d9066ae8da815265d60f63be7d5924ff5aa65",
+    "results/E608/v1/independent_compact_native_UD_audit.json": "bfc4720f22c859078880605e12dd153ed0bf181a87286f8caa0b6a93258f157f",
+    "results/E608/v1/ordinary_delayed_reference_comparison_AUDIT_DERIVED.json": "eafc57eca5d41dfc11aef6aa4827678ff0b13e2ce737d38ad6b9f7c26b9701de",
+    "results/E608/v1/BASE/summary.json": "5362ba48543aab8fb590f7cc69106daa67ab424c60be5b7e1b6b0d1fdf985f9a",
+    "results/E608/v1/UD/summary.json": "4592b0201888170ed76ced44e7e2ad178b75eef5b7d8095177f044426ed931de",
+    "data/metadata/E605_output_freeze.json": "b7147957e1ac4b098a25b56015ccf40ce9375b84eebbd97466617cec31761fcc",
+    "results/E605/v1/models.json": "aef6641cf5b2027cfe8efc2bfdbef510ab61a813dcd4df865e84b3704b7d3aeb",
+    "results/E605/v1/questions.jsonl.gz": "6620c926626ec6486fb8f7d89290d358208ecd8185ed2812836c459ec4fd326f",
+    "results/E605/v1/summary.json": "2c79e454549ecfd584474d3d63224786a7ebec6cf53552839d8315dac166573e",
+    "results/E605/retention_validation.json": "0caf6ef0431fd507e4f7c498afc054960b1ada4e5b7128924848bdc65581f636",
+    "results/E601/v1/cases.jsonl.gz": "57b174e73786a84373b470075df22305d076a2ace7fc9a7f6be2fddb06c2c58a",
+    "results/E602/v1/cases.jsonl.gz": "381945fc79ff15a558d427648d6e36093e41434e4fc00888c82dcbd48635d574",
+    "results/E601/v1/all_target_projections_AUDIT_DERIVED.jsonl.gz": "4482cf0adda27cf703789a1e123557b3b2cccb925fed98366e5c8954bb543910",
+    "results/E602/v1/all_target_projections_AUDIT_DERIVED.jsonl.gz": "bc3b4965dbde906d8fa351f5c66928038685a18f99cb8492c28978f490969d32",
+    "results/E602/v1/proposals.json": "0c8fa579ac5dea13eb7ce0aa8b40adcc6ef5f7484fe0bd9aaf6dedddd8aa0430",
+    "tools/register_E614_formal_consistency.py": "ac6e5ff823e5eb83e89c8689c78d0d3ad2a2a0351e194a7db063dc98b486132d",
+    "tools/prepare_E614_formal_consistency.py": "9f100e7b2ab627a4b998c574e7d1fed06d6177ab5d41be4ef3f1379e0cfea288",
+    "tools/run_E614_formal_consistency.py": "0ec7e438dfdf3143a98b47ad7cddf640f2014f231d8df2200f136ba095e49df1",
+    "tools/freeze_E614_formal_consistency.py": "832cc674b41529c40e08d214f14e6789c9b830f5b2f820dbf75b1f1392614400",
+    "tools/verify_E614_formal_consistency.py": "e9180ad2616030bc4ee2bf1f675893a4724c9ea71efd2c687a9362606ad238b9"
+  },
+  "questions": 512,
+  "origin_refs": 538,
+  "fixtures": 12,
+  "max_seconds": 300,
+  "audit_seconds": 300,
+  "no_fresh_solver": true,
+  "positive_sources": [
+    "E601",
+    "E602_FRESH",
+    "E605",
+    "E608_BASE"
+  ],
+  "negative_sources": [
+    "E605",
+    "E608_BASE"
+  ]
+}

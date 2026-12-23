@@ -1,0 +1,96 @@
+{
+  "utc": "2026-10-19T13:11:21.152404+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 48,
+  "cases": [
+    "deflated-positive",
+    "stored-positive",
+    "data-descriptor-positive",
+    "unknown-extra-preserved",
+    "directory-not-RECORD-file",
+    "missing-exact-license-UNKNOWN",
+    "missing-code-path-not-repaired",
+    "traversal",
+    "absolute",
+    "empty-component",
+    "dot-component",
+    "colon",
+    "long-name",
+    "Unicode-name",
+    "casefold-collision",
+    "duplicate-name",
+    "symlink",
+    "ZIP64-extra-refused",
+    "Unicode-path-alias-extra-refused",
+    "multidisk-EOCD",
+    "multidisk-member",
+    "ZIP64-needed",
+    "reserved-needed",
+    "member-too-large",
+    "local-offset-overlap",
+    "encrypted",
+    "unsupported-flag",
+    "raw-backslash",
+    "raw-NUL",
+    "payload-CRC-corrupt",
+    "truncated",
+    "trailing-bytes",
+    "input-cap",
+    "compression-ratio-cap",
+    "aggregate-uncompressed-cap",
+    "RECORD-hash",
+    "RECORD-size",
+    "RECORD-missing",
+    "RECORD-duplicate",
+    "RECORD-self-fields",
+    "RECORD-algorithm",
+    "version-mismatch",
+    "duplicate-nameheader",
+    "wrong-tag",
+    "bad-license-UTF8",
+    "license-cap",
+    "missing-METADATA",
+    "missing-WHEEL"
+  ],
+  "actual_staged_driver_cases": [
+    {
+      "mode": "good",
+      "complete": true
+    },
+    {
+      "mode": "failed_worker",
+      "complete": false
+    },
+    {
+      "mode": "missing_result",
+      "complete": false
+    },
+    {
+      "mode": "timeout",
+      "complete": false
+    },
+    {
+      "mode": "deadline",
+      "complete": false
+    },
+    {
+      "mode": "corrupt_result",
+      "corruption_rejected": true
+    }
+  ],
+  "real_owned_process_controls": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "actual_reader_cases": [
+    "COMPLETE",
+    "PARTIAL",
+    "TRUNCATED",
+    "BAD_UTF8",
+    "BAD_SCALAR"
+  ],
+  "no_actual_source_wheel_parse": true,
+  "no_AST_code_review_execution_extraction_install_model_or_native": true
+}

@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-05T01:31:30.223040+00:00",
+  "protocol": "experiments/E289_unit_rule_removal_proposals_protocol.md",
+  "sha256": "9bc307ca43eb96fc7a3965bd8ea719b4fd52223a75cdbcf378f924a20b284175",
+  "code": {
+    "tools/E289_control_spec.py": "6d4dfd25bb1fa01b4e550c996530f2b84c1f02c6b66a8e9e9b696d83b8dd2bff",
+    "tools/run_E289_unit_rule_removal.py": "5e8f4f502eec435a31a29d55276d960c9645c46383a0a3b84343747209561e07",
+    "tools/register_E289_unit_rule_removal.py": "a3d1495c1717f51d23bf45b126df0fd567024f8433924346f5ac9bb0eeb6f365"
+  },
+  "inputs": {
+    "src/statistics/sparse_rule_expansion_counts.py": "1ffcc8bd19498a745898802dcc369b828c615bced8729830f548241c2390d083",
+    "src/statistics/sparse_spelling_rule_channel.py": "bb19adf22eb3cb2d818f4c89f78a5e8cb9fd04c8dea0cf15c72fdedda796f28c",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "results/E288/report_artifact_manifest.json": "445dd7d0687af7431f80e5299ac4c7a51fb3537b27a6c80670f470c896f87de6",
+    "results/E288/v1/validation.json": "1e2b65f7e3d053800b35a52beb78e2ecfbab52b30a8c10379a000dee270bd2b3",
+    "results/E280/v1/fold_lexicons.jsonl.gz": "832799ad8444a14261f653dd404a05752cf656e841d3b5894e023aef64a0ec75",
+    "results/E280/v1/candidate_rows.jsonl.gz": "0b5093afae28a3e641f6afcda1be69077c16ba3c2bb899fbf27f07989d6da250",
+    "results/E286/v1/fitted_models.jsonl.gz": "5b102747ac249593b58b3c8ecab42af0423784e0e5eb92cf8eed12f102e03e72",
+    "results/E284/v1/proposals.jsonl.gz": "3da9a4b7ab0f83d2e6eea569889104a28cbd2bf60d25cb497a69d2a114ea3d09",
+    "results/E267/v1/fold_models.jsonl.gz": "8639138f25a5857b6156c5cc3ed2e15a51e128386226f26dcb5bb6f706cbb4c1",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "before_new_proposals_or_assessment": true,
+  "conditional_intervention_not_cross_fitting": true,
+  "all148units_without_annotation_selection": true
+}

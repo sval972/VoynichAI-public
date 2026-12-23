@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-23T02:37:24.603652+00:00",
+  "before_implementation_or_source": true,
+  "primary_forecast": [
+    true,
+    true,
+    true
+  ],
+  "forecast_dependency_pretraining_informed": true,
+  "bindings": {
+    "data/metadata/E1060_API_source_history.json": "9e3955ef8ceb31746ec5d1dda3cd1c0cccd6cb8c9e6db6e7898eac88c33e99be",
+    "data/metadata/E1060_ID_source_history.json": "7e66b512d83b2839bd5f574f0c9054f9aef5865edcffd61de7898449d8f20ef5",
+    "data/metadata/E1060_input_spec.json": "8b2fbfde80302d34842f33cbadfaf53c20de5ec1bc541f016f2953eb1140eaf4",
+    "data/metadata/E1060_prior_source_review.json": "507b71be9feca7398e0eeffd2a929e658e230c825cdc4990557c6c9824551f09",
+    "experiments/E1057_VERSION_RECORD_METADATA_PROTOCOL.md": "aa06837ec5d57fddef4efc935607d18071fdf99aa36bc6fb00cdf776875fe2c1",
+    "experiments/E1060_OFFICIAL_METADATA_DATE_SEMANTICS_PROTOCOL.md": "6b6ff1ae1715fa8ce42f34488407f67a1b224bb4214fc6badd53a6d2b5af675d",
+    "reports/E1053_ORIGINAL_DELIVERY_PARTIAL_REPORT.md": "e4d6850cc3b70d21a01e86daea4df1b74f897c6c96fc11d3b56f0ff6194ac62c",
+    "reports/E1056_PDF_EMBEDDED_DIRECTORY_REPORT.md": "5f64efe6df2628a5a87ef2a8cb16e0ff9e7e52687087d0c6599257284ef81269",
+    "reports/E1057_VERSION_RECORD_METADATA_REPORT.md": "54a2ab58d22233d5cf9523fb3185659cef8d46591b5eeeb018b601229d9ddd92",
+    "reports/E838_KNOWN_PASTICHE_PDF_ACQUISITION_REPORT.md": "4497a986bece6377669c7c080d0fe0677a4fedce7aaece2c21a7ed871ebaa227",
+    "reports/E839_PASTICHE_OPENING_METHOD_REVIEW_REPORT.md": "be29831a51aa80afcd3c4f85abdf25be0457e5b8a7df2b1e9e1f1dfa3cacee44",
+    "reports/E845_FIXED_RUN_CONTEXT_REPORT.md": "3707b2a3545bd2685166efff18aeb87f452fddc838b32c30fe8d9ed556802795",
+    "reports/E845_RESEARCH_DECISION_NOTE.md": "e6fa52dda7c324cca52e95be95972cd460333f947aef5efe59e6ef6f0b585772",
+    "reports/E846_GENERATOR_COMPLETENESS_REVIEW_REPORT.md": "2d4b623f9dd6e90453a30782f41a5773f6dd847a831069a8ba1a16a85230500e",
+    "reports/LR003_TOPIC_AND_PASTICHE_ABSTRACT_SCREEN.md": "c38ff458642fab2c4d096eb4109d6a1a8a26ffd72613fa22e128691400ea586d",
+    "results/OP012/lookups/E1060_API_doc.json": "f94c6e2fdd76e88ab9b5ed66ba637636fa02216a7aba33079936fce356992a93",
+    "results/OP012/lookups/E1060_ID_doc.json": "7bd18775cd0cc374062a4fa0bb5c22ca2dd07654f9e5162fe84e1bb3f71b0369",
+    "tools/register_E1060_OP.py": "b515ed5d7f64b29de8c3cd641ac329c998e14d0bd6b759538bbf43cb7cb28944"
+  }
+}

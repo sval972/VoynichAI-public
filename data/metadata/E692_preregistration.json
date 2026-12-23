@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-15T22:11:57.516760+00:00",
+  "bindings": {
+    "experiments/E692_JOINT_KEY_WORD_SEGMENTATION_PROTOCOL.md": "49aec852cea91f227af6080418248e15b6310270f8adf94013dd2f032ab0e18f",
+    "tools/register_E692_joint_stream.py": "1ff9d9314d96f1cba306b42ac637471385072cc76141912650c287f37dfb969d",
+    "results/E691/report_artifact_manifest.json": "c7d7c65617700e2ffadcf8af2c1bd0dc2d345c0018c82f9fb2662cf5aac3f028",
+    "results/E690/report_artifact_manifest.json": "e4d460933236b6d7ef0809fd7be807d3ae7be465e73039f501a25fd4f9d06b18",
+    "results/E689/report_artifact_manifest.json": "59ef7f915c9301d58d8c9017e5305717f9701e538a7585acd1ef8a2e83ab49c7"
+  },
+  "before_joint_stream_key_and_segmentation_code": true,
+  "sourcefree_only": true,
+  "qualification_cases": 1024,
+  "seed": 692,
+  "max_nodes_per_question": 1000000,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E692_STOP_AFTER_CURRENT_QUESTION",
+  "no_native_or_known_source_transfer_in_this_stage": true
+}

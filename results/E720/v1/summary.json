@@ -1,0 +1,93 @@
+{
+  "label_rows": 17,
+  "distinct_label_spellings": 17,
+  "views": {
+    "IT_PLAIN": {
+      "target_loci": 1603,
+      "target_tokens": 14406,
+      "target_pages": 96,
+      "target_groups": 45,
+      "label_rows_with_any_hit": 6,
+      "distinct_label_spellings_with_any_hit": 6,
+      "regions": {
+        "OWN_PAGE": {
+          "label_rows_with_hit": 1,
+          "distinct_label_spellings_with_hit": 1,
+          "label_weighted_matching_occurrences": 1,
+          "unique_matching_target_occurrences": 1
+        },
+        "OTHER_FACE": {
+          "label_rows_with_hit": 2,
+          "distinct_label_spellings_with_hit": 2,
+          "label_weighted_matching_occurrences": 2,
+          "unique_matching_target_occurrences": 2
+        },
+        "OTHER_TRAIN": {
+          "label_rows_with_hit": 6,
+          "distinct_label_spellings_with_hit": 6,
+          "label_weighted_matching_occurrences": 108,
+          "unique_matching_target_occurrences": 108
+        }
+      }
+    },
+    "PAIRED_EQUAL": {
+      "target_loci": 438,
+      "target_tokens": 3392,
+      "target_pages": 82,
+      "target_groups": 43,
+      "label_rows_with_any_hit": 6,
+      "distinct_label_spellings_with_any_hit": 6,
+      "regions": {
+        "OWN_PAGE": {
+          "label_rows_with_hit": 0,
+          "distinct_label_spellings_with_hit": 0,
+          "label_weighted_matching_occurrences": 0,
+          "unique_matching_target_occurrences": 0
+        },
+        "OTHER_FACE": {
+          "label_rows_with_hit": 1,
+          "distinct_label_spellings_with_hit": 1,
+          "label_weighted_matching_occurrences": 1,
+          "unique_matching_target_occurrences": 1
+        },
+        "OTHER_TRAIN": {
+          "label_rows_with_hit": 6,
+          "distinct_label_spellings_with_hit": 6,
+          "label_weighted_matching_occurrences": 35,
+          "unique_matching_target_occurrences": 35
+        }
+      }
+    },
+    "ZL_PLAIN": {
+      "target_loci": 699,
+      "target_tokens": 5725,
+      "target_pages": 88,
+      "target_groups": 43,
+      "label_rows_with_any_hit": 6,
+      "distinct_label_spellings_with_any_hit": 6,
+      "regions": {
+        "OWN_PAGE": {
+          "label_rows_with_hit": 1,
+          "distinct_label_spellings_with_hit": 1,
+          "label_weighted_matching_occurrences": 1,
+          "unique_matching_target_occurrences": 1
+        },
+        "OTHER_FACE": {
+          "label_rows_with_hit": 2,
+          "distinct_label_spellings_with_hit": 2,
+          "label_weighted_matching_occurrences": 2,
+          "unique_matching_target_occurrences": 2
+        },
+        "OTHER_TRAIN": {
+          "label_rows_with_hit": 6,
+          "distinct_label_spellings_with_hit": 6,
+          "label_weighted_matching_occurrences": 59,
+          "unique_matching_target_occurrences": 59
+        }
+      }
+    }
+  },
+  "R1_all_own_page_paired": false,
+  "R2_all_anywhere_each_witness": false,
+  "uncertainty": "Literal source occurrences only; no independent samples, semantic or physical-name claim."
+}

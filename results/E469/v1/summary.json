@@ -1,0 +1,23 @@
+{
+  "status": "pass_execution",
+  "full_source_loci": 194,
+  "qualified": 99,
+  "panels": 8,
+  "physical_groups": 2,
+  "panel_distinct_lower_bounds": {
+    "f71r": 9,
+    "f71v": 8,
+    "f72r1": 7,
+    "f72r2": 18,
+    "f72r3": 12,
+    "f72v1": 22,
+    "f72v2": 13,
+    "f72v3": 9
+  },
+  "pooled_distinct_lower_bound": 93,
+  "P2": "SUPPORTED_PANEL_CONSTANT_MODELS_REFUTED",
+  "P3": "SUPPORTED_FIXED12_13_30_31_CAPACITIES_REFUTED",
+  "manual_views": 0,
+  "no_month_number_meaning_or_new_native_values": true,
+  "body_seconds": 0.17138229997362942
+}

@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "1ef73a092a45a9de3298b508244bbf830d5d6cf1c0718430ca366af2dc1c8b02",
+  "writer_sha256": "48aaaf62e2e426e5df1998e400b5f4edebfec5e55ebf854436e7e4ae0b6bc7e0",
+  "plain_language": true,
+  "failed_predictions_and_failed_audit_preserved": true,
+  "no_global_historical_or_native_claim": true
+}

@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "verifier_sha256": "f5bc96f04f416bedd177d0a3b4d4e538edb37f51b9a18a2313c01126ae4eea53",
+  "fixtures": 113,
+  "sourcefree_complete_and_surviving_mass_cases": 255,
+  "original_runs": 11347,
+  "original_adjacent_pairs": 47811,
+  "fitting_pair_references": 191244,
+  "previous_unique_observations": 317,
+  "exact_previous_canonical_candidate_checks": 6250,
+  "exact_contextual_target_prior_checks": 17110,
+  "target_cases": 500,
+  "all_run_barriers_fit_members_counts_previous_DFS_sources_channel_posteriors_context_marginals_target_evidences_modes_lengths_truths_RAW_comparisons_and_predictions_verified": true,
+  "all_probabilities_and_references_exact_float_NLLs_checked_within_1e_minus10": true,
+  "no_true_neighbor_or_target_input": true,
+  "no_native_or_calibrated_confidence_claim": true,
+  "prior_unique_hash_checks": 33324,
+  "seconds": 64.32279570000537
+}

@@ -1,0 +1,74 @@
+{
+  "utc": "2026-10-20T02:21:47.781233+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 35,
+  "cases": [
+    "hand_distinct_compatibility_vs_platform_triplets_preserved",
+    "same_triplet_families_also_valid",
+    "optional_platform_absent_stays_UNKNOWN",
+    "optional_service_pack_absent_stays_UNKNOWN",
+    "optional_product_type_absent_stays_UNKNOWN",
+    "optional_service_pack_major_absent_stays_UNKNOWN",
+    "required_major_missing_refuses",
+    "required_minor_missing_refuses",
+    "required_build_missing_refuses",
+    "required_platform_version_missing_refuses",
+    "bool_major",
+    "negative_build",
+    "huge_int",
+    "bad_sequence_length",
+    "sequence_bool",
+    "sequence_string_wrong",
+    "named_mismatch",
+    "optional_mismatch",
+    "unsupported_optional",
+    "oversize_string",
+    "nonscalar_string",
+    "PV_list_not_tuple",
+    "PV_wrong_length",
+    "PV_bool",
+    "PV_zero_major",
+    "PV_zero_build",
+    "API_unavailable_zero_calls_no_fallback",
+    "API_exception_preserved_exact_one_call",
+    "tools.E882_producer_onecall_no_repr_unknownattrs_or_builtin_file",
+    "tools.E882_reference_onecall_no_repr_unknownattrs_or_builtin_file",
+    "reference_iteration_bounded_even_if_len_lies",
+    "actual_owned_fake_API_pair_False",
+    "actual_owned_fake_API_pair_True",
+    "derived_API_summary_bound",
+    "summary_cap_refuses"
+  ],
+  "staged_failures": [
+    {
+      "variant": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "corrupt_receipt",
+      "rejected": true
+    }
+  ],
+  "actual_getwindowsversion_query_calls": 0,
+  "fake_providers_only": true,
+  "reused_E865_reader5_process3_gate10_NOTfresh": true,
+  "reused_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc"
+  },
+  "no_WMI_shell_sourcehelper_adapter_targetpackage_model_manuscript": true,
+  "all_owned_children_ended": true
+}

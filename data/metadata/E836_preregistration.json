@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-19T06:02:14.472842+00:00",
+  "before_implementation_or_request": true,
+  "url": "https://zenodo.org/api/records/23113674",
+  "source_record_URL": "https://zenodo.org/records/23113674",
+  "record_id": 23113674,
+  "expected_title": "Structural Decipherment Without Lexical Recovery: A Cross-Validated Morphological Analysis of the Voynich Manuscript",
+  "max_GETs": 1,
+  "byte_cap": 2097152,
+  "redirects": false,
+  "retries": false,
+  "followups": 0,
+  "expected_file_names": [
+    "Dominik_2026_Ensemble_Geometric_Persistence_HIV1_Env_Glycan_Shield.pdf",
+    "Voynich_Structural_Decipherment_Without_Lexical_Recovery_v1.0.docx"
+  ],
+  "no_file_or_description_or_paper_read_authorized": true,
+  "bindings": {
+    "experiments/E836_ZENODO_RECORD_IDENTITY_PROTOCOL.md": "eb17b7485a5e28b8595cce8b560246c17dabbc5c95722929c05a2a9746c6ba6e",
+    "tools/register_E836.py": "1df3ef9a22d51a85e1520761ed684825e09fb7c66df84fcd844acc3302380673",
+    "reports/LR152_RECENT_PRIMARY_RESEARCH_REPORT.md": "a654fdcc8eb5194adcf2fd9d23c315fca1fd331f0beb44cc20307ffbf35d8ebe",
+    "results/LR152/v1/independent_audit.json": "1994e5a7201b40ed2eecfdfac859eda2d4000fdd93fa041f9ee531e3e06f8539",
+    "results/LR152/report_artifact_manifest.json": "d8035c519bae883ac914e71a34721457f8348691919040958056faf27db342f0",
+    "literature/notes/LR152/00_return.json": "f50077a87e1eafe35fc592bbf52f234ea94ef37e329a2aab56407a96496846d6",
+    "literature/notes/LR152/history_reconciliation.json": "a96e9a84432f316fbb496937788bea90df1f202a0665d7c85ee3cd0a20ab2a95",
+    "literature/notes/LR152/observations.json": "3c9600ff501b9dd16d10097c3ee9f87ca27a9641ae37dedaaf2bb9c6e5c20386",
+    "logs/source_history_lookups/E836_api_v1.json": "03d14de3b8085becfcf4711d6b77009380d7dd95b783e89ef3ac0b3861fd6459",
+    "logs/source_history_lookups/E836_zenodo_lead_v1.json": "11394f9917bb389d42ec35d7e354a876fe8c0552313d42bd6556ff892965c121",
+    "data/metadata/E069_source_manifest.json": "62e0fdede0695cc00dd32cb6416f94647cf8e26804911c6d2e19f74e11e0ea71",
+    "reports/E069_SOURCE_READINESS_REPORT.md": "1fbb1d6d455937743771d60d2f3dee4e23d3912d856c3d7c14cfe79ff892850b",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "tools/E781_contract.py": "6ce302017eefc94ae60664e1de704070ea159bd96db91527cdd015f542c09123",
+    "tools/E781_reference.py": "fc64fdbff34ec18592867d5da072cfe88cd118f0d45e82c694a1e52041692184",
+    "logs/source_history_lookups/E836_manual_history_v1.json": "325a502194fe26e0260923f6cacf28c1c1476a68df8b786f8d7170f0e070c9a0"
+  }
+}

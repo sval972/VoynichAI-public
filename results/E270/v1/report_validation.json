@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "writer_sha256": "8c5b0bc3466dfcaae1a1feee7fd42b75f5db7e25feabbba403bf9f06b927d8c2",
+  "report_sha256": "01dae2e0bb6b6a971e322081791be2b9b59f57c021ea4c14c44feca5857e0674",
+  "all_registered_predictions_failed": true,
+  "all_100_originals_supported": true,
+  "all_67_changed_pairs_finite": true,
+  "extra_supervision_and_adaptive_limits_explicit": true,
+  "no_native_or_semantic_confidence_claim": true
+}

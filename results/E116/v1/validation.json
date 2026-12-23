@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T02:24:45.598526+00:00",
+  "verifier_sha256": "35ae513e9f1206a686295df8ddb4b42f378a7d88c0e6beba18079885cc9a9d38",
+  "fits": 64,
+  "predictions": 12288,
+  "probabilities": 36864,
+  "calibration_paragraphs": 500,
+  "calibration_chunks": 51024,
+  "calibration_windows": {
+    "INCLUSIVE": 12519,
+    "UNMARKED_PARAGRAPHS": 4930
+  },
+  "tests": 26,
+  "prior_unique_hash_checks": 6934,
+  "main_holdout_used": false,
+  "final_evaluation_closed": true
+}

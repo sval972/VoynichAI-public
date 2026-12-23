@@ -1,0 +1,20 @@
+from pathlib import Path
+run=Path('tools/run_E195_reader_error_attribution.py').read_text(encoding='utf-8-sig').replace('E195','E206').replace('E191','E198');run=run.replace("print(load(O/'summary.json'))","from tools.E206_context_attribution_helpers import comparisons\ndump(O/'context_comparisons.json',comparisons(s['groups']));print(load(O/'summary.json'))");Path('tools/run_E206_reader_error_attribution.py').write_text(run,encoding='utf8')
+verify=Path('tools/verify_E195_reader_error_attribution.py').read_text(encoding='utf-8-sig').replace('E195','E206').replace('E191','E198').replace("'Ran 18 tests'","'Ran 23 tests'").replace('fixture_tests=18','fixture_tests=23');anchor="prior=prior_checks();dump(O/'validation.json'"
+assert verify.count(anchor)==1
+extra='''# Reconstruct new exact comparisons from the independently aggregated group rows.
+def pooled(arm,mode,roles):
+ rows=[z for z in groups if z['arm']==arm and z['mode']==mode and z['role'] in roles]
+ assert rows and all(any(z['role']==r for z in rows) for r in roles)
+ return dict(arm=arm,mode=mode,roles=list(roles),lines=sum(z['lines'] for z in rows),reference_labels=sum(z['reference_labels'] for z in rows),predicted_labels=sum(z['predicted_labels'] for z in rows),edit_errors=sum(z['edit_errors'] for z in rows),ambiguous_alignments=sum(z['ambiguous_alignments'] for z in rows),operation_expectations={op:ratio(sum((Fraction(z['operation_expectations'][op]['numerator'],z['operation_expectations'][op]['denominator']) for z in rows),Fraction(0))) for op in ('match','substitute','delete','insert')})
+source_names=('fit01','fit02','fit03','fit04');totals=[pooled(a,m,source_names) for a in ('paired_near','mispaired_near','paired_wide','mispaired_wide') for m in ('greedy','beam32')];contrasts=[]
+def F(z):return Fraction(z['numerator'],z['denominator'])
+for name in source_names:
+ near=pooled('paired_near','beam32',(name,));wide=pooled('paired_wide','beam32',(name,));assert near['reference_labels']==wide['reference_labels'] and near['lines']==wide['lines'];contrasts.append(dict(source=name,near=near,wide=wide,wide_minus_near_operations={op:ratio(F(wide['operation_expectations'][op])-F(near['operation_expectations'][op])) for op in ('match','substitute','delete','insert')},wide_minus_near_predicted_labels=wide['predicted_labels']-near['predicted_labels'],deletion_reduction=F(wide['operation_expectations']['delete'])<F(near['operation_expectations']['delete']),emitted_label_increase=wide['predicted_labels']>near['predicted_labels']))
+wide=next(x for x in totals if x['arm']=='paired_wide' and x['mode']=='beam32');ops=wide['operation_expectations'];comparison=dict(pooled_all8configurations=totals,paired_beam_source_comparisons=contrasts,predicates=dict(deletion_reduction_each_source=all(x['deletion_reduction'] for x in contrasts),emitted_labels_increase_each_source=all(x['emitted_label_increase'] for x in contrasts),wide_pooled_omission_still_dominant=F(ops['delete'])>max(F(ops['substitute']),F(ops['insert']))),uniform_means_not_physical_posterior=True,adaptive_after_endpoint_metrics=True);assert load(O/'context_comparisons.json')==comparison
+old_records=[json.loads(t) for t in gzip.decompress(Path('results/E195/v1/attributions.jsonl.gz').read_bytes()).decode('utf8').splitlines()];oldnear=[{**z,'arm':z['arm'].replace('_pixel','_near',1)} for z in old_records if '_pixel' in z['arm']];newnear=[z for z in records if '_near' in z['arm']];assert len(oldnear)==len(newnear)==1024 and oldnear==newnear
+old_summary=load('results/E195/v1/attribution_summary.json')
+for key,values in expected.items():
+ old=[{**z,'arm':z['arm'].replace('_pixel','_near',1)} for z in old_summary[key] if '_pixel' in z['arm']];new=[z for z in values if '_near' in z['arm']];assert old==new
+'''
+verify=verify.replace(anchor,extra+"\n"+anchor).replace('all_rational_coverage_and_error_identities_exact=True,','all_rational_coverage_and_error_identities_exact=True,exact_E195_near_attribution_records=1024,all_near_summary_families_bit_exact=True,context_predicates_verified=3,');Path('tools/verify_E206_reader_error_attribution.py').write_text(verify,encoding='utf8')

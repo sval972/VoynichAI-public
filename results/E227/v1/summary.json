@@ -1,0 +1,20 @@
+{
+  "gates": {
+    "all_short_literal_oracles": true,
+    "order2_E215_exact": true,
+    "history_components_and_barriers": true,
+    "path_and_aggregated_stream_distinction": true,
+    "long_numeric_mass_exact": true,
+    "invalid_empty_boundary_fixtures": true
+  },
+  "joint_mathematical_qualification": true,
+  "cases": 5814,
+  "disabled": 1938,
+  "long": 12,
+  "positive_paths_enumerated": 103524,
+  "old_order2_fields_exact": 3876,
+  "uniform_order3_fields_exact": 1292,
+  "long_full_independent_lex_extrema_qualified": false,
+  "no_corpus_or_native": true,
+  "not_full_encoder_likelihood": true
+}

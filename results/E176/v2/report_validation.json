@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "fec9be5c839eca77dbc731f66497449210f0fc2c902ff6a2b375d8b7065904d8",
+  "timing_numeric_cells": 30,
+  "audit_numeric_cells": 10,
+  "rows": 11,
+  "stopped_execution_explained": true,
+  "source_free_scope_explicit": true
+}

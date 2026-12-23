@@ -1,0 +1,33 @@
+{
+  "frozen_utc": "2026-10-14T22:35:44.043819+00:00",
+  "before_route_wide_assignment_packaging": true,
+  "bindings": {
+    "experiments/E602_ROUTE_WIDE_WORD_ASSIGNMENT_PROTOCOL.md": "c61a1da60ea52fba754af8d31cadfac748cccf74df42cf3ac0aaa77d555d2279",
+    "src/statistics/surface_word_assignment_adapter.py": "bf3a0719a78d63ad9d63e66732c8139bc567843793ae6253aaf2df0ac7d447df",
+    "tests/test_surface_word_assignment_adapter.py": "4cb9a947fa29b27f63e7538ce759644cd13263bae4756acb3c547537a8a6c182",
+    "src/statistics/lazy_inverse_option_decision.py": "b14fcae234eb11aac8651631677ba029ea6434ed541bc1b7cc3b59abf7fc6b40",
+    "src/statistics/positive_option_capacity_adapter.py": "8ab244d2f2a55d6dbd42f237f8db6ba386913561f3bdfbd2726789ee0ceace44",
+    "results/E601/retention_validation.json": "d2d22f2f64cc4804264fe11a53661bb05aad1e95be6400645e967cdef2cb8165",
+    "results/E601/v1/cases.jsonl.gz": "57b174e73786a84373b470075df22305d076a2ace7fc9a7f6be2fddb06c2c58a",
+    "results/E601/v1/all_target_projections_AUDIT_DERIVED.jsonl.gz": "4482cf0adda27cf703789a1e123557b3b2cccb925fed98366e5c8954bb543910",
+    "results/E590/v1/lexica.json": "bf06d40cdc3f4eab33dbee8dcf62f7202d56cb3568e13a519ecfdc359472674d",
+    "results/E590/v1/alphabets.json": "95f41399a4a6413df273e1ebc31655a61d7cb2d75ee5acf52a8d48c53004bec0",
+    "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+    "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c",
+    "tools/register_E602_route_assignments.py": "025d722dd0988ed13e06ea01c129be9cb235f4a34a513fac7c22d9ba8e4ce860",
+    "tools/prepare_E602_route_assignments.py": "d80910bf2c11b9332f6b3973cb8ec2b18a0cb5643c2896165fcfacfdd7efae4f",
+    "tools/run_E602_route_assignments.py": "6dd143c8d6497d3934e993324b4a9b5f3929338a75a89580d7f6b7364d426507",
+    "tools/freeze_E602_route_assignments.py": "b96406bea01dbced3ea47840ceb0ccdb28a3be14e27e261e878c4ec0a97ccb55",
+    "tools/verify_E602_route_assignments.py": "13c2e021bcea4dcb66d0e691950f5e2055b28bf4ecf287bfd67b08c08dc7c6fa"
+  },
+  "origin_proposals": 10,
+  "expected_unique_proposals": 8,
+  "routes_per_proposal": 32,
+  "known_controls": 16,
+  "fixtures": 7,
+  "max_seconds": 1800,
+  "max_question_seconds": 15,
+  "max_nodes": 100000,
+  "max_states": 100000,
+  "no_new_native_or_protected_text": true
+}

@@ -1,0 +1,13 @@
+{
+  "utc": "2026-10-16T18:53:42.205658+00:00",
+  "status": "BUILT_PENDING_AUDIT",
+  "inherited_claims": 1204,
+  "new_claims": 47,
+  "total_claims": 1251,
+  "common_population": 526,
+  "plot_points": 6,
+  "matplotlib_version": "3.10.5",
+  "no_new_experiment": true,
+  "published": false,
+  "seconds": 0.7278751999838278
+}

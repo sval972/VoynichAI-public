@@ -1,0 +1,12 @@
+{
+  "candidates": 16,
+  "positive_controls": 4,
+  "outputs": 160,
+  "positive_replays": 32,
+  "primary_correctness_prediction_pass": true,
+  "annotation_gold": false,
+  "model_updates": 0,
+  "thresholds_selected": 0,
+  "CAL_native_FINAL_unselected_author_test_exposed": false,
+  "endpoint_unchanged": true
+}

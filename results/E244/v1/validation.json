@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "bfb638b1c20018b647b82a7d2155ed43a20e1482f8c78c763bfa6e6ff08c8f0c",
+  "fixtures": 69,
+  "independent_literal_forward_records": 128,
+  "qualified_graph_lex_replays": 128,
+  "independent_large_lex_extrema": false,
+  "normalized_rows": 1106,
+  "source_streams_roles_groups_metrics_gates_exact": true,
+  "prior_unique_hash_checks": 29747,
+  "seconds": 178.09573819999787
+}

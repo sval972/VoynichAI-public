@@ -1,0 +1,145 @@
+{
+  "status": "pass_execution",
+  "cases": 12,
+  "actual_controls": 12,
+  "prior_alternatives": 768,
+  "case_rows": [
+    {
+      "case": 0,
+      "source": "udhr-san.txt",
+      "arm": "FULL_SOURCE_DICTIONARY",
+      "actual_control": "ALL_WORDS_POSSIBLE_RELAXED",
+      "alternative_classes": {},
+      "alternative_keys": 0,
+      "source_words": 718,
+      "word_rows_checked": 718
+    },
+    {
+      "case": 1,
+      "source": "udhr-san.txt",
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "actual_control": "REJECTED_BY_COMPLETE_RELAXATION",
+      "alternative_classes": {},
+      "alternative_keys": 0,
+      "source_words": 718,
+      "word_rows_checked": 1
+    },
+    {
+      "case": 2,
+      "source": "udhr-san.txt",
+      "arm": "NEXT_SOURCE_DICTIONARY",
+      "actual_control": "REJECTED_BY_COMPLETE_RELAXATION",
+      "alternative_classes": {},
+      "alternative_keys": 0,
+      "source_words": 718,
+      "word_rows_checked": 1
+    },
+    {
+      "case": 3,
+      "source": "udhr-nep.txt",
+      "arm": "FULL_SOURCE_DICTIONARY",
+      "actual_control": "ALL_WORDS_POSSIBLE_RELAXED",
+      "alternative_classes": {},
+      "alternative_keys": 0,
+      "source_words": 752,
+      "word_rows_checked": 752
+    },
+    {
+      "case": 4,
+      "source": "udhr-nep.txt",
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "actual_control": "REJECTED_BY_COMPLETE_RELAXATION",
+      "alternative_classes": {},
+      "alternative_keys": 0,
+      "source_words": 752,
+      "word_rows_checked": 1
+    },
+    {
+      "case": 5,
+      "source": "udhr-nep.txt",
+      "arm": "NEXT_SOURCE_DICTIONARY",
+      "actual_control": "REJECTED_BY_COMPLETE_RELAXATION",
+      "alternative_classes": {},
+      "alternative_keys": 0,
+      "source_words": 752,
+      "word_rows_checked": 2
+    },
+    {
+      "case": 6,
+      "source": "udhr-hin.txt",
+      "arm": "FULL_SOURCE_DICTIONARY",
+      "actual_control": "ALL_WORDS_POSSIBLE_RELAXED",
+      "alternative_classes": {
+        "REJECTED_BY_COMPLETE_RELAXATION": 128
+      },
+      "alternative_keys": 128,
+      "source_words": 1178,
+      "word_rows_checked": 2384
+    },
+    {
+      "case": 7,
+      "source": "udhr-hin.txt",
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "actual_control": "REJECTED_BY_COMPLETE_RELAXATION",
+      "alternative_classes": {
+        "REJECTED_BY_COMPLETE_RELAXATION": 128
+      },
+      "alternative_keys": 128,
+      "source_words": 1178,
+      "word_rows_checked": 1207
+    },
+    {
+      "case": 8,
+      "source": "udhr-hin.txt",
+      "arm": "NEXT_SOURCE_DICTIONARY",
+      "actual_control": "REJECTED_BY_COMPLETE_RELAXATION",
+      "alternative_classes": {
+        "REJECTED_BY_COMPLETE_RELAXATION": 128
+      },
+      "alternative_keys": 128,
+      "source_words": 1178,
+      "word_rows_checked": 1193
+    },
+    {
+      "case": 9,
+      "source": "udhr-mar.txt",
+      "arm": "FULL_SOURCE_DICTIONARY",
+      "actual_control": "ALL_WORDS_POSSIBLE_RELAXED",
+      "alternative_classes": {
+        "REJECTED_BY_COMPLETE_RELAXATION": 128
+      },
+      "alternative_keys": 128,
+      "source_words": 904,
+      "word_rows_checked": 2952
+    },
+    {
+      "case": 10,
+      "source": "udhr-mar.txt",
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "actual_control": "REJECTED_BY_COMPLETE_RELAXATION",
+      "alternative_classes": {
+        "REJECTED_BY_COMPLETE_RELAXATION": 128
+      },
+      "alternative_keys": 128,
+      "source_words": 904,
+      "word_rows_checked": 2049
+    },
+    {
+      "case": 11,
+      "source": "udhr-mar.txt",
+      "arm": "NEXT_SOURCE_DICTIONARY",
+      "actual_control": "REJECTED_BY_COMPLETE_RELAXATION",
+      "alternative_classes": {
+        "REJECTED_BY_COMPLETE_RELAXATION": 128
+      },
+      "alternative_keys": 128,
+      "source_words": 904,
+      "word_rows_checked": 2049
+    }
+  ],
+  "word_rows_checked": 13309,
+  "P1": "SUPPORTED_ACTUAL_FULL_DICTIONARY_PARTIAL_NEVER_REJECTED",
+  "P2": "SUPPORTED_MISLEADING_DICTIONARY_ACTUAL_PARTIAL_REFUSED",
+  "P3": "SUPPORTED",
+  "body_seconds": 6.3942263999488205
+}

@@ -1,0 +1,30 @@
+{
+  "experiment": "E082",
+  "frozen_utc": "2026-09-25T00:59:21.166183+00:00",
+  "protocol": "experiments/E082_redistribution_protocol_v1.md",
+  "sha256": "21ab908567860a1cf5fb83db585f70d9f11cfa6a10b6aa9bf0c1c6cc6c30db86",
+  "prior_seal": "results/E081/report_artifact_manifest.json",
+  "prior_seal_sha256": "adb6702fa0130e51a04a0c74554ed73495788d096cda07e4b9ff8bed8f2f21b6",
+  "input_hashes": {
+    "src/models/bag_key_search_v3.py": "3b2c366ef60c0119b0cd7daac84eba940d547ade368b896813114f1cb10f189a",
+    "tools/key_search_worker_v3.py": "497ab7202054cf0f2030f57c1a6ce9b9f5ec20f2d017cb700bafcba42860ef83",
+    "tools/replay_bag_search_v3.py": "d45cc5c38caa46801dbed3e44f6484e382e4f6b28904428b59d25a364ebf6ee3",
+    "results/E076/v1/selected_keys.json": "f0f9a2e8509f52e33d5b465044d9b6ad032e5f1f3149d218c49cf7daf6cf686e",
+    "results/E071/v1/request_AR_LETTERS.json": "1a21d735d01092ed044fbb9881d4b8e712bdc8841ef0d56cbe2e06496519fec2",
+    "results/E071/v1/estimation_AR_LETTERS.jsonl.gz": "4de2b7bcf098dc7ef5208ea76ea7fad19792d152b71711c011c6ac49af84f2b5",
+    "results/E076/v1/request_U_AR_LETTERS.json": "34f336a05f738da8dc9a742ee5b57c3d4e0bbdf22df2f5a8bc84b621540b16c9",
+    "results/E076/v1/evaluation_AR_LETTERS.jsonl.gz": "b70ec6979a61c5f8ef974c5ff396bcee2d661d3e236be531e86f798a1b40b755",
+    "results/E071/v1/request_EN_LETTERS.json": "9b5210e06cc4b0be36cc0f1d58d45da717a5039a6b89fe7c1f7ab2294fe6ae8c",
+    "results/E071/v1/estimation_EN_LETTERS.jsonl.gz": "472e653c144043189e08e809ee189267dc200ee50118ee85acc351dc45aa8af4",
+    "results/E076/v1/request_U_EN_LETTERS.json": "f2a8987c8b354edbd7bd6b477f855c65adb40da9453a6629ce28aa6ff4e30b9a",
+    "results/E076/v1/evaluation_EN_LETTERS.jsonl.gz": "7782ac6b3074157f9a3a9427d987cb3a67617cf19d619adc4af6c661051eed46",
+    "results/E071/v1/request_HE_FINAL.json": "823af36e5c9932cf479a8355727b7131c6e47d1bc8436bfaec341999033aa344",
+    "results/E071/v1/estimation_HE_FINAL.jsonl.gz": "5acb83a5089a97809df4a31bde03cf7ed1670ffe325bfd3e84a7b7eccf6a5c8b",
+    "results/E076/v1/request_U_HE_FINAL.json": "b19b70d8ae00a6a483fcec3e8104db69d25352f00b8297bf171c5f632b728e9b",
+    "results/E076/v1/evaluation_HE_FINAL.jsonl.gz": "94a5c112be1803aeffe8f968a68ca1c2dce30f13a46baf3164617efa867cc0b4",
+    "results/E071/v1/request_LA_EXPANDED.json": "e6763a254411ae39dfd53371aad6767b253e925e26a6f7c82a53195cecfbe19c",
+    "results/E071/v1/estimation_LA_EXPANDED.jsonl.gz": "3dc226f1214aacc1d47617998dc6e14bf4b2b5b430eaf98bc22a3deb38cc219f",
+    "results/E076/v1/request_U_LA_EXPANDED.json": "75c188f607326e74f75eac6dabab38cf1d60d1cfdb55184dbf058c397d0a6d14",
+    "results/E076/v1/evaluation_LA_EXPANDED.jsonl.gz": "b37944efc7b9e32de9076973dc5a4c6f8f353b16cbf5a3122f59a92fbd21ce89"
+  }
+}

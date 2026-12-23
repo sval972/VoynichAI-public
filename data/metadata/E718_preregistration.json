@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-16T15:52:52.176346+00:00",
+  "bindings": {
+    "experiments/E718_HISTORICAL_CAPTION_RELATIONS_PROTOCOL.md": "60ae1c8b27df7c6e21ad3900c261e44e378c774fa2c0d1b6cc153e34064da382",
+    "tools/register_E718_caption_relations.py": "06db19fc73252daf4878a23d0b9dcb886ff222d7a2e58075b7b6dbee6b306c71",
+    "literature/raw/LR098/02_primary_records.json": "1da65149d515f527ff4b37df6210a42deffd4b8fb510aacf8378267e46619064",
+    "reports/LR098_CUCUMIS_PRIMARY_METHODS_REPORT.md": "02da8ae37e23a8614ae7f453b3485ed787a4da6db539e55eb3066868b1dabcb1",
+    "results/E716/v2/visual_observations.json": "bde5f2e9aee9d9ae9e683714ce4e000a6c30e0283a5a2d6335f1b35b52f608a4",
+    "reports/E717_BOUNDARY_MANUSCRIPT_UPDATE_REPORT.md": "377008737c9f45782e36f8607b131b11f183c27d5df1bba0920afd12da2bd2d1"
+  },
+  "source_exposed_before_registration": true,
+  "before_new_relation_annotation_or_counts": true,
+  "phase_seconds": 300,
+  "output_byte_cap": 16777216,
+  "network_requests": 0,
+  "image_views": 0,
+  "native_text": false
+}

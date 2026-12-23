@@ -1,0 +1,27 @@
+{
+  "bindings": {
+    "experiments/E1521_GRAMMAR_SPACING_READINESS_PROTOCOL.md": "5e9fafcf4af37f2941dd12e4ea9f422450bbff23cf5f9351348e690f19e8301c",
+    "reports/E1228_UNSPACED_LINE_NO_OPENING_REPORT.md": "27490a299cb5a5eb2e3ab344b34ec66d1e571da9ca1e0ebab15b8f415e5fb1e2",
+    "reports/E1238_COMPLETE_MASK_MAP_REPORT.md": "872f0548bec14862697567dad91585839f1d9af0bbaead16fb100748c87fb4e2",
+    "reports/E1495_COMPLETE_NORMAL_GRAMMAR_REPORT.md": "cba67a699352613d67c656488e1d7406ef3e57da9a58652a05c58ba8009b4e81",
+    "reports/E1496_ALPHABET_CONTROL_REPORT.md": "9ff2977a790c8a66726859a8416dc971ab94fead684d0f2bdf475720dd9f729a",
+    "reports/E1520_SHARED_PARENT_SERIAL_REPORT.md": "c7a3d0fc4cce0efce94856b4aebfbedd1f4e2ab188397de8abb36ea6551069a0"
+  },
+  "cost_budget": {
+    "K": 8,
+    "forecast_admission_seconds": 300,
+    "literal_length": 48,
+    "phases": [
+      "producer",
+      "auditor"
+    ],
+    "seconds_cap_per_phase": 120,
+    "seed": 1521000,
+    "strings": 50
+  },
+  "new_question": "Conditional probability of recorded bodyspaces, same frozen completeword laws; no spellingfailure rescue",
+  "preparation_limit": "E1521plusE1522readiness max2, thencontinue/park",
+  "sourcepayload_reads": 0,
+  "stage": "OWNED_READINESS_ONLY",
+  "study": "E1521"
+}

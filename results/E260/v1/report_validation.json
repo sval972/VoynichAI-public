@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "writer_sha256": "85ad7556c09dfcaeea158d11322e8f7ef0985575cab5731eacc23204c99eb6ce",
+  "report_sha256": "60918f9bf3052bb7a3398ea9dda8f9c1c32d1fbbb92c205c3be007c10ca41f51",
+  "registered_predictions": {
+    "both_closedset_winners_uniquely_English": true,
+    "both_chosen_readings_exact": true,
+    "all72_new_Latin_trials_conditional_stop": true
+  },
+  "new_trials": 72,
+  "reused_trials": 72,
+  "closedset_cases": 2,
+  "original_English_hashes_unchanged": true
+}

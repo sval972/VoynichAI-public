@@ -1,0 +1,9 @@
+{
+  "status": "pass_execution",
+  "body_seconds": 61.813000000081956,
+  "completed_cases": 141,
+  "artifact_bytes": 3929256,
+  "model_updates": 0,
+  "CPU_only": true,
+  "manual_views": 0
+}

@@ -1,0 +1,89 @@
+{
+  "independent_budget_audit": true,
+  "outcome": "WORD_BUDGET_JOINT_ADVANTAGE",
+  "line_identities": 2257,
+  "budget_mean_fits": 20,
+  "word_count_coefficients": 150,
+  "glyph_count_coefficients": 710,
+  "bootstrap_draws": 4000,
+  "max_kernel_difference": 1.1102230246251565e-15,
+  "max_count_log_difference": 1.4210854715202004e-14,
+  "max_gain_bits_difference": 1.9895196601282805e-13,
+  "absorption": [
+    {
+      "configuration": "ZL_EVA",
+      "fold": 0,
+      "steps": 72,
+      "max_remaining_mass": 7.249919534932457e-16,
+      "max_mass_residual": 2.220446049250313e-16
+    },
+    {
+      "configuration": "ZL_EVA",
+      "fold": 1,
+      "steps": 73,
+      "max_remaining_mass": 9.218881269831831e-16,
+      "max_mass_residual": 4.440892098500626e-16
+    },
+    {
+      "configuration": "ZL_EVA",
+      "fold": 2,
+      "steps": 74,
+      "max_remaining_mass": 8.534041296779145e-16,
+      "max_mass_residual": 4.440892098500626e-16
+    },
+    {
+      "configuration": "ZL_EVA",
+      "fold": 3,
+      "steps": 74,
+      "max_remaining_mass": 8.056946398236021e-16,
+      "max_mass_residual": 5.551115123125783e-16
+    },
+    {
+      "configuration": "ZL_EVA",
+      "fold": 4,
+      "steps": 74,
+      "max_remaining_mass": 6.946023036583411e-16,
+      "max_mass_residual": 5.551115123125783e-16
+    },
+    {
+      "configuration": "IT_EVA",
+      "fold": 0,
+      "steps": 70,
+      "max_remaining_mass": 8.314113225275451e-16,
+      "max_mass_residual": 3.3306690738754696e-16
+    },
+    {
+      "configuration": "IT_EVA",
+      "fold": 1,
+      "steps": 72,
+      "max_remaining_mass": 6.305218619725525e-16,
+      "max_mass_residual": 5.551115123125783e-16
+    },
+    {
+      "configuration": "IT_EVA",
+      "fold": 2,
+      "steps": 71,
+      "max_remaining_mass": 7.652035769236588e-16,
+      "max_mass_residual": 4.440892098500626e-16
+    },
+    {
+      "configuration": "IT_EVA",
+      "fold": 3,
+      "steps": 72,
+      "max_remaining_mass": 6.098969965719742e-16,
+      "max_mass_residual": 4.440892098500626e-16
+    },
+    {
+      "configuration": "IT_EVA",
+      "fold": 4,
+      "steps": 72,
+      "max_remaining_mass": 7.183066359205412e-16,
+      "max_mass_residual": 3.3306690738754696e-16
+    }
+  ],
+  "seconds": 16.42222850001417,
+  "new_budget_fits": true,
+  "new_character_fit": false,
+  "new_raw_source": false,
+  "protected_scope": false
+}

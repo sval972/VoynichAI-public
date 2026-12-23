@@ -1,0 +1,35 @@
+{
+  "status": "pass",
+  "emission_statistics_checked": 384,
+  "qualified_reference_gradients_checked": 64,
+  "geometry_cases_checked": 32,
+  "maximum_statistic_difference": 3.1086244689504383e-15,
+  "predictions": {
+    "D1": "PASS",
+    "D2": "SUPPORTED",
+    "D3": "SUPPORTED",
+    "D4": "SUPPORTED_PRIMED_SINGLE_FRAME_INSPECTION"
+  },
+  "diagnostic_ranges": {
+    "endpoint_source_mean_blank_probability": {
+      "minimum": 0.7843256068769014,
+      "maximum": 0.8453542302218683
+    },
+    "endpoint_source_white_max_logit_difference": {
+      "minimum": 6.380162239074707,
+      "maximum": 6.78015661239624
+    },
+    "endpoint_source_logit_gradient_norm_per_target": {
+      "minimum": 0.007973755280261317,
+      "maximum": 0.051821640006926545
+    },
+    "view_width_per_raw_codepoint": {
+      "minimum": 1.8990825688073394,
+      "maximum": 5.905882352941177
+    }
+  },
+  "one_primed_manual_graphic_view_and_exact_pixel_copy": true,
+  "independent_reading_not_verified": true,
+  "no_causal_attribution_new_fitting_or_protected_values": true,
+  "seconds": 4.474137400044128
+}

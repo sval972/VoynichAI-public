@@ -1,0 +1,38 @@
+{
+  "id": "E2257",
+  "source": "results/E008/v1/converted_loci.jsonl.gz",
+  "sha256": "b25d5ac56490cfa4645d89bf4ed66074f52ea0c6a8ad2d49cc8ca75be4a2bbd8",
+  "metadata": [
+    "data/metadata/folio_split.json",
+    "data/metadata/E005_development_folds.json"
+  ],
+  "meta_hashes": [
+    "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56"
+  ],
+  "bindings": {
+    "tools/run_local_conflict_chance.py": "5971cd79c4917bff9cf491ceb74f65b8189c5f49b5fe381732428422632d116b",
+    "tools/prepare_local_conflict_chance.py": "02d42a2b8e949c74dabc41e7c725545bc8e0ce63ff30b4aeb5fa8489575e94fe",
+    "tools/check_local_conflict_chance.py": "dbca7ce3f4271f838ca1e7d4064d85199ff078924cc2b70791499c21206dea3b",
+    "tests/test_local_conflict_chance.py": "2a1920f58a58b441d6cb50a7ee3ab0e6deb5f90d2bba60ba496f470730363a0c",
+    "src/statistics/local_conflict_chance.py": "752592405bd09f324bf474f6979a75538fd29b664db876d6f0f82a31f55d7aea",
+    "src/statistics/word_allocation.py": "0e6ad6164036b49b404860fb13055c8e7240564a0a7f137409f3c60ac043549e",
+    "tools/E1588.py": "b38c4bc8e7013c54548d404e51df274108e8491deae9ca0731c7c4b65627a529",
+    "tools/E1569_projection.py": "8db52c2c5a2ee2a07113ee9b887fc5a23409cec83e832447bbd8b6bf66ce7bcc",
+    "tools/profile_cell_runner.py": "a3de4977086eb8716ac90f8be34259e4e7fdd4f84bff4880962f90854aa2dcf4",
+    "data/metadata/20261123_LOCAL_PATH_CHANCE_history.json": "54639d6594b79a26ad1e3d5f0a6257fdc5ce878febf728a291ccfddb54b6db74",
+    "data/metadata/E2252_closure.json": "e675ea07515885b21c6b7c9c0286c1cef61a5ce18856aeb39dbffa97e387d3af",
+    "data/metadata/E2253_closure.json": "2bd5cec25daa8d5d5d9afc9472935469604a66c3f55ab6241d130895ae88021a",
+    "experiments/20261123_LOCAL_CONFLICT_CHANCE_DECISION.md": "af03c13264de5ee18028d57ba7b9c6abdb16896189f0484d27e15b021f43322f",
+    "experiments/E2257_LOCAL_CONFLICT_CHANCE_PROTOCOL.md": "7ab745d7848da81a215ba9c263843dd1c84089f34b89069ef93559027abafa0b",
+    "reports/RESEARCH_CYCLE24_REVIEW_20261123.md": "d339761f8c140edfa80d763e436150eb159727e8a6f76f50bd76fdff945fbbf3",
+    "results/preparation/20261123_local_conflict_chance/known.json": "028df99fbec970d4c2f1a1ad91553841b4966848757932cc95e2721ab933cf52",
+    "results/preparation/20261123_local_conflict_chance/rehearsal/output/auditor_receipt.json": "f74c732937865db579afe1cdf6d672c9d8522b6cbbc93b50728f5bd7457b58dc"
+  },
+  "out": "results/E2257",
+  "passes": {
+    "producer": 1,
+    "auditor": 1
+  },
+  "status": "FROZEN_READY"
+}

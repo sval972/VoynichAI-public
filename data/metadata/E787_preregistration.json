@@ -1,0 +1,43 @@
+{
+  "utc": "2026-10-17T10:19:57.311816+00:00",
+  "before_implementation_or_new_requests": true,
+  "queries": [
+    "title:stenographiesystem* AND mediatype:texts",
+    "creator:mentz AND mediatype:texts",
+    "title:korrespondenzbl* AND date:1912 AND mediatype:texts"
+  ],
+  "fields": [
+    "identifier",
+    "title",
+    "date",
+    "year",
+    "volume",
+    "creator",
+    "mediatype"
+  ],
+  "rows": 50,
+  "page": 1,
+  "sort": "identifier asc",
+  "max_items": 3,
+  "max_GETs": 6,
+  "byte_cap": 4194304,
+  "source_role": "Public catalogue and separate item metadata DEVELOPMENT only",
+  "prior_57_67_conflict_unresolved": true,
+  "prior_failed_routes_closed": true,
+  "bindings": {
+    "experiments/E787_MENTZ_ARCHIVE_LOCATOR_PROTOCOL.md": "38e5723654b120ad993870753e3a273e51c99dac6ce6efa33a41d54aef901a84",
+    "tools/register_E787.py": "aa66b77bd87f580fa964c455da4cb01ff8300503bb2065e4cd1784f4654d7754",
+    "results/E786/report_artifact_manifest.json": "b003446bbbf756c453b2e11c66db5629e13603492ba9f3c389915ce564f3d8ca",
+    "literature/notes/E786/observation_337.json": "d59638cde6e4b5c6459720e40aa7e615796eb177e7565bd33e92ea2a830ac84c",
+    "literature/notes/E786/reading_decision.json": "47ec575cafd31542c81c842ba31d55b26a6ba3fdb598afd09fe01c83857c1e33",
+    "reports/E756_JOHNEN_HISTORICAL_RULE_READING_REPORT.md": "cfc147771d906d66e08930be2341ca7fd9a8decc51191329844b543d859a4675",
+    "reports/LR115_MEDIEVAL_SHORTHAND_RULE_READINESS_REPORT.md": "56a7919171c8a7ecd1e6dc4cbbbd0c0a9acf217d9fa2de5c536492763b668098",
+    "reports/LR116_MENTZ_CITATION_DIGIT_REPORT.md": "6601561d38ed3463892b5ed9c1d9361980c110a22123a0801403a19b39daf705",
+    "reports/LR117_MENTZ_INSTITUTIONAL_HOLDING_REPORT.md": "37646bd36a02c0bd404c2cd4c96e1322280fed79679bae7463748f7b620c500f",
+    "tools/E781_contract.py": "6ce302017eefc94ae60664e1de704070ea159bd96db91527cdd015f542c09123",
+    "tools/E781_reference.py": "fc64fdbff34ec18592867d5da072cfe88cd118f0d45e82c694a1e52041692184",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

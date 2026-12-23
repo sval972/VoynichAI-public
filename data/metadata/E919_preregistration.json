@@ -1,0 +1,49 @@
+{
+  "utc": "2026-10-21T02:03:31.213272+00:00",
+  "protocol_path": "experiments/E919_ANNOTATION_METHODS_PAGES_PROTOCOL.md",
+  "URL": "https://diuf.unifr.ch/main/hisdoc/sites/diuf.unifr.ch.main.hisdoc/files/uploads/hisdoc2.0-publications/2016-icfhr-divahisdb.pdf",
+  "known_source_SHA256": null,
+  "source_path": "data/raw/external_methods/E919/entity.bin",
+  "fixed_PDF_pages": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "DPI": 144,
+  "max_entity_bytes": 16777216,
+  "max_compressed_bytes": 25165824,
+  "max_RGB_bytes": 41943040,
+  "scope_storage_cap": 134217728,
+  "max_literal_words": 25,
+  "prediction": "Four complete pages with HIGH literal datasetidentity and HIGH explicit nonUNKNOWN annotation definition",
+  "before_implementation_request_or_views": true,
+  "manual_prior_review": [
+    "E914",
+    "E915",
+    "E913",
+    "E917",
+    "E918",
+    "E912",
+    "H012"
+  ],
+  "bindings": {
+    "experiments/E919_ANNOTATION_METHODS_PAGES_PROTOCOL.md": "decb18174297a5f8a48ac477fd51b2e23d53c22cb07899493f972e244277cf0b",
+    "experiments/E919_design_brief.md": "29a2f0d8a3228bdda6f5cb6b1c3fc3029df75ffe47fb46a1fbb7fe84657d9a2a",
+    "tools/register_E919.py": "dfb2bedb9e61091315f8d9fb7840a7e950508ebef8e94d68b5a6b261dd934c33",
+    "tools/prepare_E919_methods_history_OP.py": "98c10ecf794a2ffd023715b689b9884a94e543674a4cea23517fe2186f51620d",
+    "data/metadata/E919_methods_history_preparation.json": "401a6cdb117eb75385900cafac727f903b6509dfbddedf1ead9e3b39ecee3625",
+    "data/metadata/E919_methods_PDF_history.json": "fda635af2d023f60172fe211e73aa649107692a41fbd7a0e5c03ef8d09f20af4",
+    "reports/E914_INSTITUTIONAL_POINTER_REPORT.md": "409d1b4463aebc7d40e8ab61bb9478c5cd7ebe8d67192d7e050885ecb2da1f08",
+    "reports/E915_NAMED_WEBSITE_ANCHOR_REPORT.md": "a3febf7a894bbd85464688be6023cb897f1af3cc00477ffde61c2efd75a122d9",
+    "reports/E913_ANNOTATION_ROUTE_REPORT.md": "4e3bff23e3b5c8acb76a93144df79ba61d8977e1dd4fe3cae29f7a6029532ffa",
+    "reports/E917_PUBLISHER_RECORD_PARTIAL_REPORT.md": "f015ea6a7dd97264a5fd76064277db7dc06f8420ec54aa38c61e6e559ec93773",
+    "results/E918/v1/independent_audit.json": "f6a893c677792c6c75e548303640ff30cd89db512ca0d9bf1e71e8e02ebfa10d",
+    "results/E918/report_artifact_manifest.json": "836fda9a7a9d468a5e7beb70ecd0872f65c9ed5799abe0b5961048e7feb058d9",
+    "logs/resume_20261019_checkpoint_134.json": "e2ee6381633ce926e5d37494b06c9262c310297fd67715d2c242543b1574ce43",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

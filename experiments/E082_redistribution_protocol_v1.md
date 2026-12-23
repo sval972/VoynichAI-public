@@ -1,0 +1,16 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E082 - Equal-budget character redistribution stress test, v1
+
+Registered2026-09-24 before control generation. Adaptive synthetic stress test on already exposed E071/E076 passages, not a new natural-text holdout or calibrated rejection benchmark. No native data, language identification or acceptance threshold selection.
+
+Four views: AR_LETTERS, EN_LETTERS, HE_FINAL, LA_EXPANDED. Two controls each, indexed0 and1. For estimation, concatenate E071's3,000 ciphertext words in source order, shuffle a list of character-position indices with random.Random(82000+100*view_index+control_index), and refill original word-length slots. Preserve every character count, word length, slot identity and order of slots; per-word repetition patterns and distinct-bag count are not preserved. Save the full character permutation and generated words without plaintext-target fields. Do not discard any generated sample based on score or appearance.
+
+Rebuild occurrence bag counts canonically. Alphabet, fitting dictionary, radix base and50,000-step settings remain E076 U. Reconstruct all four original starts from occurrence totals and assert equality to E076; type weights are1. Use unchanged v3 optimizer and seeds, no partition. Eight requests x four starts =32 starts,1.6million proposals. This matches each natural E076 U view's per-control budget, not an equal total pooled budget across two controls. Select each control's best type score, ties lower start. Reused proposal seeds create dependence; no independent-replicate significance claim.
+
+Freeze eight selected keys and all source/request/output hashes before generating synthetic evaluation. Evaluation uses the already exposed E0762,000-word interval and separate seeds83000+100*view_index+control_index, again shuffling all characters into unchanged lengths. This is a fresh deterministic transformation of exposed text, not unseen natural text. Natural references retain the fixed E076 selected key. The inherited source permutation is not a semantic truth key for redistributed text; no target-word accuracy is assigned to null slots.
+
+For every new start and each fixed natural reference, report estimation and evaluation metrics on its control's redistributed text and on the corresponding original natural text. Metrics: token count, distinct bag count, occurrence hits, type hits, unique-candidate hits, ambiguous hits and frequency outputs. Denominators must accompany hit fractions, because redistribution changes bag counts. Natural-target accuracy may be recorded only for original natural rows. Pooling across keys or controls must not be used to choose a rejection threshold. Report all eight selected comparisons, not only separated examples.
+
+Independent verification reproduces permutations, total counts/length slots, request initialization, source selection and all dictionary metrics with character-count vectors. Replay every search proposal/greedy step using the existing independent string-bag implementation, with checkpoints per job. Tests cover multiset preservation, deterministic seeds, changed bags, absence of target fields and independent metric counters. Preserve earlier artifacts and all controls.
+

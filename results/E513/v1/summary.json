@@ -1,0 +1,15 @@
+{
+  "status": "pass_execution",
+  "word_count": 718,
+  "marker_words": 4,
+  "all_bracketed": false,
+  "source_marker_indices": [
+    500,
+    521,
+    540,
+    679
+  ],
+  "closed_text_values": 0,
+  "old_results_unchanged": true,
+  "not_full_translation_identifiability_claim": true
+}

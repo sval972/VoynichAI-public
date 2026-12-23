@@ -1,0 +1,13 @@
+# E115 Frozen Arabic electronic-text views and source roles
+
+Registered 2026-10-01 before lexical statistics. Scope: qualified primary Canon0.4.0 electronic medical prose. Literal editorial conventions remain unknown. The source and all exclusions are retained; this is not a historically pristine control.
+
+Book roles: hash each explicit book path with SHA256 of E115-book-role-v1|PATH, sort ascending, first three FIT, fourth CALIBRATION, fifth EVALUATION. Build lexical records only for FIT. Previously exposed global structural counts are logged; no calibration/evaluation lexical aggregate may enter this preparation report.
+
+Eligible source records are p elements only. Exclude any paragraph containing explicit choice/sic/corr from both views; retain add content with a paragraph uncertainty flag. Two views: INCLUSIVE retains all otherwise eligible paragraph content; UNMARKED_PARAGRAPHS additionally requires E113's bracket/annotation-free rule. The latter is a sensitivity subset, not representative text.
+
+Tokenization: source whitespace chunks (Python Unicode regex \S+), preserving paragraph and chunk spans. Strip only edge Unicode punctuation categories P* and literal < >; retain content, original delimiters and uncertainty flags. Internal punctuation, digits, Latin letters or unsupported symbols make the whole chunk ineligible and break a run. No joining across invalid chunks or paragraph boundaries. Apply Unicode NFC to the trimmed core; remove only vowel marks U064B–U0652 and U0670. Preserve distinct alef/hamza forms, ta marbuta, maqsura and wasla; do not perform compatibility normalization or letter folding. Freeze exact permitted letters in registration: ءآأؤإئابتثجحخدذرزسشصضطظعغفقكلمنهويىةٱ. Tatweel and unsupported combining marks are ineligible. No line-break or hyphen repairs.
+
+Record every FIT paragraph/chunk, original source path/hash/spans, raw core, NFC core, removed mark positions in NFC (not original byte positions), exclusion reasons and enclosing paragraph uncertainty. Mark words as electronic tokens, not certified authorial originals. Build nonoverlapping four-word windows within consecutive eligible chunk runs. IDs and group paths retain source provenance.
+
+Tests cover hamza NFC, vowel deletion, punctuation edges/internal symbols, foreign/digit breaks, bracket flags, invalid chunks preventing adjacency, source spans, empty core and book hashing. Independent verification must reconstruct FIT selection, normalization and windows from raw XML paragraph fragments. Report FIT counts/budget availability only. No model or native text; CALIBRATION/EVALUATION remain closed. Source books are one author's work, not independent languages/authors.

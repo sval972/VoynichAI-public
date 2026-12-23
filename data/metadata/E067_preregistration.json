@@ -1,0 +1,15 @@
+{
+  "experiment": "E067",
+  "frozen_utc": "2026-09-24T23:04:16.047797+00:00",
+  "protocol": "experiments/E067_prefix_lineage_protocol_v1.md",
+  "sha256": "f6aad9606d2d5a37d1dea9bfe25d2cc71329f9c3f6859e8ff481eaaef21dec25",
+  "prior_seal": "results/E066/report_artifact_manifest.json",
+  "prior_seal_sha256": "fead788d8fd613d87b4c11da9c0f3aa2a4d2daccc5d3fa62820e65fb02e2f0f3",
+  "input_hashes": {
+    "results/E026/v1/manifest.json": "0ba55a0ad3fac8d94786b02e462e3494c729056a50964abd37e2209f181405e1",
+    "results/E028/v1/manifest.json": "2c30fb29fe88aa160a6209886b64190f6c121591b66aa9d05201e43400190d8f",
+    "results/E041/report_artifact_manifest.json": "2205c11c4732b4ed9d48a0ca4a7ab71b1f6085c5ce8740815a8ae5ffd211322d",
+    "experiments/E029_design_brief.md": "76cbd7d1eee46dfda296bd42487cfcb30ae86c60ce87fd3f85b858dd3bb19bb4"
+  },
+  "main_holdout_used": false
+}

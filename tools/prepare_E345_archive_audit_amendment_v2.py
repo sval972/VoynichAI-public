@@ -1,0 +1,22 @@
+"""Write a narrow archival-key correction without replacing original sources."""
+from pathlib import Path
+from datetime import datetime,timezone
+import sys,ast
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers import registration_commit
+guard='logs/storage_resume_2026_10_03/E345_independent_general_alphabet_math_v1_guard.json';g=load(guard);assert g['worker_returncode']==1 and not g['stop_reason'] and not g['storage_events']
+assert not Path('results/E345/math_v1/validation.json').exists() and not Path('results/E345/v1').exists()
+original='tools/verify_E345_general_alphabet_qualification.py';new='tools/verify_E345_general_alphabet_qualification_v2.py';assert not Path(new).exists();source=Path(original).read_text(encoding='utf-8');old="C.tree(p['stop_positions'],e['stop_positions']);C.tree(p['stop_positions'],d['stop_positions'])";assert source.count(old)==1
+source=source.replace(old,"assert set(p['stop_positions'])=={str(i) for i in range(len(x)+1)};positions={int(k):v for k,v in p['stop_positions'].items()};C.tree(positions,e['stop_positions']);C.tree(positions,d['stop_positions'])")
+binding="T=time.perf_counter();reg=load('data/metadata/E345_preregistration.json')";assert source.count(binding)==1
+extra="amend=load('data/metadata/E345_archive_audit_amendment_v2.json')\nfor p,h in amend['bindings'].items():assert sha(p)==h,p\n"
+source=source.replace(binding,extra+binding);ast.parse(source);Path(new).write_text(source,encoding='utf-8')
+original_producer='tools/run_E345_natural_MAP_contrast.py';new_producer='tools/run_E345_natural_MAP_contrast_v2.py';assert not Path(new_producer).exists();source=Path(original_producer).read_text(encoding='utf-8');assert source.count('E345_independent_general_alphabet_math_v1')==1;source=source.replace('E345_independent_general_alphabet_math_v1','E345_independent_general_alphabet_math_v2').replace(binding,extra+binding);ast.parse(source);Path(new_producer).write_text(source,encoding='utf-8')
+note=Path('experiments/E345_archive_audit_amendment_v2.md');assert not note.exists();note.write_text('''# E345 archival-key audit amendment v2
+
+Original qualification producer passes eight fixtures and saves72 cases/288 updates. Original independent audit stops at the first STOP-position dictionary comparison: JSON object keys are strings, while the exact/Decimal reference uses integer input positions. This is an archival comparison defect, not a demonstrated model discrepancy or physical fault. The original sources, registration, outputs, traceback and closed nonzero guard remain unchanged. No natural fitting or aggregate has run.
+
+The new auditor requires exactly the string keys0 through inputlength, converts only this named STOP-position field to integers, and retains identical probability/count/objective tolerances, expected cases/updates, priors and predictions. No generic key coercion or reference change. It checks the original registration plus this amendment's hashes, audits the original saved outputs, and writes the previously absent validation after passing. A new producer entry point requires the successful v2 audit guard; its fitting/scoring code is otherwise byte-identical. Original failed v1 guard is retained, not represented as PASS. The existing natural independent auditor is unchanged. No new producer arithmetic or parameter/split rescue.
+''',encoding='utf-8')
+bindings={p:sha(p) for p in (original,original_producer,new,new_producer,'data/metadata/E345_preregistration.json',guard,'logs/storage_resume_2026_10_03/E345_independent_general_alphabet_math_v1.log','results/E345/math_v1/cases.jsonl.gz','results/E345/math_v1/histories.json',note.as_posix())};out=Path('data/metadata/E345_archive_audit_amendment_v2.json');assert not out.exists();dump(out,dict(frozen_utc=datetime.now(timezone.utc).isoformat(),bindings=bindings,before_natural_fit_or_aggregate=True,no_tolerance_or_scientific_change=True,original_nonzero_guard_preserved=True));registration_commit('E345_audit_v2',[new,new_producer,note.as_posix(),out.as_posix(),'tools/prepare_E345_archive_audit_amendment_v2.py',guard,'logs/storage_resume_2026_10_03/E345_independent_general_alphabet_math_v1.log','logs/E345_registration_preflight_failure.md'],'Preserve E345 failed archive-key audit and freeze narrow integer-key repair');print('E345 v2 archival comparison correction frozen; natural data remains unopened')

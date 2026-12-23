@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-22T21:43:04.397300+00:00",
+  "status": "REGISTERED",
+  "primary_forecast": true,
+  "secondary_forecast": true,
+  "adaptive_followup": true,
+  "known_from_previous_aggregate_repetition_SS": 92,
+  "source_decomposition_runs": 0,
+  "bindings": {
+    "experiments/E1049_CROSSED_GROUP_VARIATION_PROTOCOL.md": "306d7d6f940a3a490a052d454f185e15e4082311b7278aad4f30d63c2865fdba",
+    "tools/register_E1049_OP.py": "7cdba4e8df572d4e33b184e7651b1bb78450a146ae10c25bb9d389528cf98709",
+    "data/metadata/E1049_input_spec.json": "e62ef1392ea43aa0d2ec8971603c955f51f2ba0c0344efd8a5d4f82f5f7cf45a",
+    "data/metadata/E1048_input_spec.json": "285238c7722d7ad353eac98ad52a04c220f1ac4596a3672bb4e1af018040edbc",
+    "reports/E1048_SIGNAL_AND_VARIATION_ADDENDUM.md": "1164aeb95f5858a5ef25bd3e963b5d964d89d9047264a69a9dcc89092709d253",
+    "results/E1048/report_artifact_manifest.json": "050e94cd3f9edcb8bafb71c36c4028a83bd81325d945792ba3c8da63c75fe079",
+    "results/E1048/v1/run/A_source.jsonl.gz": "fd2af77f8ab89f034c1a8e681889f122719ce342e436b71c4c3fe1fa9d6f7781",
+    "results/E1048/v1/run/A_source.jsonl_receipt.json": "cd5ea3223f438e14be82c3593dc594964a31e80109b4a0c0901a6060041d7d51",
+    "results/E1048/v1/run/B_source.jsonl.gz": "fd2af77f8ab89f034c1a8e681889f122719ce342e436b71c4c3fe1fa9d6f7781",
+    "results/E1048/v1/run/B_source.jsonl_receipt.json": "cd5ea3223f438e14be82c3593dc594964a31e80109b4a0c0901a6060041d7d51"
+  }
+}

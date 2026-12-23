@@ -1,0 +1,8 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import local,write,sha,now
+assert not local('data/metadata/E1058_preregistration.json').exists()and not local('data/metadata/E1058_input_spec.json').exists()
+write('data/metadata/E1058_registration_failure_note.json',dict(utc=now(),stage='register_E1058_OP.py',error_class='KeyError',missing_key='results/E007/v1/ZL_strict-v1.json',preregistration_and_spec_not_created=True,new_scientific_analysis_started=False,reason='Legacy E007 outer seal binds results.json, whose artifacts field binds the six view files; direct outer-seal lookup was incorrect.',original_code_SHA256=sha('tools/register_E1058_OP.py'),exact_original_tool_return_not_claimed=True))
+text=local('tools/register_E1058_OP.py').read_text(encoding='utf8');text=text.replace("for p in sources:assert sha(p)==seal['hashes'][p]and local(p).stat().st_size<=4*2**20","assert sha('results/E007/v1/results.json')==seal['hashes']['results/E007/v1/results.json'];inner=read('results/E007/v1/results.json')\nfor p in sources:assert sha(p)==inner['artifacts'][Path(p).name]and local(p).stat().st_size<=4*2**20")
+text=text.replace("pins=sources+review+", "pins=sources+review+['results/E007/v1/results.json','tools/prepare_E1058_registration_v2_OP.py','tools/register_E1058_v2_OP.py','data/metadata/E1058_registration_failure_note.json']+");local('tools/register_E1058_v2_OP.py').open('x',encoding='utf8',newline='\n').write(text);print('E1058 original preregistration failure preserved; v2 checks the exact legacy seal chain.')

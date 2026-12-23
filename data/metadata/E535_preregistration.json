@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-14T08:15:29.698968+00:00",
+  "bindings": {
+    "experiments/E535_CLOSED_LEXICON_STRUCTURAL_CERTIFICATE_PROTOCOL.md": "cd7e395e053253cafba7dd011e5aac3047d1d01efb546cfc75b4acb17f429000",
+    "src/statistics/closed_lexicon_refinement.py": "4202922763bc29a3873a731df300ea630ccb42565d0196614a7258bed1a73b9c",
+    "tests/test_closed_lexicon_refinement.py": "bd78272dc3d62681599398df6a4524552ffe9000c16ee834c0eab848ad005a2a",
+    "tools/run_E535_certificate.py": "c76769c2d338a499c2b797f57b19e329f38ce7be04b42fdbc2c7aa1e9c939a8b",
+    "tools/verify_E535_certificate.py": "45b1c412cc08309d602d5e1a6a030fec645ab2c247efd43a471d64ab82d4638c",
+    "tools/register_E535_certificate.py": "65fcd1d8f9e24d326ef42f1f695844a13d90ce3cd49c90d1394ffa9cdc3ab6fd",
+    "results/E534/retention_validation.json": "f97efcbc7c111c142bbf115692fa9559c56901f37372e22c54a30f8cc636b058",
+    "results/E534/v1/independent_full_fixed_unit_audit.json": "44196681666acb49a5171c5c9fcb0c809afdac45dd6a9654f3eaf910836dd44e",
+    "data/metadata/E534_output_binding_v1.json": "051424160944095d6f35defd7b2e7c7bde943cf2484d2fb3bc52b33dbf930da1",
+    "results/E534/v1/CANONICAL_solver_input.json": "270d7bc31148df127c7da728134e75be48aff4f9a4f07fe6b0a62c7b08ca9af5",
+    "results/E534/v1/CANONICAL_adapter_bridge.json": "d5b6018ba5c77fbb7b9cd1ac8b304fcef7918de7d4718b3c813e99d281cdccb8",
+    "results/E534/v1/CANONICAL_decoded_raw_unit_keys.json": "6b4598077a7e9a9e473ebb18a0f6c6d3eb9ce0adbb491d151e9d1f94af099fae",
+    "results/E534/v1/HASH_00_solver_input.json": "d8a85d481434b5b8809f8ec84a776827b2068e548069ea04bc8136e150f17e80",
+    "results/E534/v1/HASH_00_adapter_bridge.json": "252a08959c30fa526d50ea7ff972cd93ee096c5eaa3617a8b47b4a03275562dc",
+    "results/E534/v1/HASH_00_decoded_raw_unit_keys.json": "6b4598077a7e9a9e473ebb18a0f6c6d3eb9ce0adbb491d151e9d1f94af099fae",
+    "results/E534/v1/HASH_01_solver_input.json": "20761e6ea9d26717b4901151639ce02e38adf85f72557c3b69521a1ad92eeb19",
+    "results/E534/v1/HASH_01_adapter_bridge.json": "dd1087952affa3ea14a2997f0c597df8e03d0f4a96c81eb635096f74c1ee9cbc",
+    "results/E534/v1/HASH_01_decoded_raw_unit_keys.json": "6b4598077a7e9a9e473ebb18a0f6c6d3eb9ce0adbb491d151e9d1f94af099fae",
+    "results/E534/v1/HASH_02_solver_input.json": "b527611897253dcab8923d382c32553410bd883ece044d99994bf52006785da9",
+    "results/E534/v1/HASH_02_adapter_bridge.json": "eef774a7a75ab01e463fb333743c107f95ab0fa888fd112f22a14608343cb757",
+    "results/E534/v1/HASH_02_decoded_raw_unit_keys.json": "6b4598077a7e9a9e473ebb18a0f6c6d3eb9ce0adbb491d151e9d1f94af099fae"
+  },
+  "permutation_cap": 10000,
+  "toy_cases": 15332,
+  "no_native_or_new_source": true
+}

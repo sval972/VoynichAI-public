@@ -1,0 +1,20 @@
+{
+  "experiment": "E068",
+  "frozen_utc": "2026-09-24T23:14:43.076471+00:00",
+  "protocol": "experiments/E068_prefix_ablation_protocol_v1.md",
+  "sha256": "109400df1ff7dcb95242f1cdde075ce0e791f569f0712de7fc7d4f933378c953",
+  "prior_seal": "results/E067/report_artifact_manifest.json",
+  "prior_seal_sha256": "64162cc9eb8e9c7644ec9e741120edebbfdb8efaec7441a6147fff39b9d03a76",
+  "input_hashes": {
+    "results/E026/v1/manifest.json": "0ba55a0ad3fac8d94786b02e462e3494c729056a50964abd37e2209f181405e1",
+    "results/E027/v1/statistics.json": "b3332bb099c3d065c326634964b900b53cc163c6306b8ef6d5e173933bb00f45",
+    "results/E027/v1/contrasts.json": "82c271a584b8ddb4c5c2603976a14942430acb1365bcd0290af600d9f0a97a76",
+    "results/E015/v1/statistics.json": "73674fa37daba93b04007a1ec774333053d9fe3f243be918b569e99399151293",
+    "results/E067/v2/analysis.json": "07e54938d82d5ac4a67b4a3a1a7f3507ead19ff9fee36de6f7f6cb423697d0cf",
+    "results/E067/v2/manifest.json": "d4168c8e0ff10aaa55f4d3b2f6dc7be1193f5f2601b423a71f506ccb5fb96b7d",
+    "src/statistics/prefix_lineage.py": "baaf69492e03d59b73f2c01bca452d83fe0b8beebcc6fae0a0db01d02640214d",
+    "src/statistics/window_benchmark.py": "03b2bb6906177a62fc842257a286fc0fa5cc7ac696d225c2a1debf7d78b85c7a",
+    "src/statistics/edge_coupling.py": "aa1232323167a0b014943453839204a7089f23f03f2022325d9356e16223350c"
+  },
+  "main_holdout_used": false
+}

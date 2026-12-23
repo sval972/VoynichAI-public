@@ -1,0 +1,7 @@
+from pathlib import Path
+import sys,ast
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools import E893_io as io
+p=io.local('tools/E893_fixtures.py');archive=io.BASE+'/pre_freeze_editions/E893_fixtures_before_shared_wrong_prediction.py.bin';io.local(archive).parent.mkdir(parents=True);io.local(archive).open('xb').write(p.read_bytes());before=io.sha(archive);s=p.read_text(encoding='utf8');old="if mode=='producer'and variant=='primary_failure':";assert s.count(old)==1;s=s.replace(old,"if variant=='primary_failure':");ast.parse(s);p.write_bytes(s.encode('utf8'))
+oldscript=io.local('tools/qualify_E893_stages.py').read_text(encoding='utf8');s=oldscript.replace("qualification/current'","qualification/current_v2'").replace("'/qualification_stages.json'","'/qualification_stages_v2.json'");assert s!=oldscript;ast.parse(s);io.local('tools/qualify_E893_stages_v2.py').open('x',encoding='utf8').write(s)
+io.write('data/metadata/E893_fixture_refinement.json',dict(utc=io.now(),original_fixture_archive=archive,original_fixture_SHA256=before,original_failed_qualification='logs/storage_resume_2026_10_03/E893_stages_qualification_v1_guard.json',reason='Primary-failure fixture changed only producer, correctly causing crossworker technical failure. Simulate the same wrong model prediction in both owned workers to test PRIMARY_FAIL separately.',production_checker_model_scientific_parameters_unchanged=True,no_actual_source_controls_prompts_or_inference=True));print('E893 sourcefree fixture refinement preserved; production checker unchanged')

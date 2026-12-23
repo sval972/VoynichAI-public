@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "verifier_sha256": "2288d2689dcec6af8d0421effd95e4c0cc452de3cc911cac91100751003ddaed",
+  "fixtures": 22,
+  "CSV_rows": 414,
+  "unigram_choices": 156,
+  "bigram_choices": 24336,
+  "original_decoder_calls": 48984,
+  "canonical_plaintext_pairs": 529,
+  "normalization_cases": 36,
+  "independent_character_trie_and_cartesian_reconstruction": true,
+  "all_counterexamples_and_predicates_exact": true,
+  "shared_original_function_AST_interface_disclosed": true,
+  "prior_unique_hash_checks": 16321,
+  "seconds": 23.841288600000553,
+  "new_corpus_or_native_exposure": false
+}

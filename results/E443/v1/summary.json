@@ -1,0 +1,9 @@
+{
+  "status": "pass_execution",
+  "P1": "PASS_26_FIXTURES_AND_CONTAINED_PROJECTION",
+  "P2": "SUPPORTED_MATCHED_POINT_DIAGNOSTIC",
+  "all_views_permitted": true,
+  "body_seconds": 1.3492033000220545,
+  "manual_views_before_freeze": 0,
+  "no_label_language_glyph_truth": true
+}

@@ -1,0 +1,29 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-28T03:38:56.822906+00:00",
+  "verifier_sha256": "f4a6de3d1b796ae4ec4fc6ca4e46e01dd97ea8eff26d2e5d13606720f10ce3a7",
+  "prior_unique_hashes": 4188,
+  "tests": 8,
+  "groups": 364,
+  "paragraph_usage_records": 10806,
+  "spans": 617546,
+  "word_spans": 307998,
+  "sources": {
+    "LA": {
+      "paragraphs": 1779,
+      "word_spans": 230321,
+      "eligible": 230221
+    },
+    "EN": {
+      "paragraphs": 807,
+      "word_spans": 75636,
+      "eligible": 75618
+    },
+    "HE": {
+      "paragraphs": 44,
+      "word_spans": 2041,
+      "eligible": 2041
+    }
+  },
+  "main_holdout_used": false
+}

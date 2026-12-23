@@ -1,0 +1,51 @@
+{
+  "frozen_utc": "2026-10-14T03:29:52.291511+00:00",
+  "bindings": {
+    "experiments/E503_NATIVE_CORE_FORWARD_GATE_PROTOCOL.md": "1b4d96c100e694e20a4803d7e5754718d2f7a8d71bf753aa9ce7101c227a89f8",
+    "tools/register_E503_core_gate.py": "e0e99cbef6543c4c233d4192321e333f0da3cf4f7f8071f636344c3fbd6805ff",
+    "tools/run_E503_core_gate.py": "d2ea939f86b36d29c795d484ef6decded5a8e9cf50db50cee25bfd0a70a06b4e",
+    "tools/verify_E503_core_gate.py": "998b797b82c0248cd9699105fc18098d1f526de0751e478f0407d785ef875533",
+    "src/statistics/partial_dictionary_relaxation.py": "4dc9e5b86f8e28231a1fb8ce85a433b2eef955556ba11c8532103713137b6201",
+    "tests/test_partial_dictionary_relaxation.py": "16a00e082436f492550d007623d64709c2e17cf7865c2fbecc1bfee96829e2f1",
+    "tests/test_source_route_adapter.py": "a251cee222654cfc4b0478c6aff06aff87319181a860ccb77369639edfeb47ea",
+    "tools/E496_independent_relaxed_match.py": "d41f7550acd9a4264be647b08500855113bfaf2c7bcf69f80ba6e7dab099b9b8",
+    "results/E502/retention_validation.json": "955dd994dfc68181a89f4757bc6e77afa972c890300418b7a0d4cd8843805d94",
+    "results/E502/v1/summary.json": "78026b599d419779ff3457df4468fd88e7493a14f62ed21b93b4f762cce3fed3",
+    "results/E501/v1/inputs.json": "dce266c4fb4616f6bd20970c65daade6c997613fbc98313fea4c8e47bc1da26f",
+    "results/E501/v1/source_table_cells.json": "2ad49a2d02f1dc78f7abb8947d9f26236af3248cd3b63ed5f16c39f41196bacb",
+    "data/metadata/E501_preregistration.json": "4d89b5807d38506945415d4f6b1a7d6f006093819231de66c1b1edb1dbffafca",
+    "results/E377/v1/fitting_vocabularies.json": "482241048ddb9cc904cfa1c4c16dc225d1aa1204a33c592b6ea716a15674e8c2",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E502/v1/AR_LETTERS_FORWARD.json": "396d6fc703bb7bbe314d7ebf0087b37804124b05853374fcbb9d4242153aca72",
+    "results/E502/v1/AR_LETTERS_REVERSED_UNITS.json": "6024bfa9962ec0c8e7261c358437128cd50dce0b85bfccf636f3ce0cb90c740c",
+    "results/E502/v1/EN_LETTERS_FORWARD.json": "2e9fdfc9c57da122324b589f537fb540ae436f78b26eb0ced8907f433d3cbd18",
+    "results/E502/v1/EN_LETTERS_REVERSED_UNITS.json": "c5c2d832c8be154cfff8d39dd9ca2cc4c3f2de0f565464f35ed6252605fc6754",
+    "results/E502/v1/HE_FINAL_FORWARD.json": "24d671ff7af8f283f966b381f5c7ae4348d26a6f5fd4ca94af40ead4a74c313b",
+    "results/E502/v1/HE_FINAL_REVERSED_UNITS.json": "38885a0cf913b825f67d590f9f93efc1e8388ed98b2796b23d7616f868339ca1",
+    "results/E502/v1/LA_EXPANDED_FORWARD.json": "711f72c2894dcd63cf2bab8adf2afe45041efdd5a9745f30240e86ffbdf40882",
+    "results/E502/v1/LA_EXPANDED_REVERSED_UNITS.json": "5b7223216ea009beefee846ef6b46dfa3dea39c689c73090bea1509beaa4c63c"
+  },
+  "views": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED"
+  ],
+  "directions": [
+    "FORWARD",
+    "REVERSED_UNITS"
+  ],
+  "max_expansion": 16,
+  "cache_entries": 20000,
+  "maximum_phase_seconds": 600,
+  "core_code_labels": [
+    "A1",
+    "Q1",
+    "Q2",
+    "B2"
+  ],
+  "expected_core_keys": 4612,
+  "expected_inputs": 128,
+  "expected_source_cells": 256,
+  "relaxed_positive_not_key": true
+}

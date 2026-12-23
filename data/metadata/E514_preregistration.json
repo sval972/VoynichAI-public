@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-14T04:38:35.810384+00:00",
+  "bindings": {
+    "experiments/E514_PROVIDER_SURFACE_PARSER_QUALIFICATION_PROTOCOL.md": "182f7853ed7f5ca91d238f098c4a5bafadd51d1ac7e7fcd6b05a9fa3d698744a",
+    "src/corpus/conllu_surface_preserving.py": "3be27ff4ef38f66437737bca7ccf15d51708a8f688278e404eb0b976307dcd05",
+    "tests/test_conllu_surface_preserving.py": "876987e34a856edc83b3d6f7415a1f0e88fa7cc9e1ea4f1267d514a6433439b9",
+    "tools/register_E514_parser.py": "beca8289879e75247a5463c3541673e23e82add9db422227daef63bc86c3dd2e",
+    "tools/run_E514_parser.py": "f6e6c977894af767241864860bea297545a74da33ae1aa8c0bd4187a4f0f4d8c",
+    "tools/verify_E514_parser.py": "26ba2c66b8d9fe26e044c4b275c00960ad2b78345ace3ea3c64ca20f599f377c",
+    "results/E512/retention_validation.json": "92eec46d814b4c05241843bde6bfed12f912ffdcf40ae10a956b3753b9f2db06",
+    "results/E513/retention_validation.json": "fd80cbe7a627664301dc031e182c71cb273ccebc722db9cfbe8ada865a030c7b",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "max_generated_tokens": 5,
+  "forms": [
+    "a",
+    "é",
+    "b"
+  ],
+  "expected_finite_cases": 242,
+  "fixtures": 25,
+  "source_free": true
+}

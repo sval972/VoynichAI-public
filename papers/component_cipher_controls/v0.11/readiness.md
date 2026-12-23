@@ -1,0 +1,1 @@
+Internal retrospective draft; source-bound claim ledger compiled. Independent editorial audit pending. Unsubmitted/unpublished; no manuscript language or decipherment, no external review or novelty claim. Current uncompleted native runs excluded.

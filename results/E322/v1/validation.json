@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "claims": 237,
+  "inherited_claims": 193,
+  "new_claims": 44,
+  "local_link_checks": 242,
+  "old_editions_and_claims_unchanged": true,
+  "failed_budget_and_extra_continuation_preserved": true,
+  "plain_language_complete": true,
+  "no_new_corpus_analysis_or_external_peerreview": true,
+  "prior_unique_hash_checks": 35452,
+  "seconds": 41.70915239999886,
+  "output_hashes": {
+    "papers/component_cipher_controls/v0.4/audit_status.md": "5d00910faf86bf3b21e3be44fff46f01dfd6aad9e4ead70cecd3906cee9650c4",
+    "papers/component_cipher_controls/v0.4/claim_table.md": "283c7cf7a3df274216d3a06232b003ca17c7e4a0691c83714c3d63e68b63a9ca",
+    "papers/component_cipher_controls/v0.4/manuscript.md": "e7967d05b56206faa97a490f395ac22579727a8e2108920cd8e21484173c4c5e",
+    "papers/component_cipher_controls/v0.4/readiness.md": "cdf82c125e268821ebd8f5c7b1b97f87461d344721123b1df8243547b5c17365",
+    "reports/E322_INTERNAL_METHODS_V04_REPORT.md": "0322ed81d1b40b17f4d7efdc60829037e8ddb6663b05c80619bf665e88bd4d22"
+  },
+  "first_failed_audit_and_original_drafts_preserved": true,
+  "editorial_repair_only_scientific_values_unchanged": true
+}

@@ -1,0 +1,28 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E2401 r02 methods amendment and response to the original review
+
+The r01 forecast, allocation, rivals, thresholds, resources and unused opportunities carry forward. This revision binds the registered admission and independently checks the decision. The seven review recommendations and the three mandatory conditions refer to the original review enclosed in the packet.
+
+## Condition 1. Independent reporting
+
+The producer uses the original fit and scoring implementation. slot_space_reporting.supplement saves all three matched-cost curves, including the minimum released scores and false insertions, and the remaining parser budget and exact count on every sheet omission. It also saves per-sheet offers, exact hits, false insertions, cut disagreements and known/unseen rival hits. The replay independently produces its own offers' predictions from its own held-sheet rational computation and pinned Java rules. slot_space_independent.summarize counts its own row labels, calculates cumulative tie-block costs and recomputes the full report and each omission, including a fresh operating point for each rival. The original decision concerns the whole allocation; omissions require positive gain. All omissions retain the complete three rival outcomes even when they share the winning gain.
+
+The replay records counts for every confusion cell, including abstentions, conditional disagreements involving a split, the number of physical sheets contributing to them, conflicting identical strings and unavoidable errors. It checks exact support, status and gains and conditions all diagnostics on the same rows. The release route writes an audited result only after agreement on the full schema and these quantities.
+
+## Condition 2. Numerical agreement
+
+slot_space_agreement checks every ordered case, field, best cut or tie abstention, and the full order and membership of the descending strength blocks independently of numerical closeness. It tests release membership under the overall and each omission's thresholds. Only a finite strength or minimum released score gets the symmetric test abs(a-b) <= 1e-9 * max(abs(a),abs(b)). A zero requires exact equality and an undefined minimum compares only to another undefined minimum. The reader's defined zero with an abstaining cut remains a distinct case. No blanket floating-point tolerance applies to counts, calls, thresholds' decisions, flags or status.
+
+## Condition 3. Complete allocation
+
+slot_space_release_r02 authenticates the returned original, envelope, local archive, scope and conditions, request bytes, packet and source pins. Both passes then execute slot_space_allocation.checked_frame. This compares the complete published boundary-panel and equal-stream rosters, verifies every original word width in IT and ZL at its exact address, checks physical-sheet membership, nonreuse and pairing widths, and recomputes the r01 allocation. The strict read checks the unspaced stream hash and agreed cuts plus equal lowercase words in both witnesses. These checks precede constructing any unspaced offer, fitting a model, or calling either parser. A discrepancy stops the pass. The reviewer can run all invented examples offline. The native adapter runs only after the matching complete release has been archived and its conditions checked.
+
+For the address commitment sort the numeric (quire,sheet) keys lexicographically. Serialize the list of [key,offers] entries as JSON arrays. Retain the original within-sheet offer order. Each offer is [width,[intact locus,index,1],[joined locus,index,2]] with zero-based word indices. Use Python json.dumps(sorted(selected.items()), ensure_ascii=True, separators=(',',':')). Encode UTF-8 with no BOM or trailing newline. SHA-256 reproduces the unchanged r01 digest 4d7f53b6bd9af23d7fc0f3b177f1cc534de466643460934b0d42470a14aa4afc from geometry alone. Named sheet membership and each within-sheet list are bound by this digest, in addition to the separate sorted count check. The packet includes aggregate ADMISSION.json and its original predecessor. Native addresses stay local.
+
+## Reporting and executable checks
+
+EDGE and LENGTH share a between-width ratio; the ranked global EDGE score can predominantly reflect this ratio. The within-width edge term can change a preferred cut. Symmetric length priors give unique LENGTH calls only at an even-width midpoint. The best of three rivals is selected retrospectively under the parser's observed intact false-insertion cost. Its cutoff requires calibration for prospective use. Report all three curves, sheet counts, legal true cuts missed and outcomes at conversion-crossed seams. Alternatives are offsets between converted units where both pieces are separately regular and each has at least two converted units. Record Python and platform for each pass.
+
+Run python -m tools.slot_space_r02_checks from the packet root. Invented strings exercise all lowercase letters and the documented multigraphs. The two implementations compare parser calls, converted offsets and legal cuts. A second fixture covers the published allocation serialization, unused widths and exchanged equal-count loci. The 400-row decision fixture exercises every omission, support, ties, relative rounding, ordering, threshold costs, an aggregate mutation and undefined/nonfinite values. The original 348 parser fixtures remain runnable with python -m tools.slot_space_checks. Untested native words and adjacent joins remain behind the gate. Resource caps are the original 15 CPU minutes, 512 MiB per pass and 20 MiB combined output. The producer and replay run sequentially once. A failed check or resource cap stops the comparison.
+

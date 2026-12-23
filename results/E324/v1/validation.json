@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all1008_base_bins_265968_original_terms_exact": true,
+    "all24192_alias_bins_source_bindings_pushforwards_orbits_valid": true,
+    "all14_fixtures_multiplicity_input_preservation_valid": true,
+    "operational_900seconds_peak1GiB": true
+  },
+  "joint_qualification_pass": true,
+  "original_word_terms": 265968,
+  "labelled_paths": 342768,
+  "alias_bins": 24192,
+  "source_prior_checks": 16368,
+  "source_transition_bindings": 5040,
+  "word_orbits": 341,
+  "scientific_fixtures": 14,
+  "distinct_observable_vector_classes": 48,
+  "independent_no_reverse_view_quotient_or_source_producer_import": true,
+  "alias_channel_equivalence_literal_conjugacy_and_length_denominator_proof": true,
+  "numerical_seconds": 66.65669380000327,
+  "prior_unique_hash_checks": 35500,
+  "total_seconds": 377.80700060003437
+}

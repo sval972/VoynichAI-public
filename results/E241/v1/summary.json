@@ -1,0 +1,21 @@
+{
+  "gates": {
+    "all_short_literal_buckets": true,
+    "all7752_old_aggregates": true,
+    "fixed_length_scaling_invariance": true,
+    "all_long_numeric_buckets": true,
+    "eighteen_long_selected_checks": true,
+    "boundary_empty_invalid_context_fixtures": true
+  },
+  "joint_mathematical_qualification": true,
+  "short_queries": 7752,
+  "short_spectra": 15504,
+  "literal_short_buckets": 15672,
+  "positive_short_paths": 103524,
+  "old_aggregate_comparisons": 7752,
+  "long_spectra": 6,
+  "long_numeric_buckets": 306,
+  "long_selected_string_checks": 18,
+  "length_information_not_inferred": true,
+  "no_source_or_native_text": true
+}

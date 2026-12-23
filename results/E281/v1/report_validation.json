@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "writer_sha256": "1004181f44e7818a12b6c48053ffed27424a5ee21a784a95731db7eec22136c2",
+  "report_sha256": "73f8561f9d87b57ec631b56e2f5b8bac2d2f380f56aace7197f5de86f097ad11",
+  "all_workers_closed_before_seal": true,
+  "plain_language_complete": true,
+  "guard_seconds": [
+    2.9053959000011673,
+    39.42777570000908
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-22T19:02:21.052607+00:00",
+  "primary_forecast": true,
+  "secondary_forecast": true,
+  "before_implementation_or_geometry": true,
+  "only_complete_declared_TRAIN_records": true,
+  "physical_and_native_role": false,
+  "bindings": {
+    "experiments/E1040_TRAIN_POLYLINE_GROUP_COMPONENT_PROTOCOL.md": "57ef6ea682c97e77ae1a1542a349ba6ab425d9a6cc8c82df5790091996a1e141",
+    "data/metadata/E1040_input_spec.json": "e1b0d37a50b510ccae30dae4cb39bd701fd645c6c36b35171ce8f5203df77494",
+    "data/metadata/E1040_model_role_declaration.json": "7b30475bffbd48495c2030fc34726baaf458b301690e68ae45d2a4578ef13c51",
+    "data/metadata/E1040_TRAIN_records_review.json": "bf5c260561a309d6cb77836a3116c16a59a4bdaec9fb937d94a6ed3f13fbb694",
+    "data/metadata/E1040_TRAIN_records_history.json": "3d740fb22d77c0b77c27b7b5d7907bcf5467c37e9266cf7a34ddb632b6856503",
+    "reports/E1039_UJI_TRAIN_RECORD_GRAMMAR_REPORT.md": "90291b5191ce75b0366c896d3173f5238335ceddb49876d4e8384e2ad65fa75e",
+    "reports/E1039_FORMAT_FINDINGS_PLAIN_LANGUAGE_ADDENDUM.md": "f95408bc89e7d41e55d8155a442c1df4e2076952cea09e891c94bf70c8bcca07",
+    "data/metadata/E1039_addendum_preservation_note.json": "e207a988a04ae73bc7859e475844d58d348f38f5aa53724fafe6903f747f36d9",
+    "results/E1039/report_artifact_manifest.json": "98a832707e6f65904b908db96356cde83bd94b0fc3a612e9694eea77c59833f3",
+    "results/E1039/v1/independent_audit.json": "b018c30f30860b23bd7c443a7dd72e84907a39dc5212bcdba47b4f78e3994af5",
+    "data/metadata/E1039_exposure_log.json": "d18cf431723f8f0ae807e52bd546c88e20acfb1ce0c64bae0f1b31386783c9e6",
+    "data/metadata/E1039_checkpoint_suffix_recovery_v2.json": "b270377c75117e6a1d25cb727a7967d5c6c1e6c5ee14990ec6d488c366e41a98",
+    "tools/E1039_container.py": "674d365618b2dfab8ff6fb65c772e7a0901600241347b0dbc33bbc5bbcc28392",
+    "tools/E1039_writer.py": "ac8eaeb8b87ce6c264ab75fc9c4d3e49fa69411f4ad9bb0c53bed328c1b7e040",
+    "data/metadata/E1032_no_body_preservation_note.json": "18273a18ec56c8e1e8729214d32c98da3ee966563fd9cc13b90f5cb3a450bd51",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d"
+  }
+}

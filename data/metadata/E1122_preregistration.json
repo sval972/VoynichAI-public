@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-27T14:32:15.102120+00:00",
+  "before_new_analysis_code": true,
+  "derived_TRAIN_only": true,
+  "held_word_count_not_input": true,
+  "phase_seconds": 900,
+  "output_cap_bytes": 134217728,
+  "bindings": {
+    "experiments/E1122_COUNT_FREE_GAP_STATE_PROTOCOL.md": "70d87ac89fce52dc056943a179036a8cd49adeda27a3d915f02399d455895945",
+    "tools/prepare_E1122.py": "5d65c05f6250478255a4d62a68b80ac237ab997a22ff282924e49f280c199a80",
+    "results/E1120/manifest.json": "7df69c7b8c60c2fbb2631722100b75289aba30136d8a65abeef0179f46a6d7ee",
+    "results/E1121/manifest.json": "2bae339fbd76c36c81b74677bc2948d6388a50935e5f4e5975f06556fe134e56",
+    "data/metadata/E1121_code_freeze.json": "35af250863ec39a8e5b8ff6d68004ccce77ffe0b4d8bb26bffaff608be9f9c65",
+    "src/statistics/empirical_mask_ablation.py": "3d6489473b4a35bc6db26af9a7a7f1666b397f54e2e430a6e36cca9b4ba9a599",
+    "tools/E1121_lm_oracle.py": "6c1f58ccfee0fe895b5a53a463e418b59c8ca2ecc265e27d1a6683d5d767f915",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be",
+    "reports/RESEARCH_CYCLE4_SYNTHESIS_20261027.md": "c7f4b367dad2c719cc9bb160034b2b6dda8cc388b5f55856582f2a841ff374fe"
+  }
+}

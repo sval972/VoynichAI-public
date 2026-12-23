@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "verifier_sha256": "bb7e9cefcf0d1ed26c0030a8b1a8edfdfb3bc6540c85fcc15420bc71fd8ef2f2",
+  "fixtures": 37,
+  "source_control_cases": 2668,
+  "source_graphs": 5336,
+  "unique_words": 4479,
+  "native_full_graphs": 17916,
+  "native_original_rows": 69716,
+  "distinct_layouts": 4,
+  "all_original_fields_order_roles_retained": true,
+  "permuted_word_model_cases": 170202,
+  "independent_direct_substring_graph_arithmetic": true,
+  "all_label_invariance_comparisons": 181828,
+  "all_group_length_control_counts_and_predicates_exact": true,
+  "prior_unique_hash_checks": 16539,
+  "seconds": 63.565162099999725,
+  "CAL_FINAL_global_native_parser_used": false
+}

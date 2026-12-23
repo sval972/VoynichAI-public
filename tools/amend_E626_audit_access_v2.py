@@ -1,0 +1,9 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+verify_bindings(load('data/metadata/E626_audit_method_freeze.json')['bindings']);g=load('logs/storage_resume_2026_10_03/E626_INDEPENDENT_NATIVE_TABLE_AUDIT_guard.json');assert g['worker_returncode']==1 and not g['storage_events'] and not g['stop_reason'];assert not list(Path('results/E626/v1/independent_LIA').iterdir())
+old=Path('tools/verify_E626_native_tables.py');new=Path('tools/verify_E626_native_tables_v2.py');assert not new.exists();t=old.read_text(encoding='utf8');assert t.count("oracleout=out/'independent_LIA'")==1;t=t.replace("oracleout=out/'independent_LIA'","oracleout=out/'independent_LIA_v2'").replace("['preregistration','output_freeze','audit_method_freeze']","['preregistration','output_freeze','audit_method_freeze','audit_access_amendment_v2']");new.write_text(t,encoding='utf8')
+paths=[old.as_posix(),new.as_posix(),'tools/amend_E626_audit_access_v2.py','logs/storage_resume_2026_10_03/E626_INDEPENDENT_NATIVE_TABLE_AUDIT_guard.json','logs/storage_resume_2026_10_03/E626_INDEPENDENT_NATIVE_TABLE_AUDIT.log'];dump(Path('data/metadata/E626_audit_access_amendment_v2.json'),dict(created_utc=datetime.now(timezone.utc).isoformat(),before_access_corrected_audit=True,bindings={x:sha(x) for x in paths},reason='Sandbox denied stat of pinned z3.exe before runtime provenance or scientific audit. Retry with required local read access; preserve empty original oracle directory and failed guard/log. Only output directory suffix and amendment binding list differ.',no_scientific_logic_or_fresh_data_changed=True,not_physical_storage_error=True));print(dict(status='AUDIT_ACCESS_V2_REGISTERED'))

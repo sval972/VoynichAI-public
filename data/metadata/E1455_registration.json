@@ -1,0 +1,63 @@
+{
+  "archive_cap_bytes": 4194304,
+  "bindings": {
+    "data/metadata/C23_Izumo_stock_acquisition_closure.json": "b7596c82f3ba93c3b6d17c01522605efb62c09f309a5fca732a39b3cb0935034",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1184_exposure_and_closure.json": "cafc7fdf8955eba606c7ad53bb79f9a4b2b2fd1c3137738e7d7ceb4023e2f95f",
+    "data/metadata/E1393_registration.json": "b7cb7a53cd8f57550d2b42dd9a489086813c151c939405f9324f7ccdea711f2b",
+    "data/metadata/E1403_exposure_and_closure.json": "03047e504011eaedffbf4a537c92184e10da631debabc00d101fe0cdd088e379",
+    "data/metadata/E1404/IT_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1404/ZL_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/E1431_exposure_and_closure.json": "d2727e9921b22f043728fb09f06561c1221534927044d7f58c20f630bc117741",
+    "data/metadata/E1432_exposure_and_closure.json": "eb48f7af2af3a2a0ca200bb1f6b5febd9d861e1985e39a78ddef9bfe6c8a11c4",
+    "data/metadata/E1447_exposure_and_closure.json": "86c9aa24d9f08249feb8a6a740571919166d13bfc0bbcd8b5a367f393d698a96",
+    "data/metadata/E1450_exposure_and_closure.json": "9a8a2be84c9b190009d592d6f50342441f3b5c02e24e96464fb1a95bf46cbe57",
+    "data/metadata/E1451_exposure_and_closure.json": "7168f54e4276a231a521264ebb390aa28f302bef8d85493738707f83ad052be9",
+    "data/metadata/E1452_exposure_and_closure.json": "9be4fb916b5f30ca3a6af33bcd881eae53bcc868b061d04f0188567604f41ad9",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1455_IZUMO_AGREED_WORD_PATH_PROTOCOL.md": "90509b2613afce1d22675610200a25123f34f5ff8d23d11867a6de0734b7e3da",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1185.py": "5edcfb226f190e2a1a46898ce446d30c558c85f0a4c10d4f18496ea54749b834",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1386.py": "bb62f3ff2d3c82de4bb851bf007219c9b746e8bb02c3b7d4e7566650dd459526",
+    "tools/E1387.py": "2f7ea3fa5891309efa5383aae8cbaa42a464afa83ea7b3631fce70a031f87e6c",
+    "tools/E1392.py": "3ea24053bb3eb3aa9c7845c1943100deff63c0f68f07ac378b2fb7dad7346b2e",
+    "tools/E1393.py": "59c4813cf96cf05917c4936f0bf175b8782ea8d4ad7d586e189ca061a370a09b",
+    "tools/E1397.py": "4281f7f4c5c5fea4e3f40a1c7dea531a5aa57b10a7676af283a30f016ad23f43",
+    "tools/E1401.py": "6566d63147c0c93f7da833544056858ddf39f4859c22fa4c0f3610a93e24416b",
+    "tools/E1402.py": "9079d149e273cc6ae5561dd74ec6d2512d9acfb2caaa92f59813fb9d4c3a6bae",
+    "tools/E1403.py": "2a89872ecb4edd53fec957f45d909551c53606d57dcef6109e802c6e74623ead",
+    "tools/E1404.py": "b0db7d1158afe5cf3b9e60ce768348d85adb1e99ef7cf0c33de3d6673e86db44",
+    "tools/E1411.py": "ab03921af518f06a8003f132410aa419f89e28968dc12c221deced9fb8cb468a",
+    "tools/E1416.py": "1115a07e2216a8f8e1d8bb4d3ca25c4a4ecc9ffe3f2a9ff86b0812f58274a6d6",
+    "tools/E1431.py": "823b0f09cb4e07aba79c1ab3264262988e072e97a8feff5aa079c99f924be0b2",
+    "tools/E1432.py": "dc280bacd1048eef3ffce29dc133534ee7bd06d48dac731191177605ca6c8d36",
+    "tools/E1444.py": "f09682334c6549032b4bf6b3fd17d4dd4bf20dcf07f66bb99aafccbc97347a0d",
+    "tools/E1448.py": "0dd00058d322dc5ee7a0ad1efeea610acf35156064bcbd9339a9e60210093331",
+    "tools/E1450.py": "6a818506ba5aff8821b19f3e4b344c0cdfc009ed46e47bd270bf40dcb55b263b",
+    "tools/E1451.py": "c0f9b36db078ac041a7579eff40c3fb1b7b1eba0ff0ddc9a0a774dceb3e5ea13",
+    "tools/E1452.py": "cda6a0f3ed42505b74d926b4256c16f33e6285365d2786e0bc38a94af2e22c8e",
+    "tools/E1455.py": "633b498162d696ddd2a55f37ec12b5e5888aa05548c81e4d8810b554fba52650"
+  },
+  "lane": "agreed grouped word path robustness of fixed shelf",
+  "owned_archive_bytes": 3942675,
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1452/auditor.json.gz": "c2810d6448c3f6f00068891b1466ce0b6af98d03ac2e1dd82ee58ea0140ac06d"
+    },
+    "producer": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1452/producer.json.gz": "463ae4457a605f5be5e3fa92c06c7e921785732d67bdc53d5ccbe007c619b960"
+    }
+  },
+  "study": "E1455",
+  "wall_seconds_per_phase": 90
+}

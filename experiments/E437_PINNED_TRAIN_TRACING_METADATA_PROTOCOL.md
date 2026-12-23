@@ -1,0 +1,11 @@
+# E437 — Pinned region-1 tracing and transform metadata
+
+E436 provides a candidate image/frame, not glyph truth. Before acquiring more native annotations, freeze exactly two files at source commit 7580dafa624cf23a63665f4819022003f8d128ef: `rosettes/gallows/f85v_86r_P1.json` (43,655 bytes / Git blob 1e5f9b77c521fc368132393213c5909f0ff9dffc) and `rosettes/poly_transforms_f85v_86r.csv` (1,923 bytes / Git blob e9b7d58600164457e759ea26d8c6b98bd1ce1a12). The entire Rosettes physical group is TRAIN. No other group, image, overlay, corpus, gloss, font, source-code body or external execution.
+
+Two fixed ordinary HTTPS GETs; 64 KiB each / 128 KiB total / 300 seconds / 30-second sockets. Up to two same-host redirects; exact requested paths must match advertised immutable source. Preserve partial failures, response metadata, exact bytes, Git-blob SHA1 and SHA256. Six existing hash fixtures before acquisition. No retry/alternate version. Acquisition failure remains incomplete, not evidence against a hypothesis.
+
+M1: both advertised source objects match exact length and blob, and physical group/roles unchanged. M2: typed structural inventory only: JSON top-level field names and field/type schema, collection lengths and coordinate-definition availability; CSV column names and row count. Predict `paraNum=1`, `gallows` and `tokenVecs` arrays, and a CSV row identifying region 1. Do not print transcription strings, annotation class/attribute strings, token frequencies, lengths or proposed meanings; no linguistic feature design or physical letter adoption. Unsupported schema is reported as UNKNOWN, not repaired to force fit.
+
+M3: independent byte/object hash/role and structural inventory audit, acquired outputs frozen before audit. The schema inventory may guide a separately preregistered coordinate implementation; no crops/views/overlays or numeric fitting under this protocol. Original image/crop transform, trace-to-ink alignment, unit definitions and observer agreement remain UNKNOWN.
+
+CPU only, expected under one minute / under 128 KiB transfer. Physical guard stop/report Disk154 or NTFS140; no GPU, Azure, contact, publication, login or reset. Preserve originals and useful local commit. Report includes readable plain-language question, approach, findings, limitations, next step; source-derived summary <=100 words per source, no quotations.

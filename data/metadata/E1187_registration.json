@@ -1,0 +1,39 @@
+{
+  "bindings": {
+    "data/metadata/C22_Izumo_public_documentary_exposure.json": "437905a77a9c640bfa0dededb63955c061bf2c50dadaf34ade1a14f7465466b7",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1182_exposure_and_closure.json": "e25d2d4c3d2a0c2c9ff714e4a94344f7bfe6d90c773d665b4bf23949176d60c3",
+    "data/metadata/E1183_exposure_and_closure.json": "9e83be326b7437778bc95b0ef590864c9012bf55aed05e94546ca9972b1893db",
+    "data/metadata/E1187_IT_source_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1187_ZL_source_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1187_TERMINAL_STOPPING_PROTOCOL.md": "883d5b790e913da0e0d7f01d4b556da9fbd3d222283a0542cacdc2005ef32c0b",
+    "logs/research_run_20261026/E1187_scientific_checks.txt": "202b192dd69261f88be467fb8c61537e98590262c7b04cf34c469e77bc830a60",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tests/test_shelf_stopping.py": "46cd872a368b1e274f6732256cb014fe092dfb10a950403410193c777baf55c5",
+    "tests/test_terminal_stopping.py": "04b294d5ea0d803dcfed2b48db49ff861ff961987ad5c2c8c74f2d3a01d9dc1c",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1180_io.py": "e5cf4b636d1992d1c569c00a39e5e57da700ff9e2f03bb3dd7a4efddd8a693b3",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1187.py": "efc7c7ad6d698451081d86e85b53b5600b615ec569f2065fb2af5006714a3bc0"
+  },
+  "excluded_groups": [
+    "f2",
+    "f7"
+  ],
+  "no_external_fit_or_protected_body": true,
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "scientific_checks": 9,
+  "source_history": "Unknown index coverage, manual E1165/E1182/E1183 scope reconciled",
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "status": "FROZEN_BEFORE_NEW_SOURCE_BODY_HASH",
+  "study": "E1187"
+}

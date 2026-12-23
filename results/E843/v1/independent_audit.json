@@ -1,0 +1,1222 @@
+{
+  "utc": "2026-10-19T07:38:15.571430+00:00",
+  "P0": "PASS_SCOPED_PROVENANCE",
+  "assessment": {
+    "P1": "QUALIFIED_UNIFORM_RUN_MODEL_ONLY",
+    "P2": "APPROXIMATION_WITHIN_PREREGISTERED_TOLERANCE_ONLY",
+    "P3": "NO_NATIVE_LANGUAGE_OR_MECHANISM_INFERENCE",
+    "cells": [
+      {
+        "m": 26,
+        "r": 8,
+        "n": 8,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "1",
+          "denominator": "124504934515026068265485860008452470677514179339090993975204226738936316216046986417224808"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "124504934515026068265485860008452470677514179339090993975204226738936316216046986417224808",
+            "denominator": "124504934515026068265485860008452470677514179339090993975204226738936316216046986417224809"
+          },
+          "upper": {
+            "numerator": "124504934515026068265485860008452470677514179339090993975204226738936316216046986417224809",
+            "denominator": "124504934515026068265485860008452470677514179339090993975204226738936316216046986417224808"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 26,
+        "r": 8,
+        "n": 20,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "5746381493874291660462043488795521045733684548934596392810514413133324397090413188879872",
+          "denominator": "156110033254748063134858627040820730612668187933474934871347557320711841435646549782770827"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "161856414748622354795320670529616251658401872482409531264158071733845165832736962971650698",
+            "denominator": "156110033254748063134858627040820730612668187933474934871347557320711841435646549782770835"
+          },
+          "upper": {
+            "numerator": "161856414748622354795320670529616251658401872482409531264158071733845165832736962971650699",
+            "denominator": "156110033254748063134858627040820730612668187933474934871347557320711841435646549782770827"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 26,
+        "r": 8,
+        "n": 100,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "2202779541234564904555815329883371896405986990438631175142058714516770514298080569057871",
+          "denominator": "55692014676675928300483896082864655262440261453429625832359765866430630952954098102153230"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "115789588435820986410079422825496054317692496887736514015003649161894802934504357342422201",
+            "denominator": "111384029353351856600967792165729310524880522906859251664719531732861261905908196204306479"
+          },
+          "upper": {
+            "numerator": "57894794217910493205039711412748027158846248443868257007501824580947401467252178671211101",
+            "denominator": "55692014676675928300483896082864655262440261453429625832359765866430630952954098102153230"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 26,
+        "r": 8,
+        "n": 1000,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "4750341442218667348940981974409822360731350435185006574248611237623756085342577199635551",
+          "denominator": "118883050896290222138189758750938788863202993014449240433692451918531568797177264185474790"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "24726678467701777897426148145069722244786868689926849401588212631231064976503968277022068",
+            "denominator": "23776610179258044427637951750187757772640598602889848086738490383706313759435452837095005"
+          },
+          "upper": {
+            "numerator": "123633392338508889487130740725348611223934343449634247007941063156155324882519841385110341",
+            "denominator": "118883050896290222138189758750938788863202993014449240433692451918531568797177264185474790"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 26,
+        "r": 8,
+        "n": 10000,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "1196203617029537648949102579178228295512081587408144320613317307603529526554432267892009",
+          "denominator": "29908222300400895602627162653609459487674914630025367605805680659754700291567542342786787"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "41472567889907244335435020310383583710915994956578015901891997289810973090829299480905061",
+            "denominator": "39877629733867860803502883538145945983566552840033823474407574213006267055423389790383183"
+          },
+          "upper": {
+            "numerator": "31104425917430433251576265232787687783186996217433511926418997967358229818121974610678796",
+            "denominator": "29908222300400895602627162653609459487674914630025367605805680659754700291567542342786787"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 26,
+        "r": 8,
+        "n": 40000,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "9575340233070005073592862484582867040072435134186118646059689100665786803849549179490903",
+          "denominator": "239390332244282327626751155497032596768547174679331806676474560126274713840295721440191320"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "497931344954704665400688035963230927617239219627035850645068498453881001288290541239364445",
+            "denominator": "478780664488564655253502310994065193537094349358663613352949120252549427680591442880415046"
+          },
+          "upper": {
+            "numerator": "248965672477352332700344017981615463808619609813517925322534249226940500644145270619682223",
+            "denominator": "239390332244282327626751155497032596768547174679331806676474560126274713840295721440191320"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 26,
+        "r": 8,
+        "n": 50000,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "23939279075818732712061351927135915332025725098128688162253133365949820148489113186172207",
+          "denominator": "598496302945592233752829933376752833020785928084439302993556730222265935918227453549438151"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "622435582021410966464891285303888748352811653182567991155809863588215756066716566735610357",
+            "denominator": "598496302945592233752829933376752833020785928084439302993556730222265935918227453549480560"
+          },
+          "upper": {
+            "numerator": "622435582021410966464891285303888748352811653182567991155809863588215756066716566735610358",
+            "denominator": "598496302945592233752829933376752833020785928084439302993556730222265935918227453549438151"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 47,
+        "r": 8,
+        "n": 8,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "1",
+          "denominator": "197385385626717087950565675484545774876313000149434713778581063415575995897282212267687932"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "197385385626717087950565675484545774876313000149434713778581063415575995897282212267687932",
+            "denominator": "197385385626717087950565675484545774876313000149434713778581063415575995897282212267687933"
+          },
+          "upper": {
+            "numerator": "197385385626717087950565675484545774876313000149434713778581063415575995897282212267687933",
+            "denominator": "197385385626717087950565675484545774876313000149434713778581063415575995897282212267687932"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 47,
+        "r": 8,
+        "n": 20,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "2519813432295013591527162793393664307519707703942947233696172206530760271535750182860215",
+          "denominator": "125780687223551614948450218745409532904326922130804357842416428569212348715445939188645397"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "256601001311693257079954763077606394423693259669494610152225201551486217973963378743011223",
+            "denominator": "251561374447103229896900437490819065808653844261608715684832857138424697430891878377290803"
+          },
+          "upper": {
+            "numerator": "128300500655846628539977381538803197211846629834747305076112600775743108986981689371505612",
+            "denominator": "125780687223551614948450218745409532904326922130804357842416428569212348715445939188645397"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 47,
+        "r": 8,
+        "n": 100,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "66615757386149914490458750300160333174416745218177722812853869145322711305483152935417",
+          "denominator": "3098356804961770431658859857881091243420935789264029834736279976319462344065861195656247"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "20396489846242153341851164363834732382503382999996448704205529226328614801281996913146279",
+            "denominator": "19967188298642520559579319084122588013157141753034858934967137625169868439535549927562486"
+          },
+          "upper": {
+            "numerator": "3164972562347920346149318608181251576595352534482207557549133845464785055371344348591664",
+            "denominator": "3098356804961770431658859857881091243420935789264029834736279976319462344065861195656247"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 47,
+        "r": 8,
+        "n": 1000,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "4166091532785951370059533030421166174747548115357975152582528670455011062880550401346859",
+          "denominator": "191837596202650330002030635563455026291557027874196620757440462400387700121602283976441065"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "196003687735436281372090168593876192466304575989554595910022991070842711184482834377787923",
+            "denominator": "191837596202650330002030635563455026291557027874196620757440462400387700121602283976441590"
+          },
+          "upper": {
+            "numerator": "196003687735436281372090168593876192466304575989554595910022991070842711184482834377787924",
+            "denominator": "191837596202650330002030635563455026291557027874196620757440462400387700121602283976441065"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 47,
+        "r": 8,
+        "n": 10000,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "4196329220150533057690370228739771020090679496675870439209028902658813380987544729801007",
+          "denominator": "193050884691499326144091972066589251878053624663522248214067012861698744200874237146641452"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "8965782450529539054626470104333137404461104734554459938785274625652616253720990085292839",
+            "denominator": "8775040213249969370185998730299511449002437484705556737003046039168124736403374415756670"
+          },
+          "upper": {
+            "numerator": "197247213911649859201782342295329022898144304160198118653276041764357557581861781876442459",
+            "denominator": "193050884691499326144091972066589251878053624663522248214067012861698744200874237146641452"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 47,
+        "r": 8,
+        "n": 40000,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "16795395150161604634027863943025129405654197390164451331953888172233897972096264371974165",
+          "denominator": "772607946429663704040169447374104683484061425822236567629109037944083399300391355638561843"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "789403341579825308674197311317129812889715623212401018961062926116317297272487620010536007",
+            "denominator": "772607946429663704040169447374104683484061425822236567629109037944083399300391355638597132"
+          },
+          "upper": {
+            "numerator": "789403341579825308674197311317129812889715623212401018961062926116317297272487620010536008",
+            "denominator": "772607946429663704040169447374104683484061425822236567629109037944083399300391355638561843"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      },
+      {
+        "m": 47,
+        "r": 8,
+        "n": 50000,
+        "metric_checks": {
+          "event_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_any_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "single_window_specified_letter_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "expected_window_count": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "approximation_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          },
+          "poisson_probability": {
+            "point_inside": true,
+            "width_within_limit": true
+          }
+        },
+        "mass_balance_within_limit": true,
+        "qualified": true,
+        "relative_error_upper": {
+          "numerator": "20995083465443240829911491405788840702591652451481004830800677396711237760759809373483599",
+          "denominator": "965793626211576305099140095293907150093017302879409145456924083985165585561867276678828665"
+        },
+        "approximation_over_exact_interval": {
+          "lower": {
+            "numerator": "986788709677019545929051586699695990795608955330890150287724761381876823322627086052312263",
+            "denominator": "965793626211576305099140095293907150093017302879409145456924083985165585561867276678873954"
+          },
+          "upper": {
+            "numerator": "986788709677019545929051586699695990795608955330890150287724761381876823322627086052312264",
+            "denominator": "965793626211576305099140095293907150093017302879409145456924083985165585561867276678828665"
+          }
+        },
+        "approximation_not_below_exact_within_precision": true,
+        "within_relative_tolerance": true,
+        "within_factor10": true
+      }
+    ],
+    "sign_prediction_all": true,
+    "relative_tolerance_prediction_all": true,
+    "factor10_compatibility_all": true,
+    "published_rounding": [
+      {
+        "n": 8,
+        "printed": "1.245e-10",
+        "status": "COMPATIBLE_WITH_DECLARED_ROUNDING",
+        "compares_paper_approximation_not_exact_overlap": true
+      },
+      {
+        "n": 20,
+        "printed": "1.62e-9",
+        "status": "COMPATIBLE_WITH_DECLARED_ROUNDING",
+        "compares_paper_approximation_not_exact_overlap": true
+      },
+      {
+        "n": 100,
+        "printed": "1.16e-8",
+        "status": "COMPATIBLE_WITH_DECLARED_ROUNDING",
+        "compares_paper_approximation_not_exact_overlap": true
+      },
+      {
+        "n": 1000,
+        "printed": "1.24e-7",
+        "status": "COMPATIBLE_WITH_DECLARED_ROUNDING",
+        "compares_paper_approximation_not_exact_overlap": true
+      },
+      {
+        "n": 10000,
+        "printed": "1.24e-6",
+        "status": "COMPATIBLE_WITH_DECLARED_ROUNDING",
+        "compares_paper_approximation_not_exact_overlap": true
+      },
+      {
+        "n": 50000,
+        "printed": "6.2e-6",
+        "status": "COMPATIBLE_WITH_DECLARED_ROUNDING",
+        "compares_paper_approximation_not_exact_overlap": true
+      }
+    ],
+    "published_rounding_prediction_all": true,
+    "specification_comparison": [
+      {
+        "n": 8,
+        "ratio_26_over_47_lower": {
+          "numerator": "12450493451502606826548586000845247067751417933909099397520422673893631621604698641722480800",
+          "denominator": "197385385626717087950565675484545774876313000149434713778581063415575995897282212267687933"
+        },
+        "ratio_26_over_47_upper": {
+          "numerator": "3112623362875651706637146500211311766937854483477274849380105668473407905401174660430620225",
+          "denominator": "49346346406679271987641418871136443719078250037358678444645265853893998974320553066921983"
+        },
+        "prediction": "PASS"
+      },
+      {
+        "n": 20,
+        "ratio_26_over_47_lower": {
+          "numerator": "15611003325474806313485862704082073061266818793347493487134755732071184143564654978277082700",
+          "denominator": "251561374447103229896900437490819065808653844261608715684832857138424697430891878377290803"
+        },
+        "ratio_26_over_47_upper": {
+          "numerator": "410815876986179113512785860633738764770179441930197197029861992949241687988543552059923250",
+          "denominator": "6620036169660611313076327302389975416017206427937071465390338345748018353444523115191863"
+        },
+        "prediction": "PASS"
+      },
+      {
+        "n": 100,
+        "ratio_26_over_47_lower": {
+          "numerator": "5569201467667592830048389608286465526244026145342962583235976586643063095295409810215323000",
+          "denominator": "89852347343891342518106935878551646059207137888656865207352119313264407977909974674031187"
+        },
+        "ratio_26_over_47_upper": {
+          "numerator": "5569201467667592830048389608286465526244026145342962583235976586643063095295409810215323950",
+          "denominator": "89852347343891342518106935878551646059207137888656865207352119313264407977909974674031163"
+        },
+        "prediction": "PASS"
+      },
+      {
+        "n": 1000,
+        "ratio_26_over_47_lower": {
+          "numerator": "1188830508962902221381897587509387888632029930144492404336924519185315687971772641854747900",
+          "denominator": "19183759620265033000203063556345502629155702787419662075744046240038770012160228397644159"
+        },
+        "ratio_26_over_47_upper": {
+          "numerator": "2377661017925804442763795175018775777264059860288984808673849038370631375943545283709500500",
+          "denominator": "38367519240530066000406127112691005258311405574839324151488092480077540024320456795288213"
+        },
+        "prediction": "PASS"
+      },
+      {
+        "n": 10000,
+        "ratio_26_over_47_lower": {
+          "numerator": "598164446008017912052543253072189189753498292600507352116113613195094005831350846855735740",
+          "denominator": "9652544234574966307204598603329462593902681233176112410703350643084937210043711857332337"
+        },
+        "ratio_26_over_47_upper": {
+          "numerator": "2990822230040089560262716265360945948767491463002536760580568065975470029156754234278738725",
+          "denominator": "48262721172874831536022993016647312969513406165880562053516753215424686050218559286660363"
+        },
+        "prediction": "PASS"
+      },
+      {
+        "n": 40000,
+        "ratio_26_over_47_lower": {
+          "numerator": "11969516612214116381337557774851629838427358733966590333823728006313735692014786072009566000",
+          "denominator": "193151986607415926010042361843526170871015356455559141907277259486020849825097838909649283"
+        },
+        "ratio_26_over_47_upper": {
+          "numerator": "47878066448856465525350231099406519353709434935866361335294912025254942768059144288041504600",
+          "denominator": "772607946429663704040169447374104683484061425822236567629109037944083399300391355638561843"
+        },
+        "prediction": "PASS"
+      },
+      {
+        "n": 50000,
+        "ratio_26_over_47_lower": {
+          "numerator": "29924815147279611687641496668837641651039296404221965149677836511113296795911372677471907550",
+          "denominator": "482896813105788152549570047646953575046508651439704572728462041992582792780933638339436977"
+        },
+        "ratio_26_over_47_upper": {
+          "numerator": "11969926058911844675056598667535056660415718561688786059871134604445318718364549070989611200",
+          "denominator": "193158725242315261019828019058781430018603460575881829091384816797033117112373455335765733"
+        },
+        "prediction": "PASS"
+      }
+    ],
+    "specification_prediction_all": true,
+    "nonuniform_French_replication": "NOT_READY_WITHIN_READ_SCOPE_FULL_VECTOR_NOT_LOCATED",
+    "conditional_uniform_model_only": true,
+    "original_scientific_gates_unchanged": true
+  },
+  "independent_cells_reconstructed": 14,
+  "checked_bindings": 369,
+  "bindings": {
+    "experiments/E843_UNIFORM_RARE_RUN_AUDIT_PROTOCOL.md": "04dfb8e61d74b08a79d66deaa31ca71b5e48fc8e1068fd920f182937ddd1feef",
+    "tools/register_E843.py": "29cd096a02e58f00149d071ee08ea8ed73507bce846a36fc20d5ecb3227f1c39",
+    "reports/E842_UTF8_ANNOTATION_ENCODING_REPORT.md": "f3e4954481411f91739e5b7bfcbc1a4c638aca1b5793142ed99c985f00bf75be",
+    "results/E842/v1/independent_audit.json": "6199f2144e9568652f3ed19265d1e4379e372adbcf2cbedfddc1fa2e48b74741",
+    "results/E842/report_artifact_manifest.json": "b4d686ef57f2db2b92c9a2aee890386197a3ac8bf815e271007816b876633dc9",
+    "results/E842/v1/editions/E841_27_annotation_v2.json": "c163b004aad950564c2cb80ebc9c81a7bc96a925a3788e71b80af74b099a81db",
+    "results/E842/v1/editions/E841_26_annotation_v2.json": "0178c35f4ebbff21e802889e45df1d88ee3796721f12058ccbde68d7729e9c72",
+    "results/E842/v1/editions/E841_28_annotation_v2.json": "f493c043a6a5d9c04d4bceba2fe4df712716236072ee801889113e92f6ee9801",
+    "results/E842/v1/editions/E841_29_annotation_v2.json": "1b1740cf2564ceb5c16cfbd306681a0e97ed61c796e65ce005449015f7f676d3",
+    "results/E842/v1/editions/E841_30_annotation_v2.json": "2a68d985caa376d98b3a0a7053b8f0c2a89ba0d1cae4123bc6f4551708b9a082",
+    "reports/E841_PASTICHE_RARE_EVENT_REVIEW_REPORT.md": "9201827f00867cd13bd01befbea6f67b1986549ebafdcfa0282de9b1ac2eae84",
+    "results/E841/v1/independent_audit.json": "b3a3d0e0f03f32f481ff2542e5b96c5a7941076a9b6416adcef4850f29d13178",
+    "results/E841/report_artifact_manifest.json": "3231e1cbebdf559ca8aac15146444ab95c02aec099a4132499f580f1386ebb15",
+    "data/metadata/E841_exposure_log.json": "8c30ee4be812e9b87b0c38e0a925d531d75ae724da1217d78715abb824ccc490",
+    "data/metadata/E842_exposure_log.json": "e720f8151113c3e390a1bc525a25a68d61edc924f87cd508211cbd1145722efd",
+    "data/metadata/E843_source_interpretation.json": "f2e0dd58f8d3f642f586c2eba9cc7d18357b61fa756107428fcaff5982c63b63",
+    "tools/audit_E843.py": "f87039b14e49f973bf51df72abb13b00fb96cae1c2c7bb88534e989115df395c",
+    "tools/build_E843_scaffold.py": "915b34084fad89f5aaad92a9bf62046b088985434c55d69b69a4e06e4e67cda1",
+    "tools/E843_assessment.py": "aedc2b2c4c24af4efafca5b83ab59b74fc5d1cd06e70c2c0715e5a9b650283dd",
+    "tools/E843_contract.py": "f0622395d3c5626c40226e3cd0237abb5e37a1341dce07dfcbbdcab7aae03070",
+    "tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "tools/E843_preflight.py": "2d1b64fd2eb768e12c99eec3f2b4af5e5301acc4760b075d8e1d72749a097387",
+    "tools/E843_reference.py": "7bc88762eba7f5722ea4b02f78c1eae010ebde595693ba1afdcfcc855162e69e",
+    "tools/E843_verify.py": "4b41dbb4264c8cc3d6bd4817fd0c9e50b8aa0e63225e05e6ea6df0d58c6afdd9",
+    "tools/E843_worker.py": "ac3971f76fa2c652572a40042217888bb318c9d0241547cd6a454261da982b00",
+    "tools/freeze_E843.py": "230af45432490f350a641c87f16efb9780bd1fecea7fec9f4b666c21c8f6b2a9",
+    "tools/qualify_E843.py": "376be42c1a119a00ae1672b49c647205a4e92399aef3ce8922f7210d92030e29",
+    "tools/qualify_E843_assessment.py": "68befce3a67fcbe4f53a539a2c1dcf39a38a3c20fc39336b76c919b00bc2ef65",
+    "tools/qualify_E843_driver.py": "252d5cc2e62281701e71fb2915d9f7f6c4334b4fa8fe9ef4f7a276f55c072b13",
+    "tools/run_E843.py": "ffb34211f9dba324dad7781a77f49528608527364f1ab36e55ff1cb945807f0b",
+    "tools/run_E843_final.py": "fc12532f0519f4d781bc5e873c9644f0d5208caf116392da6eed0d0485766c4e",
+    "experiments/E843_PRECISION_IMPLEMENTATION_ADDENDUM.md": "6f5d2eaa6f51c469413ecda2431e8a0ea97fd843c5b12cb8b20284a7f5ccfea8",
+    "data/metadata/E843_preregistration.json": "65dbedc98f59153cdeb3a3a2cc0420d1abf5fa0a3e9c4f565fd09246976d81d6",
+    "logs/storage_resume_2026_10_03/E843_registration_v1.log": "70e731b2f657dfde15728dd68ea770046f2b080ac28ad7b152f022c11e012bbf",
+    "logs/storage_resume_2026_10_03/E843_registration_v1_guard.json": "9a77e0aa923747e587ef923bba3eefc6874b64cf6282745f9646dd9ba7129796",
+    "logs/storage_resume_2026_10_03/E843_qualification_v1.log": "8428d822638628594f04793d593cb83612c385743c2ff82687a79efc4e4e8360",
+    "logs/storage_resume_2026_10_03/E843_qualification_v1_guard.json": "1a0cbb6aecb2831a71e287badfc7277d70f65e1732bf0e6fd6683856cf688f5b",
+    "logs/storage_resume_2026_10_03/E843_assessment_qualification_v1.log": "1867d2f06d7c2f9fb7e5a419207aeb16280c5e1ebea64a01b93d00d0ce151d1e",
+    "logs/storage_resume_2026_10_03/E843_assessment_qualification_v1_guard.json": "09fd20006ded2821d3e34dbed4c52f25dcd73dc1cb4452202d2db4b3df4b41ee",
+    "results/E843/v1/assessment_qualification.json": "cd8b48d688f7fdd1ef69368335a9a2e595234b85f32c8679aedcf08bc85fb32d",
+    "results/E843/v1/qualification.json": "309c3fc53a1cda8c7a063acb88fd888709e6b360763b286d40acbcea2c3f22cb",
+    "results/E843/v1/qualification/direct_enumeration_truth.json": "6bb3ecf3ee1e905457797d4b9d70862bed3fbfc3402fb8e118fb5c48114634bb",
+    "results/E843/v1/qualification/driver_launch.json": "3b4090370577550c37a88a07d3a3abd0a3581dbe89dce61e25771950cba12062",
+    "results/E843/v1/qualification/driver_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/driver_stdout.bin": "c2ad7ee182b22c415f25f3b048e8595ee1057e851dca30ff8b39927a46676ded",
+    "results/E843/v1/qualification/driver_supervisor.json": "b9e7a57b4a422a8c945d14c095627015bd041f94296a5a17b6b540cd61f506e5",
+    "results/E843/v1/qualification/real_failure_launch.json": "040ba2748a0724b667fef4dff153b55f8986694e43f33b714d84dcfbd7d0a22b",
+    "results/E843/v1/qualification/real_failure_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/real_failure_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/real_failure_supervisor.json": "c541575f163cdba2fb820b074699be6037bcda883828e12982994310d7bff3c6",
+    "results/E843/v1/qualification/real_success_launch.json": "f824f86ece8e4aa1413f12f27f5ddd0f08be45639c847d1b6e35fff0bbacf742",
+    "results/E843/v1/qualification/real_success_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/real_success_stdout.bin": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+    "results/E843/v1/qualification/real_success_supervisor.json": "817485eb8b6703e34565d46ee180b2e8ae6b87c5bbff106a59ca9afeae56c177",
+    "results/E843/v1/qualification/real_timeout_launch.json": "764380fd14d9a6c30950e4febc40376902a6ef3bb3b3ae1f091434affbb284bf",
+    "results/E843/v1/qualification/real_timeout_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/real_timeout_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/real_timeout_supervisor.json": "4da85f646b1c23d54299b076994829e6fdfa867ed4f56ac4a81c2a60232324bf",
+    "results/E843/v1/qualification/stage_reference_failed/tools/E843_contract.py": "f0622395d3c5626c40226e3cd0237abb5e37a1341dce07dfcbbdcab7aae03070",
+    "results/E843/v1/qualification/stage_reference_failed/tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "results/E843/v1/qualification/stage_reference_failed/tools/E843_reference.py": "7bc88762eba7f5722ea4b02f78c1eae010ebde595693ba1afdcfcc855162e69e",
+    "results/E843/v1/qualification/stage_reference_failed/tools/E843_worker.py": "ac3971f76fa2c652572a40042217888bb318c9d0241547cd6a454261da982b00",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/independent_audit.json": "ecf3ccaef8fd22675912275c10a9759bc5557340146a2025abe3792d35ce2ef6",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/qualification.json": "1a4cffc769970db4ca1db47377fe50a3ddddf9a1cd830bf5ec54674f9c750037",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/producer_launch.json": "6d38b1dd6c982fdde2ce0a9ccc8d4d6c2a8fc4ba93ee5c757e94a55dc9d09b1c",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/producer_stdout.bin": "4a4173477b681b8494d207944dd42e346f22f54f0960a2405865609dad28dfd3",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/producer_supervisor.json": "cd091c4ebd8f3beb098623ed2fe115aa58dea78b54b0faabfab2bcd8693d02d3",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/reference_launch.json": "0c0aef84da108e0be5548688b3c538ac5be93362fdb0566b90db3b1e9aace1c5",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/reference_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/reference_supervisor.json": "914492ba4e2b3c8c99548b58b652bfc4acf60873ed91b00ad61d11ae0d7401a1",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/start.json": "fdb6b9a5fe79920fc94e1e37af84c55de932af1b5c24db5ca6d29a8029b6e9df",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/summary.json": "cb1b0bbd51047f41420365b24a502e662558bf56be146fe0f35222a524effd00",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/producer/cell_000.json": "72a345dd59ac64e38993e77b82a239ed30fae7d0817a29f79b8a811b03377aa9",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/producer/cell_001.json": "e238780b56b77917fc54117e82d0d1cbac9f3283d97628d48d23ae5f92cdeadc",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/producer/complete.json": "cdae7181df793deae3eb0a2f9cd6479a9715f2a98b0a10c19f2866ec5639b5ad",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/producer/intent_000.json": "7174e45ac3ff5a55566d5d7c25d7d606fc3256e7c5b53de7ebb51b5296cf8cb1",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/producer/intent_001.json": "7eaf15905ca76829bf0421bbed640e2e41b3b3148f164daa70308a0984992c01",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/producer/start.json": "f4220554fa5f6ba87d19e2ec915aa5d958edc1f0ebc5dea54f3f6c5ae60f8da9",
+    "results/E843/v1/qualification/stage_reference_failed/results/E843/v1/run/reference/start.json": "8927766fc06030ac29cd88e31d99c3674d4e9801a423d5673c508446377dadc7",
+    "results/E843/v1/qualification/stage_reference_failed/logs/storage_resume_2026_10_03/E843_freeze_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_reference_failed/logs/storage_resume_2026_10_03/E843_freeze_v1_guard.json": "d7c68aa2f6096120b04366bcdd0c79c12715a3d99d7e7d4bc5fd570e8cbf6da2",
+    "results/E843/v1/qualification/stage_reference_failed/logs/storage_resume_2026_10_03/E843_pipeline_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_reference_failed/logs/storage_resume_2026_10_03/E843_pipeline_v1_guard.json": "1d8c284998cb3e9b69f24cd459fde31908bed9c86647b2d7cc0fd2077bbf2914",
+    "results/E843/v1/qualification/stage_reference_failed/logs/storage_resume_2026_10_03/E843_qualification_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_reference_failed/logs/storage_resume_2026_10_03/E843_qualification_v1_guard.json": "6d2bd317c8b6d51e4001396758c96418c54a4267d6b1b1b6ef9efe22a85757d5",
+    "results/E843/v1/qualification/stage_reference_failed/logs/storage_resume_2026_10_03/E843_registration_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_reference_failed/logs/storage_resume_2026_10_03/E843_registration_v1_guard.json": "75428559971b43292d4e2451cd18a98b60460bf0242756dd30036b56d7e26927",
+    "results/E843/v1/qualification/stage_reference_failed/data/metadata/E843_code_freeze.json": "2fafd13e0737988715c5f5f0ad45044100485d34073612f47c28039a864eea3d",
+    "results/E843/v1/qualification/stage_reference_failed/data/metadata/E843_preregistration.json": "28e50ccadf690d35c02dae5d81b83daf7934175c93d2d53407a14dd83b6c3276",
+    "results/E843/v1/qualification/stage_producer_failed/tools/E843_contract.py": "f0622395d3c5626c40226e3cd0237abb5e37a1341dce07dfcbbdcab7aae03070",
+    "results/E843/v1/qualification/stage_producer_failed/tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "results/E843/v1/qualification/stage_producer_failed/tools/E843_reference.py": "7bc88762eba7f5722ea4b02f78c1eae010ebde595693ba1afdcfcc855162e69e",
+    "results/E843/v1/qualification/stage_producer_failed/tools/E843_worker.py": "ac3971f76fa2c652572a40042217888bb318c9d0241547cd6a454261da982b00",
+    "results/E843/v1/qualification/stage_producer_failed/results/E843/v1/independent_audit.json": "cf20b2eb08085adf458308f153a9762489c2aa1f4a1c7de133ed80c5b98d69d2",
+    "results/E843/v1/qualification/stage_producer_failed/results/E843/v1/qualification.json": "1a4cffc769970db4ca1db47377fe50a3ddddf9a1cd830bf5ec54674f9c750037",
+    "results/E843/v1/qualification/stage_producer_failed/results/E843/v1/run/producer_launch.json": "76040947e251555209d601ab0a179e46042f88ddde32c6a6d2d03aa2265187e6",
+    "results/E843/v1/qualification/stage_producer_failed/results/E843/v1/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_producer_failed/results/E843/v1/run/producer_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_producer_failed/results/E843/v1/run/producer_supervisor.json": "191aaefdb782c625f0a0d5dc98fe231dc8638fdf8bb83f55aeb311b25e951ec9",
+    "results/E843/v1/qualification/stage_producer_failed/results/E843/v1/run/start.json": "52dd950f1367ed18bf32a4d8fc769b925a8038868ce9cf2f246679ee088188b7",
+    "results/E843/v1/qualification/stage_producer_failed/results/E843/v1/run/summary.json": "99633bdbf98811b04507650f4e94a54400d4756a776ffb917ce637c3fcaf3994",
+    "results/E843/v1/qualification/stage_producer_failed/results/E843/v1/run/producer/start.json": "c97fe6be38d62d78053b4b1e5af776c8fbee7484841277a04fab984258ff7e95",
+    "results/E843/v1/qualification/stage_producer_failed/logs/storage_resume_2026_10_03/E843_freeze_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_producer_failed/logs/storage_resume_2026_10_03/E843_freeze_v1_guard.json": "314f10da8f94dcf47d512fa11904c8ba96aaeb68caab51f322c63627c214cc5b",
+    "results/E843/v1/qualification/stage_producer_failed/logs/storage_resume_2026_10_03/E843_pipeline_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_producer_failed/logs/storage_resume_2026_10_03/E843_pipeline_v1_guard.json": "66b4ef3a194690b1783130dccab68afa685493fb5253a6cf33fc3981eadd524a",
+    "results/E843/v1/qualification/stage_producer_failed/logs/storage_resume_2026_10_03/E843_qualification_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_producer_failed/logs/storage_resume_2026_10_03/E843_qualification_v1_guard.json": "65b4b5b5cb1f15142cb3cc81ff1c4494fbf635172f3ae2095ba30567df556114",
+    "results/E843/v1/qualification/stage_producer_failed/logs/storage_resume_2026_10_03/E843_registration_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_producer_failed/logs/storage_resume_2026_10_03/E843_registration_v1_guard.json": "de1cef6cbd63f2f0797642ab272895c5eb71edda917111556a77c3ec1d517639",
+    "results/E843/v1/qualification/stage_producer_failed/data/metadata/E843_code_freeze.json": "2fafd13e0737988715c5f5f0ad45044100485d34073612f47c28039a864eea3d",
+    "results/E843/v1/qualification/stage_producer_failed/data/metadata/E843_preregistration.json": "28e50ccadf690d35c02dae5d81b83daf7934175c93d2d53407a14dd83b6c3276",
+    "results/E843/v1/qualification/stage_missing_complete/tools/E843_contract.py": "f0622395d3c5626c40226e3cd0237abb5e37a1341dce07dfcbbdcab7aae03070",
+    "results/E843/v1/qualification/stage_missing_complete/tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "results/E843/v1/qualification/stage_missing_complete/tools/E843_reference.py": "7bc88762eba7f5722ea4b02f78c1eae010ebde595693ba1afdcfcc855162e69e",
+    "results/E843/v1/qualification/stage_missing_complete/tools/E843_worker.py": "ac3971f76fa2c652572a40042217888bb318c9d0241547cd6a454261da982b00",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/qualification.json": "1a4cffc769970db4ca1db47377fe50a3ddddf9a1cd830bf5ec54674f9c750037",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/producer_launch.json": "9fff1dbf6aca1781f8f311292f5245d1ba6b09a311532f77a416651001ab4532",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/producer_stdout.bin": "4a4173477b681b8494d207944dd42e346f22f54f0960a2405865609dad28dfd3",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/producer_supervisor.json": "7854cce709d72c7308109b5c09bfed4b85c7cad6ad392e55515134a6ab5fa898",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/reference_launch.json": "f2eaac86c0a8be62f65f85c52c908332b0fb2adb510d8caaa4570a5eb4e39b8d",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/reference_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/reference_supervisor.json": "80e271fecaf5ae9e829723b00df4e6116b357afdd3ced917e02fb2ca50133fbc",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/start.json": "8922761e71c1e9c57187b80bad589407a590adb0b32d44c911ce2f1632e60a34",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/producer/cell_000.json": "8a0ee3a922593361d966fb799b81b4637c6a5bb3378004267031b3feb303858b",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/producer/cell_001.json": "cf0a68b46b91d628ac2723ed2a8b8c44438be757a50f4b457348a616be46cfb3",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/producer/complete.json": "873a086e3dac596cabf2b6551974baac933228220a610d764b0b39e6e778a446",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/producer/intent_000.json": "d9e55a73848e1b7430d34517f88f3bcfb257856db559f3cb78c5f29d125350bd",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/producer/intent_001.json": "cddbf963bccda320aeb191d9903c2e6870c939715499636704662e1247ea6d07",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/producer/start.json": "d7a7867ca815e214e7c2bc901def47fce65334733b7ad28dfb4059c0705a2d15",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/reference/cell_000.json": "f4055e4e0bfa7a3eff6ebe67b623e1d73eb91596f8fffe3ac7f898c486124f76",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/reference/cell_001.json": "53b9fac3ed331a94f349181aa6069d1a5ba23aaba2a24b3f107b291c88a6dfc5",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/reference/intent_000.json": "e260ec736496edfaf93b5d75bd73261ea0ea0767171b69c6ef8ab04ec16f20e9",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/reference/intent_001.json": "aa0a7bf86a754ea143d3a58eefa3530f541d4358fda0d66aacb3aeb8c52e5aa1",
+    "results/E843/v1/qualification/stage_missing_complete/results/E843/v1/run/reference/start.json": "14c650aca5f0a75a01a148df0d89e65cb68b48589ced6170d6abfa94ac525a94",
+    "results/E843/v1/qualification/stage_missing_complete/logs/storage_resume_2026_10_03/E843_freeze_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_missing_complete/logs/storage_resume_2026_10_03/E843_freeze_v1_guard.json": "eab7482c0b8d80f462bb700dc0370e1f6b292f6ec6533b6d93f5b552ace491b4",
+    "results/E843/v1/qualification/stage_missing_complete/logs/storage_resume_2026_10_03/E843_pipeline_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_missing_complete/logs/storage_resume_2026_10_03/E843_pipeline_v1_guard.json": "891c68e0a6c09c3237377e501e2bf7ea7d5f222a1d144784faf0abc186c17cb0",
+    "results/E843/v1/qualification/stage_missing_complete/logs/storage_resume_2026_10_03/E843_qualification_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_missing_complete/logs/storage_resume_2026_10_03/E843_qualification_v1_guard.json": "ca8cd2550517028bb67337a36636ee8b89c146925cac028b47f4d0ed92e821a8",
+    "results/E843/v1/qualification/stage_missing_complete/logs/storage_resume_2026_10_03/E843_registration_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_missing_complete/logs/storage_resume_2026_10_03/E843_registration_v1_guard.json": "4c8d5c94b0213d4118572aeee1a6ba54e09fa868fc58b14df08c518533dbf285",
+    "results/E843/v1/qualification/stage_missing_complete/data/metadata/E843_code_freeze.json": "2fafd13e0737988715c5f5f0ad45044100485d34073612f47c28039a864eea3d",
+    "results/E843/v1/qualification/stage_missing_complete/data/metadata/E843_preregistration.json": "28e50ccadf690d35c02dae5d81b83daf7934175c93d2d53407a14dd83b6c3276",
+    "results/E843/v1/qualification/stage_good/tools/E843_contract.py": "f0622395d3c5626c40226e3cd0237abb5e37a1341dce07dfcbbdcab7aae03070",
+    "results/E843/v1/qualification/stage_good/tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "results/E843/v1/qualification/stage_good/tools/E843_reference.py": "7bc88762eba7f5722ea4b02f78c1eae010ebde595693ba1afdcfcc855162e69e",
+    "results/E843/v1/qualification/stage_good/tools/E843_worker.py": "ac3971f76fa2c652572a40042217888bb318c9d0241547cd6a454261da982b00",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/independent_audit.json": "1b15367d329a13fdc6cda465d48c8e021ab14b7929e5a4fad3236e5434e37a1e",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/qualification.json": "1a4cffc769970db4ca1db47377fe50a3ddddf9a1cd830bf5ec54674f9c750037",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/analysis.json": "2c94866b19f48e04f8e9eb0bc286d2914fb9618ea71330bc5d8bceeaa5701795",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/producer_launch.json": "e1c403a8aca0cdef185558fdc2f213da4ca52e4c79c0f8e3ee2cb73be443fd6f",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/producer_stdout.bin": "4a4173477b681b8494d207944dd42e346f22f54f0960a2405865609dad28dfd3",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/producer_supervisor.json": "69110959a59824ad06ef3da004af6686c99ae90451f93fea35aaae7a8ad0c0e9",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/reference_launch.json": "5cca283d6bc2fee0541d43084da602a6b8976393ea61d1ede01c78d4323b5f71",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/reference_stdout.bin": "414ddae096f13f9c940ce08e4eb6ae3dc0701c3b8a33efbf0f70cb151fed7e57",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/reference_supervisor.json": "8fc694dd5eae35dd786d356caaa5552d84e647cf2d3fe0225d9dd8cafef4ff95",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/start.json": "482d61869d723655c907a6edd44f42f227f3e34ea998bb26268f02d0a98436a5",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/summary.json": "5cc8d308457d625018042a9040f1809b1f83181fd4a2301ada80bda12fc9ee33",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/producer/cell_000.json": "74afc75f2463dc96a785816213e94f0483bfb0169821e2507fc64dfe23c7ca35",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/producer/cell_001.json": "fc67a6a030eb91cb2506cc4abdce2927924037625d7c0b74f3268260f48918b0",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/producer/complete.json": "aa60d5c8b6520401406bf20b1b48f6492b82c987eb3c07b51f65298757cd65e1",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/producer/intent_000.json": "5bdd6e7e66097300825d9c2ca039cca4359492758565504e063c6f16fb0d28b4",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/producer/intent_001.json": "54597cc2875af14ee234283c32122ec9162cdf53317d7faffcc6c5ed8a17781b",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/producer/start.json": "96e03e4c0e148f08977f3065fce7ecaf66586a0c4e411abd4df4f1dc44aecf72",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/reference/cell_000.json": "4d75efccb15d70a90ff9168a9368f611b1c52339a6e56479163d9f2d1bc49cf4",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/reference/cell_001.json": "8166306006bdae78580c7281eb40dbb47f38806ee9d3eccba651b549ab6567c1",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/reference/complete.json": "a10ae9032ecadb2b9e1b1f5dc3d07d6e39bd5052825b2562f64ad48613b2fe46",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/reference/intent_000.json": "29b2e55403304575bb175bc7bb425c2a98d995f9b814c603df4d22dfc256abdb",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/reference/intent_001.json": "a7201166ad610c612108d507ee82a90727f4c87d2d31cea4b3aab78dbcb516e7",
+    "results/E843/v1/qualification/stage_good/results/E843/v1/run/reference/start.json": "dc252275538c6f688876f6101d860c4b75c0ef7e18fa6cf02e62742694523807",
+    "results/E843/v1/qualification/stage_good/logs/storage_resume_2026_10_03/E843_freeze_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_good/logs/storage_resume_2026_10_03/E843_freeze_v1_guard.json": "97ba25cb3506f380abcdd8f33cc769daf7a28ba150f414ff76bdb76bfd021d0a",
+    "results/E843/v1/qualification/stage_good/logs/storage_resume_2026_10_03/E843_pipeline_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_good/logs/storage_resume_2026_10_03/E843_pipeline_v1_guard.json": "c3f28e638fcd603b223c03c4b08e1fcc1089955e8e6e10a925295897a07eb0a7",
+    "results/E843/v1/qualification/stage_good/logs/storage_resume_2026_10_03/E843_qualification_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_good/logs/storage_resume_2026_10_03/E843_qualification_v1_guard.json": "880a0b92abcfa44652ba2e901ed181183857ffe80c23f3e26606b90f6bec6d8b",
+    "results/E843/v1/qualification/stage_good/logs/storage_resume_2026_10_03/E843_registration_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_good/logs/storage_resume_2026_10_03/E843_registration_v1_guard.json": "30bad988d9b684004161aaa95dfa9858427f806d51c934d7d26237b3d6fd151a",
+    "results/E843/v1/qualification/stage_good/data/metadata/E843_code_freeze.json": "2fafd13e0737988715c5f5f0ad45044100485d34073612f47c28039a864eea3d",
+    "results/E843/v1/qualification/stage_good/data/metadata/E843_preregistration.json": "28e50ccadf690d35c02dae5d81b83daf7934175c93d2d53407a14dd83b6c3276",
+    "results/E843/v1/qualification/stage_disagreement/tools/E843_contract.py": "f0622395d3c5626c40226e3cd0237abb5e37a1341dce07dfcbbdcab7aae03070",
+    "results/E843/v1/qualification/stage_disagreement/tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "results/E843/v1/qualification/stage_disagreement/tools/E843_reference.py": "7bc88762eba7f5722ea4b02f78c1eae010ebde595693ba1afdcfcc855162e69e",
+    "results/E843/v1/qualification/stage_disagreement/tools/E843_worker.py": "ac3971f76fa2c652572a40042217888bb318c9d0241547cd6a454261da982b00",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/independent_audit.json": "3f9947522069d1000c639de41e430802b959a874b4e4f39b1c3a94c3c44989e9",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/qualification.json": "1a4cffc769970db4ca1db47377fe50a3ddddf9a1cd830bf5ec54674f9c750037",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/analysis.json": "3df1dba796c9f5e16a0c8602104738ac71b0be3fbdb88addec80b14d2de52d4b",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/producer_launch.json": "5f276130dc00ba5f2b8c9ed260d015f63ae78dbecfbbcd6d30c36eac2219ad64",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/producer_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/producer_supervisor.json": "86c2618944ea62992637fb99330bd8fd6586a351f2fd80cbbf8212343312565d",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/reference_launch.json": "f9cce70954d7fc2f196179dde4e4062f2a635cc16a233963673a31885f6dfc4e",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/reference_stdout.bin": "414ddae096f13f9c940ce08e4eb6ae3dc0701c3b8a33efbf0f70cb151fed7e57",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/reference_supervisor.json": "c983853627377aef8a15d061ef29cf1e26b5656dc971d7c80136997a4d57abcf",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/start.json": "5abd55bc51b60b52beed0d04aa34fc36c4a758a867731c83f829f75d86eb674b",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/summary.json": "41bba43d86229219e49b5d1b06650c0380929c4c30472a68beaa0f4acb07bfe8",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/producer/cell_000.json": "6dd207f1dc6c169a5a2d9694cba10bee7ee26d04b7c13a4b99eafa04e19d19c6",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/producer/cell_001.json": "7d7cbbc932d39f919dd6b9aee2ebb60042e595d41083a89c0b1bd624134b87f2",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/producer/complete.json": "55568e7bb1e99a017872131b1a892900de05dcdb49cfd7e879f198896fe5bd41",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/producer/intent_000.json": "9bea5d33f8b35940371c7305eb095c23bcddbf7f82c0eb0026603d718503d501",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/producer/intent_001.json": "5c7a55272a824ea85c5b2089e2513cb2fd9fc98e775dd9c068fc619a81805a49",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/producer/start.json": "ec8d0670376d62cd48324e8507f9353ebefabaeb1c8c1e70a3e4270e81593e84",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/reference/cell_000.json": "11b118c74e36aedaa140ee4312ea6639519064ba6df139010fa2b8685ea149a6",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/reference/cell_001.json": "cd9421cf3a3629ed7aa7d69844fb39d6e3a488f3d5c45cf0814179c4c456d971",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/reference/complete.json": "e00889efd20fefd7db078d026b465489ece742ed2445737a19c5fe35ff4b4953",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/reference/intent_000.json": "0f44bf13805e3c5e17a354a1a345d0c652a774163b058aab317ce05b9a498e67",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/reference/intent_001.json": "7910517acec39db30617999e4bf24400b519859f5d22d4005ce507b318f1451e",
+    "results/E843/v1/qualification/stage_disagreement/results/E843/v1/run/reference/start.json": "ad615064562be20539eb430df8477c8f731d3a2a02d8bc7298dfe66fded86f8a",
+    "results/E843/v1/qualification/stage_disagreement/logs/storage_resume_2026_10_03/E843_freeze_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_disagreement/logs/storage_resume_2026_10_03/E843_freeze_v1_guard.json": "395770e1d56357369c10d55248ae9e1300bbe6ad76cb7cfbb16874996237c1a5",
+    "results/E843/v1/qualification/stage_disagreement/logs/storage_resume_2026_10_03/E843_pipeline_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_disagreement/logs/storage_resume_2026_10_03/E843_pipeline_v1_guard.json": "26c54261228a9158f42d77ec174fa85fd96ddc46864aa05cb3f7afe5a7bf5c9e",
+    "results/E843/v1/qualification/stage_disagreement/logs/storage_resume_2026_10_03/E843_qualification_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_disagreement/logs/storage_resume_2026_10_03/E843_qualification_v1_guard.json": "8cc1a8fc684fdf852790ef759a99d505ad2445486058d82aa61931d9e538fd8b",
+    "results/E843/v1/qualification/stage_disagreement/logs/storage_resume_2026_10_03/E843_registration_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_disagreement/logs/storage_resume_2026_10_03/E843_registration_v1_guard.json": "48ef1dbc48676e55c93673041efb7deae6506bb1aec73491ba814d1475dfbb15",
+    "results/E843/v1/qualification/stage_disagreement/data/metadata/E843_code_freeze.json": "2fafd13e0737988715c5f5f0ad45044100485d34073612f47c28039a864eea3d",
+    "results/E843/v1/qualification/stage_disagreement/data/metadata/E843_preregistration.json": "28e50ccadf690d35c02dae5d81b83daf7934175c93d2d53407a14dd83b6c3276",
+    "results/E843/v1/qualification/stage_deadline/tools/E843_contract.py": "f0622395d3c5626c40226e3cd0237abb5e37a1341dce07dfcbbdcab7aae03070",
+    "results/E843/v1/qualification/stage_deadline/tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "results/E843/v1/qualification/stage_deadline/tools/E843_reference.py": "7bc88762eba7f5722ea4b02f78c1eae010ebde595693ba1afdcfcc855162e69e",
+    "results/E843/v1/qualification/stage_deadline/tools/E843_worker.py": "ac3971f76fa2c652572a40042217888bb318c9d0241547cd6a454261da982b00",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/independent_audit.json": "e731c5dd8ddda08afd77479713425d3a4c0e367943e969ac5720c26ecea7d699",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/qualification.json": "1a4cffc769970db4ca1db47377fe50a3ddddf9a1cd830bf5ec54674f9c750037",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/producer_launch.json": "632e682d770cd9e4ec3b77b46f9ed16370081a31044eaea1c395278f750145b4",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/producer_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/producer_supervisor.json": "98eec6233d08b33719735ecb038e6f969919f6db1fdd990187b1721a674de7ae",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/start.json": "f7f7e36702c316a5a2d183a1ea6bc69a04ad3e55b06a24373120490db1dd80a4",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/summary.json": "55401deffb3a7ba2d0438755385e2e0c9c64c631faa221ad04a2c661de084bf8",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/producer/cell_000.json": "f9d006476d7ce6013a812a57f0ef9496729954e21948ca8db261e85bbfa0c336",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/producer/cell_001.json": "75cfccad1f5fb780a91700842ad95f866391e67032180cb3aa067ada0e88286a",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/producer/complete.json": "8dcb8e204742c8b500e4e43da64e148ae450adef139e76409170bc4f7e0edc1f",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/producer/intent_000.json": "49c29029a9e35ef8e6fddbbe03d27b696d19ed773abf176eae7b0bda13c34e7e",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/producer/intent_001.json": "b0f036ae3741e106547c2a5c04dc545cdd47a3556a68f37ff603866b2fe03c6c",
+    "results/E843/v1/qualification/stage_deadline/results/E843/v1/run/producer/start.json": "979643554be28090827a1c2630559c4c7bdea7f80a625c95904b83a0656ed418",
+    "results/E843/v1/qualification/stage_deadline/logs/storage_resume_2026_10_03/E843_freeze_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_deadline/logs/storage_resume_2026_10_03/E843_freeze_v1_guard.json": "64c9607bf8efc8583f8b0f4b6fdd52b13a740d7fb9343ad6d3c0697529d31c49",
+    "results/E843/v1/qualification/stage_deadline/logs/storage_resume_2026_10_03/E843_pipeline_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_deadline/logs/storage_resume_2026_10_03/E843_pipeline_v1_guard.json": "0238b6e6b4c4ac3dbe50dc02c5241543090e07932dcc9fc4c05f3bd12d637acd",
+    "results/E843/v1/qualification/stage_deadline/logs/storage_resume_2026_10_03/E843_qualification_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_deadline/logs/storage_resume_2026_10_03/E843_qualification_v1_guard.json": "0a461a09d13f9692c8f154560bb24d83db7dd76e201b9a558eefeb57f194eb5c",
+    "results/E843/v1/qualification/stage_deadline/logs/storage_resume_2026_10_03/E843_registration_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_deadline/logs/storage_resume_2026_10_03/E843_registration_v1_guard.json": "edadb274bb78e1eb0cf810cbe51f74772c519f0deaf40586856b63c74d279f51",
+    "results/E843/v1/qualification/stage_deadline/data/metadata/E843_code_freeze.json": "2fafd13e0737988715c5f5f0ad45044100485d34073612f47c28039a864eea3d",
+    "results/E843/v1/qualification/stage_deadline/data/metadata/E843_preregistration.json": "28e50ccadf690d35c02dae5d81b83daf7934175c93d2d53407a14dd83b6c3276",
+    "results/E843/v1/qualification/stage_analysis_corrupt/tools/E843_contract.py": "f0622395d3c5626c40226e3cd0237abb5e37a1341dce07dfcbbdcab7aae03070",
+    "results/E843/v1/qualification/stage_analysis_corrupt/tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "results/E843/v1/qualification/stage_analysis_corrupt/tools/E843_reference.py": "7bc88762eba7f5722ea4b02f78c1eae010ebde595693ba1afdcfcc855162e69e",
+    "results/E843/v1/qualification/stage_analysis_corrupt/tools/E843_worker.py": "ac3971f76fa2c652572a40042217888bb318c9d0241547cd6a454261da982b00",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/original_analysis_source_free.json": "2976f11246983bde7ded34378a7cf8295ebc828d913344a36f7f9e8d79666fd1",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/qualification.json": "1a4cffc769970db4ca1db47377fe50a3ddddf9a1cd830bf5ec54674f9c750037",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/analysis.json": "273ba2cb3e52359e22e6c790a1921750d3d77fb02e8d2bf1a919cc5c085afaf1",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/producer_launch.json": "89c30362f3b3bab7af6409cd3db636f4b6633745d779aa5be267607488aff000",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/producer_stdout.bin": "4a4173477b681b8494d207944dd42e346f22f54f0960a2405865609dad28dfd3",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/producer_supervisor.json": "7828ca07800025c8fd4733c4556bdbbe9719b766236e2a999519938ee64cb0b0",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/reference_launch.json": "45fec52aa279daff312bf1e26fa64e64d816c041a273db32a7a0a61d640a5aba",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/reference_stdout.bin": "414ddae096f13f9c940ce08e4eb6ae3dc0701c3b8a33efbf0f70cb151fed7e57",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/reference_supervisor.json": "82a9e66e794b6b3507c734ff96f6b6f7a61de322718190879b947611060e3f49",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/start.json": "10b547293f1ea2785bb3e2b82145d896c13dcad0c327c3ca1dba7bba4d65b2ba",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/summary.json": "3a0de058af07021e1a1757253e2b1e990f76ede5bb7fee8465030884703a190b",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/producer/cell_000.json": "f50867370f78e453f03c354925955eb42617d1c5bb2477f9deef756e5cd9af32",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/producer/cell_001.json": "162a91152b88f882a111b1b53bdd0c7acf193bd07a8d9ee08a5cae02373c48c7",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/producer/complete.json": "18778231bd2b4dfb4919050c5ecf3c7ba6a9f36840c38b045c4a10d11ead38ba",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/producer/intent_000.json": "16a6580802b234bd79cbfeb8a47cff9a2610622f8821e38283a1cd70843c7815",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/producer/intent_001.json": "aa6d38b035cec2fc45329abd74f804dfc57473b7b47c9bc029872f342967dc73",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/producer/start.json": "253dd3470c179cb7db5e86f874e1fb72b0c2ddbd280d11a6c87246fe93ef55d2",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/reference/cell_000.json": "980b3952399bd33e7d65c895739d4b24a2b1257171c35b483a39894b0008c720",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/reference/cell_001.json": "6989a5a3c3e19459ef7f21012db0f00ed1f210ae7428c48fdf0e696ae6e79e5d",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/reference/complete.json": "3d3a6a9203e2b04205f048206d9a435181b318e3dac26386453d8b86fcbb4283",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/reference/intent_000.json": "beefaa76d8be28db0894a4e17d5697f0faa190a8a89d911de46732fb85ad7744",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/reference/intent_001.json": "112c81524353727a0b470fa950fec9fb3557ef9dfdc22e0d11623664ab84ff51",
+    "results/E843/v1/qualification/stage_analysis_corrupt/results/E843/v1/run/reference/start.json": "9c5348859a868f7ad8ebb973f39cd772baadac77eb8ef27465b865ef47882a7b",
+    "results/E843/v1/qualification/stage_analysis_corrupt/logs/storage_resume_2026_10_03/E843_freeze_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_analysis_corrupt/logs/storage_resume_2026_10_03/E843_freeze_v1_guard.json": "dba3847f2493fb2f72a9bec209aee2c0cde63c72058d0c1560333961e813f19f",
+    "results/E843/v1/qualification/stage_analysis_corrupt/logs/storage_resume_2026_10_03/E843_pipeline_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_analysis_corrupt/logs/storage_resume_2026_10_03/E843_pipeline_v1_guard.json": "db00ce5b22ccd289119cac1659100b004dd1777638fe28f1e9e04996600eac2c",
+    "results/E843/v1/qualification/stage_analysis_corrupt/logs/storage_resume_2026_10_03/E843_qualification_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_analysis_corrupt/logs/storage_resume_2026_10_03/E843_qualification_v1_guard.json": "db1b4d150831608c5b9fa6279b27c404dc4eb022904a7bd4f1338d80be7f8e9a",
+    "results/E843/v1/qualification/stage_analysis_corrupt/logs/storage_resume_2026_10_03/E843_registration_v1.log": "3d599e6ef0b2756913699e098ba233703b2ca8bc99fbb84a57cfeb29ca6b318c",
+    "results/E843/v1/qualification/stage_analysis_corrupt/logs/storage_resume_2026_10_03/E843_registration_v1_guard.json": "8d63bd1d684264d2900dba91a983ef8fd4d294d52551bef9f18abfa7f6694629",
+    "results/E843/v1/qualification/stage_analysis_corrupt/data/metadata/E843_code_freeze.json": "2fafd13e0737988715c5f5f0ad45044100485d34073612f47c28039a864eea3d",
+    "results/E843/v1/qualification/stage_analysis_corrupt/data/metadata/E843_preregistration.json": "28e50ccadf690d35c02dae5d81b83daf7934175c93d2d53407a14dd83b6c3276",
+    "logs/storage_resume_2026_10_03/E843_freeze_v1.log": "b10a29d2350695a784e45943ac489b5d9545daa05fed1600db4cf72dafd665ab",
+    "logs/storage_resume_2026_10_03/E843_freeze_v1_guard.json": "a63c75acd671acbfb0bfb4b72f4805d2cb97c157944471339489cf280dd281d0",
+    "logs/storage_resume_2026_10_03/E843_pipeline_v1.log": "5c47ad647ba90ff762bc82bd62d77ca842feac320193aba7cae73812ceb17120",
+    "logs/storage_resume_2026_10_03/E843_pipeline_v1_guard.json": "21bd423aba00ea08d0e63a954b590eddb240f18fc2bbb4403de03a26f40df4a5",
+    "results/E843/v1/run/analysis.json": "049d37d9a947b8f96fd3a1fdcaa63cba94d14a7efd1a28148bf142088a1df77f",
+    "results/E843/v1/run/producer_launch.json": "d9baf0758a11161ded9b9ab96d0427e1629a80692e3efa40785423962c8773ed",
+    "results/E843/v1/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/run/producer_stdout.bin": "fd7a502a320da11682e143d11fde328ab65e01d1d27c14a3dde85994f4892641",
+    "results/E843/v1/run/producer_supervisor.json": "e07c939829a77c9da1aaca1cbb0930744bcf203336e3fdd46b460de4d3686cd2",
+    "results/E843/v1/run/reference_launch.json": "6aae9a0c9f23bf21c10b2e4ec43cbbc16ee6e13ba90899cb36b1c10880475264",
+    "results/E843/v1/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E843/v1/run/reference_stdout.bin": "809bfc2c0a14da223423e4b5464355999faa35277b0689f556a3a0f343b6dc7c",
+    "results/E843/v1/run/reference_supervisor.json": "97409f6e45db9f3540fed2f4c4e45f0e1b69ebb1c9250faa63c71f25350a1f8e",
+    "results/E843/v1/run/start.json": "1c77af53d0ce4755123ae01be867de1b6e12826f74585844f9d14ab61e56a553",
+    "results/E843/v1/run/summary.json": "0431269861b3379e99d32dd0d1563a3dcd50656db1d3441979d8197f16deed3b",
+    "results/E843/v1/run/producer/cell_000.json": "99b261bf4fe7e3f434806e35c9810af577d57b2b9c1816600a984edaf37564ce",
+    "results/E843/v1/run/producer/cell_001.json": "f38c71c76d2ebf50dd4a2dd6a270b04ca47650d47514b5ad6ea00ee9a297196b",
+    "results/E843/v1/run/producer/cell_002.json": "b8a8c1925a74b00826748228fe79b57a482d48bc89b702478f00cf85f920c388",
+    "results/E843/v1/run/producer/cell_003.json": "c3fecd7e7e55b655188163215d8cc4e3860dbdc139949deab63ef82f56cd5e46",
+    "results/E843/v1/run/producer/cell_004.json": "06e43c77ff4d7d2c6cf67908421b655f2f2740947be59ca78d022ae4cdba51a1",
+    "results/E843/v1/run/producer/cell_005.json": "f208d1a7790d10704b10dd933d236da60ac74f18138fa5ce090e456731cdadc4",
+    "results/E843/v1/run/producer/cell_006.json": "6b4291607a4c88a842d709098dd5aea54181e0a126c7f35d30f43b837c5b9edc",
+    "results/E843/v1/run/producer/cell_007.json": "6e10ae324dfb9fd4999c8cde32b75017912df68b69cd6776ed43e131c9286e86",
+    "results/E843/v1/run/producer/cell_008.json": "8e32bb90ccde96d72c6ca08990693f95552f7f7feeb42d870b47d377338d6ee0",
+    "results/E843/v1/run/producer/cell_009.json": "a9a6ed5e316ceb4152ff1c4575480819ffe59b36e22740ad73672e8fda0c57b9",
+    "results/E843/v1/run/producer/cell_010.json": "b6bcce783410daf7e2b335a3e93aa17e6795f4a1471db5a8a5f10fb8c0689431",
+    "results/E843/v1/run/producer/cell_011.json": "fc6a48d6f5578dbb6c3441c39ffa85d5e997f2093ef2f9e41df139c276ac918f",
+    "results/E843/v1/run/producer/cell_012.json": "0c06bae515ecb1921e8ba7e9c59f92ed437270c4da9d5b4c3ba72c97adb4de30",
+    "results/E843/v1/run/producer/cell_013.json": "c4296c659d84e943aa86ea02497e04bcc5f662538843209ee4214e06a7d0c491",
+    "results/E843/v1/run/producer/complete.json": "e80694446d3afef906dd873a646b7e2e3d1d34263412eb1abbbb7553e2996a85",
+    "results/E843/v1/run/producer/intent_000.json": "3f392f7e6dcd77b4d5084f97c5ffe662b23959b48d40e728630642f221d6f00d",
+    "results/E843/v1/run/producer/intent_001.json": "ec494eb33e8ed0e7c7271e167f597acc185b847cbfd1d8d0e7b9fd439ad45c90",
+    "results/E843/v1/run/producer/intent_002.json": "b9843a4441cfe14d8bb9044b9e919be710665b81270627b613816ffd1ac90376",
+    "results/E843/v1/run/producer/intent_003.json": "d442b9decd10600279817da58509e979ff394f7fc39efea9ec14a7fb2260c999",
+    "results/E843/v1/run/producer/intent_004.json": "9401f004ec6c204ae6b04126bea036af4acab9cc077c678ec967d2635dad816c",
+    "results/E843/v1/run/producer/intent_005.json": "7f129a66320436af791f3015df6f353ddff278445de7a9391acca9c715cc937a",
+    "results/E843/v1/run/producer/intent_006.json": "31fc8d598f9f96cf4b06db54d7898251955ad45813dfe057395e52cd74b751f1",
+    "results/E843/v1/run/producer/intent_007.json": "f38f76434fb6146494c064471d0549a1811cee84ec337dbb27762d06b953bd30",
+    "results/E843/v1/run/producer/intent_008.json": "78b7ef859291bb1563e945af7a28d0073f1908adad4c1c88119a6e1ad3329b57",
+    "results/E843/v1/run/producer/intent_009.json": "a4ae721e167321c41fe30d1b9cf876d4c0402e9c205e4c5eceac4b0e39d90a8a",
+    "results/E843/v1/run/producer/intent_010.json": "502b62dc88ec6d7101738dc4a510c52be0f11ed0b250f4859928b2dc69ec8708",
+    "results/E843/v1/run/producer/intent_011.json": "c29afa48d89854eac41a33b5a3fb85f47845da0a270664cb55d288e0f544e438",
+    "results/E843/v1/run/producer/intent_012.json": "d174746dcbb98a569958163a068e51cd9ca40b5ba9069bfd27b1b006ddea7cfe",
+    "results/E843/v1/run/producer/intent_013.json": "1284e98401e752dc04058b63c31346578e544a8818663de509e425e870399495",
+    "results/E843/v1/run/producer/start.json": "9345ab64d73a7077d8af0ce0eeb58b95dd2f9a1038c881e50caac24a7017b7cb",
+    "results/E843/v1/run/reference/cell_000.json": "b99f508ed8160fac6a72bb05135c202050aa107f078bc0fb1ffb0d71e7762393",
+    "results/E843/v1/run/reference/cell_001.json": "f02ccc8ddf93aa7ac09b070f11c75f26184c41cf49e889a9ca877c665ab3988f",
+    "results/E843/v1/run/reference/cell_002.json": "2a4c5c83e207813792698064086b672e7fc2a56626b279a3a8a40111fc0cee95",
+    "results/E843/v1/run/reference/cell_003.json": "b26aca12da27f45ee1424fbec95f85fe735e69543af775ae7ccf32118a5055ee",
+    "results/E843/v1/run/reference/cell_004.json": "93ca52369a6a24e8852b64344337ac041027cbf1c64003f2604745e7bea2338e",
+    "results/E843/v1/run/reference/cell_005.json": "e90bfac7769047867cc3d2e2ea6d767bb0ccfa0ca5124f459fb96d765a061602",
+    "results/E843/v1/run/reference/cell_006.json": "5e7bfffb1f48bfd2ef10df7adda1a2e5c3fd2e04bbf687ed7d4768c31f1fef31",
+    "results/E843/v1/run/reference/cell_007.json": "3403e572d3811e6dcbdc247519b1efcc5997f0cdcb05e4c60b9794167f8b2eba",
+    "results/E843/v1/run/reference/cell_008.json": "beb386ab2f88261e774fb62647f3ec6a4c0649fe0e95c47c5cb6b34b35757374",
+    "results/E843/v1/run/reference/cell_009.json": "cb034d46c3162d180e0c8337f1359ba222a7b5ece9d54fec43620142425283d6",
+    "results/E843/v1/run/reference/cell_010.json": "80a708e408640e10fa761c51688cb125170c98ac3678d44450380d4e9c13ddd9",
+    "results/E843/v1/run/reference/cell_011.json": "38052b1310a37dd44d2ab7994c9cb8af405f9cb8630ef36f5db758c346545ab3",
+    "results/E843/v1/run/reference/cell_012.json": "320d687284c800eed54193341901491538fae5960b290497e41d0812466e01e8",
+    "results/E843/v1/run/reference/cell_013.json": "fcff93dab7853358bff98c0ed0b6f3c64b82691c0e4c461a6f4235d43d1fe17f",
+    "results/E843/v1/run/reference/complete.json": "d63588a1b58ea65c59d11646e096ab16a22ae8bad5529bc0b89aae08a8242018",
+    "results/E843/v1/run/reference/intent_000.json": "38f5c5dc7f51b9ed4d247d85b1807b3505bb40e52f4ae5d01bc28776b5cf30e9",
+    "results/E843/v1/run/reference/intent_001.json": "f404dd2e00ac18134910c78545705ba8422612f4f197d976f72b218b55112ead",
+    "results/E843/v1/run/reference/intent_002.json": "30909e9a669f3e19c6729947ee18505bb183762d75e0a03ade83850317b12fa6",
+    "results/E843/v1/run/reference/intent_003.json": "7f98735d90cc322de22e0d4ba2cc30480e70b69d1d22c2e2a69c8fd3fda4aa7f",
+    "results/E843/v1/run/reference/intent_004.json": "d57c10bbc21ebe88c44669e83feef9c77e4f180d0b1369c2cd9415a35dd1be4c",
+    "results/E843/v1/run/reference/intent_005.json": "e7b09edb17a1467b8beb5b47788c694018a997ac003c9edd5fd87a47a0ef46a2",
+    "results/E843/v1/run/reference/intent_006.json": "c84aa11bc3739322c3ad7b1cb65257645127036e802f98f11d7054a8ae2d5907",
+    "results/E843/v1/run/reference/intent_007.json": "0b1058e9fe96e9ab1279230d084d194b56ecf3ea0abc3635327227efe525f04f",
+    "results/E843/v1/run/reference/intent_008.json": "14891cf17db99080e784c9c28a668e55918319d15b9870c13eb20ed39bc26975",
+    "results/E843/v1/run/reference/intent_009.json": "5d6fd753e91daf16383968b018c53802507dd6b4345b37834da4de99589ae534",
+    "results/E843/v1/run/reference/intent_010.json": "32246966512ee5a18642349c82998b2d6d189526f73bb98518c941bad00de5fb",
+    "results/E843/v1/run/reference/intent_011.json": "83f630025ab7ebeb1b6e46ce383978acc919d45423c663fbca9607f2bbcc1b2e",
+    "results/E843/v1/run/reference/intent_012.json": "3a74e3770314cc99791f37c4cc479a3fbb62c2e463d8ec38be15ca2b816ee0dd",
+    "results/E843/v1/run/reference/intent_013.json": "0d97d91262d0f8cb770712ca816b70429a22311f6859719eb36d7f4cdd892df6",
+    "results/E843/v1/run/reference/start.json": "e2f7dc422772e6e47ec487948e4e530d53fc8ec685ca468a9e1181f0d8106fd7"
+  },
+  "all_owned_children_ended": true,
+  "no_native_language_key_or_mechanism_inference": true,
+  "original_scientific_gates_unchanged": true,
+  "no_new_source_body_view": true,
+  "shared_Decimal_runtime_limits": true,
+  "external_review": false
+}

@@ -1,0 +1,16 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys,json
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+from src.imaging.exact_annotation_rectangle import classify,pixel_membership
+p=load('data/metadata/E555_preregistration.json');verify_bindings(p['bindings']);assert load('results/E555/qualification/summary.json')['status']=='pass';out=Path('results/E555/v1');out.mkdir(parents=True,exist_ok=False);source={r['annotation_id']:r for r in load('results/E528/v2/TRAIN_serialization_and_geometry_readiness.json')};rows=[]
+for selection in p['selected_geometry']:
+    row=source[selection['annotation_id']];assert row['image_id']==selection['image_id'];obj=json.loads(row['result']['serialization_view']['canonical_JSON']);shape=obj['geometry'] if obj.get('type')=='Feature' else obj;assert shape['type']=='Polygon' and len(shape['coordinates'])==1;ring=shape['coordinates'][0];m=selection['image_metadata'];result=classify(ring,int(m['width']),int(m['height']),selection['source_rotation']);record=dict(annotation_id=selection['annotation_id'],image_id=selection['image_id'],source_geometry_raw_UTF8_SHA256=row['raw_geometry_UTF8_sha256'],source_ring=ring,classification=result,E530_box=selection['result']['containing_pixel_box'])
+    if result['status']=='EXACT_SIMPLE_AXIS_ALIGNED_RECTANGLE':record['rational_containing_box_matches_E530']=result['containing_pixel_box']==record['E530_box']
+    rows.append(record)
+by_id={r['annotation_id']:r for r in rows};seeds=[]
+for seed in p['seed_records']:
+    classification=by_id[seed['annotation_id']]['classification'];membership=pixel_membership(classification['continuous_H_minus_y_rectangle'],seed['absolute_pixel_corner']) if classification['status']=='EXACT_SIMPLE_AXIS_ALIGNED_RECTANGLE' else 'NOT_EVALUATED_UNSUPPORTED_SOURCE_RING';seeds.append(dict(**seed,membership=membership))
+target=[r for r in seeds if r['annotation_id']=='1607' and r['seed_name']=='R'];assert len(target)==1;P2=target[0]['membership']=='FULL_PIXEL_CONTAINMENT' if target[0]['membership']!='NOT_EVALUATED_UNSUPPORTED_SOURCE_RING' else 'NOT_EVALUATED';dump(out/'original_ring_readiness.json',rows);dump(out/'seed_original_region_memberships.json',seeds);dump(out/'summary.json',dict(status='COMPLETE_METADATA_GEOMETRY_ONLY',P1=all(r['classification']['status']=='EXACT_SIMPLE_AXIS_ALIGNED_RECTANGLE' for r in rows),P2= P2,selected_original_rings=len(rows),seed_pixel_records=len(seeds),exact_rectangles=sum(r['classification']['status']=='EXACT_SIMPLE_AXIS_ALIGNED_RECTANGLE' for r in rows),rational_box_agreements=sum(r.get('rational_containing_box_matches_E530',False) for r in rows),R1607=target[0],no_native_pixel_decode_or_view_or_mask=True));targetpath=Path('data/metadata/E555_metadata_processing_exposure.json');assert not targetpath.exists();dump(targetpath,dict(utc=datetime.now(timezone.utc).isoformat(),annotation_ids=[r['annotation_id'] for r in rows],original_TRAIN_groups=sorted({r['folio_group'] for r in p['selected_geometry']}),already_admitted_geometry_only=True,new_manual_views=0,new_word_category_or_protected_values=False))

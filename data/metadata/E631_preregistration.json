@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-10-15T09:46:49.443500+00:00",
+  "before_fortytwo_packaging_and_source_boundary_check": true,
+  "bindings": {
+    "experiments/E631_FORTYTWO_GROUP_PACK_PROTOCOL.md": "e92e497d5438c560f7aec0766504907a26db3f36f6820abd36fb38b3356f4057",
+    "tests/test_E413_unit_parse_relation.py": "a51602e2054809a17f8f32e622ffb9240b59f11e931f67de7f9f0053f89a29c7",
+    "tests/test_native_option_route_adapter.py": "e5676bf8f2501043b23ffc30a0e207087b82cac224c6f4c7f65f1a771f81b750",
+    "tools/E413_unit_parse_relation.py": "7569a0f48ecfc3bd42023d04dbccf8af0d1217551f034bac3851a1beb3d308a4",
+    "src/statistics/native_option_route_adapter.py": "615a73d37cb598f4f5901d957f39b023909053bc1d98adbc10033f848b43ec82",
+    "results/E630/retention_validation.json": "cbbb0385ef1c1a66a98e2584e04826667b0998bac31084b474b04c6b30fa02a1",
+    "results/E630/v1/selection.json": "31068a910723fe4431dbd72952015d55ba7611309eb08c93d5ac3e32ce774e1a",
+    "results/E630/v1/source_option_routes.json": "a5c3a355f6b15dd5d5b51e17d713f0f045b85cb02a8065a9175b7b78ecff0198",
+    "results/E622/v1/NATIVE/models.json": "60ad2576ba88b14c92f7326dfeb371ce248654431da66ca8abd40c4ba008ea45",
+    "results/E590/v1/lexica.json": "bf06d40cdc3f4eab33dbee8dcf62f7202d56cb3568e13a519ecfdc359472674d",
+    "results/E590/v1/alphabets.json": "95f41399a4a6413df273e1ebc31655a61d7cb2d75ee5acf52a8d48c53004bec0",
+    "results/E610/v1/models.json": "227c0d2621f87963d0b06dfc4e0017fd85e380c1ce7f271c22a863ea6385f6b4",
+    "results/E610/v1/control_truth_AUDIT_ONLY.json": "5b141fa66d0aa630044e265ebc20636b45009113fb5974ab84e9a1f8c3852a8b",
+    "results/E621/retention_validation.json": "5c860adf9d26f33184b9d29a860420d78b784829cdbb6b9279ad16ceb9912b66",
+    "results/E622/retention_validation.json": "f0cc71d3034bc49c806dbc73045d5d45e315b741504abeaf4db4c29c2f64a9fe",
+    "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+    "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c",
+    "tools/freeze_E631_fortytwo_pack.py": "bb4fc3893ff519d8f2df416ea219714e9df723fe79f0801bf1e92534a937a0d7",
+    "tools/register_E631_fortytwo_pack.py": "a226f0ea7bf959cf0ca4ab25b7263d44abcf60f10c291ef078f77f3b1cc614d4",
+    "tools/run_E631_fortytwo_pack.py": "756919f68306f27667f924e991730a90c02277b7a9c3d3aeda42b7e30f8cb25e",
+    "tools/verify_E631_fortytwo_pack.py": "e5f1c6a178301476d561532dfb9934bc4d94f68737be160393f9b678f9e34106"
+  },
+  "test_modules": [
+    "tests.test_E413_unit_parse_relation",
+    "tests.test_native_option_route_adapter"
+  ],
+  "models": 32,
+  "native": 16,
+  "controls": 16,
+  "groups": 42,
+  "fixtures": 15,
+  "literal_parse_oracles": 126,
+  "max_seconds": 600,
+  "max_artifact_bytes": 157286400,
+  "no_cipher_search": true
+}

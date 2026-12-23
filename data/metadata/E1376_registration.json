@@ -1,0 +1,22 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1173_proposed_sources.json": "48442116016a2a6b0a8b71d93d32bccea1ee74fb5a294129cdfaf12a17fd6f6b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1376_LITERAL_OPEN_FAMILY_PROTOCOL.md": "7ee7bd24a720011236c52762bf13d61806d10bd9ade36d1aad904484ecb23d05",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be",
+    "tools/E1124_inputs.py": "56c762927b2005bd62acde3eeb2626887c884e294fed46a5dfda81d1968f8271",
+    "tools/E1371.py": "b95cc4301271bc019f2496819320d593836a5baacc1db121016e205043eb4fea",
+    "tools/E1376.py": "7f3404f9c63b7a3bf84096feca3dff35318e06eb57e3c1646f9bcaad454efe0b"
+  },
+  "lane": "adaptive TRAIN literal unfamiliar spelling",
+  "passes_per_phase": 2,
+  "protected_access": false,
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "study": "E1376",
+  "wall_seconds_per_phase": 90
+}

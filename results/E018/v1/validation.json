@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T23:08:09.823963+00:00",
+  "result_sha256": "e9049d8f91958cefbc2c75fb378b91f7349ac09dca5a8f1390b9145e80bd184c",
+  "verification_script_sha256": "5f3409b295dd95b0b08e5bb9dbfa115c07c968d85bfb4833795d8d993e4d48f6",
+  "checks": [
+    "All prior seals and source hashes preserved",
+    "Both Necrologium files exactly reconstructed by independent character-scanning cleanup",
+    "Every stage inventory/edit offset and published table row independently verified",
+    "Pinned first-party Git trees and all six acquired repository blobs verified",
+    "Both Casebooks exemplars independently inventoried with ElementTree, without DTD/network execution",
+    "156 scientific tests pass; no new model/entropy outcome or holdout use"
+  ],
+  "test_output_sha256": "80beddc66eee7a04a5482858f569bf58ce40a0c70fdc711e5003747997922840"
+}

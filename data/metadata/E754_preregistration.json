@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-17T03:13:55.427365+00:00",
+  "before_GET": true,
+  "max_GETs": 2,
+  "max_views": 0,
+  "HTML_cap": 524288,
+  "PDF_cap": 16777216,
+  "initial_url": "https://www.persee.fr/doc/scrip_0036-9772_2008_num_62_1_3985",
+  "article_id": "scrip_0036-9772_2008_num_62_1_3985",
+  "bindings": {
+    "experiments/E754_PRIMARY_ARTICLE_ADMISSION_PROTOCOL.md": "52e8b9be9f1b9b920e9883efb9da2a62ba7ac71dc904e57ff5e3217a28abd2d4",
+    "tools/register_E754.py": "6165ac1e8b38ddd173ca0591c05727add26afbe510cc208099c1d1c2ed59c947",
+    "reports/LR115_MEDIEVAL_SHORTHAND_RULE_READINESS_REPORT.md": "56a7919171c8a7ecd1e6dc4cbbbd0c0a9acf217d9fa2de5c536492763b668098",
+    "results/LR115/v1/independent_audit.json": "adba8d8ad936b245ca6aae885800d4d900e48f1f69a960da101a41d543eea82d",
+    "literature/notes/LR115/02_primary_sources.json": "eb8881e1f702b88800899e2d9012b3af0c3a4ed32a24b43a22aef4d65d277f00",
+    "src/corpus/inert_html_document.py": "a5fd60207687d3585ed05b3b012e85619bca9277149016f656bcfe82880dbd9d",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29"
+  }
+}

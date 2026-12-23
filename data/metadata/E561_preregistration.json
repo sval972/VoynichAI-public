@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-10-14T14:12:12.839869+00:00",
+  "before_selected_text_metadata": true,
+  "bindings": {
+    "experiments/E561_RAW_OPTICAL_TECHNICAL_TEXT_METADATA_PROTOCOL.md": "39d6504c1994a185b334a63dcd3e5f35a25b8eb76c2f2af744282edc6b7ef7c7",
+    "src/imaging/bounded_tiff_text_fields.py": "35173a3c7a42bb23909f7c9b370b7d0a0cd7505ad9be48ce92e236d2e3aac256",
+    "tests/test_bounded_tiff_text_fields.py": "56170fdf699a231cb2392f96238c3dff5f9d4ae0a97c46d5b13de724d35af132",
+    "src/imaging/bounded_classic_tiff_directory.py": "bc3604741cca9905f98565871dfd1d22e43bb529301bc1fda404b8068a9b21f7",
+    "tools/register_E561_text.py": "403bca4e82cefe39abd60484f7327596c7cbf0e484a2a70fed3022b74f78d4e3",
+    "tools/run_E561_text.py": "e5245325ff85f178f6f35557e553b607ae93f256f58614ff94c54d6f3387a6d1",
+    "tools/verify_E561_text.py": "789f3bcfcbdf78712d867bbac9e7a3980b8059500a8ea1f5a0425cc4a0677e60",
+    "literature/raw/E560/v1/raw_MB450RB_001.prefix": "a7c911f812e8f2ee598f06471a38d89451fec338858c58207b7100ea62122dd7",
+    "results/E560/first_headers_and_document_text.json": "7e9eee8006ce11dc882cd9277ac3a298c4c169e20907faf4e14bffbe50323861",
+    "results/E560/retention_validation.json": "a822b15aa1824fc264797294146e91a519db1b004d22202aa20dfb02d28348e0"
+  },
+  "source_path": "literature/raw/E560/v1/raw_MB450RB_001.prefix",
+  "fixtures": 10,
+  "no_network_or_pixels": true
+}

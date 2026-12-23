@@ -1,0 +1,40 @@
+{
+  "utc": "2026-10-15T18:05:54.189684+00:00",
+  "before_budget_point_computation": true,
+  "bindings": {
+    "experiments/E667_MISSING_BUDGET_SENSITIVITY_PROTOCOL.md": "9678aa088ac41db83fb095c2211ff911ced96ecc7b180b07b5704714ea49a7eb",
+    "tools/register_E667_budget_sensitivity.py": "daa8b897445db3ecb5b63aa3a321b42bf138365f7513cabbc56973087690367a",
+    "results/E666/report_artifact_manifest.json": "db6ab3dad56bf7ac7b4d6a79f0978b5c7b28dfd2fd1539c935036151672838be",
+    "results/E666/v1/INPUT/cases_without_paired_labels.json": "df0e5a84b496a67044d70033116f694d6e88cc84a9423be49799601b8d102585",
+    "results/E666/v1/TRANSFER/cases/C1_K16_DESIGN_ONLY_COUNT_ONLY.jsonl.gz": "86c56396560477ad7fe8741097c07f48e1effc872b9b07cddd68d832c4bc6abe",
+    "results/E666/v1/PREDICTIONS/scores_by_case_role_surface_and_novelty.json": "885a75cdb2d5abb858ce944667848af6d80ed5dca07001772ab14f9a866a1995",
+    "results/E664/v1/INPUT/learning/C1.jsonl.gz": "ce9ce4b418783d8b0688895b177e0badb5ff0e583be451d101cc7f6b2b863adf",
+    "results/E664/v1/INPUT/resources/DESIGN_ONLY.json": "7ec6e8ada459983ce1fe0cca175bce262ff55c48e79b3d3635d6dcf11318709a",
+    "results/E662/v1/CONTROLS/TRUTH_ONLY/teacher_codebooks.json": "685fdd98d301981f37a69b778d680aff821ad5dc53dc6a25d5457776dfff92f6",
+    "results/E662/v1/CONTROLS/TRUTH_ONLY/probe_answers.jsonl.gz": "1d7624be1e6e0c20ab4af1fb6c0631e186361922488fb9a78e11e52e7f7e1f4d",
+    "results/E662/v1/CONTROLS/WORKER_INPUT/probes.jsonl.gz": "5f95b8bf74d6cdeccd7d81c16c2f4dcf682e64ec46242a18d1d275ee4add0c91",
+    "src/statistics/bounded_lexical_omissions.py": "39e5f55e74aefdda76c241807ca78fd7ffc72e7514dbd1e2d676f70f06cd4175",
+    "tools/E665_independent_omission_trace.py": "221ebb9efb4614c8c30880cbedee7a97e1679de86a47ce6780fa9884552a8f8a",
+    "src/statistics/observed_crib_recovery.py": "73a228da1aafc1a2c92c4f6813d616842049bd6ca4b58d57b8344020a41ae75b"
+  },
+  "selected_successful_case": "C1_K16_DESIGN_ONLY_COUNT_ONLY",
+  "deltas": [
+    -100,
+    -10,
+    -1,
+    0,
+    1,
+    10,
+    100,
+    500
+  ],
+  "new_cases": 7,
+  "linked_cases": 1,
+  "max_checks": 5000000,
+  "max_word_steps": 200000,
+  "max_rounds": 64,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E667_STOP_AFTER_CURRENT_CASE",
+  "diagnostic_not_new_validation": true
+}

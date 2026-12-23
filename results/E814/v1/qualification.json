@@ -1,0 +1,319 @@
+{
+  "utc": "2026-10-17T17:09:56.793499+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "no_network": true,
+  "cases": [
+    "actual-source-selection",
+    "fresh1602-metadata-and80MiBcap",
+    "synthetic-source-selection",
+    "80MiB-selection-boundary",
+    "source-reject-name",
+    "source-reject-name",
+    "source-reject-size",
+    "source-reject-size",
+    "source-reject-md5",
+    "source-reject-sha1",
+    "restriction-PDF_private_flag",
+    "restriction-item_flags",
+    "plan12",
+    "plan13",
+    "plan14",
+    "plan15",
+    "plan16",
+    "validPDF",
+    "HTTP18",
+    "HTTP19",
+    "HTTP20",
+    "HTTP21",
+    "HTTP22",
+    "HTTP23",
+    "HTTP24",
+    "stream25",
+    "stream26",
+    "stream27",
+    "stream28",
+    "stream29",
+    "stream30",
+    "stream31",
+    "stream32",
+    "stream33",
+    "syntax34",
+    "syntax35",
+    "syntax36",
+    "syntax37",
+    "oversize80MiB-decision-only-not-streamed",
+    "redirect39",
+    "redirect40",
+    "redirect41",
+    "redirect42",
+    "redirect43",
+    "redirect44",
+    "redirect45",
+    "redirect46",
+    "redirect47",
+    "redirect48",
+    "redirect49",
+    "redirect50",
+    "duplicate-Location",
+    "countfields52",
+    "countfields53",
+    "countfields54",
+    "countfields55",
+    "countfields56",
+    "countfields57",
+    "countfields58",
+    "countfields59",
+    "countfields60"
+  ],
+  "case_count": 61,
+  "synthetic_function_pipeline_drivers": [
+    {
+      "mode": "direct",
+      "path": "results/E814/v1/qualification/source_free_direct",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [
+        "parser",
+        "pdfinfo"
+      ],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity",
+        "parser",
+        "pdfinfo"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "redirect",
+      "path": "results/E814/v1/qualification/source_free_redirect",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [
+        "parser",
+        "pdfinfo"
+      ],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity",
+        "network",
+        "entity",
+        "parser",
+        "pdfinfo"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "unsafe_redirect",
+      "path": "results/E814/v1/qualification/source_free_unsafe_redirect",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "second_redirect",
+      "path": "results/E814/v1/qualification/source_free_second_redirect",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity",
+        "network",
+        "entity"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "denied",
+      "path": "results/E814/v1/qualification/source_free_denied",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "outer_error",
+      "path": "results/E814/v1/qualification/source_free_outer_error",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "length_mismatch",
+      "path": "results/E814/v1/qualification/source_free_length_mismatch",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "digest_mismatch",
+      "path": "results/E814/v1/qualification/source_free_digest_mismatch",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "non200_cap",
+      "path": "results/E814/v1/qualification/source_free_non200_cap",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "worker_failed",
+      "path": "results/E814/v1/qualification/source_free_worker_failed",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "checker_failed",
+      "path": "results/E814/v1/qualification/source_free_checker_failed",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "bad_container",
+      "path": "results/E814/v1/qualification/source_free_bad_container",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [
+        "parser"
+      ],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity",
+        "parser"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "parser_failed",
+      "path": "results/E814/v1/qualification/source_free_parser_failed",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity",
+        "parser"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "pdfinfo_failed",
+      "path": "results/E814/v1/qualification/source_free_pdfinfo_failed",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [
+        "parser"
+      ],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity",
+        "parser",
+        "pdfinfo"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "count_disagreement",
+      "path": "results/E814/v1/qualification/source_free_count_disagreement",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [
+        "parser"
+      ],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity",
+        "parser",
+        "pdfinfo"
+      ],
+      "not_actual_network_process_integration": true
+    },
+    {
+      "mode": "before_pdfinfo_deadline",
+      "path": "results/E814/v1/qualification/source_free_before_pdfinfo_deadline",
+      "actual_parent_worker_entity_final_functions": true,
+      "synthetic_network_PID_supervisor_guard_records": true,
+      "real_source_free_pypdf_or_pdfinfo_calls": [
+        "parser"
+      ],
+      "premature_final_rejected": true,
+      "called": [
+        "network",
+        "entity",
+        "parser",
+        "pdfinfo"
+      ],
+      "not_actual_network_process_integration": true
+    }
+  ],
+  "actual_owned_process_cases": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "non200_64KiB_worker_cap_exercised": true,
+  "PDF_80MiB_worker_boundary_not_streamed": true,
+  "oversize80MiB_decision_only_buffer_test": true,
+  "finite_controls_not_wire_historical_or_complete_network_integration_proof": true
+}

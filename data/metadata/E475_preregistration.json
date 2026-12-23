@@ -1,0 +1,48 @@
+{
+  "frozen_utc": "2026-10-13T00:30:58.714682+00:00",
+  "bindings": {
+    "experiments/E475_KNOWN_TEXT_UNIT_EXPANSION_INFERENCE_PROTOCOL.md": "c6da764c392418c520d18b62989eb6487e54862562af9fb6bcf4e7640b6b813e",
+    "src/statistics/unit_expansion_crib.py": "5ed92b398521234378c3c1860e5bd8cf5eb9c986097c748b25a3314dc39123a4",
+    "tests/test_unit_expansion_crib.py": "0d569807d56a9ca84c7978e6c291957da9057030ce812a0ec75777aec241d834",
+    "tools/register_E475_inference.py": "007a11ad9bffba032cc559ef32147ad91ab24679e97a67befd13ad5d0a2d8071",
+    "tools/run_E475_inference.py": "119e4bc0d1b3aa86a576f92faef18cebb5d00735fec4b16188f70e0cb557c347",
+    "tools/verify_E475_inference.py": "01c1f7c8e29a89b791adeb1e9d57b11f7e6f50f4a07fcea0b860982247e92341",
+    "tools/freeze_E475_outputs.py": "1ce292e1f74e7753bfbc147bfaa02d6d50af983b18692d0d7deffe5e962d1f36",
+    "results/E468/v1/summary.json": "f4cee8b7ccb647a847a4f6091239a238b4cf18383da6386be8a93936f0c55739",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E468/v1/document_058.json.gz": "194c1df09cbaa1b8f49d7f134b11605b6ef1c9a343ecd17756341de03ae02e95",
+    "results/E468/v1/document_161.json.gz": "113b174b083ee74aceb4ea6545f9e86971ecb5c4d353a8081ef0113f3c931ec3",
+    "results/E468/v1/document_353.json.gz": "18461d0da00af408a0cea362d32fe3447a4af9b67cdd4a4a345944e29b99ab96",
+    "results/E468/v1/document_356.json.gz": "7865d441244fa11d658556cd9dadfe24503695fed051e3333e1ad13892e3a8bf"
+  },
+  "cohort": [
+    {
+      "name": "udhr-san.txt",
+      "path": "results/E468/v1/document_058.json.gz"
+    },
+    {
+      "name": "udhr-nep.txt",
+      "path": "results/E468/v1/document_161.json.gz"
+    },
+    {
+      "name": "udhr-hin.txt",
+      "path": "results/E468/v1/document_353.json.gz"
+    },
+    {
+      "name": "udhr-mar.txt",
+      "path": "results/E468/v1/document_356.json.gz"
+    }
+  ],
+  "modes": [
+    "CODEPOINT",
+    "BASE_MARK",
+    "DEVANAGARI_VIRAMA"
+  ],
+  "selected_words": 12,
+  "maximum_encoded_length": 8,
+  "maximum_literal_length": 24,
+  "maximum_expansion": 16,
+  "maximum_nodes": 50000,
+  "maximum_solutions": 128,
+  "maximum_seconds": 300
+}

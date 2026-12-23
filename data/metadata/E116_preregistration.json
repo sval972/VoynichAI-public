@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-10-02T02:22:30.394576+00:00",
+  "protocol": "experiments/E116_arabic_prediction_protocol_v1.md",
+  "sha256": "30ff800328549417a8ce72006974276f19715c8d57d128745836b6016f415eac",
+  "inputs": {
+    "results/E115/report_artifact_manifest.json": "d46a5fbc32312149a3a7b1c7f893a0eb48ac35885656b04d15956bef1c2b2c51",
+    "data/metadata/E115_preregistration.json": "dc5f287a79e7b617c4e9573f6277c99a72fef1f5d1444f70c5b5a77813f7058c",
+    "results/E115/v1/INCLUSIVE_pool.jsonl.gz": "366233f443424c0544e750fe875cde47c1667ff0113c080678bc9c894252e767",
+    "results/E115/v1/UNMARKED_PARAGRAPHS_pool.jsonl.gz": "0f421483002b9b8d23ccabade031f4ae7b42709472b03988494ba14b848aeae3",
+    "results/E112/v1/nodes.jsonl.gz": "c3e72913b9ceb924f5303966ba27e911e0ad69fcdd6f801b8772fa66521ab9e2",
+    "data/raw/E111_sources/canon_current.xml": "4b28ffd17a2612dc557d7f53bb7e217b4e6d218ab300df54dca01acad53970bc",
+    "src/corpus/arabic_electronic.py": "1ca6033a555241d240195f3e07c7fb87ea009ee85ec0fed0aa10fda5cceacca9",
+    "src/statistics/matched_prediction.py": "908957520ab5c386ef310aabcd6e25527b0579b35fadf92b2b0e659d0d75bd18",
+    "tools/run_matched_prediction.py": "fb023e085d4c159484c44ff6062b190d7e0d38da35acdcb376391c3aa83bea45"
+  },
+  "prior_unique_hash_checks": 6934,
+  "calibration_group": "/TEI[1]/text[1]/body[1]/div[5]",
+  "evaluation_group_closed": "/TEI[1]/text[1]/body[1]/div[2]",
+  "main_holdout_used": false,
+  "prediction": "Mean CTX-minus-EDGE gain512 > gain128 for each qualified view; raw sign uncommitted."
+}

@@ -1,0 +1,9 @@
+{
+  "frozen_utc": "2026-09-22T22:06:10.988731+00:00",
+  "protocol": "experiments/E038_readiness_protocol_v1.md",
+  "sha256": "8c341c343d058ae21b083c98f1ba00f738139dcd0f6275562550822b7b839906",
+  "prior_seal": "results/E037/report_artifact_manifest.json",
+  "prior_seal_sha256": "592e12e0f69436cd499933defa514ba32fba9512efc9337406bb92c5f683e7be",
+  "new_source_discovery_started": false,
+  "prior_hash_checks": 705
+}

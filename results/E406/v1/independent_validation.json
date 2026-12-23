@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "exact_cases": 17199,
+  "complete_solution_sets_and_root_domains_exact": true,
+  "root_domains_checked": 34398,
+  "independent_forward_key_catalog_counts": {
+    "1": 6,
+    "2": 34,
+    "3": 170
+  },
+  "strict_expansion_cases": 1998,
+  "predictions": {
+    "Q1": "PASS",
+    "Q2": "PASS",
+    "Q3": "PASS",
+    "Q4": "PASS",
+    "Q5": "PASS"
+  },
+  "producer_E376_equivalence_checks": 5733,
+  "full_search_node_trace_not_independently_replayed": true,
+  "no_native_or_corpus_exposure": true,
+  "seconds": 0.8584369999589399
+}

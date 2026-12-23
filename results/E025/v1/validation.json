@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "time": "2026-09-20T19:38:38.938527+00:00",
+  "new_source_files": 21,
+  "all_java_blobs": 31,
+  "new_bytes": 79299,
+  "anchors": 22,
+  "local_links": 6,
+  "external_code_executed": false,
+  "verifier_sha256": "a3be0c8d4379f9e51d60d3f02a41780899f0095a21a6fdbfceff24a3dcbc78ca"
+}

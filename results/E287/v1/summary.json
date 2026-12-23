@@ -1,0 +1,110 @@
+{
+  "case_family_diagnostics": 1500,
+  "families": [
+    "BACKGROUND_ONLY",
+    "PROPOSAL_RULES",
+    "ORACLE_UNION"
+  ],
+  "groups": {
+    "BACKGROUND_ONLY": {
+      "ALL": {
+        "records": 500,
+        "outside_support": 83,
+        "same_signature_exclusions": 21,
+        "conservative_correct_upper_bound": 396,
+        "supported_originals": 417,
+        "supported_original_correct_upper_bound": 396,
+        "upper_bound_is_not_tight": true
+      },
+      "CHANGED": {
+        "records": 181,
+        "outside_support": 17,
+        "same_signature_exclusions": 21,
+        "conservative_correct_upper_bound": 143,
+        "supported_originals": 164,
+        "supported_original_correct_upper_bound": 143,
+        "upper_bound_is_not_tight": true
+      },
+      "UNCHANGED": {
+        "records": 319,
+        "outside_support": 66,
+        "same_signature_exclusions": 0,
+        "conservative_correct_upper_bound": 253,
+        "supported_originals": 253,
+        "supported_original_correct_upper_bound": 253,
+        "upper_bound_is_not_tight": true
+      }
+    },
+    "PROPOSAL_RULES": {
+      "ALL": {
+        "records": 500,
+        "outside_support": 83,
+        "same_signature_exclusions": 1,
+        "conservative_correct_upper_bound": 416,
+        "supported_originals": 417,
+        "supported_original_correct_upper_bound": 416,
+        "upper_bound_is_not_tight": true
+      },
+      "CHANGED": {
+        "records": 181,
+        "outside_support": 17,
+        "same_signature_exclusions": 1,
+        "conservative_correct_upper_bound": 163,
+        "supported_originals": 164,
+        "supported_original_correct_upper_bound": 163,
+        "upper_bound_is_not_tight": true
+      },
+      "UNCHANGED": {
+        "records": 319,
+        "outside_support": 66,
+        "same_signature_exclusions": 0,
+        "conservative_correct_upper_bound": 253,
+        "supported_originals": 253,
+        "supported_original_correct_upper_bound": 253,
+        "upper_bound_is_not_tight": true
+      }
+    },
+    "ORACLE_UNION": {
+      "ALL": {
+        "records": 500,
+        "outside_support": 83,
+        "same_signature_exclusions": 0,
+        "conservative_correct_upper_bound": 417,
+        "supported_originals": 417,
+        "supported_original_correct_upper_bound": 417,
+        "upper_bound_is_not_tight": true
+      },
+      "CHANGED": {
+        "records": 181,
+        "outside_support": 17,
+        "same_signature_exclusions": 0,
+        "conservative_correct_upper_bound": 164,
+        "supported_originals": 164,
+        "supported_original_correct_upper_bound": 164,
+        "upper_bound_is_not_tight": true
+      },
+      "UNCHANGED": {
+        "records": 319,
+        "outside_support": 66,
+        "same_signature_exclusions": 0,
+        "conservative_correct_upper_bound": 253,
+        "supported_originals": 253,
+        "supported_original_correct_upper_bound": 253,
+        "upper_bound_is_not_tight": true
+      }
+    }
+  },
+  "partition_refinement_word_checks": 269768,
+  "predictions": {
+    "complete_diagnostics_and_no_actual_exact_excluded": true,
+    "nested_bounds_nondecreasing": true,
+    "proposal_bound_le405": false,
+    "oracle_union_increases_bound_ge10": false
+  },
+  "joint_descriptive_pass": false,
+  "answer_informed_diagnostic_not_a_decoder": true,
+  "known_fixed_prior_literal_marker_and_rule_family": true,
+  "oracle_union_extra_annotation_supervision": true,
+  "not_a_tight_optimum_or_universal_decipherment_impossibility": true,
+  "seconds": 22.888370799992117
+}

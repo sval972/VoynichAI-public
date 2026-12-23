@@ -1,0 +1,17 @@
+{
+  "experiment": "E069",
+  "frozen_utc": "2026-09-24T23:24:47.336789+00:00",
+  "protocol": "experiments/E069_source_gap_protocol_v1.md",
+  "sha256": "2ef5c842525b28120ab8052db22f3c84cc91533be8a8b5c110a48cdb25a374eb",
+  "prior_seal": "results/E068/report_artifact_manifest.json",
+  "prior_seal_sha256": "6bd4ff661cd4679e6f6fdcc2d2cace49fcfb41269d82bb6cbdf31d21d90cb30d",
+  "input_hashes": {
+    "results/E043/v1/source_review.json": "786a31acf0b9313fb566f026d915b0dc2d3cf645994982b3c04fcde92c8ee792",
+    "data/metadata/E021_source_manifest.json": "1a95e1cd924b9614c7197cdbb827b75460e2001b0355b76ad67328a2bf8850d1",
+    "literature/notes/L001_hauer_kondrak_review.md": "da365678cee8adad603bfa47150056100101686525331729e06db879abacd85b",
+    "data/raw/L001_sources/HK_Q16-1006.pdf": "1f172d0af13cd1b2be3b261201d9a6ab03342f7c8fb4829d168c7d50e87818a6",
+    "data/raw/L001_sources/HK_Q16-1006_extracted.txt": "25a429a57f8b7bf3739ba38909af5eaa29f8cd6e3b5bbd68d7cfca3b830ddf23",
+    "data/raw/E008_sources/units_2608.17096v1.html": "cd47d210047503a054cd3a39b76f9ae1a67e0239514603dabe8dbec440a137b5"
+  },
+  "new_external_review_started": false
+}

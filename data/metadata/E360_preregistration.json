@@ -1,0 +1,50 @@
+{
+  "frozen_utc": "2026-10-08T22:18:33.076612+00:00",
+  "bindings": {
+    "tools/register_E360_physical_word.py": "1610d19737b041075bcbdd709c074d5341bf956f3d7d31ecf284918bbdd3bdab",
+    "tools/prepare_E360_physical_word.py": "bcef459841dca0da70200ab7790a7745ed1ab36362a6e2ef3dcdbff6ad273679",
+    "tools/verify_and_seal_E360_physical_word.py": "c0cbeeb1b04e98c6335d2519b74b1aa33d1274ea0192c546edc54677738767f6",
+    "data/metadata/E357_preregistration.json": "74b67c5123ef20088dfbeb3ce380a0b09e698b42c92cc3dc4453955cc80dc678",
+    "data/metadata/E355_reference_observations_v2.json": "874bcb2dfc85fbc54c208ea6261010299f19ea76190ee3a5c0e272e6a5c6507a",
+    "data/metadata/LR038_original_alphabet_observations_v1.json": "9d59221128bd33b2a019809e5089b85573522dec8efd3cb7641380334ce568b0",
+    "literature/raw/LR034/bsb00013084_original1v.jpg": "295ae2fa4a1ad1a2d16278a3a28bab823f6515e0e88520e767661dc7d1691e7f",
+    "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg": "f9ab853c2623204eebb4040b32b7515bef41ec286a34cfb2e4b793becfedf69a",
+    "experiments/E360_historical_first_word_physical_protocol.md": "66df0af6da6fbb2e64d168acf0c5cef7007b342ae6b7e69ba7bd0bfcedaf5e6a"
+  },
+  "regions": [
+    {
+      "id": "first_word",
+      "source": "literature/raw/LR034/bsb00013084_original1v.jpg",
+      "box": [
+        486,
+        1504,
+        959,
+        1662
+      ],
+      "size": [
+        473,
+        158
+      ]
+    },
+    {
+      "id": "printed_key",
+      "source": "literature/raw/LR038/Omont_1897_printed254_provider_preview.jpg",
+      "box": [
+        373,
+        1155,
+        1622,
+        1320
+      ],
+      "size": [
+        1249,
+        165
+      ]
+    }
+  ],
+  "total_view_budget": 2,
+  "views_per_region": 1,
+  "supplied_reference": "Oportet",
+  "same_observer_primed": true,
+  "no_count_forced_units": true,
+  "no_new_source_or_native_exposure": true
+}

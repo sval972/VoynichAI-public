@@ -1,0 +1,28 @@
+{
+  "experiment": "E090",
+  "frozen_utc": "2026-09-28T03:49:54.249435+00:00",
+  "protocol": "experiments/E090_position_protocol_v1.md",
+  "sha256": "815520a5d69ddb479499f6359b94bce95198e56032399c17678e533f88852297",
+  "inputs": {
+    "results/E089/report_artifact_manifest.json": "9f657179363488bd7b5963389f2c08fbfd18d5588d441373e2e93697beb3565f",
+    "results/E088/v1/models.json": "a65527301400409ebaedef88b60e13107a673c4e4d2168202811a93781bd2122",
+    "results/E089/v1/models.json": "ebb9d350049d59c5e57c811eeea1d04b79b122a88bc4a954d106c734fde5ca5f",
+    "results/E087/v1/groups.json": "ee1a48758a696b0cf6cfbe0186783ece4f3fb98b6eeafc3fbd51eddfc15f1a3f",
+    "results/E087/v1/paragraph_usage.jsonl.gz": "e51d8ed973adba2f1ebc8e53e73baae19894c7af920d280b584b1c89f20fc7fe",
+    "src/corpus/source_control_views.py": "2ccdd93bec2a32b1cf6bcbc8f2d63aed94e4f74141599c1292f4661277b3d750",
+    "src/models/known_key_context.py": "3bce7848ff200b66aea377304c21bf1ff8ea0ec1aa3e97f290f2d45f62b3ca62",
+    "src/statistics/domain_transfer.py": "c9978222a5e4b44ff8dd7ed6831afdd91af9eec3576a63230eda3426c05941e4",
+    "src/statistics/breadth_overlap.py": "5f826db8a75e1dc8b3047478d132a0e8ec49aa394a2f91e2c6a6405761fcf2b7",
+    "tools/run_domain_transfer.py": "1adde3ab38658ec039085428e55f7f282488b6d91ffe496699edfd08b4706d8d",
+    "results/E086/v1/LA/nodes.jsonl.gz": "3c33f5a3026d80d523d3da0a61ef55bc356c0792cda6e7282db733561957ab18",
+    "results/E086/v1/EN/nodes.jsonl.gz": "f4b50683ac16c9b94f3968aad77742331427958e9c3e3f3ef2e30cce9774daa0",
+    "results/E089/v1/fit_LA.jsonl.gz": "f77f795f9fa0d2e3ae78d64ec0f1dbeb7622c47fc2db2d91b12753ec23169173",
+    "results/E089/v1/fit_EN.jsonl.gz": "a92135d446b4493f167c5771d7509621907e497f1c8cd18ccc8f1e9b9e161773",
+    "results/E088/v1/fit_LA_NEW.jsonl.gz": "e899bbd9c946db7069e47cf23d1e303bb1680e7edca03dd713474f6fdbe337ec",
+    "results/E088/v1/fit_LA_BIBLE.jsonl.gz": "e8bacb72e62d4b570598f7352556e337a1aedb5a91fc2dd3cf191929d7aaa70c",
+    "results/E088/v1/fit_EN_NEW.jsonl.gz": "b72706d8350c9b331947464b364672e2c4709ad7fd297337445ef48f9537fb28",
+    "results/E088/v1/fit_EN_BIBLE.jsonl.gz": "55777d03c389f7dff94f9a793c4ec11f1a61be5940f610aa536b10c5c4401cc4"
+  },
+  "prior_unique_hashes": 4481,
+  "main_holdout_used": false
+}

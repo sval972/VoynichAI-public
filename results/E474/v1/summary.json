@@ -1,0 +1,28 @@
+{
+  "status": "pass_execution",
+  "panels": 8,
+  "qualified": 99,
+  "option_counts": {
+    "f71r": 2,
+    "f71v": 1,
+    "f72r1": 2,
+    "f72r2": 1,
+    "f72r3": 1,
+    "f72v1": 1,
+    "f72v2": 1,
+    "f72v3": 2
+  },
+  "search_nodes": 33,
+  "search_censored": false,
+  "complete_minimum": 93,
+  "witness_upper_bound": 93,
+  "capacities": {
+    "12": "REFUTED_LOWER_BOUND",
+    "13": "REFUTED_LOWER_BOUND",
+    "30": "REFUTED_COMPLETE_SEARCH",
+    "31": "REFUTED_COMPLETE_SEARCH"
+  },
+  "P2": "SUPPORTED_NARROW_MODEL_REFUTED",
+  "body_seconds": 0.1997990000527352,
+  "no_semantic_values": true
+}

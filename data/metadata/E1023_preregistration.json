@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-22T14:50:24.756801+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_external_call": true,
+  "candidate_identity_and_annotation_UNVERIFIED": true,
+  "logical_regions_not_ink_masks": true,
+  "semantic_observers": 1,
+  "bindings": {
+    "experiments/E1023_LOGICAL_REGION_DOCUMENTARY_PROTOCOL.md": "4a389ecadfdf1d53d67d67d06709d1fe3e5b944039539719816184f9dacc04ea",
+    "data/metadata/E1023_input_spec.json": "8a952af48c6242195838eb30011e6367c5dae4967bc4c7e54ef9331049184fe0",
+    "data/metadata/E1023_proposed_namespace_history.json": "08c965ba86228d30609d61f1e81f29807ecd42a2f7ec8ab58ff16cff8ea5fd83",
+    "reports/RESEARCH_DECISION_AFTER_E1022.md": "770ef03b29872580ed2bb2aba5b4f157a80f9735f9dd670457893d6ba4880d88",
+    "results/E1022/v1/independent_audit.json": "0ef7e7ea948bd344ea741716655367c7038afdfb1d7003d205669bcc46f81507",
+    "reports/E1022_VERSION_IDENTITY_PLAIN_LANGUAGE_ADDENDUM.md": "546ff5a7c993f263aff0245c41b7a65f6ff3feba6d6626fca4f2724130fa991d",
+    "data/metadata/E1022_postseal_additional_exposure_note.json": "1b76ccf1d2ff020518a527452a4e875f4f13fc67ac25fe7416b67adc06315b42",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d"
+  }
+}

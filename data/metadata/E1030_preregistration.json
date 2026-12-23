@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-22T16:23:24.798650+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_external_call": true,
+  "candidate_identity_UNVERIFIED": true,
+  "semantic_observers": 1,
+  "bindings": {
+    "experiments/E1030_UCI_TRAJECTORY_SEMANTICS_DOCUMENTARY_PROTOCOL.md": "52b0c7078bc5b324c77a29280d032d2dcec61056bd7976dd8f440e498d5ea656",
+    "data/metadata/E1030_input_spec.json": "046358f119c937d9c758c1aa2ce6199e869e6336ecf7e23a76c2e6e8b52607e4",
+    "data/metadata/E1030_proposed_literal_history.json": "f6e01df882b21a84d67b5ecf03fc603c62961706544183887b018c6fbc48cbd1",
+    "reports/E1028_CENTERED_CANVAS_DEVELOPMENT_REPORT.md": "c256be6fb626c26ada4a492694f0148b27890d036f1cfacf11ea0a600399495d",
+    "results/E1028/v1/independent_audit.json": "315441d542a0613133be58f9e3a5334dc368445699213cef64a1c84a06e52940",
+    "reports/E1029_IAM_ONLINE_MEASUREMENT_DOCUMENTARY_REPORT.md": "9e183235fd9f814344198c8739161595cfdc48d1df8b833e1dcd85d47107d753",
+    "reports/E1029_UNAVAILABLE_SOURCE_AND_FRAME_FIELDS_ADDENDUM.md": "1159d1d2eb1861c60c02afe42eed99a5b8f05df078ae5ccd5a7de1df00670d0f",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1022_postseal_additional_exposure_note.json": "1b76ccf1d2ff020518a527452a4e875f4f13fc67ac25fe7416b67adc06315b42"
+  }
+}

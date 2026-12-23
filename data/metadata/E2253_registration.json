@@ -1,0 +1,32 @@
+{
+  "id": "E2253",
+  "source": "results/E2249/producer_output.json.gz",
+  "sha256": "e1cff35d5cf73a9361e5d0681715ca8ece80a8c259bd916a76d2385ac37ed82b",
+  "split": "data/metadata/folio_split.json",
+  "split_sha256": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+  "out": "results/E2253",
+  "bindings": {
+    "src/statistics/occurrence_ambiguity.py": "f7398a15293dcffbb24add2c68d29c451edc523e835c034fb23f84e499735ef0",
+    "src/statistics/canonical_families.py": "998de5ecfe53cb04f28ed0342a1fbb05bf5633d3609fa49c1986c72f23905e48",
+    "src/statistics/local_dictionaries.py": "749293936c9831bff1a7906b6484a0c2569a9056295246bfb6a40663309c4116",
+    "src/statistics/mixed_dictionary.py": "bd5f0995d1747e2a53781168d154f740b05ebcd36283cf52f979ddd0e3055d13",
+    "src/statistics/pinned_sat_adapter_no_proof.py": "ff187525fd71de22f07d73bf285b3c28df8f5eb8a80aafc4639638a6a2c34e29",
+    "tools/run_occurrence_ambiguity.py": "7c086ee08ccd5b6dc82a932eb951f1a45a6499535010d5a74f5778adf7360875",
+    "tools/prepare_occurrence_ambiguity.py": "657282b1d71ffbc15660830ca16fd1ca7794b1f5b2313bf89d185de2717e8553",
+    "tests/test_occurrence_ambiguity.py": "66224b829045c5d366b79409ebecee1b1d847ea05adf8d3e2284f9c41cf31e73",
+    "experiments/20261123_OCCURRENCE_AMBIGUITY_DECISION.md": "7f92de87d832ee945aa8c064ea5317c0ab096d2c63d30c5f60e3dc8d016e0e1b",
+    "experiments/E2253_OCCURRENCE_LISTS_PROTOCOL.md": "2dbb2566a2c269edb4a4187ea6df536279b61c4fed05b7b4cab396bfea0f5293",
+    "results/preparation/20261123_occurrence_ambiguity/owned/output/auditor_receipt.json": "543dbcb6abaae964a02665ebcdaaf8933cd810086253d3faead66afb0060421b",
+    "data/metadata/20261123_AMBIGUITY_E2249_history.json": "bd0a3a21eae621562d1e08e6715f6a81917a7b4c3869f6721bcc077100d95033",
+    "data/metadata/E2249_closure.json": "ff89fe46816733f0601d46e9849a23eeb6603ae8c3c6c8d33c507565f143b9f0",
+    "data/metadata/E2251_closure.json": "7dd8ecf724d9966aa1c991be135877af0b042d852e79c26c5f96d9f503157f28",
+    "envs/E747_sat_site_v2/pysat/solvers.py": "253654d8efabae650a0d136ad2f2e6d30b57206b1fb70846c714197468a28f7e",
+    "envs/E747_sat_site_v2/pysat/__init__.py": "3b0c655f025e7a1f58d1cc5fa99ff4826f6bea82190c1b349b75d050230319cd",
+    "envs/E747_sat_site_v2/pysolvers.cp313-win_amd64.pyd": "9079e835b7e55d998af991563f67bcbf056249c445756506e7e0ce6c53e80b15"
+  },
+  "status": "FROZEN_READY",
+  "passes": {
+    "producer": 1,
+    "auditor": 1
+  }
+}

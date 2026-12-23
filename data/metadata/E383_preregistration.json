@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-10-09T01:28:19.075901+00:00",
+  "bindings": {
+    "experiments/E383_FULL_ARCHIVE_INTEGRITY_PROTOCOL.md": "ed77dc8f64390fdbf4ca8006eb0f376edd6aa71f158f979b33c0cab0d0f28251",
+    "results/E008/v1/results.json": "a3628c2081014c284a33bf8ca63befaeb66906c413a21ff858ccb8fee9afc49d",
+    "logs/E364_E355_fixture_source_provenance_gap.md": "83e55f7ed9e46cadf038925ab745a3e9a5eaa3f40c81b5e0f8c72e20cada6a9b",
+    "results/E364/ancillary_E355_current_fixture_validation.json": "0a1ec761adcc7fae1c4e0f903e15187ac27a645ea1e117cb1921fa1b1673d552",
+    "tools/E383_archive_descriptors.py": "a58e322ad59647c899929f5fcf1a2cf00db4d10a556c34ee1a02834b14d477d1",
+    "tests/test_E383_archive_descriptors.py": "e7b862a931ab9b5f53acb0775ac7fc29fa713d84b056c2a4b23ea4dbe914cd09",
+    "tools/register_E383_archive_integrity.py": "f463493f97520d43c562a23fab4a3b51bb771320f7a0564a651003b92fe57773",
+    "tools/run_E383_archive_integrity.py": "89bc8aad175a34208752e65909104940e43cc33322c7bc678cb1d94eaad4d2c3",
+    "data/metadata/E383_archive_hash_plan.json": "582fcd1a695fce5e86ea75d75e1d15140e22b3008ac4c2f02a8310d9019dfc62"
+  },
+  "plan": "data/metadata/E383_archive_hash_plan.json",
+  "source_manifests": 419,
+  "expected_artifacts": 42797,
+  "seconds_cap": 1800,
+  "checkpoint_every_files": 500,
+  "artifact_cap_bytes": 104857600,
+  "protected_content_checksum_only": true,
+  "source_fixture_version_gap_not_repaired": true
+}

@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "report_sha256": "41dc88f572dd42c665f80d518b0215b7a0909f4f1cb98ad3239fda463d5a3141",
+  "numeric_inventory_rows_verified": 8,
+  "original_failures_preserved": true,
+  "plain_language": true
+}

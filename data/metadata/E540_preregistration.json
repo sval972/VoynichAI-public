@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-10-14T08:59:59.240642+00:00",
+  "bindings": {
+    "experiments/E540_FROZEN_PRIOR_COMPLETE_KNOWN_FAMILY_PROTOCOL.md": "8ea754d31226d385bbcbb77001342b9a5819ee625f389831a8fca938bf7ddb31",
+    "tools/register_E540_prior.py": "d3c238e8ee66634fe512077b2f16b9ef778fc1fd18dd69027de54aa45e676222",
+    "tools/prepare_E540_prior_inputs.py": "c2bf890d09673f582423a03494e0b23e8cc541882e3768b46c1578216afbd597",
+    "tools/run_E540_prior.py": "7498c2d4483ac54fc77e554efd6bf4cfbb519b4f39d0e29cc27f562b580622b1",
+    "tools/verify_E540_prior.py": "7cdc7141f082ca1d776493b8c7b80a3f8ff4e40ef18edb8ac0085050236471b0",
+    "results/E537/v1/ORACLE_PLUS_100_HASH_00_decoded_raw_keys.json": "6edccfa9869f19dc5c40edb93f8c0b2c4e4b2c2555cc27d49c7b24ce842cdbff",
+    "results/E537/retention_validation.json": "8399a862514f23497a3c946cc64b4968acfc1a42343c09e45b2df620bca68a44",
+    "results/E522/v1/frozen_fitted_model.json": "fb3fd262e1dce9dcd7a47ca652ddea3639dd1e16107a9084aadd7156f07d4684",
+    "results/E522/v1/all_scores.json": "e060e33d2a6a4e245a129ebbd432ad733605aee012b64d60feec252e7def1c1b",
+    "results/E520/v1/legacy_scoring_segments.json": "8c34c6319c5e1d58efe1fbc737d6f2754d175f7283bf89e1e329216eafd5019c",
+    "results/E520/v1/external_scoring_segments.json": "de9d5706802bc2b80395bebb06b6210aa813da9912e7cb765841b4cf9960c5fc",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f",
+    "src/statistics/segment_character_prior.py": "e435851f1cbc1d2a20d07f5700562cfa99a37b1631ad0a4a1e77c875977e61a1",
+    "tests/test_segment_character_prior.py": "586aa0f454939c7bd03152a9b4898743f4b5461a1d4a09730013f5dafe284c63"
+  },
+  "orders": [
+    0,
+    2,
+    5
+  ],
+  "tie_tolerance": 1e-08,
+  "candidate_keys": 16,
+  "prior_refit_forbidden": true,
+  "supplied_known_unitizer_original_vocabulary": true
+}

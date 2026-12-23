@@ -1,0 +1,39 @@
+{
+  "experiment": "E237",
+  "frozen_utc": "2026-10-04T14:33:01.861997+00:00",
+  "protocol": "experiments/E237_iid_emission_protocol_v1.md",
+  "sha256": "214648510cbce7d1e2ed45e962cb5f6bda4fb45b2d55adea05238bfd2902b31c",
+  "code": {
+    "src/statistics/iid_code_emissions.py": "f6a6c11e36b759053d7e9bb4a1649ad65f9e56aae383a565b6b0003217707d31",
+    "src/statistics/iid_emission_channel_graph.py": "565801628b0ecd7cb8c0fef7e6596d2f07393814155ee9f8ee3ab3dbdf5e7a46",
+    "tests/test_iid_code_emissions.py": "50c7d34f7355d97b39c749e94467f4f984757e11a0eabe85b862d0c359a11ebc",
+    "tools/E237_iid_emission_helpers.py": "8764c8174065378e74229db1445c4cbc8c80fb44ff5515a78f53eb6e01fd2e64",
+    "tools/run_E237_iid_emission_qualification.py": "683075824464460f6dea39af78b7abcbd05f587bebbd08e50f5d4e39fdb2fe07",
+    "tools/verify_E237_iid_emission_qualification.py": "06ba0ce1dbf555831e02f5ec2507f25fdd2cae5716841106b9035a1576bf83e1",
+    "tools/register_E237_iid_emission_qualification.py": "e7c33d13e5a48378998d8f5ae981a89a0bea80e5ae1b28e22ec2fc77f7968a5b"
+  },
+  "inputs": {
+    "results/E201/v1/unigrams.jsonl": "16704e252613a58ca7af392b5cb90c7d12e99e8a21ba0da370a798036e6002f8",
+    "results/E201/v1/bigrams.jsonl": "2ff5265054b58127c6a852b9e624443642ec5c51fdec533aa09e1695f0a2cb8f",
+    "results/E201/report_artifact_manifest.json": "edeb62935fee1e3ceb27a9ab0d19281d6ae367fe56b7e8a3200d2bdd48017a74",
+    "data/raw/LR007_naibbe/v2_sources/07_naibbe_v2.py": "8a28fc7677a9a117ad79e8060b42059eb17069bea58d82ccf7ef1f0747ea06b7",
+    "data/raw/LR007_naibbe/v2_sources/10_references__naibbe_tables.csv": "4e7cfd54b7ec66515d39a51e11ec97e8e19b643b0b189124eebc3982e707dcec",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "tools/E216_channel_helpers.py": "2608e9aca41dfeb8c0c02ae74193fb97c6dcc5f31876f38325dcadb7ef150566",
+    "src/statistics/sparse_trigram_channel_graph.py": "323f802a7bcf9279f642f3657ecdb99f4dbf1f7418e9d87ff81003f67e4572e3",
+    "src/statistics/trigram_channel_graph.py": "98f82c1f8d3dfa7ce5b53cae69ad8b276f7af0b923d8ed8be02f2ae6956a8473",
+    "src/statistics/component_channel_graph.py": "ebfc99502893679d4f186f68a1feeefe19cf36662074ed209d8e866b97da27b2",
+    "src/statistics/context_reading_graph.py": "5c6e2739a301eb26420a54ed8c2921f86f49e1cb8565614c1c2b0278adcfbb02",
+    "tests/test_sparse_trigram_channel_graph.py": "8e4fc459e68cd02ff4207f6be26ff46b5f7168d089a9dd3869de6683e6ae49da",
+    "tests/test_trigram_channel_graph.py": "e92e711559fd312889de5949cbb47f72d3bddf864c2165fd253ae931836c32bf",
+    "tests/test_component_channel_graph.py": "c2f082c1d5dfc72df5ce141ee598701fec488feeddd43cc16ffaed8e757b1e3a",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "before_source_emission_or_graph_outputs": true,
+  "fixtures": 77,
+  "graph_records": 23256,
+  "long_records": 12,
+  "source_rows": 552,
+  "explicit_IID_not_finite_deck": true,
+  "prior_unique_hash_checks": 24940
+}

@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-20T22:01:05.458595+00:00",
+  "protocol_path": "experiments/E902_DISTINCT_PRINTED_BOTANICAL_CATALOGUE_PROTOCOL.md",
+  "URL": "https://archive.org/advancedsearch.php?q=title%3A%28%22medical+botany%22%29+AND+creator%3A%28Woodville%29+AND+mediatype%3Atexts&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=creator&fl%5B%5D=year&fl%5B%5D=date&fl%5B%5D=volume&fl%5B%5D=collection&fl%5B%5D=mediatype&sort%5B%5D=identifier+asc&rows=10&page=1&output=json",
+  "entity_cap": 524288,
+  "request_timeout": 35,
+  "parser_timeout": 15,
+  "scope_storage_cap": 16777216,
+  "prediction": "At least one first-returned eligible Woodville Medical botany catalogue lead",
+  "prediction_unassessed_if_no_admitted_entity": true,
+  "before_selector_implementation_or_source": true,
+  "bindings": {
+    "experiments/E902_DISTINCT_PRINTED_BOTANICAL_CATALOGUE_PROTOCOL.md": "47471cd1a8cf195a2a27e09f446424c181cfc48da93fcc9c3b01d321b1e41008",
+    "tools/E902_seed.py": "28be4b3ad8cad4fc13f47b718ead8dcd0dff71a5cbbce810945bd728b2246e20",
+    "tools/prepare_E902_history_OP.py": "54718d0b6063ab920cc3e47d841449ddc7c6a292767ac37a3875caceeed107a0",
+    "tools/register_E902.py": "30ac478fa24c06781eb5490e4209ff2f3004a0f90493818c03f9faea244dd8be",
+    "data/metadata/E902_query_seed.json": "884bf8a8130e761b7d37da21048879031e4e4b20785d835bfdf342de2d707a96",
+    "data/metadata/E902_source_history.json": "6c04ccea95bf1aecafaa1721587bef8609fe160848a63622fa48c1788d7c140c",
+    "data/metadata/E902_history_review.json": "b20957e33d50ef48146e90b88b68180c200c11ff87e80510a901633a470ee992",
+    "logs/resume_20261019_checkpoint_117.json": "d44fba25829591d47bdd3faa9509dc732fdcbe070a85775d2a7da868953193ef",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "results/E901/v1/independent_audit.json": "6a73214229819edca6919addfb75a72ec8d387a91ecd495cd13c81f8930de697",
+    "results/E901/report_artifact_manifest.json": "54e878b357083212e6bd98d187e86ebba9ceec12dfe27727e5dc694985faf15a",
+    "reports/E901_RECORDED_METADATA_TECHNICAL_STOP_REPORT.md": "94fe4596a589f9fe602a0820bfb5ada2bdc4d51221c5995d402cc4a76dbe53c1",
+    "reports/LR159_BOTANICAL_PLATE_CATALOGUE_SEED_REPORT.md": "a0005ecfafd83e4e3593857b91106af50f0f91c172de70d120add933edcd06da",
+    "reports/E895_RETAINED_CONTROL_SCHEMA_COMPLETION_REPORT.md": "cf8f56be68de678cad4b898fea7169872135d350bad9e2776d4724b7c1f261fc",
+    "results/E895/report_artifact_manifest.json": "acb6c1e3ab6767f5ed0ca8034d3e9e5bc5ff070228110abd733955a1f47a6c73",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

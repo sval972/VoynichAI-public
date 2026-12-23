@@ -1,0 +1,29 @@
+{
+  "experiment": "E266",
+  "frozen_utc": "2026-10-04T20:37:07.590344+00:00",
+  "protocol": "experiments/E266_stopped_component_probability_protocol_v1.md",
+  "sha256": "558d148721ed68fffab57ddb5b14a5473653d59f7421bb8ff02ec56814cc2cea",
+  "code": {
+    "src/statistics/stopped_component_probability.py": "c6beb42d432c730b74f93e391fbaabe292eedc8c32c833733e56660946160caa",
+    "tests/test_stopped_component_probability.py": "395b08efd9d0fa8b3031a2e2d857369cfe679c806c976e3ad9056e46fd29bf3a",
+    "tools/E266_control_spec.py": "820aa9d6e427e0f4fabc6abc6bbc7e2d337a10439b6cb23787523c345b9cfb4c",
+    "tools/run_E266_stopped_component_probability.py": "0290956a26d8c9588768dc5f543635652dde7fcb0e9d9ba66480fc95a403f380",
+    "tools/verify_E266_stopped_component_probability.py": "e5a51ee2d73454dd90e9173a2e05d4d3235c13fb95cc682ad050e5fbb3a8d0e9",
+    "tools/register_E266_stopped_component_probability.py": "0cb1cbc0f04a84f5e6dde997bf482a1104bfe59dd0a38214906ba67737350a72"
+  },
+  "inputs": {
+    "results/E265/report_artifact_manifest.json": "6982d2f0730baa076779e763defbabaa37980d9229f549ee00478c76a8cb11e2",
+    "results/E247/report_artifact_manifest.json": "825d26ebf809a0c348eacc7cc94a204550386a829c712be098abb245e3f52904",
+    "results/E260/report_artifact_manifest.json": "0c70f65ab0e4b425258b2f6f000cab4e2e2868e23cfc01a614e28fe998e56e1d",
+    "results/E263/report_artifact_manifest.json": "1c64725fe2181e52a3dd12e3e71b2a50bea353b950b7975c18881ce8dc796f03",
+    "tools/run_with_storage_base_guard_v2.py": "bf95a6ae0d396540ee5db552b5b225950dc97b16883a07a7230bd5520cf9b54f",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "before_fixed_control_outcome_queries": true,
+  "source_free_only": true,
+  "no_supplied_plaintext_length": true,
+  "expected_cases": 558,
+  "expected_posterior_queries": 93,
+  "fixtures": 31,
+  "prior_unique_hash_checks": 33039
+}

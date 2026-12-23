@@ -1,0 +1,20 @@
+"""Create the separately versioned backend; preserve E586 bytes unchanged."""
+from pathlib import Path
+source=Path('src/statistics/finite_support_code_decision.py').read_text(encoding='utf8')
+target=Path('src/statistics/partial_support_code_decision.py');assert not target.exists()
+def change(old,new):
+    global source
+    assert source.count(old)==1,old
+    source=source.replace(old,new)
+change('Exact finite-support quotient of the unrestricted injective codeword model.','Exact partial-code existence formulation of the unrestricted injective model.\n\nDerived from the frozen E586 compiler, separately qualified in E588. Private\nunassigned sentinels are not literal codewords or a full-key quotient.')
+change('class FiniteSupportModel:','class PartialSupportModel:')
+change('self.capacity_impossible=self.domain<len(self.units)','self.capacity_impossible=self.domain<len(self.units);self.cardinality_impossible=len(self.raws)>len(self.words);self.closed_count=bool(self.raws) and len(self.raws)==len(self.words)')
+change('if self.capacity_impossible:\n            self.compilation_complete=True;','if self.capacity_impossible or self.cardinality_impossible:\n            self.compilation_complete=True;')
+change('self.effective_domain=len(self.pool)+min(len(self.units),self.domain-len(self.pool));self.width=max(1,(self.effective_domain-1).bit_length())','self.effective_domain=len(self.pool)+len(self.units);self.width=max(1,(self.effective_domain-1).bit_length());self.sentinel_ids={u:len(self.pool)+i for i,u in enumerate(self.units)}')
+change("if self.effective_domain<2**self.width:\n                for v in self.variables.values():self.solver.add(z3.ULT(v,z3.BitVecVal(self.effective_domain,self.width)))", "for u,v in self.variables.items():\n                concrete=z3.ULT(v,z3.BitVecVal(len(self.pool),self.width))\n                self.solver.add(concrete if self.closed_count else z3.Or(concrete,v==z3.BitVecVal(self.sentinel_ids[u],self.width)))")
+change("for ri in range(len(self.raws)):self.solver.add(z3.Or(*[self.pair_expressions[(wi,ri)] for wi in range(len(self.words))]))", "for ri in range(len(self.raws)):self.solver.add(z3.Or(*[self.pair_expressions[(wi,ri)] for wi in range(len(self.words))]))\n            # A deterministic word has at most one distinct encoded image.\n            # These constraints are implied, but improve propagation.\n            for wi in range(len(self.words)):\n                check_time();terms=[self.pair_expressions[(wi,ri)] for ri in range(len(self.raws))]\n                if len(terms)>1:self.solver.add(z3.AtMost(*terms,1))\n                if self.closed_count:self.solver.add(z3.Or(*terms))\n            if self.closed_count:\n                for ri in range(len(self.raws)):\n                    check_time();terms=[self.pair_expressions[(wi,ri)] for wi in range(len(self.words))]\n                    if len(terms)>1:self.solver.add(z3.AtMost(*terms,1))")
+change('capacity_impossible=self.capacity_impossible)','capacity_impossible=self.capacity_impossible,cardinality_impossible=self.cardinality_impossible,closed_count_deduction=self.closed_count,representation="PRIVATE_UNASSIGNED_PARTIAL_EXISTENCE")')
+change("if self.capacity_impossible:return dict(**common,status='IMPOSSIBLE',native_status='NOT_RUN_CAPACITY_CERTIFICATE',reason_unknown=None,witness=None,negative_certificate='COMMON_DOMAIN_CAPACITY',seconds=0)", "if self.capacity_impossible or self.cardinality_impossible:return dict(**common,status='IMPOSSIBLE',native_status='NOT_RUN_FINITE_CERTIFICATE',reason_unknown=None,witness=None,negative_certificate='COMMON_DOMAIN_CAPACITY' if self.capacity_impossible else 'MORE_RAW_TYPES_THAN_WORD_TYPES',seconds=0)")
+change('one_quotient_model_not_literal_key_enumeration=True','one_partial_existence_witness_not_literal_key_enumeration=True,unassigned_sentinels_are_not_actual_code_values=True')
+change("negative_certificate='FINITE_SUPPORT_BV_UNSAT'", "negative_certificate='PARTIAL_SUPPORT_BV_UNSAT'")
+target.write_text(source,encoding='utf8')

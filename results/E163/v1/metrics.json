@@ -1,0 +1,146 @@
+[
+  {
+    "arm": "paired_white",
+    "mode": "greedy",
+    "role": "original_grid",
+    "cases": 64,
+    "nonempty_outputs": 32,
+    "decoded_labels": 152,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "paired_white",
+    "mode": "greedy",
+    "role": "score_repetition",
+    "cases": 64,
+    "nonempty_outputs": 32,
+    "decoded_labels": 255,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "paired_white",
+    "mode": "beam32",
+    "role": "original_grid",
+    "cases": 64,
+    "nonempty_outputs": 32,
+    "decoded_labels": 177,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "paired_white",
+    "mode": "beam32",
+    "role": "score_repetition",
+    "cases": 64,
+    "nonempty_outputs": 32,
+    "decoded_labels": 254,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "mispaired_white",
+    "mode": "greedy",
+    "role": "original_grid",
+    "cases": 64,
+    "nonempty_outputs": 32,
+    "decoded_labels": 115,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "mispaired_white",
+    "mode": "greedy",
+    "role": "score_repetition",
+    "cases": 64,
+    "nonempty_outputs": 32,
+    "decoded_labels": 345,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "mispaired_white",
+    "mode": "beam32",
+    "role": "original_grid",
+    "cases": 64,
+    "nonempty_outputs": 32,
+    "decoded_labels": 320,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "mispaired_white",
+    "mode": "beam32",
+    "role": "score_repetition",
+    "cases": 64,
+    "nonempty_outputs": 33,
+    "decoded_labels": 474,
+    "nonempty_despite_all_frames_blank": 1
+  },
+  {
+    "arm": "paired_varied",
+    "mode": "greedy",
+    "role": "original_grid",
+    "cases": 64,
+    "nonempty_outputs": 2,
+    "decoded_labels": 2,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "paired_varied",
+    "mode": "greedy",
+    "role": "score_repetition",
+    "cases": 64,
+    "nonempty_outputs": 4,
+    "decoded_labels": 15,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "paired_varied",
+    "mode": "beam32",
+    "role": "original_grid",
+    "cases": 64,
+    "nonempty_outputs": 3,
+    "decoded_labels": 3,
+    "nonempty_despite_all_frames_blank": 1
+  },
+  {
+    "arm": "paired_varied",
+    "mode": "beam32",
+    "role": "score_repetition",
+    "cases": 64,
+    "nonempty_outputs": 6,
+    "decoded_labels": 11,
+    "nonempty_despite_all_frames_blank": 2
+  },
+  {
+    "arm": "mispaired_varied",
+    "mode": "greedy",
+    "role": "original_grid",
+    "cases": 64,
+    "nonempty_outputs": 0,
+    "decoded_labels": 0,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "mispaired_varied",
+    "mode": "greedy",
+    "role": "score_repetition",
+    "cases": 64,
+    "nonempty_outputs": 0,
+    "decoded_labels": 0,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "mispaired_varied",
+    "mode": "beam32",
+    "role": "original_grid",
+    "cases": 64,
+    "nonempty_outputs": 0,
+    "decoded_labels": 0,
+    "nonempty_despite_all_frames_blank": 0
+  },
+  {
+    "arm": "mispaired_varied",
+    "mode": "beam32",
+    "role": "score_repetition",
+    "cases": 64,
+    "nonempty_outputs": 1,
+    "decoded_labels": 1,
+    "nonempty_despite_all_frames_blank": 1
+  }
+]

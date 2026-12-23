@@ -1,0 +1,10 @@
+{
+  "status": "pass_acquisition_source_only",
+  "mode": "DOCUMENTED_2_7_TAG",
+  "commit": "0bdbbb7fbc3162cf5afd64728113895f4cd85c58",
+  "source_files_ready": 4,
+  "requests": 8,
+  "body_seconds": 3.352382200071588,
+  "exact_runtime_identity": "UNESTABLISHED",
+  "no_native_or_pixel_values": true
+}

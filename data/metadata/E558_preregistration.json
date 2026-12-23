@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-10-14T14:01:09.706456+00:00",
+  "before_f1r_child_requests": true,
+  "bindings": {
+    "experiments/E558_F1R_OPTICAL_FILE_METADATA_PROTOCOL.md": "bddd87a16be67e3b1db44d92558548a64d0eba6c496a852868d65abc44cbd210",
+    "tools/prepare_E558_registration.py": "1a16313e16486cbab0adcea428378659d528523059a2df1a8a730bca6e71e5ed",
+    "tools/acquire_E558_metadata.py": "f1eec86f85f6c537fff84b7d07466743a5be7b2134c279886a3e2f2d6a8bee40",
+    "tools/freeze_E558_inventory.py": "251a67651550aa2697b3e92c34f8c4c9d090073d467d0c28e5477d04a2be5a64",
+    "tools/verify_E558_inventory.py": "b01543767a6acb176d82987ac1499e5b39fe18b63585cef91a744e2fe392432f",
+    "src/corpus/public_drive_metadata_rows_v2.py": "aeaf7e89b225571d132155c79c3550395039d6cfcfceec90239a2ec7d9bd0993",
+    "tests/test_public_drive_metadata_rows_v2.py": "50186f51dbf3f73ea52f9852ef6746d5c18939ce6265e3d849ab51e886c5baa2",
+    "tools/verify_E557_inventory_v2.py": "3c5c63c77d1aeeeb79e3567f20e76a23c4e3f685dc62f338c314825a269eb5e0",
+    "results/E557/observed_child_metadata.json": "38ce23000b434a9fb3c75742000f18a2f7d845362764d767a824b3a592050cbb",
+    "results/E557/independent_metadata_audit.json": "81b82a79df9863a00eac5656ae42f151a77c26db687758c004054ded050d83ee",
+    "results/E557/retention_validation.json": "6b291ef2892ff6801eb29c8a29f7fc29861cff60ffb610a02c5ae774398ee494"
+  },
+  "max_requests": 2,
+  "max_bytes_each": 4194304,
+  "max_seconds_each": 60,
+  "no_native_payload": true
+}

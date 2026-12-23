@@ -1,0 +1,44 @@
+{
+  "bindings": {
+    "data/metadata/E1151_model_freeze.json": "3826673f32783f9bac8e0b031cf860afd198b7c51714c5f700692ffe4c726b60",
+    "data/metadata/E1155_preregistration.json": "4a09fb61954a94733531fde107eb637520d4ed94db1dc88369b9c3ffc51ca665",
+    "data/metadata/E1316_registration.json": "543cc26529c547b810a95a5371ed80a591f140a215079cb3c984f43efbb6d891",
+    "data/metadata/E1321_E1150_source_history.json": "d12b72a0b9dbc23f40d9665b7ac691f5a3c623fb027ff3934a71546290957748",
+    "data/metadata/E1321_E1155_source_history.json": "b2a1b1b330c7cb28b96b5bcd376d076c891dcf9e4882c34c5a54c7a10fa203c8",
+    "data/metadata/E1321_TRAIN_models_source_history.json": "dda4244b9ecf0ff9ef4195a4ed5cb21f46277c87f164490ef67c19cc25719e61",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1321_LENGTH_CONDITIONAL_CONTEXT_PROTOCOL.md": "a834961f783268f9f0cde355d30baa68ff9f96b0385556b6c618d3cb3efa1997",
+    "logs/research_run_20261026/E1321_scientific_checks.txt": "851210893c8941599744835d3ec9fc83c036ed7a070cb8ca8e829e913f250b9e",
+    "src/statistics/emission_main_effect.py": "1a6410f3d1336e03e1b659b424b7ac0bd4c81183c8b8743c1e0494323457645a",
+    "src/statistics/invariant_wordshape.py": "fe705d3f3aaeb96c80fbb629466d18a167dc4055196273df95ff20f414e4f001",
+    "src/statistics/persistent_profiles.py": "15186439c4c73a956ee68aab3c9e4c8d6ade48f394dcd83b52ceaefadfaaf6c4",
+    "src/statistics/word_budget_sampling.py": "eb06042ed9a8f05ed9e4f4566eeecc7027c8be534dc1875e88d2306e6ed83226",
+    "tests/test_E1316.py": "6ddc7e12c33923a509875bec471cfb1abd175b3e669446dc8c64deb084c51539",
+    "tests/test_E1321.py": "1e64f9d05bdb824ae4914366b9c2ff45877ab4d8c299c0bf14e90d453655bbe1",
+    "tests/test_emission_main_effect.py": "f4658edb49661014d24600dc54f3f0dff218b8a79e69c3a9b3f916f7aeb2c512",
+    "tests/test_invariant_wordshape.py": "597044546bc0be63bd2041e5d16904eccd38d06eae43d8db32ad9a47f4a22cd9",
+    "tools/E1128_count_oracle.py": "f12e7a787e0246921eff2a3e0474edba2c9921dc8b47a670f7728ca50c997571",
+    "tools/E1131_sampling_oracle.py": "8767abb1acf7a528daf02fd74a57ef67b89bd1e07e5732a1cbbc2f19262cb1cb",
+    "tools/E1142_profile_oracle.py": "312b22c349cc855b8a9baed5eb06856570d16b0b2bda03acd7b92cecb1337ee6",
+    "tools/E1149_oracle.py": "c5437d0f2c5372fd4e637f1f68e7dc04806adc811408513b05b86cbad9b14a9e",
+    "tools/E1155_oracle.py": "efa4932c71d25ad3a7ae39ad45d218a9ff1df6d1f6c3a5b422960fad9e15110b",
+    "tools/E1180_io.py": "e5cf4b636d1992d1c569c00a39e5e57da700ff9e2f03bb3dd7a4efddd8a693b3",
+    "tools/E1316.py": "90d7c4bd5b3a37481620309cc709cd278be1d8b547ee11c103ad66e438b9ab1f",
+    "tools/E1321.py": "f5d6b86fecd38d9ea88b4d5e36124b5a8ed5394032ef369fe4fb161f5a5a30eb"
+  },
+  "files_per_phase": 4516,
+  "manifest_sha256": {
+    "E1150": "172c828e8261fbef8db235e2764ebb5d20b329746ab46d6ddc25618567f65d65",
+    "E1155": "10359440982b80f0f62c981bcbffd790bd90957dded9c404a63083645625ced0"
+  },
+  "parameter_source": {
+    "results/E1151_preparation/TRAIN_models.json.gz": "8d82bb2b8d3bdf33e0ea0e392ccfb08d52699215535b4caad85548cdd2aa0fcf"
+  },
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "scientific_checks": 20,
+  "status": "FROZEN_BEFORE_ARCHIVED_TRAIN_OUTPUT_BODY",
+  "study": "E1321"
+}

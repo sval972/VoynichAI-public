@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-23T17:59:08.675523+00:00",
+  "before_implementation_or_tests": true,
+  "source_free": true,
+  "predictions": {
+    "tuple_round_trip_inequality": true,
+    "explicit_boundary_complete_persistence": true
+  },
+  "no_original_cause_or_regrade_claim": true,
+  "bindings": {
+    "experiments/E1097_OWNED_JSON_PERSISTENCE_PROTOCOL.md": "0687c2401f7824323fac64612503484426ca6349e5339c10eb0b633cc13e3532",
+    "tools/register_E1097_OP.py": "02a7c2ba3c6841c2307f7bd566b14b18e2d14b99179a996ae1e945b2da98e601",
+    "reports/RESEARCH_DECISION_AFTER_E1096.md": "0534245d136887730e555575cebc3bdee78616dab1c6ba12c93d6830f95b563b",
+    "data/metadata/E1096_owned_fixture.json": "f2c9c49889a0b6853d5180be4e3afabcfbe08110caa357f3118df930e3a34bd5",
+    "data/metadata/E1096_callback_spec.json": "132d9a084f89ae3a2405a6778cdceec519389fe1a9bb73825ac90c1e555e72e4",
+    "results/E1096/v1/owned/fixture_html.bin": "e8fa88122b82b93dc0b2bac9f77a8d272b4e418f1cf1f92e0ac4808ee67300b5",
+    "tools/E1096_technical_preservation.py": "1625122ea8888415de96ec7ad477340cb3f1393c7e7292e9dd4bbb7d4e6765eb",
+    "data/metadata/E1096_owned_context_stop.json": "c0c4b9f341ed03e69e3ce76327511862740e20760eb05827966d5a4690dd1b5c",
+    "logs/resume_20261023_checkpoint308_E1096_technical_extension.json": "ea87b364351c7220644d1717d9a825f751a577b0c379dbd9778333defa90f3eb",
+    "tools/console_ascii_bytes_v1.py": "7976e0610222f92ef5eb9e471c5bce499ad94913241ad22872a7ba448cd1745d",
+    "data/metadata/E1097_input_spec.json": "c8d788fa97f608147c3a4fab69038521b34180cce37b22ef671bc4990935a018"
+  }
+}

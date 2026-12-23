@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "finite_cases": 5733,
+  "full_answers": 2848,
+  "fixed_route_subruns": 33579,
+  "cap_controls": 15,
+  "censored_cap_controls": 10,
+  "same_key_alternative_routes_and_outputs_retained": true,
+  "all_full_graphs_subruns_and_inverses_checked": true,
+  "predictions": {
+    "A1": "PASS",
+    "A2": "PASS",
+    "A3": "PASS",
+    "A4": "PASS",
+    "A5": "PASS"
+  },
+  "no_native_comparative_or_protected_values": true,
+  "qualification_scope_valid_literal_inputs": true,
+  "seconds": 8.065446999971755
+}

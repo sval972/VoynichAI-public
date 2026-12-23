@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-17T11:59:18.986549+00:00",
+  "before_implementation_or_diagnostic": true,
+  "post_response_exploratory": true,
+  "no_scalar_values": true,
+  "max_depth": 4,
+  "max_dict_children": 32,
+  "max_list_children": 2,
+  "max_preview_rows": 2048,
+  "max_compact_ASCII_characters": 200000,
+  "network_requests": 0,
+  "old_E794_unchanged": true,
+  "bindings": {
+    "experiments/E795_RETAINED_STRUCTURE_SHAPE_DIAGNOSTIC_PROTOCOL.md": "e46897cb2ab9a2a2ab1f8fbf73d89eb7e76399ca490ba048096719e8b3c20bae",
+    "tools/register_E795.py": "9187a242cb5c6b0f227e405ffb3fab82f3ffcb99066c2396f839d35f369a35c2",
+    "results/E794/report_artifact_manifest.json": "7ab7681a8d540abf86496e21e58d7bfb482d7ad7969b75c9ace655c6fe5a047f",
+    "reports/E794_PARENT_COMPOUND_STRUCTURE_REPORT.md": "a5e4a8ea5d05adc27c48cc93fbd3f063ab01b084f7e765bce427ff0e41f750d0",
+    "results/E794/v1/independent_audit.json": "b322425b30daa1adf41fe217474a035380dc4c826df7ee4ba57b781009459239",
+    "results/E794/v1/run/00_receipt.json": "1baa9ca106a5006145bf798e676ef4c86e1c4ffde51b8e81bdefced624cf5184",
+    "data/raw/external_methods/E794/00_entity.bin": "8f46dd75e2103ab88291d040e696cb3c70b44233121adc44c604326dd2e98671",
+    "results/E794/v1/index_reading/plan.json": "fa35cd6d3e68bdba6b35e62fe5bf1f992f80c450319b82e4771fdbb6f8ac114e",
+    "tools/E794_contract.py": "f48c893b6c6e36c970ca4ecc6064245ef5c4f23053903019ef350a860ea0061b",
+    "tools/E794_reference.py": "e3793f73c7c76bb8a93cc4cb860b4093dcaa2518cfb806446889429389be947d",
+    "tools/E781_contract.py": "6ce302017eefc94ae60664e1de704070ea159bd96db91527cdd015f542c09123",
+    "tools/E781_reference.py": "fc64fdbff34ec18592867d5da072cfe88cd118f0d45e82c694a1e52041692184",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

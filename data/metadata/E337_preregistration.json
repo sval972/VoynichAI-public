@@ -1,0 +1,40 @@
+{
+  "frozen_utc": "2026-10-08T17:00:09.150889+00:00",
+  "protocol": "experiments/E337_context_pool_qualification_protocol.md",
+  "sha256": "d00ed097ef1d5d8af02b61a27dda8d75ea0c5b558c86eebc1ce4159f92d3840c",
+  "code": {
+    "src/statistics/causal_token_context_pool.py": "c04aca314b1c606f01a82bd8d02db3a51e000f6d1574bf0cbedbab57c595d8a9",
+    "tests/test_E337_causal_token_context_pool.py": "303b2e312f468900bd80bedd81f7aaf1fc133a5ce78101551dcc57d5ef6a3eaa",
+    "tools/E337_context_pool_spec.py": "1f5357a5b6ab1daf63fd0eb7e853291fa87fdf81552c93efe894a0362a30ee46",
+    "tools/run_E337_context_pool_qualification.py": "5e3d8be9fd69896d1697d8e530d1ff3185bc4a55476a5ab842f2da07849a6da1",
+    "tools/verify_E337_context_pool_qualification.py": "7d84f7eaee19ed926544915d73f3c8dde3932de42c867323461221360293275c",
+    "tools/register_E337_context_pool_qualification.py": "acf87b51d56dd851c31d5cc75867d3243ab44b65de8b2b0122d65b8b79b3d82b"
+  },
+  "inputs": {
+    "results/E336/report_artifact_manifest.json": "ca359980ff2d22fc00056036aacdce678ef4acec0f5b8e42fe2dad397697b541",
+    "results/E336/v1/validation.json": "cba1f98ef5773f40a0583ae2550934bd8474a2ac72fbdcad0b25be5b55b63b69",
+    "src/statistics/causal_token_edit_probability.py": "1cc811832fd0ba9d471d35fa0f3a02353ce18390a213df106603f46a937c26ac",
+    "src/statistics/backoff_canonical_surface_probability.py": "360ca83ed45f89a46a11300d7f4a44a1e804d85eaf0e59234d559b7cb70681a8",
+    "src/statistics/canonical_surface_probability.py": "ce00cf14dff9525b5c0916889be06c17598dd9b382208c6296acfc2b0485d0c4",
+    "tools/E336_edit_control_spec.py": "299add8ca9fc208b30d902dd65ac4794405e379b102bf14efbe8ddfebf8e7c46",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E336/v1/probabilities_0.jsonl.gz": "e685061326b8562bb62b0d9ac41384c8b4e1a315563fe5ed6034baf77bd4ef90",
+    "results/E336/v1/probabilities_1.jsonl.gz": "813290b175be348388f10a52f899b90391b11d1a9c16ef133c63cafb298ad5d5",
+    "results/E336/v1/probabilities_2.jsonl.gz": "282765aa10fe31071766b01422aeb523f2066b0f19cb45bc80bc4c13ea151731"
+  },
+  "python": "3.12.14",
+  "before_math_outcomes": true,
+  "no_native_support_or_counts": true,
+  "cases": 2790,
+  "word_probabilities": 8370,
+  "prefix_probabilities": 8370,
+  "mass_identities": 270,
+  "scientific_fixtures": 14,
+  "producer_seconds": 300,
+  "independent_seconds": 300,
+  "peak_memory_bytes": 1073741824,
+  "independent_auditor_frozen_before_outcomes": true
+}

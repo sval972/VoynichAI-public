@@ -1,0 +1,35 @@
+{
+  "frozen_utc": "2026-10-01T02:22:44.571662+00:00",
+  "protocol": "experiments/E106_qy_compression_protocol_v1.md",
+  "sha256": "009ee6157a9aa6cbfb25f2b06a123c50b6e1bdc9854088d45695cf76bf737a72",
+  "input_hashes": {
+    "results/E105/report_artifact_manifest.json": "ff5b26d2fe20889e63634428a2e36a0a33e74b09e7ec6f1d1f5a08f4ec1f3ff1",
+    "results/E008/v1/mapping_inventory.json": "bb91fd7b68e1042eda554b7802ffbda08fd7bea5cab95c06729bee2e1455a746",
+    "results/E017/v1/IT_strict-v1/native_EVA/models.jsonl.gz": "1b60bbf9afd1ed71277fee06739439cf356daa7dfc037d1f7328957a2ac7d93b",
+    "results/E017/v1/IT_strict-v1/native_EVA/predictions.jsonl.gz": "a92a4999dce1cc33e886bda439c371c47ff7b6a721b741d626ec928bd6fa8665",
+    "results/E017/v1/IT_strict-v1/native_EVA/scores.jsonl.gz": "d03c8a5bead8aa264cd8844d0ee22127031b295e2d28b4a0a69ae55475734e8e",
+    "results/E017/v1/IT_strict-v1/native_STA/models.jsonl.gz": "2d6948a03ef2ca1bddbce550e8182c164eed043aab9c747adb9b69a725bfb8e6",
+    "results/E017/v1/IT_strict-v1/native_STA/predictions.jsonl.gz": "4c68fe2947c24a1dcd15dd6ffaf2d01b719ef61c1407bed31a43fee228625575",
+    "results/E017/v1/IT_strict-v1/native_STA/scores.jsonl.gz": "d251fe0f24a7b3ebefce7219b1856c932b24824eb951b13546079e982d1fc243",
+    "results/E017/v1/ZL_strict-v1/native_EVA/models.jsonl.gz": "1f1c0b135e615ea693b1bb25623b53f0fc688a878fe1944f0f3cbbf452eb8945",
+    "results/E017/v1/ZL_strict-v1/native_EVA/predictions.jsonl.gz": "2b4829341e78144c8f91edc6aa5e1e4b7d76a15a367182631d84ae2cb3f25718",
+    "results/E017/v1/ZL_strict-v1/native_EVA/scores.jsonl.gz": "a6d13bb00a3a9c7fa7da31302a68168ed99b4f1f145f60fa40e9200517150a2a",
+    "results/E017/v1/ZL_strict-v1/native_STA/models.jsonl.gz": "401a4bd613a1469d4d0ee13136c7d5912d12a0439a10aa8212f201420632a97f",
+    "results/E017/v1/ZL_strict-v1/native_STA/predictions.jsonl.gz": "9c22aa6e5a9642bc95067ffdd6b926de9d4a2310bbff1d0260039423ffa6fd0a",
+    "results/E017/v1/ZL_strict-v1/native_STA/scores.jsonl.gz": "1d7bfcadab06a75a02387e68ff53630e24ae5b01929cd4a10cb2315e890bba00"
+  },
+  "source_names": [
+    "IT_EVA",
+    "IT_STA",
+    "ZL_EVA",
+    "ZL_STA"
+  ],
+  "source_folders": [
+    "results/E017/v1/IT_strict-v1/native_EVA",
+    "results/E017/v1/IT_strict-v1/native_STA",
+    "results/E017/v1/ZL_strict-v1/native_EVA",
+    "results/E017/v1/ZL_strict-v1/native_STA"
+  ],
+  "prior_unique_hash_checks": 6540,
+  "main_holdout_used": false
+}

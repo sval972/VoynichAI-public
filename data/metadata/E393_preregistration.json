@@ -1,0 +1,45 @@
+{
+  "frozen_utc": "2026-10-09T03:15:17.160265+00:00",
+  "bindings": {
+    "experiments/E393_SHARED_INK_PRINTED_CONTROL_PROTOCOL.md": "e9bd643936a63e1de02b35f2a20ad6f4ea7f8cba62736b84488b2e1ea980d087",
+    "tools/E393_shared_ink.py": "fbc49bc58d7a68cc6ea823dcfa862fc1980dc3f9266ee73bedb69abef5809fdc",
+    "tools/register_E393_shared_ink.py": "4b76f4b324a464eb9b5d9e65fc22bfcab2dedd1fcc0d411d0505c7c73f33f43a",
+    "tools/construct_E393_shared_ink.py": "9079036d4a0715715d1a804ff708908ffae235cd882b22709c63055b743c2f2e",
+    "tools/run_E393_shared_ink.py": "1dd1d815c3053ac6a4a213d2bc25f15c1d873d8858fea26e267ff4be13a417c2",
+    "tools/verify_E393_shared_ink.py": "c12ea6ca93b807d68f52ed6f07002649cbc3e9a2cb08059c61d7cc98c9d0ade7",
+    "tests/test_E393_shared_ink.py": "10ca742fd08c08259577807199bb1bba8b36b3ada8bb25581cc7a4968c374d35",
+    "tests/test_E374_template_shapes.py": "3388875c0011802c5738e00e577dd2d466ad691ea929e508a85fc3f7b0f46bf7",
+    "tests/test_E386_sequence_graph.py": "175a9505b295681a992f7daa2d1487b47fd91f85bf5a6269759af5130e832a55",
+    "tests/test_E390_spelling_decision.py": "cec5761536875e1f1c8c37abfd12802274924127b9934eceaa01298654dc0e1f",
+    "tools/E374_template_shapes.py": "56b14f9b6e73315c8637c54c3f906096df3207bf6002eed695cc3d72cf54910e",
+    "tools/E387_interval_reader.py": "37535108d4c417e5d252deaf32c0c9b2d7759e00c6fb574cda458d6ff35b66ca",
+    "tools/E386_sequence_graph.py": "6f67b809f9ad60a631b7f4550ce625bce027e7afd11290f2302198cf0bfcfea7",
+    "tools/E390_spelling_decision.py": "5b32191437d49fa231bb4240e82aa8b2fcfa51921c289c955844b334ee5ca1f5",
+    "tools/E387_independent_interval_oracle.py": "6969f2c855a3f0a2911d44638370248f761b85d6fd0d53b51a5a1a69b3b20350",
+    "results/E385/v1/source_pixel_ledgers.json": "fbfc61ae29e35ff6bb00f83dc5cc0fbd70cb8561a173d1b5eff93454f8963231",
+    "results/E385/v1/normalized_representations.json": "d1e03963ac26e777bdb0c09708a8468235760c9f39acd485bddd459b651ac0ca",
+    "results/E385/v1/independent_validation.json": "59c7e310e1bd91d141075920906cde6db02fb855eda38df9ee129509e3474263",
+    "reports/LR043_HISTORICAL_MINIM_UNIT_EVIDENCE_REPORT.md": "74ca25531f6c834650a4ef78ab7280b4a8ef42b549afd40a94ed5d7ade214181",
+    "results/E392/v1/independent_validation.json": "a7b3bf2031d134c460c267a70f61530272f1bc367a8801db0c364ab0b903e911"
+  },
+  "overlaps": [
+    1,
+    2,
+    3
+  ],
+  "threshold": 130,
+  "grid": 32,
+  "route_cap": 10000,
+  "seconds_cap": 1200,
+  "artifact_bytes_cap": 314572800,
+  "correct_spelling_gate": 63,
+  "cases": 69,
+  "our_simulation_not_historical_codebook": true,
+  "no_native_data_or_expected_pair_to_decoder": true,
+  "predictions": [
+    "O1",
+    "O2",
+    "O3",
+    "O4"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "predictions": {
+    "witness_token_support_pass": true,
+    "all44_fixtures_models_probabilities_exact": true,
+    "BACKOFF_RAW_improves_both_means_both_witnesses": true,
+    "all_allograph_gains_shrink_both_means_both_witnesses": true,
+    "operational_900seconds_peak1GiB": true
+  },
+  "joint_pilot_pass": true,
+  "support_pass": true,
+  "selected_references": 1959,
+  "excluded_references": 9331,
+  "fitted_models": 80,
+  "exact_probability_terms": 58770,
+  "conditional_rows_checked": 14420,
+  "scientific_fixtures": 44,
+  "max_nll_difference": 4.263256414560601e-14,
+  "independent_direct_counts_channels_Decimal64_no_model_probability_import": true,
+  "numerical_seconds": 28.140681299963035,
+  "prior_unique_hash_checks": 36458,
+  "total_seconds": 72.34133209998254
+}

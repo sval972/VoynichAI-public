@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-23T00:54:55.577339+00:00",
+  "prior_unique_hash_checks": 1779,
+  "verses": 23403,
+  "input_tokens": 409171,
+  "transformed_outputs": 832991,
+  "delimiter_spans": 335967,
+  "zero_outputs": 4073,
+  "ineligible_tokens": 9,
+  "selected_view_tokens": 128000,
+  "view_books": 40,
+  "transform_changes": {
+    "hebrew_final_changed_tokens": 20106,
+    "latin_ligature_changed_tokens": 3665
+  },
+  "tests": 14,
+  "verifier_sha256": "84701172b7434509f381bd09a56620bae4cc6eaa78f5338dab5c27bf1252e2b6",
+  "native_text_accessed": false,
+  "benchmark_validated": false
+}

@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-23T02:59:55.738659+00:00",
+  "before_implementation_or_execution": true,
+  "primary_forecast": true,
+  "countermodel_accuracy": [
+    "9/10",
+    "161/250",
+    "161/250"
+  ],
+  "countermodel_conditional_covariance": "4329/62500",
+  "constructed_only": true,
+  "actual_review_not_registered": true,
+  "bindings": {
+    "experiments/E1062_THIRD_READER_CALIBRATION_PROTOCOL.md": "0d762ee3c60c76ee06641b8059b3b4d6a3dcae73fd67a5444623342beb245833",
+    "tools/register_E1062_OP.py": "6e9d814a8111c8a5da4c3a00989c2e86577c8f039af273d449959c70145b917b",
+    "reports/E1061_TWO_READER_CALIBRATION_IDENTIFIABILITY_REPORT.md": "a10cf662028c0807205c74b67384a6c8024f6ce26c12c31a0c311c7ec0be730a",
+    "experiments/E1061_ANALYTIC_CALIBRATION_PROOF.md": "8ee08c502f2496ba9a76d690b79dc49e423ee7b3c4ece6869fc72e4638cb1c4f",
+    "reports/OP013_INDEPENDENT_PHYSICAL_REVIEW_PACKET_REPORT.md": "ceb5bc92c8c1398c95180f6c468d52635e10de9572506d4be7a2084c886b366d",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "research/independent_physical_review/v1/reviewer_packet/response_schema.json": "b97bc03fa8e947950b498ff4a56cf5c9c98a96210bc20ccef097a9afc830a36e",
+    "data/metadata/E1062_input_spec.json": "88fafc28fcb298f54993b0c2fdc4b242cc094d5013ef329ba74c5883289d3b6c"
+  }
+}

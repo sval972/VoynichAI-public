@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-22T21:10:54.981875+00:00",
+  "primary_forecast": true,
+  "before_implementation_example_guard_decode_or_view": true,
+  "semantic_observers": 1,
+  "no_new_model_physical_native_or_test_admission": true,
+  "E1034_contact_False_unchanged": true,
+  "bindings": {
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1026_no_body_preservation_note.json": "aae5ccc2dac89b86b0f6970237237452ae68d326c6cf017aca0281874b0cfa06",
+    "data/metadata/E1032_no_body_preservation_note.json": "18273a18ec56c8e1e8729214d32c98da3ee966563fd9cc13b90f5cb3a450bd51",
+    "data/metadata/E1046_release_freeze_v2_preservation_note.json": "2952f8d93ac38b6ad14fc862dd01e8fcb35790cb65b3a421148c1417e5093b78",
+    "data/metadata/E1047_companion_history.json": "bf6732f26a22deddc512ffbece6fa19ebb9c709c9cd9000ccfbcaf88567039e2",
+    "data/metadata/E1047_companion_review.json": "4c68e8c75ec5be1133a67d25789c22272b4f94ddc7b64f91687ebcb78cca5c43",
+    "data/metadata/E1047_input_spec.json": "8b86461bd2d5d3aad5f95637576628f90cd619bd0a9ce2132fc3cc78de00f350",
+    "experiments/E1047_CACHED_COMPANION_DOCUMENTARY_PROTOCOL.md": "20acc2a2282dc89d409aa74582fc871f92740d96ea1953a5bfafa1b3e6fe313a",
+    "reports/E1034_SCOPE_AND_MEASUREMENT_PLAIN_LANGUAGE_ADDENDUM.md": "71164180d0ed2aea1aed41408250b3a881d8b6b5c679940bac5000edc57fa54c",
+    "reports/E1036_SOURCE_SCOPE_CORRECTION_ADDENDUM.md": "d6cd96be0dd918efeacce0e3086beb8fc63c638e1c41f5d1f2580c6354c6eaee",
+    "reports/E1046_ORACLE_LIMITS_PLAIN_LANGUAGE_ADDENDUM.md": "5e7065ca40e65b478dc77d211e34565b85f983c12894a99c86973f0aa995b467",
+    "results/E1037/report_artifact_manifest.json": "17dff669d580fdcb478b5021d29de2c02870e5f3ae114a27b922b6a08d23a8f4",
+    "results/E1037/v1/run/A_payload/0.bin": "8db9c52ba48511134a6ca18c18e656e359af2d6b25a74505f46aa69901d75729",
+    "results/E1037/v1/run/B_payload/0_stdout.bin": "8db9c52ba48511134a6ca18c18e656e359af2d6b25a74505f46aa69901d75729"
+  }
+}

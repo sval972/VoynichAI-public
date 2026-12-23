@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "report_sha256": "458a14d87602eab51c66feede8b356c17072bd2d75c824c2ff8cd55ec49447f1",
+  "writer_sha256": "87021f883fbbe868852e8cb193764153aa8b05f07a9809f866e982386fc1bd37",
+  "registered_predictions": {
+    "frequency_original_exact_at_least_80": true,
+    "frequency_exact_strictly_exceeds_uniform": true,
+    "both_priors_refuse_all_sentinels": true
+  },
+  "frequency_exact": 87,
+  "uniform_exact": 76,
+  "truth_absent_vocabulary": 11,
+  "no_target_text_or_length_input": true,
+  "no_native_or_confidence_calibration_claim": true
+}

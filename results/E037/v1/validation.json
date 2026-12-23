@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-21T20:08:39.923301+00:00",
+  "configurations": 16,
+  "source_tables": 11800,
+  "exact_reference_checks": 13200,
+  "unique_slot_distributions": 112,
+  "prior_unique_hash_checks": 684,
+  "main_holdout_used": false,
+  "seconds": 69.23393170000054,
+  "verifier_sha256": "979a1d576d29c0a13bfe91b8816db4f0319470fcd464fe5fdbd6eb3c6d12d205"
+}

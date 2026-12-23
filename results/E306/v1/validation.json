@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all_four_tiny_forward_references_pass_2044_terms": true,
+    "all_four_historical_cases_complete_positive": true,
+    "both_nonempty_state_predictions_and_full_reference_outputs_pass": true,
+    "worker_900seconds_peak1GiB_and_incomplete_not_zero": true
+  },
+  "joint_resource_pass": true,
+  "tiny_reference_cases": 4,
+  "exact_original_terms": 2044,
+  "historical_complete_forward_mass_references": 2,
+  "completed_reverse_cases_checked": 4,
+  "nonempty_action_states_predicted": 118431,
+  "nonempty_growth_states_predicted": 118430,
+  "no_reverse_or_source_or_forward_reference_producer_import": true,
+  "binary64_reference_approximate_not_certified_global_error": true,
+  "prior_unique_hash_checks": 34882,
+  "numerical_seconds": 12.10677990000113,
+  "total_seconds": 51.6605578000017
+}

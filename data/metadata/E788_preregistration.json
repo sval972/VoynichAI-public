@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-17T10:27:57.496241+00:00",
+  "before_implementation_or_new_requests": true,
+  "queries": [
+    "creator:(arthur AND mentz) AND mediatype:texts",
+    "title:korrespondenzbl* AND mediatype:texts",
+    "title:stenograph* AND title:mittelalter* AND mediatype:texts"
+  ],
+  "max_GETs": 6,
+  "byte_cap": 4194304,
+  "max_items": 3,
+  "excluded_prior_items": [
+    "bub_gb_PHEVAAAAYAAJ",
+    "hufigkeitswrter00kaedgoog"
+  ],
+  "failed_P2_closes_Archive_edition_lookup_family": true,
+  "source_role": "Historical catalogue DEVELOPMENT only",
+  "bindings": {
+    "experiments/E788_MENTZ_GIVEN_NAME_SERIAL_PROTOCOL.md": "faa48428476a1db21fc1909a93e22dbd9bf3f91844aa1ac2bcb001cc5594a959",
+    "tools/register_E788.py": "aa7be141349d7da807bc1a88e5cb633c0bec0bcc4f39d7e5d2cc66ebde2a6a21",
+    "results/E787/report_artifact_manifest.json": "4f6f1ab83707f54b95a7796e74ceb503354c2bb7e03e443c045b91989e39a13e",
+    "reports/E787_MENTZ_ARCHIVE_LOCATOR_REPORT.md": "6901f4f7137e594709adc625d90b28dc83f2a527ad780ac38fb50387ae78b3d6",
+    "literature/notes/LR115/02_primary_sources.json": "eb8881e1f702b88800899e2d9012b3af0c3a4ed32a24b43a22aef4d65d277f00",
+    "tools/E787_contract.py": "9c9121040cf464ce917c996cb769b77db3a6302e32edfc7ce82920af608552f7",
+    "tools/E787_reference.py": "85f8dd5ee49c1024e69e2f0a7fbcf81891f243ad559a79b85ed1355b76064c87",
+    "tools/run_E787.py": "8f02936da0795f3a3c8a35b9754e41513ea6911d41d18c6d71d76057e5bc1c48",
+    "tools/audit_E787.py": "1838701253582a6cb2cd291fe172aa39659c61fd076de19e5e9dc220cbb7765f",
+    "tools/qualify_E787_supervisor.py": "a16bb604b2c1fb3e11336835e96d6f5cc66c42befa3193cd31aa7310a586c5b2",
+    "results/E787/v1/qualification.json": "d6672b82a2ef301375eec92a20de38dc4765a0c28bb5d7cf9193e6a550952df4",
+    "results/E787/v1/supervisor_qualification.json": "58f46362fd8f8060742d2d7039ed961f063e328614a25c84d80be02977fb3117",
+    "tools/E781_contract.py": "6ce302017eefc94ae60664e1de704070ea159bd96db91527cdd015f542c09123",
+    "tools/E781_reference.py": "fc64fdbff34ec18592867d5da072cfe88cd118f0d45e82c694a1e52041692184",
+    "results/E781/v1/qualification.json": "118df1b8d7ea0f1e906c5015cc5956eb9ad3c9eb691b04eb8d1fe16011228255",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

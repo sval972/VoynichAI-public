@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-19T02:03:58.711944+00:00",
+  "before_model_implementation_and_actual_comparison": true,
+  "source_inputs": [
+    "results/E817/v1/observations/97_observation.json",
+    "results/E818/v1/observations/98_observation.json",
+    "results/E818/v1/observations/table_decision.json",
+    "data/metadata/E818_exposure_log.json",
+    "results/E817/report_artifact_manifest.json",
+    "results/E818/report_artifact_manifest.json",
+    "results/E818/v1/independent_audit.json"
+  ],
+  "expected_valid_requests": 70,
+  "expected_high_literal_outputs": 64,
+  "expected_uncertain_abstentions": 6,
+  "source_informed_known_development_not_blind": true,
+  "no_raw_source_or_view_or_native": true,
+  "bindings": {
+    "experiments/E819_WILLIS_SYMBOLIC_CATEGORY_CONTROL_PROTOCOL.md": "0085a4d8e6aacfe974d9a1dc3316287248cdd150e468f30708e245fc8bc0f823",
+    "tools/prepare_E819_registration.py": "4686caa8908ef0993c6870455f6f19b6cf15b7bf30d83a1511f89e8a7fa3c5cc",
+    "results/E817/v1/observations/97_observation.json": "e1165ddf1ef452f797d2d3011dabc35ffbffe32e1e1da0779fef3e8ed5d0d1ff",
+    "results/E818/v1/observations/98_observation.json": "435bf118be75246caf3616213e8ddcd76a46324d1ca0bb7cf50030a3522f21bf",
+    "results/E818/v1/observations/table_decision.json": "ab5ff6801b250bf1792a2bc9cc45903cfe502aedb5fcd3021f933110d1e6050e",
+    "data/metadata/E818_exposure_log.json": "c25856d60f04f862f7eb4ccbade9dfad82a7c5ab4e3f0bcb5d0d74005d0b252b",
+    "results/E817/report_artifact_manifest.json": "c2eba8db0d2019a69653704bd36e109f87f1aaf7647887aaf71cd6aa1be988aa",
+    "results/E818/report_artifact_manifest.json": "5257e381c9030f051224c964f1bda22183c114d31283f2115889e074dbcd045a",
+    "results/E818/v1/independent_audit.json": "59c84cf1339581e1dbc9e780daa010ac996571ea4ffa74ffad911a9013b8e6cd"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "gates": {
+    "exhaustive_oracle": true,
+    "disabled_E211_exact": true,
+    "zero_single_component": true,
+    "rate_one_observed_separator_impossible": true,
+    "positive_all_alternatives": true,
+    "long_exact": true
+  },
+  "joint_mathematical_qualification": true,
+  "cases": 2907,
+  "disabled": 969,
+  "long": 2,
+  "positive_paths_enumerated": 30951,
+  "no_corpus_or_native": true,
+  "not_full_encoder_likelihood": true
+}

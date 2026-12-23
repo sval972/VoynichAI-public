@@ -1,0 +1,39 @@
+{
+  "frozen_utc": "2026-10-09T00:43:59.705114+00:00",
+  "bindings": {
+    "experiments/E377_KNOWN_LANGUAGE_JOINT_LEXICAL_PROTOCOL.md": "7da9dd59c9bfd0cdb0ea2bbc9b112f9b321e34350f97a5b4c7dfc259015dc9c5",
+    "results/E063/v1/lexicons.jsonl.gz": "f83e55cbf65a1b9b361b7e872fa83bcc68749af14863d07893bac0003bda9cd9",
+    "data/metadata/E063_preregistration.json": "7d019c1f5e26afa2cbf4080aad255ead297ecc9e4a5ae5f6bf04b1d4f4674ac6",
+    "results/E376/v1/independent_validation.json": "d8cdcb5b3a8cf93bb17aa12a47b4c8e70dfb91621b002a8180ce947888f5b3c8",
+    "results/E376/report_artifact_manifest.json": "2810189281ac0cfe9f9b6dc98de584145aec03cb010f6c97c02a88aaa2c4130b",
+    "tools/E377_known_lexical_cases.py": "8613b8c9da6ccfcd34f2538a817a22c806f95d14fdb977ee8f64b84626f4a22d",
+    "tests/test_E377_known_lexical_cases.py": "364926868bb54f3be987c8b565d9353d2a94e726aa51f880d3332d545420e3d2",
+    "tools/register_E377_known_lexical.py": "401fa5c774c27c9bcd5c96e1ce73586868a0266c91ecd7a6e4a2e5cc3d4fd276",
+    "tools/construct_and_freeze_E377_cases.py": "083ba957510052c44afd9dde51019373f4d0d09cd06ef825624477e1b52837d9",
+    "tools/run_E377_known_lexical.py": "fb2074517157277a41e49b4a30ea636bc27c1a60c637710aa7b5282a21922f0c",
+    "tools/verify_E377_known_lexical.py": "b97eb9c9ec3447d4fffbafa97e9f12f4160cb6a3d5831bfb4d8b1e0eb0eb122a",
+    "tools/E376_joint_lexical_constraints.py": "d9ee5b3b5424c51174d78ed9820db8562bb778ffe81a205fd8c657370910b8a1",
+    "tests/test_E376_joint_lexical_constraints.py": "e3d4f3f6e667b7265913d16562ca1085af82945cb3853f4164f50da84e1d992e"
+  },
+  "source_lexicon": "results/E063/v1/lexicons.jsonl.gz",
+  "views": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED"
+  ],
+  "sets_per_view": 32,
+  "positive_cases": 128,
+  "omission_cases": 768,
+  "total_runs": 896,
+  "solution_cap": 10000,
+  "node_cap": 200000,
+  "independent_join_state_cap": 200000,
+  "source_fixtures": 10,
+  "solver_fixtures": 14,
+  "math_seconds_cap": 900,
+  "artifact_cap_bytes": 157286400,
+  "unique_positive_required_per_view": 24,
+  "outcome_informed_length_range_only": true,
+  "no_native_or_reserved_control_input": true
+}

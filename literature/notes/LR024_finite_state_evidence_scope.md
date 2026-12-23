@@ -1,0 +1,11 @@
+# LR024 prospective primary-method scope: finite-state evidence and path aggregation
+
+2026-10-04. Register before querying. This is a bounded documentary review while E294 runs, independent of its unseen recovery outcomes. It supplies methodological context for prospective exact open-source evidence; it is not a solver replication, corpus experiment, novelty certification or native-language claim.
+
+Maximum four search queries and six source retrieval/open calls. Prefer primary papers by method authors and official library documentation. Seek finite-state source/transducer composition, sum versus best-path semirings, weight normalization, failure-link pattern matching and source-dependent availability. Read only text actually returned; mark equations/figures, inaccessible pages and implementations unverified where appropriate. No new Voynich examples, physical images, corpus parsing, CAL/FINAL exposure or source selection. Any public manuscript examples incidentally seen require prospective documentary exclusion.
+
+Preserve every query/open tool return under literature/raw/LR024 with ordered call records and SHA256 manifest. No source text or cache outside the project. Existing LR015/LR021/LR023 bounded reviews stay closed; do not silently extend them. Do not download or install a solver/library. At most180 derived prose words per individual primary source in the new note/report, and no more than25 quoted words; record use and preserve references. Prefer short paraphrase and distinguish cited methods from our mathematical inference.
+
+Expected outcome is a bounded methods map, access limits and implications for proposed tests. Exact state merging, semiring aggregation and finite-state composition should not be claimed as novel generic ideas. Whether the current suffix-dependent channel is efficiently representable or historically useful remains for source-free/resource experiments. Freeze this scope and read it before search; no new experiment may use unqualified evidence code just because a related published method exists.
+
+Every report includes a plain-language question, approach, findings, limitations and next step. Local commit only; no publication, researcher contact, Azure or new model adoption.

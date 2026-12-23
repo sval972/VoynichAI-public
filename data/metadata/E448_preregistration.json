@@ -1,0 +1,34 @@
+{
+  "frozen_utc": "2026-10-09T14:13:53.477892+00:00",
+  "bindings": {
+    "experiments/E448_DOCUMENTED_PROCESSING_CONTROLS_PROTOCOL.md": "01031102021e65723a5bccacd2914ec85da6c5db4e167a62a3ac4f9398fd9152",
+    "src/imaging/documented_uv_style.py": "bbaa96eb0ed9a58ca0d43ef60cae42eaf20e1eb5bb5356697e41237f5b723e0f",
+    "tests/test_documented_uv_style.py": "4df0b4975725d0f9feab8555c6b908172b9cb7d5497f906f0309f55fb84a2b68",
+    "tools/E448_processed_frames.py": "ca41de9fcbca7d5b9fca548b0bbac1f13b42edd81fca2f91c95ee30331b8002f",
+    "tools/E441_synthetic_frames.py": "7e569796d019c805ca77605fc5495d2bf0d837dc87c9f7ab448359173789f629",
+    "tools/E446_partial_frames.py": "c949f488058b5238995cbcb67f3ceb8844baf47796149f0ca93781f22f2d0e4a",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tests/test_affine_frame_registration.py": "fdde18f992086085677f8582c972f459697a4e9313e00210344d45cfacf2df04",
+    "tools/build_E448_entrypoints.py": "d6bc097b1aaabfb2ba3410b637ae7bbd43368820cfb8d8b95371e011b36e6f21",
+    "tools/run_E448_processed_registration.py": "f6967bf63751a0bffec87c6d163a09778950e811500f0062dd2db4991609c79a",
+    "tools/verify_E448_processed_registration.py": "d106ee231055d29fc6ec87311c5d9611c9fa7f3a0eec99ea7bdaebd420f0927c",
+    "tools/freeze_E448_outputs.py": "b99a804bc5c2cf3ed5992e1db6c3126db8712ada240ab84aff440161ad9f6b1a",
+    "tools/register_E448_processed_registration.py": "4fdf1198ef3013e1aba674f08c0d2102568be58e5820c48ada15e260cbc2957a",
+    "data/raw/E433_annotation_docs/scripts/gen_uv_plate.py": "380cfff2e0eeb3c1578a32e70c28704e09e0f40745ca47a3562ee46c758ff3f5",
+    "data/metadata/E441_OpenCV_runtime_v1.json": "4ff812889631d8d68103de1ffb6d71d5d5f33fe112dca402ca5677e1702a9e0e",
+    "results/E447/retention_validation.json": "5f2626a159a3b1304788db145b6fa0c39915bb7bcd9c1b90c40d85fbb4fffa0b",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "cases": [
+    "positive_processed1",
+    "positive_processed2",
+    "negative_blank",
+    "negative_unrelated",
+    "negative_repeating"
+  ],
+  "source_free_only": true,
+  "maximum_seconds": 300,
+  "maximum_image_views": 0,
+  "positive_true_max_displacement_limit": 2,
+  "independent_scalar_tolerance": 1e-10
+}

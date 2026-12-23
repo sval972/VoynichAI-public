@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-16T04:33:05.155474+00:00",
+  "bindings": {
+    "experiments/E711_EXACT_WORD_INVENTORY_NULL_PROTOCOL.md": "7c1e97e17ec838652b591a69cb1c25ef5e16cd5a5d492736659126dcd2a14813",
+    "tools/register_E711_inventory_null.py": "f4ff6e0b37828956d15278b1def39db1d9824db60ac9b12a914b9f4295434867",
+    "reports/E010_EDGE_COUPLING_REPORT.md": "96b9a35b279a7dd6c7d4bb8ce350290162a1bff23945a4892a8930f1b7a5d668",
+    "reports/E022_CONDITIONAL_SIMILARITY_REPORT.md": "f09d5947c68050af912a3fd5f2e886dae4d6ab41f57f23b51367d6d5f7ab2fc3",
+    "reports/E104_CONDITIONAL_TARGET_REPORT.md": "9060aca8ed139566c2107e9b7dd70f70ef7bd294011ef47b39f4b257cb618f2d",
+    "reports/E105_BOUNDARY_ATTRIBUTION_REPORT.md": "47026c004e742df34317ff66eb9a8caa22848b2a6b4b6fe7cbed380aabdf72b5",
+    "results/E709/retention_validation.json": "07a9f3cdc681b49ed77f50055ad8031a4b92de6c8e9443e906d197994d7c21d2",
+    "results/E710/retention_validation.json": "e488af8b352e0a41759b3e1ba39e3d9409a045ef53eb31b0ed4bea25edf5630a"
+  },
+  "seed": 711,
+  "exhaustive_countvectors": 495,
+  "exhaustive_orderings": 87381,
+  "seeded_countvectors": 512,
+  "moment_questions": 5035,
+  "compound_groups": 32,
+  "phase_seconds": 600,
+  "output_byte_cap": 134217728,
+  "before_code_or_results": true,
+  "no_native_inputs": true
+}

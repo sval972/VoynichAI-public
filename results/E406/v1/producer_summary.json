@@ -1,0 +1,11 @@
+{
+  "status": "complete_pending_oracle",
+  "cases": 17199,
+  "single_character_equivalences": 5733,
+  "nesting_checks": 11466,
+  "strict_expansion_cases": 1998,
+  "capped_controls": 3,
+  "seconds": 2.522781500010751,
+  "artifact_bytes": 211057,
+  "no_native_or_corpus_exposure": true
+}

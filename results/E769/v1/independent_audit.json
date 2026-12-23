@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-17T06:25:35.178986+00:00",
+  "status": "PASS",
+  "P0": "PASS_SCOPED_MECHANICAL_AND_RECORD_CHECKS",
+  "P1": "PASS_FIXED_PAGE_COVERAGE_WITH_UNNUMBERED_PAGES",
+  "P2": "NOT_READY_EXACT_ROMAN_NOTE_CORPUS_LOCATOR",
+  "checked_bindings": 24,
+  "views": 2,
+  "observations": 8,
+  "exploratory_not_forecast_confirmation": true,
+  "prior_failed_gates_unchanged": true,
+  "container_cover_clarification_preserved": true,
+  "producer_imports": false,
+  "scope_closed": true,
+  "no_native_or_protected_body": true,
+  "external_peer_review": false,
+  "limits": "Checks frozen records, source/render geometry, view/order/uncertainty and omissions; cannot independently certify visual historical readings or source claims"
+}

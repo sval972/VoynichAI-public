@@ -1,0 +1,29 @@
+# Candidate packet after E2193. Continuous causal reuse versus word-bounded reuse
+
+## Bounded decision
+
+Consider at most these three questions.
+
+1. Select for source-free feasibility a causal sign-span mechanism. The original line's total symbol count is supplied, while its spaces, word count, word lengths and complete spellings are predicted. A hidden donor address may continue along earlier original writing across a recorded space. Its substantive rival uses the same causal source and background sign law but stops a reuse episode at a recorded word boundary. Compare complete line probabilities and joint generated spacing, unfamiliarity and recurrence. Different predictions concern partial words, cross-space runs and the use of productive spelling during interruptions. No source reading is yet registered.
+2. Park grammar-component sharing at present. E1502 already learns independent NormalWord production frequencies and loses on full scores, E1503 interior sharing misses its joint criterion, E1575 scaffold recall is unresolved, E2156 single production changes do not beat an ordinary spelling reference, and E2153/54 constrain literal profile persistence. A new component mixture with no materially discriminating event would relabel a tested profile comparison.
+3. Park physical display recovery and another word-level fixed donor range. E2192's exact panel is closed, E2191's fixed-position template is practically equivalent at calibrated strength, and E2193 shows that adding supplied local constraints can destroy decision support.
+
+## Evidence and scope map
+
+E1928 compares static complete forms with recombined halves on unspaced forecasts, finding both inferior to their spelling law. E1924 tests recorded versus shifted training cuts in the background law. E1159 and E1165 concern whole-word copy/edit or two fixed-part recombination under first-sign and count controls. E1170's onset comparison concerns late letters under supplied word widths. E2191 preserves a donor line at fixed word indices. None of those exact scopes grants reuse or reopening. Their negative comparisons and supplied information remain. The source-free feasibility question here is an online continuous copying episode with latent address, duration and predicted ordinary spaces. No historical novelty or copying cause is asserted from a registry phrase miss.
+
+The new mechanism must use only eligible strict derived E008 TRAIN under a separately frozen new producer/auditor admission. Preserve witness separation, original role/source lines/folds, uncertainty and source checksum. No old corpus pass, cached manuscript/source body, raw transcription, protected data, image, network or external implementation is needed. Run its new SHA history and reconcile actual prior source identities before registration.
+
+## Required complete study
+
+Reuse existing strict TRAIN projection, metadata folds, first/second-order categorical sign fitting, receipts, bounded checks and equal-group inference. Prove normalized finite-alphabet prefix probabilities and exact latent-address filtering under independently enumerated hidden paths. A scalar fresh component must leave all source-supported and unfamiliar strings with positive probability. Donor sources must be causally earlier original writing on the same page, with no current-line or future signs. Preserve original line breaks as forced episode ends, with no fabricated character connecting them. Predict query spaces. Keep every target line, empty donor pools and all source-cap exclusions in denominators.
+
+Before native access define equal fit/calibration budgets, supplied initial/layout information, the exact span start/stop laws, duration confound and word-boundary treatment, and a resource bound. A donor memory cap may be used only as a prospectively declared computational limitation common to both rivals, with censoring and historical interpretation stated. Do not select a cap from native results. Prefer justified finite fitting of onset/duration on a separate original physical calibration fold over a new arbitrary strength menu. An exact bounded fitting routine and a likelihood check must be qualified on invented data. Include an unadapted background and a boundary placement control only if it isolates a concrete confound without defeating the two-block budget.
+
+Primary must score the same complete observed line event, with substantial support from existing strict 682/1575 line rosters. Joint native generation must include predicted spacing/word counts, novelty, exact repeats and one-sign relatives. Supply original line symbol lengths openly and explain the remaining width/layout oracle. Assess unseen spelling on already formed normalized forecasts with a prospective scoring convention. Generated rejection, partials and arithmetic/method failures stay explicit. Neither a score gain nor software agreement identifies historical writing or meaning.
+
+## Preparation limit
+
+This begins the next cycle's first preparation block. At most two preparation blocks to an executable complete protocol and dual full-size invented paths, or park this candidate with its exact technical/scientific reason. Do not let fitter implementation or source acquisition become an indefinite goal. No native passes authorized by this packet alone. After feasibility, register complete predictions, gates, resource caps, independent audit, frozen exposure/closure and all outcome branches. The persistent user authorization covers routine scientific execution within eligible TRAIN. Latest official weekly 58% used, 42% remaining, Goal ACTIVE.
+
+The before-native full-size cost revision is documented in the E2194 draft protocol and owned_cost_revision.json. The final preparation block uses a 750-second measured-cost cap, with all original failed owned scopes retired. No native data informed the revision.

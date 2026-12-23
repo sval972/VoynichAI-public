@@ -1,0 +1,41 @@
+{
+  "utc": "2026-10-17T13:04:58.181687+00:00",
+  "before_implementation_or_GET": true,
+  "url": "https://www.mgh-bibliothek.de/dokumente/a/a147733.pdf",
+  "method": "GET",
+  "max_GETs": 1,
+  "no_redirect": true,
+  "byte_cap": 33554432,
+  "old_managed_metadata": {
+    "source": "literature/notes/LR115/02_primary_sources.json",
+    "start": 0,
+    "end": 274,
+    "literal": " (https://www.mgh-bibliothek.de/dokumente/a/a147733.pdf)\n\ue200cite\ue202turn13view0\ue201 [wordlim: 200] Crawled: 5 days ago; Content type: application/pdf; Number of pages: 41; Source: open({\"ref_id\":\"https://www.mgh-bibliothek.de/dokumente/a/a147733.pdf\",\"lineno\":null}); Total lines: 0",
+    "reported_pages": 41,
+    "reported_extracted_lines": 0,
+    "work_identity": "NOT_READY"
+  },
+  "external_expected_size_or_digest": null,
+  "parser_only_no_page_or_text_reading": true,
+  "network_execution_permissions_before_first_attempt": true,
+  "max_new_disk_bytes": 50331648,
+  "max_working_RAM_bytes": 536870912,
+  "bindings": {
+    "experiments/E800_LITERAL_MGH_PDF_ADMISSION_PROTOCOL.md": "4e81c8f75206b10938fcafd6480be14478aa869bbee685685dddd33cd07a77cb",
+    "tools/register_E800.py": "0e6c89d39b373c5fe1c3c6a5c76661f89f959b127d6537c40ee161b48dc245bb",
+    "literature/notes/LR115/01_named_source_search.json": "1a4a1056e5264859f54c704c1e71e01d98fcaaeee9cb46b399390f4280f491da",
+    "literature/notes/LR115/02_primary_sources.json": "eb8881e1f702b88800899e2d9012b3af0c3a4ed32a24b43a22aef4d65d277f00",
+    "reports/LR115_MEDIEVAL_SHORTHAND_RULE_READINESS_REPORT.md": "56a7919171c8a7ecd1e6dc4cbbbd0c0a9acf217d9fa2de5c536492763b668098",
+    "results/LR145/report_artifact_manifest.json": "14eba800acf9e85419038e91f34141230ebddc958a3afabe51dfebf49fe1a543",
+    "reports/LR145_LITERAL_ARUNDEL_RECORD_REPORT.md": "1b0437f20c09ac496af6334710c42cc1ae75975d817c6ecfb44ebb7d52409e31",
+    "results/LR145/v1/independent_audit.json": "0445394ebd529cf42f766c74fbaec5d8e2ee252877b0f4affe5e7daf3b4e1388",
+    "data/metadata/LR145_exposure_log.json": "d12de8e224fd254ca624146bef24d67c4b9f572f9c8053ad21b94ce11a6eb9c0",
+    "results/E799/v1/independent_audit_v2.json": "a24a4c091635a0bf7f2c6676b4d0fc63fbd3d07c31df46f4c3151cdffd50bd46",
+    "results/E799/v1/post_close_preservation_addendum_v3.json": "73ac7cdc2f087d2a25ffd3cdc145717b83a018af391b425d369f946f47a1039c",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E799/v1/qualification/source_free.pdf": "577c1522b254c5709f8f6411b079e888a2a1a3880576b323253648014de5c49e"
+  }
+}

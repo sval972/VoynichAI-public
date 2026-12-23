@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-10-14T07:58:32.987263+00:00",
+  "bindings": {
+    "experiments/E534_FIXED_UNIT_FULL_KNOWN_INFERENCE_PROTOCOL.md": "3adcac1408f09e6dbf728d9ad42780fec240a384cb6b2a0f4c08161b37337d12",
+    "tools/register_E534_full.py": "b00f20e581a3dc51d522e4024f28fa28c67fbda357283a8f9858cf636844cb04",
+    "tools/prepare_E534_inputs.py": "38f8b71002050ecc90fb7b29efdeb55d3328b3abfa3f9e712ae7732cd221739f",
+    "tools/solve_E534_worker.py": "f47b1e691ecb365f7c7831eb68108c5d325a1a8f129aeecf9205fa3c4c5f9219",
+    "tools/run_E534_full.py": "3e0229b9cd8766d8945ba4ce664217143bac8c558a9cfb61c805cc97f81a96c1",
+    "tools/verify_E534_full.py": "9ce3ba95544f6d07028904559c0daa177791f5dc1d8341151641974c336716af",
+    "tools/E534_independent_relation_join.py": "28cab7b0486e2a8e4ea0a1bc60b3509397818d13924d1609ec6c7cde0c13ba6c",
+    "src/statistics/lexical_surrogate_relabel.py": "3b2ffeb5d33cae6eaafb981c9a6e867a9c012abf6cd6842338ba7ea9a56fd2a8",
+    "tests/test_lexical_surrogate_relabel.py": "fbbe90307d4ff95c80c9b47b57f2e5d72853483eb541593b13ffd8fa523c8774",
+    "src/statistics/segmented_lexical_adapter.py": "9a1984a1f694548b9939ddec2b6f986636e70d1d53b9c4fe1bf194b4e05a4068",
+    "tests/test_segmented_lexical_adapter.py": "6abf79702ae3d62ec15f070b624cf358dc621300791c0fa75119532989572952",
+    "tools/E376_joint_lexical_constraints.py": "d9ee5b3b5424c51174d78ed9820db8562bb778ffe81a205fd8c657370910b8a1",
+    "tools/E468_unit_views.py": "0fa06a1b33fa8d98f784d09df1bc111692d829a9931395379e8a6f40a16c9913",
+    "results/E533/v1/complete_toy_adapter_cases.json": "c02efc624d08fdbecd90a114de95b60df031738ee1234eb03cfede7409c93b49",
+    "results/E533/retention_validation.json": "10677a08286bae408cbf70c2f1cf70402fa62972ddc507cca90e039e65c96be3",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f",
+    "results/E500/v1/admissible_countermodels.json": "6d95fabbf46951646283208ee90dfec6a8d07e1e745e6cc33de806810b811cda",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "mode": "BASE_MARK",
+  "hash_seeds": [
+    0,
+    1,
+    2
+  ],
+  "solution_cap": 256,
+  "node_cap": 10000,
+  "child_seconds": 180,
+  "phase_seconds": 900,
+  "audit_state_cap": 10000,
+  "audit_attempt_cap": 1000000,
+  "extra_known_generator_assumption": true,
+  "no_native_or_protected_values": true
+}

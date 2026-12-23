@@ -1,0 +1,14 @@
+{
+  "all_complete": true,
+  "fixtures": 15,
+  "configurations": 8,
+  "line_records_verified": 7230,
+  "word_projections_verified": 62564,
+  "distinct_source_origins": 2257,
+  "unique_independent_moment_questions": 679,
+  "exact_rational_comparisons": true,
+  "max_information_error": 3.5388358909926865e-15,
+  "no_protected_text_opened": true,
+  "seconds": 4.348930200008908,
+  "no_meaning_language_or_key_claim": true
+}

@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-15T23:09:19.722574+00:00",
+  "bindings": {
+    "experiments/E699_SCALED_INTERVAL_BOUNDARY_PROTOCOL.md": "e53db49e448d3bde5f6eba6a8c6b1a8520cb5730cdd4c027029d4cb92bc2f82c",
+    "tools/register_E699_interval_bounds.py": "b467c167e778c911fc4de8e99ec01a096135d64f4118dc29f6475c0c2bb15b37",
+    "results/E698/report_artifact_manifest.json": "06b6d7ed58fc6ef96844bc1d5f2db3c3b6cae0a952c1342ddaddec51d9fafece",
+    "results/E698/v1/QUALIFICATION_V3/all_cases_and_renderings.jsonl.gz": "e8c12bc70c1e1edaaccf1967075d7e4fc207f48b1388c0d4d68db9ccd10a1145",
+    "src/statistics/soft_boundary_prior_v3.py": "ba6162938ec9166bd1566d4a35758b8d46e5a7c252973370b54a0ca4dcd3b55c",
+    "tools/E698_exhaustive_boundary_oracle.py": "a01724ff4b5a1850c7a5d197a05af110c27a0abee07889dabf8ae5cfd94a3c7a"
+  },
+  "precisions": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256
+  ],
+  "cases": 1024,
+  "variants": [
+    "ORIGINAL",
+    "REVERSED",
+    "CYCLIC_SHIFT1"
+  ],
+  "stress_lengths": [
+    64,
+    4096
+  ],
+  "sourcefree_only": true,
+  "before_interval_implementation": true
+}

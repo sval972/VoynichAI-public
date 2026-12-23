@@ -1,0 +1,49 @@
+{
+  "archive_cap_bytes": 4194304,
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1416_exposure_and_closure.json": "22306510395ed19fb6161bb074c06133936af34ddfcffeb1680a72f0ababea0c",
+    "data/metadata/E1429_exposure_and_closure.json": "25234c86abcf2b224c56f0977320b0bd9b441d2805146f2140d0a3b861f17511",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1430_DISJOINT_Q_SIDE_PANELS_PROTOCOL.md": "e63620531f69768a53d5796140db50e7c4cdb81ddae58768f1fad36aae84771a",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1386.py": "bb62f3ff2d3c82de4bb851bf007219c9b746e8bb02c3b7d4e7566650dd459526",
+    "tools/E1387.py": "2f7ea3fa5891309efa5383aae8cbaa42a464afa83ea7b3631fce70a031f87e6c",
+    "tools/E1392.py": "3ea24053bb3eb3aa9c7845c1943100deff63c0f68f07ac378b2fb7dad7346b2e",
+    "tools/E1393.py": "59c4813cf96cf05917c4936f0bf175b8782ea8d4ad7d586e189ca061a370a09b",
+    "tools/E1397.py": "4281f7f4c5c5fea4e3f40a1c7dea531a5aa57b10a7676af283a30f016ad23f43",
+    "tools/E1401.py": "6566d63147c0c93f7da833544056858ddf39f4859c22fa4c0f3610a93e24416b",
+    "tools/E1402.py": "9079d149e273cc6ae5561dd74ec6d2512d9acfb2caaa92f59813fb9d4c3a6bae",
+    "tools/E1403.py": "2a89872ecb4edd53fec957f45d909551c53606d57dcef6109e802c6e74623ead",
+    "tools/E1404.py": "b0db7d1158afe5cf3b9e60ce768348d85adb1e99ef7cf0c33de3d6673e86db44",
+    "tools/E1411.py": "ab03921af518f06a8003f132410aa419f89e28968dc12c221deced9fb8cb468a",
+    "tools/E1416.py": "1115a07e2216a8f8e1d8bb4d3ca25c4a4ecc9ffe3f2a9ff86b0812f58274a6d6",
+    "tools/E1417.py": "e8ea56f9d72454b78a9ae71dc27f14ff0956428220c11437c083fa26bf3854e3",
+    "tools/E1419.py": "4d848a45903f9184ab99175705b2d2f04a0851bc2be551ed14b05123b7ea1091",
+    "tools/E1420.py": "f98803477d757cece07798db69ba8582aeb8aa8c47f70e3678791829dd532fb9",
+    "tools/E1425.py": "9c29adc3c52b32310519e101e6f6cf82911c0fc0f4279e3ff33a4618892cb8f9",
+    "tools/E1429.py": "eff8476ba94611c62de69b940140d5f1ad8a4ad5f7e7ea970ff8320964206aea",
+    "tools/E1430.py": "1806002a0cc50d9497a5df79f9c043e4cddea32a8679a6205d68ca64369869e6"
+  },
+  "lane": "TRAIN disjoint-base q side panels",
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1429/auditor.json.gz": "d4cc10e09efd8884f29bbd59ccebe66353f2e090249d8c23a28d2b0874802a0b"
+    },
+    "producer": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1429/producer.json.gz": "490a31bffc0849895151218d41a2a3a56f394ca340829dd8bf7fdf8779503cf5"
+    }
+  },
+  "study": "E1430",
+  "wall_seconds_per_phase": 90
+}

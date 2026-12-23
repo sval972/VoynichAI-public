@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-16T17:33:03.110472+00:00",
+  "before_new_consistency_outcomes": true,
+  "after_E731_gate_failed": true,
+  "not_a_historical_ground_truth_test": true,
+  "bindings": {
+    "experiments/E732_FIXED_RULE_ANNOTATION_CONSISTENCY_PROTOCOL.md": "138c6a6bcd245c7c71956bb0180f203c7a14b6d982c189445c4d12c67f65e972",
+    "tools/register_E732_consistency.py": "39ce622958056307bf84faf084e3f0da3d1ed84df0c391767c871e8961792569",
+    "results/E723/v1/outer_token_pairs.jsonl.gz": "98dbae74d0ebc51754de023d3ab77a9b94007c92898c9c486b179e215d13f880",
+    "results/E723/report_artifact_manifest.json": "473deb9fd3fe8efdbef80d8e08c1dde39fe23c3d74542c8c7802e9c5ebad9e3f",
+    "results/E730/v2/generated_rules.jsonl.gz": "6935b68bd688a96c87e073e4f37fb16e9fb3e08fba679e1bf3a6d79a00c8223a",
+    "results/E730/v2/mapping_ledger.json": "3ae4b5eac72d3c9909e4b04862b9a6e97d17f42ad54e6ab6d18aba6e87e5d59f",
+    "results/E730/report_artifact_manifest.json": "030e66957108bc97efc05cfdbf6d0052098fbc3ddfdf29b41627485da0136173",
+    "results/E731/v1/block_readiness.jsonl.gz": "b075a8aa7fafff683a5d0267ad8a6da1b7f0f83abd136b3ead11e4615fcd6157",
+    "results/E731/report_artifact_manifest.json": "6be52cb93bce36ec7323bfabea3c7647dd2bd9167d638eac3a9a2631ea3d47af",
+    "reports/LR104_DCS_RECONSTRUCTION_SEMANTICS_REPORT.md": "9425e4ffd8bf75498007879354d750f1c693131821cfad7033f1404d632eff2a",
+    "results/LR104/report_artifact_manifest.json": "8a79fe9cea6609a451029e4a74de4b9532a6cdd5bb38db3de59dbf8c38279804",
+    "src/corpus/source_sound_lexer.py": "6baff6bd2272f1cf82c1c4bb408619e91b0c09783c8fc8a41c321573f3b99efb",
+    "literature/raw/E729/8da2f90bee3ce1c07505fa432fc3729e3f7e02ea/vidyut-lipi/src/autogen_schemes.rs": "cd66a1e81a1ffe31c60bc81f0fffa12fc918c6698189c768ccf7a011653e8305"
+  },
+  "expected_pairs": 2743,
+  "expected_blocks": 534,
+  "max_states": 10000,
+  "max_edges": 100000,
+  "negative": "ROTATE_FIRST_BASIC_SOUND_ONCE_IN_FROZEN_KEY_ORDER",
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864,
+  "no_new_source_or_protected": true
+}

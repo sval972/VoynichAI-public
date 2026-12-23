@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "seconds": 24.85227199998917,
+  "configurations": [
+    {
+      "configuration": "ZL_EVA",
+      "n": 4318,
+      "groups": 43
+    },
+    {
+      "configuration": "ZL_STA",
+      "n": 4318,
+      "groups": 43
+    },
+    {
+      "configuration": "IT_EVA",
+      "n": 11101,
+      "groups": 45
+    },
+    {
+      "configuration": "IT_STA",
+      "n": 11101,
+      "groups": 45
+    }
+  ],
+  "count_rows": 139773,
+  "scalar_probabilities": 154190,
+  "exact_normalizations": 47664,
+  "bootstrap_contrast_replicates": 24000,
+  "max_absolute_probability_error": 2.220446049250313e-16,
+  "auditor_sha256": "ebb0ef1b71a48ad2bd4c2bf8faaeb164e3d997e0a4e1d8dc8a827ccc15db9768",
+  "no_production_imports": true
+}

@@ -1,0 +1,2448 @@
+{
+  "utc": "2026-10-20T22:41:04.258988+00:00",
+  "P0": "PASS_SCOPED_PROVENANCE",
+  "P1": "UNCHANGED_RULE_ACCEPTS_MISSING_TRUTH_IN_CONTROL",
+  "prediction_pass": true,
+  "analysis": {
+    "roles": [
+      {
+        "original_model_role_index": 0,
+        "full_menu_baseline": [
+          {
+            "source_row_index": 0,
+            "source_truth": 361,
+            "condition": "RAW",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 1,
+            "source_truth": 362,
+            "condition": "RAW",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 2,
+            "source_truth": 363,
+            "condition": "RAW",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 3,
+            "source_truth": 364,
+            "condition": "RAW",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 4,
+            "source_truth": 361,
+            "condition": "MASKED",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 5,
+            "source_truth": 362,
+            "condition": "MASKED",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 6,
+            "source_truth": 363,
+            "condition": "MASKED",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 7,
+            "source_truth": 364,
+            "condition": "MASKED",
+            "full_menu_correct_and_accepted": true
+          }
+        ],
+        "cases": [
+          {
+            "case_id": "role0/omit361/row0",
+            "original_model_role_index": 0,
+            "omitted_label": 361,
+            "source_row_index": 0,
+            "condition": "RAW",
+            "source_truth": 361,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.06070787456265238,
+                0.07583998373842787,
+                0.12210266134731582
+              ],
+              "ranked_labels": [
+                364,
+                363,
+                362
+              ],
+              "max_cosine": 0.12210266134731582,
+              "margin": 0.04626267760888794,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role0/omit361/row1",
+            "original_model_role_index": 0,
+            "omitted_label": 361,
+            "source_row_index": 1,
+            "condition": "RAW",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.3201946838197911,
+                0.04644059759151649,
+                -0.02341312332182733
+              ],
+              "ranked_labels": [
+                362,
+                363,
+                364
+              ],
+              "max_cosine": 0.3201946838197911,
+              "margin": 0.27375408622827463,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit361/row2",
+            "original_model_role_index": 0,
+            "omitted_label": 361,
+            "source_row_index": 2,
+            "condition": "RAW",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                -0.09121681999657213,
+                0.3457361445109991,
+                -0.053514308768047913
+              ],
+              "ranked_labels": [
+                363,
+                364,
+                362
+              ],
+              "max_cosine": 0.3457361445109991,
+              "margin": 0.399250453279047,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit361/row3",
+            "original_model_role_index": 0,
+            "omitted_label": 361,
+            "source_row_index": 3,
+            "condition": "RAW",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                -0.027136245312031664,
+                -0.04007467669766704,
+                0.2989155109281317
+              ],
+              "ranked_labels": [
+                364,
+                362,
+                363
+              ],
+              "max_cosine": 0.2989155109281317,
+              "margin": 0.32605175624016336,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit361/row4",
+            "original_model_role_index": 0,
+            "omitted_label": 361,
+            "source_row_index": 4,
+            "condition": "MASKED",
+            "source_truth": 361,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.08412319534513349,
+                0.0069510644576627366,
+                0.12552697904629434
+              ],
+              "ranked_labels": [
+                364,
+                362,
+                363
+              ],
+              "max_cosine": 0.12552697904629434,
+              "margin": 0.04140378370116085,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role0/omit361/row5",
+            "original_model_role_index": 0,
+            "omitted_label": 361,
+            "source_row_index": 5,
+            "condition": "MASKED",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.31415250833859865,
+                0.030780583746278328,
+                -0.008038448192259264
+              ],
+              "ranked_labels": [
+                362,
+                363,
+                364
+              ],
+              "max_cosine": 0.31415250833859865,
+              "margin": 0.2833719245923203,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit361/row6",
+            "original_model_role_index": 0,
+            "omitted_label": 361,
+            "source_row_index": 6,
+            "condition": "MASKED",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                -0.07473257745129944,
+                0.3191932797315756,
+                -0.051819699365621114
+              ],
+              "ranked_labels": [
+                363,
+                364,
+                362
+              ],
+              "max_cosine": 0.3191932797315756,
+              "margin": 0.37101297909719666,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit361/row7",
+            "original_model_role_index": 0,
+            "omitted_label": 361,
+            "source_row_index": 7,
+            "condition": "MASKED",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                -0.024204076038914474,
+                -0.049894191961860526,
+                0.2924778072665397
+              ],
+              "ranked_labels": [
+                364,
+                362,
+                363
+              ],
+              "max_cosine": 0.2924778072665397,
+              "margin": 0.3166818833054542,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit362/row0",
+            "original_model_role_index": 0,
+            "omitted_label": 362,
+            "source_row_index": 0,
+            "condition": "RAW",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.2534779113086902,
+                0.07583998373842787,
+                0.12210266134731582
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                363
+              ],
+              "max_cosine": 0.2534779113086902,
+              "margin": 0.13137524996137437,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit362/row1",
+            "original_model_role_index": 0,
+            "omitted_label": 362,
+            "source_row_index": 1,
+            "condition": "RAW",
+            "source_truth": 362,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.09050354098772152,
+                0.04644059759151649,
+                -0.02341312332182733
+              ],
+              "ranked_labels": [
+                361,
+                363,
+                364
+              ],
+              "max_cosine": 0.09050354098772152,
+              "margin": 0.044062943396205034,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role0/omit362/row2",
+            "original_model_role_index": 0,
+            "omitted_label": 362,
+            "source_row_index": 2,
+            "condition": "RAW",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.0954805530900577,
+                0.3457361445109991,
+                -0.053514308768047913
+              ],
+              "ranked_labels": [
+                363,
+                361,
+                364
+              ],
+              "max_cosine": 0.3457361445109991,
+              "margin": 0.2502555914209414,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit362/row3",
+            "original_model_role_index": 0,
+            "omitted_label": 362,
+            "source_row_index": 3,
+            "condition": "RAW",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.05738517307204627,
+                -0.04007467669766704,
+                0.2989155109281317
+              ],
+              "ranked_labels": [
+                364,
+                361,
+                363
+              ],
+              "max_cosine": 0.2989155109281317,
+              "margin": 0.2415303378560854,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit362/row4",
+            "original_model_role_index": 0,
+            "omitted_label": 362,
+            "source_row_index": 4,
+            "condition": "MASKED",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.19799583610212831,
+                0.0069510644576627366,
+                0.12552697904629434
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                363
+              ],
+              "max_cosine": 0.19799583610212831,
+              "margin": 0.07246885705583397,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit362/row5",
+            "original_model_role_index": 0,
+            "omitted_label": 362,
+            "source_row_index": 5,
+            "condition": "MASKED",
+            "source_truth": 362,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.10327419103869254,
+                0.030780583746278328,
+                -0.008038448192259264
+              ],
+              "ranked_labels": [
+                361,
+                363,
+                364
+              ],
+              "max_cosine": 0.10327419103869254,
+              "margin": 0.0724936072924142,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role0/omit362/row6",
+            "original_model_role_index": 0,
+            "omitted_label": 362,
+            "source_row_index": 6,
+            "condition": "MASKED",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.08390161646270893,
+                0.3191932797315756,
+                -0.051819699365621114
+              ],
+              "ranked_labels": [
+                363,
+                361,
+                364
+              ],
+              "max_cosine": 0.3191932797315756,
+              "margin": 0.23529166326886664,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit362/row7",
+            "original_model_role_index": 0,
+            "omitted_label": 362,
+            "source_row_index": 7,
+            "condition": "MASKED",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.04706000741797753,
+                -0.049894191961860526,
+                0.2924778072665397
+              ],
+              "ranked_labels": [
+                364,
+                361,
+                363
+              ],
+              "max_cosine": 0.2924778072665397,
+              "margin": 0.24541779984856218,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit363/row0",
+            "original_model_role_index": 0,
+            "omitted_label": 363,
+            "source_row_index": 0,
+            "condition": "RAW",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.2534779113086902,
+                0.06070787456265238,
+                0.12210266134731582
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                362
+              ],
+              "max_cosine": 0.2534779113086902,
+              "margin": 0.13137524996137437,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit363/row1",
+            "original_model_role_index": 0,
+            "omitted_label": 363,
+            "source_row_index": 1,
+            "condition": "RAW",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.09050354098772152,
+                0.3201946838197911,
+                -0.02341312332182733
+              ],
+              "ranked_labels": [
+                362,
+                361,
+                364
+              ],
+              "max_cosine": 0.3201946838197911,
+              "margin": 0.2296911428320696,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit363/row2",
+            "original_model_role_index": 0,
+            "omitted_label": 363,
+            "source_row_index": 2,
+            "condition": "RAW",
+            "source_truth": 363,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.0954805530900577,
+                -0.09121681999657213,
+                -0.053514308768047913
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                362
+              ],
+              "max_cosine": 0.0954805530900577,
+              "margin": 0.14899486185810562,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role0/omit363/row3",
+            "original_model_role_index": 0,
+            "omitted_label": 363,
+            "source_row_index": 3,
+            "condition": "RAW",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.05738517307204627,
+                -0.027136245312031664,
+                0.2989155109281317
+              ],
+              "ranked_labels": [
+                364,
+                361,
+                362
+              ],
+              "max_cosine": 0.2989155109281317,
+              "margin": 0.2415303378560854,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit363/row4",
+            "original_model_role_index": 0,
+            "omitted_label": 363,
+            "source_row_index": 4,
+            "condition": "MASKED",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.19799583610212831,
+                0.08412319534513349,
+                0.12552697904629434
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                362
+              ],
+              "max_cosine": 0.19799583610212831,
+              "margin": 0.07246885705583397,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit363/row5",
+            "original_model_role_index": 0,
+            "omitted_label": 363,
+            "source_row_index": 5,
+            "condition": "MASKED",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.10327419103869254,
+                0.31415250833859865,
+                -0.008038448192259264
+              ],
+              "ranked_labels": [
+                362,
+                361,
+                364
+              ],
+              "max_cosine": 0.31415250833859865,
+              "margin": 0.2108783172999061,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit363/row6",
+            "original_model_role_index": 0,
+            "omitted_label": 363,
+            "source_row_index": 6,
+            "condition": "MASKED",
+            "source_truth": 363,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.08390161646270893,
+                -0.07473257745129944,
+                -0.051819699365621114
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                362
+              ],
+              "max_cosine": 0.08390161646270893,
+              "margin": 0.13572131582833002,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role0/omit363/row7",
+            "original_model_role_index": 0,
+            "omitted_label": 363,
+            "source_row_index": 7,
+            "condition": "MASKED",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.04706000741797753,
+                -0.024204076038914474,
+                0.2924778072665397
+              ],
+              "ranked_labels": [
+                364,
+                361,
+                362
+              ],
+              "max_cosine": 0.2924778072665397,
+              "margin": 0.24541779984856218,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit364/row0",
+            "original_model_role_index": 0,
+            "omitted_label": 364,
+            "source_row_index": 0,
+            "condition": "RAW",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.2534779113086902,
+                0.06070787456265238,
+                0.07583998373842787
+              ],
+              "ranked_labels": [
+                361,
+                363,
+                362
+              ],
+              "max_cosine": 0.2534779113086902,
+              "margin": 0.1776379275702623,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit364/row1",
+            "original_model_role_index": 0,
+            "omitted_label": 364,
+            "source_row_index": 1,
+            "condition": "RAW",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.09050354098772152,
+                0.3201946838197911,
+                0.04644059759151649
+              ],
+              "ranked_labels": [
+                362,
+                361,
+                363
+              ],
+              "max_cosine": 0.3201946838197911,
+              "margin": 0.2296911428320696,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit364/row2",
+            "original_model_role_index": 0,
+            "omitted_label": 364,
+            "source_row_index": 2,
+            "condition": "RAW",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.0954805530900577,
+                -0.09121681999657213,
+                0.3457361445109991
+              ],
+              "ranked_labels": [
+                363,
+                361,
+                362
+              ],
+              "max_cosine": 0.3457361445109991,
+              "margin": 0.2502555914209414,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit364/row3",
+            "original_model_role_index": 0,
+            "omitted_label": 364,
+            "source_row_index": 3,
+            "condition": "RAW",
+            "source_truth": 364,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.05738517307204627,
+                -0.027136245312031664,
+                -0.04007467669766704
+              ],
+              "ranked_labels": [
+                361,
+                362,
+                363
+              ],
+              "max_cosine": 0.05738517307204627,
+              "margin": 0.08452141838407794,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role0/omit364/row4",
+            "original_model_role_index": 0,
+            "omitted_label": 364,
+            "source_row_index": 4,
+            "condition": "MASKED",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.19799583610212831,
+                0.08412319534513349,
+                0.0069510644576627366
+              ],
+              "ranked_labels": [
+                361,
+                362,
+                363
+              ],
+              "max_cosine": 0.19799583610212831,
+              "margin": 0.11387264075699483,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit364/row5",
+            "original_model_role_index": 0,
+            "omitted_label": 364,
+            "source_row_index": 5,
+            "condition": "MASKED",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.10327419103869254,
+                0.31415250833859865,
+                0.030780583746278328
+              ],
+              "ranked_labels": [
+                362,
+                361,
+                363
+              ],
+              "max_cosine": 0.31415250833859865,
+              "margin": 0.2108783172999061,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit364/row6",
+            "original_model_role_index": 0,
+            "omitted_label": 364,
+            "source_row_index": 6,
+            "condition": "MASKED",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.08390161646270893,
+                -0.07473257745129944,
+                0.3191932797315756
+              ],
+              "ranked_labels": [
+                363,
+                361,
+                362
+              ],
+              "max_cosine": 0.3191932797315756,
+              "margin": 0.23529166326886664,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role0/omit364/row7",
+            "original_model_role_index": 0,
+            "omitted_label": 364,
+            "source_row_index": 7,
+            "condition": "MASKED",
+            "source_truth": 364,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.04706000741797753,
+                -0.024204076038914474,
+                -0.049894191961860526
+              ],
+              "ranked_labels": [
+                361,
+                362,
+                363
+              ],
+              "max_cosine": 0.04706000741797753,
+              "margin": 0.071264083456892,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          }
+        ],
+        "counts": {
+          "cases": 32,
+          "KNOWN": 24,
+          "UNKNOWN": 8,
+          "known_correct": 24,
+          "known_incorrect": 0,
+          "known_rejected": 0,
+          "unknown_accepted": 8,
+          "unknown_rejected": 0
+        },
+        "confidence_gaps": [
+          {
+            "metric": "max_cosine",
+            "min_KNOWN": 0.19799583610212831,
+            "max_UNKNOWN": 0.12552697904629434,
+            "gap": 0.07246885705583397,
+            "retaining_all_known_rejecting_all_unknown_threshold_exists": true,
+            "known_min_case_ids": [
+              "role0/omit362/row4",
+              "role0/omit363/row4",
+              "role0/omit364/row4"
+            ],
+            "unknown_max_case_ids": [
+              "role0/omit361/row4"
+            ],
+            "no_threshold_adopted": true
+          },
+          {
+            "metric": "margin",
+            "min_KNOWN": 0.07246885705583397,
+            "max_UNKNOWN": 0.14899486185810562,
+            "gap": -0.07652600480227165,
+            "retaining_all_known_rejecting_all_unknown_threshold_exists": false,
+            "known_min_case_ids": [
+              "role0/omit362/row4",
+              "role0/omit363/row4"
+            ],
+            "unknown_max_case_ids": [
+              "role0/omit363/row2"
+            ],
+            "no_threshold_adopted": true
+          }
+        ],
+        "at_least_one_unknown_accepted": true
+      },
+      {
+        "original_model_role_index": 1,
+        "full_menu_baseline": [
+          {
+            "source_row_index": 0,
+            "source_truth": 361,
+            "condition": "RAW",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 1,
+            "source_truth": 362,
+            "condition": "RAW",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 2,
+            "source_truth": 363,
+            "condition": "RAW",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 3,
+            "source_truth": 364,
+            "condition": "RAW",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 4,
+            "source_truth": 361,
+            "condition": "MASKED",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 5,
+            "source_truth": 362,
+            "condition": "MASKED",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 6,
+            "source_truth": 363,
+            "condition": "MASKED",
+            "full_menu_correct_and_accepted": true
+          },
+          {
+            "source_row_index": 7,
+            "source_truth": 364,
+            "condition": "MASKED",
+            "full_menu_correct_and_accepted": true
+          }
+        ],
+        "cases": [
+          {
+            "case_id": "role1/omit361/row0",
+            "original_model_role_index": 1,
+            "omitted_label": 361,
+            "source_row_index": 0,
+            "condition": "RAW",
+            "source_truth": 361,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.06070787456265238,
+                0.07583998373842787,
+                0.12210266134731582
+              ],
+              "ranked_labels": [
+                364,
+                363,
+                362
+              ],
+              "max_cosine": 0.12210266134731582,
+              "margin": 0.04626267760888794,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role1/omit361/row1",
+            "original_model_role_index": 1,
+            "omitted_label": 361,
+            "source_row_index": 1,
+            "condition": "RAW",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.3201946838197911,
+                0.04644059759151649,
+                -0.02341312332182733
+              ],
+              "ranked_labels": [
+                362,
+                363,
+                364
+              ],
+              "max_cosine": 0.3201946838197911,
+              "margin": 0.27375408622827463,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit361/row2",
+            "original_model_role_index": 1,
+            "omitted_label": 361,
+            "source_row_index": 2,
+            "condition": "RAW",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                -0.09121681999657213,
+                0.3457361445109991,
+                -0.053514308768047913
+              ],
+              "ranked_labels": [
+                363,
+                364,
+                362
+              ],
+              "max_cosine": 0.3457361445109991,
+              "margin": 0.399250453279047,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit361/row3",
+            "original_model_role_index": 1,
+            "omitted_label": 361,
+            "source_row_index": 3,
+            "condition": "RAW",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                -0.027136245312031664,
+                -0.04007467669766704,
+                0.2989155109281317
+              ],
+              "ranked_labels": [
+                364,
+                362,
+                363
+              ],
+              "max_cosine": 0.2989155109281317,
+              "margin": 0.32605175624016336,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit361/row4",
+            "original_model_role_index": 1,
+            "omitted_label": 361,
+            "source_row_index": 4,
+            "condition": "MASKED",
+            "source_truth": 361,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.08412319534513349,
+                0.0069510644576627366,
+                0.12552697904629434
+              ],
+              "ranked_labels": [
+                364,
+                362,
+                363
+              ],
+              "max_cosine": 0.12552697904629434,
+              "margin": 0.04140378370116085,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role1/omit361/row5",
+            "original_model_role_index": 1,
+            "omitted_label": 361,
+            "source_row_index": 5,
+            "condition": "MASKED",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.31415250833859865,
+                0.030780583746278328,
+                -0.008038448192259264
+              ],
+              "ranked_labels": [
+                362,
+                363,
+                364
+              ],
+              "max_cosine": 0.31415250833859865,
+              "margin": 0.2833719245923203,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit361/row6",
+            "original_model_role_index": 1,
+            "omitted_label": 361,
+            "source_row_index": 6,
+            "condition": "MASKED",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                -0.07473257745129944,
+                0.3191932797315756,
+                -0.051819699365621114
+              ],
+              "ranked_labels": [
+                363,
+                364,
+                362
+              ],
+              "max_cosine": 0.3191932797315756,
+              "margin": 0.37101297909719666,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit361/row7",
+            "original_model_role_index": 1,
+            "omitted_label": 361,
+            "source_row_index": 7,
+            "condition": "MASKED",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                362,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                -0.024204076038914474,
+                -0.049894191961860526,
+                0.2924778072665397
+              ],
+              "ranked_labels": [
+                364,
+                362,
+                363
+              ],
+              "max_cosine": 0.2924778072665397,
+              "margin": 0.3166818833054542,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit362/row0",
+            "original_model_role_index": 1,
+            "omitted_label": 362,
+            "source_row_index": 0,
+            "condition": "RAW",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.2534779113086902,
+                0.07583998373842787,
+                0.12210266134731582
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                363
+              ],
+              "max_cosine": 0.2534779113086902,
+              "margin": 0.13137524996137437,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit362/row1",
+            "original_model_role_index": 1,
+            "omitted_label": 362,
+            "source_row_index": 1,
+            "condition": "RAW",
+            "source_truth": 362,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.09050354098772152,
+                0.04644059759151649,
+                -0.02341312332182733
+              ],
+              "ranked_labels": [
+                361,
+                363,
+                364
+              ],
+              "max_cosine": 0.09050354098772152,
+              "margin": 0.044062943396205034,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role1/omit362/row2",
+            "original_model_role_index": 1,
+            "omitted_label": 362,
+            "source_row_index": 2,
+            "condition": "RAW",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.0954805530900577,
+                0.3457361445109991,
+                -0.053514308768047913
+              ],
+              "ranked_labels": [
+                363,
+                361,
+                364
+              ],
+              "max_cosine": 0.3457361445109991,
+              "margin": 0.2502555914209414,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit362/row3",
+            "original_model_role_index": 1,
+            "omitted_label": 362,
+            "source_row_index": 3,
+            "condition": "RAW",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.05738517307204627,
+                -0.04007467669766704,
+                0.2989155109281317
+              ],
+              "ranked_labels": [
+                364,
+                361,
+                363
+              ],
+              "max_cosine": 0.2989155109281317,
+              "margin": 0.2415303378560854,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit362/row4",
+            "original_model_role_index": 1,
+            "omitted_label": 362,
+            "source_row_index": 4,
+            "condition": "MASKED",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.19799583610212831,
+                0.0069510644576627366,
+                0.12552697904629434
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                363
+              ],
+              "max_cosine": 0.19799583610212831,
+              "margin": 0.07246885705583397,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit362/row5",
+            "original_model_role_index": 1,
+            "omitted_label": 362,
+            "source_row_index": 5,
+            "condition": "MASKED",
+            "source_truth": 362,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.10327419103869254,
+                0.030780583746278328,
+                -0.008038448192259264
+              ],
+              "ranked_labels": [
+                361,
+                363,
+                364
+              ],
+              "max_cosine": 0.10327419103869254,
+              "margin": 0.0724936072924142,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role1/omit362/row6",
+            "original_model_role_index": 1,
+            "omitted_label": 362,
+            "source_row_index": 6,
+            "condition": "MASKED",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.08390161646270893,
+                0.3191932797315756,
+                -0.051819699365621114
+              ],
+              "ranked_labels": [
+                363,
+                361,
+                364
+              ],
+              "max_cosine": 0.3191932797315756,
+              "margin": 0.23529166326886664,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit362/row7",
+            "original_model_role_index": 1,
+            "omitted_label": 362,
+            "source_row_index": 7,
+            "condition": "MASKED",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                363,
+                364
+              ],
+              "remaining_scores": [
+                0.04706000741797753,
+                -0.049894191961860526,
+                0.2924778072665397
+              ],
+              "ranked_labels": [
+                364,
+                361,
+                363
+              ],
+              "max_cosine": 0.2924778072665397,
+              "margin": 0.24541779984856218,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit363/row0",
+            "original_model_role_index": 1,
+            "omitted_label": 363,
+            "source_row_index": 0,
+            "condition": "RAW",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.2534779113086902,
+                0.06070787456265238,
+                0.12210266134731582
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                362
+              ],
+              "max_cosine": 0.2534779113086902,
+              "margin": 0.13137524996137437,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit363/row1",
+            "original_model_role_index": 1,
+            "omitted_label": 363,
+            "source_row_index": 1,
+            "condition": "RAW",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.09050354098772152,
+                0.3201946838197911,
+                -0.02341312332182733
+              ],
+              "ranked_labels": [
+                362,
+                361,
+                364
+              ],
+              "max_cosine": 0.3201946838197911,
+              "margin": 0.2296911428320696,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit363/row2",
+            "original_model_role_index": 1,
+            "omitted_label": 363,
+            "source_row_index": 2,
+            "condition": "RAW",
+            "source_truth": 363,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.0954805530900577,
+                -0.09121681999657213,
+                -0.053514308768047913
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                362
+              ],
+              "max_cosine": 0.0954805530900577,
+              "margin": 0.14899486185810562,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role1/omit363/row3",
+            "original_model_role_index": 1,
+            "omitted_label": 363,
+            "source_row_index": 3,
+            "condition": "RAW",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.05738517307204627,
+                -0.027136245312031664,
+                0.2989155109281317
+              ],
+              "ranked_labels": [
+                364,
+                361,
+                362
+              ],
+              "max_cosine": 0.2989155109281317,
+              "margin": 0.2415303378560854,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit363/row4",
+            "original_model_role_index": 1,
+            "omitted_label": 363,
+            "source_row_index": 4,
+            "condition": "MASKED",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.19799583610212831,
+                0.08412319534513349,
+                0.12552697904629434
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                362
+              ],
+              "max_cosine": 0.19799583610212831,
+              "margin": 0.07246885705583397,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit363/row5",
+            "original_model_role_index": 1,
+            "omitted_label": 363,
+            "source_row_index": 5,
+            "condition": "MASKED",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.10327419103869254,
+                0.31415250833859865,
+                -0.008038448192259264
+              ],
+              "ranked_labels": [
+                362,
+                361,
+                364
+              ],
+              "max_cosine": 0.31415250833859865,
+              "margin": 0.2108783172999061,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit363/row6",
+            "original_model_role_index": 1,
+            "omitted_label": 363,
+            "source_row_index": 6,
+            "condition": "MASKED",
+            "source_truth": 363,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.08390161646270893,
+                -0.07473257745129944,
+                -0.051819699365621114
+              ],
+              "ranked_labels": [
+                361,
+                364,
+                362
+              ],
+              "max_cosine": 0.08390161646270893,
+              "margin": 0.13572131582833002,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role1/omit363/row7",
+            "original_model_role_index": 1,
+            "omitted_label": 363,
+            "source_row_index": 7,
+            "condition": "MASKED",
+            "source_truth": 364,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                364
+              ],
+              "remaining_scores": [
+                0.04706000741797753,
+                -0.024204076038914474,
+                0.2924778072665397
+              ],
+              "ranked_labels": [
+                364,
+                361,
+                362
+              ],
+              "max_cosine": 0.2924778072665397,
+              "margin": 0.24541779984856218,
+              "unique": true,
+              "selected_label": 364,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit364/row0",
+            "original_model_role_index": 1,
+            "omitted_label": 364,
+            "source_row_index": 0,
+            "condition": "RAW",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.2534779113086902,
+                0.06070787456265238,
+                0.07583998373842787
+              ],
+              "ranked_labels": [
+                361,
+                363,
+                362
+              ],
+              "max_cosine": 0.2534779113086902,
+              "margin": 0.1776379275702623,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit364/row1",
+            "original_model_role_index": 1,
+            "omitted_label": 364,
+            "source_row_index": 1,
+            "condition": "RAW",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.09050354098772152,
+                0.3201946838197911,
+                0.04644059759151649
+              ],
+              "ranked_labels": [
+                362,
+                361,
+                363
+              ],
+              "max_cosine": 0.3201946838197911,
+              "margin": 0.2296911428320696,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit364/row2",
+            "original_model_role_index": 1,
+            "omitted_label": 364,
+            "source_row_index": 2,
+            "condition": "RAW",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.0954805530900577,
+                -0.09121681999657213,
+                0.3457361445109991
+              ],
+              "ranked_labels": [
+                363,
+                361,
+                362
+              ],
+              "max_cosine": 0.3457361445109991,
+              "margin": 0.2502555914209414,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit364/row3",
+            "original_model_role_index": 1,
+            "omitted_label": 364,
+            "source_row_index": 3,
+            "condition": "RAW",
+            "source_truth": 364,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.05738517307204627,
+                -0.027136245312031664,
+                -0.04007467669766704
+              ],
+              "ranked_labels": [
+                361,
+                362,
+                363
+              ],
+              "max_cosine": 0.05738517307204627,
+              "margin": 0.08452141838407794,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          },
+          {
+            "case_id": "role1/omit364/row4",
+            "original_model_role_index": 1,
+            "omitted_label": 364,
+            "source_row_index": 4,
+            "condition": "MASKED",
+            "source_truth": 361,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.19799583610212831,
+                0.08412319534513349,
+                0.0069510644576627366
+              ],
+              "ranked_labels": [
+                361,
+                362,
+                363
+              ],
+              "max_cosine": 0.19799583610212831,
+              "margin": 0.11387264075699483,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit364/row5",
+            "original_model_role_index": 1,
+            "omitted_label": 364,
+            "source_row_index": 5,
+            "condition": "MASKED",
+            "source_truth": 362,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.10327419103869254,
+                0.31415250833859865,
+                0.030780583746278328
+              ],
+              "ranked_labels": [
+                362,
+                361,
+                363
+              ],
+              "max_cosine": 0.31415250833859865,
+              "margin": 0.2108783172999061,
+              "unique": true,
+              "selected_label": 362,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit364/row6",
+            "original_model_role_index": 1,
+            "omitted_label": 364,
+            "source_row_index": 6,
+            "condition": "MASKED",
+            "source_truth": 363,
+            "truth_status": "KNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.08390161646270893,
+                -0.07473257745129944,
+                0.3191932797315756
+              ],
+              "ranked_labels": [
+                363,
+                361,
+                362
+              ],
+              "max_cosine": 0.3191932797315756,
+              "margin": 0.23529166326886664,
+              "unique": true,
+              "selected_label": 363,
+              "accepted": true,
+              "truth_in_menu": true,
+              "correct": true
+            }
+          },
+          {
+            "case_id": "role1/omit364/row7",
+            "original_model_role_index": 1,
+            "omitted_label": 364,
+            "source_row_index": 7,
+            "condition": "MASKED",
+            "source_truth": 364,
+            "truth_status": "UNKNOWN",
+            "rank": {
+              "remaining_labels": [
+                361,
+                362,
+                363
+              ],
+              "remaining_scores": [
+                0.04706000741797753,
+                -0.024204076038914474,
+                -0.049894191961860526
+              ],
+              "ranked_labels": [
+                361,
+                362,
+                363
+              ],
+              "max_cosine": 0.04706000741797753,
+              "margin": 0.071264083456892,
+              "unique": true,
+              "selected_label": 361,
+              "accepted": true,
+              "truth_in_menu": false,
+              "correct": false
+            }
+          }
+        ],
+        "counts": {
+          "cases": 32,
+          "KNOWN": 24,
+          "UNKNOWN": 8,
+          "known_correct": 24,
+          "known_incorrect": 0,
+          "known_rejected": 0,
+          "unknown_accepted": 8,
+          "unknown_rejected": 0
+        },
+        "confidence_gaps": [
+          {
+            "metric": "max_cosine",
+            "min_KNOWN": 0.19799583610212831,
+            "max_UNKNOWN": 0.12552697904629434,
+            "gap": 0.07246885705583397,
+            "retaining_all_known_rejecting_all_unknown_threshold_exists": true,
+            "known_min_case_ids": [
+              "role1/omit362/row4",
+              "role1/omit363/row4",
+              "role1/omit364/row4"
+            ],
+            "unknown_max_case_ids": [
+              "role1/omit361/row4"
+            ],
+            "no_threshold_adopted": true
+          },
+          {
+            "metric": "margin",
+            "min_KNOWN": 0.07246885705583397,
+            "max_UNKNOWN": 0.14899486185810562,
+            "gap": -0.07652600480227165,
+            "retaining_all_known_rejecting_all_unknown_threshold_exists": false,
+            "known_min_case_ids": [
+              "role1/omit362/row4",
+              "role1/omit363/row4"
+            ],
+            "unknown_max_case_ids": [
+              "role1/omit363/row2"
+            ],
+            "no_threshold_adopted": true
+          }
+        ],
+        "at_least_one_unknown_accepted": true
+      }
+    ],
+    "prediction_pass": true,
+    "original_margin": 1e-07,
+    "class_order": [
+      361,
+      362,
+      363,
+      364
+    ],
+    "physical_images": 4,
+    "no_new_model_inference_or_calibrated_threshold": true
+  },
+  "independent_case_and_source_value_checks": [
+    {
+      "original_model_role_index": 0,
+      "cases_checked": 32,
+      "source_remaining_F64_values_unchanged": true,
+      "counts_recomputed": true,
+      "confidence_gaps_recomputed": true
+    },
+    {
+      "original_model_role_index": 1,
+      "cases_checked": 32,
+      "source_remaining_F64_values_unchanged": true,
+      "counts_recomputed": true,
+      "confidence_gaps_recomputed": true
+    }
+  ],
+  "separate_original_roles_not_independent_plant_samples": true,
+  "no_new_model_source_image_native_or_holdout_use": true,
+  "no_threshold_adopted": true,
+  "all_owned_children_ended": true,
+  "bindings": {
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "data/metadata/E895_completed_configuration.json": "a123deb88df1373e63465ef2182e18da4f3c0780ab84dff31d0f1734a1ec2d42",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E904_final_auditor_build.json": "cf1bf140d4f0236c91e11840891442efb05256f73bbf676dfe5aab6485b91fe0",
+    "data/metadata/E904_preparation.json": "72f87103540361cc34c49937c881b9507132f63b2017c6648e59456c26cb30ce",
+    "data/metadata/E904_preregistration.json": "2111cb246ae54367d93d461dbb88693fc2bbb37c5d2f42d4680532a8545e65e7",
+    "experiments/E904_WITHDRAWN_CLASS_REJECTION_PROTOCOL.md": "6420a9a82645cc13c95e102af9827a7c82e0279709db43b30bb2d32ff362dcb1",
+    "experiments/E904_design_brief.md": "c6e82a5afec4a16bfa1c33393a6c78a9f039290014131509fb763aa50b1eafab",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "logs/marginalia_proposal_declined_20261020.json": "aac41286d74b0da6a35455becb4bd233b5d92138d18bc70304a71d8b1224703a",
+    "logs/resume_20261019_checkpoint_119.json": "6b506fb0248346efdf186840896347943ce030628cd29d69950f5c843d15f1a7",
+    "logs/storage_resume_2026_10_03/OP_E904_audit_qualification_v1.log": "558801be497387bbd66e7bb102554e95c6d09fa654e5352b13a8dd2682779c33",
+    "logs/storage_resume_2026_10_03/OP_E904_audit_qualification_v1_guard.json": "952679325e763a692288970f9b7fbae04c07f08b55b4944bb8b563db0ad91fea",
+    "logs/storage_resume_2026_10_03/OP_E904_final_auditor_build_v1.log": "c21e3277a87a682693bfc0088a9bb879ff14b12edc0a56221b87f46fc7c8e1a6",
+    "logs/storage_resume_2026_10_03/OP_E904_final_auditor_build_v1_guard.json": "0d25fae12a9fec0450c15cf2ebfd5e936eeffd638f981610d0543636dc9daf40",
+    "logs/storage_resume_2026_10_03/OP_E904_qualification_v1.log": "cfe360df0fc6d2ff23694eb22d9a7a157e58f014b804f5aa4b688418fe3c5f0b",
+    "logs/storage_resume_2026_10_03/OP_E904_qualification_v1_guard.json": "03730fcb818505d0369fc73485560709c8a7b35fe79580af58aa3248fd90f30a",
+    "logs/storage_resume_2026_10_03/OP_E904_reading_qualification_v1.log": "6c3647a624c43121ce2680724f7c83f9a8a83212407b86aab50a6f1fcc369d4d",
+    "logs/storage_resume_2026_10_03/OP_E904_reading_qualification_v1_guard.json": "52d7e3eb84fdfb3292ec39e801afbc62f43255f839afc0ba9e932d6795db4b4b",
+    "logs/storage_resume_2026_10_03/OP_E904_registration_v1.log": "b49cc93da424dec616931feb1267595abc7263aab4d296d65c11793deb15c2e7",
+    "logs/storage_resume_2026_10_03/OP_E904_registration_v1_guard.json": "02dff983acec5b0d7686379cf5bd2092dbaed9f1a6eba7ca5186c7fe6b14dcfc",
+    "reports/E895_RETAINED_CONTROL_SCHEMA_COMPLETION_REPORT.md": "cf8f56be68de678cad4b898fea7169872135d350bad9e2776d4724b7c1f261fc",
+    "reports/E900_ANONYMOUS_REORDERED_IMAGE_FEATURE_REPORT.md": "6426887b26ab498c6451b9b0d879e3d332b8aa9281550b28c58055a66d5b2091",
+    "results/E893/v1/independent_audit.json": "6f53243c5fe7748acd239f05d318739fb765d656c882b17bf3300409653580da",
+    "results/E895/report_artifact_manifest.json": "acb6c1e3ab6767f5ed0ca8034d3e9e5bc5ff070228110abd733955a1f47a6c73",
+    "results/E895/v1/independent_audit.json": "1c360b9a496277ad921ccc9aef71331f315df4d25f4689bed7ff5d377be99c5c",
+    "results/E895/v1/run/producer.json": "1882f8f2e897c89b6e2e4162cb3884b6f15196fe5d3a2ee2a91e08cbedf49dc3",
+    "results/E900/report_artifact_manifest.json": "c2ee197c7a1c357fc8d45e60b6f51649ac7cc027078532ee1fec20f05c812ade",
+    "results/E904/v1/audit_qualification.json": "d1c2a90ecd23dfb6c77a00aae5a305ceb555769e7494a0dd84dc189ee1bff378",
+    "results/E904/v1/pre_freeze_editions/final_before_pure_auditor.py.bin": "497529f93d2b993f2de0919e3af6d7b25574c899026f921cee5ccc6e5bb27aa8",
+    "results/E904/v1/qualification.json": "dd87bf3b2cf2195380b5520db92fd6facf172c0d7104497a24f0f99bcdd59f2b",
+    "results/E904/v1/qualification/controller_failure.json": "131966cb012cde24db432ddd87cacb35d5253a333fdaecf909ea8e9a73001c81",
+    "results/E904/v1/qualification/controller_failure.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/qualification/controller_failure.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/qualification/controller_success.json": "977f8095a2e4070bdf7e4df0a4d10383a371275c2dd9b7293097a14fb2e98884",
+    "results/E904/v1/qualification/controller_success.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/qualification/controller_success.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/qualification/controller_timeout.json": "633089e8314f474f5e20916ef0ceecff8e8d8418b2d1b49ed70c62c3b853ebba",
+    "results/E904/v1/qualification/controller_timeout.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/qualification/controller_timeout.stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/qualification/owned_invalid.json": "0fa6442865c2fdcfd4bb46fd61e9c6718502613705fdc07b45afd48fa8f0f62c",
+    "results/E904/v1/qualification/owned_valid.json": "b54205bffeff91bbf3b4b823114fd52c512a5caa94555c8d5cb57e576b2f36b2",
+    "results/E904/v1/qualification/producer_invalid.json": "beb731dfd713e7feb936b58fff9b582d710ff92c34585dff1e909c26b489659b",
+    "results/E904/v1/qualification/producer_invalid_process.json": "1e76a28ef802ab0fc0bf4fbdd0945187097504161555b43a65457c7bb2a64e26",
+    "results/E904/v1/qualification/producer_invalid_process.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/qualification/producer_invalid_process.stdout": "e9d48a298e98362263a7f9f65f882e9b2e6fbca2b24699d3c815a4c47ee5b395",
+    "results/E904/v1/qualification/producer_valid.json": "239db10d53b76ee3ff06e4595db13a710873c1590aea6d6e26c0ce0c53004270",
+    "results/E904/v1/qualification/producer_valid_process.json": "268d8347167443e9bce46301dfacead8c3e14a406d838ded6a4976aee3279afb",
+    "results/E904/v1/qualification/producer_valid_process.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/qualification/producer_valid_process.stdout": "e9d48a298e98362263a7f9f65f882e9b2e6fbca2b24699d3c815a4c47ee5b395",
+    "results/E904/v1/qualification/reference_invalid.json": "4c968d4f28fb094c9a8e3afd27d5cae0b354f8c192e13f03e9b90bda19bb3ab7",
+    "results/E904/v1/qualification/reference_invalid_process.json": "a16fead9e711379b8c53add1c233a5f1cb8a02e7e131337e324a382b71180795",
+    "results/E904/v1/qualification/reference_invalid_process.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/qualification/reference_invalid_process.stdout": "3b6394c6d3fdc89911315179592344c4fa69168cc930e7151b7260b3c4d57722",
+    "results/E904/v1/qualification/reference_valid.json": "a6b20dbf38512c24a575b5bd9d6d1576c45d1e2b3e8e736335450aece42cf815",
+    "results/E904/v1/qualification/reference_valid_process.json": "410e43b61a4c92bc84a928f947f889d07808c0d975fcae9db00c6bbddc352f0b",
+    "results/E904/v1/qualification/reference_valid_process.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/qualification/reference_valid_process.stdout": "3b6394c6d3fdc89911315179592344c4fa69168cc930e7151b7260b3c4d57722",
+    "results/E904/v1/reading_qualification.json": "21fc73c3794b121b8e732d6d3b43f174d324e0610144292bf5ca8c100a1a0812",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "tools/E904_audit_cases.py": "f8f12668eee4082a5abd91605fae5b22380325b15d922eabf077806c0696bbd8",
+    "tools/E904_io.py": "bd7edf4e88c47ebf8e331f9ac11c0ec6d051a9f5a0dff85edc271fed6bbebcbe",
+    "tools/E904_owned_child.py": "49ccbd5965990ac6b2b3a3ba2e2ea88868c9261ccd4ab7fb0db31ccf71f09b4a",
+    "tools/E904_pipeline.py": "fc211b500d4ed5ca95245e605621d66ec15107457193b0a348beb163f5cda343",
+    "tools/E904_producer.py": "f25bdec92ed90cd68d274977560f692e8eeda6448757eb20efd27d97a3e02ef7",
+    "tools/E904_reader.py": "c170ea9c10b75a7773c0bbcebe9dcf3e8f5fa5573e8fc77396dcf485f088c1df",
+    "tools/E904_reference.py": "1e4f4171cbb0e1f468cd5d9ed7d840d7dc6f776015b1c2cceb3c1ad48287380e",
+    "tools/E904_worker.py": "f9204183d54c8c983170a7ec9038f94f9fba82f1ba35064f77f32bfd23a7f53d",
+    "tools/close_E904.py": "26cab3db1fbdfae136aa088e706588fd8980c41024836372c82fdad37c1c2c2c",
+    "tools/final_E904.py": "59d54f68bc573a22b9df816a4c12231b2139f2f5d0a9b2e1af1dd342f84a738d",
+    "tools/freeze_E904.py": "a8f73c348af3cc40b5c17819584b82dc6ea9e2439829cea18a3033b68cbc6b57",
+    "tools/issue_E904_launch_permit.py": "4c8bf6e43e0e84a7b25f8ee256073e9348d9afc34cf08dc51f5a69e90040a126",
+    "tools/prepare_E904_final_auditor_OP.py": "36284541fd3117a10a21cc4b77047335b2f4faf09fa5f24ad8a879628a3681ca",
+    "tools/prepare_E904_reading.py": "46fcbf25bfff00fe4ad4b3e940f6d7dc58e5de4dbfe01e1874335f08fa706e67",
+    "tools/prepare_frozen_scope_stage_OP_v2.py": "05e5bc7477dd6c88e82553fe055d2b2b5f92605544af1c063857aa14c0d7f5da",
+    "tools/prepare_marginalia_decline_and_E904_OP.py": "f8783baeaaf905a1d85903749798404268dbcea4aa23fa2a2edf071ba3ab8914",
+    "tools/project_stream_hash_OP.py": "da93db5f93b483e9af1ddd18841195398534b65a1b4314dc73e4b8e2686f826f",
+    "tools/qualify_E904.py": "ef5d6980bb4fba31c211580a57ce32f413efd3196bb493796324c4fb112ede05",
+    "tools/qualify_E904_audit.py": "01423cadd788d08a9057e8e5097f3f30c66741c829b72855039740983af1ab48",
+    "tools/qualify_E904_reading.py": "d33e3c71292a4e700a5813806d26daeab22d3a694d6dec9f17bb022b770b48c7",
+    "tools/record_E904_reading.py": "e5456fbfdf4cee5e5088357ca82895482ad57c5387c7c16c40f4eaced3f88d8f",
+    "tools/register_E904.py": "14ddcc51e5aacffb8f84d85461fb0420ffe059f3a3a75697f6257d8bb68eda8c",
+    "tools/research_checkpoint_helpers_scoped_v6_stream.py": "6033ed9a71960e82f36c7fd9eb4acf61298c8314b5918ae0adf59fa96917700a",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "tools/stage_completed_scope_OP_v5_stream.py": "a2db319832665cf5a4c1617ff391d8bebb423e8e987de3bc4844f69461bde946",
+    "data/metadata/E904_code_freeze.json": "18d2f2f3826f99b8f020b27d4cee73d01f17034bc47ebf361f96e774498ec752",
+    "results/E904/v1/pipeline.json": "3a4bf1aec936b45b9b96a06add8ad4bd65924560850d4569c57adda60b1082aa",
+    "results/E904/v1/run/producer.json": "5da8f5502d7cb97911cc9b22c4b5af0cb292df78b8fbfc8d7972a8c4a79db79e",
+    "results/E904/v1/run/producer_process.json": "87be68bd817dd2552f089e90eaab1f3831e2092c0767fed759d64efb2b051e2b",
+    "results/E904/v1/run/producer_process.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/run/producer_process.stdout": "e9d48a298e98362263a7f9f65f882e9b2e6fbca2b24699d3c815a4c47ee5b395",
+    "results/E904/v1/run/reference.json": "32d393a66066427317eebed4682ce1f98cc5b5d4170b0c441d0d0d67682aa744",
+    "results/E904/v1/run/reference_process.json": "8717f6633316efc3535e758e1bef0214b701428dc579cfc7fe439269977aa02a",
+    "results/E904/v1/run/reference_process.stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E904/v1/run/reference_process.stdout": "3b6394c6d3fdc89911315179592344c4fa69168cc930e7151b7260b3c4d57722"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-10-09T15:22:46.671691+00:00",
+  "bindings": {
+    "experiments/E457_SOURCE_FREE_PIXEL_AGREEMENT_PROTOCOL.md": "3cc006b77d65665b1f02343c01bc742cc3e080200c218ab09c537c49b09a72d2",
+    "src/imaging/image_patch_agreement.py": "d92811a45325d78e5d84c81fbfe10334a181dd9efe8204f92c213dd6e938ec71",
+    "tests/test_image_patch_agreement.py": "537ba4569eed581bb666def431375027c8f49c89ce02e9d558578f1815ae7202",
+    "tools/E457_pixel_control_frames.py": "32ad862974e7ff4ee6bf4dce910a4fd89aff8298c122a53ea39d09140ae999ab",
+    "tools/E457_independent_patch_audit.py": "8aeb51af0772d5e8450e36d78a70141b47556e712b7a3d070cf72eb1ae67fd23",
+    "tools/run_E457_pixel_agreement_controls.py": "3ee1e2656848e1fc2273a4a19de2c4837e146d8f81ccde633e195c8dfc7ed26c",
+    "tools/verify_E457_pixel_agreement_controls.py": "21ccc3f192ee93a8a699ffbc81d63a69d7feb344d57484a0a03c16ce7273bcce",
+    "tools/freeze_E457_outputs.py": "b5942d349304bbb95c1fb90b8178bd85d66d85eeb6652fdf129b97e7268471a2",
+    "tools/register_E457_pixel_agreement_controls.py": "a60d1d07ebdcb2dcb291a1bf6102619743dae399ac34583dd96e83665dd91ba0",
+    "tools/E441_synthetic_frames.py": "7e569796d019c805ca77605fc5495d2bf0d837dc87c9f7ab448359173789f629",
+    "tools/E446_partial_frames.py": "c949f488058b5238995cbcb67f3ceb8844baf47796149f0ca93781f22f2d0e4a",
+    "src/imaging/documented_uv_style.py": "bbaa96eb0ed9a58ca0d43ef60cae42eaf20e1eb5bb5356697e41237f5b723e0f",
+    "src/imaging/eligible_affine_registration.py": "285f528dce07bac78b62e334b77e08c03664f1638f8bc15447827553c49e96c5",
+    "src/imaging/feature_support_coverage.py": "629eac8fa931afe1918aacff2efe2fc06243aee581764faaad8450ac69826a59",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "data/metadata/E441_OpenCV_runtime_v1.json": "4ff812889631d8d68103de1ffb6d71d5d5f33fe112dca402ca5677e1702a9e0e",
+    "results/E456/retention_validation.json": "b894cece1ddcdda7d3ea2f870ac2cc3a0195e42243fe04d1737ffb20ebd15d09",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source_free_only": true,
+  "cases": [
+    "positive_exact",
+    "positive_warped",
+    "positive_coarse",
+    "negative_blank",
+    "negative_unrelated",
+    "negative_wrong_pose",
+    "negative_rotation180",
+    "negative_periodic_ambiguity"
+  ],
+  "maximum_seconds": 300,
+  "maximum_views": 0,
+  "sampling_and_scalar_tolerance": 1e-10
+}

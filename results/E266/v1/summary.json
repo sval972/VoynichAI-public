@@ -1,0 +1,15 @@
+{
+  "cases": 558,
+  "posterior_queries": 93,
+  "kernel_rows": 54,
+  "frontier_records": 108,
+  "renamed_key_marginalized_evidence_equal": true,
+  "duplicate_path_string_modes_disagree": true,
+  "no_true_length_input": true,
+  "no_native_or_finite_deck_likelihood_claim": true,
+  "predictions": {
+    "exact_probability_audit_pending": true,
+    "renamed_evidence_equal": true,
+    "duplicate_disagreement": true
+  }
+}

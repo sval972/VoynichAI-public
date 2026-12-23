@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/verify_E288_sparse_expansion.py": "9197c9c22ebb3ba0eb37e3d7e14433e13d9e31472fa86324ae6433eec66b1dc4",
+    "tools/register_E288_audit.py": "d98ff78d49655d2120e289e1882f4eb42c16c16eeba0bf84d4178228ece545d5"
+  },
+  "word_output_checks": 18258,
+  "actual_spelling_moment_checks": 92254,
+  "exact_paths": 41799,
+  "normalized_word_models": 372,
+  "unit_rule_removal_output_checks": 12172,
+  "fixtures": 12,
+  "predictions": {
+    "exhaustive_probability_and_spelling_moment_agreement": true,
+    "normalized_models_and_split_conservation": true,
+    "unit_rule_removal_preserves_other_weights_and_background": true
+  },
+  "joint_qualification_pass": true,
+  "prior_unique_hash_checks": 33886,
+  "no_producer_probability_or_count_kernel_in_reference": true,
+  "source_free_only": true,
+  "seconds": 43.714901800005464
+}

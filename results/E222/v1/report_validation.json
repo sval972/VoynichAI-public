@@ -1,0 +1,32 @@
+{
+  "status": "pass",
+  "report_sha256": "8843b9d9cebbc0194655dd4f9dd8385a7f99ed6b273f9746be97db62cf13ae95",
+  "writer_sha256": "67fb6ed48324b142a19e76cfdde8fe5b412d03d3f723e8ae9f551303032a48e5",
+  "numeric_facts": {
+    "gates": {
+      "matching_ninety_percent_each": false,
+      "matching_above_other_each": true,
+      "one_exact_each": false,
+      "matching_above_E218_each": false,
+      "all_restarts_converged": true
+    },
+    "joint_source_key_gate": false,
+    "requests": 16,
+    "arm_results": 32,
+    "restarts": 128,
+    "proposal_evaluations": 476652,
+    "objective_categories_all_arms": {
+      "wrong_selected_above_truth": 25,
+      "truth_above_selected": 7
+    },
+    "objective_categories_natural_matching": {
+      "wrong_selected_above_truth": 1,
+      "truth_above_selected": 7
+    },
+    "supplied_family_structure_language": true,
+    "prior_exposed_FIT": true,
+    "not_native_or_unknown_language_decipherment": true
+  },
+  "plain_language": true,
+  "partial_improvement_not_joint_success": true
+}

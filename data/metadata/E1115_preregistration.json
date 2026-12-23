@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-26T23:23:28.057629+00:00",
+  "before_analysis_code": true,
+  "TRAIN_only": true,
+  "phase_seconds": 600,
+  "output_cap_bytes": 33554432,
+  "bindings": {
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "results/E030/v1/memberships.json": "46bdd081fd23cf2da49cac97453ccf6733d4deef817e2f6531dc5b91e722519b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1115_COMPLETE_LINE_ORDER_PROTOCOL.md": "3214998c0acebb37cfb16ad37f346e3f6e27bb62c04006e25a5903a74e4dfb55",
+    "tools/prepare_E1115.py": "389740fbff4b9e01be60abea9be85485e0c1c04f8095242fac336ead834c3abf",
+    "src/statistics/line_reset.py": "5cc5aa6494a834ec66b9840f978055a6292628d27eccea21067526dfe331617f",
+    "results/E1108/v1/ZL_EVA/boundary_eligibility.json.gz": "3af43aa9af5f12f5ca2611231292930cd92af6f89715e604277bf11d8dcaca30",
+    "results/E1108/v1/IT_EVA/boundary_eligibility.json.gz": "5029b62c5fefc9bbe003c1f3f3be78e14fd224b632c1d5e48d3c5ae7f1bc582f",
+    "logs/line_order_preparation/check_geometry.py": "c7e04da38ed93a4de1fac6b33660d1cbdccce9ae8e9ee94ad50e26d7b489b851",
+    "logs/line_order_preparation/geometry.txt": "eee64526b9ab83e0f5047fed964fc2d84da8f405925d313bb6daba1039bbb1cd"
+  }
+}

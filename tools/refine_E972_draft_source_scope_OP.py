@@ -1,0 +1,5 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools import E972_io as io
+p='reports/E972_MAXIMILIAN_LOCATOR_REPORT_draft.md';old=io.local(p).read_bytes();archive='reports/E972_MAXIMILIAN_LOCATOR_REPORT_draft_before_scope_correction.md';io.local(archive).open('xb').write(old);needle='No native/sourcebody/image/features/statistics/calibration or holdout/split-role\nchange.';s=old.decode();assert needle in s;s=s.replace(needle,'No local native body/image/features/statistics/calibration or holdout/split-role\nchange. Source search excerpts were read only in the registered window.',1);io.local(p).write_bytes(s.encode());io.write('data/metadata/E972_draft_scope_correction.json',dict(utc=io.now(),original_draft=archive,original_SHA256=io.sha(archive),corrected_draft=p,corrected_SHA256=io.sha(p),reason='Clarify source search excerpts WERE read. No local native body was read; no zero-source-body claim.',before_final_report_or_seal=True,source_and_result_unchanged=True));print('E972 pre-seal authored scope wording corrected; original draft preserved, search-excerpt reading explicit.')

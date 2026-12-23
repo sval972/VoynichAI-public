@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all247_nodes_17_moments_2156_events_8_fixtures_exact": true,
+    "all120_profile_records_and_rational_certificates_exact": true,
+    "all24_key_ceilings_invariant_each_checkpoint": true,
+    "n512_refusal_power_ceiling_below_half": false,
+    "operational_producer300_independent300_peak1GiB": true
+  },
+  "joint_ceiling_diagnostic_pass": false,
+  "toy_nodes": 247,
+  "toy_moments": 17,
+  "toy_event_comparisons": 2156,
+  "profile_records": 120,
+  "scientific_fixtures": 8,
+  "independent_sequence_moments_binary_search_roots_no_producer_ceiling_import": true,
+  "numerical_seconds": 2.3414917000336573,
+  "prior_unique_hash_checks": 37373,
+  "total_seconds": 47.83063869999023
+}

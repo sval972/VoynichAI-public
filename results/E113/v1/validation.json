@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-01T03:11:01.736214+00:00",
+  "verifier_sha256": "0423e82186a2a88fc791a13dd61ab77f3655b0e56b6b082156b44c91477e00ca",
+  "paragraph_fragments": 2961,
+  "books": 5,
+  "tests": 8,
+  "prior_unique_hash_checks": 6858,
+  "main_holdout_used": false,
+  "model_ready": false
+}

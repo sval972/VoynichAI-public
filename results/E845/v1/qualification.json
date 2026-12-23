@@ -1,0 +1,122 @@
+{
+  "utc": "2026-10-19T08:09:32.133346+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "cases": [
+    "independent-full-context-extraction",
+    "literal-surface-vowel-preserved",
+    "context-clamp-0",
+    "context-clamp-1",
+    "context-clamp-2",
+    "context-clamp-20",
+    "selected-quota-tail-clamp",
+    "reject-missing-ordinal",
+    "reject-duplicate-location",
+    "reject-foreign-book",
+    "reject-token-budget",
+    "reject-source-bytes",
+    "reject-empty",
+    "reject-token-hash",
+    "literal-display-UTF8-and-markers",
+    "oversized-display-stop",
+    "invalid-reader-receipt-16",
+    "invalid-reader-receipt-17",
+    "invalid-reader-receipt-18",
+    "invalid-annotation-BAD",
+    "invalid-annotation-None",
+    "prospective-guard-positive",
+    "guard-reject-22",
+    "guard-reject-23",
+    "guard-reject-24",
+    "guard-reject-25",
+    "guard-reject-26",
+    "guard-reject-27",
+    "guard-reject-28"
+  ],
+  "case_count": 29,
+  "actual_staged_cases": [
+    {
+      "mode": "good",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "SOURCE_BOUND_CONTEXTS_ONLY"
+    },
+    {
+      "mode": "disagreement",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_QUALIFIED"
+    },
+    {
+      "mode": "producer_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "reference_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "missing_complete",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY"
+    },
+    {
+      "mode": "comparison_corrupt",
+      "corruption_rejected": true
+    }
+  ],
+  "actual_recorder_cases": [
+    {
+      "mode": "COMPLETE",
+      "returncode": 0,
+      "child_ended": true
+    },
+    {
+      "mode": "PARTIAL",
+      "returncode": 0,
+      "child_ended": true
+    },
+    {
+      "mode": "TRUNCATED",
+      "returncode": 0,
+      "child_ended": true
+    },
+    {
+      "mode": "BAD_UTF8",
+      "returncode": 1,
+      "child_ended": true
+    },
+    {
+      "mode": "BAD_SCALAR",
+      "returncode": 1,
+      "child_ended": true
+    }
+  ],
+  "real_owned_process_controls": [
+    {
+      "mode": "success",
+      "returncode": 0,
+      "timeout": false,
+      "child_ended": true
+    },
+    {
+      "mode": "failure",
+      "returncode": 7,
+      "timeout": false,
+      "child_ended": true
+    },
+    {
+      "mode": "timeout",
+      "returncode": 1,
+      "timeout": true,
+      "child_ended": true
+    }
+  ],
+  "no_actual_literal_context_created_or_read": true,
+  "negative_final_branches_qualified": true
+}

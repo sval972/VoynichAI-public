@@ -1,0 +1,10 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# Shared-source corollary • freeze, 17 December 2026
+
+
+[Single script](../tools/shared_parity_corollary.py), invented checks passed. Immutable results commit 11f8391890195f088d9cd8879b25c6fcd16397a8, verified equal producer/auditor Git objects IT 0d2fabfa3705760079b1a0160d9c2ff2b932dba4, ZL 0ebede989a0924cb18f97ba94dc91d06c57370e9, summary c8e4e5bc0881551235d2c7768e295342f27ecb38. Read each object once by fixed ID. Check size, format, summary digest, ranks' permitted ranges, denominators and old floors with all six published rows, decisions and omission arithmetic. Opaque identifiers for mechanical partition membership, multiplicity and disjointness only. Immediately strip, no join to other data, no printing or persistence. No recomputing parity. Exclusive aggregate output. Stop on any mismatch or 30 CPU seconds at cohort checks. One invocation only of `python -I -B tools/shared_parity_corollary.py aggregate`.
+
+At K shared latent types, each packet with joint GF(2) rank r forces at least max(0,r−1−K) exceptions. Offset included. Per reading and selection separately, sum local packet floors by group for independent maps, count affected groups and minimize the ratio after dropping any one group (ties by lowest numerator then denominator). Use local packets alone here. For a common map take the best disjoint subcollection from these and the pooled packets within the same panel. Intersection tests give a bipartite conflict graph. A disjoint family witnesses the claimed sum. Nonnegative weights assigned to conflicts with incident sums ≤ vertex weights prove an equal upper bound on this packing by charging the omitted endpoint of each edge. Verify both and independently sum rank histogram tails. No overlap across selections or readings credited.
+
+Report K=20,22,24,25,26,30,32 and first K not excluded for floor(0,1,5,10 percent × lines) allowed misses, including K=0 if applicable. Scan K=0..88. No identification, error-rate estimate, determination of spans or model selection. This is a necessary constraint only.

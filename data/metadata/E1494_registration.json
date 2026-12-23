@@ -1,0 +1,32 @@
+{
+  "authority": {
+    "actual_user_markdown": "[https://www.ic.unicamp.br/\\~stolfi/voynich/00-EXPORT/00-06-07-word-grammar/txt.n.html](https://www.ic.unicamp.br/~stolfi/voynich/00-EXPORT/00-06-07-word-grammar/txt.n.html)",
+    "actual_user_supplied_url": "https://www.ic.unicamp.br/~stolfi/voynich/00-EXPORT/00-06-07-word-grammar/txt.n.html",
+    "authority_kind": "user_supplied_exact_requested_document_under_ongoing_research",
+    "scope": "New exact requested production document only; old root scopes stay closed"
+  },
+  "bindings": {
+    "data/metadata/E1494/production_url_history.json": "62f0f388efcbf5b18a2166715ec3c8ae5ebd62bc3dfa33796d5e0148337be636",
+    "data/metadata/stolfi_rule_target_dependency_20261105.json": "bb12aa0675dcdde9bf98e0b9e33c447e265b7e5562b02ec704bdd24d9f4698d2",
+    "data/metadata/stolfi_rule_target_reply_02_20261105.json": "aac6430e25744c3d22a259a1d4c3b14565d46da832057cbe6f920354d6bd9ee3",
+    "experiments/E1494_STOLFI_PRODUCTIONS_READINESS_PROTOCOL.md": "7c22ad39a2c3b7fd8ebb87ee7b2ec45ac844e8137b4acbe175b25ead28b1425c",
+    "logs/E1489/owned_qualification.json": "71f49c4278e31746da1540aacb568c8719a838a2fb7b8932ce284674f1a227d3",
+    "results/stolfi_source_exception/assessment_and_closure.json": "988c38ae463ac6568135060e1cc34b73fc8b56a84d7431bf7a5166978bfc1005",
+    "tools/E1489.py": "687abf3713132cab614ce3737295f434efebd22d0172935a9fca402af17d202a",
+    "tools/E1494.py": "e511a6cd7659d14ddfc5081e9f15596d914a10eadb2c1ccd247825d42336b740"
+  },
+  "budgets": {
+    "body_cap": 2097152,
+    "conditional_managed_exact_URL_opens": 2,
+    "operative_word_cap": 6000,
+    "original_GET": 1,
+    "total_seconds": 60
+  },
+  "history": "Unknown bounded index, no exact authored metadata match; parent E1148/root and all original scopes/exposures remain, no pristine claim",
+  "local_manuscript_access": false,
+  "protected_access": false,
+  "registered_at": "2026-11-05T17:04:54.419643+00:00",
+  "scientific_checks": "Reuse E1489 qualified standard-TLS/no-redirect/partial-retention bounded stream; new exact URL and committed-byte guards inspected, no new numerical method",
+  "status": "REGISTERED_BEFORE_SOURCE_ACCESS",
+  "url": "https://www.ic.unicamp.br/~stolfi/voynich/00-EXPORT/00-06-07-word-grammar/txt.n.html"
+}

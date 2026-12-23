@@ -1,0 +1,12 @@
+{
+  "source_free": true,
+  "input_initializations": 21,
+  "objective_cases": 78,
+  "directional_checks": 156,
+  "maximum_normalized_direction_error": 8.581157434628395e-08,
+  "timing_conditions": 6,
+  "full_Adam_resume_exact": true,
+  "manuscript_data_read": false,
+  "manuscript_models_trained": 0,
+  "numerical_prediction_pass": true
+}

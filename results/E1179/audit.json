@@ -1,0 +1,12 @@
+{
+  "audit": "PASS",
+  "decoded_bytes": 2920613,
+  "old_scopes_unchanged": true,
+  "outcome": "CONTEXT_TAIL_SPACE_TRANSPORT_SUPPORTED",
+  "seconds": 72.11938970000483,
+  "sources_read": [
+    "results/E1111/v1/IT_EVA/occurrences.jsonl.gz",
+    "results/E1111/v1/ZL_EVA/occurrences.jsonl.gz",
+    "results/E1151_preparation/TRAIN_models.json.gz"
+  ]
+}

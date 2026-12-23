@@ -1,0 +1,9 @@
+{
+  "frozen_utc": "2026-09-20T23:35:37.670531+00:00",
+  "protocol": "experiments/E033_image_audit_protocol_v1.md",
+  "sha256": "9530d2aca6f9d760bc41ff2ac4d8e937844617ca015e2459a289f12e39d4d4b9",
+  "prior_seal": "results/E032/report_artifact_manifest.json",
+  "prior_seal_sha256": "c0cf79e2d4514abf219403c04a2f64d70961416b9ad17ff80e996cfa4c23a3fd",
+  "new_images_viewed": false,
+  "new_cases_selected": false
+}

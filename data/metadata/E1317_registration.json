@@ -1,0 +1,37 @@
+{
+  "bindings": {
+    "data/metadata/E1142_preregistration.json": "fe216c13e97196232391fc4b979ea3f1bc71fd7c124060a89e1c25ce9d108671",
+    "data/metadata/E1316_exposure_and_closure.json": "5b6c4ffd2d13f6b0b96d7112ee7e00384cf1676b8fda2b9af50ee437bf833bbc",
+    "data/metadata/E1317_E1142_annotation_source_history.json": "cfadd7eb26180ba033f9e654af5acdd22fe6e6826b94823f6ba3e2d25e76745d",
+    "data/metadata/E1317_E1316_scalars_source_history.json": "d4efae766330960f0dc9ab6b0c6e69e27221a1d4e2dc8a56597a2faa201405a2",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1317_CURRIER_COHORT_SPELLING_PROTOCOL.md": "b70446e9819a38ad84e954784dd8ba9d965d77837ee2382de6c963c93b521521",
+    "logs/research_run_20261026/E1317_scientific_checks.txt": "b12786c9ab1a845b1bcd527fe9a5df7f98259dfadc03d2fb2a0371338c8f6422",
+    "src/statistics/cohort_shape_calibration.py": "0e78903704c2c5256001e481cec0d31f680e805f33c9e170ad14219c2d14ac9a",
+    "src/statistics/continuous_line.py": "851a37ce874940203d32275a56e5c127711ecace22f73b6e462f71c66c5acb48",
+    "tests/test_E1316.py": "6ddc7e12c33923a509875bec471cfb1abd175b3e669446dc8c64deb084c51539",
+    "tests/test_E1317.py": "b3e72d8baa864ce9da951ca4bbbfa813dfa837ca95623830758da848eeb16309",
+    "tests/test_cohort_shape_calibration.py": "aba9d9695f464792370594fb3e377bccb49385fb98b40082c613a05880e59bae",
+    "tools/E1157_oracle.py": "4f482f8abda1c00334f715a0150504b7b65037faa0885a48246f523f31592752",
+    "tools/E1180_io.py": "e5cf4b636d1992d1c569c00a39e5e57da700ff9e2f03bb3dd7a4efddd8a693b3",
+    "tools/E1316.py": "90d7c4bd5b3a37481620309cc709cd278be1d8b547ee11c103ad66e438b9ab1f",
+    "tools/E1317.py": "a3cf0b00e37d40358b7c09b20423724fc26a01f7ef9dbbc037ab46b59dc06e65"
+  },
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "scientific_checks": 14,
+  "sources": {
+    "auditor": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1316/auditor.json.gz": "81c88f4fa0a906772dfff7a846a6f51fd7c0fa796b354a9279b8ade790145f67"
+    },
+    "producer": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1316/producer.json.gz": "81c88f4fa0a906772dfff7a846a6f51fd7c0fa796b354a9279b8ade790145f67"
+    }
+  },
+  "status": "FROZEN_BEFORE_ARCHIVED_TRAIN_OUTPUT_BODY",
+  "study": "E1317"
+}

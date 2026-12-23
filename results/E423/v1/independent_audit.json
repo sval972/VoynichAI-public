@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "source_digest": "4ec92ef1d4b203b1763cf7107edbfab2054ab47ac676ae09b2c5cf5a9af2ad44",
+  "member_bytes_and_AST_exact": true,
+  "predictions": {
+    "C1": "PASS",
+    "C2": "PENDING_STATIC_SYNTHESIS",
+    "C3": "PASS",
+    "C4": "PASS"
+  },
+  "no_runtime_certification": true
+}

@@ -1,0 +1,1704 @@
+[
+  {
+    "label": "a",
+    "threshold": 100,
+    "dimensions": [
+      [
+        47,
+        24
+      ],
+      [
+        22,
+        24
+      ]
+    ],
+    "area": [
+      557,
+      160
+    ],
+    "fates": {
+      "absent": 337,
+      "present_same_owner_other_component": 60,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        25,
+        47
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": true,
+    "original_refused": true
+  },
+  {
+    "label": "b",
+    "threshold": 100,
+    "dimensions": [
+      [
+        29,
+        44
+      ],
+      [
+        28,
+        42
+      ]
+    ],
+    "area": [
+      459,
+      336
+    ],
+    "fates": {
+      "absent": 118,
+      "present_same_owner_other_component": 5,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        1,
+        29
+      ],
+      [
+        1,
+        22
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "c",
+    "threshold": 100,
+    "dimensions": [
+      [
+        35,
+        22
+      ],
+      [
+        35,
+        11
+      ]
+    ],
+    "area": [
+      360,
+      162
+    ],
+    "fates": {
+      "absent": 174,
+      "present_same_owner_other_component": 24,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "extent_one_fifth": true,
+    "original_refused": true
+  },
+  {
+    "label": "d",
+    "threshold": 100,
+    "dimensions": [
+      [
+        23,
+        44
+      ],
+      [
+        22,
+        39
+      ]
+    ],
+    "area": [
+      478,
+      381
+    ],
+    "fates": {
+      "absent": 84,
+      "present_same_owner_other_component": 13,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        1,
+        23
+      ],
+      [
+        5,
+        44
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": true
+  },
+  {
+    "label": "e",
+    "threshold": 100,
+    "dimensions": [
+      [
+        25,
+        37
+      ],
+      [
+        24,
+        37
+      ]
+    ],
+    "area": [
+      440,
+      397
+    ],
+    "fates": {
+      "absent": 43,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        1,
+        25
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "f",
+    "threshold": 100,
+    "dimensions": [
+      [
+        24,
+        46
+      ],
+      [
+        23,
+        46
+      ]
+    ],
+    "area": [
+      590,
+      492
+    ],
+    "fates": {
+      "absent": 98,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        1,
+        24
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "g",
+    "threshold": 100,
+    "dimensions": [
+      [
+        28,
+        45
+      ],
+      [
+        28,
+        45
+      ]
+    ],
+    "area": [
+      585,
+      493
+    ],
+    "fates": {
+      "absent": 92,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "h",
+    "threshold": 100,
+    "dimensions": [
+      [
+        36,
+        36
+      ],
+      [
+        36,
+        35
+      ]
+    ],
+    "area": [
+      558,
+      501
+    ],
+    "fates": {
+      "absent": 55,
+      "present_same_owner_other_component": 2,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        36
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "i",
+    "threshold": 100,
+    "dimensions": [
+      [
+        25,
+        20
+      ],
+      [
+        25,
+        20
+      ]
+    ],
+    "area": [
+      323,
+      280
+    ],
+    "fates": {
+      "absent": 43,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "k",
+    "threshold": 100,
+    "dimensions": [
+      [
+        27,
+        40
+      ],
+      [
+        27,
+        40
+      ]
+    ],
+    "area": [
+      511,
+      482
+    ],
+    "fates": {
+      "absent": 29,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "l",
+    "threshold": 100,
+    "dimensions": [
+      [
+        32,
+        43
+      ],
+      [
+        32,
+        42
+      ]
+    ],
+    "area": [
+      536,
+      487
+    ],
+    "fates": {
+      "absent": 49,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        43
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "m",
+    "threshold": 100,
+    "dimensions": [
+      [
+        40,
+        27
+      ],
+      [
+        40,
+        27
+      ]
+    ],
+    "area": [
+      609,
+      544
+    ],
+    "fates": {
+      "absent": 65,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "n",
+    "threshold": 100,
+    "dimensions": [
+      [
+        24,
+        37
+      ],
+      [
+        23,
+        36
+      ]
+    ],
+    "area": [
+      557,
+      513
+    ],
+    "fates": {
+      "absent": 44,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        1,
+        24
+      ],
+      [
+        1,
+        37
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "o",
+    "threshold": 100,
+    "dimensions": [
+      [
+        24,
+        38
+      ],
+      [
+        24,
+        38
+      ]
+    ],
+    "area": [
+      435,
+      385
+    ],
+    "fates": {
+      "absent": 50,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "p",
+    "threshold": 100,
+    "dimensions": [
+      [
+        33,
+        41
+      ],
+      [
+        33,
+        40
+      ]
+    ],
+    "area": [
+      504,
+      455
+    ],
+    "fates": {
+      "absent": 49,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        41
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "q",
+    "threshold": 100,
+    "dimensions": [
+      [
+        33,
+        44
+      ],
+      [
+        33,
+        43
+      ]
+    ],
+    "area": [
+      511,
+      471
+    ],
+    "fates": {
+      "absent": 40,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        44
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "r",
+    "threshold": 100,
+    "dimensions": [
+      [
+        47,
+        43
+      ],
+      [
+        47,
+        43
+      ]
+    ],
+    "area": [
+      629,
+      578
+    ],
+    "fates": {
+      "absent": 51,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "s",
+    "threshold": 100,
+    "dimensions": [
+      [
+        21,
+        50
+      ],
+      [
+        21,
+        50
+      ]
+    ],
+    "area": [
+      594,
+      500
+    ],
+    "fates": {
+      "absent": 94,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "t",
+    "threshold": 100,
+    "dimensions": [
+      [
+        42,
+        26
+      ],
+      [
+        42,
+        26
+      ]
+    ],
+    "area": [
+      539,
+      519
+    ],
+    "fates": {
+      "absent": 20,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "u",
+    "threshold": 100,
+    "dimensions": [
+      [
+        46,
+        23
+      ],
+      [
+        45,
+        23
+      ]
+    ],
+    "area": [
+      517,
+      483
+    ],
+    "fates": {
+      "absent": 34,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        1,
+        46
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "x",
+    "threshold": 100,
+    "dimensions": [
+      [
+        33,
+        33
+      ],
+      [
+        33,
+        29
+      ]
+    ],
+    "area": [
+      416,
+      329
+    ],
+    "fates": {
+      "absent": 79,
+      "present_same_owner_other_component": 8,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        4,
+        33
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": true
+  },
+  {
+    "label": "y",
+    "threshold": 100,
+    "dimensions": [
+      [
+        39,
+        38
+      ],
+      [
+        36,
+        38
+      ]
+    ],
+    "area": [
+      592,
+      521
+    ],
+    "fates": {
+      "absent": 67,
+      "present_same_owner_other_component": 4,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        1,
+        13
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "z",
+    "threshold": 100,
+    "dimensions": [
+      [
+        57,
+        39
+      ],
+      [
+        57,
+        39
+      ]
+    ],
+    "area": [
+      792,
+      740
+    ],
+    "fates": {
+      "absent": 52,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 0,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "a",
+    "threshold": 160,
+    "dimensions": [
+      [
+        47,
+        24
+      ],
+      [
+        48,
+        24
+      ]
+    ],
+    "area": [
+      557,
+      584
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 27,
+    "extent_change": [
+      [
+        1,
+        47
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "b",
+    "threshold": 160,
+    "dimensions": [
+      [
+        29,
+        44
+      ],
+      [
+        29,
+        44
+      ]
+    ],
+    "area": [
+      459,
+      493
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 34,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "c",
+    "threshold": 160,
+    "dimensions": [
+      [
+        35,
+        22
+      ],
+      [
+        36,
+        22
+      ]
+    ],
+    "area": [
+      360,
+      395
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 35,
+    "extent_change": [
+      [
+        1,
+        35
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "d",
+    "threshold": 160,
+    "dimensions": [
+      [
+        23,
+        44
+      ],
+      [
+        23,
+        44
+      ]
+    ],
+    "area": [
+      478,
+      514
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 36,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "e",
+    "threshold": 160,
+    "dimensions": [
+      [
+        25,
+        37
+      ],
+      [
+        26,
+        38
+      ]
+    ],
+    "area": [
+      440,
+      464
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 24,
+    "extent_change": [
+      [
+        1,
+        25
+      ],
+      [
+        1,
+        37
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "f",
+    "threshold": 160,
+    "dimensions": [
+      [
+        24,
+        46
+      ],
+      [
+        25,
+        46
+      ]
+    ],
+    "area": [
+      590,
+      615
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 25,
+    "extent_change": [
+      [
+        1,
+        24
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "g",
+    "threshold": 160,
+    "dimensions": [
+      [
+        28,
+        45
+      ],
+      [
+        29,
+        46
+      ]
+    ],
+    "area": [
+      585,
+      638
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 53,
+    "extent_change": [
+      [
+        1,
+        28
+      ],
+      [
+        1,
+        45
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "h",
+    "threshold": 160,
+    "dimensions": [
+      [
+        36,
+        36
+      ],
+      [
+        37,
+        36
+      ]
+    ],
+    "area": [
+      558,
+      588
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 30,
+    "extent_change": [
+      [
+        1,
+        36
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "i",
+    "threshold": 160,
+    "dimensions": [
+      [
+        25,
+        20
+      ],
+      [
+        27,
+        21
+      ]
+    ],
+    "area": [
+      323,
+      350
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 27,
+    "extent_change": [
+      [
+        2,
+        25
+      ],
+      [
+        1,
+        20
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "k",
+    "threshold": 160,
+    "dimensions": [
+      [
+        27,
+        40
+      ],
+      [
+        29,
+        40
+      ]
+    ],
+    "area": [
+      511,
+      555
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 44,
+    "extent_change": [
+      [
+        2,
+        27
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "l",
+    "threshold": 160,
+    "dimensions": [
+      [
+        32,
+        43
+      ],
+      [
+        32,
+        43
+      ]
+    ],
+    "area": [
+      536,
+      558
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 22,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "m",
+    "threshold": 160,
+    "dimensions": [
+      [
+        40,
+        27
+      ],
+      [
+        40,
+        27
+      ]
+    ],
+    "area": [
+      609,
+      625
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 16,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "n",
+    "threshold": 160,
+    "dimensions": [
+      [
+        24,
+        37
+      ],
+      [
+        24,
+        37
+      ]
+    ],
+    "area": [
+      557,
+      571
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 14,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "o",
+    "threshold": 160,
+    "dimensions": [
+      [
+        24,
+        38
+      ],
+      [
+        25,
+        38
+      ]
+    ],
+    "area": [
+      435,
+      452
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 17,
+    "extent_change": [
+      [
+        1,
+        24
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "p",
+    "threshold": 160,
+    "dimensions": [
+      [
+        33,
+        41
+      ],
+      [
+        33,
+        41
+      ]
+    ],
+    "area": [
+      504,
+      525
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 21,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "q",
+    "threshold": 160,
+    "dimensions": [
+      [
+        33,
+        44
+      ],
+      [
+        33,
+        44
+      ]
+    ],
+    "area": [
+      511,
+      535
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 24,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "r",
+    "threshold": 160,
+    "dimensions": [
+      [
+        47,
+        43
+      ],
+      [
+        49,
+        44
+      ]
+    ],
+    "area": [
+      629,
+      667
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 38,
+    "extent_change": [
+      [
+        2,
+        47
+      ],
+      [
+        1,
+        43
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "s",
+    "threshold": 160,
+    "dimensions": [
+      [
+        21,
+        50
+      ],
+      [
+        22,
+        50
+      ]
+    ],
+    "area": [
+      594,
+      645
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 51,
+    "extent_change": [
+      [
+        1,
+        21
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "t",
+    "threshold": 160,
+    "dimensions": [
+      [
+        42,
+        26
+      ],
+      [
+        42,
+        26
+      ]
+    ],
+    "area": [
+      539,
+      566
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 27,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "u",
+    "threshold": 160,
+    "dimensions": [
+      [
+        46,
+        23
+      ],
+      [
+        47,
+        24
+      ]
+    ],
+    "area": [
+      517,
+      542
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 25,
+    "extent_change": [
+      [
+        1,
+        46
+      ],
+      [
+        1,
+        23
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "x",
+    "threshold": 160,
+    "dimensions": [
+      [
+        33,
+        33
+      ],
+      [
+        34,
+        33
+      ]
+    ],
+    "area": [
+      416,
+      444
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 28,
+    "extent_change": [
+      [
+        1,
+        33
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "y",
+    "threshold": 160,
+    "dimensions": [
+      [
+        39,
+        38
+      ],
+      [
+        39,
+        39
+      ]
+    ],
+    "area": [
+      592,
+      624
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 32,
+    "extent_change": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        38
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  },
+  {
+    "label": "z",
+    "threshold": 160,
+    "dimensions": [
+      [
+        57,
+        39
+      ],
+      [
+        58,
+        39
+      ]
+    ],
+    "area": [
+      792,
+      834
+    ],
+    "fates": {
+      "absent": 0,
+      "present_same_owner_other_component": 0,
+      "present_other_owner": 0,
+      "present_unknown_owner": 0
+    },
+    "query_only": 42,
+    "extent_change": [
+      [
+        1,
+        57
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "extent_one_fifth": false,
+    "original_refused": false
+  }
+]

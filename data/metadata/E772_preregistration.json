@@ -1,0 +1,40 @@
+{
+  "utc": "2026-10-17T06:49:56.338154+00:00",
+  "before_new_implementation_and_GET": true,
+  "exact_PDF_URL": "https://dn710709.ca.archive.org/0/items/commentariinotar00schm/commentariinotar00schm_bw.pdf",
+  "lead": {
+    "source": "literature/notes/LR130/04_click2.json",
+    "start": 240,
+    "end": 332,
+    "source_value_field": "result",
+    "role": "literal managed-resolved CDN target, prior fetch inaccessible"
+  },
+  "source_identity_and_completeness_unverified": true,
+  "changed_condition": "exec_command require_escalated review for network access only; no OS/TLS/ACL repair",
+  "previous_E771_failed_result_unchanged": true,
+  "time_confound_not_controlled_causal_proof": true,
+  "authorization_required_before_acquisition": true,
+  "max_ordinary_GETs": 1,
+  "max_redirects_retries": 0,
+  "byte_cap": 67108864,
+  "socket_seconds": 45,
+  "supervisor_seconds": 180,
+  "views": 0,
+  "managed_actions": 0,
+  "bindings": {
+    "experiments/E772_CNT_NETWORK_PERMISSION_ENTITY_PROTOCOL.md": "0918fa272ffa22a43bbecb975080c5ef9a542908ce0d8c5b930fb0f9dcb3c3f7",
+    "tools/register_E772.py": "17ff1acd0d03e7b5df84979ac22d48f2c2384acd05eb850b22d9a90f1d1e775c",
+    "data/metadata/E771_preregistration.json": "4933b2440ebd3d9320df83d7475c01697891f99d85d80ffdf7ee114ab5a651a7",
+    "data/metadata/E771_code_freeze.json": "cb7371cbcb188e4fb436254e747a0041a38fa743178662868bedc882d7543c14",
+    "results/E771/v1/independent_audit.json": "e622332dfef3b686330bfc0f59f29c3679e283362e9035d441307cea39c14e4f",
+    "results/E771/v1/admission/entity_receipt.json": "d6b9817c64f8e51912b0a146d32a4d9d56d6014c293545c4db6d390d51638b21",
+    "data/raw/external_methods/E771/outer_error.json": "cdb21f12356eea4a437a1420baeca6f72cd3edc33b999f92807cf971164f15db",
+    "literature/notes/LR130/04_click2.json": "3415caf2a341b7427395cd9a0523d9aa1c732d50cc8eb3cf7c5728cb708163fa",
+    "tools/E765_pdf_gate.py": "90ea8909a5b6defafec159308ae02921157377a7156d4716144e9ffe1a0ad811",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "data/metadata/OP005_code_freeze.json": "a3b581bcbfaa0a4c4cd3d226dcc458e9e5b890e6b37f66f661a018055227a00d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

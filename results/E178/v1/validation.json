@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T20:46:56.723585+00:00",
+  "verifier_sha256": "e6b9ad89f844db8bd5f5a2d7cf4a15f30be78bb657b95a52da8791199b13c014",
+  "fixture_tests": 9,
+  "cohorts_verified": 160,
+  "generated_tokens_verified": 1536000,
+  "permutation_statistics_verified": 63680,
+  "p_values_verified": 320,
+  "support_hand_contrasts_verified": 320,
+  "aggregates_verified": 8,
+  "maximum_entropy_vs_joint_difference": 1.444157293750692e-15,
+  "prior_unique_hash_checks": 12151,
+  "LR003_source_hashes_verified": 13,
+  "manuscript_content_parsed": false
+}

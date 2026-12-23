@@ -1,0 +1,13 @@
+{
+  "audit": "PASS",
+  "outcome": "NOT_READY_SOURCE",
+  "documentary_only": true,
+  "request_attempts": 2,
+  "successful_entities": 0,
+  "semantic_opens": 0,
+  "queries": 2,
+  "search_tool_payload_sha256": "7050ad60713c710a3f83dbf8df433067c1e2c614474e0305f146795fd088ec68",
+  "original_raw_HTML_ABSENT": true,
+  "operative_rules_NOT_ASSESSED": true,
+  "no_new_scientific_algorithm_or_tests": true
+}

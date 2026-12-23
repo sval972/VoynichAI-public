@@ -1,0 +1,50 @@
+{
+  "utc": "2026-10-17T08:42:22.002618+00:00",
+  "before_any_new_preparation_or_data": true,
+  "phase_A_candidate_url": "https://archive.org/advancedsearch.php",
+  "candidate_origin": "Explicit unverified legacy-query-builder route hypothesis, not observed primary payload",
+  "phase_A_initial_arguments": {
+    "open": [
+      {
+        "ref_id": "https://archive.org/advancedsearch.php"
+      }
+    ],
+    "response_length": "long"
+  },
+  "max_phase_A_managed_actions": 3,
+  "phase_B_query": "title:hermes AND year:1874 AND mediatype:texts",
+  "phase_B_fields": [
+    "identifier",
+    "title",
+    "date",
+    "year",
+    "volume",
+    "creator",
+    "mediatype"
+  ],
+  "phase_B_rows": 50,
+  "phase_B_page": 1,
+  "phase_B_sort": "identifier asc",
+  "max_catalogue_GETs": 1,
+  "max_item_metadata_GETs": 3,
+  "max_total_GETs": 4,
+  "response_byte_cap": 4194304,
+  "total_raw_byte_cap": 16777216,
+  "max_PDF_downloads": 0,
+  "max_views": 0,
+  "data_code_qualification_after_docs_before_actual_API": true,
+  "bindings": {
+    "experiments/E780_HERMES_CATALOGUE_METADATA_PROTOCOL.md": "268b595d497ce2cf48fd20a61e738ce66e1f3a1f4535b0a26803e841cfca6517",
+    "tools/register_E780.py": "99879b0c934fa7a12b7a46ed96075a3adc7ad6069655f4ede35aa29edd2bfa81",
+    "reports/LR133_ROSE_ARS_NOTARIA_IDENTITY_REPORT.md": "ec36622ef56f4bbfedeb43f3f505f6cc859e77b9b39148e5a49d766950a5b42c",
+    "literature/notes/LR135/05_metadata_return.json": "6cc781159c70abc64e33640995172f80660bc9e1b2258ec7642d4c1a93a0b581",
+    "reports/LR135_ARCHIVE_PORTAL_CANDIDATE_REPORT.md": "3e0af8bfc09da3dba97226f40318e0bfd5e12b29ba10798e4167aca590c15f40",
+    "reports/LR136_ARCHIVE_SEARCH_DOC_LINK_REPORT.md": "33133cb1a4f3399e6fd57c1f7e938f76bd583053ce57950ad4f0b28f05e92fe2",
+    "results/LR136/v1/independent_audit.json": "7ae4965dc5c6a73878c0a0d888736d07cde0be28dd85c6ac332c1583cec203b0",
+    "results/E779/v1/challenge_correction_audit_v2.json": "b8fcd61ff6a7f8b4ad8f613a039331193d77ecde7a9fbd4e93b02791500595fb",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

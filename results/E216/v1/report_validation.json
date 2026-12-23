@@ -1,0 +1,44 @@
+{
+  "status": "pass",
+  "report_sha256": "ad4b9a224efe9b825f7a73a4413ea7ce73306cb0c6357c9a36e56c5858c86294",
+  "writer_sha256": "463e1bf42442271b58b398dd3f08d35edfb4f96d517aeb8cf3d1c1967eefebfa",
+  "source_table_rows": [
+    {
+      "language": "LA",
+      "version": "v1",
+      "messages": 18,
+      "old_percent": 50.138888888888886,
+      "new_percent": 1.8518518518518516,
+      "exact": 10
+    },
+    {
+      "language": "LA",
+      "version": "v2",
+      "messages": 18,
+      "old_percent": 49.861111111111114,
+      "new_percent": 2.037037037037037,
+      "exact": 9
+    },
+    {
+      "language": "EN",
+      "version": "v1",
+      "messages": 29,
+      "old_percent": 32.38505747126437,
+      "new_percent": 1.3793103448275863,
+      "exact": 17
+    },
+    {
+      "language": "EN",
+      "version": "v2",
+      "messages": 29,
+      "old_percent": 34.166666666666664,
+      "new_percent": 1.839080459770115,
+      "exact": 13
+    }
+  ],
+  "v2_zero_exact_outputs": 376,
+  "all_exact_outputs": 948,
+  "remaining_matching_natural_space_loss_wrong": 45,
+  "all_five_registered_gates": true,
+  "plain_language": true
+}

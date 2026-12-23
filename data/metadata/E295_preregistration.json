@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-10-05T03:17:36.359704+00:00",
+  "protocol": "experiments/E295_reverse_open_qualification_protocol.md",
+  "sha256": "623c1639dfecf85ec64ab9deada3b2a66c9668c4f935f6dc2112512c49616797",
+  "code": {
+    "src/statistics/reverse_open_spelling_evidence.py": "1966c8b0b89efe5fcc6989302e5582db361de125ace16b52f9ec5b4d678e2f23",
+    "tests/test_reverse_open_spelling_evidence.py": "3279d11cc6e51a85b159aa6b57d4d7bd3c6f12922bd44f43204ce0a2af772342",
+    "tools/E295_control_spec.py": "808f017cd651fcbaec02fbc6a3dd18c766a216aac16c68458b42e4280f204262",
+    "tools/E295_forward_reference.py": "557530212f0a3ced42221ecb6e9f07c076e967c0892e183ae9e4d16fb1b42faf",
+    "tools/run_E295_reverse_open_qualification.py": "f0e2dddbd38cfed7008e9c57f0c28bf0ec51224d047ee39c0da2835a7e9d864d",
+    "tools/register_E295_reverse_open_qualification.py": "fbc6c87714fc141bb52ff11c304876043d1735152906456d3fdd0bf627d0f16c"
+  },
+  "inputs": {
+    "src/statistics/open_vocabulary_channel_decoder.py": "00441e28095c9f3a574817ea00e1d24b276ed9d169bf9767975f78b59b7c9594",
+    "tools/E285_control_spec.py": "d4a0f7a4957fda3867933a42b7c6eb35420d615b238bc94779d5ec890b8e1500",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "results/E294/report_artifact_manifest.json": "d8a0e9b8d7da454ed133c0c00a1a74d954c6e6ac0dec35f35449de42be57be1b",
+    "results/LR024/report_artifact_manifest.json": "6ea132504d6541f4468b4c667b334f05dfb4862bc410c7f4cd074a37056272dd",
+    "experiments/E294_reverse_inference_proof_note.md": "15eed49f16cf25df636ab77158e9412c6776e02dff4e1914dbb888f028cc7bf9"
+  },
+  "python": "3.12.14",
+  "before_any_qualification_execution": true,
+  "prepared_before_E294_results": true,
+  "source_free_observations": 692,
+  "complete_original_terms": 70048,
+  "source_boundary_words": 254,
+  "scientific_fixtures": 16,
+  "exact_rational_evidence_and_moments": true,
+  "producer_cap_seconds": 300,
+  "audit_mathematical_cap_seconds": 900,
+  "derivative_step": 1e-05,
+  "derivative_tolerance": 1e-06,
+  "no_word_mode_or_corpus_inputs": true
+}

@@ -1,0 +1,5 @@
+# E079 - Fixed contextual decoding and order controls, proposed
+
+E078 expands vocabulary without removing false dictionary readings. Test the unchanged E064 exact-rational bigram model formula, fitted to the frozen E078 20,000-token fitting selection. Preserve verse and 500-token block reset boundaries. Freeze model states before selecting another fresh NUM/DEU interval, positions8000:9000.
+
+Use the fixed E076 U primary keys, with true-key decoding kept as a separately labeled diagnostic. Compare frequency and contextual outputs without tuning. For each view/key, also decode nine fixed random permutations of token order within each query verse/block segment, keeping each token's candidate bag and target together. This preserves vocabulary and unigram predictions while breaking much local order. Report real-order gains/regressions and the shuffled-reference range; do not treat related verses or random orders as independent manuscript evidence. Register seeds, tie rules, reconstruction tests and resource estimates before execution.

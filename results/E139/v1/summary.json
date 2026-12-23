@@ -1,0 +1,22 @@
+{
+  "old": {
+    "known_n": 864,
+    "correctly_accepted": 528,
+    "wrongly_accepted": 0,
+    "rejected_or_tied": 336,
+    "correct_acceptance_fraction": 0.6111111111111112,
+    "blank_n": 6,
+    "blank_rejected": 4,
+    "primary_transport_prediction_pass": false
+  },
+  "aspect": {
+    "known_n": 864,
+    "correctly_accepted": 774,
+    "wrongly_accepted": 0,
+    "rejected_or_tied": 90,
+    "correct_acceptance_fraction": 0.8958333333333334,
+    "blank_n": 6,
+    "blank_rejected": 6,
+    "primary_transport_prediction_pass": false
+  }
+}

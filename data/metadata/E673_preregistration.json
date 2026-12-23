@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-15T18:58:33.240111+00:00",
+  "before_format_index_implementation": true,
+  "bindings": {
+    "experiments/E673_AUTHENTIC_CIPHER_FORMAT_INDEX_PROTOCOL.md": "23e4ba49db45e7c53924766d51dba3f3f9fd76de7adf08b890acba9e23bdc697",
+    "tools/register_E673_authentic_format.py": "c44232da639f59fd66347085a73a2717b6a613d622237ca5bad32959c336762b",
+    "results/LR080/report_artifact_manifest.json": "02e7eeead3b0eee96cfb36d08e5947790ccfb5c44469a3e8c29ddc38105c5fa2",
+    "results/LR080/v1/independent_artifact_audit.json": "59e43724f0757433dacfea9cc3b62d5f667758359b888120ac8f2532789c3b3e",
+    "results/LR080/v1/FRAMING_V2/source_frames.json": "625e2ca21ec6d95de9052ceb051ec5f4e8acfb545c81fcaee40d622ed7f1a7ae",
+    "data/raw/authentic_ciphers/LR080_delivery_v2/cipher_transcription/hop_0.body": "10a1d03ae1c85bf06ef1aa7c7ace604bb45e0011263b80b9a4b2333ec0c9f537",
+    "data/raw/authentic_ciphers/LR080_delivery_v2/german_deciphered/hop_0.body": "7ed027ae9af45893e68ed3054528e77f92ff97fd4b039930d34b8bc42cb6c4c2",
+    "logs/LR080_raw_source_retention_addendum_v2.json": "01d61cc874cb468b5b2d9dd0d663c75635a7be301ebfd58b326406128828607b",
+    "tools/retain_LR080_raw_sources_v2.py": "b8357ba6e5d615a44659f7a65fa0d89f6de8e0dfbb0c56910650077249cbd089"
+  },
+  "fixtures": 16,
+  "qualification_cases": 4096,
+  "seed": 673,
+  "roles": [
+    "CIPHER_INPUT_DEVELOPMENT",
+    "TRUTH_ONLY_DEVELOPMENT"
+  ],
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E673_STOP_AFTER_CURRENT_RECORD",
+  "no_decoding_or_native_transfer": true
+}

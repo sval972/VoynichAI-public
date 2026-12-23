@@ -1,0 +1,12 @@
+{
+  "protocol": "experiments/E051_multiplicity_protocol_v1.md",
+  "sha256": "34c889635aebc978786102a440329b37f584c3caf6740ac55d316e784a1d797d",
+  "frozen_utc": "2026-09-23T00:18:07.176177+00:00",
+  "prior_seal": "results/E050/report_artifact_manifest.json",
+  "prior_seal_sha256": "1084cd11cce7ab5e40c6805eedc08c54e8f3fd0dc652b05b997e6d8d8b1a637c",
+  "input_hashes": {
+    "results/E049/v1/occurrences.jsonl.gz": "64abfd057197385421782202b5e1ac8cae153a7b0720f883bbfa32badf4e166d",
+    "results/E049/v1/results.json": "90b92dc16dec6cd1c769849fc8fd55e8c95dbc051f9210ba1d57a38a421b6493",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  }
+}

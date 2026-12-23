@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-31T05:41:55.750436+00:00",
+  "before_new_analysis_code": true,
+  "derived_TRAIN_only": true,
+  "new_fit": false,
+  "phase_seconds": 900,
+  "output_cap_bytes": 33554432,
+  "primary": "eligible complete-line MIX versus CONT and LM, fixed empirical mixture and common stopping",
+  "bindings": {
+    "experiments/E1127_COMPLETE_WORD_MEMORY_PROTOCOL.md": "b6c8bb01de43ac96be76a10f99bfbe4916a3d840af52b6416a189c1a7b733557",
+    "experiments/20261031_CYCLE6_CANDIDATE_DECISION.md": "4b1e5bea361a745063c59381b15195401ba320875178fcd3e4e0290c08e48a29",
+    "tools/prepare_E1127.py": "2fd9d8fed079baf5d2fe967c5e6b09f19a89debbee78e0758cf0208d773ad79f",
+    "results/E1120/manifest.json": "7df69c7b8c60c2fbb2631722100b75289aba30136d8a65abeef0179f46a6d7ee",
+    "results/E1121/manifest.json": "2bae339fbd76c36c81b74677bc2948d6388a50935e5f4e5975f06556fe134e56",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1125/manifest.json": "c9845618ef2541dddafbd875a7e1c897cb276fb06a62cc056ad33786dc69fcf3",
+    "results/E1126/manifest.json": "ab3a6eff37f22c47a9d1aaf36b894fb1d45b50e543278257530250531cd8ad86",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be"
+  }
+}

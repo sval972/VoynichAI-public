@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "report_sha256": "a194aaa17f0ea55d6e4f5900a954dcf7989f27daf947118065b7cebc3be308a9",
+  "plain_language_complete": true,
+  "all_failed_readiness_gates_preserved": true
+}

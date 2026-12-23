@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-09T04:56:12.913700+00:00",
+  "bindings": {
+    "experiments/E401_CATMUS_METADATA_ROLES_PROTOCOL.md": "f3dc64895b471daa5f93feab686d550625e95ba41c3252ccfb410ee0c977e14b",
+    "tools/E401_source_roles.py": "ea91753f0bc6f2f691be7116793f32b9ab7b06ac151d9db8017a2db432f11eb9",
+    "tests/test_E401_source_roles.py": "83b5a43becd2d19de418880416305c788b6d07c82086ccd9a479da1c47c1b11e",
+    "tools/run_E401_metadata_roles.py": "b8c1bcae3058133e099eb1a19ca4fa5c17143f27d42cd0d1be37d7dadcbb55ee",
+    "tools/verify_E401_metadata_roles.py": "c5082bf94ed3bc4f70df66e00e0da78c61a77e44012a9315ad7d3079a3fa1826",
+    "tools/register_E401_metadata_roles.py": "480dbcc61b649506b29c4c89829412521718b19af1b2dbaeddf08ca1abbeac93",
+    "reports/E400_CATMUS_BYTES_FOOTER_REPORT.md": "a93ecf437b167f66b41c02865f92adc4e40d43493a6208b63f47b0889cbb017b",
+    "results/E400/v1/dataset_receipt.json": "e86ffb005e34a9537c32b230123ce1337d3ef169eac8613c1035866fdbd86fc5",
+    "results/E400/v1/footer_schema.json": "a60b28909ebc130d3c4489de9da87a093a5c7f9e1571c7f77843db4970917934",
+    "results/E400/v1/independent_validation.json": "da4d530061137a61f031a95f862c31c31e5c5831ebba409981ee78ac18905fe1",
+    "results/E400/retention_validation.json": "ed486e2a9bb0b00afd59a63349887a342ac788a09f53a6f321004fa40fd1ecf1"
+  },
+  "source_path": "data/raw/E400_catmus/L-Cas.C-13.S-Sem.Paris__BnF__esp__480.H-84129.Part-0.parquet",
+  "source_sha256": "ef51fcda937787e1d17b749d78c7d3200051ad8c765d62792197514b8544da5b",
+  "allowed_columns": [
+    "shelfmark",
+    "gen_split"
+  ],
+  "minimum_train_for_pilot": 16,
+  "maximum_pilot_train_rows": 32,
+  "no_label_image_or_native_exposure": true,
+  "fixture_count": 7
+}

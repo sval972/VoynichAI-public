@@ -1,0 +1,10 @@
+{
+  "frozen_utc": "2026-09-23T00:56:36.564567+00:00",
+  "protocol": "experiments/E056_multiplicity_benchmark_protocol_v1.md",
+  "sha256": "6182056ee62f89943c0cc23d706172268d9b02cf3f143e4690179e4d090918a4",
+  "prior_seal": "results/E055/report_artifact_manifest.json",
+  "prior_seal_sha256": "f7df54758f2410b20790d61c8588282503b1f9fe53d22bb81b4178784e3db87b",
+  "input_hashes": {
+    "results/E055/v1/selected_blocks.jsonl.gz": "0692008a282563844c3b6d6344c8b5cdd56054147647c87855629aad40e234c5"
+  }
+}

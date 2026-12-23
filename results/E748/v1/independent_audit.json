@@ -1,0 +1,97 @@
+{
+  "utc": "2026-10-16T19:43:18.017868+00:00",
+  "all_complete": true,
+  "P0": "PASS",
+  "P1": "PASS",
+  "P2": "FAIL",
+  "classification": "PROOF_ASSOCIATED",
+  "repetitions_stable": true,
+  "subprocesses": 8,
+  "sourcefree_case_runs": 72,
+  "underlying_unique_cases": 9,
+  "full_map_queries": 280,
+  "accepted_key_instances": 96,
+  "underlying_unique_reference_keys": 12,
+  "SAT_models_checked": 196,
+  "solver_answers_checked": 452,
+  "key_paths_checked": 96,
+  "cells": [
+    {
+      "cell": "P0_I0_R1",
+      "returncode": 0,
+      "retained_cases": 9,
+      "retained_keys": 12,
+      "retained_maps": 35,
+      "probe": false,
+      "proof": false
+    },
+    {
+      "cell": "P0_I0_R2",
+      "returncode": 0,
+      "retained_cases": 9,
+      "retained_keys": 12,
+      "retained_maps": 35,
+      "probe": false,
+      "proof": false
+    },
+    {
+      "cell": "P0_I1_R1",
+      "returncode": 0,
+      "retained_cases": 9,
+      "retained_keys": 12,
+      "retained_maps": 35,
+      "probe": true,
+      "proof": false
+    },
+    {
+      "cell": "P0_I1_R2",
+      "returncode": 0,
+      "retained_cases": 9,
+      "retained_keys": 12,
+      "retained_maps": 35,
+      "probe": true,
+      "proof": false
+    },
+    {
+      "cell": "P1_I0_R1",
+      "returncode": 3221226505,
+      "retained_cases": 9,
+      "retained_keys": 12,
+      "retained_maps": 35,
+      "probe": false,
+      "proof": true
+    },
+    {
+      "cell": "P1_I0_R2",
+      "returncode": 3221226505,
+      "retained_cases": 9,
+      "retained_keys": 12,
+      "retained_maps": 35,
+      "probe": false,
+      "proof": true
+    },
+    {
+      "cell": "P1_I1_R1",
+      "returncode": 3221226505,
+      "retained_cases": 9,
+      "retained_keys": 12,
+      "retained_maps": 35,
+      "probe": true,
+      "proof": true
+    },
+    {
+      "cell": "P1_I1_R2",
+      "returncode": 3221226505,
+      "retained_cases": 9,
+      "retained_keys": 12,
+      "retained_maps": 35,
+      "probe": true,
+      "proof": true
+    }
+  ],
+  "backend_no_proof_gate": true,
+  "exact_low_level_crash_cause_unknown": true,
+  "producer_or_backend_imports": false,
+  "proof_checking_not_claimed": true,
+  "no_natural_or_native_run": true
+}

@@ -1,0 +1,85 @@
+{
+  "utc": "2026-10-16T19:26:22.037499+00:00",
+  "status": "SEARCH_INSUFFICIENT",
+  "P0": "PENDING_INDEPENDENT_AUDIT",
+  "P1": "PASS",
+  "P2": "PASS",
+  "P3": "NOT_ACHIEVED_WITHIN_CAP",
+  "P4": "NOT_ACHIEVED_WITHIN_CAP",
+  "pruning": {
+    "utc": "2026-10-16T19:23:57.112788+00:00",
+    "arm": "pruning",
+    "status": "FIXPOINT",
+    "reason": null,
+    "steps": 9,
+    "domain_pairs": 850,
+    "initial_domain_pairs": 988,
+    "complete_graph_available": true,
+    "phase_seconds": 42.59059989999514,
+    "source_reference_compared": false
+  },
+  "arms": {
+    "base": {
+      "summary": {
+        "utc": "2026-10-16T19:24:54.327071+00:00",
+        "arm": "base",
+        "status": "CENSORED",
+        "reason": "STATE_CAP",
+        "visible_symbols": 19,
+        "states": 10000,
+        "edges": 10373,
+        "expanded_states": 4883,
+        "unexpanded_states": 5117,
+        "valid_key_count_lower_bound": 0,
+        "valid_analysis_count_lower_bound": "0",
+        "exact_key_count": null,
+        "exact_analysis_count": null,
+        "counts_are": "DISTINCT_VISIBLE_MAPS_AND_LABELLED_LEXICAL_RULE_DERIVATIONS",
+        "seconds": 35.314375699992524,
+        "phase_seconds": 36.94864260000759,
+        "source_reference_compared": false
+      },
+      "root": {
+        "labelled_edges": 5256,
+        "distinct_children": 5052,
+        "distinct_terminal_keys": 0,
+        "no_child_expansion": true,
+        "reference_compared": false
+      },
+      "reference_found": false
+    },
+    "filtered": {
+      "summary": {
+        "utc": "2026-10-16T19:26:05.727055+00:00",
+        "arm": "filtered",
+        "status": "CENSORED",
+        "reason": "STATE_CAP",
+        "visible_symbols": 19,
+        "states": 10000,
+        "edges": 10378,
+        "expanded_states": 5151,
+        "unexpanded_states": 4849,
+        "valid_key_count_lower_bound": 0,
+        "valid_analysis_count_lower_bound": "0",
+        "exact_key_count": null,
+        "exact_analysis_count": null,
+        "counts_are": "DISTINCT_VISIBLE_MAPS_AND_LABELLED_LEXICAL_RULE_DERIVATIONS",
+        "seconds": 37.915930600021966,
+        "phase_seconds": 47.2008926999988,
+        "source_reference_compared": false
+      },
+      "root": {
+        "labelled_edges": 5024,
+        "distinct_children": 4822,
+        "distinct_terminal_keys": 0,
+        "no_child_expansion": true,
+        "reference_compared": false
+      },
+      "reference_found": false
+    }
+  },
+  "unknown_output_freeze_sha256": "d4853f041599f5afa4684f3bdaabd5c07b1d773c71563cbeda9352ab6ae6e483",
+  "pruning_extra_compute": true,
+  "equal_total_compute_benchmark": false,
+  "no_native_language_key_or_meaning_claim": true
+}

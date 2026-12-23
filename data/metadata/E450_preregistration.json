@@ -1,0 +1,41 @@
+{
+  "frozen_utc": "2026-10-09T14:19:29.245370+00:00",
+  "bindings": {
+    "experiments/E450_FIXED_WHOLE_REFERENCE_CONTEXT_VIEW_PROTOCOL.md": "f2441b4582a4ce623fd05ee58bca6701018628ded57bd6bb88fabe9f4da74c9f",
+    "tools/register_E450_fixed_reference_context_view.py": "cfd82a496b7215bde13e430316e9da159de1d017fe2cf1d4a94563a90f0e91e2",
+    "data/raw/E444_TRAIN_reference/P1_uv_reference.jpg": "e2ce4f8a0b3aa42488ea3810f7829e7e8b7db5f8d1fff468ef0996639456ee87",
+    "results/E449/v1/audit_target_region_RGB.png": "4f150b6c8ac48b7f6fd65a9568f8c81526316931d1307de4ccbb45062036968f",
+    "data/raw/E440_Yale_TRAIN/foldout.jpg": "4b08afeee514691b0a511099ca299aed544d6fd1782b7dee8df163dfc06354ed",
+    "data/metadata/E449_preregistration.json": "3e4bc96ba2eceec2b18da44ccfae2d087bf4fd5ac035c29c5d38702a9b6746f0",
+    "results/E449/retention_validation.json": "6e964dca3583392202ab1174e99bab893833fe04092b01c76b1a222b9ef3c312",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "views": [
+    {
+      "path": "data/raw/E444_TRAIN_reference/P1_uv_reference.jpg",
+      "size": [
+        3600,
+        3551
+      ],
+      "kind": "whole_processed_reference"
+    },
+    {
+      "path": "results/E449/v1/audit_target_region_RGB.png",
+      "size": [
+        2690,
+        2659
+      ],
+      "kind": "whole_fixed_original_context"
+    }
+  ],
+  "maximum_views": 2,
+  "target_box": [
+    2960,
+    2274,
+    5650,
+    4933
+  ],
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "qualitative_predictions": "UNKNOWN_BEFORE_VIEWS"
+}

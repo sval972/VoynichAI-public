@@ -1,0 +1,95 @@
+{
+  "experiment": "E176",
+  "frozen_utc": "2026-10-03T20:22:48.279949+00:00",
+  "protocol": "experiments/E176_source_free_protocol_v1.md",
+  "sha256": "1133de6ae9ee0e7df00cb5a9d678e893157bee7eb63c5c62f4c1301a0acc5689",
+  "inputs": {
+    "experiments/E176_design_brief.md": "6e85819682ffc559888b6d8baf4587f46aa2179af80989c0ff9c4616760ae822",
+    "experiments/E176_recurrent_design_brief_v2.md": "82ead2e7aa9c50e7f2b4aeeaf8195e2baf21ee23bc4eb1a72304e230ea9e7173",
+    "data/metadata/FIT_recurrent_design_context_before_E174_v1.json": "be6c8f16914dce124e5ff13a713c3b841ca1a19ae6d3c0ce96e28015dda8ea2a",
+    "data/metadata/FIT_recurrent_design_context_before_E174_v2.json": "e41156918faf8e50fa4a3f6d32fe9abc27e04ea473a73ad3ade40bb79519e80e",
+    "logs/E176_source_free_implementation_fixtures_v1.json": "a1bbeedf3f2bb6d1a175eaf8dc02b0935c2ad7bd2dfff0a1b91b5b93517015bf",
+    "logs/E176_source_free_implementation_commit_v1.json": "f363d449fb3ec5a2d462a9d9689eac5953dbbbf502386676a2b57399c6c2113a"
+  },
+  "code": {
+    "src/imaging/bidirectional_ctc32.py": "ff4b7e83f0bc1e73101e37eb32c11f27d35d8e854203538f6554f561d1cab6b6",
+    "src/imaging/recurrent_numerical_audit.py": "10fa00d2d64685d35192ec2040bded0e15cf6aba23c4b4bf66adfb1545315e0f",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/nonlinear_ctc.py": "45690d614e1f9b6535e58495fbf63706aadbedb7863261c50a852e9a57a02b24",
+    "src/imaging/native_checkpoint_io.py": "5ac9c64495392c3055939c51d33b024f125a08b082f83d1c81c334ef3ba8b903",
+    "tests/test_bidirectional_ctc32.py": "5a2d7815125138377b9beb292eddebf56899213be6f16390e6d1043266bd9cc0",
+    "tests/test_recurrent_numerical_audit.py": "4d99321d6c116d0f057e46cc095a56e36fb08b91cbc05dc1e9a8ed12c2bf2870",
+    "tools/run_E176_source_free.py": "4017d784f5e6693f51755ca705983e17b6920d4a85fe63beab20524e11e00e69",
+    "tools/verify_E176_source_free.py": "d1e28db19b297f315d53b2888c7b2d92e3e4693e65078520392013336ca65989",
+    "tools/register_E176_source_free.py": "441ee039c337c16b24f4629374e2de422fca6550b0393a66e88a5f334f002de5",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "fixture_modules": [
+    "tests.test_finer_bands",
+    "tests.test_weighted_empty_ctc",
+    "tests.test_verified_checkpoint_io",
+    "tests.test_ctc_checkpoint_state",
+    "tests.test_balanced_fit",
+    "tests.test_nonlinear_ctc",
+    "tests.test_ctc_numpy",
+    "tests.test_ctc_prefix_beam",
+    "tests.test_background_controls",
+    "tests.test_line_ctc_control",
+    "tests.test_native_checkpoint_io",
+    "tests.test_export_ctc32",
+    "tests.test_export32_controls",
+    "tests.test_punctuation_export",
+    "tests.test_bidirectional_ctc32",
+    "tests.test_recurrent_numerical_audit"
+  ],
+  "grid": [
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      3,
+      2,
+      3
+    ],
+    [
+      5,
+      3,
+      7
+    ],
+    [
+      41,
+      24,
+      16
+    ],
+    [
+      81,
+      18,
+      33
+    ],
+    [
+      41,
+      24,
+      512
+    ],
+    [
+      81,
+      18,
+      512
+    ]
+  ],
+  "seeds": [
+    176101,
+    176102,
+    176103
+  ],
+  "objective_cases": 78,
+  "parameter_and_input_directional_checks": 156,
+  "scalar_tolerance": 1e-10,
+  "graph_loss_tolerance": 1e-08,
+  "directional_tolerance": 1e-06,
+  "manuscript_content_parsed": false,
+  "CAL_feature_design_or_fit": false,
+  "prior_unique_hash_checks": 11991
+}

@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "writer_sha256": "88228414c5858c052ca5e0b7ec77447e00f3955376a749c1986a49ae6000ae80",
+  "report_sha256": "741d7cd35765cad2e1d32c8340c42124782c423dd1545dea90a31efa5af6201a",
+  "v1_arithmetic": "pass",
+  "v1_documentary_exclusion_qualification": "fail",
+  "v2_arithmetic_and_exclusion": "pass",
+  "post_outcome_correction": true,
+  "registered_predictions": {
+    "A_pooled_token_right_TV_lower": true,
+    "A_role_matched_right_TV_lower_with_support": false,
+    "A_expanded_counterpart_hits_greater": true
+  },
+  "no_representation_adoption": true
+}

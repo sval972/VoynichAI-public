@@ -1,0 +1,732 @@
+{
+  "results": [
+    {
+      "case": "between_lines",
+      "scope": "page",
+      "allocations": 96,
+      "observed": {
+        "all_pairs": 12,
+        "adjacent": 6,
+        "adjacent_slots": 6,
+        "all_pair_slots": 12
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 17,
+          "denominator": 3,
+          "value": 5.666666666666667
+        },
+        "adjacent": {
+          "numerator": 8,
+          "denominator": 3,
+          "value": 2.6666666666666665
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 17,
+          "denominator": 3,
+          "value": 5.666666666666667
+        },
+        "adjacent": {
+          "numerator": 8,
+          "denominator": 3,
+          "value": 2.6666666666666665
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": null,
+      "strata": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "word_movable_slots": 8
+    },
+    {
+      "case": "between_lines",
+      "scope": "line",
+      "allocations": 4,
+      "observed": {
+        "all_pairs": 12,
+        "adjacent": 6,
+        "adjacent_slots": 6,
+        "all_pair_slots": 12
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 12,
+          "denominator": 1,
+          "value": 12.0
+        },
+        "adjacent": {
+          "numerator": 6,
+          "denominator": 1,
+          "value": 6.0
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 12,
+          "denominator": 1,
+          "value": 12.0
+        },
+        "adjacent": {
+          "numerator": 6,
+          "denominator": 1,
+          "value": 6.0
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": true,
+      "strata": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "word_movable_slots": 0
+    },
+    {
+      "case": "mixed_lines",
+      "scope": "page",
+      "allocations": 96,
+      "observed": {
+        "all_pairs": 4,
+        "adjacent": 0,
+        "adjacent_slots": 6,
+        "all_pair_slots": 12
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 17,
+          "denominator": 3,
+          "value": 5.666666666666667
+        },
+        "adjacent": {
+          "numerator": 8,
+          "denominator": 3,
+          "value": 2.6666666666666665
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 17,
+          "denominator": 3,
+          "value": 5.666666666666667
+        },
+        "adjacent": {
+          "numerator": 8,
+          "denominator": 3,
+          "value": 2.6666666666666665
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": null,
+      "strata": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "word_movable_slots": 8
+    },
+    {
+      "case": "mixed_lines",
+      "scope": "line",
+      "allocations": 4,
+      "observed": {
+        "all_pairs": 4,
+        "adjacent": 0,
+        "adjacent_slots": 6,
+        "all_pair_slots": 12
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 4,
+          "denominator": 1,
+          "value": 4.0
+        },
+        "adjacent": {
+          "numerator": 2,
+          "denominator": 1,
+          "value": 2.0
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 4,
+          "denominator": 1,
+          "value": 4.0
+        },
+        "adjacent": {
+          "numerator": 2,
+          "denominator": 1,
+          "value": 2.0
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": true,
+      "strata": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "word_movable_slots": 4
+    },
+    {
+      "case": "ordered_line",
+      "scope": "page",
+      "allocations": 24,
+      "observed": {
+        "all_pairs": 6,
+        "adjacent": 2,
+        "adjacent_slots": 5,
+        "all_pair_slots": 15
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 6,
+          "denominator": 1,
+          "value": 6.0
+        },
+        "adjacent": {
+          "numerator": 2,
+          "denominator": 1,
+          "value": 2.0
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 6,
+          "denominator": 1,
+          "value": 6.0
+        },
+        "adjacent": {
+          "numerator": 2,
+          "denominator": 1,
+          "value": 2.0
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": null,
+      "strata": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "word_movable_slots": 4
+    },
+    {
+      "case": "ordered_line",
+      "scope": "line",
+      "allocations": 24,
+      "observed": {
+        "all_pairs": 6,
+        "adjacent": 2,
+        "adjacent_slots": 5,
+        "all_pair_slots": 15
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 6,
+          "denominator": 1,
+          "value": 6.0
+        },
+        "adjacent": {
+          "numerator": 2,
+          "denominator": 1,
+          "value": 2.0
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 6,
+          "denominator": 1,
+          "value": 6.0
+        },
+        "adjacent": {
+          "numerator": 2,
+          "denominator": 1,
+          "value": 2.0
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": true,
+      "strata": [
+        [
+          0
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5
+        ]
+      ],
+      "word_movable_slots": 4
+    },
+    {
+      "case": "singleton_immobile",
+      "scope": "page",
+      "allocations": 2,
+      "observed": {
+        "all_pairs": 1,
+        "adjacent": 1,
+        "adjacent_slots": 1,
+        "all_pair_slots": 1
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "adjacent": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "adjacent": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": null,
+      "strata": [
+        [
+          0,
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "word_movable_slots": 2
+    },
+    {
+      "case": "singleton_immobile",
+      "scope": "line",
+      "allocations": 1,
+      "observed": {
+        "all_pairs": 1,
+        "adjacent": 1,
+        "adjacent_slots": 1,
+        "all_pair_slots": 1
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "adjacent": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        },
+        "adjacent": {
+          "numerator": 1,
+          "denominator": 1,
+          "value": 1.0
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": true,
+      "strata": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ]
+      ],
+      "word_movable_slots": 0
+    },
+    {
+      "case": "unequal_lines",
+      "scope": "page",
+      "allocations": 96,
+      "observed": {
+        "all_pairs": 5,
+        "adjacent": 0,
+        "adjacent_slots": 6,
+        "all_pair_slots": 13
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 6,
+          "denominator": 1,
+          "value": 6.0
+        },
+        "adjacent": {
+          "numerator": 8,
+          "denominator": 3,
+          "value": 2.6666666666666665
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 6,
+          "denominator": 1,
+          "value": 6.0
+        },
+        "adjacent": {
+          "numerator": 8,
+          "denominator": 3,
+          "value": 2.6666666666666665
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": null,
+      "strata": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          4,
+          5,
+          6
+        ],
+        [
+          2,
+          7
+        ]
+      ],
+      "word_movable_slots": 8
+    },
+    {
+      "case": "unequal_lines",
+      "scope": "line",
+      "allocations": 6,
+      "observed": {
+        "all_pairs": 5,
+        "adjacent": 0,
+        "adjacent_slots": 6,
+        "all_pair_slots": 13
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 5,
+          "denominator": 1,
+          "value": 5.0
+        },
+        "adjacent": {
+          "numerator": 4,
+          "denominator": 3,
+          "value": 1.3333333333333333
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 5,
+          "denominator": 1,
+          "value": 5.0
+        },
+        "adjacent": {
+          "numerator": 4,
+          "denominator": 3,
+          "value": 1.3333333333333333
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": true,
+      "strata": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4,
+          5,
+          6
+        ],
+        [
+          7
+        ]
+      ],
+      "word_movable_slots": 3
+    },
+    {
+      "case": "two_pages",
+      "scope": "page",
+      "allocations": 192,
+      "observed": {
+        "all_pairs": 14,
+        "adjacent": 7,
+        "adjacent_slots": 9,
+        "all_pair_slots": 18
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 23,
+          "denominator": 3,
+          "value": 7.666666666666667
+        },
+        "adjacent": {
+          "numerator": 11,
+          "denominator": 3,
+          "value": 3.6666666666666665
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 23,
+          "denominator": 3,
+          "value": 7.666666666666667
+        },
+        "adjacent": {
+          "numerator": 11,
+          "denominator": 3,
+          "value": 3.6666666666666665
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": null,
+      "strata": [
+        [
+          0,
+          4
+        ],
+        [
+          1,
+          2,
+          5,
+          6
+        ],
+        [
+          3,
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "word_movable_slots": 8
+    },
+    {
+      "case": "two_pages",
+      "scope": "line",
+      "allocations": 8,
+      "observed": {
+        "all_pairs": 14,
+        "adjacent": 7,
+        "adjacent_slots": 9,
+        "all_pair_slots": 18
+      },
+      "expected": {
+        "all_pairs": {
+          "numerator": 14,
+          "denominator": 1,
+          "value": 14.0
+        },
+        "adjacent": {
+          "numerator": 7,
+          "denominator": 1,
+          "value": 7.0
+        }
+      },
+      "exhaustive_means": {
+        "all_pairs": {
+          "numerator": 14,
+          "denominator": 1,
+          "value": 14.0
+        },
+        "adjacent": {
+          "numerator": 7,
+          "denominator": 1,
+          "value": 7.0
+        }
+      },
+      "mean_predictions": {
+        "all_pairs": true,
+        "adjacent": true
+      },
+      "line_all_pair_invariant": true,
+      "strata": [
+        [
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          3
+        ],
+        [
+          4
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7
+        ],
+        [
+          8
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11
+        ]
+      ],
+      "word_movable_slots": 0
+    }
+  ],
+  "predictions": {
+    "all_exact_means": true,
+    "line_all_pair_invariant": true,
+    "between_line_positive": true,
+    "within_line_suppression": true
+  },
+  "all_predictions_pass": true,
+  "occurrence_allocations": 553,
+  "mean_comparisons": 24,
+  "source_free_only": true
+}

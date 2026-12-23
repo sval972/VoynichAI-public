@@ -1,0 +1,9 @@
+from pathlib import Path
+import sys,time
+sys.path.insert(0,str(Path.cwd()))
+from src.corpus.supplied_reader_job import validate_job,build_source_job
+from tools.run_positional_inventory import load,dump,savegz,sha
+from tools.E626_independent_literals import read
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings,check_guard
+for n in ['preregistration','code_freeze','qualification_freeze','source_code_freeze']:verify_bindings(load('data/metadata/E683_'+n+'.json')['bindings'])
+check_guard('E683_PARAMETERIZED_JOB_QUALIFICATION');assert load('results/E683/v1/QUALIFICATION/summary.json')['all_complete'];cfg=load('data/metadata/E683_preregistration.json');manifest=load(cfg['relation_manifest']);verify_bindings(manifest['bindings']);key=load(manifest['payload']);validate_job(cfg,manifest,key);alignment,=read('results/E674/v1/SOURCE/source_alignment.jsonl.gz');pairs=[p for p in alignment['candidate_pairs'] if p['pair_role']=='BODY_FORMAT_CORRESPONDENCE_CANDIDATE'];cipher,=read('results/E673/v1/SOURCE/cipher_transcription_index.jsonl.gz');start=time.monotonic();job=build_source_job(cfg,key,pairs,cipher['index'],lambda:Path(cfg['stop_marker']).exists() or time.monotonic()-start>cfg['phase_seconds']);out=Path('results/E683/v1/SOURCE');out.mkdir(exist_ok=False);savegz(out/'all_body_line_lattices.jsonl.gz',job['rows']);dump(out/'summary.json',dict(**job['summary'],seconds=time.monotonic()-start,relation_role=manifest['role'],conditional_manifest_sha256=sha(cfg['relation_manifest']),evidence_policy=manifest['evidence_policy'],no_physical_visibility_or_key_recovery=True));dump(out/'supplied_code_relation.json',key);dump(out/'conditional_relation_manifest_copy.json',manifest);assert sum(p.stat().st_size for p in out.iterdir())<=cfg['max_artifact_bytes'];print(dict(status=job['summary']['status'],rows=len(job['rows']),source_counts=job['summary']['source_status_counts'],uniqueness=job['summary']['source_projected_uniqueness']))

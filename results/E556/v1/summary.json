@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE_SELECTED_COMPONENT_METADATA_SCOPE",
+  "P1": false,
+  "P2": "NOT_EVALUATED",
+  "P3": false,
+  "selected_graphs": 23,
+  "component_records": 0,
+  "linked_feature_records": 0,
+  "component_names_requested": false,
+  "feature_names_requested": false,
+  "no_spatial_part_masks_or_unit_truth": true
+}

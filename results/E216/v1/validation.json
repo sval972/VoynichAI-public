@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "verifier_sha256": "a9ed44cafc0b5d348985e4543ab82bcb963cc60274f7d8c292ff7c444e9bc2eb",
+  "fixtures": 33,
+  "all_output_fields_exact": 1504,
+  "all_disabled_original_baselines_exact": 1504,
+  "strata_exact": 64,
+  "gates_exact": true,
+  "independent_literal_forward_cases": 32,
+  "shared_qualified_E215_full_graph": true,
+  "independent_books_counts_weights_editdistance_aggregate": true,
+  "independent_forward_count_mass_bestscore_bestcount_truthmass": true,
+  "lex_extrema_verified_by_shared_qualified_graph_only": true,
+  "prior_unique_hash_checks": 17577,
+  "seconds": 957.5808429000026
+}

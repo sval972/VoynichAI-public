@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T03:38:11.212766+00:00",
+  "verifier_sha256": "0f7f0835affa7b040efa0f51656cffcfc6d00b1d8c4c4f6faffbba3c38f24107",
+  "scientific_tests": 35,
+  "training_boundaries_replayed": 24840,
+  "distributions_replayed": 712,
+  "rational_probabilities_checked": 48039,
+  "allowed_validation_groups": 18,
+  "excluded_named_validation_groups": 10,
+  "prior_unique_hash_checks": 7464,
+  "validation_text_parsed": false,
+  "final_test_used": false,
+  "Arabic_reserved_used": false
+}

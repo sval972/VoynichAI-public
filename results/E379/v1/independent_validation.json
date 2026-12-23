@@ -1,0 +1,120 @@
+{
+  "status": "pass",
+  "cases": 252,
+  "unresolved_audits": [],
+  "certificates": {
+    "AR_LETTERS": {
+      "minimal_conflicts": [
+        5,
+        6,
+        9,
+        17,
+        28,
+        33,
+        36,
+        50,
+        56
+      ],
+      "maximal_fits": [
+        3,
+        12,
+        20,
+        26,
+        42,
+        48
+      ],
+      "uncertain_certificates": []
+    },
+    "EN_LETTERS": {
+      "minimal_conflicts": [
+        3,
+        5,
+        6,
+        9,
+        12,
+        20,
+        24,
+        33,
+        34,
+        36,
+        40,
+        48
+      ],
+      "maximal_fits": [
+        4,
+        10,
+        17,
+        18,
+        32
+      ],
+      "uncertain_certificates": []
+    },
+    "HE_FINAL": {
+      "minimal_conflicts": [
+        5,
+        11,
+        14,
+        22,
+        25,
+        26,
+        28,
+        35,
+        38,
+        41,
+        44,
+        49,
+        52,
+        56
+      ],
+      "maximal_fits": [
+        6,
+        9,
+        12,
+        19,
+        20,
+        24,
+        33,
+        36,
+        42,
+        50
+      ],
+      "uncertain_certificates": []
+    },
+    "LA_EXPANDED": {
+      "minimal_conflicts": [
+        5,
+        6,
+        9,
+        19,
+        24,
+        33,
+        42,
+        44,
+        50,
+        52
+      ],
+      "maximal_fits": [
+        3,
+        10,
+        12,
+        17,
+        18,
+        20,
+        34,
+        36,
+        40,
+        48
+      ],
+      "uncertain_certificates": []
+    }
+  },
+  "final_predictions": {
+    "D1": "PASS",
+    "D2": "PASS",
+    "D3": "PASS",
+    "D4": "PASS"
+  },
+  "not_relaxation_or_language_evidence": true,
+  "no_solver_or_certificate_function_import": true,
+  "seconds": 3.4387085999478586
+}

@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-16T19:12:11.055198+00:00",
+  "before_implementation_and_results": true,
+  "source_free_only": true,
+  "key_solver_max_states": 10000,
+  "key_solver_max_edges": 100000,
+  "relaxed_max_cells_and_states": 10000,
+  "relaxed_max_edges": 1000000,
+  "max_passes": 8,
+  "phase_seconds": 60,
+  "bindings": {
+    "experiments/E744_SOUND_KEY_DOMAIN_QUALIFICATION_PROTOCOL.md": "79f605a7cad20eb11fffa94ddfcb8b47f7580c9b6978d150d34a647dbef67cd9",
+    "tools/register_E744_domain_qualification.py": "4e572a7da29c5f595c05bc955e9bdb4985da1c182ef92cfac03714f290320baa",
+    "src/statistics/unknown_key_junction.py": "b817b8931b3ccdccdb857b257b9b25c9eaed71117d293b34733a544ef4ff1b9b",
+    "src/statistics/inverse_word_junction.py": "3dd59e6b061af345c95a51a265d4e044b51ef47b97c0c8f1bd0908f7e56f4808",
+    "results/E743/v1/independent_audit.json": "8579f130c675ca5b45c0aabb09135533e192bfc8f1b0abf435c2339c2dffe8ef"
+  }
+}

@@ -1,0 +1,421 @@
+{
+  "frozen_utc": "2026-10-14T08:44:41.828530+00:00",
+  "bindings": {
+    "experiments/E538_INTERNAL_METHODS_V010_PROTOCOL.md": "961bee5d2e7a18f2bad54d56feb85a356e4d916dfbb859203d5672e7f9fb790f",
+    "tools/register_E538_paper.py": "2f4ba2e91d27209e2a626616fe169ad960468f1658758d4726646b94c92ac543",
+    "tools/build_E538_paper.py": "472002629175ed91fc1a102f833c3c5c097b104b85284ca0e8b3e820b10554cb",
+    "tools/verify_E538_paper.py": "7f7debea64d3423a3c03f5e235fb5f9c2551564a587311c3129ed08c24e88603",
+    "results/E508/v1/claims.json": "ffab253c58afc41c16a6c71a66b10037bc11f73508548eb86561c3d718f3a909",
+    "papers/component_cipher_controls/v0.9/manuscript.md": "27e92ef1b6fc63dd9a9348360f6115e843ee4e2527fb80a62a8b6906e0d49aaa",
+    "papers/component_cipher_controls/v0.9/claim_table.md": "4735c01abaf88a1f526eb1ec4bd0756e99bf1ac7b046c600c3e4049cbe84f76c",
+    "results/E537/v1/independent_table_propagation_audit.json": "d184cfcd987402fd2d980b58c09f8d78da18024c0ed0e0e5f9fe78f7569f7aef",
+    "results/E536/v1/independent_superset_audit.json": "98e59d1bc4d751a836a6d3acf61a5a7e67d581e3c70bd0036160f46bb4ea2747",
+    "results/E534/v1/independent_full_fixed_unit_audit.json": "44196681666acb49a5171c5c9fcb0c809afdac45dd6a9654f3eaf910836dd44e",
+    "results/E522/retention_validation.json": "7dbe2aa948032370bd2792111f31798fb715deb084266aa14df9333a8fe96a69",
+    "results/E525/v1/summary.json": "f4c77e71ea238633b7bc5079cce5f1d498fd0b5e3a03bf2196063dcde697d6fc",
+    "results/E522/v1/summary.json": "1b1f1a7d50b609fea26a3f751f73821f0f96d870ea703cef8225ad80409d0bf1",
+    "results/E525/retention_validation.json": "378ca4e191ff4ddf9444648c2d9d76cd67e5f84dbadde06d7240fa0e51cdc370",
+    "results/E527/retention_validation.json": "18a004ce945fb24fe54abe00590f719cc1454f95cae6966e015edf588cdc5d46",
+    "results/E528/retention_validation.json": "a52d946b9f9e5908b8f16d6f821279c6ec99e299d8d0454db2fc2ea5de9deeea",
+    "results/E533/retention_validation.json": "10677a08286bae408cbf70c2f1cf70402fa62972ddc507cca90e039e65c96be3",
+    "results/E534/retention_validation.json": "f97efcbc7c111c142bbf115692fa9559c56901f37372e22c54a30f8cc636b058",
+    "results/E534/v1/preparation_summary.json": "00e5a553f1f370a4629f316281757476dcb72ca0b5b6039de398b62617b8fa63",
+    "results/E535/retention_validation.json": "ea7789a48f768cb1cc70deb9ee2d62bf17bb331723f719db70cf36c4df01d7f2",
+    "results/E536/v1/ORACLE_PLUS_100_HASH_00_evaluated_result.json": "5e7097a92dfd09060117f2eb217653df20c526c20bc0b578d1b2d75d25b05ca3",
+    "results/E536/v1/dictionary_variant_inputs.json": "ae2b425d57b6e6ec59469955ab32e8f59639f26a28500ab1c63f68a1927a6643",
+    "results/E537/retention_validation.json": "8399a862514f23497a3c946cc64b4968acfc1a42343c09e45b2df620bca68a44"
+  },
+  "claims": [
+    {
+      "id": "C1002",
+      "source": "results/E522/v1/summary.json",
+      "path": [
+        "training_CP"
+      ],
+      "expected": 22955,
+      "description": "External prior training codepoints",
+      "operation": "value"
+    },
+    {
+      "id": "C1003",
+      "source": "results/E522/v1/summary.json",
+      "path": [
+        "candidate_identities"
+      ],
+      "expected": 82,
+      "description": "Supplied hard known-key candidate identities",
+      "operation": "value"
+    },
+    {
+      "id": "C1004",
+      "source": "results/E522/v1/summary.json",
+      "path": [
+        "rankings",
+        4,
+        "oracle_rank_min"
+      ],
+      "expected": 7,
+      "description": "Actual total-score rank with context five",
+      "operation": "value"
+    },
+    {
+      "id": "C1005",
+      "source": "results/E522/v1/summary.json",
+      "path": [
+        "rankings",
+        5,
+        "oracle_rank_min"
+      ],
+      "expected": 81,
+      "description": "Actual mean-score rank with context five",
+      "operation": "value"
+    },
+    {
+      "id": "C1006",
+      "source": "results/E522/v1/summary.json",
+      "path": [
+        "word_order_controls"
+      ],
+      "expected": 11,
+      "description": "Fixed word-order controls",
+      "operation": "value"
+    },
+    {
+      "id": "C1007",
+      "source": "results/E525/retention_validation.json",
+      "path": [
+        "sources"
+      ],
+      "expected": 8,
+      "description": "Previously unopened external VAL sources",
+      "operation": "value"
+    },
+    {
+      "id": "C1008",
+      "source": "results/E525/retention_validation.json",
+      "path": [
+        "admitted_contexts"
+      ],
+      "expected": 570,
+      "description": "Admitted fixed-prefix contexts",
+      "operation": "value"
+    },
+    {
+      "id": "C1009",
+      "source": "results/E525/retention_validation.json",
+      "path": [
+        "dispositions",
+        "REFUSED_SOURCE_LAYER"
+      ],
+      "expected": 43,
+      "description": "Refused fixed-prefix contexts",
+      "operation": "value"
+    },
+    {
+      "id": "C1010",
+      "source": "results/E525/retention_validation.json",
+      "path": [
+        "segment_scores"
+      ],
+      "expected": 111150,
+      "description": "Independently checked validation segment scores",
+      "operation": "value"
+    },
+    {
+      "id": "C1011",
+      "source": "results/E533/retention_validation.json",
+      "path": [
+        "old_wrong_keys_encoder_inconsistent"
+      ],
+      "expected": 80,
+      "description": "Old wrong keys rejected by extra known grouping rule",
+      "operation": "value"
+    },
+    {
+      "id": "C1012",
+      "source": "results/E533/retention_validation.json",
+      "path": [
+        "toy_cases"
+      ],
+      "expected": 1024,
+      "description": "Original finite adapter correctness cases",
+      "operation": "value"
+    },
+    {
+      "id": "C1013",
+      "source": "results/E534/retention_validation.json",
+      "path": [
+        "complete_model_keys"
+      ],
+      "expected": 2,
+      "description": "Complete exact-dictionary known-unit keys",
+      "operation": "value"
+    },
+    {
+      "id": "C1014",
+      "source": "results/E534/retention_validation.json",
+      "path": [
+        "unanimous_word_positions"
+      ],
+      "expected": 715,
+      "description": "Complete-set unanimous known word positions",
+      "operation": "value"
+    },
+    {
+      "id": "C1015",
+      "source": "results/E534/retention_validation.json",
+      "path": [
+        "varying_positions"
+      ],
+      "expected": 3,
+      "description": "Known positions with alternative readings",
+      "operation": "value"
+    },
+    {
+      "id": "C1016",
+      "source": "results/E534/retention_validation.json",
+      "path": [
+        "complete_presentations"
+      ],
+      "expected": 4,
+      "description": "Independent label presentations",
+      "operation": "value"
+    },
+    {
+      "id": "C1017",
+      "source": "results/E534/retention_validation.json",
+      "path": [
+        "toy_relabels"
+      ],
+      "expected": 3072,
+      "description": "Qualified relabeled finite cases",
+      "operation": "value"
+    },
+    {
+      "id": "C1018",
+      "source": "results/E534/v1/preparation_summary.json",
+      "path": [
+        "observed_cipher_units"
+      ],
+      "expected": 219,
+      "description": "Observed known cipher units",
+      "operation": "value"
+    },
+    {
+      "id": "C1019",
+      "source": "results/E534/v1/preparation_summary.json",
+      "path": [
+        "encoded_occurrences"
+      ],
+      "expected": 718,
+      "description": "Original encoded word occurrences",
+      "operation": "value"
+    },
+    {
+      "id": "C1020",
+      "source": "results/E534/v1/preparation_summary.json",
+      "path": [
+        "dictionary_words"
+      ],
+      "expected": 473,
+      "description": "Original supplied word types",
+      "operation": "value"
+    },
+    {
+      "id": "C1021",
+      "source": "results/E535/retention_validation.json",
+      "path": [
+        "forced_unit_pairs"
+      ],
+      "expected": 217,
+      "description": "Forced singleton unit matches in exact closed set",
+      "operation": "value"
+    },
+    {
+      "id": "C1022",
+      "source": "results/E535/retention_validation.json",
+      "path": [
+        "finite_cases"
+      ],
+      "expected": 15332,
+      "description": "Finite incidence refinement cases",
+      "operation": "value"
+    },
+    {
+      "id": "C1023",
+      "source": "results/E536/v1/independent_superset_audit.json",
+      "path": [
+        "external_word_types"
+      ],
+      "expected": 1888,
+      "description": "Admitted external TRAIN literal word types",
+      "operation": "value"
+    },
+    {
+      "id": "C1024",
+      "source": "results/E536/v1/independent_superset_audit.json",
+      "path": [
+        "additional_types"
+      ],
+      "expected": 1864,
+      "description": "Additional types absent from original dictionary",
+      "operation": "value"
+    },
+    {
+      "id": "C1025",
+      "source": "results/E536/v1/independent_superset_audit.json",
+      "path": [
+        "source_word_types_missing_external"
+      ],
+      "expected": 449,
+      "description": "Original word types absent from external-only dictionary",
+      "operation": "value"
+    },
+    {
+      "id": "C1026",
+      "source": "results/E536/v1/dictionary_variant_inputs.json",
+      "path": [
+        1,
+        "extra_words"
+      ],
+      "expected": 187,
+      "description": "Fixed added-word prefix count",
+      "operation": "length"
+    },
+    {
+      "id": "C1027",
+      "source": "results/E536/v1/dictionary_variant_inputs.json",
+      "path": [
+        2,
+        "extra_words"
+      ],
+      "expected": 466,
+      "description": "Fixed added-word prefix count",
+      "operation": "length"
+    },
+    {
+      "id": "C1028",
+      "source": "results/E536/v1/dictionary_variant_inputs.json",
+      "path": [
+        3,
+        "extra_words"
+      ],
+      "expected": 932,
+      "description": "Fixed added-word prefix count",
+      "operation": "length"
+    },
+    {
+      "id": "C1029",
+      "source": "results/E536/v1/ORACLE_PLUS_100_HASH_00_evaluated_result.json",
+      "path": [
+        "vocabulary_types"
+      ],
+      "expected": 2337,
+      "description": "Full union dictionary word types",
+      "operation": "value"
+    },
+    {
+      "id": "C1030",
+      "source": "results/E536/v1/ORACLE_PLUS_100_HASH_00_evaluated_result.json",
+      "path": [
+        "target_unit_types"
+      ],
+      "expected": 431,
+      "description": "Full union target unit types",
+      "operation": "value"
+    },
+    {
+      "id": "C1031",
+      "source": "results/E536/v1/ORACLE_PLUS_100_HASH_00_evaluated_result.json",
+      "path": [
+        "solutions"
+      ],
+      "expected": 16,
+      "description": "Full union compatible keys later independently complete",
+      "operation": "value"
+    },
+    {
+      "id": "C1032",
+      "source": "results/E536/v1/ORACLE_PLUS_100_HASH_00_evaluated_result.json",
+      "path": [
+        "unanimous_positions"
+      ],
+      "expected": 712,
+      "description": "Full union unanimous known word positions",
+      "operation": "value"
+    },
+    {
+      "id": "C1033",
+      "source": "results/E536/v1/ORACLE_PLUS_100_HASH_00_evaluated_result.json",
+      "path": [
+        "varying_positions"
+      ],
+      "expected": 6,
+      "description": "Full union varying known word positions",
+      "operation": "value"
+    },
+    {
+      "id": "C1034",
+      "source": "results/E537/retention_validation.json",
+      "path": [
+        "fixtures"
+      ],
+      "expected": 14,
+      "description": "Table propagation scientific fixtures",
+      "operation": "value"
+    },
+    {
+      "id": "C1035",
+      "source": "results/E537/retention_validation.json",
+      "path": [
+        "toy_cases"
+      ],
+      "expected": 15332,
+      "description": "Finite table propagation cases",
+      "operation": "value"
+    },
+    {
+      "id": "C1036",
+      "source": "results/E537/retention_validation.json",
+      "path": [
+        "full_cases"
+      ],
+      "expected": 14,
+      "description": "Frozen full-source conditions independently completed",
+      "operation": "value"
+    },
+    {
+      "id": "C1037",
+      "source": "results/E537/v1/independent_table_propagation_audit.json",
+      "path": [
+        "direct_assignments_checked"
+      ],
+      "expected": 27062,
+      "description": "Direct finite injections independently checked",
+      "operation": "value"
+    },
+    {
+      "id": "C1038",
+      "source": "results/E527/retention_validation.json",
+      "path": [
+        "TRAIN_candidates"
+      ],
+      "expected": 77,
+      "description": "Allowed TRAIN image metadata candidates, not pixels",
+      "operation": "value"
+    },
+    {
+      "id": "C1039",
+      "source": "results/E528/retention_validation.json",
+      "path": [
+        "TRAIN_annotations"
+      ],
+      "expected": 640,
+      "description": "Allowed TRAIN annotation geometry candidates",
+      "operation": "value"
+    }
+  ],
+  "inherited_claims": 1001,
+  "retrospective_known_outcomes": true,
+  "internal_unsubmitted_unpublished": true
+}

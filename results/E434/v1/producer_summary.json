@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "body_seconds": 1.9127439000294544,
+  "requests": 3,
+  "total_received_bytes": 79368,
+  "no_browser_JavaScript_or_external_code_execution": true,
+  "no_image_table_API_corpus_gloss_requests": true
+}

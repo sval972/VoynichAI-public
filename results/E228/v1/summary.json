@@ -1,0 +1,21 @@
+{
+  "gates": {
+    "all_zero_exact": true,
+    "all_truth_retained": true,
+    "matching_three_percent_each": true,
+    "matching_no_worse_bigram_each": false,
+    "matching_better_other_each": true,
+    "one_exact_loss_each": true
+  },
+  "joint_full_cipher_gate": false,
+  "messages": 16,
+  "cases": 32,
+  "outputs": 64,
+  "strata": 16,
+  "known_key": true,
+  "ambiguous_components_retained": true,
+  "same_E216_encodings": true,
+  "adaptive_prior_exposed_FIT": true,
+  "no_native_or_translation_claim": true,
+  "seconds": 320.90081149999605
+}

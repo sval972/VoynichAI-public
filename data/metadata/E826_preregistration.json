@@ -1,0 +1,46 @@
+{
+  "utc": "2026-10-19T03:08:46.309461+00:00",
+  "before_implementation_new_PNG_decode_or_repeat": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "images": [
+    {
+      "PDF_page": 16,
+      "path": "results/E820/v1/render/pages/page-016.png",
+      "sha256": "57db3700b7be057c8d13b6f8c79b9f9cd679a36cd45035dfc92a551a16300daf",
+      "pixels": [
+        1413,
+        2398
+      ]
+    },
+    {
+      "PDF_page": 31,
+      "path": "results/E824/v1/render/pages/page-031.png",
+      "sha256": "9f085af48a1323c2325e47f771567ef7152532bf70efcc667beb99cd4c36fcc0",
+      "pixels": [
+        1422,
+        2415
+      ]
+    }
+  ],
+  "origin_scopes": {
+    "16": "E820",
+    "31": "E824"
+  },
+  "bindings": {
+    "experiments/E826_WILLIS_PRINTED_FORM_IDENTIFICATION_PROTOCOL.md": "8c2ed1c8b3951e64adc67bf91d1244e201d941c2b8cd348dfd01dcc2735c6768",
+    "logs/source_history_lookups/E826_forms_v1.json": "ce9179e5d46ca18596c988089a30a7c38861bd9c7f8c2cc99cc622a22e641a20",
+    "logs/source_history_lookups/E826_manual_history_v1.json": "739c733533a5a860f5a57adaee3bd32c0c529559467071623812df237404e15d",
+    "tools/prepare_E826_registration.py": "0ea1213888d8028e7a1e1b27b29f9c3d2fd8d836ecb2e598aba9c5e69b1501c1",
+    "results/E820/v1/observations/16_observation.json": "12e8c30fdfccbe517d19a07db5c08d71e85a1e7a1a4165f8d5bd3a06e3e1b162",
+    "results/E820/v1/pre_view_audit.json": "1018edfc38f6caf6c5a40e5e641c26ccbe7fb91960c8256cf8abba191e9ea822",
+    "results/E820/v1/independent_audit.json": "ba61750f98da6e17bc936a805080e9ce78eaaf7672a525adf32d4a3e59f8c0a1",
+    "results/E820/report_artifact_manifest.json": "f844f6d9f32b79db73a7ce7039d04be87e42982595f645a2b80651a42387a15d",
+    "results/E820/v1/render/pages/page-016.png": "57db3700b7be057c8d13b6f8c79b9f9cd679a36cd45035dfc92a551a16300daf",
+    "results/E824/v1/observations/31_observation.json": "784b2bafb2b9e7aa331868da64abf577174357d5f7d6beab096462ed46417d85",
+    "results/E824/v1/pre_view_audit.json": "59fbc56c2edc25de65caaeec2f489566cf8a489bfeabf32ea3d74b8d9cc513b3",
+    "results/E824/v1/independent_audit.json": "4eec6008062fc010bc680f42559d9938cbfa4850caf3bc9811698086e13e2390",
+    "results/E824/report_artifact_manifest.json": "5286df60a44b29537377de6293267adb276694fa69841d489f4830f9566c2e5f",
+    "results/E824/v1/render/pages/page-031.png": "9f085af48a1323c2325e47f771567ef7152532bf70efcc667beb99cd4c36fcc0"
+  }
+}

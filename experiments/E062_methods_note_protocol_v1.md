@@ -1,0 +1,9 @@
+# E062 - Evidence-linked internal methods note
+
+Synthesis and artifact production only; no new corpus statistics, scores, selections or thresholds. Preserve E048 paper unchanged. Produce a separate v0.1 Markdown manuscript, original saved-aggregate figure, evidence ledger, readiness note and rendered/visually inspected PDF. Internal draft only: no author/venue assignment, peer-review/novelty claim, submission, publication or external contact.
+
+Sources are sealed E049-E061 results and existing Hauer-Kondrak paper/code review. Every numerical table/figure value must point to an exact saved selector and source hash. Include sorting constraints as distinct from arbitrary-anagram hypotheses, invariance limits, failed proxies/oracle frontiers, original code fidelity, strong original closed-set rankings, length-only agreement and failed single-threshold distance separation. No fake decipherment progress percentage or extrapolated language probability. Preserve dependent sources/views/blocks, adaptive batches, modern related translations, missing original inputs and narrow candidate coverage.
+
+Provide a clear plain-language section, mathematical definitions, methods, positive/negative results, limitations and concrete next research gate. Any references to published accuracy must distinguish its task from a Voynich posterior; avoid unnecessary recycled figures from outside sources. Use own saved-aggregate figure only.
+
+Verify prior hashes, numeric selectors, copied table values, figure data, source links, manuscript/PDF textual content and all rendered pages. PDF authoring code may reuse our existing layout as a new version, not edit sealed builders. All rendered intermediates remain organized in tmp/pdfs/E062 under the user's preservation requirement. Final artifact in output/pdf. No scientific-test claim for prose; numerical/visual provenance checks are separate. Local CPU only, no long run/Azure.

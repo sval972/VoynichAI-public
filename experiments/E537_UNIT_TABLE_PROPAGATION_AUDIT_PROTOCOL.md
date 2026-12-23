@@ -1,0 +1,14 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E537 — Independent unit-domain table propagation
+
+14 October2026. E536's relational producer reports16full-union keys, all independently sound; unchanged E376 audit times out at180seconds. Preserve that censoring and all old code/results. Develop a separate algorithm rather than alter its cap or call that timeout a negative. This is outcome-informed engineering on exposed known TRAIN, not a fresh discovery prediction or native search.
+
+Each distinct query word supplies an allowed table of dictionary words with the same length/equality pattern. Construct tables directly by positional consistency/injectivity, without importing the old pattern, join, backtracking or graph-refinement modules. Variables are observed opaque cipher units; domains are target unit labels, including a dictionary superset's unused values. Filter rows against domains, intersect each variable's support across every containing word table, and remove singleton-assigned values from all other variables. Two singletons with the same target value are inconsistent. Repeat to stable domains. Every removal is necessary for a valid injective assignment. Select the smallest remaining non-singleton domain, deterministic opaque-label tie breaker; branch over every value. Exact membership/injectivity checked at complete leaves. Nonsingleton all-different Hall tests are not needed for soundness/completeness but may leave extra search.
+
+Explicit node10000/solutions256/table-rows200000/time60seconds per full child; fullphase900seconds. Hitting any cap is CENSORED even if zero/one keys returned. Equality at solutioncap conservatively censors; no confidence from a truncated list. No unknown target values assigned. Empty query domain returns one empty observed key. Literal Unicode codepoints are opaque labels, no normalization/segmentation changed.
+
+Before full evaluation, run14scientific fixtures plus all15332frozen E535 finite query/dictionary cases. Unlike E535's equal-cardinality-only domain, all unequal cases are now admissible open-dictionary membership problems; independently enumerate all injective observed-unit assignments into the dictionary inventory. Save full cases/outputs and compare complete sets before any source run. These overlapping finite families test correctness, not statistical generalization. Additional fixtures verify repeated-unit equality, duplicate occurrences/types, unused target units, Unicode literal length, node/solution/table caps, and invalid bounds.
+
+
+CPU expected under2minutes/<100MB, no new source/native/protected text/pixels/LM/GPU/Azure. Physical storage guard; preserve failures. Report plain-language question/approach/findings/limitations/next step. Subsequent research should use physical evidence or additional semantic constraints, not assume the synthetic BASE_MARK family applies to Voynich.

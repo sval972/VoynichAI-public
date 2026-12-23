@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-28T03:18:32.482041+00:00",
+  "verifier_sha256": "813f801eb56c63c607467e980af203ede1e5659381f851f0e989b098a1b5230e",
+  "prior_unique_hash_checks": 3987,
+  "http_attempts": 30,
+  "downloaded_body_bytes": 25146165,
+  "git_blobs_verified": 13,
+  "gcs_md5_verified": 1,
+  "tests": 8,
+  "latin_books": 37,
+  "latin_chapters": 1116,
+  "english_headings": 452,
+  "arabic_paragraph_markers": 5922,
+  "hebrew_paragraphs": 44,
+  "limitations": [
+    "Documentary language/rights/editorial judgments not independently certified.",
+    "Readiness does not certify token budgets, linguistic purity, textual accuracy or historical glyph fidelity.",
+    "Arabic named hierarchy absent from pinned conversion; remains unknown."
+  ]
+}

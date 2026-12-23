@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all36_fixtures_960_checkpoints_2880_records_exact": true,
+    "structured_and_hybrid_infamily_refusals_atmost4": true,
+    "hybrid_changed_channel_atleast24of48": true,
+    "hybrid_missing_source_atleast44of48": true,
+    "operational_producer900_independent3600_peak1GiB": true
+  },
+  "joint_diagnostic_pass": true,
+  "checkpoints": 960,
+  "numerator_records": 2880,
+  "scientific_fixtures": 36,
+  "independent_direct_Fraction_products_no_grouped_or_refusal_probability_import": true,
+  "adaptive_exposed_not_fresh_confirmation": true,
+  "original_E327_general_and_confidence_retained": true,
+  "numerical_seconds": 3173.9048358,
+  "prior_unique_hash_checks": 36794,
+  "total_seconds": 3219.519689799985
+}

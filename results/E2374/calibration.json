@@ -1,0 +1,9 @@
+{
+  "all_pass": false,
+  "known_positives_pass": true,
+  "version": "7fb473c0b7710cbe454ac386308c7481a33d15b06e99b8eeeaef707945385a3e",
+  "wrong_books": {
+    "reassigned": 0,
+    "six": 0
+  }
+}

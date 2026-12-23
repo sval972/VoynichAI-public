@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "member_bytes_exact": true,
+  "AST_imports_exact": true,
+  "predictions": {
+    "S1": "PASS",
+    "S2": "PENDING_DOCUMENTARY_SYNTHESIS",
+    "S3": "PASS",
+    "S4": "PASS"
+  },
+  "no_runtime_certification": true
+}

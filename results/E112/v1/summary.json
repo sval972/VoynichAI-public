@@ -1,0 +1,36 @@
+{
+  "status": "complete",
+  "source": "data/raw/E111_sources/canon_current.xml",
+  "source_sha256": "4b28ffd17a2612dc557d7f53bb7e217b4e6d218ab300df54dca01acad53970bc",
+  "created_utc": "2026-10-01T03:07:43.407768+00:00",
+  "nodes": 75354,
+  "tags": {
+    "div": 3104,
+    "pb": 2316,
+    "lb": 62175,
+    "head": 3103,
+    "milestone": 1691,
+    "p": 2961,
+    "add": 1,
+    "choice": 1,
+    "sic": 1,
+    "corr": 1
+  },
+  "body_text_events": 140537,
+  "body_characters": 3985207,
+  "body_text_sha256": "3f9db53ecaf5d5017fa93f52b5f5ed30126d523005f55df3eb75acf3916fcde5",
+  "paragraphs_with_annotations": 1,
+  "events_with_annotations": 6,
+  "annotation_nodes": 4,
+  "books": [
+    "/TEI[1]/text[1]/body[1]/div[1]",
+    "/TEI[1]/text[1]/body[1]/div[2]",
+    "/TEI[1]/text[1]/body[1]/div[3]",
+    "/TEI[1]/text[1]/body[1]/div[4]",
+    "/TEI[1]/text[1]/body[1]/div[5]"
+  ],
+  "inclusive_text_is_model_reading": false,
+  "normalized_corpus_created": false,
+  "main_holdout_used": false,
+  "seconds": 7.92013890016824
+}

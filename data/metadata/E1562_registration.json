@@ -1,0 +1,22 @@
+{
+  "study": "E1562",
+  "stage": "AUTHORIZED_FROZEN_ONE_QUERY",
+  "arguments": {
+    "system2_search_query": [
+      {
+        "q": "\"Voynich\" \"algorithm\" \"generate\" -\"Timm\" -\"Rugg\" -\"Turenne\" -\"Naibbe\" -\"Parisel\" -\"Stolfi\""
+      }
+    ],
+    "response_length": "long"
+  },
+  "query_actions_allowed": 1,
+  "body_actions_currently_registered": 0,
+  "body_requires_exact_URL_history_and_freeze": true,
+  "bindings": {
+    "experiments/E1562_AUTHORIZED_DISCOVERY_PROTOCOL.md": "0e705ab3973e554aa289f0ef2451cd7d959506f3a0861cce81c0b6966f28e0c8",
+    "data/metadata/E1562_human_authority.json": "95066953c061f3aeb9bd74aaffcaea1381a188061502511fe43c5530b4206438",
+    "experiments/PROPOSED_POST_E1557_DISCOVERY_EXCEPTION.md": "6e8c266d9879f70e05ba914950f1312caae9e6e819c8255e6ccf0c8d5a3d2a6a",
+    "data/metadata/proposed_post_E1557_discovery_history.json": "aee8658482c91e92cb6f1d14dfd6315aa30f3c0bb70f0e91fa529cb1d2e0cdab",
+    "data/metadata/E1557_closure.json": "0c983468714e5ab5eff523ab9a9a2f0532c62ca62f91e0a3c51aea4f5bbdf0f4"
+  }
+}

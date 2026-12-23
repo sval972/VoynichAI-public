@@ -1,0 +1,7 @@
+# E122: Bounded independent primary lexical semantics audit
+
+Registered2026-10-01. At most6 search queries,4 source/edition families,8 substantive web opening attempts,6 inspected scan pages,1 original scan/PDF download up to50MiB. Search primary scholarly lexical entries (Lane as candidate), named medieval Hebrew commentary or critical lexical entries. Save query/results, exact source anchors, work/edition dates and transmission/rights/access uncertainty. A derivative digital lexical edition must be labeled; no primary scan claim without visual confirmation.
+
+Prediction: at least one independently authored primary lexical entry explicitly relates Arabic عرعر to juniper. Retain alternatives, regional/sense distinctions and retrospective authority quotations; no automatic exact species identity. Date authored work separately from edited printing; names attributed to earlier authors are not independent early witnesses without checked originals. The Biblical Hebrew shrub sense and identical destitute form require contextual treatment. Do not use the uncertain E121 foreign-name spelling to force Greek identification.
+
+No reserved Canonbook2/native corpus, botanical assessment, sound map or new decoder. No contact/publication. Original scan identity and prior results preserved. Verify literal anchors, constraints, provenance and seals; documentary semantic judgments remain qualified. If source evidence fails, report unresolved without extending query/page budget.

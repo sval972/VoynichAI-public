@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T05:00:17.089536+00:00",
+  "verifier_sha256": "30232728657cb0845870e63631e43d517248e78bec7805d1859b4a7d5aac45c9",
+  "tables": 4,
+  "numeric_cells": 47,
+  "figure_links": 3,
+  "citation_metadata_fields": 7,
+  "queries": 2,
+  "open_click": 3,
+  "prior_manuscripts_unchanged": 2,
+  "prior_unique_hash_checks": 9113,
+  "no_new_model_or_corpus_statistics": true
+}

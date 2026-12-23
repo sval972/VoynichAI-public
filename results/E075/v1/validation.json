@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-25T00:08:43.850936+00:00",
+  "verifier_sha256": "bf8f39d5d4f2db4fced7c361dcca44f546b525189c7d25196d3e4a4be74b12f8",
+  "tests": 8,
+  "prior_unique_hash_checks": 2988,
+  "eligible_combinations": 16317,
+  "candidate_sets": 198,
+  "candidate_stage_assessments": 594,
+  "literal_word_checks": 1449000,
+  "hebrew_key_sets": 9,
+  "source_words": 7000,
+  "main_holdout_used": false
+}

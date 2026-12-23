@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-10-05T01:26:42.041023+00:00",
+  "protocol": "experiments/E288_sparse_expansion_count_protocol.md",
+  "sha256": "4eba84fa8c38e0c0ec92c6a1cb1836235b8ad851fd810e3cb487b52cb1a15ccd",
+  "code": {
+    "src/statistics/sparse_rule_expansion_counts.py": "1ffcc8bd19498a745898802dcc369b828c615bced8729830f548241c2390d083",
+    "tests/test_sparse_rule_expansion_counts.py": "6933e442d7d804929700ad7e5c98cb7d7f37c21d2921a99552224a4c58836a0e",
+    "tools/E288_control_spec.py": "827d1b81f8873a2dc36feed3cb04fb6b626f1c5d5de5257a2a24d09b694a04f9",
+    "tools/E288_exact_spelling_reference.py": "d74dde83782267ee7285a3455c5e989587fccff38e765e281ed26340eb586968",
+    "tools/run_E288_sparse_expansion_qualification.py": "5deaf01221e478fbbd4066fb12a912c58999cc8a5078f1a1f12a00af0ca212ea",
+    "tools/register_E288_sparse_expansion.py": "525cfe5ac10375a88e63f8353e9c8016a6c9ec3ee321f570a4c7c0ce4902534c"
+  },
+  "inputs": {
+    "src/statistics/sparse_spelling_rule_channel.py": "bb19adf22eb3cb2d818f4c89f78a5e8cb9fd04c8dea0cf15c72fdedda796f28c",
+    "src/statistics/wildcard_abbreviation_channel.py": "6deb5148d9893a7fac1de9e4ca218fccb4d7bc8901d263bc02e5b8113c99168b",
+    "tools/E285_control_spec.py": "d4a0f7a4957fda3867933a42b7c6eb35420d615b238bc94779d5ec890b8e1500",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E287/report_artifact_manifest.json": "4da00ed18ca370f3a9525f319c06d499c06ac8824b7577e54a22e41bc2c1e926"
+  },
+  "before_tests_or_new_outcomes": true,
+  "source_free_only": true,
+  "full_and_unit_rule_removal": true
+}

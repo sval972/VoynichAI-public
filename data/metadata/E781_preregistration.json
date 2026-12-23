@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-17T08:53:57.398320+00:00",
+  "before_catalogue_data": true,
+  "endpoint_hypothesis": "https://archive.org/advancedsearch.php",
+  "q": "title:hermes AND year:1874 AND mediatype:texts",
+  "fields": [
+    "identifier",
+    "title",
+    "date",
+    "year",
+    "volume",
+    "creator",
+    "mediatype"
+  ],
+  "rows": 50,
+  "page": 1,
+  "sort": "identifier asc",
+  "max_candidates": 3,
+  "max_GETs": 4,
+  "byte_cap": 4194304,
+  "bindings": {
+    "experiments/E781_HERMES_ENDPOINT_HYPOTHESIS_PROTOCOL.md": "cd4e856080dd6f3af0cc2f16b315ea433233a285d96ee8ca70e987be7d5d9be3",
+    "tools/register_E781.py": "45a52b8e98788cedd422338840193659942abef768693f57c7711ff577ae4784",
+    "results/E780/report_artifact_manifest.json": "b0a64debce743cdb2706bce00cd1e0d3b9c039ac6045347e6462eb11a146dc58",
+    "results/E780/v1/closure_v2.json": "89ac6944eedc2980b2c29ca6192ea3fae7fa1545bc628d68fefaaee0589d158c",
+    "literature/raw/E780/phaseA/entity.bin": "9bc378919acf4d1fc516f655dc64370f489779d9083a214e7debc7ac97b099cb",
+    "literature/notes/LR135/05_metadata_return.json": "6cc781159c70abc64e33640995172f80660bc9e1b2258ec7642d4c1a93a0b581",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

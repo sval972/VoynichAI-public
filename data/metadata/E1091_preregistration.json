@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-23T13:53:07.728571+00:00",
+  "status": "REGISTERED_BEFORE_NEW_GRAPH_CODE_OR_FIXTURES",
+  "prediction": "OWNED_NESTED_FONT_COVERAGE_CORRECTED_AND_CONDITIONAL_SOURCE_PROFILE_READY",
+  "bindings": {
+    "experiments/E1091_BOUNDED_FONT_RESOURCE_GRAPH_PROTOCOL.md": "9cea4a8ef79065ccd30b09581fd661ee41e770e9ff85d4cd171de2c0d6854ef4",
+    "experiments/E1089_PROSPECTIVE_FONT_GRAPH_GATE_AMENDMENT_v1.md": "c34ce528d0eba171444203513f2856354f2e0fbbf252662a92e3ebdc97c9802f",
+    "tools/register_E1091_OP.py": "1c35a2c02b07ee8697bd49bf9a5821d995dbdd55db1198565cb89bfb9b1870eb",
+    "data/metadata/E1091_source_history.json": "e83b04977a7ce26277a509d779301957f5ab26e44b9bfadab0094c7259b8ce0f",
+    "data/metadata/E1091_prior_source_review.json": "a2993b2f91e0e8292d4cddf14262c396a547cf6fabbaa0feec1812affa5d533c",
+    "data/metadata/E1089_source_hold_after_E1090.json": "e2c61000976fd999e6d3f396ff1b37f3c093216c73d098e7d1283d8356e77118",
+    "reports/E1090_NESTED_FONT_SCOPE_DIAGNOSTIC_REPORT.md": "d99349592c6178fc4d9e69008779e970a46972e60ffb6e68d11cab0933ca8e7d",
+    "data/metadata/E1089_input_spec.json": "3c0648778c2eb880b3385dabe3a6378e0881d444f5ea0847a5b281b10fd2f17d",
+    "data/metadata/E1089_code_freeze.json": "31ca9c04c1e8335490a71328741b14b87408eaa0df0282e78e69ae77a5ecedaf",
+    "tools/E1089_font_A.py": "b1f4df8f79dd9fdc8ed72e88a0679def76d93cf7e651f94ba07f7e45ec17e6fc",
+    "tools/E1089_font_B.py": "5ef980e2eb0af6afed606838ca4de9068ba4177835a206873fd776352d60b240",
+    "data/metadata/E1087_code_freeze.json": "aa56a404274c7da09d7a87810e0ef5fad9bd7686410b0c175a4fde9a36fd33e7",
+    "data/metadata/E1091_input_spec.json": "e0cc1de488bbfdd4a2b6524f8f3832bc27848b9357c73a46f0d13a776e4b7c9d"
+  },
+  "E1089_source_hold_not_lifted": true,
+  "source_font_graph_APIs": 0,
+  "raster_or_image_calls": 0
+}

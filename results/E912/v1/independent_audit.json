@@ -1,0 +1,935 @@
+{
+  "utc": "2026-10-21T00:47:32.997824+00:00",
+  "bindings": {
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E912_H012_pre_registration_excerpt.json": "39dcdf98573d67cd5b0fdd435cf78477e943699ccfe0564a1e36e638a1b10403",
+    "data/metadata/E912_code_freeze.json": "dafd26e30f06ae421e485e3c763a926346774745a639d241a62ebbdb32f5b4ab",
+    "data/metadata/E912_preregistration.json": "c2507821e8b5b52b30b4ad03189120eabd630bb60b98af7492e9807201e4c8e4",
+    "experiments/E912_JOINING_UNCERTAINTY_PROTOCOL.md": "0c73e9f31859f37fda5d4d419eab3def110538826278ff47848fd8346b75c68d",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "logs/resume_20261019_checkpoint_127.json": "9e0f6abe4d7df6d9a46212782232b5dd388eff1a61417754ce115c79667e0371",
+    "logs/storage_resume_2026_10_03/OP_E912_freeze_v1.log": "c494049c375f5a4ca29db9e020977ff984b2576458629d18b04071fa5edc2183",
+    "logs/storage_resume_2026_10_03/OP_E912_freeze_v1_guard.json": "dffad4bc72932127042ffd2e79fb97b1ca0a44aa6f35bc759e5eb3f41a34a217",
+    "logs/storage_resume_2026_10_03/OP_E912_launch_gate_v1.log": "841daddaaa7a8f5c1bee085ef1c5482b45704208f7a4e6200d239a22a668e6f5",
+    "logs/storage_resume_2026_10_03/OP_E912_launch_gate_v1_guard.json": "e0a4d8df0c61c423c6388e3e6230e030daf024df670491f476175183efdda8fb",
+    "logs/storage_resume_2026_10_03/OP_E912_pipeline_v1.log": "ca4a016eae14ab0c7ebb935a6e24ae8b512958f25c788f11eb99566d066b7957",
+    "logs/storage_resume_2026_10_03/OP_E912_pipeline_v1_guard.json": "6aa73581d756f0b081611f28afe0638285c891dac034cddcd1e88a5a57000ebc",
+    "logs/storage_resume_2026_10_03/OP_E912_process_qualification_v1.log": "f9bce84b14e8407eedc1a2d5b5e7287cf6fb87fba23ef59aafa5fe123c0a7c25",
+    "logs/storage_resume_2026_10_03/OP_E912_process_qualification_v1_guard.json": "e8b2504711f19cf23b9ba3e548caafe0ccdcd0bd1c6d86d9e9cbff4e39c4f0d0",
+    "logs/storage_resume_2026_10_03/OP_E912_qualification_v1.log": "e35a4969f3d55dd6021ea9145b0796ecafb5facdf7e61946fec27279fdca4482",
+    "logs/storage_resume_2026_10_03/OP_E912_qualification_v1_guard.json": "87208f1a03923e2754409504ba4686b8527cd0f8218b55487addd47fb6242b09",
+    "logs/storage_resume_2026_10_03/OP_E912_registration_v1.log": "5bae0ab56333233db4aae69ecf7ff313b5ee7221de793f1e660bb545839a70ab",
+    "logs/storage_resume_2026_10_03/OP_E912_registration_v1_guard.json": "eee288bee5f1742660b1f907a141f1496d5596249146c06715e21d1de08db4cb",
+    "reports/E360_FIRST_HISTORICAL_WORD_PHYSICAL_REPORT.md": "6bd48818ebb04c85c6c995fc75d3b8f9564691b5e2a6711d566e85cf9b72ac22",
+    "reports/E361_PARIS_SUPPLIED_KEY_FIRST_WORD_CONTROL_REPORT.md": "ceb9d658de017e4ba4189caa3e9b54f371140aec46fd17b9679872ee7b9d5c11",
+    "reports/E364_DIGITAL_HOLE_TOPOLOGY_QUALIFICATION_REPORT.md": "7a750ebf7a02475e65c961cd8c7e2dd9051d024eae56d468a9c3d83e2aca9fc8",
+    "reports/E487_HISTORICAL_WHOLE_PAGE_OBSERVATIONS_REPORT.md": "ae9019c25213fedfd18508a02ebecce5ebd516b04b075fb3750fbf571129e470",
+    "reports/E488_JAINA_NEXT_FACE_WRITING_READINESS_REPORT.md": "0f9e85d92623951023a505ed93001dab6bfe4592f6905490b8dfe1853c874246",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E911_PLATE_ONE_PAIR_REPORT.md": "c187746072eb0c280018c4b7e126c8cce4fd428eddb3897c7c7b180a558e906b",
+    "reports/LR050_INDIC_AND_CALENDAR_CLUES_REPORT.md": "56e3a2a0e70ef12abb23805c178d14edaf529f2f74ca2bb36a8331147f9091ef",
+    "results/E911/report_artifact_manifest.json": "6971350ceebff9d80784dc2e14fd8ff48c19b462ce2660b8e8d42a30ba07ee7e",
+    "results/E911/v1/independent_audit.json": "7d9dfb561352429ad23e6ac855c7b420e74ee909e34ec86594c7cb536cbd4712",
+    "results/E912/v1/launch_permit.json": "38c3fa3b490b95eecfa68cc8913064341237e22d7aef0b07eea730268baff260",
+    "results/E912/v1/process_qualification.json": "fd1edcc6551282bf37690c99c9e2be060e017174a791804c22b226818495bc19",
+    "results/E912/v1/qualification.json": "fbc73f759f53d36b955343cbbb22e95889026dc7ebc0ddb73cf59aca36ae458e",
+    "results/E912/v1/qualification/control_failure_launch.json": "6f28105587dbc7a0ee0144f3476297d5aabe7024607b3c6bca59515d1f410e35",
+    "results/E912/v1/qualification/control_failure_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/control_failure_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/control_failure_terminal.json": "e65c1373a19d0bc5535dfdd95deecddc98fc39c62934af4610803e63963b536b",
+    "results/E912/v1/qualification/control_success_launch.json": "10cd40f6e4169aedc94f9ae9539b2ca903c1cca3d2c995d05be415f21e0ea4cf",
+    "results/E912/v1/qualification/control_success_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/control_success_stdout.bin": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+    "results/E912/v1/qualification/control_success_terminal.json": "7dbe8517eda6be78f7d9e691e4c882b5892184c0396ad65c45156e141f91bfcb",
+    "results/E912/v1/qualification/control_timeout_launch.json": "e7a3b97ac449cfaa4c5034f0af27b5a2393970d6dad827aecf79b9ac61226789",
+    "results/E912/v1/qualification/control_timeout_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/control_timeout_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/control_timeout_terminal.json": "9732f96f7b44f9141812f93d5d74b63b424d113efd8d8c20506b4e0d697d664e",
+    "results/E912/v1/qualification/driver/A_failed/A_child_launch.json": "560a776c97d4b3d3c8964e399e5edcbecec0a32117d9c4b1412bd98ba1f9af78",
+    "results/E912/v1/qualification/driver/A_failed/A_child_stderr.bin": "725f609b9447ed1d4afb00731345698a83619a9b13736e94ab8fc980693bf9cb",
+    "results/E912/v1/qualification/driver/A_failed/A_child_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/driver/A_failed/A_child_supervisor.json": "c25ccff8fca119d3a3f302eeda9e9fd40fc5976a5800272f0fb9fa7c465c9a36",
+    "results/E912/v1/qualification/driver/A_failed/pipeline_start.json": "eaa5271cc176253505d27f7175739500f8ff109e1e1f4ee120bed80012c9402e",
+    "results/E912/v1/qualification/driver/A_failed/pipeline_summary.json": "0fcd21f6e95114c3b919e3e88f05d7f95a957343382cf37b7b5795faa45de0b5",
+    "results/E912/v1/qualification/driver/B_failed/A/graph_SHA256.bin": "d2805abbf99f04da81e8493e8e3408e95346e30520c5489ed13aad7af17087d4",
+    "results/E912/v1/qualification/driver/B_failed/A/result.json": "4380519d6b0d12b7e7c9f7c3b3b00d576e15a00dbed97b7b35a47dd2869a4242",
+    "results/E912/v1/qualification/driver/B_failed/A/scores.bin": "96dee80e617506ced2963b2b07ac7d4b83ec9a6b23b3ee48cb8472604d438499",
+    "results/E912/v1/qualification/driver/B_failed/A/start.json": "7d36e67e0b0a66611b01ae7ea1964fdae83b4cd0ec2450ca30b93852b5200c82",
+    "results/E912/v1/qualification/driver/B_failed/A_child_launch.json": "31054397a4527623343d282f12bbbee1eb828256483f1546bc725d1621f9f734",
+    "results/E912/v1/qualification/driver/B_failed/A_child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/driver/B_failed/A_child_stdout.bin": "30bae09501e97929271362c7cbeecb29c776870888a9759cc3fb51e21b43a4c2",
+    "results/E912/v1/qualification/driver/B_failed/A_child_supervisor.json": "a64f241f225755efdf8f10107b25b92b55914b4adc9128fc9da9b27181af1e06",
+    "results/E912/v1/qualification/driver/B_failed/B_child_launch.json": "866b50a831b4558605d862a0ce83b29f04e3775db13ea893f74a768a4c920b69",
+    "results/E912/v1/qualification/driver/B_failed/B_child_stderr.bin": "6e038488966d087d7e005a99261c2e637c55363edcfb0fb0877dd7d8d3a3fcd7",
+    "results/E912/v1/qualification/driver/B_failed/B_child_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/driver/B_failed/B_child_supervisor.json": "002681d00afa3613e76ae6a8c86ddd346bba1539e60099526e2b6b3564738491",
+    "results/E912/v1/qualification/driver/B_failed/pipeline_start.json": "70df111905b77578d6cfcd7311c7465afedd9f0a53d04d774b0ff9ebfbf6a169",
+    "results/E912/v1/qualification/driver/B_failed/pipeline_summary.json": "d698e23e675500b6029814325e6f56118e91714a0070f5d6b77aa4ad76165d99",
+    "results/E912/v1/qualification/driver/deadline/pipeline_start.json": "3f68c3104ad564f96b4b7a51212c90e02a5389999e6aeff2004109d52302a10b",
+    "results/E912/v1/qualification/driver/deadline/pipeline_summary.json": "ff25bd7f02e6d574207462118906841f87d23fec6539c381db81c1dea4656e0e",
+    "results/E912/v1/qualification/driver/good/A/graph_SHA256.bin": "d2805abbf99f04da81e8493e8e3408e95346e30520c5489ed13aad7af17087d4",
+    "results/E912/v1/qualification/driver/good/A/result.json": "dc267d2628978e0936a31244788463ee074d9863cdb292cd871641d40a7ee023",
+    "results/E912/v1/qualification/driver/good/A/scores.bin": "96dee80e617506ced2963b2b07ac7d4b83ec9a6b23b3ee48cb8472604d438499",
+    "results/E912/v1/qualification/driver/good/A/start.json": "eb6ea85a0ebc46463370eb7c48f610215023f3fa21d4813a709f8881f56550b5",
+    "results/E912/v1/qualification/driver/good/A_child_launch.json": "e0fa8880efb84d62ae3a516d933785f3f20264ef9594a7bfe8ad2d473863cdc0",
+    "results/E912/v1/qualification/driver/good/A_child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/driver/good/A_child_stdout.bin": "30bae09501e97929271362c7cbeecb29c776870888a9759cc3fb51e21b43a4c2",
+    "results/E912/v1/qualification/driver/good/A_child_supervisor.json": "07ed71bba275eb8fb5d720dbbda3d82fbacb3db539c7663a63caa4f926261ff3",
+    "results/E912/v1/qualification/driver/good/B/graph_SHA256.bin": "d2805abbf99f04da81e8493e8e3408e95346e30520c5489ed13aad7af17087d4",
+    "results/E912/v1/qualification/driver/good/B/result.json": "fd1da8133f699679cdb2c7749f96c54d2f137c0750242689d5a7f18ff3f8ef23",
+    "results/E912/v1/qualification/driver/good/B/scores.bin": "96dee80e617506ced2963b2b07ac7d4b83ec9a6b23b3ee48cb8472604d438499",
+    "results/E912/v1/qualification/driver/good/B/start.json": "0f27a2919c9f81c846c810a1db31a31cf6e643d02255ed50b26596d30fd5c717",
+    "results/E912/v1/qualification/driver/good/B_child_launch.json": "72ead72b74fb8efe428a9898d2ac17276e57692bdd88c202db2477b9be5aa6f3",
+    "results/E912/v1/qualification/driver/good/B_child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/driver/good/B_child_stdout.bin": "30bae09501e97929271362c7cbeecb29c776870888a9759cc3fb51e21b43a4c2",
+    "results/E912/v1/qualification/driver/good/B_child_supervisor.json": "3d3fe9fc7eef9406fd4f78d12d8184c62e80a08e41e0690cbe0986290725c98f",
+    "results/E912/v1/qualification/driver/good/pipeline_start.json": "429406f1d70fb487786f9e141937aa9e984bbc71cb159de7c4b958b326616d86",
+    "results/E912/v1/qualification/driver/good/pipeline_summary.json": "30b1353a3b19df2e76cdbf9496c69ffeef2fd0021ed716366597220e51a2a083",
+    "results/E912/v1/qualification/driver/missing_result/A/graph_SHA256.bin": "d2805abbf99f04da81e8493e8e3408e95346e30520c5489ed13aad7af17087d4",
+    "results/E912/v1/qualification/driver/missing_result/A/preserved_original_result.json": "4e4fb76761c0041a2329580056848aa798a8a714eac5709e01c7af806c0bca37",
+    "results/E912/v1/qualification/driver/missing_result/A/scores.bin": "96dee80e617506ced2963b2b07ac7d4b83ec9a6b23b3ee48cb8472604d438499",
+    "results/E912/v1/qualification/driver/missing_result/A/start.json": "54e176e0405e2ea9b381f829c98080cb27485b9c43c1f0ab160b74dec3cb4182",
+    "results/E912/v1/qualification/driver/missing_result/A_child_launch.json": "3bd4faed58eb334154ffa2ffc866b4a0540481889015c34a9e3dedba66ed003c",
+    "results/E912/v1/qualification/driver/missing_result/A_child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/driver/missing_result/A_child_stdout.bin": "30bae09501e97929271362c7cbeecb29c776870888a9759cc3fb51e21b43a4c2",
+    "results/E912/v1/qualification/driver/missing_result/A_child_supervisor.json": "dce36e9967f1c2fc9495c5281f03bdf13dde61f6b8088b7bf4869fb39aef97df",
+    "results/E912/v1/qualification/driver/missing_result/pipeline_start.json": "6211cfacb66983bc2d0a6fdbdfeb2adbbcfbfc5a90e0aa4fe2653b9c7128ae8b",
+    "results/E912/v1/qualification/driver/missing_result/pipeline_summary.json": "ca4f8bb4d43369210c7660037c65c60a795a056220dcf055f5b1d027cddcb701",
+    "results/E912/v1/qualification/fresh_A/graph_SHA256.bin": "d2805abbf99f04da81e8493e8e3408e95346e30520c5489ed13aad7af17087d4",
+    "results/E912/v1/qualification/fresh_A/result.json": "49cd241cfd6fe1221908fa80e835bd1f284abba4b60075d469057ed5e0efdfa3",
+    "results/E912/v1/qualification/fresh_A/scores.bin": "96dee80e617506ced2963b2b07ac7d4b83ec9a6b23b3ee48cb8472604d438499",
+    "results/E912/v1/qualification/fresh_A/start.json": "b0d097b648942ee6b2a6930ec10ec229c0e02107ed5d411794797f4f234f77f9",
+    "results/E912/v1/qualification/fresh_A_child_launch.json": "35e04596b11a4e36c5497c4ffc371e9e5da21d73788cd04d4f379ff005e05c0d",
+    "results/E912/v1/qualification/fresh_A_child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/fresh_A_child_stdout.bin": "30bae09501e97929271362c7cbeecb29c776870888a9759cc3fb51e21b43a4c2",
+    "results/E912/v1/qualification/fresh_A_terminal.json": "e65c5a211f1f8f6001cd819bb7b0f31838a7c45bfb8002113808cac620690ac0",
+    "results/E912/v1/qualification/fresh_B/graph_SHA256.bin": "d2805abbf99f04da81e8493e8e3408e95346e30520c5489ed13aad7af17087d4",
+    "results/E912/v1/qualification/fresh_B/result.json": "dbfe9bf2c125ea7e3008a9a02703137880e6e3e2eeadbed078635b9b3d066230",
+    "results/E912/v1/qualification/fresh_B/scores.bin": "96dee80e617506ced2963b2b07ac7d4b83ec9a6b23b3ee48cb8472604d438499",
+    "results/E912/v1/qualification/fresh_B/start.json": "df6fb5f3dc3b3ee4dc5df3ead4cc6bc798a4b9da54a276c217d2092730ab4d82",
+    "results/E912/v1/qualification/fresh_B_child_launch.json": "91461351a55229f180006b600499dd8123d59a3aaa36dab0feeb4a5217546fdc",
+    "results/E912/v1/qualification/fresh_B_child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/qualification/fresh_B_child_stdout.bin": "30bae09501e97929271362c7cbeecb29c776870888a9759cc3fb51e21b43a4c2",
+    "results/E912/v1/qualification/fresh_B_terminal.json": "43be8ace170c65376471714ee11c4b1ce704491eebb8a3053722f946fb158ffa",
+    "results/E912/v1/run/A/graph_SHA256.bin": "fb57cdca10a529fc980de5838ac8b94c552e374ebde2a6e51e5f9608e41e5bea",
+    "results/E912/v1/run/A/result.json": "36d9fa0102c0d8ce7811d697df11fc729308ed13a92fac5f7e0285244bf52c51",
+    "results/E912/v1/run/A/scores.bin": "1df3ac7691062c9f143f89ef0907ffebfb81c37902d05b931278ffd078b865af",
+    "results/E912/v1/run/A/start.json": "c88a5a83a01b23266e3eb1016be9bb062af06a40bb23d98d7cb4dba9b16c597c",
+    "results/E912/v1/run/A_child_launch.json": "0dd31b23ab22b9fdcf0eab74048dedd464f22cbd0a5c572c5288c1c94cfe0d0a",
+    "results/E912/v1/run/A_child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/run/A_child_stdout.bin": "30bae09501e97929271362c7cbeecb29c776870888a9759cc3fb51e21b43a4c2",
+    "results/E912/v1/run/A_child_supervisor.json": "c8a9b0c38b387fe8da17208e1abb0b7a7c54b0954c58a42a0d8086214d4cf51f",
+    "results/E912/v1/run/B/graph_SHA256.bin": "fb57cdca10a529fc980de5838ac8b94c552e374ebde2a6e51e5f9608e41e5bea",
+    "results/E912/v1/run/B/result.json": "2223f58463c990e643d703bddd1443b36621b6f67be0375ccac29d1c4ad33bd6",
+    "results/E912/v1/run/B/scores.bin": "1df3ac7691062c9f143f89ef0907ffebfb81c37902d05b931278ffd078b865af",
+    "results/E912/v1/run/B/start.json": "e73dd0214bcf26ac0a29fdff81ad6b944fc676c2ef0db6c6d7bd969eba9a6b22",
+    "results/E912/v1/run/B_child_launch.json": "2ccf8de097cb6165e6afe6ac2a095fe5bbb01914167241d6f99bd947605c0ea5",
+    "results/E912/v1/run/B_child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E912/v1/run/B_child_stdout.bin": "30bae09501e97929271362c7cbeecb29c776870888a9759cc3fb51e21b43a4c2",
+    "results/E912/v1/run/B_child_supervisor.json": "8a21085e8dd2cd269ffa9cd24a909e70390d91d4a4818b9d79ab7651bf12d4ea",
+    "results/E912/v1/run/pipeline_start.json": "c61f79c630ded5139e8546d77ca1edd0d6b2cc7e5d7dd2d18862ff75b91695b3",
+    "results/E912/v1/run/pipeline_summary.json": "ec3b5f3be960ea2e3fed721382ff5dbecc3ce25772567429b2c971b26a29184e",
+    "tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "tools/E844_io.py": "7834f458fdb92d078b1ad421e5942ecd79319683946e6ca56e68beb8d21c0e55",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "tools/E912_audit.py": "68212c465c61bf8fde38efb9be9edd5f274179580390229154ced143d0df7f38",
+    "tools/E912_connector.py": "cd20813b6fded8320f0c932d1e9a40bb7964912989df97211bad88dea9d6814f",
+    "tools/E912_connector_reference.py": "448d81e65ac5060cf05ade66a0743328ce71d21b2303df7087955d9a28b5baaf",
+    "tools/E912_io.py": "8abaa6fda9f23f2905fa7c95fe6e1822727292500281b61237e7f0f0b43d5d28",
+    "tools/E912_process.py": "e5bb9da1deb9d8c2789692dcfc576e2174e8d50a6d680bb7d76406d267d8e335",
+    "tools/E912_summary.py": "da2e046a45e9d6c50acd858e6b6a53966273007d3b21017c8cfe0e75859f2d1e",
+    "tools/E912_summary_reference.py": "4c961d535573902df7fc66fa04f80dd84ef25b85d0f24dba09c18bd3fa095916",
+    "tools/E912_worker.py": "89778788ee36554a86e040eb9b615dde02b15dde2a447125e5b2d3fcab417b21",
+    "tools/final_E912.py": "2cb7e3215ce9afeb3dceee6f0df535f2435b51c4a5d03bc5ebb3cadd4e569058",
+    "tools/freeze_E912.py": "87cd1047e7d6a1f951c6c72e3515e5feede1ab7aa08550e5fc9c5dc89184ec62",
+    "tools/issue_E912_launch_permit.py": "82d272b1c56a9c9d49c1e54cd2a2fb518e6ae6f1e6b7678bdd27894bb5e4d09d",
+    "tools/prepare_frozen_scope_stage_OP_v2.py": "05e5bc7477dd6c88e82553fe055d2b2b5f92605544af1c063857aa14c0d7f5da",
+    "tools/project_stream_hash_OP.py": "da93db5f93b483e9af1ddd18841195398534b65a1b4314dc73e4b8e2686f826f",
+    "tools/qualify_E912.py": "36f36245047ecbdb6a797e06b3bd0ef683614574219b519241e8941e4c196f92",
+    "tools/qualify_E912_process.py": "15268279073744e39cfe2feec4fa03a4dd968f82f6abf906887bb5e6a8292424",
+    "tools/register_E912.py": "9b4019deff3913f66e67572c68cf1b350aa3a0f640adae58e418ae7d9b0303dd",
+    "tools/research_checkpoint_helpers_scoped_v6_stream.py": "6033ed9a71960e82f36c7fd9eb4acf61298c8314b5918ae0adf59fa96917700a",
+    "tools/run_E912.py": "ed013a0c50c6dcaa010123ae59ef28171f1286f0039d0cd8a3e0b5a93cb13e20",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "tools/stage_completed_scope_OP_v5_stream.py": "a2db319832665cf5a4c1617ff391d8bebb423e8e987de3bc4844f69461bde946"
+  },
+  "all_owned_children_ended": true,
+  "no_real_source_historical_native_or_model_access": true,
+  "H012_real_writing_untested": true,
+  "original_final_once": true,
+  "P0": "PASS_SCOPED_PROVENANCE",
+  "P1": "ENDPOINT_BOUND_SHORTCUT_FAILS_IN_ALL_FIXED_CONDITIONS",
+  "prediction_pass": true,
+  "analysis": {
+    "width": 4,
+    "height": 4,
+    "masks": 65536,
+    "conditions": [
+      {
+        "condition": [
+          2,
+          4
+        ],
+        "edge_counts": {
+          "increase": 5194,
+          "decrease": 1226,
+          "equal": 517868
+        },
+        "first_decrease": {
+          "A": 1367,
+          "bit": 5,
+          "B": 1399,
+          "A_score": 1,
+          "B_score": 0
+        },
+        "completion_support": [
+          {
+            "score": 0,
+            "count": 64800,
+            "first_mask": 0
+          },
+          {
+            "score": 1,
+            "count": 736,
+            "first_mask": 1367
+          }
+        ],
+        "minimum": 0,
+        "maximum": 1,
+        "first_maximum_mask": 1367,
+        "empty_score": 0,
+        "full_score": 0,
+        "endpoint_shortcut_fails": true
+      },
+      {
+        "condition": [
+          2,
+          8
+        ],
+        "edge_counts": {
+          "increase": 5454,
+          "decrease": 1486,
+          "equal": 517348
+        },
+        "first_decrease": {
+          "A": 1367,
+          "bit": 5,
+          "B": 1399,
+          "A_score": 1,
+          "B_score": 0
+        },
+        "completion_support": [
+          {
+            "score": 0,
+            "count": 64736,
+            "first_mask": 0
+          },
+          {
+            "score": 1,
+            "count": 800,
+            "first_mask": 1367
+          }
+        ],
+        "minimum": 0,
+        "maximum": 1,
+        "first_maximum_mask": 1367,
+        "empty_score": 0,
+        "full_score": 0,
+        "endpoint_shortcut_fails": true
+      },
+      {
+        "condition": [
+          3,
+          4
+        ],
+        "edge_counts": {
+          "increase": 608,
+          "decrease": 164,
+          "equal": 523516
+        },
+        "first_decrease": {
+          "A": 21847,
+          "bit": 5,
+          "B": 21879,
+          "A_score": 1,
+          "B_score": 0
+        },
+        "completion_support": [
+          {
+            "score": 0,
+            "count": 65471,
+            "first_mask": 0
+          },
+          {
+            "score": 1,
+            "count": 65,
+            "first_mask": 21847
+          }
+        ],
+        "minimum": 0,
+        "maximum": 1,
+        "first_maximum_mask": 21847,
+        "empty_score": 0,
+        "full_score": 0,
+        "endpoint_shortcut_fails": true
+      },
+      {
+        "condition": [
+          3,
+          8
+        ],
+        "edge_counts": {
+          "increase": 676,
+          "decrease": 228,
+          "equal": 523384
+        },
+        "first_decrease": {
+          "A": 21847,
+          "bit": 5,
+          "B": 21879,
+          "A_score": 1,
+          "B_score": 0
+        },
+        "completion_support": [
+          {
+            "score": 0,
+            "count": 65459,
+            "first_mask": 0
+          },
+          {
+            "score": 1,
+            "count": 77,
+            "first_mask": 21847
+          }
+        ],
+        "minimum": 0,
+        "maximum": 1,
+        "first_maximum_mask": 21847,
+        "empty_score": 0,
+        "full_score": 0,
+        "endpoint_shortcut_fails": true
+      }
+    ],
+    "primary_prediction_pass": true
+  },
+  "witnesses": [
+    {
+      "condition": [
+        2,
+        4
+      ],
+      "decrease": {
+        "A": 1367,
+        "A_graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                8
+              ],
+              [
+                6,
+                10
+              ]
+            ]
+          ]
+        ],
+        "A_mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "A_score": 1,
+        "B": 1399,
+        "B_graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                5,
+                6,
+                8,
+                10
+              ]
+            ]
+          ],
+          [
+            1,
+            0,
+            3,
+            []
+          ]
+        ],
+        "B_mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "B_score": 0,
+        "bit": 5
+      },
+      "maximum": {
+        "graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                8
+              ],
+              [
+                6,
+                10
+              ]
+            ]
+          ]
+        ],
+        "mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mask_index": 1367,
+        "score": 1
+      }
+    },
+    {
+      "condition": [
+        2,
+        8
+      ],
+      "decrease": {
+        "A": 1367,
+        "A_graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                8
+              ],
+              [
+                6,
+                10
+              ]
+            ]
+          ]
+        ],
+        "A_mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "A_score": 1,
+        "B": 1399,
+        "B_graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                5,
+                6,
+                8,
+                10
+              ]
+            ]
+          ],
+          [
+            1,
+            0,
+            3,
+            []
+          ]
+        ],
+        "B_mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "B_score": 0,
+        "bit": 5
+      },
+      "maximum": {
+        "graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                8
+              ],
+              [
+                6,
+                10
+              ]
+            ]
+          ]
+        ],
+        "mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "mask_index": 1367,
+        "score": 1
+      }
+    },
+    {
+      "condition": [
+        3,
+        4
+      ],
+      "decrease": {
+        "A": 21847,
+        "A_graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                8,
+                12
+              ],
+              [
+                6,
+                10,
+                14
+              ]
+            ]
+          ]
+        ],
+        "A_mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "A_score": 1,
+        "B": 21879,
+        "B_graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                5,
+                6,
+                8,
+                10,
+                12,
+                14
+              ]
+            ]
+          ]
+        ],
+        "B_mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "B_score": 0,
+        "bit": 5
+      },
+      "maximum": {
+        "graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                8,
+                12
+              ],
+              [
+                6,
+                10,
+                14
+              ]
+            ]
+          ]
+        ],
+        "mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "mask_index": 21847,
+        "score": 1
+      }
+    },
+    {
+      "condition": [
+        3,
+        8
+      ],
+      "decrease": {
+        "A": 21847,
+        "A_graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                8,
+                12
+              ],
+              [
+                6,
+                10,
+                14
+              ]
+            ]
+          ]
+        ],
+        "A_mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "A_score": 1,
+        "B": 21879,
+        "B_graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                5,
+                6,
+                8,
+                10,
+                12,
+                14
+              ]
+            ]
+          ]
+        ],
+        "B_mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "B_score": 0,
+        "bit": 5
+      },
+      "maximum": {
+        "graph": [
+          [
+            0,
+            0,
+            3,
+            [
+              [
+                4,
+                8,
+                12
+              ],
+              [
+                6,
+                10,
+                14
+              ]
+            ]
+          ]
+        ],
+        "mask": [
+          [
+            1,
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            1,
+            0,
+            1,
+            0
+          ]
+        ],
+        "mask_index": 21847,
+        "score": 1
+      }
+    }
+  ],
+  "process": {
+    "ready": true,
+    "all_owned_children_ended": true,
+    "started_roles": [
+      "A",
+      "B"
+    ],
+    "seconds": 15.591830699937418
+  },
+  "independently_equal_score_values": 262144,
+  "independently_equal_per_mask_graph_fingerprints": 65536,
+  "direct_reference_reconstructed_counterexamples_and_maximum_witnesses": true
+}

@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "all_cases": 63145,
+  "cap_controls": 18,
+  "reason_counts": {
+    "NO_PATH": 2640,
+    "UNIQUE_ROUTE": 10294,
+    "SEQUENCE_AMBIGUITY": 49402,
+    "PARTITION_AMBIGUITY": 601,
+    "BLANK": 208
+  },
+  "final_predictions": {
+    "Q1": "PASS",
+    "Q2": "PASS",
+    "Q3": "PASS",
+    "Q4": "PASS"
+  },
+  "seconds": 54.54670889995759,
+  "independent_edge_subset_chain_oracle": true,
+  "no_production_solver_import": true,
+  "synthetic_only": true
+}

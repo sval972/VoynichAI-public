@@ -1,0 +1,53 @@
+{
+  "frozen_utc": "2026-10-13T03:03:02.520003+00:00",
+  "bindings": {
+    "experiments/E496_KNOWN_PARTIAL_KEY_DICTIONARY_GATE_PROTOCOL.md": "0f2afa689b66b6eb52be624334694eae6e292fcbb7cdd8d74edcb803103d1cfb",
+    "src/statistics/partial_dictionary_relaxation.py": "4dc9e5b86f8e28231a1fb8ce85a433b2eef955556ba11c8532103713137b6201",
+    "tests/test_partial_dictionary_relaxation.py": "16a00e082436f492550d007623d64709c2e17cf7865c2fbecc1bfee96829e2f1",
+    "tools/E496_independent_relaxed_match.py": "d41f7550acd9a4264be647b08500855113bfaf2c7bcf69f80ba6e7dab099b9b8",
+    "tools/register_E496_partial_gate.py": "eec746ae444b2778e23f19dfa8915c316553d547472b160a75e516718c7f1680",
+    "tools/run_E496_partial_gate.py": "3ac96052e10a1f1c6192c1ad10286966f2226ef9a5b82247c9182e5a0b686b8d",
+    "tools/verify_E496_partial_gate.py": "7a08c7fdb1f0e80dfd6710ef16359467532d05c1963c120ed1d0de8ea46b4510",
+    "results/E495/v1/finite_cases.json": "2a73888e91517915536569ed10c56c4ada9e07c82ce8ca9ffc03265416c140c1",
+    "data/metadata/E495_preregistration.json": "f3d7d0b6a6292084a6e0f1226038b54791211a9d5f546e63604f7f216c6f7692",
+    "results/E492/retention_validation.json": "6d1fbc034734ff27b2fac224c4969bbad01c61302e18485aa23aa3e2fe9896aa",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E468/v1/document_058.json.gz": "194c1df09cbaa1b8f49d7f134b11605b6ef1c9a343ecd17756341de03ae02e95",
+    "results/E468/v1/document_161.json.gz": "113b174b083ee74aceb4ea6545f9e86971ecb5c4d353a8081ef0113f3c931ec3",
+    "results/E468/v1/document_353.json.gz": "18461d0da00af408a0cea362d32fe3447a4af9b67cdd4a4a345944e29b99ab96",
+    "results/E468/v1/document_356.json.gz": "7865d441244fa11d658556cd9dadfe24503695fed051e3333e1ad13892e3a8bf",
+    "results/E492/v1/case_00.json": "e3bcf754da1b4250d090b303a1ac601fe7f21210cda26eea1bf94c6621a5c762",
+    "results/E492/v1/case_01.json": "dd5059fd1c45b063506cd3b8740d9570e07b5489ca79597c3ed626cd1409746f",
+    "results/E492/v1/case_02.json": "f72afb2d33ef984c704693ce7c5719f88ec06617bfa0c96a450eb564db1ea53e",
+    "results/E492/v1/case_03.json": "cc437db107deb7c12970e7f894f830dab5d47736cd66ae6588c29e55c280db2b",
+    "results/E492/v1/case_04.json": "9631ea312f8b7362367a0ee08117df942b7643db3848c1a57e6f2276142d8d1c",
+    "results/E492/v1/case_05.json": "90827a64ba08eacc9ec967e73118a4add29cf139fb255d74d2f92034766ff3b9",
+    "results/E492/v1/case_06.json": "ef948a8cf6c47fabfb26b406ed044fe431d4a1bbe33937b2b91eeb92fdd89712",
+    "results/E492/v1/case_07.json": "e030f3c49979e831d099e2688d93a4c4e720aa876dcbef7399d93ed42b5cd1e7",
+    "results/E492/v1/case_08.json": "2161cd129905715f51ae444f17ef9a8117ed957b5abaf827c1930ab16218604a",
+    "results/E492/v1/case_09.json": "6b0f8f7aad17dec6f590dc48dd9615dd741749e8636b8563cf0c4233dfa20866",
+    "results/E492/v1/case_10.json": "02f708b7aa19ba1385b6be5721874d49260106aebfb9a44e9d8981119a5e4c3b",
+    "results/E492/v1/case_11.json": "bbe1442eeeec65eee234e88eb7f0202affc5cdc116593fce0848350a9cf2356f"
+  },
+  "cohort": [
+    {
+      "name": "udhr-san.txt",
+      "path": "results/E468/v1/document_058.json.gz"
+    },
+    {
+      "name": "udhr-nep.txt",
+      "path": "results/E468/v1/document_161.json.gz"
+    },
+    {
+      "name": "udhr-hin.txt",
+      "path": "results/E468/v1/document_353.json.gz"
+    },
+    {
+      "name": "udhr-mar.txt",
+      "path": "results/E468/v1/document_356.json.gz"
+    }
+  ],
+  "maximum_expansion": 16,
+  "expected_prior_keys": 768,
+  "maximum_seconds": 300
+}

@@ -1,0 +1,11 @@
+{
+  "status": "pass_execution",
+  "key_identities": 82,
+  "orders": 3,
+  "word_slot_allocations": 175644,
+  "differing_slot_rows": 2870,
+  "equal_event_length_wrong_candidates": [],
+  "exploratory_outcome_informed": true,
+  "original_scores_unchanged": true,
+  "body_seconds": 6.399302100064233
+}

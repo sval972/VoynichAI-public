@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "verifier_sha256": "b628876ce43aee5254d9e08a30fa8acc21f8fdccb1b7a0d5e7d145fc64698c68",
+  "prior_unique_hash_checks": 5836,
+  "line_string_raw_span_checks": 115,
+  "decoded_codepoints": 2129,
+  "tests": 10,
+  "visual_crops": 5,
+  "parser_independence": "Separate DOM traversal shares Expat engine; byte span and fixture checks separate",
+  "gates_changed": []
+}

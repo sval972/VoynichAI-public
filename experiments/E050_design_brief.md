@@ -1,0 +1,9 @@
+# E050 design brief - Certified whole-token exception lower bounds
+
+E049 rejects perfect global ordering but does not measure how many words a noisy variant must exempt. A bounded follow-up can strengthen its lower bound without choosing a language or optimizing a convenient rank order.
+
+Use the exact E049 occurrence cohort and four fixed configurations. Every individually impossible token must be an exception. Among individually feasible tokens, two words that demand opposite orders for a pair of units cannot both remain unchanged. Construct a deterministically chosen collection of occurrence-disjoint contradictory pairs. Each pair requires at least one additional whole-token exception. The sum of individual failures plus paired contradictions is a rigorous lower bound on exceptional tokens for every total alphabet order.
+
+Freeze the pair-generation, ordering and tie rules before counts. Preserve literal witnesses, full precedence evidence, every chosen pair and its source coordinates, and all unpaired cases. No arbitrary tolerance will be declared acceptable. The bound concerns exempted or altered whole words, not symbol-edit distance, transcription-error prevalence or an optimal minimum. A greedy packing may be loose and representation/label dependent; do not claim optimality. Known synthetic sorted and noisy-sorted corpora must establish that lower bounds never exceed a feasible correction count. Independent certificate verification is essential; no holdout or foreign-language data is needed.
+
+Choose a modest deterministic packing rather than a broad optimization search. If the bound is substantial, close exact/low-exception global sorting and return to order-invariant repetition under explicit length conditioning, subject to a separate design and reference-data readiness review. Do not reinterpret this as rejecting arbitrary anagrams or Hebrew.

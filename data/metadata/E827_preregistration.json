@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-19T03:22:07.127233+00:00",
+  "before_implementation_or_actual_source_parse": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "source_bytes": 67216752,
+  "source_pages": 105,
+  "selected_PDF_pages": [
+    16,
+    31
+  ],
+  "existing_render_DPI": 216,
+  "absolute_float_tolerance": 1e-06,
+  "no_new_pixel_array_or_view": true,
+  "bindings": {
+    "experiments/E827_WILLIS_SOURCE_SAMPLING_PROTOCOL.md": "69a6e3ca86e7619c6c920a55a7d31dad8731cf5402484616c8cd1969a7649707",
+    "logs/source_history_lookups/E827_sampling_v1.json": "ce9179e5d46ca18596c988089a30a7c38861bd9c7f8c2cc99cc622a22e641a20",
+    "logs/source_history_lookups/E827_manual_history_v1.json": "42e09de0cdff7999910b170ef2a3972a531581195f7c28591f7c67eec086bb36",
+    "tools/prepare_E827_registration.py": "6e89f4bd6b79e4d3612f42170d97d17583c06b8786f4d5910b6ea1cc9883cd3f",
+    "results/E820/v1/geometry_audit.json": "d0361783a6814000e3d10a0c370bd7b065275a00f68372874d8a1a647be5ca2b",
+    "results/E824/v1/geometry_audit.json": "2ade463c1e1413f837bc59be647f9022ffddb86ac5fa49516f379f5899478c42",
+    "results/E826/v1/observations/16_observation.json": "73f8778340f39587c22f70785626c79e68c95fe9e55017df1c194df379f46219",
+    "results/E826/v1/observations/31_observation.json": "c370089e63e87cbf8d496bdb6ed5fc157a123b1539aaae88d32cd62ed6ea4208",
+    "results/E826/v1/independent_audit.json": "fdf4f3aba20e4f4408d8ebeda8a81dd1a45ca8f092d3a0c0ec118e7faba91e28",
+    "results/E826/report_artifact_manifest.json": "0c7315c384900b482b5fa84c31a784fe89aaaa7c9af9685f3e69c097940d3670",
+    "data/metadata/E826_exposure_log.json": "ca056bf607aae0e22faa2faf67fd5d6720790b720631cc346fabe2d4c45c4552",
+    "reports/E825_WILLIS_LOCAL_CARRIER_GRAPH_REPORT.md": "c2400602ff8b22b84d3fd7de83e75bbb8c32193bd22f32074e85e32fb9508c86",
+    "reports/E826_WILLIS_PRINTED_FORM_IDENTIFICATION_REPORT.md": "c11b4a0238b5c1780cb62146f5b55128b65a6efc701bacae6bdde22a06d07171"
+  }
+}

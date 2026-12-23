@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "verifier_sha256": "539c559b2a5f5003a45b60d43184a30243792f8ba22e3a3fd82f3a0a30518a68",
+  "fixtures": 32,
+  "sourcefree_canonical_model_cases": 381,
+  "sourcefree_distinct_outputs": 152821,
+  "sourcefree_action_paths": 152821,
+  "original_records": 63226,
+  "eligible_records": 59158,
+  "original_event_checks": 231092,
+  "independently_fitted_models": 15,
+  "exact_held_page_probability_fractions": 177474,
+  "all_original_references_folds_counts_probabilities_metrics_and_predictions_exact": true,
+  "conditional_on_supplied_editorial_expansion": true,
+  "no_native_or_decipherment_claim": true,
+  "prior_unique_hash_checks": 33074,
+  "seconds": 64.25870120000036
+}

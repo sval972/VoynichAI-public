@@ -1,0 +1,13 @@
+# E252 — A nonsemantic control with adjacency and an abrupt similarity boundary
+
+2026-10-04. Register before constructing experiment outputs. Measurement-specific followup to LR016, not a replication of its corpus, rank, preprocessing or statistical procedure. E224 concerned population frequency drift; this asks a separate bag-of-terms/SVD measurement question.
+
+No native, natural-language corpus, CAL/FINAL, images, seeds or external generator. Eight labelled documents: indices0..3 contain opaque terms[a,a,a,a,b,b,c], indices4..7 [d,d,d,e,e,f]. Their rule is to repeat two arbitrary templates four times, then stop. Terms have no assigned meanings; a template switch is allowed explicitly, with no historical plausibility claim. Preserve packet arrays and a second version reversing order inside each document. Vocabulary abcdef has all six columns.
+
+Freeze TF, TFIDF=x*ln(8/df), LE=ln(1+x)*(1+sum(p ln p)/ln8), SVD ranks1,2,6. No stopwords or tuning. Relative zero norm cutoff1e-12; numerical check tolerance1e-10. Rank2 and full spaces must yield within-template cosine1 and between-template0. Rank1 discards the smaller-norm second template; zero-vector cosines must be unavailable, never filled with a favorable number. Arbitrary vocabulary-column reversal and within-document term reversal must preserve the rank2/full pairwise cosines.
+
+Exact null: all70 binary template sequences with four A/four B equally likely, each representing4!*4!=576of8!labelled document permutations. Statistic numberofequaladjacentlabels/7. Registered predictions: observed6/7, null mean3/7, one-sided inclusive tail probability1/35; soletemplateboundary cosine0 vs within1 in every rank2/full weighting. This is a deliberate counterexample, not estimated false-positive rate for unknown generators, a proof all semantic tests fail or a native p-value. Eight labelled documents are not independent semantic texts.
+
+Production enumerates70templatepatterns and SVD coordinates; independent audit enumerates all40320labelled document orders and direct dot products, plus symmetric Gram eigendecomposition for all three weights/ranks. Independently rebuild TFIDF/LE literal formulas. Check all six rank2/full matrices, all rank1 zero refusals, packet/count/invariance fields, spectrum and exact null. Retain three predicted gates plus integrity gates regardless of failure. Fifteen source-free tests before freeze and audit.
+
+Expected CPU<1minute primary/<2minutes audit, <10MBdisk/~200MBRAM, phasecap20minutes. Storageguard on actual base runtime; stop physical faults. Register localcommit/hashes before outputs; plain-language report, seal/localcommit. No GPU/Azure/reset/contact/publication. Continue allowance goal~5%remaining.

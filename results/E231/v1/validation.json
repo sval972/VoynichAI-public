@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "b59a1b40432106740778965c93c3b9389abad7fca4e70c41a364591bbe0cab39",
+  "fixtures": 63,
+  "all_E229_literal_qualified_fields_searches_exact": true,
+  "independent_literal_compilation_structure": true,
+  "production_constructor_inspected_not_scoring_or_search_called": true,
+  "K23_reference_uses_qualified_sparse_graph": true,
+  "all64identity16mapped_source_fields_exact": true,
+  "prior_unique_hash_checks": 20646,
+  "seconds": 48.63168420000147
+}

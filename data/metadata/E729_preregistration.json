@@ -1,0 +1,42 @@
+{
+  "utc": "2026-10-16T17:14:17.663862+00:00",
+  "before_new_source_GETs": true,
+  "bindings": {
+    "experiments/E729_PINNED_UNIT_MAPPING_PROTOCOL.md": "89cfe1f57ecfaa32045b455a0ccee2e55675b9d5f45d46081e61d8833a7be8ed",
+    "tools/register_E729_mapping.py": "07a2c95b782d69dfaa1a17f185ab030091abb9f43fb3d389618f38d0009fc560",
+    "tools/commit_E729_registration.py": "f45bd0cf8ede05f4ba1002e3c5ff82c6f283df5d138abd454e2b9df5e7677284",
+    "data/raw/external_methods/E728/02_body.bin": "71f2230bbb93843e8e9fbf894a2d156889b7350c288a552a796cd0211ec84efc",
+    "data/metadata/E728_commit_identity_freeze.json": "ff9a51f93c01ff481bd15daa3e194625c3b10a5de3f04b6e1fed1ff2ec5639c3",
+    "results/E728/report_artifact_manifest.json": "f6392009f71fd9559e41df721602059eafbc69aef4141c4c13d92fbccf645275"
+  },
+  "commit": "8da2f90bee3ce1c07505fa432fc3729e3f7e02ea",
+  "selected": [
+    {
+      "path": "vidyut-lipi/src/autogen_schemes.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5906ee3205b65fc58a0ba30d69618a4a561abd9e",
+      "size": 112218,
+      "url": "https://api.github.com/repos/ambuda-org/vidyut/git/blobs/5906ee3205b65fc58a0ba30d69618a4a561abd9e"
+    },
+    {
+      "path": "vidyut-lipi/src/scheme.rs",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "19e307e3b16f631f21c640a97f0b313debe9475a",
+      "size": 27282,
+      "url": "https://api.github.com/repos/ambuda-org/vidyut/git/blobs/19e307e3b16f631f21c640a97f0b313debe9475a"
+    },
+    {
+      "path": "bindings-python/LICENSE.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "91e61fd3c6bc14905792b649a88d095d71aebc9e",
+      "size": 1067,
+      "url": "https://api.github.com/repos/ambuda-org/vidyut/git/blobs/91e61fd3c6bc14905792b649a88d095d71aebc9e"
+    }
+  ],
+  "get_cap": 3,
+  "byte_cap": 524288,
+  "timeout_seconds": 45
+}

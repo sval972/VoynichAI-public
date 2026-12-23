@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T20:58:33.837950+00:00",
+  "reference_strings_reconstructed": 20128,
+  "token_occurrences_reconstructed": 69716,
+  "loci_reconstructed": 7834,
+  "folio_rows_reconstructed": 268,
+  "result_sha256": "a3628c2081014c284a33bf8ca63befaeb66906c413a21ff858ccb8fee9afc49d",
+  "verification_script_sha256": "0e24dbb6303efa514d18ed5ce80c5921477412a17b7bfda85fa0aba6d6e6ca11",
+  "checks": [
+    "E001\u2013E007 provenance/report artifacts preserved",
+    "Independent interval packing agrees with every saved reference-converter string",
+    "All policy tokens, atomic units and exact source spans reconstructed",
+    "All metrics independently reconstructed with rational arithmetic; E003 codepoint means and E007 coverage match",
+    "IT policies identical; main holdout rows excluded; all scientific tests pass"
+  ],
+  "test_output_sha256": "ae2faad7d8836a0f025b79124a81089f8f35d30d126eaec2be500e99f043c327"
+}

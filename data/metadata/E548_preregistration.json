@@ -1,0 +1,62 @@
+{
+  "frozen_utc": "2026-10-14T11:25:50.308929+00:00",
+  "bindings": {
+    "experiments/E548_FIXED_TRAIN_FRAME_AND_COORDINATE_VIEWS_PROTOCOL.md": "3f5d960552ebb0ffc52375c74d8116bf1fa09f93cdff3e5e062413508399eae7",
+    "tools/register_E548_views.py": "d3f2cdab1b9da82bf50a7484fb678887ea097bc8489cff32b2efb861c06546a6",
+    "tools/prepare_E548_full_view.py": "abc1a15eea3aacce6d49148dca101a5da96008f69f6bc11b6c2c1d0c466072ba",
+    "tools/prepare_E548_fixed_crops.py": "4b9e49082a53f7af01f59874881bc35948ce9d6c3c27faf16e079ad7c797e49a",
+    "results/E547/primary_source/primary_source_receipt.json": "b42fef8a81992f5180a003b2816e5d1c112ce395d7528a890eb48799077cd671",
+    "data/metadata/E547_preregistration.json": "1ce791a6e6dae7936f18cf4811c6631a039328d451de77d8703cf04e7eb6e46c",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "src/imaging/fixed_base_tiff.py": "7b97c016cc1d39e2b2ff575fbb1d1dd86810c8ec519756ab4112fa7fc0e85a58",
+    "src/imaging/exact_tiff_crop.py": "292cd56fe797d7373d5625ace4e50b5fa5f1466099c9901bf8553309b18e4672"
+  },
+  "primary_path": "data/images/E547/f1r_primary_original.jpg",
+  "primary_SHA256": "d02e73e9d81daa461d39beda0340b2acccadcd9db898605fc00b4f126e3e60bf",
+  "TRAIN_group": "f1",
+  "dimensions": [
+    2972,
+    3766
+  ],
+  "max_manual_views": 5,
+  "views": [
+    {
+      "identity": "FULL_PRIMARY",
+      "path": "data/images/E547/f1r_primary_original.jpg"
+    }
+  ],
+  "routes": [
+    {
+      "identity": "H_MINUS_Y",
+      "core": [
+        1131,
+        1651,
+        1235,
+        1724
+      ],
+      "context": [
+        923,
+        1578,
+        1443,
+        1797
+      ]
+    },
+    {
+      "identity": "UNFLIPPED_Y",
+      "core": [
+        1131,
+        2042,
+        1235,
+        2115
+      ],
+      "context": [
+        923,
+        1969,
+        1443,
+        2188
+      ]
+    }
+  ],
+  "display_scale": 4,
+  "manual_views_before_registration": 0
+}

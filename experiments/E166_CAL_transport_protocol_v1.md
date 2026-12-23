@@ -1,0 +1,23 @@
+# E166: Frozen external CAL documentary-source evaluation
+
+## Registration and source closure
+
+Freeze this protocol, all four verified E165 round800 arm weights, source qualification, frontend, decoders, scoring rules and acquisition route before any selected CAL XML or JPEG download/parse. No outcome-selected model: evaluate paired_1,mispaired_1,paired_4,mispaired_4. E159 already selected the two CAL documentary groups BnF héb.105/btv1b10539502v and héb.106/btv1b10539592k. Preserve original role/exposure ledger; append an E166-specific exposure record. These are exact metadata groups, not certified independent hands, historical text traditions or literature-pristine material; E099 paper figures remain incidental exposure. No author-test, external FINAL, unselected, or native final acquisition.
+
+## Exact acquisition and qualification
+
+Four exact original ZIP members (two XML/two JPEG) from the unchanged E159 central-directory entries. Eight logical HTTP range requests maximum; reserved response-body bound5,570,509bytes from entry compressed sizes, local names,30-byteheaders and boundedextra fields. Enforce8requests/6,000,000reservedbodybytes and normalTLS. Preserve all raw responses/headers/member bytes and checksums. Require exact206Content-Range, filename,flags,compression method, compressed/uncompressed length, EOF and CRC; no fullarchive, retry, source substitution or fallbackversion.
+
+Use unchanged E160 source-frame/whole-line eligibility/simplecontainedpolygon/time-feasibility/32pxRTL41-feature recipe. Source frame filenames, sourcepixelunits and dimensions must match; no Unicode cleanup, coordinate repair, witness merging, label correction or contour adjustment. Preserve exclusions/uncertainty/source byte spans. Qualification gate: both sources frame-ready and at least5readywholeline rows each. If gatefails, preserve acquisition/qualification failure and do not perform opportunistic transport on one surviving source. No lower gate or chosen substitute. Rawsource bytes5,388,223; expectedtotalnewartifacts under15MB.
+
+## Frozen inference and predictions
+
+Only after successful qualification, score every readyCALrow with its exact editorial target in bothgreedy/beam32/allfourarms, and one matched-time white-feature row peractualrow with an empty target. The white software control contains no pixels/glyphs and is not evidence about physical historical blank pages. Total16outputs perreadyrow. Keep cal01/cal02andreal/matchedwhite roles separate. Record source/target/prediction/edit counts/exactline/referenceCTCloss/exactselectedprobability/beam bounds. Freezeweightsbeforeacquisition; checkhashagainafterinference. No gradient, fitting, feature design or lexical searching is permitted on CAL.
+
+Primary strong transport: complete acquisition/qualification/evaluation and each paired_4beam sourceCER<=.50and strictlybelow corresponding mispaired_4source; paired_4bothdecoders empty on everymatchedwhite case. Preserve components independently. Secondary reading-cost transport: paired_4equal-source beamCER<=paired_1macro+.05. No model winner,threshold, feature,script,case or source selection after evaluation. Report allfourarms and exact errors evenifprimaryfails. Source qualification/counts belong to this frozen evaluation contract, not an exploratory CAL-statistics report. Any E166 transport pass leaves the E165 broader-background refusal failure unchanged; this source test cannot establish overall reader readiness.
+
+## Verification, limits and next action
+
+Beforeacquisition scientificfixtures for boundedmember/sourceframe/polygon/markup/CTC/features/beam/nonlinear scores. Independent binaryrange/localheader/CRC verification, separateDOM/span/rationalpolygon/scalarfeature checks, alloutputs/edit metrics/state-graphprobabilities/beam bounds, source-macro and predictions. Checkoldmodel/input hashes and priorseals; no primaryreading claim beforeverification. Physicalglyph/allograph/editorialfidelity/rights and realunknown-background gatesstayopen. Letter probability is not supported semantic reading or a Voynichlanguage.
+
+Networkcap300seconds aftercompleted source; qualificationcap180seconds aftercompleted source. Inferencecap900seconds aftercompletedexample; append-only output/progress every32outputs. Expected1–3minutes acquisition/qualification plus3–10minutes inference andsimilarverification; under15MB. Partialdata/computation endpoint remainsincomplete, no successfulrescue or resumedretuning. Notifyuserbeforelive. CPUonly; noGPU/Azure. Subsequentfrontendtraining designs useFITonly andneedfreshsourceevaluation; exposedCALwillnotbefitmaterialorpretendedfreshconfirmation. Native/externalFINALremainclosed.

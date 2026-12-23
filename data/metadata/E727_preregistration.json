@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-16T17:03:06.797582+00:00",
+  "before_implementation_and_new_outcomes": true,
+  "bindings": {
+    "experiments/E727_FINITE_LEXICAL_JUNCTION_PROTOCOL.md": "edc2f3a5db3933cbb3003a10c20fb503ea6eea2b6c531e69b3f2e115ab84e128",
+    "tools/register_E727_junction.py": "2d1ed90222ece712c1fb53cfdd48362dec3cd3b4561abbd6700ddcab379459ad",
+    "tools/commit_E727_registration.py": "da584127554ad29191bdbf65ffb8b918032e1fbf73c09da0d5814c3e5a0df6b0",
+    "reports/LR102_EXACT_JUNCTION_METHODS_REPORT.md": "fb2787cbbf6e3ed987340672483e80fd83fe23c6557eca56814010320429c130",
+    "results/LR102/report_artifact_manifest.json": "4b7d6f34974072922cf4347d37a069e71abb47bee33f6ecf607ee50fbf7deb31",
+    "results/LR102/v1/source_claims.json": "6d93ede6482a87219646c2293120b08c441b8ad3a59fcdd8686b44a09e67bb0a",
+    "literature/raw/LR102/tagger_author_v1.pdf": "47b849c99dd59dea87b0ba86db48bcbe37d08f7203d8a16ab2f772c790dedf55",
+    "results/E725/report_artifact_manifest.json": "69ab016f7d6fe098242788134b71e1eb79267858c4e705a5a982e97f4561ba07",
+    "results/E726/report_artifact_manifest.json": "2a616046bfeb0ae6148653b34558da8dc316ed7225da78d8f968b4b0ae0dd98b"
+  },
+  "grid_systems": 6,
+  "surfaces_per_system": 31,
+  "max_states": 10000,
+  "max_edges": 100000,
+  "normal_witness_cap": 16,
+  "large_length": 100,
+  "large_witness_cap": 3,
+  "CPU_seconds_cap": 600,
+  "output_bytes_cap": 67108864,
+  "no_corpus_or_new_source": true
+}

@@ -1,0 +1,12 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "completed_unique_cases": 128,
+  "source_cells": 256,
+  "unique_inputs": 128,
+  "complete_cases": 112,
+  "censored_cases": 16,
+  "positive_cases": 0,
+  "keys": 0,
+  "body_seconds": 427.5503992999438,
+  "no_translation": true
+}

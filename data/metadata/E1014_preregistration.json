@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-22T12:15:50.090128+00:00",
+  "primary_forecast": true,
+  "bindings": {
+    "experiments/E1014_CACHED_STROKE_CODE_LEAD_PROTOCOL.md": "91929d60b539b762d6a8a1c17a5b27d3a0bb501a6769e858d225b426028ca377",
+    "data/metadata/E1014_pinned_tree_history.json": "cc5a9346de8b68bd5963ba847d94b8e5ea14dfe162084ba07ef1d082b80cbcf4",
+    "results/E1005/v1/independent_audit.json": "f7942098f724fb73112f98716339e81fd94f5c5a6f8282dd5100449b7b006fe2",
+    "data/metadata/E1005_source_spec.json": "e24ecf256785c50daa3861fd1569dcc562c7de92d5be7bfd8966366e18904a99",
+    "data/metadata/E1005_exposure_log.json": "d32b05b66f956c1d73cc73dd8f77fe6e45cf9f96da627c3e8e12836819fe1dab",
+    "results/E1005/v1/run/A.json": "4d2d37b38c914ce2a6161e5149a099a94429ccffa0f3ef0a03e6509c30f76e42",
+    "results/E1005/v1/run/A_nodes.jsonl.gz": "1c6add6a463c720fd615174b7ed64fad8f9a6624f1739adb68f10c8e647d7077",
+    "results/E1005/v1/run/A_nodes_receipt.json": "969fa977ac0bb352340e545aef002c987c9596475bcea46436b57eec4f802495",
+    "results/E1005/v1/run/B.json": "187a396787b621322218f77cdab1cc0dabeb50a32b0f460f166231e1c5dc5d18",
+    "results/E1005/v1/run/B_nodes.jsonl.gz": "1c6add6a463c720fd615174b7ed64fad8f9a6624f1739adb68f10c8e647d7077",
+    "results/E1005/v1/run/B_nodes_receipt.json": "969fa977ac0bb352340e545aef002c987c9596475bcea46436b57eec4f802495",
+    "data/metadata/E1014_input_spec.json": "27f15ab2353fd88f04688080678ae438ed41df2f890a6d32537a35541965e57d"
+  },
+  "history": "UNKNOWN_IN_INDEX_COVERAGE; manually verified E1005cached reuse; no pristine/independence claim",
+  "limited_matching_metadata_view_only": true,
+  "source_blob_reading_or_execution": false
+}

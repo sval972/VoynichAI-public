@@ -1,0 +1,25 @@
+{
+  "bindings": {
+    "experiments/E1519_SHARED_PARENT_QUALIFICATION_PROTOCOL.md": "f7c91a353735f337eb2da21245b50bcd0bddb5328b7119f761bbd908259a9917",
+    "reports/RESEARCH_CYCLE90_SYNTHESIS_20261105.md": "d261df2450d331c04d97f196e72082edb3a4c6cdc7eb12c3eee697bbadd2a69a",
+    "tools/E1479.py": "d4ced29695e3417fcd22400d751313a79b147e4dfdde7c5d324bb72a0b25e4f4",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1519_math.py": "e7951664d5a8aed8fe984b7e9e8f60ff2bd91d41723bfc7b0b515293ad1f670d"
+  },
+  "cost_fixture": {
+    "forecast_scoring_cap_per_phase": 300,
+    "lengths": [
+      2,
+      10
+    ],
+    "native_scale": 45.14,
+    "seconds_cap_per_phase": 120,
+    "seed": 1519000,
+    "tails": 50,
+    "words_per_tail": 8
+  },
+  "preparation_limit": "At mosttwo prep-onlyblocks then explicitcontinue/park; no benchmarkrescue",
+  "source_reads": 0,
+  "stage": "OWNED_QUALIFICATION_ONLY",
+  "study": "E1519"
+}

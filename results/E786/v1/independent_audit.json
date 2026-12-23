@@ -1,0 +1,220 @@
+{
+  "utc": "2026-10-17T10:13:54.510371+00:00",
+  "status": "PASS_SCOPED_READING_RECORD",
+  "P0": "PASS_SCOPED_EXECUTION_RECORD",
+  "checked_bindings": 107,
+  "rendered_PDF_pages": [
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332,
+    333,
+    334,
+    335,
+    336,
+    337,
+    338,
+    339,
+    340,
+    341
+  ],
+  "views": [
+    {
+      "PDF_page": 317,
+      "printed_page_label": null,
+      "reading_status": "READABLE",
+      "rule_entries": 2,
+      "witness_entries": 0
+    },
+    {
+      "PDF_page": 318,
+      "printed_page_label": "304",
+      "reading_status": "READABLE",
+      "rule_entries": 2,
+      "witness_entries": 2
+    },
+    {
+      "PDF_page": 319,
+      "printed_page_label": "305",
+      "reading_status": "READABLE",
+      "rule_entries": 2,
+      "witness_entries": 4
+    },
+    {
+      "PDF_page": 320,
+      "printed_page_label": "306",
+      "reading_status": "READABLE",
+      "rule_entries": 3,
+      "witness_entries": 2
+    },
+    {
+      "PDF_page": 321,
+      "printed_page_label": "307",
+      "reading_status": "READABLE",
+      "rule_entries": 5,
+      "witness_entries": 1
+    },
+    {
+      "PDF_page": 322,
+      "printed_page_label": "308",
+      "reading_status": "READABLE",
+      "rule_entries": 2,
+      "witness_entries": 2
+    },
+    {
+      "PDF_page": 323,
+      "printed_page_label": "309",
+      "reading_status": "READABLE",
+      "rule_entries": 0,
+      "witness_entries": 3
+    },
+    {
+      "PDF_page": 324,
+      "printed_page_label": "310",
+      "reading_status": "READABLE",
+      "rule_entries": 4,
+      "witness_entries": 2
+    },
+    {
+      "PDF_page": 325,
+      "printed_page_label": "311",
+      "reading_status": "PARTIAL",
+      "rule_entries": 3,
+      "witness_entries": 3
+    },
+    {
+      "PDF_page": 326,
+      "printed_page_label": "312",
+      "reading_status": "READABLE",
+      "rule_entries": 3,
+      "witness_entries": 1
+    },
+    {
+      "PDF_page": 327,
+      "printed_page_label": "313",
+      "reading_status": "READABLE",
+      "rule_entries": 2,
+      "witness_entries": 1
+    },
+    {
+      "PDF_page": 328,
+      "printed_page_label": "314",
+      "reading_status": "READABLE",
+      "rule_entries": 3,
+      "witness_entries": 2
+    },
+    {
+      "PDF_page": 329,
+      "printed_page_label": "315",
+      "reading_status": "PARTIAL",
+      "rule_entries": 4,
+      "witness_entries": 1
+    },
+    {
+      "PDF_page": 330,
+      "printed_page_label": "316",
+      "reading_status": "READABLE",
+      "rule_entries": 3,
+      "witness_entries": 2
+    },
+    {
+      "PDF_page": 331,
+      "printed_page_label": "317",
+      "reading_status": "READABLE",
+      "rule_entries": 3,
+      "witness_entries": 1
+    },
+    {
+      "PDF_page": 332,
+      "printed_page_label": "318",
+      "reading_status": "READABLE",
+      "rule_entries": 3,
+      "witness_entries": 1
+    },
+    {
+      "PDF_page": 333,
+      "printed_page_label": "319",
+      "reading_status": "READABLE",
+      "rule_entries": 3,
+      "witness_entries": 1
+    },
+    {
+      "PDF_page": 334,
+      "printed_page_label": "320",
+      "reading_status": "READABLE",
+      "rule_entries": 2,
+      "witness_entries": 2
+    },
+    {
+      "PDF_page": 335,
+      "printed_page_label": "321",
+      "reading_status": "READABLE",
+      "rule_entries": 3,
+      "witness_entries": 2
+    },
+    {
+      "PDF_page": 336,
+      "printed_page_label": "322",
+      "reading_status": "READABLE",
+      "rule_entries": 2,
+      "witness_entries": 2
+    },
+    {
+      "PDF_page": 337,
+      "printed_page_label": "323",
+      "reading_status": "READABLE",
+      "rule_entries": 3,
+      "witness_entries": 1
+    },
+    {
+      "PDF_page": 338,
+      "printed_page_label": "324",
+      "reading_status": "READABLE",
+      "rule_entries": 2,
+      "witness_entries": 3
+    },
+    {
+      "PDF_page": 339,
+      "printed_page_label": "325",
+      "reading_status": "READABLE",
+      "rule_entries": 0,
+      "witness_entries": 1
+    },
+    {
+      "PDF_page": 340,
+      "printed_page_label": "326",
+      "reading_status": "READABLE",
+      "rule_entries": 0,
+      "witness_entries": 2
+    },
+    {
+      "PDF_page": 341,
+      "printed_page_label": null,
+      "reading_status": "READABLE",
+      "rule_entries": 0,
+      "witness_entries": 0
+    }
+  ],
+  "identity_admitted_single_observer": true,
+  "pagination_status": "PARTIAL_OR_CONFLICTING",
+  "operational_encoder_status": "NOT_READY",
+  "source_role": "Unblinded known-script historical DEVELOPMENT, previouslyfullmachineexposed",
+  "new_text_extractions": 0,
+  "network_requests": 0,
+  "native_or_protected_body": false,
+  "producer_imports": false,
+  "external_peer_review": false,
+  "limits": "Source/range/geometry/hash/chronology/manual-record preservation, not reading accuracy, physical collation or historical truth"
+}

@@ -1,0 +1,91 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "rows": [
+    {
+      "case_id": 0,
+      "encoder": "UNIQUE_SUFFIX",
+      "arm": "FOUR_OBSERVED",
+      "status": "COMPLETE",
+      "families": 11,
+      "discovered_states": 497,
+      "query_status_counts": {
+        "POSSIBLE": 6,
+        "IMPOSSIBLE": 1290,
+        "UNKNOWN_CENSORED": 0
+      },
+      "seconds": 2.046989999944344
+    },
+    {
+      "case_id": 1,
+      "encoder": "UNIQUE_SUFFIX",
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "status": "COMPLETE",
+      "families": 0,
+      "discovered_states": 56,
+      "query_status_counts": {
+        "POSSIBLE": 0,
+        "IMPOSSIBLE": 255,
+        "UNKNOWN_CENSORED": 0
+      },
+      "seconds": 0.037664600065909326
+    },
+    {
+      "case_id": 2,
+      "encoder": "UNIQUE_SUFFIX",
+      "arm": "ADD_ONE_ATOM_WORD",
+      "status": "COMPLETE",
+      "families": 0,
+      "discovered_states": 1,
+      "query_status_counts": {
+        "POSSIBLE": 0,
+        "IMPOSSIBLE": 4116,
+        "UNKNOWN_CENSORED": 0
+      },
+      "seconds": 0.16773330001160502
+    },
+    {
+      "case_id": 3,
+      "encoder": "AMBIGUOUS_CODE",
+      "arm": "FOUR_OBSERVED",
+      "status": "COMPLETE",
+      "families": 2,
+      "discovered_states": 13,
+      "query_status_counts": {
+        "POSSIBLE": 10,
+        "IMPOSSIBLE": 1286,
+        "UNKNOWN_CENSORED": 0
+      },
+      "seconds": 0.2749214000068605
+    },
+    {
+      "case_id": 4,
+      "encoder": "AMBIGUOUS_CODE",
+      "arm": "REMOVE_FIRST_TRUE_WORD",
+      "status": "COMPLETE",
+      "families": 0,
+      "discovered_states": 1,
+      "query_status_counts": {
+        "POSSIBLE": 0,
+        "IMPOSSIBLE": 255,
+        "UNKNOWN_CENSORED": 0
+      },
+      "seconds": 0.007916399976238608
+    },
+    {
+      "case_id": 5,
+      "encoder": "AMBIGUOUS_CODE",
+      "arm": "ADD_ONE_ATOM_WORD",
+      "status": "COMPLETE",
+      "families": 0,
+      "discovered_states": 1,
+      "query_status_counts": {
+        "POSSIBLE": 0,
+        "IMPOSSIBLE": 4116,
+        "UNKNOWN_CENSORED": 0
+      },
+      "seconds": 0.14942369994241744
+    }
+  ],
+  "seconds": 2.6909493000712246,
+  "no_generator_loaded": true
+}

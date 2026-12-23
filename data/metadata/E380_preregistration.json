@@ -1,0 +1,50 @@
+{
+  "frozen_utc": "2026-10-09T01:15:35.156393+00:00",
+  "bindings": {
+    "tools/register_E380_known_botanical_physical.py": "712a6033bfbda724ef5b8aaefb539c7e171bb012e64aee56aacb03537bc80e42",
+    "tools/acquire_E380_known_botanical_image.py": "6ae8b9dcdbaaf8280a164a7160501ac8130632b72181d12ae5193ffd111228df",
+    "experiments/E380_KNOWN_MEDIEVAL_BOTANICAL_LABEL_PHYSICAL_PROTOCOL.md": "f82b05bcaf5c4e5e206833f2d697338014a8dc444d95babb368b469609256165",
+    "results/LR041/v1/selected_reference.json": "ef0eb054719788e2d6aa3b0218929cfa67efcf7103c68dc555be65f20d7fce1e",
+    "results/LR041/v1/validation.json": "2249261099856d9a0f59823fc8f6f350c502c9b046385b4b0770f5134bc02148",
+    "literature/raw/LR041/first_folio_metadata.html": "844e3915a8dde9bf913b341d513ea2561fdbfa04639171daed90e9f3d17bf440",
+    "results/E378/v1/independent_validation.json": "a1186cb148ea6bc87825fc9ea740add414247818f5fe1df8175be5044c672e8b",
+    "results/E379/v1/independent_validation.json": "8355d5effa5d4bf39d3a419f972a374607048f45b12777fbb19979043a2d1f73",
+    "reports/E374_SUPPLIED_KEY_TEMPLATE_QUALIFICATION_REPORT.md": "fc3ff0b7f33c1a6e2d5f5e162ce6fbbf84d876b09a23b9ef77d2dadc108ad61c",
+    "reports/E375_TEMPLATE_FAILURE_PIXEL_FATE_REPORT.md": "19ebc68129e278631ede48c59198bf5f1ae4e8089d31b46c5d462cc5abe587a9"
+  },
+  "reference": {
+    "item": "MS M.873",
+    "title": "Compendium Salernitanum",
+    "catalogue_url": "https://www.themorgan.org/manuscript/159345",
+    "catalogue_language_metadata": [
+      "Latin",
+      "French",
+      "Italian"
+    ],
+    "catalogue_date_metadata": "1350-1375",
+    "folio": "M.873 fol. 1r",
+    "folio_metadata_url": "https://ica.themorgan.org/manuscript/page/1/159345",
+    "folio_html_sha256": "844e3915a8dde9bf913b341d513ea2561fdbfa04639171daed90e9f3d17bf440",
+    "document_base_href": "https://ica.themorgan.org",
+    "literal_image_src": "icaimages/8/m873.001r.jpg",
+    "advertised_primary_image_url": "https://ica.themorgan.org/icaimages/8/m873.001r.jpg",
+    "image_not_requested_or_viewed": true,
+    "supplied_inscriptions": [
+      "HERBA DE Q(UI) FIT ALOEN",
+      "LIGNUM ALOE"
+    ],
+    "source_metadata_not_ink_truth": true,
+    "not_voynich_crib": true
+  },
+  "advertised_url": "https://ica.themorgan.org/icaimages/8/m873.001r.jpg",
+  "target_path": "data/images/E380/M873_folio1r_advertised.jpg",
+  "max_image_requests": 1,
+  "max_image_bytes": 15728640,
+  "timeout_seconds": 60,
+  "max_whole_views": 1,
+  "max_detail_views": 2,
+  "all_details_frozen_together_after_whole": true,
+  "same_primed_nonexpert_observer": true,
+  "no_native_or_dictionary_comparison": true,
+  "original_resolution_unknown_before_request": true
+}

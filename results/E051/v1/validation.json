@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-23T00:20:32.058514+00:00",
+  "prior_unique_hash_checks": 1600,
+  "occurrence_rows": 22698,
+  "explicit_unit_pair_comparisons": 226152,
+  "strata": 1314,
+  "folio_rows": 172,
+  "length_rows": 46,
+  "tests": 10,
+  "verifier_sha256": "172eba5b28116e395ccec11b5b1fc6cbd84e6d62ec8ad9ccbadec8cf553b9a48",
+  "arithmetic": "Exact rational conditional expectations and aggregates",
+  "main_holdout_used": false
+}

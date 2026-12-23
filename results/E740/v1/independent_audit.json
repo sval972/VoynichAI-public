@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-16T18:38:58.207683+00:00",
+  "all_complete": true,
+  "P1": "PASS",
+  "P2": "NOT_PRESENT_IMAGE_TO_GEOMETRY_EXTRACTION",
+  "P3": "PARTIAL_PARSER_MODEL_AND_SELECTION_SPECIFIED_RAW_WIDTH_FRAME_UNSPECIFIED",
+  "source_files": 2,
+  "source_bytes": 18643,
+  "source_lines": 483,
+  "top_level_definitions": 16,
+  "source_claim_anchors": 17,
+  "whole_selected_sources_read": true,
+  "external_source_execution": false,
+  "native_tables_or_geometry_values_read": false,
+  "producer_or_zipfile_imports": false,
+  "shared_ast_and_zlib_primitives": true,
+  "limits": "Static methods/dataflow review; no empirical replication, measured defect or physical glyph truth"
+}

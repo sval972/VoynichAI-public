@@ -1,0 +1,61 @@
+{
+  "frozen_utc": "2026-10-09T07:06:57.520987+00:00",
+  "bindings": {
+    "experiments/E412_EXPLORATORY_NATIVE_BLOCK_FIT_PROTOCOL.md": "0faf81c322a4dcd3e53ad27d337695405b5ddd1171a526d850861eeba6590807",
+    "tools/E412_unknown_reading_groups.py": "1afc155e457037a150ecd607caf9d875ca53b60038ce8787fc20cb85f7c1242d",
+    "tests/test_E412_unknown_reading_groups.py": "1aed5703145007ae1fa3f86ad68ad9738775cba74f1fb1d680e8987a76b4372c",
+    "tools/run_E412_native_block_fit.py": "eb08d5fff787f39e49a49632fde34a219a0126215be7b38885a045c2e29bdf73",
+    "tools/register_E412_native_block_fit.py": "0c9fd833ba811045290df84cf0f91c849722b056bbe574879f818b260f6f8114",
+    "tools/E409_bounded_bitset_blocks.py": "1c053c545b1517e3cf4c8cb4f2ded2e15e07a63d9b189a368fd6203f81515739",
+    "tools/E410_forward_checks.py": "bc8b512b335c03f193897a130ca8663c3f8207b4c5438949d7ab6703d449db4c",
+    "tests/test_E409_bounded_bitset_blocks.py": "a4b82759d8ee86929b21df44a4f31c9ddf4ded73e69d2725d45e63093edc9b5a",
+    "tests/test_E410_forward_checks.py": "58c66853bb062ea0a6661b866f2a4e0007d04cea9755bed094665e8cc3499f6a",
+    "data/metadata/E378_preregistration.json": "c61e9e07841675271d83459debde475463d6d545b6735969889f627821a0dcb0",
+    "results/E378/v1/selected_source_nodes.json": "e4471cd00b2e0a642bac080da0df673b816de3840042f4dc408620c34fa0b017",
+    "results/E378/v1/source_witness_references.json": "6f4f7a0685a5668955581528876249df2f876f8354820a441952658ae4979a5f",
+    "results/E378/v1/independent_validation.json": "a1186cb148ea6bc87825fc9ea740add414247818f5fe1df8175be5044c672e8b",
+    "results/E377/v1/fitting_vocabularies.json": "482241048ddb9cc904cfa1c4c16dc225d1aa1204a33c592b6ea716a15674e8c2",
+    "results/E377/v1/false_unique_source_omission_example.json": "ba7c6b97dcc6dd167bcd919134a1a096b22af5ccd7475d466b8b40b2c60c4289",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "results/E410/retention_validation.json": "859f234945f4076feee8cf897b7af4d29fd24ab9c5b476bd5f60cb77ef2ce1c1",
+    "results/E411/v1/independent_validation.json": "244775e0cc14d7ec43e129dac14da97b76ba20a4d2cd28cc965cdbb869b6edb8",
+    "results/E411/retention_validation.json": "4483872d14aa22f871dee6bc2fe8ec5082956ed917a6d30e9cc5dd7dcab4bcba",
+    "results/E378/v1/AR_LETTERS_prefix_6.json": "bf3f2baa41e8bfded1cb43606009dd5eef62d3e369ea2cf3b1dfc5c28782662a",
+    "results/E378/v1/EN_LETTERS_prefix_6.json": "3642b3004bdc6b25dfa8d709a6b545b039b7e795da66d23fc215317fbf64b82d",
+    "results/E378/v1/HE_FINAL_prefix_6.json": "f29dd05662d7c3360d6ed21fb388f723b20cb7b54994462420974fd633b7b22c",
+    "results/E378/v1/LA_EXPANDED_prefix_6.json": "7c45b249ef6fc945ea1c87992ebffa6a40ce8c97ce8d360279668016d81ea094"
+  },
+  "queries": [
+    "okaiin",
+    "otol",
+    "otaiin",
+    "okol",
+    "okaly",
+    "otaldy"
+  ],
+  "views": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED"
+  ],
+  "source_types": [
+    3211,
+    1112,
+    2938,
+    2554
+  ],
+  "runs": 12,
+  "maximum_unit_lengths": [
+    1,
+    2,
+    3
+  ],
+  "all6_required": true,
+  "source_key_and_historical_truth": "UNKNOWN",
+  "exploratory_not_confidence_certificate": true,
+  "known_source_all_positive_complete_readiness": false,
+  "maximum_total_cooperative_seconds": 600,
+  "artifact_cap_bytes": 268435456,
+  "no_new_protected_or_native_image_exposure": true
+}

@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "9516ffd15ee9fe166fb7f92576277a83b9106cfd57ea573191455af1227c4a39",
+  "writer_sha256": "af984ec3f551c628aa6ee7a7380c8ce57c6cd4c0fdc0bdff916b19d41f33b257",
+  "plain_language": true,
+  "original_verifier_failure_preserved": true,
+  "no_recovery_or_heldout_claim": true
+}

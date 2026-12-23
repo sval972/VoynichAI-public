@@ -1,0 +1,7 @@
+# E076 - Type-weighted search and explicit final-set constraints, proposed
+
+Two labeled arms, with known source language supplied. Run unconstrained distinct-bag search for each of the four PRIMARY views, four starts each. Add four Hebrew partition branches, one for every E075 estimation-feasible five-symbol set, with four starts each; each maps its chosen cipher group only to the known five Hebrew final characters. Do not choose a branch using the true set or either exposed evaluation interval.
+
+Keep dictionaries, estimation bags, hidden keys and50,000-proposal numeric annealing schedule fixed. Each encrypted bag gets weight1. Preserve the old unconstrained starting keys explicitly; partition starts use a registered within-group frequency/random construction. Constrained proposals swap only cipher positions within their declared group or complement. Selection uses type hits only with deterministic ties, freezing outputs before opening NUM/DEU6000:7000. Compare old occurrence-selected keys and both new arms on that common interval.
+
+Protocol must specify request schema, exact source changes, initialization/proposal seeds, constraints, total32 starts/1.6million proposals, independent verification, time/storage ceilings and stop plan. Constrained Hebrew has four times as many starts as the unconstrained Hebrew arm, so do not claim equal-compute superiority. Existing evaluation data influenced this method design; the new interval is prospective for this fixed intervention only. No native data or language inference.

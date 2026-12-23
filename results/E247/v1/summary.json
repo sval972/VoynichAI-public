@@ -1,0 +1,22 @@
+{
+  "gates": {
+    "all72_family_generations_normalized": true,
+    "all12_background_distributions_normalized": true,
+    "all139800_posteriors_exact_and_normalized": true,
+    "label_renamed_models_indistinguishable_for_every_packet": true,
+    "all_positive_family_plaintext_modes_tied_under_label_flip": true,
+    "known_key_anchor_witness_exact": true,
+    "positive_background_false_support_witness_exact": true,
+    "all_threshold_tie_and_error_accounting_exact": true
+  },
+  "joint_probability_control_gate": true,
+  "cases": 12,
+  "family_key_generations": 72,
+  "posterior_rows": 139800,
+  "positive_hidden_paths": 67890,
+  "joint_path_string_disjoint_packets": 38,
+  "known_model_key_path_string_disjoint_records": 114,
+  "no_unique_joint_plaintext_mode": true,
+  "no_source_or_native": true,
+  "no_historical_refusal_threshold": true
+}

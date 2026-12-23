@@ -1,0 +1,12 @@
+{
+  "fresh_gradient_points": 16,
+  "cycles": 20,
+  "updates": 480,
+  "experimental_updates": 320,
+  "oldzero_updates": 160,
+  "states": 5,
+  "endpoint_logits": 16,
+  "fixture_tests": 23,
+  "no_FIT_or_corpus": true,
+  "seconds": 5.810421200003475
+}

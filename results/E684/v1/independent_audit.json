@@ -1,0 +1,18 @@
+{
+  "all_complete": true,
+  "sourcefree_questions": 2048,
+  "sourcefree_paths": 2994,
+  "training_rows": 1238,
+  "unparsed_probe_rows_in_training_audit": 531,
+  "training_characters": 46631,
+  "predicted_rows": 1769,
+  "exact_model_questions": 3538,
+  "legal_certificates": 1918,
+  "partial_rows": 810,
+  "source_singletons": 85,
+  "independent_backward_suffix_optimization": true,
+  "no_producer_lm_or_decoder_imports": true,
+  "probe_counts_excluded": true,
+  "all_evaluations_recomputed": true,
+  "independence_limit": "Shares frozen source lattices/projection oracle and serialization; prior E683 separately audited raw source origins."
+}

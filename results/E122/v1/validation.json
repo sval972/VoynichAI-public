@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T03:03:59.493784+00:00",
+  "verifier_sha256": "53e7782c68a79d6b73c7a596eeb596ab31cc5a1ddaf9a5f9d7d756b263e17443",
+  "parser_fixtures": 8,
+  "anchor_replays": 2,
+  "pixel_replays": 1,
+  "documentary_claims": 7,
+  "prior_unique_hash_checks": 7333,
+  "verification_scope": "Literal and rendered provenance, budgets and recorded decisions; no independent philological or botanical certification",
+  "main_holdout_used": false,
+  "reserved_Arabic_book_used": false
+}

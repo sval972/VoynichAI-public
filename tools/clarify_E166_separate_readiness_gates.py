@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('experiments/E166_CAL_transport_protocol_v1.md');s=p.read_text(encoding='utf-8-sig');s=s.replace('Source qualification/counts belong to this frozenevaluation contract, not an exploratory CAL-statistics report.', 'Source qualification/counts belong to this frozen evaluation contract, not an exploratory CAL-statistics report. Any E166 transport pass leaves the E165 broader-background refusal failure unchanged; this source test cannot establish overall reader readiness.');p.write_text(s,encoding='utf-8')

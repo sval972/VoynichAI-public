@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-10-13T00:59:28.284101+00:00",
+  "bindings": {
+    "experiments/E481_COMPLETE_SOURCE_WORD_PREDICTION_PROTOCOL.md": "0416bcfa1574161a4bcbc24d20e59ba728b36a03bbf4fed6e688f3b247ac1f41",
+    "tools/E481_source_word_role.py": "6852a8cf76f8200ef0d59628e47a5628c46773d6ddfb197501cc75a3af4dd9a9",
+    "tests/test_E481_source_word_role.py": "b050b8c5bf0e12a29d121352ab3fa5496dc58e8faf20c66dc9783d9b3c4d1fe2",
+    "src/statistics/unit_expansion_prediction.py": "0b7c8862bce654fa80e63bcc732a3604d7dd8a73cd9cf52534e3ec82a1f242d9",
+    "tests/test_unit_expansion_prediction.py": "6fc201e837f179e9e387aefa36418b9f36672e83f6f510a10fc7e1b440cf8b02",
+    "tools/register_E481_full_scope.py": "0d95cbeabac4deb9b1e33cb74fed7cc637f82b1fa2e24cd06d8a4b6173a72e5d",
+    "tools/run_E481_full_scope.py": "3aa50ef6ec32f4a7b07693244e0584a4b30498725be2e06baec5b5f3874eedb9",
+    "tools/verify_E481_full_scope.py": "e2fcb3a06d627dc1fa0c39f0c9ce488db70f8f612b1024f08a943ea6b67f818d",
+    "tools/freeze_E481_outputs.py": "ded5d249744876b70db94f9bf631b1d9756ae8bd1f3f75b311b217b3c2ebfee5",
+    "results/E468/v1/document_058.json.gz": "194c1df09cbaa1b8f49d7f134b11605b6ef1c9a343ecd17756341de03ae02e95",
+    "results/E480/v1/refinement_records.json": "64ae53c59871f183a60d72dd9fef935dcdbc06e241f6f7e39739378a0f219b1f",
+    "results/E480/v1/independent_anchor_audit.json": "eb3a01ef3ecf75ce8e3e189576e3850d1897489d35df3948e7526dcc93ff0f5b",
+    "results/E475/v1/selected_systems.json": "38c66c0fb801df0858b81632b48f1fed50a6b46f210061c07f149184f7dec541",
+    "results/E475/v1/system_01.json": "4581ee62a857659b36eba0034d0329029dcaa7b26de4bc0158dd27c5ed220ebc",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source": "results/E468/v1/document_058.json.gz",
+  "system_id": 1,
+  "mode": "BASE_MARK",
+  "all_source_words": 718,
+  "maximum_seconds": 300,
+  "broadened_scope_after_E480": true,
+  "not_pristine_validation": true
+}

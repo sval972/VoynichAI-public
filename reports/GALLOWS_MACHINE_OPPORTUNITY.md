@@ -1,0 +1,86 @@
+# Do repeated machine locations support a test of room and height?
+
+18 December 2026 · **Enough nominal replication, no validated measurement population.** At least 14 physical sheets have a repeat spanning recorded lines. At least 12 sets can even be chosen with different sheets **and** different written forms. But there is no positive lower bound on independently located, usable repeats after holds and measurement failures. In invented cases both rejecting touches and using the wrong location create an apparent response while a translated comparison stays flat. **Park native measurement.** No picture, package, raw observation or held answer opened. No association measured.
+
+## What can be counted
+
+[November decision](GALLOWS_ROOM_FEASIBILITY.md) · released coverage · [published collation](CONJUGATE_SHEET_SPLIT_FEASIBILITY.md) · [arithmetic](../tools/gallows_machine_bounds.py). The only count input is the existing machine summary. Its leaf weights sum independently to **209 sets on 31 leaves**. Collapsing them by the published nested Table 5 spans and again by the eligible sheet roster gives the same 22 sheet weights. Nine sheets contribute both leaves. The sheet mapping is conditional on that collation.
+
+A set repeats a map token sequence and standalone sign index on a leaf. A site within it is distinguished by page, recorded line and word ordinal. Different sign indices can reuse the same word occurrences. Crossing lines means more than one (page, locus) pair, possibly on different faces. It does not certify two independent photographs, physical lines, or correct word or ink addresses.
+
+The summary reports 1,630 site incidences, **602** in repeat sets, **88** forms, a maximum **11** sets for one form and **190** sets crossing lines. Those four latter fields are scalars. They are consistent with the margins but cannot be independently recounted without prohibited detail. The [old second count](../tools/check_layout_feasibility.py) concerned personal repeats. Subtraction gives 1,028 singleton incidences and 19 sets confined to a recorded line. The 190 cross-line sets contain 380–564 site incidences (at least two per set, leaving two for each excluded set). At least 69 forms survive, since each removed set can eliminate at most one. One form could account for at most 11/190 sets but up to 602 − 2×198 = 206 incidence slots before removing any sets. Even after removal its incidence share is bounded by 206/(206+358), about 36.5%. These are outer bounds. Neither incidence weighting nor equal-sheet weighting guarantees word independence.
+
+| Quire | Set counts on contributing sheets, sorted | Total |
+|---|---|---:|
+|2|2|2|
+|3|1, 3, 4|8|
+|4|1|1|
+|6|3|3|
+|7|1|1|
+|8|6|6|
+|13|8, 10, 10, 12, 24|64|
+|14|19|19|
+|15|4|4|
+|17|3|3|
+|20|4, 11, 12, 16, 19, 36|98|
+
+Q13 and Q20 together contribute 162/209. After any 19 losses they retain 143–162 of 190 (75.3–85.3%). The largest sheet alone has 36, the largest leaf 20. Equal sets give the 22 sheets a reciprocal concentration of 209²/3641 ≈ 12.0 equally weighted sheets, a weight diagnostic only. No assumption of independence enters the following bounds.
+
+| Units retaining ≥1 / ≥2 sets | Before | After any 19 | After any 19 plus one entire form (≤11 more) |
+|---|---:|---:|---:|
+|Leaves|31 / 25|20 / 17|18 / 15|
+|Sheets|22 / 19|14 / 12|12 / 10|
+|Quires|11 / 9|5 / 4|3 / 3|
+|Sheets outside Q20|16 / 13|8 / 6|6 / 5|
+|Sheets outside Q13 and Q20|11 / 8|3 / 1|1 / 1|
+
+To drop a group with n sets below k costs n−k+1 losses if n≥k. Kill the cheapest first. For k=1 the first eight sheets cost 18 and nine cost 22. For k=2 seven cost 16 and eight cost 21. A separate allocation recursion verifies the extrema. The attainable lower frontier after 19 losses in the count-only problem is (14,14), (16,13), (19,12) for sheets with ≥1 and ≥2. The minima in the table are separate. Actual word and site dependencies could prevent a given worst placement. Treating an entire form as 11 free additional losses is conservative. After 19 losses at least three sheets still have ≥12 sets, hence at least two forms. Two sets alone do not ensure that.
+
+**A simultaneous guarantee.** Join each surviving set to its sheet and form as an edge for a counting argument only. No identity join is required. In a vertex cover choosing i sheets, at most the sum of the i largest original weights is covered there. Cover the remaining sets with form vertices, each paying for at most 11. Minimize i plus the rounded-up residual divided by 11. By bipartite matching/cover equality, at least 12 sheet-and-form disjoint edges exist. For example the five largest weights total 114, leaving at least seven forms to pay for 76 sets. Checking every i gives 12. At 179 surviving sets the guarantee is 11. Replacing sheets by quires gives four and three. Parallel edges count toward capacities, never twice in a matching. These guarantees supply neither the identities nor independently readable marks.
+
+The snapshot scope excluded the separate transfer leaves and FINAL before collecting eligible packages, and omitted the composite record. Prior manual reports of the effect include a named repeat leaf. The [development scope record](DEVELOPMENT_SCOPE_AUTHORITY.md) retains protections for directional, GC and Parisel outcomes and the closed allocations. The [first-line audit](H003_FIRST_LINE_INDEX_LIMIT.md) protects measured starts and continuations. Excluding paragraph edges here does not prove disjointness from earlier bodies, shams or adjacent-line windows. Unknowns include the split and hand distribution at the actual usable sites, earlier exposures, shared addresses and overlap with restrictions. No subtraction by matching word or locator, no release. The machine summary is already selected and exposed. The lower bound after these additional conditions is zero.
+
+## What the locator sees
+
+* [Allen, *Voynich glyph map*](https://ryanallen.com/voynich/glyph-map.html) credits ZL 3b identities and initial Voynichese boxes. Its word box and traced-ink box are separate. Machine placement, AI checking and unchecked placement do not certify the selected offset. [Reader](https://ryanallen.com/voynich/reader.html) describes photograph recognition on twenty test pages and other photography for five. Letter recognition on held pages does not bound word-box or endpoint error conditional on touching. [Hand analysis](https://ryanallen.com/voynich/hands.html) uses traced features including size and slant. [Strokes](https://ryanallen.com/voynich/strokes.html) compares stroke and following-letter patterns. Neither supplies blinded accepted and rejected locations. Credit Ryan Allen, Voynich glyph map, CC BY 4.0. Public method descriptions consulted 18 December 2026, no files retained. These mutable pages do not version the November algorithm. No manuscript text examples used. No held credit from incidental references.
+* [Selection code, lines 42–92](../tools/allen_repeat_inventory.py) pools non-owner trust categories and requires word/letter identity, order and trust to agree. No numerical confidence threshold is applied here. Upstream confidence, trace acceptance, referral for personal review and reading ambiguity could all depend on ink contact. No documented bottom-only guarantee. Even removing preferred cases into the personal panel can be selective. The recorded word, standalone sign membership, ordinal, prose and paragraph status determine selection. If tall or touching marks change the transcription or segmentation, they can change which word repeats at all.
+* Lines 93–126 require at least two prior-locus boxes with nonempty x fields on the same image. The previous numbered locus need not be the nearest physical upper line. Only the prior locus type is cross-checked in IT. The focal line must agree in type, length, eligibility, non-edge status and word at the ordinal. Equal token counts can hide compensating splits and merges. Agreement of joined text does not give IT's physical location or prove the map's sign cuts. ZL and a ZL-derived map are dependent. See [E2214 and the boundary audit](H003_FLANK_SCOPE.md).
+* With focal horizontal interval [l,r], width w>0 and prior envelope [a,b], require containment and either l−2w≥a or r+2w≤b. This is horizontal room for a possible control. It does not check actual clearance, continuity between the extreme boxes, accurate neighboring baselines, or even ink at the shift. No y coordinate or measured height enters this code directly. A predicted width or word placement influenced by the top can still interact with the upper line's span. Page slope, skew, line finding and gaps in that line can affect inclusion and the difference between true and displaced locations. The upstream direction and size of these dependencies are unknown.
+* [Artificial geometry](../tools/upper_room_synthetic.py) knows the x center and rough vertical bands. It interpolates guides from peripheral ink, seeks seeds at offsets 0, −1, +1, then follows eight-connected ink inside a nine-pixel strip. Connectivity and rejection see both components **before** the measurement split. The same lower baseline estimate enters clearance and height with the same sign. The shifted window has its own guide and ink. Balanced shifts, invariant predictor on 48 planted changes and rejection of 48 contacts in the earlier report validate only that construction. The initial 16/96 seed misses remain relevant. They are not a machine-word error rate.
+
+[Original feasibility stop](GALLOWS_ROOM_FEASIBILITY.md) explicitly requires independent personally checked repeats across multiple words and leaves to reopen the personal design. Machine sites cannot supply them. [E2361](E2361_GALLOWS_CARRY_DECISION.md) rejected strong persistent alternation, [paragraph layout](GALLOWS_PARAGRAPH_LAYOUT_DECISION.md) stopped on content-versus-form confounding and weak calibration, and [aperture geometry](PARCHMENT_APERTURE_GEOMETRY_FEASIBILITY.md) located a single physical example. None supplies this effect. [Ink controls](CHESHIRE_CONNECTION_AND_INK_CONTROLS.md) showed rank instability, a word pointer without a verified junction and missed pale joins. [Row masking](F88_ROW_ATTACHMENT_MASK_DECISION.md) stopped because masking could destroy the junction. These closures stand.
+
+## A counterexample with a perfect translated control
+
+Use two lines with the same word and sign offset. True rooms are 10 and 14. Each height is independently 9 or 11, all four combinations equally frequent. For each combination give the translated room difference either −4 or +4 equally. Across eight invented pairs the mean height difference, actual difference product and translated product are all zero.
+
+1. Reject contact when height reaches room. The cramped 11s disappear. Four pairs survive. Height now averages one unit more at the spacious site. The mean actual product is **+4**, the translated product **zero**.
+2. The identical selection follows from the horizontal predicate alone if l=8, a=0, w is 4 or 5 according to height, and b is 20 or 24 according to room. The wide box fails only in the narrow envelope. This is an adversarial possibility, not a claim about how the real boxes were fitted.
+3. Keep all eight pairs but place the cramped tall cases on a neighboring height-9 mark. Two of 16 addresses are wrong. The same means appear with **no missing rows**. By contrast, a filter depending only on room cannot induce dependence within an exactly independent stratum with perfectly measured heights. Selection interacting with height, a correlated third variable or measurement error matters.
+
+Even at constant true room and height, a common baseline error e gives measured R+e and H+e. Independent errors across two sites contribute 2 Var(e) to the expected product of differences. Independent binary errors 0/1 give +1/2 and zero at an independently perturbed shift. If the shifted calculation uses the identical error, subtraction can cancel that term. Translations are informative for genuinely shared drift and broad line spacing. They do not exclude local contact censoring, common seed errors, a wrong address, focal slope error or choosing the word to fit a gap. Conditioning on successful shifted measurements can itself change the population.
+
+## How much bias must be excluded?
+
+For sensitivity only, give each original cross-line set one fixed score in [−1,1], for example the sign of the paired difference product, ties zero. A sign contrast with a sham needs division by two for the same range. For observed sum S on N−m sets, m missing and up to e arbitrarily wrong observed set scores, the true mean lies between (S−m−2e)/N and (S+m+2e)/N clipped to [−1,1]. The sharp lower endpoint subtracts m and the e largest values of 1+observed score instead of 2e. Reverse signs for the upper endpoint. A single wrong line can contaminate many sets. Site error rates cannot simply replace e/N. With fixed unequal weights use missing weight and twice the affected observed weight. Without a physical range there is no comparable finite bound for a raw product.
+
+* On N=190, no missing sets and 19 bad sets could generate a +0.20 mean from a balanced zero by reversing negative signs. With just 19 missing negatives the retained mean can reach 19/171. At 95 wrong signs even perfect apparent agreement can be spurious. No validated error budget is available.
+* Removing 19 of 209 can move a zero-sum score to +19/190 if the **same** quantity exists for all sets. Same-line sets cannot be assumed to have a cross-line score. This arithmetic alone gives no correction.
+* The previous address stage had 205 cross-line sets out of 224 repeats, with 653 repeat incidences. Shrinking to 209 repeats and 602 incidences loses 15 entire sets at a cost of at least 30 of the 51 lost incidences. Hence at most 21 retained sets lost members. At least 169 of the 190 cross-line sets retain their entire membership. For an otherwise fixed set-local score defined even without the shift, a bound for the earlier 205 uses 15 missing and at most 21 altered cross-line scores. An apparent +57/190 = +0.30 would still allow zero upstream by this bound. This says nothing about prior exclusions, post-selection errors, scores requiring unavailable shams or re-estimated global parameters.
+
+## What would discriminate a geometric effect?
+
+A **conditionally blind** automatic locator is logically possible on separable lines. An independent custodian would fix the frame from permissible reading addresses alone before touching any boxes. Hide the upper line's lower extent and the focal top behind fixed, broad bands defined from independent page coordinates and remote ordinary bodies. Exclude both the focal and shifted neighborhoods from deskew, scale and line fitting. The locator may align existing readings to visible lower bodies and remote flanks, retaining every candidate or failure. No supplied traced x, width, confidence, dynamic mask outline or selection by successful contact separation. Freeze addresses and shifts before separate readers get upper-only and lower-only views. This controls *additional* leakage conditional on the supplied readings. It cannot independently certify that the original readings or the selected 209 sets were unbiased.
+
+For an AI-only diagnostic before any native use, an independent generator could create known layered lines with full answer coordinates. Independently vary true top and overhead depth at fixed body, transcript, line geometry and trial IDs. Include compensating word splits, repeated lower bodies, bends, varying thickness, missing flank anchors, contacts and wrong line order. Require identical locator choices, coverage and masks under hidden-only changes. Test recovery on the complete intended population including failures, against a known zero, a planted response and translated windows with matched geometry. A hidden-only change in acceptance exposes selection. An effect on the independent zero or too many unbounded failures defeats the measurement. Invariance alone does not establish correct addresses.
+
+Two repeated lower bodies can offer identical visible inputs with different ordinal assignments. At contact the same composite vertical stroke admits different divisions between the two layers. No reader of that composite alone can always choose correctly. What is missing is independent validation of assignments and rejection probabilities across difficult **and** easy cases, an error bound tight enough to rule out the adverse explanation, and a scope-cleared all-opportunity denominator. Synthetic success could test software, not certify those rates on manuscript writing. Even a genuine association could reflect selection of words, adaptation of the upper line or both. No chronology, mechanism of language or sign meaning follows.
+
+Run the two offline checks from the project root. Neither performs fitting or replays the source inventory.
+
+```
+python -I -B -S tools/gallows_machine_bounds.py
+python -I -B -S tools/gallows_selection_inventions.py
+```
+
+The [second script](../tools/gallows_selection_inventions.py) verifies the invented examples and checks the bounded-score corrections by enumerating tiny possible truths. All comparisons here are documentary or mathematical.

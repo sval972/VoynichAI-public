@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T20:29:16.603805+00:00",
+  "verifier_sha256": "0258c6a570963256097cd9876ef77ed5427507b303baaebe21481dc1767c7325",
+  "fixture_tests": 148,
+  "independent_initializations": 21,
+  "independent_scalar_cases": 78,
+  "parameter_gradient_coordinates": 232500,
+  "input_gradient_coordinates": 790056,
+  "graph_probabilities": 78,
+  "exhaustive_target_masses": 18,
+  "directional_checks": 156,
+  "maximum_forward_difference": 4.440892098500626e-16,
+  "maximum_normalized_loss_difference": 3.410605131648481e-13,
+  "maximum_parameter_gradient_difference": 6.724576451233588e-11,
+  "maximum_input_gradient_difference": 1.7474910407599964e-13,
+  "maximum_normalized_direction_error": 9.314553984035143e-08,
+  "optimizer_updates_replayed": 54,
+  "full_states_exact": true,
+  "prior_unique_hash_checks": 11991,
+  "manuscript_data_read": false
+}

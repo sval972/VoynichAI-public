@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-01T02:19:43.466180+00:00",
+  "verifier_sha256": "eb6a0d5054c10c2943e2f60f287ac68aabd6d6afdac638dbb2c5c1f5fa836234",
+  "occurrences": 92160,
+  "cells": 3660,
+  "top_tables": 72,
+  "prior_unique_hash_checks": 6494,
+  "tests": 7,
+  "main_holdout_used": false
+}

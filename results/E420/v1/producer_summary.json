@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "body_seconds": 63.88120590004837,
+  "assets_verified": [
+    "models/pretrained_raw/E420/catmus-medieval-1.6.0.mlmodel",
+    "data/raw/E420_runtime_sources/kraken-6.0.0-py3-none-any.whl"
+  ],
+  "total_bytes_written": 21362969,
+  "http_requests": 2,
+  "attempts": 2,
+  "fatal": null,
+  "no_execution_install_inference": true,
+  "no_native_or_protected_values": true
+}

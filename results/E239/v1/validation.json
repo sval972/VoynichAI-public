@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "verifier_sha256": "d635f5c1ba5961c7e35b071865a4a883e86791b610eb25e22635461c1b6afc77",
+  "fixtures": 83,
+  "new_bound_or_graph_implementation_imported": false,
+  "literal_bound_records": 70380,
+  "positive_literal_paths": 456144,
+  "independent_searches": 12420,
+  "prior_unique_hash_checks": 25131,
+  "seconds": 59.80301260000124
+}

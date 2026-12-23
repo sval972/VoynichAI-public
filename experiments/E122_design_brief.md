@@ -1,0 +1,5 @@
+# E122: Independent lexical semantics and transmission audit
+
+E121 confirms printed عرعر in the medieval compendium; modern genus and historical Hebrew referent remain uncertain. Register a bounded primary audit before searching: at most6 queries,4 primary source/edition families,8 substantive web opens and6 inspected scan pages,1 new scan up to50MiB. Prefer original scholarly lexicons/author editions and primary medieval commentary, not unsourced plant-name lists. Original Lane lexical entry and a named Hebrew commentary/critical lexicon are candidate families; do not assume their glosses agree.
+
+Record literal word, date of authored work versus edition, gloss, named source authority, competing senses and transmission relation. A later lexicon's medieval quotation is retrospective evidence, not a new medieval witness. Do not derive a Greek identity from E121's uncertain word. Prediction: at least one primary lexicon explicitly relates the Arabic name to juniper; retain species and semantic ambiguities. Keep all botanical, Voynich reading/mapping and reserved source/native gates unchanged.

@@ -1,0 +1,15 @@
+# How many independent gathering boundaries can the development leaves test?
+
+**Two current-binding turns meet the local comparison, and they share a sheet.** The physical roster resolves E2335's uncertainty about membership. The limiting evidence is now the number of independent transitions. Holding out the sheet shared by the two turns leaves zero. No vocabulary was inspected.
+
+We used the numbered physical leaf spans in Layfield and Davis, Table 5, including losses. Admission used only previously released ordinary, individually addressed sides from the allowed development manifest and the published Davis hand exceptions. An endpoint needed a single joint Currier/hand/section label. A turn goes from the verso of leaf (n) to the recto of leaf (n+1). For either endpoint as anchor, the within-gathering donor must have the same face role as the across-gathering donor and lie exactly as far away on the other side of the anchor. This compares distance in numbered leaves and keeps the two target faces unchanged. The mirror donor necessarily reverses direction; any directional writing effect would still need a control. Foldout panels and gaps are not treated as successive ordinary sides. [Table 5](https://doi.org/10.4000/16k0a) · [E2335 source limit](E2335_YALE_COLLATION_PASSAGE_REPORT.md) · Released attribution metadata
+
+| Eligible turn | Equidistant donor within the anchor's gathering | Outcome |
+|---|---|---|
+| f16v → f17r | f15r for anchor f16v, or f18v for anchor f17r | Two offers for the same transition, all Hand 1, Currier A, herbal |
+| f24v → f25r | f23r for anchor f24v | One offer, same stratum |
+| f56v → f57r | No matched comparison | Changes from Hand 1, Currier A to Hand 5, Currier B, within the herbal section |
+
+There are three eligible physical turns, two stratum-matched boundaries, three anchored offers and five distinct sheets among the matched endpoints and controls. The outer sheet of quire 3 contains f17 and f24 and supplies all three offers. Quire 3’s second sheet supplies two of their controls. The strict TRAIN-only panel supplies zero matched offers. Even when both TRAIN and VAL are admitted, at most one transition can be enrolled without reusing parchment.
+
+Allowing an anchor to look up to seven numbered leaves away yields 49 equidistant comparisons, covering five boundaries. In quire order, 1/2 contributes 4, 2/3 contributes 20, 3/4 contributes 20, 4/5 contributes 2 and 6/7 contributes 3. This total includes the three adjacent offers. Choices can be made across all five boundaries with disjoint sheets, but at most three can avoid reusing entire gatherings: e.g. 2/3, 4/5 and 6/7. The first four boundaries form a four-edge path, from which at most two non-touching edges can be chosen; 6/7 adds one. These wider comparisons concern membership at matched folio distance, a different observable from an actual page turn. They provide no additional independent examples of the adjacent-turn prediction. E2386's conjugate mates are another distinct relation. Close before scoring. All offers and sheet reuse · Metadata-only enumerator · [E2386](E2386_CONJUGATE_COVERAGE_DECISION.md)

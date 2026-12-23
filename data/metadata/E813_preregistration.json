@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-17T16:49:01.098073+00:00",
+  "before_implementation_and_source_pixel_analysis": true,
+  "source_image_path": "results/E807/v1/render/pages/page-13.png",
+  "source_image_sha256": "3a6dca7cfec758b6119c1cf455cf114e9abdd7e47827d50e2ec2e2f48462423c",
+  "fixed_slots": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "thresholds": [
+    128,
+    64,
+    192
+  ],
+  "known_development_not_blind": true,
+  "no_new_visual_views": true,
+  "no_native_or_holdout": true,
+  "bindings": {
+    "experiments/E813_WILLIS_SYMMETRY_ATTACHMENT_PROTOCOL.md": "9f8cd01969767dbabbb15f20a9e6d1ef00b383ad986c949d2630ed03563accaf",
+    "logs/source_history_lookups/E813_manual_history_v1.json": "b0f238ce2e9c80306c95c3a6f59e4fbec3b5b881b353932302ceabd0e12a81b8",
+    "logs/source_history_lookups/E813_selected_pixels_v1.json": "f63429c6d47133e2e6cc25c003a280c5b80a9f3d423fd792a68b687194ffebb2",
+    "reports/E812_WILLIS_SIXWAY_ROLE_ANNOTATION_REPORT.md": "e0c22da73e7336703a921abfb949ce600f198cc15c5e5c29a0ab63f4f658593d",
+    "results/E812/v1/observations/13_observation.json": "a17169764a4285d69bc62b6b2be471b7a40a582c8c8027f3fd8b0b1be358c2e0",
+    "results/E812/v1/observations/role_decision.json": "332e645a9fb728dbe71736dfb2fefd1c33106dfc7daeb5a6b2a3c343f51c9b26",
+    "results/E812/v1/independent_audit.json": "a3d6b0eb8ac1b21a220472954df9bec8ec67f035b35d3277db3244818729e57e",
+    "data/metadata/E812_exposure_log.json": "a7469d143c0fa94c187a1809173d6bab8cb102f11ebe9a9fe57506328d48fb79",
+    "results/E812/report_artifact_manifest.json": "97c28cab640c01c364805f845ffb400ff1152c13eb72f02cd09122b878fb8ee5",
+    "reports/E811_WILLIS_TWO_CVC_DERIVATIONS_REPORT.md": "e2de12ebb0ab1d691b7cc16b00e47e0b728314261809a4ba12ff9fd2323217fc",
+    "reports/E758_RETAINED_TRAIN_POINT_MEASUREMENT_REPORT.md": "3a6e2439aadecbad6700b6ead45034864f5f5f30f660ba8ba396c1b831d7a1ae",
+    "reports/E762_PHOTOMETRIC_COMPONENT_CONTROL_REPORT.md": "93cdce79f0dcde355156141ed9e106e432985e47aca5cbb58ab4594f708438b6",
+    "results/E807/v1/render/pages/page-13.png": "3a6dca7cfec758b6119c1cf455cf114e9abdd7e47827d50e2ec2e2f48462423c",
+    "reports/E757_SPATIAL_COMPONENT_MEASUREMENT_REPORT.md": "1dce36fa47bc9d2420a3c69594987d40848d588c6e0727fc207c9dfa3d10c1db"
+  }
+}

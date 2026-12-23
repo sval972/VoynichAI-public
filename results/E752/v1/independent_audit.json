@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-17T02:44:27.603981+00:00",
+  "all_complete": true,
+  "P0": "PASS",
+  "P1": "PASS_SINGLE_OBSERVER_PRINTED_POSITIONAL_CONTROL",
+  "P2": "NOT_READY",
+  "original_pdf_bytes": 1014880,
+  "pagecount": 19,
+  "printed_pages": [
+    383,
+    384
+  ],
+  "observations": 17,
+  "roman_ending_rows": 5,
+  "Greek_comparison_rows": 12,
+  "view_count": 2,
+  "grouped_readings_and_gate_checked": true,
+  "all_scoped_binding_hashes_verified": true,
+  "observer_readings_not_independently_paleographically_certified": true,
+  "no_native_inference_or_full_word_relation": true,
+  "producer_imports": false,
+  "transport_resizing_disclosed": true,
+  "external_peer_review": false
+}

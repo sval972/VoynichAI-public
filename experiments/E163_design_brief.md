@@ -1,0 +1,15 @@
+# E163: Frozen posterior and controlled-length diagnosis of background false text
+
+Proposal only after E162verification. E162largerbudget improves every FITgroup below50%CERandbeatsmispaired, but varied-refusal fails: greedy2/64,beam3/64. One beam-only case is T320Gaussian noiseA64; extra training didnotmonotonicallyimproveemptyrefusal. Keep CAL/FINAL/unselected/author-test/native finalsclosed; no more fitting or outcome-selected checkpoint here.
+
+Question: Does complete-transcript probability accumulation favor false nonempty output even when every single frame is best classifiedblank? Distinguish that mechanism from beam approximation, trained-emission nuisance sensitivity and physicalglyphclaims. This is adaptive diagnosis of exposed/generated controls, not a new-sourceconfirmation or a thresholdrescue.
+
+Pin E162round600paired/mispaired white/variedweights and E156grid/code. First auditall64originalbackgroundcases inallfourarms, bothdecoders, preservingallblank pathlogprobability, exactselectedtranscriptprobability, argmaxnonblankframecount and selected-versus-empty margin. Prediction1: everypaired_varied nonemptybeam result has exactselectedprobability above exactemptyprobability; failure would exposea decoderapproximation qualification. No probability is interpretedas calibrated correctness.
+
+Thenfixedsoftwareemissionrepetition experiment:16basebackgrounds atT40 (fourfamilies/fouramplitudes) fromunchangedE156recipes. Computeeachfrozenmodel's40frameemissionmatrix once; repeatexactrows1/2/4/8times (T40/80/160/320). This preserves every single-frame score/argmax preference and isolates decoderlength/sequenceprobability under repeated scores. It is not a reconstructedphysicalscan and doesnotclaimchangedbackgroundmorphology. Save exactemissionblockhashes, allprobabilities/outputs/greedycollapse accounting; no target or pixel manipulation passedoffas originalsource. Fourarms/twodecoders/64repetitioncases=512outputs, plus512originalgridoutputs=1024total.
+
+Prediction2: at leastonepaired_varied case withrepeat>1is greedyemptyyetbeamnonempty. Preserve failure if fixedbaseblocks do notproduceit. Exactemptylogprobability must scale byrepeat and per-frame argmax patterns repeat exactly; these are mathematical invariants, not an independent empirical breakthrough. Compareallrepeats/families/amplitudes; no chosen threshold/newnoise seed/alternatepositivecase.
+
+Add scientific helpertestsfor score-matrix repetition/greedycollapse/emptyprobability identities and numericalcaps; reuseexhaustiveCTC/beam tests. Independently reconstructoriginalrasters/emissions, verifyall1024outputs/probabilities/beam bounds and invariants, oldweight/source pins and priorhashes. Estimate3–8minutesCPUplusverification, cap600secondsaftercompleteoutput, smallartifacts<10MB, noGPU/Azure. Notifybeforelive. Reports explain inplainlanguage howmanyweak possibilities cancompete with silence, withoutimplying sound values or translation.
+
+Useverifiedmechanism tochooseonefocused frontend/capacity or refusal-control design. ExistingG3/G5/physicalglyph/realunknown-background gatesremainopen; no CALacquisitionuntil separatelyfrozen evaluation isjustified.

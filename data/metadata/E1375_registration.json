@@ -1,0 +1,32 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1373_exposure_and_closure.json": "cecb9dfe7ccf1be27ec561ae1f15cbad096296c7c3f5bc1fcf831a426389bae5",
+    "data/metadata/E1374_exposure_and_closure.json": "132f58d3d8bdd6f338205ff6f0b810e6e11bdfa4c0b3dfe65c7e25525ad5edae",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1375_STATIONARY_ONE_PAIR_CAPACITY_PROTOCOL.md": "6f5cd2767f9f1ff5eac3f314554e65ee059e4ec5cdf50e9a530e1b0a9032dca7",
+    "tools/E1371.py": "b95cc4301271bc019f2496819320d593836a5baacc1db121016e205043eb4fea",
+    "tools/E1373.py": "db99e3e9d711eaf7b530b33d62377b5c7f18b0df443ab39927225bdeae9493e0",
+    "tools/E1374.py": "3406732f0ec99af2682a420bfc3e271604699b8389ffec12f11707ea86ccba29",
+    "tools/E1375.py": "94b7e1a1f167e47f0f33d3ceab79fa80dc491c5e1dda26df7d05ea99ed924627"
+  },
+  "lane": "adaptive TRAIN stationary pair capacity",
+  "passes_per_phase": 4,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1373/auditor.json.gz": "24d5db322eac26c68d380498aaad6f57c44b1e85e3ca0fe53bab7505099a17c2",
+      "results/E1374/auditor.json.gz": "c18414d29ee7b321aa266025dba04078223e6b3447863bcd09bf6be12192241f"
+    },
+    "producer": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1373/producer.json.gz": "329e59363cd361574cc4d4a51da3c963d011998861a1f4dc8c5b9c083bb069e2",
+      "results/E1374/producer.json.gz": "1578aea89631d4b04ec8f3d19ca4be680f402cc4a06bbfca29b8891c0355143b"
+    }
+  },
+  "study": "E1375",
+  "wall_seconds_per_phase": 90
+}

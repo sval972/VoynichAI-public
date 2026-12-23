@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T02:48:56.479527+00:00",
+  "verifier_sha256": "cd30e3334d35192e758e56be3d265b4ce18ef6d1e657f9216182fd8eae497dfe",
+  "sources": 6,
+  "anchors": 5,
+  "queries": 8,
+  "conservative_page_budget_used": 12,
+  "download_bytes": 9560895,
+  "source_pages_pixel_replayed": 2,
+  "prior_unique_hash_checks": 7268,
+  "main_holdout_used": false,
+  "reserved_Arabic_book_used": false
+}

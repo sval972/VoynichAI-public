@@ -1,0 +1,25 @@
+{
+  "status": "execution_complete_failures_preserved",
+  "P1_direct_bytes_exact": true,
+  "P2": "FAIL",
+  "pairs": [
+    {
+      "range_index": 0,
+      "both_complete": true,
+      "direct_seconds": 30.826250600046478,
+      "API_seconds": 22.2745926999487,
+      "direct_under_half_API": false
+    },
+    {
+      "range_index": 1,
+      "both_complete": true,
+      "direct_seconds": 17.08449199993629,
+      "API_seconds": 24.813993100076914,
+      "direct_under_half_API": false
+    }
+  ],
+  "requests": 5,
+  "seconds": 110.85614300007,
+  "no_archive_or_native_pixel_decode": true,
+  "no_source_route_switched": true
+}

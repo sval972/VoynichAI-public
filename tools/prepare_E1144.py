@@ -1,0 +1,8 @@
+"""Register one frozen count/style dependence; never opens original metadata."""
+import json,hashlib
+from pathlib import Path
+from datetime import datetime,timezone
+R=Path(__file__).resolve().parents[1]
+ps=['experiments/20261031_CYCLE9_COUNT_STYLE_DECISION.md','experiments/E1144_COUNT_STYLE_COUPLING_PROTOCOL.md','tools/prepare_E1144.py','results/E1122/manifest.json','results/E1124/manifest.json','results/E1128/manifest.json','results/E1129/manifest.json','results/E1142/manifest.json','results/E1143/manifest.json','reports/E006_JOINT_MODELS_REPORT.md','reports/E007_METADATA_SUPPORT_REPORT.md','reports/E1129_SHARED_WORD_EXTENT_REPORT.md','reports/E1142_PERSISTENT_SPELLING_PROFILE_REPORT.md','reports/E1143_PROFILE_JOINT_GENERATION_REPORT.md','src/statistics/persistent_profiles.py','src/statistics/shared_word_extent.py','tools/E1142_profile_oracle.py']
+with (R/'data/metadata/E1144_preregistration.json').open('x',encoding='utf-8') as f:json.dump(dict(utc=datetime.now(timezone.utc).isoformat(),before_native_target_reweighting=True,TRAIN_only=True,newfit=False,original_metadata_reads_authorized=False,old_generated_body_reads_authorized=False,models=['INDEPENDENT_STATE','MONOTONE_STATE'],orientation='smaller FIT c2 meanK low;tieA',primary='equal physical group gain bits/group',point_margin=.10,bootstrap_draws=2000,phase_seconds=300,audit_seconds=300,qualification_forecast_cap=120,output_cap_bytes=16777216,bindings={p:hashlib.sha256((R/p).read_bytes()).hexdigest() for p in ps}),f,indent=2);f.write('\n')
+print('E1144 registered; immutable count/profile marginals, no target effects read')

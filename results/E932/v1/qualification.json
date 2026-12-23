@@ -1,0 +1,509 @@
+{
+  "utc": "2026-10-21T05:15:32.527378+00:00",
+  "status": "PASS",
+  "owned_marker_fixtures_not_entropy_decoder_truth": true,
+  "header_cases": [
+    {
+      "name": "baseline_color",
+      "accepted": true
+    },
+    {
+      "name": "progressive_color",
+      "accepted": true
+    },
+    {
+      "name": "grayscale",
+      "accepted": true
+    },
+    {
+      "name": "APP_before_frame",
+      "accepted": true
+    },
+    {
+      "name": "marker_fill",
+      "accepted": true
+    },
+    {
+      "name": "empty",
+      "accepted": false
+    },
+    {
+      "name": "SOI_only",
+      "accepted": false
+    },
+    {
+      "name": "bad_start",
+      "accepted": false
+    },
+    {
+      "name": "EOI_before_SOS",
+      "accepted": false
+    },
+    {
+      "name": "no_marker",
+      "accepted": false
+    },
+    {
+      "name": "truncated_length",
+      "accepted": false
+    },
+    {
+      "name": "short_length",
+      "accepted": false
+    },
+    {
+      "name": "segment_overrun",
+      "accepted": false
+    },
+    {
+      "name": "missing_SOS",
+      "accepted": false
+    },
+    {
+      "name": "duplicate_SOF",
+      "accepted": false
+    },
+    {
+      "name": "unsupported_SOF",
+      "accepted": false
+    },
+    {
+      "name": "zero_width",
+      "accepted": false
+    },
+    {
+      "name": "oversize_width",
+      "accepted": false
+    },
+    {
+      "name": "bad_components",
+      "accepted": false
+    },
+    {
+      "name": "scan_before_frame",
+      "accepted": false
+    },
+    {
+      "name": "header_cap",
+      "accepted": false
+    },
+    {
+      "name": "stuffed_marker_before_scan",
+      "accepted": false
+    },
+    {
+      "name": "restart_before_scan",
+      "accepted": false
+    },
+    {
+      "name": "truncated_marker",
+      "accepted": false
+    }
+  ],
+  "known_metadata_cases": [
+    "valid_complete_fresh_import_path",
+    "progressive",
+    "gray",
+    "protected_owner",
+    "duplicate_owner",
+    "duplicate_page",
+    "missing_owner",
+    "duplicate_canvas",
+    "missing_canvas",
+    "wrong_label",
+    "wrong_frame",
+    "wrong_image_URL",
+    "wrong_dimensions",
+    "float_dimensions",
+    "duplicate_acquisition",
+    "wrong_acquisition_hash",
+    "wrong_acquisition_size",
+    "wrong_attempt_URL",
+    "wrong_attempt_status",
+    "invented_rights",
+    "missing_priming",
+    "not_all_old_TRAIN",
+    "different_old_mask",
+    "ineligible_group",
+    "documentary_excluded",
+    "promoted_old_fivefold",
+    "bool_fold_count",
+    "changed_original_support",
+    "unknown_exposure_erased",
+    "known_reserved_target",
+    "expected_checksum_wrong",
+    "bool_mask",
+    "absent_entity",
+    "LFS_pointer_not_entity",
+    "bad_header"
+  ],
+  "fresh_full_final_entries": [
+    {
+      "name": "valid_complete_fresh_import_path",
+      "path": "results/E932/v1/qualification/valid_complete_fresh_import_path/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOMINAL_SOURCE_AND_ENCODED_FRAME_CONSISTENT_ONLY",
+      "prediction": true
+    },
+    {
+      "name": "progressive",
+      "path": "results/E932/v1/qualification/progressive/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOMINAL_SOURCE_AND_ENCODED_FRAME_CONSISTENT_ONLY",
+      "prediction": true
+    },
+    {
+      "name": "gray",
+      "path": "results/E932/v1/qualification/gray/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOMINAL_SOURCE_AND_ENCODED_FRAME_CONSISTENT_ONLY",
+      "prediction": true
+    },
+    {
+      "name": "protected_owner",
+      "path": "results/E932/v1/qualification/protected_owner/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "duplicate_owner",
+      "path": "results/E932/v1/qualification/duplicate_owner/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "duplicate_page",
+      "path": "results/E932/v1/qualification/duplicate_page/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "missing_owner",
+      "path": "results/E932/v1/qualification/missing_owner/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "duplicate_canvas",
+      "path": "results/E932/v1/qualification/duplicate_canvas/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "missing_canvas",
+      "path": "results/E932/v1/qualification/missing_canvas/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "wrong_label",
+      "path": "results/E932/v1/qualification/wrong_label/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "wrong_frame",
+      "path": "results/E932/v1/qualification/wrong_frame/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "wrong_image_URL",
+      "path": "results/E932/v1/qualification/wrong_image_URL/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "wrong_dimensions",
+      "path": "results/E932/v1/qualification/wrong_dimensions/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "float_dimensions",
+      "path": "results/E932/v1/qualification/float_dimensions/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "duplicate_acquisition",
+      "path": "results/E932/v1/qualification/duplicate_acquisition/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "wrong_acquisition_hash",
+      "path": "results/E932/v1/qualification/wrong_acquisition_hash/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "wrong_acquisition_size",
+      "path": "results/E932/v1/qualification/wrong_acquisition_size/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "wrong_attempt_URL",
+      "path": "results/E932/v1/qualification/wrong_attempt_URL/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "wrong_attempt_status",
+      "path": "results/E932/v1/qualification/wrong_attempt_status/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "invented_rights",
+      "path": "results/E932/v1/qualification/invented_rights/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "missing_priming",
+      "path": "results/E932/v1/qualification/missing_priming/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "not_all_old_TRAIN",
+      "path": "results/E932/v1/qualification/not_all_old_TRAIN/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "different_old_mask",
+      "path": "results/E932/v1/qualification/different_old_mask/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "ineligible_group",
+      "path": "results/E932/v1/qualification/ineligible_group/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "documentary_excluded",
+      "path": "results/E932/v1/qualification/documentary_excluded/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "promoted_old_fivefold",
+      "path": "results/E932/v1/qualification/promoted_old_fivefold/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "bool_fold_count",
+      "path": "results/E932/v1/qualification/bool_fold_count/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "changed_original_support",
+      "path": "results/E932/v1/qualification/changed_original_support/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "unknown_exposure_erased",
+      "path": "results/E932/v1/qualification/unknown_exposure_erased/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "known_reserved_target",
+      "path": "results/E932/v1/qualification/known_reserved_target/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "expected_checksum_wrong",
+      "path": "results/E932/v1/qualification/expected_checksum_wrong/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "bool_mask",
+      "path": "results/E932/v1/qualification/bool_mask/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "absent_entity",
+      "path": "results/E932/v1/qualification/absent_entity/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "LFS_pointer_not_entity",
+      "path": "results/E932/v1/qualification/LFS_pointer_not_entity/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "bad_header",
+      "path": "results/E932/v1/qualification/bad_header/final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_SOURCE_OR_METADATA",
+      "prediction": false
+    },
+    {
+      "name": "audit_foreign_read",
+      "path": "results/E932/v1/qualification/audit_foreign_read/final.json",
+      "P0": "NOT_READY_TECHNICAL_GATE",
+      "P1": "POST_HOOK_DENIAL",
+      "prediction": null
+    },
+    {
+      "name": "audit_foreign_write",
+      "path": "results/E932/v1/qualification/audit_foreign_write/final.json",
+      "P0": "NOT_READY_TECHNICAL_GATE",
+      "P1": "POST_HOOK_DENIAL",
+      "prediction": null
+    },
+    {
+      "name": "audit_cache",
+      "path": "results/E932/v1/qualification/audit_cache/final.json",
+      "P0": "NOT_READY_TECHNICAL_GATE",
+      "P1": "POST_HOOK_DENIAL",
+      "prediction": null
+    },
+    {
+      "name": "audit_listing",
+      "path": "results/E932/v1/qualification/audit_listing/final.json",
+      "P0": "NOT_READY_TECHNICAL_GATE",
+      "P1": "POST_HOOK_DENIAL",
+      "prediction": null
+    },
+    {
+      "name": "audit_network",
+      "path": "results/E932/v1/qualification/audit_network/final.json",
+      "P0": "NOT_READY_TECHNICAL_GATE",
+      "P1": "POST_HOOK_DENIAL",
+      "prediction": null
+    },
+    {
+      "name": "audit_process",
+      "path": "results/E932/v1/qualification/audit_process/final.json",
+      "P0": "NOT_READY_TECHNICAL_GATE",
+      "P1": "POST_HOOK_DENIAL",
+      "prediction": null
+    },
+    {
+      "name": "partial_A_failure",
+      "path": "results/E932/v1/qualification/partial_A_failure/final.json",
+      "P0": "PARTIAL_REQUIRED_SOURCE_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    },
+    {
+      "name": "partial_A_missing",
+      "path": "results/E932/v1/qualification/partial_A_missing/final.json",
+      "P0": "PARTIAL_REQUIRED_SOURCE_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    },
+    {
+      "name": "partial_A_deadline",
+      "path": "results/E932/v1/qualification/partial_A_deadline/final.json",
+      "P0": "PARTIAL_REQUIRED_SOURCE_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    },
+    {
+      "name": "partial_B_failure",
+      "path": "results/E932/v1/qualification/partial_B_failure/final.json",
+      "P0": "PARTIAL_REQUIRED_SOURCE_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    },
+    {
+      "name": "partial_B_missing",
+      "path": "results/E932/v1/qualification/partial_B_missing/final.json",
+      "P0": "PARTIAL_REQUIRED_SOURCE_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    },
+    {
+      "name": "partial_B_deadline",
+      "path": "results/E932/v1/qualification/partial_B_deadline/final.json",
+      "P0": "PARTIAL_REQUIRED_SOURCE_ACTOR",
+      "P1": "UNASSESSED",
+      "prediction": null
+    }
+  ],
+  "audit_negative_controls": [
+    "foreign_read",
+    "foreign_write",
+    "cache",
+    "listing",
+    "network",
+    "process"
+  ],
+  "real_actor_partial_controls": [
+    "A_failure",
+    "A_missing",
+    "A_deadline",
+    "B_failure",
+    "B_missing",
+    "B_deadline"
+  ],
+  "outer_controls": [
+    "failure",
+    "missing",
+    "deadline"
+  ],
+  "auditor_corruption_controls": [
+    "physical_promotion",
+    "erased_read_trace",
+    "wrong_impl_hash",
+    "wrong_role",
+    "changed_check"
+  ],
+  "strict_refusals": [
+    "duplicate",
+    "nonfinite",
+    "surrogate",
+    "utf8",
+    "duplicate_final_key"
+  ],
+  "both_full_fresh_post_hook_import_paths_qualified": true,
+  "all_owned_children_ended": true,
+  "no_actual_image_entity_or_source_metadata_semantics": true
+}

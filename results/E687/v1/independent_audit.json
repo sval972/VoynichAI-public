@@ -1,0 +1,17 @@
+{
+  "all_complete": true,
+  "sourcefree_models": 1344,
+  "sourcefree_questions": 249984,
+  "defined": 224640,
+  "undefined": 25344,
+  "incoming_memory_independence_checked_on_every_defined_control": true,
+  "cross_boundary_counterexample": "CBBB",
+  "native_source_rows": 6316,
+  "native_unit_rows": 12632,
+  "inventories": 8,
+  "transferred_collision_cells": 144,
+  "all_initial_unit_support_and_TRAIN_memberships_verified": true,
+  "no_producer_decoder_inventory_imports": true,
+  "old_UD_matching_not_transferred": true,
+  "lemma_scope": "Word-reset immediate eligible copy plus fixed nonempty literals; not arbitrary stateful encodings"
+}

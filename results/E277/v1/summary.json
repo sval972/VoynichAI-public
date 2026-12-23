@@ -1,0 +1,24 @@
+{
+  "word_model_cases": 126,
+  "output_cases": 1376,
+  "enumerated_action_paths": 1376,
+  "observations": 32,
+  "fixtures": 20,
+  "EM_updates": 60,
+  "initial_log_likelihood": -3326.923233002226,
+  "final_log_likelihood": -3065.928934043187,
+  "initial_penalized_objective": -3326.923233002226,
+  "final_penalized_objective": -3066.9919044311055,
+  "final_parameter_change": 4.440892098500626e-16,
+  "predictions": {
+    "all_DP_probabilities_match_exhaustive": true,
+    "all_60_penalized_updates_nondecreasing": true,
+    "final_penalized_objective_improves": true,
+    "positive_canonical_ambiguity_retained": true
+  },
+  "joint_descriptive_pass": true,
+  "known_topology_source_prior_and_expected_data": true,
+  "no_hidden_path_input_to_fit": true,
+  "no_native_or_historical_recovery_claim": true,
+  "seconds": 0.7838172000047052
+}

@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all12_replays_fit_counts_3072_predictions_10_fixtures_exact": true,
+    "fullword_positive_ge3_worlds_and_mean_gt005_both": true,
+    "each_negative_le1_world_and_mean_le005": true,
+    "all_targets_retained_supported_ge3_worlds_shared_fallback": true,
+    "operational_producer1200_independent1800_peak1GiB": true
+  },
+  "joint_mechanism_control_pass": true,
+  "support_ready": true,
+  "threshold_ambiguous": false,
+  "worlds": 12,
+  "fit_pairs": 3072,
+  "reserved_pairs": 3072,
+  "trace_events": 31516,
+  "scientific_fixtures": 10,
+  "independent_control_draw_replay_alignment_counts_backwards_edit_no_producer_probability_import": true,
+  "bit_summaries_binary64_tolerance": 1e-08,
+  "numerical_seconds": 22.631980900012422,
+  "prior_unique_hash_checks": 36699,
+  "total_seconds": 66.71769600000698
+}

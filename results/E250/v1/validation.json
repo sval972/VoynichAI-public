@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "verifier_sha256": "33452d5de4eb7041e9e48ead515c22467f02b16d2eaf2ef1cb0d3f4ce9d63178",
+  "fixtures": 140,
+  "new_bound_or_compiled_graph_imported_for_expected_values": false,
+  "independent_literal_group_bounds": 4048,
+  "compatible_completion_score_checks": 22264,
+  "candidate_decisions": 7590,
+  "old_missing_score_independently_reconstructed": 1,
+  "source_and_selection_metrics_exact": true,
+  "prior_unique_hash_checks": 32278,
+  "seconds": 1316.3850233999983
+}

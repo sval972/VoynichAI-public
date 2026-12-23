@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-31T05:06:47.837967+00:00",
+  "before_new_analysis_code": true,
+  "derived_TRAIN_only": true,
+  "phase_seconds": 900,
+  "output_cap_bytes": 33554432,
+  "primary": "full-line probability conditional only on original >=3word eligibility",
+  "bindings": {
+    "experiments/E1125_ELIGIBLE_LINE_PROTOCOL.md": "1fb90fc03ceaf0a04318b9c4e392798358948bb34cf7da6c95916088bee43c89",
+    "experiments/20261031_CYCLE5_NEXT_DECISION.md": "3fabd87715842a1fa9edfbf67c9e20dd1abe1b919ea68a60f23fb82fbb167c1a",
+    "tools/prepare_E1125.py": "3ace536b750316067e3bb272c2424dd137f860107c9a7dd12c5f3b4b490d01c0",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "data/metadata/E1124_code_freeze.json": "a26eaa4b9b43f3163d156a251b3611f1c46eb39ea97fcb8911273c135ff045fd",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be"
+  }
+}

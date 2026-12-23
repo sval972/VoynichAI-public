@@ -1,0 +1,12 @@
+{
+  "frozen_utc": "2026-09-22T22:26:44.036763+00:00",
+  "protocol": "experiments/E040_fixed_terminal_protocol_v1.md",
+  "sha256": "9b93802578883f83efca5464b1fe7538ca9d82401db1048e1936bb775ecf18fb",
+  "prior_seal": "results/E039/report_artifact_manifest.json",
+  "prior_seal_sha256": "d258b57e468976fa63502c46f0bbcb48693f7ec72047d2ec46376b6a99393bd8",
+  "inputs": {
+    "results/E026/v1/primary_19/generated_only.txt": "4d533cea2a89853bee74821a89a81c0ce879e1e63719fc3aa9afaad048ec9dc2",
+    "results/E026/v1/primary_55/generated_only.txt": "b0422d23b8243cc09bc993d943147e5bf8c67e30b2f956f33a3f7603c22f7d6f"
+  },
+  "new_terminal_counts_inspected": false
+}

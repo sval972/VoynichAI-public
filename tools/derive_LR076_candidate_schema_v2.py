@@ -1,0 +1,11 @@
+from pathlib import Path
+import sys
+from datetime import datetime,timezone
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import dump,sha
+a=Path('tools/finalize_LR076_metadata.py');z=Path('tools/finalize_LR076_metadata_v2.py');assert not z.exists();t=a.read_text(encoding='utf8');changes={"r['fields']['author_from_uri']==target":"r['fields']['version_uri'].split('.')[0]==target","row['fields']['author_from_uri']=='0646IbnBaytarAndalusi'":"row['fields']['version_uri'].split('.')[0]=='0646IbnBaytarAndalusi'",'tools/finalize_LR076_metadata.py':'tools/finalize_LR076_metadata_v2.py','tools/verify_LR076_metadata.py':'tools/verify_LR076_metadata_v2.py'}
+for before,after in changes.items():assert before in t,before;t=t.replace(before,after)
+needle='No source byte is repaired/replaced.';assert needle in t;t=t.replace(needle,needle+'\nThe first candidate-registry preparation also stopped on a schema assumption:\nauthor_from_uri contains a spaced display name, not the compact author ID.\nThe v2 finalizer uses the explicit version-URI prefix; source fields, the failed\nfinalizer and all earlier files remain. No corpus admission occurred.')
+z.write_text(t,encoding='utf8');v=Path('tools/verify_LR076_metadata_v2.py');assert not v.exists();v.write_text(Path('tools/verify_LR076_metadata.py').read_text(encoding='utf8').replace('tools/finalize_LR076_metadata.py','tools/finalize_LR076_metadata_v2.py'),encoding='utf8')
+failure=Path('logs/LR076_candidate_identity_preparation_failure.json');assert not failure.exists();dump(failure,dict(stage='prepare_before_registry_report_or_output_freeze',error='AssertionError len(author)==3 and len(named)==2',cause='author_from_uri is spaced human-readable display name; compact author ID is the version_uri prefix',source_values_unchanged=True,physical_disk_error=False))
+p=Path('data/metadata/LR076_candidate_schema_amendment_v2.json');assert not p.exists();paths=[a.as_posix(),z.as_posix(),v.as_posix(),failure.as_posix(),'tools/derive_LR076_candidate_schema_v2.py'];dump(p,dict(utc=datetime.now(timezone.utc).isoformat(),before_v2_candidate_preparation=True,changes=changes,bindings={x:sha(x) for x in paths},no_corpus_admission=True))

@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-15T16:29:53.650832+00:00",
+  "before_context_aggregation": true,
+  "outcome_informed_by_E655": true,
+  "bindings": {
+    "experiments/E656_SINGLE_CODEPOINT_CONTEXT_AUDIT_PROTOCOL.md": "dca0baa98e119e375cd31ce8aa75e95f9cbee9db811d00617be7150f7b0aec20",
+    "tools/register_E656_short_contexts.py": "0608c2a51268dc2a783e43afa7c9bcdfa3be28f8d037b25bb73cd94cfdcd3ca0",
+    "results/E655/report_artifact_manifest.json": "f1164d92a0754e4367f430ea006da65c356acaa47968712591a4f071d4a0b297",
+    "results/E655/retention_validation.json": "a0f366f4672b9f7bef693dcf01062445c6978658097ea140a0d94455c11435b3",
+    "results/E596/v1/types_by_witness.json": "2af6d9c08d71850dfd8f20c51e138cadabf931f8fd24a65ca6d053039a64fa4f",
+    "results/E596/v1/selected_token_references.jsonl.gz": "132f132e42bc7ef8bb9d61dc392704049d4a35471c929b2450bb28c400040e9f",
+    "results/E596/v1/locus_membership.json": "4f78053f2c1b2f751ff7d60e368c513198f1005848831ad84f16d2b1e6a18d73",
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "views": [
+    "ZL|strict-v1",
+    "IT|strict-v1"
+  ],
+  "selection": "all literal Unicode-codepoint-length1 tokens",
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E656_STOP_AFTER_CURRENT_LOCUS",
+  "no_protected_or_image_exposure": true
+}

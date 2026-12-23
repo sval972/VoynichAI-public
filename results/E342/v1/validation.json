@@ -1,0 +1,38 @@
+{
+  "status": "pass",
+  "qualification_pass": true,
+  "gates": {
+    "posterior_exact_match": true,
+    "conservation_simplex_mass": true,
+    "directional_derivatives_exact": true,
+    "one_step_MAP_objective_nondecrease": true,
+    "mixture_responsibilities_and_fixtures": true
+  },
+  "posterior_cases": 315,
+  "MAP_updates": 36,
+  "derivative_cases": 36,
+  "polynomial_evaluations": 168,
+  "enumerated_complete_paths": 6435,
+  "finite_mass_checks": 21,
+  "scientific_fixtures": 12,
+  "independent_tamper_checks": 4,
+  "strict_objective_increases_by_mode": {
+    "EDIT_ONLY": 18,
+    "FIXED_MIXTURE": 18
+  },
+  "minimum_objective_ratio_by_mode": {
+    "EDIT_ONLY": [
+      14348907,
+      1048576
+    ],
+    "FIXED_MIXTURE": [
+      4053211077702843,
+      3051757812500000
+    ]
+  },
+  "independent_algorithm_no_producer_import": true,
+  "no_ML_global_optimum_native_or_mechanism_claim": true,
+  "math_seconds": 0.5924008999718353,
+  "total_seconds": 45.74947559996508,
+  "prior_unique_hash_checks": 37503
+}

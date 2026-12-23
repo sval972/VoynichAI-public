@@ -1,0 +1,5 @@
+from pathlib import Path
+import sys,json
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools import E942_io as io
+io.guard('OP_E942_final_v1');a=io.read(io.BASE+'/independent_audit.json');v={k:a.get(k)for k in ['P0','P1','prediction_pass','metadata','acquisition_summary','all_owned_children_ended','limitations']};text=json.dumps(v,indent=2,ensure_ascii=True,allow_nan=False)+'\n';assert len(text)<=io.read(io.REG)['summary_scalar_cap'];io.local(io.BASE+'/reading').mkdir(exist_ok=False);io.local(io.BASE+'/reading/projection.txt').open('xb').write(text.encode('ascii'));io.write(io.BASE+'/reading/intent.json',dict(utc=io.now(),audit_SHA256=io.sha(io.BASE+'/independent_audit.json'),projection_SHA256=io.sha(io.BASE+'/reading/projection.txt'),projection_scalars=len(text),original_once=True,selected_metadata_and_both_prefixes_only=True,no_fullfirstpage_introbody_otherpage_figure_or_result=True));print('E942 original selectedmetadata+bothprefix projection prepared; not read.')

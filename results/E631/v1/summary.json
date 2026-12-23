@@ -1,0 +1,23 @@
+{
+  "status": "READY_PENDING_AUDIT",
+  "models": 32,
+  "native": 16,
+  "known": 16,
+  "groups": 42,
+  "virtual_native_members": 256,
+  "source_boundary_records": 72,
+  "fixtures": 15,
+  "literal_parse_oracles": 126,
+  "all_source_boundaries_equal": true,
+  "formal_scope_by_kind": {
+    "NATIVE_ROUTE_UNION": {
+      "True": 16
+    },
+    "KNOWN_BLIND_BASE": {
+      "True": 14,
+      "False": 2
+    }
+  },
+  "seconds": 0.8652623999951174,
+  "no_cipher_search": true
+}

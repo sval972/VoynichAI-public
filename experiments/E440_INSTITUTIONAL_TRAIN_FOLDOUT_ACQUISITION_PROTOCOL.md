@@ -1,0 +1,12 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E440 — Institutional TRAIN foldout source, no views or coordinate transfer
+
+Freeze exactly Yale canvas index157 /1006231, label `85v and 86r (foldout)`, from the existing preserved canvas inventory. Complete physical group f85_f86/fRos is TRAIN. Six selector fixtures reject nontraining roles, ambiguous/near labels and wrong canvas/image/service identities. No other page/group, protected image/text, author classification or corpus value. Existing E436 JPEG and E439 unknown alignment retained unchanged.
+
+Two ordinary fixed GETs: `https://collections.library.yale.edu/iiif/2/1006231/info.json`, then `https://collections.library.yale.edu/iiif/2/1006231/full/full/0/default.jpg`. Preserve metadata and image bytes/responses/SHA256. Metadata1MiB, image64MiB, decoded120million pixels, cooperative300seconds/socket30seconds; up to two redirects only identical HTTPS host/path/query. No login, retry, alternate service/size/image, browser or external code. Incomplete/partial failures retained. Validate current service @id exactly1006231 and positive integer dimensions before image request. Image MIME image/jpeg, preserve original color mode/pixels, no resize, crop, rotation, filter, enhancement or OCR.
+
+I1: exact selected source identities/roles/preregistration and six fixtures. I2 prediction: fresh service dimensions and decoded JPEG equal old metadata7925×7268, RGB and JPEG. Record changed dimensions/mode as negative/unknown with original bytes preserved; do not force them to match. Save decoded pixel-byte SHA256 and dimensions as provenance observations, not features. I3: independent receipts/hash/source-role and separately decoded pixel checksum/size/format audit, acquired outputs frozen before audit. Shared Pillow JPEG decoder disclosed; no original photographic-negative/checksum history claim. This is the institution's currently served image, not an assertion that its JPEG is the camera original.
+
+No manual image views, annotation-coordinate transfer, pixel fit, native linguistic statistics, transcription, glyph boundaries/counts, training or decoding in E440. Current viewer aspect ratio differs, so higher-resolution annotation mapping requires separate source-free qualified registration and a frozen TRAIN image fit; never silently change annotation units or retroactively repair E439.
+

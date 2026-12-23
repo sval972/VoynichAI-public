@@ -1,0 +1,38 @@
+{
+  "utc": "2026-10-16T19:55:58.720991+00:00",
+  "fixtures": 10,
+  "visible_labels": 17,
+  "positions": 41,
+  "differing_labels": 15,
+  "agreeing_labels": 2,
+  "differing_positions": 33,
+  "agreeing_positions": 8,
+  "profile_conflicts_on_differing_labels": 15,
+  "reference_path": {
+    "steps": 7,
+    "ID_steps": 3,
+    "nonID_steps": 4,
+    "zero_emission_steps": 0,
+    "positive_emission_steps": 7,
+    "source_word_units": 42,
+    "emitted_units": 41,
+    "unique_internal_emission_ends": 6
+  },
+  "candidate_path": {
+    "steps": 23,
+    "ID_steps": 15,
+    "nonID_steps": 8,
+    "zero_emission_steps": 7,
+    "positive_emission_steps": 16,
+    "source_word_units": 48,
+    "emitted_units": 41,
+    "unique_internal_emission_ends": 15
+  },
+  "shared_internal_emission_ends": 1,
+  "union_internal_emission_ends": 20,
+  "P1": true,
+  "P2": true,
+  "not_all_keys_or_paths": true,
+  "no_causal_solver_preference_claim": true,
+  "no_new_search_or_corpus": true
+}

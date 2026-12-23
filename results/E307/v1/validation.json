@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all64_probability_and_moment_vectors_within_frozen_limits": true,
+    "all480_partition_words_EOS_normalization_conservation": true,
+    "all8_fixtures_and_positive_underflow_refusal": true,
+    "operational_300seconds_1GiB": true
+  },
+  "joint_reference_qualification_pass": true,
+  "cases": 64,
+  "exact_original_terms": 462,
+  "partition_original_terms": 480,
+  "scientific_fixtures": 8,
+  "no_prefix_trie_backward_or_probability_producer_import": true,
+  "prior_unique_hash_checks": 34919,
+  "numerical_seconds": 0.12023539999790955,
+  "total_seconds": 39.62364049999451
+}

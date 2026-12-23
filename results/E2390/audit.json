@@ -1,0 +1,10 @@
+{
+  "match": true,
+  "result_sha256": "51a8ff4a85faf7a9a258a71e78848f3739d2d6a028b00960ea302b508d584e5d",
+  "release": {
+    "request": "e2390-stock-pairing-r02",
+    "commit": "5a238a15ecee3064095763fd91f3348280eada6c",
+    "packet": "5cef7aa8081df0864f846a592d113d752aaeeb72771137931b98ee14947f64e1",
+    "original": "9a1eb02823ad6f9a87b36e458668bd3967c0c4ace323eb4896e4a5502f90acca"
+  }
+}

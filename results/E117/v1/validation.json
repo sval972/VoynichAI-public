@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "verifier_sha256": "bc67a66c77338be5f9add3b1dee559ca67196cbeaa22e963c68e4d9b0c285950",
+  "independent_scorer_sha256": "e610b94c2bd1fe2391dcb29351657ab0ed583cee8e7e6dd9149dbd1d52e963f8",
+  "prior_unique_hash_checks": 6970,
+  "fits": 200,
+  "boundary_predictions": 38400,
+  "probabilities": 115200,
+  "exact_ranks": 2,
+  "tests": 20,
+  "main_holdout_used": false,
+  "new_book_exposure": false
+}

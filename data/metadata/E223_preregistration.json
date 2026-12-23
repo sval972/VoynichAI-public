@@ -1,0 +1,45 @@
+{
+  "experiment": "E223",
+  "frozen_utc": "2026-10-04T12:16:46.811654+00:00",
+  "protocol": "experiments/E223_shared_key_information_protocol_v1.md",
+  "sha256": "68e09faa6412adbe1603832154cd0d04ae2c1d973b4119ebab05e353f912fff3",
+  "code": {
+    "tools/E223_shared_key_helpers.py": "cda2f8cd3716b481dbbf970196f6fb1ba458ecd6b5c0fad3b663c7d0d97e572b",
+    "tests/test_E223_shared_key_helpers.py": "257e244c19d8cfd35b8eb0af24294087db15829554f468fc200c079724eb329c",
+    "tools/prepare_E223_shared_key_information.py": "07419407306d349df5e9657db57220649f1376e2c4341206d4420a1e8702466a",
+    "tools/run_E223_shared_key_information.py": "be0ffef48f5b1a78ec71efdc01665d33f74d4e6bf8df1d487f5fe4851761f436",
+    "tools/verify_E223_shared_key_information.py": "747c23a8aa596c68840709c5b872576bf9f43143854995b315c4038d3ef5ebfb",
+    "tools/register_E223_shared_key_information.py": "bc1e4d76bc1c5dc2edb36422b17544dfe30f86f1bc954dbaa0463d9d56d619ed"
+  },
+  "inputs": {
+    "src/statistics/exact_ngram_key.py": "d922860f4d1135e00958aafe078496e1a8e60921627afe7fd6f58616a733c11a",
+    "tools/E222_trigram_search_helpers.py": "13ad92ec974b9151f4c0cae9aafd4c01941141ed8297c0d4a59bbfbf5755bbab",
+    "results/E221/v1/context_weights.json": "1b17d84831e505a938df326b6c3bcbb043aa594e1ab8d7d86335ee395b82f1e4",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "results/E222/report_artifact_manifest.json": "e1575fa0d1fd7152749fc57e0f1e66c865d635d03d4c7631ed25d5ad666d11cb",
+    "results/E222/v1/validation.json": "c062755ff826e8aff34f932e536aa307f504aa0244c144de7cceebd0da0b72d5",
+    "results/E222/v1/summary.json": "708de2398d040c9234129e58e252012197e3a8c23a48182e2f16f354717ec8c4",
+    "results/E221/report_artifact_manifest.json": "60aab29bef517c30517efca2eba0d1690c25e472960030a51f5449cb2c402f46",
+    "results/E218/report_artifact_manifest.json": "6ed5f711a8cc1f99c1233a12b0ecc6f16ef1e3db65765101ee944087a3302d6c",
+    "results/E218/v1/audit_only_truth.json": "a35198282633c16aa8e6af5fdd5e71ed177045641700a2fb36e7d1ea93d05b8e",
+    "results/E218/v1/letters.json": "b19fa8713a6b97b976b14507205bf97916ee08a1d89f575f76158ffb26e268dc",
+    "results/E212/v2/context_counts.json": "3d634146a64f5d4a029a98d00e710709815cb2cc1b2ed058471d729bb1db3ad6",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "solver_inputs": {
+    "src/statistics/exact_ngram_key.py": "d922860f4d1135e00958aafe078496e1a8e60921627afe7fd6f58616a733c11a",
+    "tools/E222_trigram_search_helpers.py": "13ad92ec974b9151f4c0cae9aafd4c01941141ed8297c0d4a59bbfbf5755bbab",
+    "results/E221/v1/context_weights.json": "1b17d84831e505a938df326b6c3bcbb043aa594e1ab8d7d86335ee395b82f1e4",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44"
+  },
+  "before_shared_key_requests_or_search_outcomes": true,
+  "fixtures": 26,
+  "requests": 32,
+  "arms": 64,
+  "restarts": 256,
+  "cap": 100,
+  "prior_exposed_FIT": true,
+  "no_new_source_or_model": true,
+  "supplied_family_structure_language": true,
+  "prior_unique_hash_checks": 18223
+}

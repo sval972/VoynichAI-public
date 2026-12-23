@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-17T06:50:18.704329+00:00",
+  "status": "PASS",
+  "source_free_cases": 13,
+  "syntax_checked": 6,
+  "before_GET": true,
+  "dummy_header_is_not_valid_container_claim": true,
+  "runtime_preflight": {
+    "pypdf_version": "6.10.0",
+    "pdfinfo_version": "pdfinfo version 26.07.0\nCopyright 2005-2026 The Poppler Developers - http://poppler.freedesktop.org\nCopyright 1996-2011, 2022 Glyph & Cog, LLC",
+    "base_inherited_paths_removed": true
+  },
+  "reused_E765_pure_gate_unchanged": true,
+  "bindings": {
+    "tools/E765_pdf_gate.py": "90ea8909a5b6defafec159308ae02921157377a7156d4716144e9ffe1a0ad811",
+    "tools/audit_E772_entity.py": "436110b14e8ba40f964703d658500cad5c2e5f1dd12b7b0c6fb8ca9f6e68f0b3",
+    "tools/run_E772_pipeline.py": "0e1a196f4fad56d4b657de47e9af64cc9d8725142bcddf6e400221ae029a2154",
+    "tools/audit_E772_final.py": "af3b2d491298b982df91a7d89f2ba950d515e660f50631776714e8f01076707a",
+    "tools/qualify_E772_code.py": "f368f93acfd307ca8c1654de6743faf4753f2ba87f91f26d24dcd03a7f1e0c80",
+    "tools/freeze_E772_code.py": "99d573f56a22a8c155cfe2ce4fe78321b8ffe83d2454a59911161bbfad1fa6d6"
+  }
+}

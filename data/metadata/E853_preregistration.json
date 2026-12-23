@@ -1,0 +1,44 @@
+{
+  "utc": "2026-10-19T11:47:08.672480+00:00",
+  "before_implementation_or_new_views": true,
+  "source_path": "data/raw/external_articles/E850/book.pdf",
+  "expected_PDF_page_count": 229,
+  "fixed_PDF_pages": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "DPI": 144,
+  "max_frame_pixels": 6000000,
+  "max_edge": 4096,
+  "max_RGB_bytes": 41943040,
+  "max_compressed_bytes": 25165824,
+  "PDF_geometry_producer": "results/E851/v1/run/pypdf.json",
+  "PDF_geometry_reference": "results/E851/v1/run/all_pdfinfo_stdout.bin",
+  "predictions": [
+    "atleast2distinctexplicitprintednumber-linkedimage-namepairs",
+    "atleast1illustrationframewithoutreadableprintedplantname"
+  ],
+  "physical_title_volume11_year1797_not_API1787_or_description3_1790": true,
+  "no_model_or_native_admission": true,
+  "bindings": {
+    "experiments/E853_BOTANICAL_PLATE_LABEL_LINK_PROTOCOL.md": "216d6cf1e84ff06e465664fefeba0b399342cb86f4aeb5833daa4101e5449a96",
+    "tools/register_E853.py": "50f7a1649a8753ba9b808d6c9c48e078831147d85810438c8a34382168ea05bc",
+    "data/metadata/E853_source_history_lookup.json": "26023b0cca8746c0fe446e481374c9161f5e6a6fb9a8ca107ccda1cd9d457197",
+    "data/raw/external_articles/E850/book.pdf": "9470222a4ef0123c0fe3b8dabee6214c49f42494f2f00e9fc016123b01af4b3f",
+    "reports/E852_BOTANICAL_FRONTMATTER_PHYSICAL_REVIEW_REPORT.md": "48ee39c275fd3cbb9d7a622f750fa0da559e535a1f36639824d4579f70987dcf",
+    "results/E852/report_artifact_manifest.json": "6955750a7f7aad98e0ed8b03fd9c0ba9be0f8c40443fad05a0476a670c5ae4bb",
+    "results/E852/v1/independent_audit.json": "c4d3b9f710284771fd810e7cf60d04785267e3717c1f6e946ca005b5167dbbdd",
+    "data/metadata/E852_exposure_log.json": "b9808178a7a6c44c7bb02599f29a55d4559e982365052630282ad48be9336232",
+    "data/metadata/E852_bibliographic_interpretation.json": "08f1ffdcc74ed98a18a86261629ddab463243a098b813452c1bb5832005d8d04",
+    "results/E851/v1/run/pypdf.json": "d00146bc317f0b76f8b95177b99d509259a7eb00d50963d175bfa9edca441ff3",
+    "results/E851/v1/run/all_pdfinfo_stdout.bin": "199941420582d3dc32da0f28f0edf5c13f7af596a972298d29efd295000da1c0",
+    "data/metadata/E852_code_freeze.json": "a98dbc452184ecb292a686ffa3de415b9db0094832bf95d18475d582eb6308f8",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8"
+  }
+}

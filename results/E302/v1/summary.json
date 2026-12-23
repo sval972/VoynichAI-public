@@ -1,0 +1,77 @@
+{
+  "source_input_sha256": "45bfe50b82089fa367cf34cdbb2ffaee57b73809645afe77761168a584ddeac2",
+  "unicode_version": "15.0.0",
+  "source_alphabet": 130,
+  "tokens_including_EOS": 131,
+  "required_contexts": 17031,
+  "observed_contexts": 1409,
+  "word_types": 12675,
+  "weighted_words": 50672,
+  "weighted_characters": 215639,
+  "source_events": 266311,
+  "category_type_counts": {
+    "Co": 17,
+    "Ll": 61,
+    "Lo": 19,
+    "Lu": 28,
+    "Mn": 1,
+    "Po": 3,
+    "Sm": 1
+  },
+  "category_weighted_counts": {
+    "Co": 649,
+    "Ll": 213403,
+    "Lo": 36,
+    "Lu": 1202,
+    "Mn": 2,
+    "Po": 346,
+    "Sm": 1
+  },
+  "alphabet_for_95pct_character_mass": 23,
+  "alphabet_for_99pct_character_mass": 35,
+  "unique_count_rows": 1031,
+  "unique_probability_rows": 1031,
+  "unique_fraction_values": 4145,
+  "dense_probability_entries": 2231061,
+  "shared_probability_entries_plus_context_pointers": 152092,
+  "shared_entry_ratio": 0.06817025621441995,
+  "transformations": {
+    "NFC": {
+      "status": "NOT_ADOPTED",
+      "output_alphabet": 130,
+      "distinct_outputs": 12675,
+      "changed_weighted_occurrences": 0,
+      "weighted_occurrences": 50672,
+      "collision_groups": 0,
+      "original_types_in_collision_groups": 0
+    },
+    "NFC_CASEFOLD": {
+      "status": "NOT_ADOPTED",
+      "output_alphabet": 101,
+      "distinct_outputs": 12279,
+      "changed_weighted_occurrences": 10145,
+      "weighted_occurrences": 50672,
+      "collision_groups": 385,
+      "original_types_in_collision_groups": 781
+    },
+    "NFKC_CASEFOLD": {
+      "status": "NOT_ADOPTED",
+      "output_alphabet": 101,
+      "distinct_outputs": 12279,
+      "changed_weighted_occurrences": 10145,
+      "weighted_occurrences": 50672,
+      "collision_groups": 385,
+      "original_types_in_collision_groups": 781
+    }
+  },
+  "predictions": {
+    "original_inventory_context_events_retained": true,
+    "positive_normalized_exact_rows": true,
+    "shared_probability_entries_and_context_pointers_le_35pct": true,
+    "all_transform_relations_mass_retained_not_adopted": true
+  },
+  "joint_descriptive_pass": true,
+  "numerical_seconds": 2.71990630000073,
+  "no_source_model_or_tokenization_change": true,
+  "no_decoder_memory_or_runtime_claim": true
+}

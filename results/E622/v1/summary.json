@@ -1,0 +1,13 @@
+{
+  "status": "COMPLETE_QUALIFICATION_AND_INPUT_PACK",
+  "sourcefree_models": 8696,
+  "sourcefree_questions": 279885,
+  "fixtures": 8,
+  "native_union_models": 16,
+  "native_base_members": 256,
+  "known_blind_models": 16,
+  "new_blind_questions": 32,
+  "native_cipher_search_performed": false,
+  "formal_scope_supported": 32,
+  "seconds": 10.456915800001298
+}

@@ -1,0 +1,100 @@
+{
+  "VAL_derived_design": false,
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1520_registration.json": "172838f9a205b49ef695a1327b4b8f5b33eea3e8fbdfce2c2f5d7864ae8d0441",
+    "data/metadata/E1526_preparation_registration.json": "6d07b864ad500bf5293cd0e7e0ece1cc7aebe9189bd2803329194a8d79c29e85",
+    "data/metadata/E1528_exposure_and_closure.json": "e927270e166dbd21b20abf583ca5da58e086fd1f1958c3f0f55bd75f7e99ee50",
+    "data/metadata/E1530_exposure_and_closure.json": "47c5967d1186d41325465d461378aa778d83b6e3cde2c93d6a3f0f973cc164f8",
+    "data/metadata/E1533_routine_planning_exception.json": "0112259475c6ca963886710b8c8583e1d9ae6adad8e32cab492f3ac35cd46d8b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1530_ACTIVE_DEPLETION_READINESS_PROTOCOL.md": "dab7b131b704eda34fb616df93c8960302b1168abf8155f457158d6b8f437c47",
+    "experiments/E1533_ACTIVE_DEPLETION_NATIVE_PROTOCOL.md": "d241d6351a3d64dee0b2441006b33c2f4623a21cfdd48658c43f6668bcb47385",
+    "reports/E025_HELPER_DEPENDENCY_REPORT.md": "975b9b351ba91bdb585ce95b7238a0327446b49899f162a4238a5dbb3c3e37ba",
+    "reports/E026_GENERATOR_BUILD_REPORT.md": "13d8409112b2b6f650931a52998aa30676145608f94eb5b6c71fdcf0957f7740",
+    "reports/E027_GENERATOR_COMPARISON_REPORT.md": "b1a7b0cd285ca6eb005c0783ff814aa0875d8dcfd96cf9944ccf83fa0ed16af5",
+    "reports/E028_PREFIX_TRACE_REPORT.md": "018fa7e8e87da49fb18a5b855b5db9a520cab670d7e97fb1462d6c66b238046e",
+    "reports/E1373_FAMILY_MOMENT_COMPATIBILITY_REPORT.md": "8c56f88b415f2036d026bfefccf25788640d395b1e18ecbffc658841f1c3d471",
+    "reports/E1374_ONE_COUPLED_PAIR_REPORT.md": "d91941ac8cee08216ee3ca015ab847137d9a12faa5e6169daff0dbf16aa932dd",
+    "reports/E1520_SHARED_PARENT_SERIAL_REPORT.md": "c7a3d0fc4cce0efce94856b4aebfbedd1f4e2ab188397de8abb36ea6551069a0",
+    "reports/E1528_CROSS_LINE_PROFILE_SCALE_REPORT.md": "8047a4f8751a82c7aa8ecbf2f997954be46623a37a5c418ea77068be0ebba1f2",
+    "results/E1530/auditor_cost.json": "a6d750e24b84106da8feaa70aae5432ce73e5cfe9c772e7718f9fa2e96bca1e9",
+    "results/E1530/owned_qualification.json": "df3bf22eb200c994cb2e895d74b543aeef5b641fa4e768d6fd92d539966c22eb",
+    "results/E1530/producer_cost.json": "bee3de2759bf9ada68ad5cb314d37c34e7b072b3f9c742bc458b6dfd0a135ca2",
+    "results/E1533/owned_orchestration_qualification.json": "8385b87c96cb401a7d061560c7cfab2525dbe2b3b8e5f230a1fc6e6aba8944c8",
+    "results/E1533/owned_pipeline_qualification.json": "fde8ba44b2f6202f554d75feef41f38d4d2a20d96715960f1427493a1308b729",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1479.py": "d4ced29695e3417fcd22400d751313a79b147e4dfdde7c5d324bb72a0b25e4f4",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1498.py": "cb1fffbef30d0138f5cc7c10b631ab067720df752c7e1b8d395cab81f3f76201",
+    "tools/E1498_math.py": "5b503a09e157b95765f7406e9bc6d1e2db2704e0ef14aed96d0b22fac12dc669",
+    "tools/E1500.py": "236ffaa952289e27ecb47e5e1b4210b6fe553db9a17de95c109f6122d010df9d",
+    "tools/E1519_cost.py": "ae98ba83ff23596796b24edc28ba265d97b9c684175fa8a909dda5886a700260",
+    "tools/E1519_math.py": "e7951664d5a8aed8fe984b7e9e8f60ff2bd91d41723bfc7b0b515293ad1f670d",
+    "tools/E1520.py": "b3eec0dc5b14bd19e24d0d5f1ff26fad9dcbbec417c8d9b1f003445a5aecff70",
+    "tools/E1530_math.py": "c5dbaa6a75a329de4262c0c6887fac074dca8ffff4b5aada621b44e48225f313",
+    "tools/E1533.py": "1e6a362ecde07c6e56448f8a0db6dafc1beec40d2ddf0a486443abf487c641ae",
+    "tools/E1533_qualify_pipeline.py": "e24371027ba93b642d55a6ac168a96db2d3b3684af3d4be81602fe08966328bf"
+  },
+  "forecast_seconds": {
+    "auditor": 1394.0757867427287,
+    "producer": 564.0155112431827
+  },
+  "native_limits": {
+    "memory_bytes": 1073741824,
+    "seconds": 1800
+  },
+  "no_further_native_guard_or_replacement_exception": true,
+  "original_scientific_mechanisms": "E1530 halfB+halfK, activeKwithoutseen versuswithreplacement; samepageclass allrivals",
+  "owned_pipeline_qualification": {
+    "all_output_JSON_roundtrip": true,
+    "all_three_laws_and_generation_replayed": true,
+    "known_novel_counts": true,
+    "maximum_delta": [
+      2.6645352591003757e-15,
+      "root.rows.1.component_prefixes.depletion.1.3"
+    ],
+    "noncalibrated_winner_label": true,
+    "seconds": 0.49702760000946,
+    "shared_page_class_and_fresh_line_parent": true,
+    "source_reads": 0,
+    "status": "PASS"
+  },
+  "owned_qualification": {
+    "group_bootstrap_and_JSON_replay": true,
+    "inherited_E1530_workers_not_rerun": true,
+    "page_filter_direct_prequential_identity": true,
+    "page_joint_telescope": true,
+    "role_barriers": true,
+    "seconds": 0.24647720000939444,
+    "source_reads": 0,
+    "whole_line_order_invariance": true,
+    "winner_logic": true
+  },
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "planning_exception": {
+    "further_guard_exception": false,
+    "not_a_new_human_reply": true,
+    "old_E1530_status": "PARKED_COST_UNCHANGED",
+    "planned_E1531": "RETIRED_UNREGISTERED_UNEXECUTED_UNCHANGED",
+    "scope": "One new actual derived TRAIN study E1533, same existing1800s/1GiB hardguards; waive1200s prospective forecast admission heuristic only; no cost rerun, oldpass reopening or protected/source expansion",
+    "standing_execution_preference": "Unless is something very unusual, I\u2019d like you to stop asking and keep going",
+    "status": "APPLIED_EXISTING_ROUTINE_LOCAL_RESEARCH_AUTHORITY",
+    "user_instruction": "This is authorization to execute the revised research plan, not another metadata-only review."
+  },
+  "predictions": "ALL+NOVEL .01 positive95 bothviews vsBOTHrivals; 39cohorts original3recurrence margins2/2/10; covariance/current secondary",
+  "source_history": "Known E030/E1142/E1165/E1480/E1520/E1526 identities and manual lineage, bounded history UNKNOWN not first-use; no retrieval/page reading",
+  "sources": {
+    "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "stage": "FROZEN_BEFORE_SIX_NEW_DERIVED_TRAIN_PASSES",
+  "study": "E1533",
+  "support": "Unchanged E1480 fitting groups/folds/tokens +800NOVELtokens25groups each"
+}

@@ -1,0 +1,26 @@
+{
+  "old": {
+    "tau": 0.1123046875,
+    "known": 360,
+    "known_correct_before_gate": 360,
+    "known_retained_correct": 360,
+    "unsupported": 11,
+    "unsupported_gate_passed": 8,
+    "unsupported_accepted": 3,
+    "min_unsupported_gate_passed": 0.0,
+    "strict_score_separation_possible": false,
+    "primary_readiness_prediction_pass": false
+  },
+  "aspect": {
+    "tau": 0.1123046875,
+    "known": 360,
+    "known_correct_before_gate": 360,
+    "known_retained_correct": 360,
+    "unsupported": 11,
+    "unsupported_gate_passed": 8,
+    "unsupported_accepted": 1,
+    "min_unsupported_gate_passed": 0.08984375,
+    "strict_score_separation_possible": false,
+    "primary_readiness_prediction_pass": false
+  }
+}

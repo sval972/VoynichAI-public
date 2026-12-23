@@ -1,0 +1,15 @@
+{
+  "status": "pass_execution",
+  "source_systems": 12,
+  "eligible": 5,
+  "excluded": 7,
+  "initially_ambiguous": 1,
+  "correct_unique": 4,
+  "correct_still_ambiguous": 1,
+  "false_anchors_exercised": 1,
+  "false_unique": 1,
+  "false_still_ambiguous": 0,
+  "body_seconds": 0.26808660000097007,
+  "source_truth_provided_not_discovered": true,
+  "native_values": false
+}

@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-25T01:25:33.734480+00:00",
+  "verifier_sha256": "70ed9e58fe6913e95c4ae50b19683cceca55546f54a5d3d81043fcc7d0684ae4",
+  "tests": 10,
+  "prior_unique_hash_checks": 3586,
+  "source_slot_checks": 40000,
+  "character_permutation_positions": 173310,
+  "prediction_rows": 400000,
+  "metric_rows": 160,
+  "replay": {
+    "proposals": 1600000,
+    "greedy": 13462,
+    "accepted": 457344,
+    "bag_types": 76964,
+    "rejected_draws": 0
+  },
+  "output_bytes_before_validation": 35964267,
+  "main_holdout_used": false
+}

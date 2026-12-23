@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all2768_mapped_modes_and_exact_evidence_agree": true,
+    "all280192_raw_fullpath_stats_33248_paths_exact": true,
+    "all12_fixtures_permutation_source_tie_provenance_valid": true,
+    "operational_900seconds_peak1GiB": true
+  },
+  "joint_qualification_pass": true,
+  "canonical_cases": 692,
+  "mapped_cases": 2768,
+  "original_word_terms": 280192,
+  "labelled_paths": 33248,
+  "scientific_fixtures": 12,
+  "independent_no_view_mode_or_source_producer_import": true,
+  "numerical_seconds": 42.05097939999541,
+  "prior_unique_hash_checks": 35330,
+  "total_seconds": 82.02821420000691
+}

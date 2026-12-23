@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-17T04:15:54.675781+00:00",
+  "before_navigation_and_GET": true,
+  "initial_URL": "https://www.ccc.ox.ac.uk/",
+  "max_managed_opens_clicks": 10,
+  "max_finds": 2,
+  "max_search_queries": 0,
+  "max_optional_metadata_GETs": 2,
+  "metadata_entity_cap": 2097152,
+  "max_views": 0,
+  "separate_witness": "Oxford Corpus Christi College MS233",
+  "bindings": {
+    "experiments/E759_OXFORD_CATALOGUE_NAVIGATION_PROTOCOL.md": "775a41df5103a469c685d991082850460311f3d4d6a3ff8a22d03d2739599a48",
+    "tools/register_E759.py": "6801cb32e519f0fd76a867e7a956199671e40c4a7faeb18bcbbdcb32d03c1db0",
+    "reports/LR119_OXFORD_WITNESS_IDENTITY_REPORT.md": "9b95bb91ecf215969ee7445397088d3f837344efb43b64c352033bb90695fea3",
+    "results/LR119/v1/independent_audit.json": "c49a9f89cf5a8f3001c0129b5ee2153fa60639c9f1e3557f8d8ab4477c35bc20",
+    "literature/notes/LR115/04_witness_and_catalogue.json": "f7c3e500b621a02b6a33945bd525c8c0e335fa131fcf14e1022b12b61d891d83",
+    "reports/E758_RETAINED_TRAIN_POINT_MEASUREMENT_REPORT.md": "3a6e2439aadecbad6700b6ead45034864f5f5f30f660ba8ba396c1b831d7a1ae",
+    "results/E758/v1/independent_audit.json": "4e2924773daf6f6644f14844707eed2542754e12c925559d1d277732a891f4aa",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "src/corpus/inert_html_document.py": "a5fd60207687d3585ed05b3b012e85619bca9277149016f656bcfe82880dbd9d"
+  }
+}

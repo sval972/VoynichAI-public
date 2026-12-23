@@ -1,0 +1,1430 @@
+{
+  "status": "complete",
+  "created_utc": "2026-09-22T23:06:22.207001+00:00",
+  "provenance": {
+    "created_utc": "2026-09-22T23:06:08.949250+00:00",
+    "protocol_sha256": "c21ced4d39ef925ce9b638a05f93173912715f3bfd52e41f1764077967429cc9",
+    "hashes": {
+      "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+      "results/E030/v1/memberships.json": "46bdd081fd23cf2da49cac97453ccf6733d4deef817e2f6531dc5b91e722519b",
+      "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+      "src/corpus/atomic_units.py": "cff42d936f74730dfb0bf36a1d5d42741e26cb0069d1bc7247a04c52dc626a79",
+      "src/statistics/terminal_correspondences.py": "6a1bca7e81715a9d6db57e45f524179b01fb3a00571b4eab6faa2902e9aa1e0e",
+      "tools/run_competing_tail_support.py": "1b9cac552315fc5e4b5bb8854eb4ef7120d3f48e7c91945194709d23b702aa84",
+      "tests/test_terminal_correspondences.py": "83dbb7085df4b81063be7ee9047a27b818c38c1f7263c4c2043d563e20720640",
+      "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+      "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c"
+    },
+    "prior_unique_hash_checks": 1243,
+    "main_holdout_used": false
+  },
+  "source_loci": {
+    "ZL": 679,
+    "IT": 679
+  },
+  "candidate_matches": 11779,
+  "transformation_fixtures": 3560,
+  "stratum_rows": 13273,
+  "ambiguity_rows": 17340,
+  "configurations": {
+    "ZL|RM|ALL_EVA": {
+      "candidate_matches": 917,
+      "exclusion_reasons": {
+        "first_position": 123,
+        "empty_base": 12
+      },
+      "eligible_matches": 782,
+      "panel_matches": 782,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 560,
+      "paired_groups": 35,
+      "paired_occurrences": 146,
+      "contrast_groups": 27,
+      "contrast_occurrences": 118,
+      "contrast_bases": 16,
+      "contrast_folios": 13,
+      "contrast_endpoints": {
+        "A": 83,
+        "B": 35
+      },
+      "contrast_cells": {
+        "interior_A": 76,
+        "interior_B": 8,
+        "last_A": 7,
+        "last_B": 27
+      },
+      "base_contributions": {
+        "a": 28,
+        "cha": 2,
+        "chea": 3,
+        "cheo": 5,
+        "chka": 2,
+        "chla": 2,
+        "cho": 2,
+        "da": 11,
+        "dai": 2,
+        "lka": 2,
+        "o": 14,
+        "olka": 6,
+        "ota": 15,
+        "qoka": 16,
+        "qota": 5,
+        "ta": 3
+      },
+      "folio_contributions": {
+        "f105": 7,
+        "f106": 12,
+        "f108": 6,
+        "f111": 16,
+        "f116": 4,
+        "f18": 2,
+        "f24": 3,
+        "f77": 2,
+        "f78": 3,
+        "f80": 7,
+        "f85_f86": 47,
+        "f88": 5,
+        "f95": 4
+      },
+      "maximum_base_share": 0.23728813559322035,
+      "maximum_folio_share": 0.3983050847457627,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "ZL|RM|STA_BOUNDARY": {
+      "candidate_matches": 917,
+      "exclusion_reasons": {
+        "first_position": 123,
+        "empty_base": 12
+      },
+      "eligible_matches": 782,
+      "panel_matches": 722,
+      "unit_boundary_excluded": 60,
+      "occupied_groups": 508,
+      "paired_groups": 34,
+      "paired_occurrences": 144,
+      "contrast_groups": 26,
+      "contrast_occurrences": 116,
+      "contrast_bases": 15,
+      "contrast_folios": 13,
+      "contrast_endpoints": {
+        "A": 82,
+        "B": 34
+      },
+      "contrast_cells": {
+        "interior_A": 75,
+        "interior_B": 8,
+        "last_A": 7,
+        "last_B": 26
+      },
+      "base_contributions": {
+        "a": 28,
+        "cha": 2,
+        "chea": 3,
+        "cheo": 5,
+        "chka": 2,
+        "chla": 2,
+        "cho": 2,
+        "da": 11,
+        "lka": 2,
+        "o": 14,
+        "olka": 6,
+        "ota": 15,
+        "qoka": 16,
+        "qota": 5,
+        "ta": 3
+      },
+      "folio_contributions": {
+        "f105": 7,
+        "f106": 12,
+        "f108": 6,
+        "f111": 14,
+        "f116": 4,
+        "f18": 2,
+        "f24": 3,
+        "f77": 2,
+        "f78": 3,
+        "f80": 7,
+        "f85_f86": 47,
+        "f88": 5,
+        "f95": 4
+      },
+      "maximum_base_share": 0.2413793103448276,
+      "maximum_folio_share": 0.4051724137931034,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "ZL|LM|ALL_EVA": {
+      "candidate_matches": 1000,
+      "exclusion_reasons": {
+        "first_position": 95,
+        "empty_base": 2
+      },
+      "eligible_matches": 903,
+      "panel_matches": 903,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 586,
+      "paired_groups": 36,
+      "paired_occurrences": 146,
+      "contrast_groups": 23,
+      "contrast_occurrences": 111,
+      "contrast_bases": 10,
+      "contrast_folios": 15,
+      "contrast_endpoints": {
+        "A": 79,
+        "B": 32
+      },
+      "contrast_cells": {
+        "interior_A": 74,
+        "interior_B": 8,
+        "last_A": 5,
+        "last_B": 24
+      },
+      "base_contributions": {
+        "a": 12,
+        "cha": 2,
+        "chea": 5,
+        "cheo": 4,
+        "da": 16,
+        "o": 14,
+        "ota": 20,
+        "qoka": 33,
+        "sheda": 2,
+        "ta": 3
+      },
+      "folio_contributions": {
+        "f102": 2,
+        "f103": 7,
+        "f105": 7,
+        "f106": 7,
+        "f108": 9,
+        "f111": 5,
+        "f24": 7,
+        "f68": 2,
+        "f76": 2,
+        "f77": 12,
+        "f78": 2,
+        "f80": 8,
+        "f85_f86": 34,
+        "f88": 4,
+        "f95": 3
+      },
+      "maximum_base_share": 0.2972972972972973,
+      "maximum_folio_share": 0.3063063063063063,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "ZL|LM|STA_BOUNDARY": {
+      "candidate_matches": 1000,
+      "exclusion_reasons": {
+        "first_position": 95,
+        "empty_base": 2
+      },
+      "eligible_matches": 903,
+      "panel_matches": 903,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 586,
+      "paired_groups": 36,
+      "paired_occurrences": 146,
+      "contrast_groups": 23,
+      "contrast_occurrences": 111,
+      "contrast_bases": 10,
+      "contrast_folios": 15,
+      "contrast_endpoints": {
+        "A": 79,
+        "B": 32
+      },
+      "contrast_cells": {
+        "interior_A": 74,
+        "interior_B": 8,
+        "last_A": 5,
+        "last_B": 24
+      },
+      "base_contributions": {
+        "a": 12,
+        "cha": 2,
+        "chea": 5,
+        "cheo": 4,
+        "da": 16,
+        "o": 14,
+        "ota": 20,
+        "qoka": 33,
+        "sheda": 2,
+        "ta": 3
+      },
+      "folio_contributions": {
+        "f102": 2,
+        "f103": 7,
+        "f105": 7,
+        "f106": 7,
+        "f108": 9,
+        "f111": 5,
+        "f24": 7,
+        "f68": 2,
+        "f76": 2,
+        "f77": 12,
+        "f78": 2,
+        "f80": 8,
+        "f85_f86": 34,
+        "f88": 4,
+        "f95": 3
+      },
+      "maximum_base_share": 0.2972972972972973,
+      "maximum_folio_share": 0.3063063063063063,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "ZL|IIN_M|ALL_EVA": {
+      "candidate_matches": 762,
+      "exclusion_reasons": {
+        "first_position": 109
+      },
+      "eligible_matches": 653,
+      "panel_matches": 653,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 413,
+      "paired_groups": 31,
+      "paired_occurrences": 159,
+      "contrast_groups": 27,
+      "contrast_occurrences": 148,
+      "contrast_bases": 14,
+      "contrast_folios": 11,
+      "contrast_endpoints": {
+        "A": 113,
+        "B": 35
+      },
+      "contrast_cells": {
+        "interior_A": 102,
+        "interior_B": 7,
+        "last_A": 11,
+        "last_B": 28
+      },
+      "base_contributions": {
+        "a": 28,
+        "ai": 5,
+        "alka": 3,
+        "chda": 4,
+        "da": 18,
+        "la": 3,
+        "lka": 2,
+        "lo": 3,
+        "oka": 4,
+        "olka": 2,
+        "ora": 4,
+        "ota": 27,
+        "qoka": 42,
+        "qota": 3
+      },
+      "folio_contributions": {
+        "f102": 4,
+        "f103": 11,
+        "f105": 23,
+        "f106": 19,
+        "f108": 6,
+        "f22": 4,
+        "f77": 15,
+        "f78": 3,
+        "f80": 12,
+        "f85_f86": 43,
+        "f95": 8
+      },
+      "maximum_base_share": 0.28378378378378377,
+      "maximum_folio_share": 0.2905405405405405,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "ZL|IIN_M|STA_BOUNDARY": {
+      "candidate_matches": 762,
+      "exclusion_reasons": {
+        "first_position": 109
+      },
+      "eligible_matches": 653,
+      "panel_matches": 625,
+      "unit_boundary_excluded": 28,
+      "occupied_groups": 389,
+      "paired_groups": 30,
+      "paired_occurrences": 154,
+      "contrast_groups": 26,
+      "contrast_occurrences": 143,
+      "contrast_bases": 13,
+      "contrast_folios": 11,
+      "contrast_endpoints": {
+        "A": 109,
+        "B": 34
+      },
+      "contrast_cells": {
+        "interior_A": 98,
+        "interior_B": 7,
+        "last_A": 11,
+        "last_B": 27
+      },
+      "base_contributions": {
+        "a": 28,
+        "alka": 3,
+        "chda": 4,
+        "da": 18,
+        "la": 3,
+        "lka": 2,
+        "lo": 3,
+        "oka": 4,
+        "olka": 2,
+        "ora": 4,
+        "ota": 27,
+        "qoka": 42,
+        "qota": 3
+      },
+      "folio_contributions": {
+        "f102": 4,
+        "f103": 11,
+        "f105": 23,
+        "f106": 19,
+        "f108": 6,
+        "f22": 4,
+        "f77": 15,
+        "f78": 3,
+        "f80": 12,
+        "f85_f86": 38,
+        "f95": 8
+      },
+      "maximum_base_share": 0.2937062937062937,
+      "maximum_folio_share": 0.26573426573426573,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "ZL|IIN_IM|ALL_EVA": {
+      "candidate_matches": 623,
+      "exclusion_reasons": {
+        "first_position": 106
+      },
+      "eligible_matches": 517,
+      "panel_matches": 517,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 318,
+      "paired_groups": 2,
+      "paired_occurrences": 19,
+      "contrast_groups": 2,
+      "contrast_occurrences": 19,
+      "contrast_bases": 2,
+      "contrast_folios": 2,
+      "contrast_endpoints": {
+        "A": 17,
+        "B": 2
+      },
+      "contrast_cells": {
+        "interior_A": 14,
+        "interior_B": 0,
+        "last_A": 3,
+        "last_B": 2
+      },
+      "base_contributions": {
+        "a": 14,
+        "da": 5
+      },
+      "folio_contributions": {
+        "f111": 5,
+        "f85_f86": 14
+      },
+      "maximum_base_share": 0.7368421052631579,
+      "maximum_folio_share": 0.7368421052631579,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": true,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "ZL|IIN_IM|STA_BOUNDARY": {
+      "candidate_matches": 623,
+      "exclusion_reasons": {
+        "first_position": 106
+      },
+      "eligible_matches": 517,
+      "panel_matches": 493,
+      "unit_boundary_excluded": 24,
+      "occupied_groups": 297,
+      "paired_groups": 2,
+      "paired_occurrences": 19,
+      "contrast_groups": 2,
+      "contrast_occurrences": 19,
+      "contrast_bases": 2,
+      "contrast_folios": 2,
+      "contrast_endpoints": {
+        "A": 17,
+        "B": 2
+      },
+      "contrast_cells": {
+        "interior_A": 14,
+        "interior_B": 0,
+        "last_A": 3,
+        "last_B": 2
+      },
+      "base_contributions": {
+        "a": 14,
+        "da": 5
+      },
+      "folio_contributions": {
+        "f111": 5,
+        "f85_f86": 14
+      },
+      "maximum_base_share": 0.7368421052631579,
+      "maximum_folio_share": 0.7368421052631579,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": true,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "ZL|IIIN_IM|ALL_EVA": {
+      "candidate_matches": 29,
+      "exclusion_reasons": {
+        "first_position": 1
+      },
+      "eligible_matches": 28,
+      "panel_matches": 28,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 24,
+      "paired_groups": 1,
+      "paired_occurrences": 5,
+      "contrast_groups": 1,
+      "contrast_occurrences": 5,
+      "contrast_bases": 1,
+      "contrast_folios": 1,
+      "contrast_endpoints": {
+        "A": 4,
+        "B": 1
+      },
+      "contrast_cells": {
+        "interior_A": 4,
+        "interior_B": 0,
+        "last_A": 0,
+        "last_B": 1
+      },
+      "base_contributions": {
+        "a": 5
+      },
+      "folio_contributions": {
+        "f85_f86": 5
+      },
+      "maximum_base_share": 1.0,
+      "maximum_folio_share": 1.0,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": false,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "ZL|IIIN_IM|STA_BOUNDARY": {
+      "candidate_matches": 29,
+      "exclusion_reasons": {
+        "first_position": 1
+      },
+      "eligible_matches": 28,
+      "panel_matches": 27,
+      "unit_boundary_excluded": 1,
+      "occupied_groups": 23,
+      "paired_groups": 1,
+      "paired_occurrences": 5,
+      "contrast_groups": 1,
+      "contrast_occurrences": 5,
+      "contrast_bases": 1,
+      "contrast_folios": 1,
+      "contrast_endpoints": {
+        "A": 4,
+        "B": 1
+      },
+      "contrast_cells": {
+        "interior_A": 4,
+        "interior_B": 0,
+        "last_A": 0,
+        "last_B": 1
+      },
+      "base_contributions": {
+        "a": 5
+      },
+      "folio_contributions": {
+        "f85_f86": 5
+      },
+      "maximum_base_share": 1.0,
+      "maximum_folio_share": 1.0,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": false,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "ZL|YG|ALL_EVA": {
+      "candidate_matches": 2540,
+      "exclusion_reasons": {
+        "first_position": 248,
+        "empty_base": 8
+      },
+      "eligible_matches": 2285,
+      "panel_matches": 2285,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 1465,
+      "paired_groups": 0,
+      "paired_occurrences": 0,
+      "contrast_groups": 0,
+      "contrast_occurrences": 0,
+      "contrast_bases": 0,
+      "contrast_folios": 0,
+      "contrast_endpoints": {
+        "A": 0,
+        "B": 0
+      },
+      "contrast_cells": {
+        "interior_A": 0,
+        "interior_B": 0,
+        "last_A": 0,
+        "last_B": 0
+      },
+      "base_contributions": {},
+      "folio_contributions": {},
+      "maximum_base_share": null,
+      "maximum_folio_share": null,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": false,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "ZL|YG|STA_BOUNDARY": {
+      "candidate_matches": 2540,
+      "exclusion_reasons": {
+        "first_position": 248,
+        "empty_base": 8
+      },
+      "eligible_matches": 2285,
+      "panel_matches": 2285,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 1465,
+      "paired_groups": 0,
+      "paired_occurrences": 0,
+      "contrast_groups": 0,
+      "contrast_occurrences": 0,
+      "contrast_bases": 0,
+      "contrast_folios": 0,
+      "contrast_endpoints": {
+        "A": 0,
+        "B": 0
+      },
+      "contrast_cells": {
+        "interior_A": 0,
+        "interior_B": 0,
+        "last_A": 0,
+        "last_B": 0
+      },
+      "base_contributions": {},
+      "folio_contributions": {},
+      "maximum_base_share": null,
+      "maximum_folio_share": null,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": false,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "IT|RM|ALL_EVA": {
+      "candidate_matches": 913,
+      "exclusion_reasons": {
+        "first_position": 117,
+        "empty_base": 12
+      },
+      "eligible_matches": 784,
+      "panel_matches": 784,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 559,
+      "paired_groups": 39,
+      "paired_occurrences": 153,
+      "contrast_groups": 30,
+      "contrast_occurrences": 126,
+      "contrast_bases": 19,
+      "contrast_folios": 13,
+      "contrast_endpoints": {
+        "A": 88,
+        "B": 38
+      },
+      "contrast_cells": {
+        "interior_A": 82,
+        "interior_B": 7,
+        "last_A": 6,
+        "last_B": 31
+      },
+      "base_contributions": {
+        "a": 28,
+        "ai": 2,
+        "cha": 2,
+        "chea": 3,
+        "cheo": 7,
+        "chka": 2,
+        "chla": 2,
+        "cho": 2,
+        "da": 12,
+        "dai": 2,
+        "do": 3,
+        "la": 2,
+        "lka": 2,
+        "o": 11,
+        "olka": 6,
+        "ota": 17,
+        "qoka": 15,
+        "qota": 5,
+        "ta": 3
+      },
+      "folio_contributions": {
+        "f102": 3,
+        "f105": 8,
+        "f106": 14,
+        "f108": 5,
+        "f111": 16,
+        "f116": 6,
+        "f18": 2,
+        "f77": 2,
+        "f78": 3,
+        "f80": 7,
+        "f85_f86": 51,
+        "f88": 5,
+        "f95": 4
+      },
+      "maximum_base_share": 0.2222222222222222,
+      "maximum_folio_share": 0.40476190476190477,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "IT|RM|STA_BOUNDARY": {
+      "candidate_matches": 913,
+      "exclusion_reasons": {
+        "first_position": 117,
+        "empty_base": 12
+      },
+      "eligible_matches": 784,
+      "panel_matches": 727,
+      "unit_boundary_excluded": 57,
+      "occupied_groups": 509,
+      "paired_groups": 37,
+      "paired_occurrences": 149,
+      "contrast_groups": 28,
+      "contrast_occurrences": 122,
+      "contrast_bases": 17,
+      "contrast_folios": 13,
+      "contrast_endpoints": {
+        "A": 86,
+        "B": 36
+      },
+      "contrast_cells": {
+        "interior_A": 80,
+        "interior_B": 7,
+        "last_A": 6,
+        "last_B": 29
+      },
+      "base_contributions": {
+        "a": 28,
+        "cha": 2,
+        "chea": 3,
+        "cheo": 7,
+        "chka": 2,
+        "chla": 2,
+        "cho": 2,
+        "da": 12,
+        "do": 3,
+        "la": 2,
+        "lka": 2,
+        "o": 11,
+        "olka": 6,
+        "ota": 17,
+        "qoka": 15,
+        "qota": 5,
+        "ta": 3
+      },
+      "folio_contributions": {
+        "f102": 3,
+        "f105": 8,
+        "f106": 14,
+        "f108": 5,
+        "f111": 14,
+        "f116": 6,
+        "f18": 2,
+        "f77": 2,
+        "f78": 3,
+        "f80": 7,
+        "f85_f86": 49,
+        "f88": 5,
+        "f95": 4
+      },
+      "maximum_base_share": 0.22950819672131148,
+      "maximum_folio_share": 0.4016393442622951,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "IT|LM|ALL_EVA": {
+      "candidate_matches": 1035,
+      "exclusion_reasons": {
+        "first_position": 98
+      },
+      "eligible_matches": 937,
+      "panel_matches": 937,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 602,
+      "paired_groups": 38,
+      "paired_occurrences": 159,
+      "contrast_groups": 24,
+      "contrast_occurrences": 122,
+      "contrast_bases": 11,
+      "contrast_folios": 16,
+      "contrast_endpoints": {
+        "A": 89,
+        "B": 33
+      },
+      "contrast_cells": {
+        "interior_A": 84,
+        "interior_B": 7,
+        "last_A": 5,
+        "last_B": 26
+      },
+      "base_contributions": {
+        "a": 13,
+        "cha": 2,
+        "chea": 6,
+        "cheo": 10,
+        "da": 15,
+        "do": 7,
+        "o": 11,
+        "ota": 19,
+        "qoka": 34,
+        "sheda": 2,
+        "ta": 3
+      },
+      "folio_contributions": {
+        "f102": 7,
+        "f103": 6,
+        "f105": 7,
+        "f106": 11,
+        "f108": 10,
+        "f111": 6,
+        "f24": 4,
+        "f31": 3,
+        "f68": 2,
+        "f76": 2,
+        "f77": 12,
+        "f78": 2,
+        "f80": 9,
+        "f85_f86": 35,
+        "f88": 4,
+        "f95": 2
+      },
+      "maximum_base_share": 0.2786885245901639,
+      "maximum_folio_share": 0.28688524590163933,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "IT|LM|STA_BOUNDARY": {
+      "candidate_matches": 1035,
+      "exclusion_reasons": {
+        "first_position": 98
+      },
+      "eligible_matches": 937,
+      "panel_matches": 937,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 602,
+      "paired_groups": 38,
+      "paired_occurrences": 159,
+      "contrast_groups": 24,
+      "contrast_occurrences": 122,
+      "contrast_bases": 11,
+      "contrast_folios": 16,
+      "contrast_endpoints": {
+        "A": 89,
+        "B": 33
+      },
+      "contrast_cells": {
+        "interior_A": 84,
+        "interior_B": 7,
+        "last_A": 5,
+        "last_B": 26
+      },
+      "base_contributions": {
+        "a": 13,
+        "cha": 2,
+        "chea": 6,
+        "cheo": 10,
+        "da": 15,
+        "do": 7,
+        "o": 11,
+        "ota": 19,
+        "qoka": 34,
+        "sheda": 2,
+        "ta": 3
+      },
+      "folio_contributions": {
+        "f102": 7,
+        "f103": 6,
+        "f105": 7,
+        "f106": 11,
+        "f108": 10,
+        "f111": 6,
+        "f24": 4,
+        "f31": 3,
+        "f68": 2,
+        "f76": 2,
+        "f77": 12,
+        "f78": 2,
+        "f80": 9,
+        "f85_f86": 35,
+        "f88": 4,
+        "f95": 2
+      },
+      "maximum_base_share": 0.2786885245901639,
+      "maximum_folio_share": 0.28688524590163933,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "IT|IIN_M|ALL_EVA": {
+      "candidate_matches": 764,
+      "exclusion_reasons": {
+        "first_position": 106
+      },
+      "eligible_matches": 658,
+      "panel_matches": 658,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 418,
+      "paired_groups": 32,
+      "paired_occurrences": 157,
+      "contrast_groups": 29,
+      "contrast_occurrences": 148,
+      "contrast_bases": 15,
+      "contrast_folios": 13,
+      "contrast_endpoints": {
+        "A": 110,
+        "B": 38
+      },
+      "contrast_cells": {
+        "interior_A": 99,
+        "interior_B": 7,
+        "last_A": 11,
+        "last_B": 31
+      },
+      "base_contributions": {
+        "a": 29,
+        "ai": 5,
+        "alka": 3,
+        "chda": 4,
+        "da": 18,
+        "do": 2,
+        "la": 5,
+        "lka": 2,
+        "lo": 3,
+        "oka": 4,
+        "olka": 2,
+        "ora": 4,
+        "ota": 27,
+        "qoka": 37,
+        "qota": 3
+      },
+      "folio_contributions": {
+        "f102": 2,
+        "f103": 8,
+        "f105": 24,
+        "f106": 19,
+        "f108": 6,
+        "f111": 2,
+        "f22": 4,
+        "f53": 3,
+        "f77": 15,
+        "f78": 3,
+        "f80": 10,
+        "f85_f86": 44,
+        "f95": 8
+      },
+      "maximum_base_share": 0.25,
+      "maximum_folio_share": 0.2972972972972973,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "IT|IIN_M|STA_BOUNDARY": {
+      "candidate_matches": 764,
+      "exclusion_reasons": {
+        "first_position": 106
+      },
+      "eligible_matches": 658,
+      "panel_matches": 630,
+      "unit_boundary_excluded": 28,
+      "occupied_groups": 394,
+      "paired_groups": 31,
+      "paired_occurrences": 152,
+      "contrast_groups": 28,
+      "contrast_occurrences": 143,
+      "contrast_bases": 14,
+      "contrast_folios": 13,
+      "contrast_endpoints": {
+        "A": 106,
+        "B": 37
+      },
+      "contrast_cells": {
+        "interior_A": 95,
+        "interior_B": 7,
+        "last_A": 11,
+        "last_B": 30
+      },
+      "base_contributions": {
+        "a": 29,
+        "alka": 3,
+        "chda": 4,
+        "da": 18,
+        "do": 2,
+        "la": 5,
+        "lka": 2,
+        "lo": 3,
+        "oka": 4,
+        "olka": 2,
+        "ora": 4,
+        "ota": 27,
+        "qoka": 37,
+        "qota": 3
+      },
+      "folio_contributions": {
+        "f102": 2,
+        "f103": 8,
+        "f105": 24,
+        "f106": 19,
+        "f108": 6,
+        "f111": 2,
+        "f22": 4,
+        "f53": 3,
+        "f77": 15,
+        "f78": 3,
+        "f80": 10,
+        "f85_f86": 39,
+        "f95": 8
+      },
+      "maximum_base_share": 0.25874125874125875,
+      "maximum_folio_share": 0.2727272727272727,
+      "gates": {
+        "contrast_groups_5": true,
+        "bases_3": true,
+        "folios_3": true,
+        "A_5": true,
+        "B_5": true
+      },
+      "case_ready": true
+    },
+    "IT|IIN_IM|ALL_EVA": {
+      "candidate_matches": 620,
+      "exclusion_reasons": {
+        "first_position": 103
+      },
+      "eligible_matches": 517,
+      "panel_matches": 517,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 318,
+      "paired_groups": 2,
+      "paired_occurrences": 19,
+      "contrast_groups": 2,
+      "contrast_occurrences": 19,
+      "contrast_bases": 2,
+      "contrast_folios": 2,
+      "contrast_endpoints": {
+        "A": 17,
+        "B": 2
+      },
+      "contrast_cells": {
+        "interior_A": 14,
+        "interior_B": 0,
+        "last_A": 3,
+        "last_B": 2
+      },
+      "base_contributions": {
+        "a": 14,
+        "da": 5
+      },
+      "folio_contributions": {
+        "f111": 5,
+        "f85_f86": 14
+      },
+      "maximum_base_share": 0.7368421052631579,
+      "maximum_folio_share": 0.7368421052631579,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": true,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "IT|IIN_IM|STA_BOUNDARY": {
+      "candidate_matches": 620,
+      "exclusion_reasons": {
+        "first_position": 103
+      },
+      "eligible_matches": 517,
+      "panel_matches": 492,
+      "unit_boundary_excluded": 25,
+      "occupied_groups": 296,
+      "paired_groups": 2,
+      "paired_occurrences": 19,
+      "contrast_groups": 2,
+      "contrast_occurrences": 19,
+      "contrast_bases": 2,
+      "contrast_folios": 2,
+      "contrast_endpoints": {
+        "A": 17,
+        "B": 2
+      },
+      "contrast_cells": {
+        "interior_A": 14,
+        "interior_B": 0,
+        "last_A": 3,
+        "last_B": 2
+      },
+      "base_contributions": {
+        "a": 14,
+        "da": 5
+      },
+      "folio_contributions": {
+        "f111": 5,
+        "f85_f86": 14
+      },
+      "maximum_base_share": 0.7368421052631579,
+      "maximum_folio_share": 0.7368421052631579,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": true,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "IT|IIIN_IM|ALL_EVA": {
+      "candidate_matches": 29,
+      "exclusion_reasons": {
+        "first_position": 1
+      },
+      "eligible_matches": 28,
+      "panel_matches": 28,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 24,
+      "paired_groups": 1,
+      "paired_occurrences": 5,
+      "contrast_groups": 1,
+      "contrast_occurrences": 5,
+      "contrast_bases": 1,
+      "contrast_folios": 1,
+      "contrast_endpoints": {
+        "A": 4,
+        "B": 1
+      },
+      "contrast_cells": {
+        "interior_A": 4,
+        "interior_B": 0,
+        "last_A": 0,
+        "last_B": 1
+      },
+      "base_contributions": {
+        "a": 5
+      },
+      "folio_contributions": {
+        "f85_f86": 5
+      },
+      "maximum_base_share": 1.0,
+      "maximum_folio_share": 1.0,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": false,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "IT|IIIN_IM|STA_BOUNDARY": {
+      "candidate_matches": 29,
+      "exclusion_reasons": {
+        "first_position": 1
+      },
+      "eligible_matches": 28,
+      "panel_matches": 25,
+      "unit_boundary_excluded": 3,
+      "occupied_groups": 21,
+      "paired_groups": 1,
+      "paired_occurrences": 5,
+      "contrast_groups": 1,
+      "contrast_occurrences": 5,
+      "contrast_bases": 1,
+      "contrast_folios": 1,
+      "contrast_endpoints": {
+        "A": 4,
+        "B": 1
+      },
+      "contrast_cells": {
+        "interior_A": 4,
+        "interior_B": 0,
+        "last_A": 0,
+        "last_B": 1
+      },
+      "base_contributions": {
+        "a": 5
+      },
+      "folio_contributions": {
+        "f85_f86": 5
+      },
+      "maximum_base_share": 1.0,
+      "maximum_folio_share": 1.0,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": false,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "IT|YG|ALL_EVA": {
+      "candidate_matches": 2547,
+      "exclusion_reasons": {
+        "first_position": 246,
+        "empty_base": 7
+      },
+      "eligible_matches": 2297,
+      "panel_matches": 2297,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 1448,
+      "paired_groups": 0,
+      "paired_occurrences": 0,
+      "contrast_groups": 0,
+      "contrast_occurrences": 0,
+      "contrast_bases": 0,
+      "contrast_folios": 0,
+      "contrast_endpoints": {
+        "A": 0,
+        "B": 0
+      },
+      "contrast_cells": {
+        "interior_A": 0,
+        "interior_B": 0,
+        "last_A": 0,
+        "last_B": 0
+      },
+      "base_contributions": {},
+      "folio_contributions": {},
+      "maximum_base_share": null,
+      "maximum_folio_share": null,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": false,
+        "B_5": false
+      },
+      "case_ready": false
+    },
+    "IT|YG|STA_BOUNDARY": {
+      "candidate_matches": 2547,
+      "exclusion_reasons": {
+        "first_position": 246,
+        "empty_base": 7
+      },
+      "eligible_matches": 2297,
+      "panel_matches": 2297,
+      "unit_boundary_excluded": 0,
+      "occupied_groups": 1448,
+      "paired_groups": 0,
+      "paired_occurrences": 0,
+      "contrast_groups": 0,
+      "contrast_occurrences": 0,
+      "contrast_bases": 0,
+      "contrast_folios": 0,
+      "contrast_endpoints": {
+        "A": 0,
+        "B": 0
+      },
+      "contrast_cells": {
+        "interior_A": 0,
+        "interior_B": 0,
+        "last_A": 0,
+        "last_B": 0
+      },
+      "base_contributions": {},
+      "folio_contributions": {},
+      "maximum_base_share": null,
+      "maximum_folio_share": null,
+      "gates": {
+        "contrast_groups_5": false,
+        "bases_3": false,
+        "folios_3": false,
+        "A_5": false,
+        "B_5": false
+      },
+      "case_ready": false
+    }
+  },
+  "ambiguity": {
+    "ZL|ALL_EVA": {
+      "unique_eligible_endpoints": 4341,
+      "distinct_counterpart_histogram": {
+        "0": 3948,
+        "1": 337,
+        ">1": 56
+      },
+      "supported_family_histogram": {
+        "0": 3948,
+        "1": 333,
+        "2": 38,
+        "3": 22
+      }
+    },
+    "ZL|STA_BOUNDARY": {
+      "unique_eligible_endpoints": 4286,
+      "distinct_counterpart_histogram": {
+        "0": 3894,
+        "1": 337,
+        ">1": 55
+      },
+      "supported_family_histogram": {
+        "0": 3894,
+        "1": 337,
+        "2": 34,
+        "3": 21
+      }
+    },
+    "IT|ALL_EVA": {
+      "unique_eligible_endpoints": 4382,
+      "distinct_counterpart_histogram": {
+        "0": 3974,
+        "1": 352,
+        ">1": 56
+      },
+      "supported_family_histogram": {
+        "0": 3974,
+        "1": 348,
+        "2": 36,
+        "3": 23,
+        "4": 1
+      }
+    },
+    "IT|STA_BOUNDARY": {
+      "unique_eligible_endpoints": 4331,
+      "distinct_counterpart_histogram": {
+        "0": 3925,
+        "1": 351,
+        ">1": 55
+      },
+      "supported_family_histogram": {
+        "0": 3925,
+        "1": 351,
+        "2": 32,
+        "3": 23
+      }
+    }
+  },
+  "decision": {
+    "RM": {
+      "surface_case_ready": true,
+      "canonical_case_ready": true
+    },
+    "LM": {
+      "surface_case_ready": true,
+      "canonical_case_ready": true
+    },
+    "IIN_M": {
+      "surface_case_ready": true,
+      "canonical_case_ready": true
+    },
+    "IIN_IM": {
+      "surface_case_ready": false,
+      "canonical_case_ready": false
+    },
+    "IIIN_IM": {
+      "surface_case_ready": false,
+      "canonical_case_ready": false
+    },
+    "YG": {
+      "surface_case_ready": false,
+      "canonical_case_ready": false
+    }
+  },
+  "elapsed_seconds": 13.257779199862853
+}

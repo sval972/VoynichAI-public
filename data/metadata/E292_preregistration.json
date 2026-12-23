@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-10-05T01:56:04.111693+00:00",
+  "protocol": "experiments/E292_proposed_inventory_resource_protocol.md",
+  "sha256": "17136bd2fd0d2625d9878e1a44061ea35e63ec10a9714c03f3d1dc9b4952e2c1",
+  "code": {
+    "tools/run_E292_inventory_resource_pilot.py": "a7bd7c284e8ad43bd74da2a70cd982d828a7c21ff0aa8f436e27a7c8934f26c9",
+    "tools/register_E292_inventory_resource.py": "a186b0b32aba88297b3a5af8e466c73eb917fb3119d644de7945a4acaaf5c006"
+  },
+  "inputs": {
+    "src/statistics/sparse_spelling_rule_channel.py": "bb19adf22eb3cb2d818f4c89f78a5e8cb9fd04c8dea0cf15c72fdedda796f28c",
+    "tests/test_sparse_spelling_rule_channel.py": "7a5c9b5145ef5e66990e1a1b35e2bb3c6f88aebff24b88b384c0eff92a5375f4",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "results/E280/v1/fold_lexicons.jsonl.gz": "832799ad8444a14261f653dd404a05752cf656e841d3b5894e023aef64a0ec75",
+    "results/E280/v1/candidate_rows.jsonl.gz": "0b5093afae28a3e641f6afcda1be69077c16ba3c2bb899fbf27f07989d6da250",
+    "results/E290/v1/candidate_rows.jsonl.gz": "4e545a46a67dc77cc89a351748fc916f814b2a313fda5ed5a58a024194d12dbf",
+    "results/E291/v1/rule_inventories.jsonl.gz": "22ba944d055443b5b7010990e204766598324357baa5f5d95240234a222ab317",
+    "results/E291/report_artifact_manifest.json": "526c6944523e85166793a3ab5c6e66f1d930a480f927dcc84bbc4977f7311529",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "before_new_inventory_probabilities_or_resource_outcomes": true,
+  "all20_zero_weight_expectations": true,
+  "no_fitting_or_target_evaluation": true
+}

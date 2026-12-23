@@ -1,0 +1,28 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1372_exposure_and_closure.json": "5020198a4daaf364b219fc3aaac8d7338e978b71888c34e0415a76bf5e5d80fc",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1373_FAMILY_MOMENT_COMPATIBILITY_PROTOCOL.md": "57f311f9c9581f3d98ef0f1a9fe51e59f589eb5ee4ae59abd026a9be58add9d0",
+    "tools/E1371.py": "b95cc4301271bc019f2496819320d593836a5baacc1db121016e205043eb4fea",
+    "tools/E1372.py": "74c67e188bdff03968da98e234878b9596e69fd99541c78daf65c1053e26a60c",
+    "tools/E1373.py": "db99e3e9d711eaf7b530b33d62377b5c7f18b0df443ab39927225bdeae9493e0"
+  },
+  "lane": "adaptive TRAIN analytic family moment compatibility",
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1372/auditor.json.gz": "b89cd3ca0d00db13af858e77062291cf8523b4b74e7dced1f2256f54098d533d"
+    },
+    "producer": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1372/producer.json.gz": "2e1f9eae2a27cb4ecaa2f96c41a7e9064db0841e14c810b9cb7d8a617f71ccf2"
+    }
+  },
+  "study": "E1373",
+  "wall_seconds_per_phase": 60
+}

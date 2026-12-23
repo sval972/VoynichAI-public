@@ -1,0 +1,17 @@
+# E1375 — Can at most one stationary pair supply both observed pair rates?
+
+Cycle 60 block 5. Freeze before numeric or TRAIN frame passes.
+
+## Decision
+
+E1374's fixed direct one-pair model approximately matched repeats and missed substitutions. Distinguish a deficit forced by the original pair-selection budget from a limitation of allowing at most one pair at all. This test bounds every reversible coupling supported on identity and single substitutions at the same off-fold word marginals. It does not choose a kernel, a coupling probability or a production model. Park further strength sweeps and full generation until the capacity result.
+
+## Fold bounds and population
+
+Retain the original E1374 projected lines, slot counts, known masks, fold assignment and equal-group weights. In each fold define the maximum possible substitution probability among selected pairs with both marginals equal to the fitting unigram law π and support on equality or one substitution. Build a directed transport network on two copies of the vocabulary. Both endpoint capacities are original integer token counts. Allowed substitution arcs connect the two copies, with no self arcs. Maximum off-diagonal flow divided by total counts gives the substitution maximum. Symmetrizing any feasible flow and filling residual capacities on the diagonal constructs a reversible coupling, so the bound is attainable. Convex combinations with identity attain every smaller substitution probability.
+
+When a pair is selected the expected repeat and substitution probabilities sum to one. Unselected pairs have the original independent moments. In each fold average the contributions across groups. For FIXED, keep E1374's original pair-selection probabilities and vary the stationary coupling over its attainable interval. For AT_MOST_ONE, allow any probability up to one per line with at least two known slots, with a single stationary pair kernel per fold. The group-mean attainable set for each fold is a segment or triangle respectively. Sum these sets across folds and add the original independent point. Compute the minimum worst absolute discrepancy from the manuscript's two observed rates. POINT_EXCLUDED requires a minimum greater than two events per 1,000; otherwise POINT_COMPATIBLE. Report both views separately, including the combined repeat-plus-substitution shortfall under FIXED with 2,000 equal-group paired resamples per view, seeds 1375000/1. The resampling diagnostic holds fitting data and kernels fixed, and does not supply a discovery threshold.
+
+## Verification and scope
+
+Use one pass per phase on each E1165 TRAIN frame and the corresponding numeric E1373 and E1374 artifacts. Verify the projection, known-pair counts, observed group statistics and frozen direct predictions. The auditor independently rebuilds the graph and checks a feasible integer flow and a cut with the same capacity for every fold. Compare the 2D hull calculation with independently computed directional support bounds for a square around the target. Source-free tests cover stationary capacity, convexity and zero-support words. The initial source-free import failed because SciPy was unavailable, and the dependency was removed before the freeze or any research input. Cap phases at 90 seconds and combined output at 8 MiB. No generated lines, adopted weights, old verifier replay, raw/protected data, external retrieval, images or page reading. Keep original failures and retire unused passes on error.

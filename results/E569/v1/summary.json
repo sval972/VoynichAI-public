@@ -1,0 +1,60 @@
+{
+  "status": "COMPLETE_REGISTERED_SCOPE",
+  "P1": "PASS_37_FIXTURES",
+  "P2": true,
+  "P3_pending_independent_oracle": true,
+  "P4": true,
+  "inverse_presentations": [
+    {
+      "identity": "AMBIGUOUS_P00",
+      "status": "COMPLETE",
+      "retained_keys": 1,
+      "actual_included": true,
+      "old_true_crib_complete_zero": true,
+      "result_path": "results/E569/v1/inverse_controls/AMBIGUOUS_P00.json"
+    },
+    {
+      "identity": "AMBIGUOUS_P01",
+      "status": "COMPLETE",
+      "retained_keys": 1,
+      "actual_included": true,
+      "old_true_crib_complete_zero": true,
+      "result_path": "results/E569/v1/inverse_controls/AMBIGUOUS_P01.json"
+    },
+    {
+      "identity": "UNIQUE_NONPREFIX_P00",
+      "status": "COMPLETE",
+      "retained_keys": 1,
+      "actual_included": true,
+      "old_true_crib_complete_zero": true,
+      "result_path": "results/E569/v1/inverse_controls/UNIQUE_NONPREFIX_P00.json"
+    },
+    {
+      "identity": "UNIQUE_NONPREFIX_P01",
+      "status": "COMPLETE",
+      "retained_keys": 1,
+      "actual_included": true,
+      "old_true_crib_complete_zero": true,
+      "result_path": "results/E569/v1/inverse_controls/UNIQUE_NONPREFIX_P01.json"
+    },
+    {
+      "identity": "UNIQUE_NONPREFIX_NO_SINGLETONS_P00",
+      "status": "COMPLETE",
+      "retained_keys": 1,
+      "actual_included": true,
+      "old_true_crib_complete_zero": true,
+      "result_path": "results/E569/v1/inverse_controls/UNIQUE_NONPREFIX_NO_SINGLETONS_P00.json"
+    },
+    {
+      "identity": "UNIQUE_NONPREFIX_NO_SINGLETONS_P01",
+      "status": "COMPLETE",
+      "retained_keys": 1,
+      "actual_included": true,
+      "old_true_crib_complete_zero": true,
+      "result_path": "results/E569/v1/inverse_controls/UNIQUE_NONPREFIX_NO_SINGLETONS_P01.json"
+    }
+  ],
+  "source_free_only": true,
+  "no_native_unit_language_or_reading_adoption": true,
+  "seconds": 1.445882000029087
+}

@@ -1,0 +1,6 @@
+{
+  "status": "pass",
+  "report_sha256": "782de29febf2c60510a2968d298bf4d8fc7b58c95e2f65f3db463fb90643617c",
+  "plain_language_complete": true,
+  "failed_bovine_prediction_explicit": true
+}

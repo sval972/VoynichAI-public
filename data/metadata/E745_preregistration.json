@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-16T19:19:06.111496+00:00",
+  "before_selection_and_worker_implementation": true,
+  "bindings": {
+    "experiments/E745_FRESH_PRUNED_KEY_CONTROL_PROTOCOL.md": "5da85de76da980d5b34567b1fbe3993d5323c59defd28719c6de9902050c0177",
+    "tools/register_E745_fresh_control.py": "eb6256e02f62d4e18e2e87086f19e5daea39e7d4048ad8808f8f42bbb2ae45e4",
+    "src/corpus/fresh_known_key_control.py": "fd121415fab9457690693e3c7fa25643a258855c811b1482562c30f0e343fc5d",
+    "tests/test_fresh_known_key_control.py": "a036c616f0eacae41c2de127dacd67cdc76b6675bdaae73cfbbc9ee26dbf7c6a",
+    "results/E732/v1/block_consistency.jsonl.gz": "66def47b72246e4fd6f084a947d96f76563da9cfdd347f4afbd36664b7da7371",
+    "results/E732/v1/compiled_inventory.json": "1c9adca872aab41051faf076b609a27698452ffcac1634450d7c26bfe8a8b83c",
+    "results/E734/v1/inverse_queries.jsonl.gz": "74a9b7fc1f5d8def97888852e7b8272fa2901a20c8c39c206a3832e4fc3d269d",
+    "results/E743/v1/presentation_input.json": "c3030c9230f91c368635456f453c67d4d601ed739c5b17f9dc9406927045f86f",
+    "results/E744/v1/independent_audit.json": "11b280175d00030ae304acd1cae0df942cab3a960fb375ff4a0ba54bebe1a6bc",
+    "src/statistics/relaxed_key_domains.py": "683d3bfca6f02f22590032c70b8ef852e0977b3c4be2db987565ee30a36e6e50",
+    "src/statistics/pruned_key_junction.py": "0d759a983d8735aca51e97306a1c005cb7ba8c1ee3ad2f4abeec55b069ae454e",
+    "src/statistics/unknown_key_junction.py": "b817b8931b3ccdccdb857b257b9b25c9eaed71117d293b34733a544ef4ff1b9b",
+    "src/statistics/inverse_word_junction.py": "3dd59e6b061af345c95a51a265d4e044b51ef47b97c0c8f1bd0908f7e56f4808"
+  },
+  "excluded_case": 0,
+  "exclude_old_declared_group": true,
+  "max_states": 10000,
+  "max_edges": 100000,
+  "key_phase_seconds": 120,
+  "relax_phase_seconds": 60,
+  "relax_max_edges": 1000000,
+  "relax_max_states": 10000,
+  "max_passes": 8,
+  "output_byte_cap": 268435456
+}

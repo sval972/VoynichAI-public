@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-15T18:41:21.095802+00:00",
+  "before_heading_index_implementation": true,
+  "bindings": {
+    "experiments/E672_MEDICAL_HEADING_INDEX_PROTOCOL.md": "801cffa22385ac61e0a4dd73faade96eedec735ff55255bfc9dd65218e008d36",
+    "tools/register_E672_headings.py": "fc55cc2198fca1a9d8087ad9c2f52e078770117c62da44fa1575a33eee54a6d1",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862",
+    "results/E651/v1/SOURCE/summary.json": "839edd3ae53c9aa9193d57044d09cd658c9edc419b143d4bb664c0c4d839ccc5",
+    "results/E651/v1/SOURCE/all_spans.jsonl.gz": "9952888047c0c3341e857beb721405cccd9ee23298cd5825184663ad7235597f",
+    "results/E651/v1/SOURCE/independent_source_index_audit.json": "9efd41a142e30d8e7d8eb409c8a5b6072d314ab649e6995aabb11b911544bae1",
+    "data/metadata/E651_external_work_role.json": "86aed3f8d23d1b1b978808ddb133a0d5933f71c16dc6e5a49fee578722ad807e",
+    "results/LR078/v2/quality_readiness.json": "203dd047efa0acc552818f7aff39589d4af78a73d92ae99b250a7d0fab367208",
+    "results/E671/report_artifact_manifest.json": "b588835082f173bae46936de90ac278867b7d0c50c2c4e8a9248d0ae50759cc3"
+  },
+  "fixtures": 12,
+  "qualification_cases": 2048,
+  "seed": 672,
+  "body_start_byte": 1362,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "max_lines": 1000000,
+  "stop_marker": "cache/E672_STOP_AFTER_CURRENT_LINE",
+  "no_semantic_or_native_association": true
+}

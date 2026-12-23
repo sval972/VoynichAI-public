@@ -1,0 +1,26 @@
+{
+  "status": "complete_pending_independent_audit",
+  "runs": 112,
+  "retained_answer_keys": 2476269,
+  "classification_counts": {
+    "CENSORED": 63,
+    "TRUE_UNIQUE_READING": 2,
+    "NO_MATCH": 16,
+    "AMBIGUOUS_INCLUDING_TRUE": 5,
+    "AMBIGUOUS_EXCLUDING_TRUE": 26
+  },
+  "runs_with_multiple_keys_same_literal_reading": 49,
+  "false_unique_reading_complete_runs": 0,
+  "certified_complete_runs": 49,
+  "capped_lower_bound_runs": 63,
+  "predictions": {
+    "T1": "PASS",
+    "T2": "PASS",
+    "T3": "PASS",
+    "T4": "PASS",
+    "T5": "PASS"
+  },
+  "no_semantic_native_or_language_claim": true,
+  "seconds": 116.42170529998839,
+  "artifact_bytes": 15301556
+}

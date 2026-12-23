@@ -1,0 +1,9 @@
+from pathlib import Path
+for name in ['tools/describe_E162_sampling.py','tools/plot_balanced_budget_continuation.py','tools/report_balanced_budget_continuation.py','tools/verify_E162_report.py']:
+ p=Path(name.replace('.py','_v2.py'));assert not p.exists();s=Path(name).read_text(encoding='utf-8-sig').replace("O=Path('results/E162/v1')", "O=Path('results/E162/v2')").replace('results/E162/v1/','results/E162/v2/');
+ if 'report_balanced_budget_continuation' in name:
+  s=s.replace("[Frozen protocol](../experiments/E162_budget_continuation_protocol_v1.md)", "[Original scientific protocol](../experiments/E162_budget_continuation_protocol_v1.md), [execution amendment](../experiments/E162_execution_amendment_v2.md)");s=s.replace('## What changed', '## Preserved interruption and resumption\n\nExecution v1 stopped while writing round440; the incomplete archive and all earlier files remain unchanged. Its full-budget prediction could not pass and no final evaluation started. Independent replay verifies the saved prefix through420. Execution v2 resumes that latest verified state, including optimizer moments and sample counts, and repeats the unsaved tail with the original schedule. Only checkpoint serialization changed to buffered, CRC/array/hash-verified output and same-folder rename. The cause of the write failure remains unknown; passing bounded IO probes does not certify the filesystem. The timing cap restarts for the amended execution, while endpoint600 and mathematical/update budgets remain fixed.\n\n## What changed scientifically')
+ p.write_text(s,encoding='utf-8')
+for p in Path('tools').glob('*E162*py'):compile(p.read_text(encoding='utf-8-sig'),str(p),'exec')
+for p in ['tools/run_balanced_budget_continuation_v2.py','tools/verify_balanced_budget_continuation_v2.py','tools/report_balanced_budget_continuation_v2.py']:compile(Path(p).read_text(encoding='utf-8-sig'),p,'exec')
+print('v2 reporting and verification scripts parse; v1 preserved.')

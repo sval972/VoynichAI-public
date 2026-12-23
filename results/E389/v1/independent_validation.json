@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "all_cases": 207,
+  "all_routes": 380,
+  "all_pixel_assignments_and_scores_exact": true,
+  "selective_patterns": 386,
+  "final_predictions": {
+    "D1": "PASS",
+    "D2": "PASS",
+    "D3": "PASS",
+    "D4": "FAIL"
+  },
+  "independent_pixel_per_point_assignment": true,
+  "no_production_diagnostic_or_counter_import": true,
+  "seconds": 5.427569099992979
+}

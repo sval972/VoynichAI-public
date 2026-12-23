@@ -1,0 +1,43 @@
+{
+  "frozen_utc": "2026-10-08T18:40:32.809460+00:00",
+  "protocol": "experiments/E344_fresh_conditional_MAP_mechanism_controls_protocol.md",
+  "sha256": "bbd69e56097aa73cd3b0c5e1d071a0a657d2a517b4fd13d25989a32858032ac5",
+  "code": {
+    "src/statistics/rational_projected_edit_model.py": "8e731d91411c21a1cf3567e73244ed8e467ce8ff8e26320559a07c6a4511cb70",
+    "tests/test_E344_rational_projected_edit.py": "da2fc7a5f8ec8651d424b31f392132cbf760ec95959fa8cf11999b221bb155a3",
+    "tools/E344_conditional_MAP_control_spec.py": "448069ae444f51b1846df71aab4cca11f6d5c396752b82f0adc139965580a5e3",
+    "tools/run_E344_projection_pool_qualification.py": "3f2f96579bf525ffeb23fec8719b185314d1f336a4b2608a0ecf2a1eff0bb7fc",
+    "tools/verify_E344_projection_pool_qualification.py": "4a411b410ad00ced53a6d615a895a62a5e36b44e4ac6ba1f94346ec0eb4c5758",
+    "tools/run_E344_fresh_conditional_MAP_controls.py": "56133237ffe36278e7ed6f1ff76305608e5cf5f6a58de36ccc2e9e100be0c5df",
+    "tools/E344_independent_MAP_control_reference.py": "9c3bb26e2bb899dc0e8f8a8045c7950f8c31298b6348901ab36955d16101d853",
+    "tools/verify_E344_fresh_conditional_MAP_controls.py": "2ff03ac164bd6e0d7b4dfb1f54330edb5569d0b2cc232e9ccd9000c52d2331cb",
+    "src/statistics/log_conditional_edit_MAP.py": "7eb42104ce59cf7e07d32f3a396be26d481140b9bf8ead21ddb1f90dd470528b",
+    "src/statistics/causal_token_edit_probability.py": "1cc811832fd0ba9d471d35fa0f3a02353ce18390a213df106603f46a937c26ac",
+    "src/statistics/causal_token_context_pool.py": "c04aca314b1c606f01a82bd8d02db3a51e000f6d1574bf0cbedbab57c595d8a9",
+    "src/statistics/causal_control_generator.py": "6dda206a3842dad81c590770f21275465b27474a8a2ccdcde5cbddf73130b2b1",
+    "src/statistics/backoff_canonical_surface_probability.py": "360ca83ed45f89a46a11300d7f4a44a1e804d85eaf0e59234d559b7cb70681a8",
+    "tools/E338_causal_mechanism_spec.py": "d9dba1a459d5211cb91c1552162be8aef99e70babb9fda5540e422df1c8398df",
+    "tools/E338_independent_causal_reference.py": "55e5de3fb8acdd3a75fb94c1a2b5e6bf8786bc8fdba5fe82bb4449eb122659f5",
+    "tools/E342_conditional_edit_spec.py": "31f03a7a7e8ce967e51f9bfddb4653a420e68b2e1ad5c541f5d14084729e3ddd",
+    "tools/E342_enumeration_reference.py": "7d09ad0681b07e876592ab6730f6346983feb14cb788d80da838fef6e20b214a",
+    "tools/E343_decimal_MAP_reference.py": "473af84b403bc98951e820ae11a96df836ae338f204c9c4ccc66fea68fd1deed",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "tools/research_checkpoint_helpers_date_v2.py": "5303ff88f4c469c88812759690650eafc9b9fee1507b205c4d7dc964c67d7ff5",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "inputs": {
+    "reports/E342_CONDITIONAL_EDIT_EXPECTED_COUNT_QUALIFICATION_REPORT.md": "61e08973c893ea2ada1ca55f3c10f2cce46bfbd4d8602edc52562bf28f0fda99",
+    "reports/E343_LOG_CONDITIONAL_MAP_QUALIFICATION_REPORT.md": "d54f413fda8797eb47189ba574e24d95e46754c3be24ae4ecb4a8e3393fa8499",
+    "results/E343/v1/validation.json": "b929d1f33668295596fc78fcf3d2b7b7f5a7314f731b3edb58d5d5d9182b4c3e",
+    "reports/E338_BOUNDED_CAUSAL_MECHANISM_CONTROL_REPORT.md": "0bfbe501de8e800668b0d4b8c6148f03bf721b1692a0e8c644dff1633962eeed",
+    "reports/E340_LIMITED_NATIVE_CAUSAL_CONTEXT_REPORT.md": "982148b9f686b6ea8dff9fe0e03580cb3a43deb0c66423bc100c4a1cdc0ff01d"
+  },
+  "python": "3.12.14",
+  "before_math_qualification_fresh_draws_fits_or_grades": true,
+  "no_corpus_native_or_language_access": true,
+  "all_three_estimators_fixed_not_outcome_selection": true,
+  "math_gate_before_fresh_generation": true
+}

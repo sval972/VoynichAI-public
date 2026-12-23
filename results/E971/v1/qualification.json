@@ -1,0 +1,175 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "name": "dimensions_(2, 2, 2)",
+      "expected": true
+    },
+    {
+      "name": "dimensions_(1, 1, 1)",
+      "expected": false
+    },
+    {
+      "name": "dimensions_(1, 3, 2)",
+      "expected": false
+    },
+    {
+      "name": "dimensions_(2, 1, 1)",
+      "expected": true
+    },
+    {
+      "name": "dimensions_(3, 2, 1)",
+      "expected": true
+    },
+    {
+      "name": "dimensions_(2, 3, 4)",
+      "expected": true
+    },
+    {
+      "name": "dimensions_(4, 4, 4)",
+      "expected": true
+    },
+    {
+      "name": "dimensions_(2, 2, 1)",
+      "expected": true
+    },
+    {
+      "name": "row order",
+      "expected": true
+    },
+    {
+      "name": "noncanonical IDs",
+      "expected": true
+    },
+    {
+      "name": "missing root",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "extra root",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "wrong version",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "boolean repeats",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "zero repeats",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "over repeats",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "empty namespaces",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "namespace type",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "duplicate namespaces",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "namespace overflow",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "empty keys",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "duplicate keys",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "nonASCII namespace",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "underscore key",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "invalid first char",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "long key",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "nonlist rows",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "missing pair",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "duplicate pair",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "duplicate entity",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "boolean entity",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "negative entity",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "extra row",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "unknown namespace",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "unknown key",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "row type",
+      "expected": "REFUSED"
+    }
+  ],
+  "fresh_full_outer_flows": [
+    "positive",
+    "negative",
+    "refusal",
+    "edge"
+  ],
+  "real_both_position_partial_controls": [
+    "producer_failure",
+    "producer_missing",
+    "producer_deadline",
+    "reference_failure",
+    "reference_missing",
+    "reference_deadline"
+  ],
+  "strict_JSON_refusals": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "duplicate_final_refused": true,
+  "standalone_success": true,
+  "owned_only": true,
+  "new_source_or_pixel_requests": 0,
+  "actual_frozen_evaluation_not_run": true,
+  "all_owned_children_ended": true
+}

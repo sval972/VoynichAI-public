@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-22T17:45:53.083282+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_external_call": true,
+  "candidate_identity_UNVERIFIED": true,
+  "semantic_observers": 1,
+  "bindings": {
+    "experiments/E1034_UJI_POINT_CONTACT_FORMAT_DOCUMENTARY_PROTOCOL.md": "a9860be3e9486dddab0473192ec8f0abc05d4731946851bbf24d196222cad2bd",
+    "data/metadata/E1034_input_spec.json": "a32afac3ecd5cb28f6192fb54d408694818d770f5fdf7fb3dc6a4d9b21e2d11c",
+    "reports/RESEARCH_DECISION_AFTER_E1033.md": "c406327627997f2d0f68b1c63fa8cb24fe6540599368560f7a2d5f0ee1d55d32",
+    "data/metadata/E1034_lead_review.json": "14f7bf0a138438e526ebb53d4982cf747c6de891b5e276b1574da0d36d3f6d58",
+    "data/metadata/E1034_UCI_namespace_history.json": "9c6423ae1a66837477dbfcebf22360c96fd7a6b028874f5b081699ba16e479f3",
+    "data/metadata/E1034_known_lead_SHA_history.json": "ea685aac051a7c993605cb1ac01c955a6f881a933539639660bc5f6b2d464ba8",
+    "reports/E1030_UCI_TRAJECTORY_SEMANTICS_DOCUMENTARY_REPORT.md": "880ef35d0ea85a925a28856648e25903f73d915ecf6ec13a7e56f3abe1913cba",
+    "reports/E1032_HEADER_REFUSAL_PLAIN_LANGUAGE_ADDENDUM.md": "e492cb6df3e7c87d9319bd3659efafaf3ee66f74939e33d6060d311809b08da5",
+    "reports/E1033_CACHED_PREFIX_PDF_LOCATOR_REPORT.md": "8e2518a63424bebdb470ebe9d6f10303b8053e5955e55498e47c750279775eaf",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1022_postseal_additional_exposure_note.json": "1b76ccf1d2ff020518a527452a4e875f4f13fc67ac25fe7416b67adc06315b42"
+  }
+}

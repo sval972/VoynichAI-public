@@ -1,0 +1,79 @@
+{
+  "frozen_utc": "2026-10-09T14:10:20.877878+00:00",
+  "bindings": {
+    "experiments/E447_FIXED_REFERENCE_REGISTRATION_PROTOCOL.md": "7bd3bf72946ae6c3d57afd98eb852dcd0a017b59e1c63e2027180a35eb11b1e8",
+    "tools/E447_reference_frames.py": "c2ae053462f39658f0eb8727ef81e87c7e3560d64519594d03df5eced6fdf053",
+    "tests/test_E447_reference_frames.py": "4b179558312b51a8c17de18f090dd415e3e6fdb5401c19aa244dc760beeff596",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tests/test_affine_frame_registration.py": "fdde18f992086085677f8582c972f459697a4e9313e00210344d45cfacf2df04",
+    "tools/E442_image_frames.py": "d9385eb3bbd36dbc81909719a5373f1d46bc50e7a89e7fca8532331e8c1b035c",
+    "tools/E443_fixed_projection.py": "2ef145b38cf600ec3d9f0b3586f63727d2ce90e60e28037b2d3d5988363d821a",
+    "src/imaging/annotation_frame_map.py": "e7d57cdd2147fccf564b9239c5de8ad17f742278e40e946690af1e3133424458",
+    "tools/build_E447_entrypoints.py": "25feabe74fd9642d513590af01633548aa32058de5f00424c4dae408734b05f4",
+    "tools/run_E447_reference_registration.py": "9fc434f2fba5931b56b096a05dfd3d027d0a830fa10a9bd0b52a6775c62d54d5",
+    "tools/verify_E447_reference_registration.py": "02abded1b536f3b24b42d200d1e0320154bbc7920935ca97f69411a5e9ae2d27",
+    "tools/freeze_E447_outputs.py": "11e8d4e5e0371dc022cc0fbf59cbafef41d56b9ffa5fe393b7775f2a0048acf4",
+    "tools/register_E447_reference_registration.py": "8f3ef0db10cb9dd69acdbf764c812e69f17db6a00c4a939db011bf53bdcb3f3f",
+    "data/raw/E444_TRAIN_reference/P1_uv_reference.jpg": "e2ce4f8a0b3aa42488ea3810f7829e7e8b7db5f8d1fff468ef0996639456ee87",
+    "data/raw/E440_Yale_TRAIN/foldout.jpg": "4b08afeee514691b0a511099ca299aed544d6fd1782b7dee8df163dfc06354ed",
+    "data/raw/E437_tracing_metadata/rosettes/poly_transforms_f85v_86r.csv": "6fdd34500eb8ad035d83b8a99dbf43806f8505d97e34595ca6a1cea84999ae54",
+    "results/E442/v1/original_frame_candidate.json": "affd8bfc5c9039d961997ceffba7167abb31b4606a724861b98ed813807b4a10",
+    "results/E440/v1/image_binding.json": "43e8af38d4aa1b92f1ff0a73b1ecfb76e02df03e2b403090af76bed66ae16227",
+    "results/E446/retention_validation.json": "feadce93ce3f0460c4f2b62f6e8a26e5598eb5f26646f9fca0c42055138ec69e",
+    "data/metadata/E441_OpenCV_runtime_v1.json": "4ff812889631d8d68103de1ffb6d71d5d5f33fe112dca402ca5677e1702a9e0e",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "source": {
+    "path": "data/raw/E444_TRAIN_reference/P1_uv_reference.jpg",
+    "size": [
+      3600,
+      3551
+    ]
+  },
+  "target": {
+    "path": "data/raw/E440_Yale_TRAIN/foldout.jpg",
+    "size": [
+      7925,
+      7268
+    ]
+  },
+  "target_context": {
+    "nominal_projected_corners_fraction": [
+      [
+        "158043415030929643775722761/50000000000000000000000",
+        "24747594538541996606977851/10000000000000000000000"
+      ],
+      [
+        "1048271981720591539605205461567/192350000000000000000000000",
+        "95204627302808821411423792797/38470000000000000000000000"
+      ],
+      [
+        "3144813124618376457177465509701/577050000000000000000000000",
+        "182066893652727687486423792797/38470000000000000000000000"
+      ],
+      [
+        "1823976232328560857177465509701/577050000000000000000000000",
+        "182066262539689927022043792797/38470000000000000000000000"
+      ]
+    ],
+    "box": [
+      2960,
+      2274,
+      5650,
+      4933
+    ],
+    "margin_target_pixels": 200,
+    "size": [
+      2690,
+      2659
+    ],
+    "selection_nominal_only_not_physical_truth": true
+  },
+  "maximum_working_side": 1536,
+  "minimum_cyclic_median_gap": 20,
+  "maximum_views": 0,
+  "no_annotation_transfer": true
+}

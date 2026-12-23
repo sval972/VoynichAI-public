@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-10-13T02:48:59.090076+00:00",
+  "bindings": {
+    "experiments/E494_COMPLETE_KNOWN_WORDSET_DICTIONARY_PROTOCOL.md": "18dae8a1e71aa6edccb553f0bdedd7a0001e211abac588b2a5a11a417ed82c8c",
+    "src/statistics/unit_expansion_dictionary_iterative.py": "422971d50ed4be51e3240ba6559c5867c6b93969cdb5b772374a90c8206f2f00",
+    "src/statistics/unit_expansion_dictionary_on_demand.py": "1670272f48e488eaec3a3c3b94f1df81e57fddca5891b3b9d3c10ee326d09873",
+    "tools/E492_independent_on_demand_replay.py": "24ec9c03ca147fef561123ee10fea10834236a62139939fe684e1fd9b21b252a",
+    "tests/test_unit_expansion_dictionary_iterative.py": "0e5599d71dcbfdcf2af2f97fdd27fa0674c967ab1f00e398a77cd500aa137907",
+    "tests/test_unit_expansion_dictionary_on_demand.py": "4b28ee2fe59e63230ae83875743f23c68401fde77c428d9670ad1d6deac93920",
+    "tests/test_unit_expansion_dictionary.py": "c304b0ae6d817f100e6cc27b8385167c4f2ad67695d6452662246faa3a1c575a",
+    "tools/register_E494_wordset.py": "b67e11979eb5d75aa7726b830734e6140c04d3228dc4c1ca710bd5e946055103",
+    "tools/run_E494_wordset.py": "33157c1353c6122b35d3b9615712a486ea3c315b6ff7a60a5b11a30ff2919e74",
+    "tools/verify_E494_wordset.py": "e686d4204dec6bf9c1f911849ceaeffb30981260d4675287801ead1992678e6f",
+    "results/E468/v1/document_058.json.gz": "194c1df09cbaa1b8f49d7f134b11605b6ef1c9a343ecd17756341de03ae02e95",
+    "results/E468/v1/document_161.json.gz": "113b174b083ee74aceb4ea6545f9e86971ecb5c4d353a8081ef0113f3c931ec3",
+    "results/E493/retention_validation.json": "1f138d953e60d232bc5a9c88b2f4ea5dd384ce336373d03327568bacfe79f3bc",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source": "results/E468/v1/document_058.json.gz",
+  "next_source": "results/E468/v1/document_161.json.gz",
+  "expected_words": 718,
+  "bounds": {
+    "max_expansion": 16,
+    "max_nodes": 1000000,
+    "max_word_checks": 250000,
+    "max_solutions": 128
+  },
+  "audit_recursion_limit": 12000,
+  "maximum_seconds": 600
+}

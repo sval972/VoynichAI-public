@@ -1,0 +1,5 @@
+# E118 design brief: Fixed Arabic learning curve
+
+E116 absolute losses improve while relative EDGE gain worsens; E117 conditional evidence differs between two fixed draws. Register an unchanged-model curve at32/128/512/2048/8192 fitting windows, retaining the16 E116 evaluation draws per view. Reconstruct the original random fit512 order, then extend it with the same RNG over remaining indices; nested prefixes preserve128/512 exactly. Freeze this construction before new fitting.
+
+Predict absolute CTX and EDGE mean loss8192 lower than512 in each view. Treat the gain trajectory as an observation; no smoothing/feature/target edits or reference-family rescue. Report coverage and unknown rates alongside loss. Two views are not paired text effects, one-work source shift remains, and development draws overlap. Keep book2/native holdouts closed. Verify rational predictions and exact E116 reuse. CPU expected under2minutes, artifacts under100MiB. After this diagnostic close Arabic curve/model tuning and synthesize the evidence before selecting independent semantic or historical evidence.

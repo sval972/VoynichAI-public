@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "seconds": 15.63979250000557,
+  "configurations": [
+    {
+      "configuration": "ZL_EVA",
+      "n": 5000,
+      "new_base": 1212,
+      "physical_groups": 43
+    },
+    {
+      "configuration": "ZL_STA",
+      "n": 5000,
+      "new_base": 1212,
+      "physical_groups": 43
+    },
+    {
+      "configuration": "IT_EVA",
+      "n": 12676,
+      "new_base": 2379,
+      "physical_groups": 45
+    },
+    {
+      "configuration": "IT_STA",
+      "n": 12676,
+      "new_base": 2379,
+      "physical_groups": 45
+    }
+  ],
+  "classified_source_identities": 35352,
+  "exact_RAW_densities": 35352,
+  "exact_binary_RAW_QY_factors": 35352,
+  "bootstrap_draws": 24000,
+  "full_score_conservation": true,
+  "fitting_vocabularies_rebuilt_from_original_TRAIN": true,
+  "no_production_classification_or_summary_imports": true,
+  "protected_text": false,
+  "new_model_fit": false
+}

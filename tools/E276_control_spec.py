@@ -1,0 +1,1 @@
+CORPORA={'GRADIENT':dict(vectors=[[6-i,1+i] for i in range(6)],topics=None,reference_order=list(range(6))), 'TWO_TOPIC':dict(vectors=[[11+i,1] for i in range(3)]+[[1,11+i] for i in range(3)],topics=[0,0,0,1,1,1],reference_order=list(range(6)),alternating_order=[0,3,1,4,2,5])}

@@ -1,0 +1,9 @@
+{
+  "status": "pass_execution",
+  "N1": "PASS_12_FIXTURES_SOURCE_AND_RUNTIME_BINDINGS",
+  "N2": "PASS_FIXED_GEOMETRY_AND_PAIR_GAP",
+  "candidate_geometry_accepted": true,
+  "body_seconds": 3.5273436999414116,
+  "manual_views": 0,
+  "no_annotation_crop_transfer_or_glyph_truth": true
+}

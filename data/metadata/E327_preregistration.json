@@ -1,0 +1,48 @@
+{
+  "frozen_utc": "2026-10-08T15:10:14.486018+00:00",
+  "protocol": "experiments/E327_missing_source_refusal_protocol.md",
+  "sha256": "ab1af5efdedeebf671860864a9534c33d81a01a9eb95fcd25e5d85d321d570b0",
+  "code": {
+    "tools/E327_control_spec.py": "086c5d92c843eb9736dd8da009ff2134f36e61b415c45cd0c2494112831b0acd",
+    "tools/generate_E327_missing_source_worlds.py": "869d8540507bf7e1bfa688cbb0b44435c5e853313b72a569180cb67df880f75d",
+    "tools/run_E327_missing_source_refusal.py": "c2125c0110dfb1aca4251ab0f74ce14221b1138f636d62af0680de2ced0f36f3",
+    "tools/verify_E327_missing_source_refusal.py": "1302c83820ca9650cc3883594141c6d18246689f31cf79d9fbd39fe201936659",
+    "tools/register_E327_missing_source_refusal.py": "dd6e7f983ba9e8024ca8949ae9c1db42dd2c8281256865a53e7ed98719f9e159"
+  },
+  "inputs": {
+    "experiments/E327_missing_source_refusal_design.md": "068945ff276704ff1f3ec5298a6263e46ff87e4bfee0856e7c43f15ad3686acd",
+    "src/statistics/finite_profile_inference.py": "bb3940827d399708767326011416b8db57ec430529eec8b238fd4ac5dca0415b",
+    "src/statistics/composite_profile_refusal.py": "97641e52dd87e693ac7d658c3e43e0b321f2b0e40ac8249ea03fd96b52760d09",
+    "tests/test_E325_finite_profile_inference.py": "840e057c481a742a9583916ff1ac6329ad4f9b4b468c31462bdbb405831b84f9",
+    "tests/test_E326_composite_refusal.py": "1bde082deb54c3587579f8393e3b958a05adf5047b45e03e608223df1bf83b20",
+    "src/statistics/open_vocabulary_channel_decoder.py": "00441e28095c9f3a574817ea00e1d24b276ed9d169bf9767975f78b59b7c9594",
+    "src/statistics/compact_source_reverse_evidence.py": "2f888e16edfe80f25dfa2d2e8235f32ce45750b6796e2f9476ddcd8b5598cd5a",
+    "src/statistics/immutable_source_rows.py": "3499f2d8275b11cd5eaa9306366111e50144c494f9fd965ae89d18c71284f2d6",
+    "src/statistics/shared_growth_reverse_evidence.py": "aba361e9e3c3a662a0679c081eb5f6cf33dbc059b0b246fec3e43e15140b9d97",
+    "src/statistics/reverse_open_spelling_evidence.py": "1966c8b0b89efe5fcc6989302e5582db361de125ace16b52f9ec5b4d678e2f23",
+    "src/statistics/literal_map_output_view.py": "406638c11acf9edd89ea2e43a5e27d797ea1fbb89928af0f2e72ec2d1b54defe",
+    "tools/E324_four_letter_control_spec.py": "68667934a588d6e7ec55925bf7e77a66ecd8beff4faa786e8eeef4e2b7d60d43",
+    "tools/E295_forward_reference.py": "557530212f0a3ced42221ecb6e9f07c076e967c0892e183ae9e4d16fb1b42faf",
+    "tools/E319_raw_mapped_forward_reference.py": "abc3da39962a48404e2e03e62afb76b9a3f82d082ec0477b425a307bb181c932",
+    "results/E324/v1/candidate_profiles.jsonl.gz": "4ae76328aea646d95de1f66e3335e514223850a66fbc0ada2216d71ccacb7060",
+    "results/E324/report_artifact_manifest.json": "9c85ad4a31c1288404d43acd7e10ef6c579bb5fcfc17fb78e8e851d5446b751c",
+    "results/E326/report_artifact_manifest.json": "9dc111b255f96c63720181a4e5b6d2b38471b1bc21263122eb81a8a85d0f9172",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_any_missing_source_generation_or_results": true,
+  "worlds": 192,
+  "decisions": 960,
+  "outputs_per_world": 512,
+  "threshold": [
+    20,
+    1
+  ],
+  "source_and_channel_misspecification_separate": true,
+  "seconds": 900,
+  "peak_memory_bytes": 1073741824,
+  "independent_evaluator_frozen_before_outcomes": true
+}

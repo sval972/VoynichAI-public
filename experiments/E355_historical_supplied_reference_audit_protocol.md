@@ -1,0 +1,12 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E355: audit the supplied historical reference without changing old experiments
+
+Register before new reference inspection. E348 supplied Aperta/in/anteriori/parte/super/fortem/lignum as seven literal words from Schulte1910 first transcriptrecto. E354's primed morphology raised an enlarged-round-initial and possible-seven-motif discrepancy; it did not establish another word or complete unit partition. This is an explicitly outcome-motivated source-quality audit, not fresh independent decoding or a rescue of E348/E354. Preserve old words, freezes, results, failed gates and unknowns.
+
+Use only cached LR033 Schulte Cod.icon.242a first transcriptrecto1r, selected before any current audit outcome. One whole-page view, actual provider raw dimensions retained; no crop/rotation/enhancement/OCR, new download, key fitting, dictionary, language model, alternate phrase search, native/protected data or additional reference page. Previously exposed source and primed single observer disclosed. Audit exactly the first7word candidates of the lower paragraph associated in LR034/E348 with the separate cipher block; no convenient word-only substitution or extension into a new phrase.
+
+Record paragraph/line location and approximate raw box, literal best readings for each of seven source handwriting candidates with character/word uncertainty and any alternatives (max2per word). A failed/uncertain reading remains UNKNOWN; Latin fluency and the cipher cannot determine missing letters. Preserve original case, supplied word/version and source-reference distinction. An editorial handwritten reading is a source witness, not directly the original cipher's plaintext truth. Do not use the inferred label to alter E354 geometry or count.
+
+Freeze all seven observations before comparison. P1 selected historical reference identity/block provenance retained; P2 original first supplied word agrees exactly with a source-certified literal reading; P3 all7original supplied words agree exactly with source-certified literals. Missing/uncertain readings=>UNKNOWN, exact supported discrepancy=>FAIL. Report discrepancies and confidence limits, not a decipherment accuracy. If first word differs, keep an explicitly versioned corrected candidate for future work, no retroactive amendment of the old frozen inputs or scored test. If source remains uncertain, retain alternatives and stop reference correction.
+

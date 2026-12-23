@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "seconds": 5.163172200031113,
+  "configurations": [
+    {
+      "configuration": "ZL_EVA",
+      "cross": 226,
+      "within": 5000
+    },
+    {
+      "configuration": "ZL_STA",
+      "cross": 226,
+      "within": 5000
+    },
+    {
+      "configuration": "IT_EVA",
+      "cross": 1213,
+      "within": 12676
+    },
+    {
+      "configuration": "IT_STA",
+      "cross": 1213,
+      "within": 12676
+    }
+  ],
+  "boundary_identities": 38230,
+  "scalar_probabilities": 114690,
+  "exact_binary_normalizations": 114690,
+  "fitted_context_rows": 829,
+  "bootstrap_contrast_replicates": 48000,
+  "no_production_imports": true,
+  "auditor_sha256": "04e88afd0adc9fa74cfe87f9bd5e7d4b13ff2a233d5200499a32eef839e36921"
+}

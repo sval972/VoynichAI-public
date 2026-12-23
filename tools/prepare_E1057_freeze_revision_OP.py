@@ -1,0 +1,21 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import read,write,sha,now,local
+old=read('data/metadata/E1057_code_freeze.json');changed={p:dict(expected=h,actual=sha(p))for p,h in old['bindings'].items()if sha(p)!=h};assert set(changed)=={'logs/storage_resume_2026_10_03/OP_E1057_freeze_v1.log'}
+write('data/metadata/E1057_pre_request_freeze_revision.json',dict(utc=now(),stage_failure='release path planning rejected changed live freeze log',original_freeze='data/metadata/E1057_code_freeze.json',original_SHA256=sha('data/metadata/E1057_code_freeze.json'),changed_bindings=changed,source_requests_started=0,original_qualification_preserved=True,revision='v2 modules/qualification/freeze; exclude own live freeze log/guard',no_original_overwrite=True))
+for stem in ['io','worker','driver','lifecycle']:
+ p='tools/E1057_'+stem+'.py';text=local(p).read_text(encoding='utf8')
+ if stem=='io':text=text.replace("FREEZE='data/metadata/E1057_code_freeze.json'","FREEZE='data/metadata/E1057_code_freeze_v2.json'")
+ text=text.replace('E1057_io as io','E1057_io_v2 as io').replace('E1057_driver import','E1057_driver_v2 import').replace('tools/E1057_worker.py','tools/E1057_worker_v2.py')
+ if stem=='lifecycle':
+  text=text.replace('E1057_qualification.json','E1057_qualification_v2.json').replace('OP_E1057_qualification_v1','OP_E1057_qualification_v2').replace('OP_E1057_freeze_v1','OP_E1057_freeze_v2')
+  text=text.replace("runtime_version=sys.version,network_source_requests=0,source_views=0)","runtime_version=sys.version,network_source_requests=0,source_views=0,completed_freeze_guard_tag='OP_E1057_freeze_v2')")
+  text=text.replace("paths.update(['tools/E896_common.py'","paths={p for p in paths if p not in ['logs/storage_resume_2026_10_03/OP_E1057_freeze_v2.log','logs/storage_resume_2026_10_03/OP_E1057_freeze_v2_guard.json']}\n paths.update(['tools/E896_common.py'")
+ local('tools/E1057_'+stem+'_v2.py').open('x',encoding='utf8',newline='\n').write(text)
+q=local('tools/qualify_E1057.py').read_text(encoding='utf8').replace('E1057_io as io','E1057_io_v2 as io').replace('E1057_driver import','E1057_driver_v2 import').replace("qualification/v1'","qualification/v2'").replace('E1057_qualification.json','E1057_qualification_v2.json');local('tools/qualify_E1057_v2.py').open('x',encoding='utf8',newline='\n').write(q)
+for name,fun in [('freeze','freeze'),('launch','launch'),('actual','actual'),('prepare_reading','prepare'),('record_reading','record')]:
+ local('tools/E1057_'+name+'_v2_OP.py').open('x',encoding='utf8',newline='\n').write("from pathlib import Path\nimport sys\nR=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))\nfrom tools.E1057_lifecycle_v2 import "+fun+'\n'+fun+'()\n')
+close=local('tools/close_E1057_OP.py').read_text(encoding='utf8').replace('E1057_io as io','E1057_io_v2 as io');close=close.replace('## Correctness, provenance and bounded exposure','## Correctness, provenance and bounded exposure\n\nThe first qualified freeze included its still-live guard log. Release planning\nrejected that binding before any request. Original code, qualification and freeze\nremain unchanged. Separate v2 code excludes only its own live freeze files and\npassed the complete owned qualification again before release/source execution.');local('tools/close_E1057_v2_OP.py').open('x',encoding='utf8',newline='\n').write(close)
+local('experiments/E1057_PRE_REQUEST_FREEZE_REVISION.md').open('x',encoding='utf8',newline='\n').write('# E1057 — Pre-request freeze revision\n\nThe first qualification passed, but the release planner rejected a changed hash\nfor the freeze guard log: it was hashed while still live. No source request\nstarted and no reading intent existed. Preserve all originals. Separate v2\nmodules change the active freeze/qualification paths and worker entry points,\nexclude the new freeze stage own live log/guard, and repeat the full owned checks.\nThe source URL, metadata role, forecast and view/cap/refusal rules are unchanged.\nThe corrected release must be committed before the sole source request.\n')
+print('E1057 prerequest freeze fault preserved; separate v2 code prepared, no source request.')

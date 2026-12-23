@@ -1,0 +1,96 @@
+{
+  "status": "pass_execution_no_refit",
+  "candidate_keys": 16,
+  "actual_identity": "7b61d6f26d21273df0b9da5c3f879fc8ce78b8f1c3fdda6b78af77af43980d6e",
+  "rankings": [
+    {
+      "order": 0,
+      "field": "total_log_probability",
+      "actual_rank": 6,
+      "actual_strictly_best": false,
+      "actual_minus_best_wrong": -1.5492537967147655,
+      "best_wrong": [
+        "7107198612d644e980a08f7fd2940b02eb25aec7e3b73f0d4870caaa80447a40"
+      ]
+    },
+    {
+      "order": 0,
+      "field": "mean_log_probability",
+      "actual_rank": 8,
+      "actual_strictly_best": false,
+      "actual_minus_best_wrong": -0.000246853696098448,
+      "best_wrong": [
+        "7107198612d644e980a08f7fd2940b02eb25aec7e3b73f0d4870caaa80447a40"
+      ]
+    },
+    {
+      "order": 2,
+      "field": "total_log_probability",
+      "actual_rank": 13,
+      "actual_strictly_best": false,
+      "actual_minus_best_wrong": -5.890848893805014,
+      "best_wrong": [
+        "dccbeab29aa72fac66eb338464dd0b94848a5b31fbdf3abed3c6ff8370bf417e"
+      ]
+    },
+    {
+      "order": 2,
+      "field": "mean_log_probability",
+      "actual_rank": 16,
+      "actual_strictly_best": false,
+      "actual_minus_best_wrong": -0.001034448670184318,
+      "best_wrong": [
+        "11b5657e22c4ec1baaacee95bd99d68b90bf88f6185b4b17d3072d028d8fef7b"
+      ]
+    },
+    {
+      "order": 5,
+      "field": "total_log_probability",
+      "actual_rank": 13,
+      "actual_strictly_best": false,
+      "actual_minus_best_wrong": -14.484133775171358,
+      "best_wrong": [
+        "dccbeab29aa72fac66eb338464dd0b94848a5b31fbdf3abed3c6ff8370bf417e"
+      ]
+    },
+    {
+      "order": 5,
+      "field": "mean_log_probability",
+      "actual_rank": 15,
+      "actual_strictly_best": false,
+      "actual_minus_best_wrong": -0.0023078607035005305,
+      "best_wrong": [
+        "dccbeab29aa72fac66eb338464dd0b94848a5b31fbdf3abed3c6ff8370bf417e"
+      ]
+    }
+  ],
+  "P1": "FAIL_ACTUAL_NOT_BEST_BOTH_ORDER5",
+  "P2": [
+    {
+      "order": 5,
+      "field": "total_log_probability",
+      "competitors": 7,
+      "status": "FAIL"
+    },
+    {
+      "order": 5,
+      "field": "mean_log_probability",
+      "competitors": 7,
+      "status": "FAIL"
+    }
+  ],
+  "length_best_identities": [
+    "24d7e1e98ebe023730e92bc5312f099d14494279290b287c626d6ee0b1b07d57",
+    "3296843b6bdbde9662562ed4c46e6c268b3f664d1405a9c2688f26066454dc24",
+    "64c22e21e012af831d0d738c1d113d6b199df30a6d7694fa13feb8c43b23f51c",
+    "7107198612d644e980a08f7fd2940b02eb25aec7e3b73f0d4870caaa80447a40",
+    "7741d9348d95dfc23c61d0d12f2e2285a7e0fb94253e35dabbce4416d38ae048",
+    "7b61d6f26d21273df0b9da5c3f879fc8ce78b8f1c3fdda6b78af77af43980d6e",
+    "dccbeab29aa72fac66eb338464dd0b94848a5b31fbdf3abed3c6ff8370bf417e",
+    "f610b5e55302620a0a485596abf2a11ffd93a42923c7472067a5918da4df8f0b"
+  ],
+  "actual_alone_length_best": false,
+  "original_E522_oracle_parity": true,
+  "prior_refitted": false,
+  "not_native_or_key_posterior": true
+}

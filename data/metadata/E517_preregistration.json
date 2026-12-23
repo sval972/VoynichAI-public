@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-10-14T05:07:04.105226+00:00",
+  "bindings": {
+    "experiments/E517_PINNED_TRANSLITERATION_RUNTIME_PROTOCOL.md": "102ee9fc3b226565e23cca7b2f994ae5cfb90df5bbefd91e059a0e13c518b2d4",
+    "tools/register_E517_runtime.py": "98f38cdd0d0ac322ca1ce3ec483117699975c30cf80ec05aa70e79f9e6313ee9",
+    "tools/resolve_E517_runtime.py": "1df7e2a94e22bee1c3b7748aeabd5473838322b56b8e2445ca229686463170e7",
+    "tools/install_E517_runtime.py": "b98d74efbc596e0bc4e32d07c9a46bb936595545b722cab92e416dfbb0347fa9",
+    "tools/verify_E517_runtime.py": "71da7d93a6e2d8e0f1ebb91842fa5916d8e3762a88e1af373a05ebe21bdac0b0",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "results/E516/retention_validation.json": "23659a41d20d7a3597fcfb83a27fb8b578e1574a8cf84628ab479f84a8100719",
+    "results/E513/retention_validation.json": "fd80cbe7a627664301dc031e182c71cb273ccebc722db9cfbe8ada865a030c7b",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "project": "indic-transliteration",
+  "max_distributions": 32,
+  "metadata_cap": 4194304,
+  "per_wheel_cap": 20971520,
+  "total_wheel_cap": 104857600,
+  "env_path": "envs/E517_indic_transliteration/lib",
+  "operational_only": true,
+  "no_corpus_or_candidate_values": true
+}

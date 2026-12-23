@@ -1,0 +1,115 @@
+{
+  "maximum_audit_delta": [
+    5.897504706808832e-13,
+    "root.views.IT_EVA.groups.f80.predictions.DIRECTED.expected"
+  ],
+  "outcome": "DIRECTED_CURRENT_COMPONENT_SUPPORTED",
+  "summed_states": 34668,
+  "views": {
+    "IT_EVA": {
+      "calibration": {
+        "DIRECTED": {
+          "expected_rate": 21.48802300889653,
+          "inside95_groups": 43,
+          "observed_rate": 21.117582357153132,
+          "passes": true,
+          "total_groups": 45
+        },
+        "REVERSIBLE": {
+          "expected_rate": 7.096553095800008,
+          "inside95_groups": 33,
+          "observed_rate": 21.117582357153132,
+          "passes": false,
+          "total_groups": 45
+        },
+        "UNIFORM": {
+          "expected_rate": 6.938803642866456,
+          "inside95_groups": 33,
+          "observed_rate": 21.117582357153132,
+          "passes": false,
+          "total_groups": 45
+        }
+      },
+      "maximum_archived_numeric_error": 1.7763568394002505e-14,
+      "summaries": {
+        "directed_reversible": {
+          "high": 5.374279124621823,
+          "low": 1.6007194292071616,
+          "mean": 3.3959135475507494,
+          "negative_groups": 13,
+          "pooled": 3.3959135475507485,
+          "zero_groups": 7
+        },
+        "directed_uniform": {
+          "high": 5.2155684521658205,
+          "low": 1.6255808345925056,
+          "mean": 3.3497238159492624,
+          "negative_groups": 9,
+          "pooled": 3.349723815949263,
+          "zero_groups": 9
+        },
+        "reversible_uniform": {
+          "high": 0.20470554618791656,
+          "low": -0.3647364829553337,
+          "mean": -0.046189731601486275,
+          "negative_groups": 13,
+          "pooled": -0.04618973160148631,
+          "zero_groups": 7
+        }
+      }
+    },
+    "ZL_EVA": {
+      "calibration": {
+        "DIRECTED": {
+          "expected_rate": 23.271289047503256,
+          "inside95_groups": 40,
+          "observed_rate": 22.704386350961176,
+          "passes": true,
+          "total_groups": 43
+        },
+        "REVERSIBLE": {
+          "expected_rate": 10.073689876407174,
+          "inside95_groups": 36,
+          "observed_rate": 22.704386350961176,
+          "passes": false,
+          "total_groups": 43
+        },
+        "UNIFORM": {
+          "expected_rate": 9.393953563948516,
+          "inside95_groups": 36,
+          "observed_rate": 22.704386350961176,
+          "passes": false,
+          "total_groups": 43
+        }
+      },
+      "maximum_archived_numeric_error": 1.5987211554602254e-14,
+      "summaries": {
+        "directed_reversible": {
+          "high": 2.141411031308272,
+          "low": 0.38743889975858375,
+          "mean": 1.2436276802378934,
+          "negative_groups": 8,
+          "pooled": 1.2436276802378936,
+          "zero_groups": 14
+        },
+        "directed_uniform": {
+          "high": 2.140412975535744,
+          "low": 0.392416310762181,
+          "mean": 1.2372455089197478,
+          "negative_groups": 7,
+          "pooled": 1.2372455089197478,
+          "zero_groups": 17
+        },
+        "reversible_uniform": {
+          "high": 0.08027823693807495,
+          "low": -0.09325204434078808,
+          "mean": -0.006382171318145763,
+          "negative_groups": 16,
+          "pooled": -0.006382171318145769,
+          "zero_groups": 14
+        }
+      }
+    }
+  },
+  "winner": "DIRECTED"
+}

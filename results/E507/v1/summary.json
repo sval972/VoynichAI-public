@@ -1,0 +1,10 @@
+{
+  "status": "pass_execution",
+  "sources": 4,
+  "threshold_cases": 16,
+  "P3": "SUPPORTED",
+  "excluded_pixels": 1765908,
+  "total_source_pixels": 34723952,
+  "body_seconds": 6.003167799906805,
+  "no_script_classifier_or_native_measurement": true
+}

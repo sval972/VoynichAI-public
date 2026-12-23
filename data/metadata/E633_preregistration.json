@@ -1,0 +1,28 @@
+{
+  "created_utc": "2026-10-15T09:59:03.946795+00:00",
+  "before_sourcefree_boolean_factor_qualification": true,
+  "bindings": {
+    "experiments/E633_BOOLEAN_SUPPORT_QUALIFICATION_PROTOCOL.md": "c9b21fe85abe418a2b410621aba18aed2f6ff2f7b013a566d086c48c01254e8e",
+    "data/metadata/E633_audit_derivation.json": "df56b6b2c599fb0329add78c783fc95e6abb1c3f32d5222f0e4291a903222ac3",
+    "src/statistics/boolean_support_table_decision.py": "19b8300c429f46c5b82ff4e024ebeb4e6d967291353b66617f62df5259e6009e",
+    "src/statistics/dictionary_dag_code_decision.py": "73e9914ab8bb1badf2cb1164a29236a4051f6deb15de45a709528d3730bc2fad",
+    "tools/pinned_encoder_runtime_provenance.py": "75cea98f0a3fd6753342e15beff6a13cc5e9b95a8d9bc176403d39fcc37bee51",
+    "results/E582/v1/installed_files.json": "2b75d8cf05a03f50a254624bfc069969087e7d74e1dbb5a15712a62b44dda3e5",
+    "tests/test_boolean_support_table_decision.py": "b8b2e2c6e75d8cd015d566074df58739898f18733385672d1e6e08c21f4545f2",
+    "results/E618/v1/cases.jsonl.gz": "94588d9f1e32f275ea6be023c427a5ff085dc90d7b76f9c70975cf706500226c",
+    "results/E618/v1/large_truth_AUDIT_ONLY.jsonl.gz": "abfaba1ac7efe67908de564489a7a31b7e81f072b55ac263d7a3c562b4ceaf60",
+    "results/E618/retention_validation.json": "83ec773abc2a0d568debe79802a69fe8ceef9969172f08bfb772662d8d466cc0",
+    "tools/verify_E618_table_solver.py": "1e72de689466194d1796eac09ee1d6d46f7e6bc005af687ee1d78968b24f1145",
+    "tools/derive_E633_independent_audit.py": "d7b6ba4b122cdc23e9c794e2fe59c746e13c7f9086be235d957f793fb6f4f44d",
+    "tools/freeze_E633_boolean_qualification.py": "898ff97f570fed3bd99abfc9720e39bc71b20854498721b37eddb3e8ba7216c8",
+    "tools/register_E633_boolean_qualification.py": "aacd37c01ebf76d4d5f65b072d7477da8cdf408c272209ccfa0ef256d3a566ff",
+    "tools/run_E633_boolean_qualification.py": "1611e82be7f95f3b35e93260887cb793cd938ee0ce61838610fa468fa1184e7c",
+    "tools/verify_E633_boolean_qualification.py": "d002dc66eb5b9e3ca64aaf052b16e9749edfb9fbd513e250032d4e8819b42746"
+  },
+  "questions": 69792,
+  "fixtures": 13,
+  "max_seconds": 1200,
+  "max_artifact_bytes": 104857600,
+  "stop_marker": "cache/E633_STOP_AFTER_CURRENT_CASE",
+  "no_native_tables": true
+}

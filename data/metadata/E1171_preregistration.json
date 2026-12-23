@@ -1,0 +1,32 @@
+{
+  "bindings": {
+    "data/metadata/E1171_IT_source_history.json": "30b2722afda951cc31260a27d00238ce25668f5b1bc544199b6fdc60832587e2",
+    "data/metadata/E1171_ZL_source_history.json": "cb9bd22994af349255fc50560c554bf2f8fa81611a490dd3dd8d2777c63e0903",
+    "data/metadata/E1171_qualification.json": "dd7e95d8da2cf4ee3e0c443a87e46b8c47b79f8fc444cd06267b0cdc2ea0875f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/20261031_CYCLE17_COUNT_ALLOCATION_DECISION.md": "3e90f273b049950f4397b25d291907801ece5c9730fdb5d645bc533f856d1ded",
+    "experiments/E1171_CONDITIONAL_COUNT_ALLOCATION_PROTOCOL.md": "71f11b3e9742ad08ade47caef2c283fb6d49dcb7aa4ed472389a1941aa80f881",
+    "logs/research_run_20261026/E1171_scientific_checks.txt": "a7fabfe1e26838d4e63ee46f335b79cffea9825c4724e83cd1ebda7260458884",
+    "src/statistics/conditional_count_allocation.py": "9a52295b34d55baeaa01a8bf7b9658642f7fb208c630a5663327815fd75231e7",
+    "tests/test_conditional_count_allocation.py": "7ed0805ca540d17a63d75544726ab4befe59408fcf2ad358249069aa2d87b20b",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "tools/prepare_E1171.py": "3629d972757a90b8531685adc2e66a29587b67cc567bd985ddbaacae2255146f"
+  },
+  "old_scopes_unchanged": true,
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "sources": {
+    "IT_EVA": [
+      "results/E1155/v1/IT_EVA/length_frame.json.gz",
+      "a7d88ad850623b5fe98f4e27ef373147498b8caec6fcd2152a553f68995b1a69"
+    ],
+    "ZL_EVA": [
+      "results/E1155/v1/ZL_EVA/length_frame.json.gz",
+      "7a9ba663f3a1878c47ea1d3cc66a1c4a255b382992871a8ab36138b68b801635"
+    ]
+  },
+  "status": "FROZEN_BEFORE_NEW_SOURCE_ACCESS",
+  "study": "E1171"
+}

@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "verifier_sha256": "fa29eebc946e91a2f5d144da8d3c9b3b490242f561b3b21e3bf0f4921055cef1",
+  "fixtures": 157,
+  "independent_literal_numeric_message_records": 2040,
+  "independent_full_swap_scores": 506,
+  "independent_conditional_swaps": 506,
+  "qualified_independent_lexical_message_replays": 24,
+  "all_key_source_metrics_choices_exact": true,
+  "no_compiled_graph_import_for_expected": true,
+  "other_large_candidate_lexical_extrema_limit": true,
+  "prior_unique_hash_checks": 32340,
+  "seconds": 802.0246255000093
+}

@@ -1,0 +1,14 @@
+{
+  "status": "complete_pending_independent_verification",
+  "utc": "2026-10-09T04:50:38.092781+00:00",
+  "dataset_bytes": 35503947,
+  "dataset_sha256": "ef51fcda937787e1d17b749d78c7d3200051ad8c765d62792197514b8544da5b",
+  "server_sha256_present": true,
+  "package_sha256": "30b3051b7975801c1e1d387e17c588d8ab05ced9b1e14eec57915f79869b5031",
+  "package_version": "20.0.0",
+  "installed_files": 771,
+  "real_rows_read": 0,
+  "label_or_image_exposure": false,
+  "native_exposure": false,
+  "seconds": 19.612529999983963
+}

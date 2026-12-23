@@ -1,0 +1,8 @@
+from pathlib import Path
+import sys,ast
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+p=R/'tools/E1040_lifecycle.py';s=p.read_text().replace('E1040','E1045');s=s[:s.index('def close():')];s=s.replace("'complete_graph_ledgers_identical'","'complete_feature_ledgers_identical','complete_prediction_ledgers_identical'").replace('only_declared_TRAIN_polyline_model','only_declared_TRAIN_label_control').replace('exact TRAIN polyline group/component model only.','fixed group-invariant provided-label TRAIN control only.').replace('Straight interpolation/serialized groups are not physical ink/contact, native units or decipherment.','Provided labels and model grid cells are not physical/native truth or a decipherment.').replace('reports/E1045_SOURCE_FREE_COMPONENT_ARGUMENT.md','reports/E1045_SOURCE_FREE_FEATURE_ARGUMENT.md').replace("'tools/E1039_lifecycle.py',","'tools/E1039_lifecycle.py','tools/E1040_data.py','tools/E1040_io.py','tools/E1040_geometry_A.py','tools/E1039_parser_A.py','tools/E1039_parser_B.py','data/metadata/E1039_input_spec.json',")
+s+='def close():\n from tools.E1045_finish import close as finish\n finish()\n';ast.parse(s);(R/'tools/E1045_lifecycle.py').open('x',encoding='utf8',newline='\n').write(s)
+for filename,fn in [('freeze_E1045.py','freeze'),('issue_E1045_launch.py','launch'),('prepare_E1045_reading.py','prepare'),('record_E1045_reading.py','record'),('close_E1045.py','close')]:
+ (R/('tools/'+filename)).open('x',encoding='utf8',newline='\n').write('from pathlib import Path\nimport sys\nsys.path.insert(0,str(Path(__file__).resolve().parents[1]))\nfrom tools.E1045_lifecycle import '+fn+'\n'+fn+'()\n')
+print('E1045 lifecycle/wrappers prepared before qualification; actual source features/scoring absent.')

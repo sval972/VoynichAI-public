@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-16T18:17:56.717751+00:00",
+  "all_complete": true,
+  "P0": "PASS",
+  "P1": "NOT_ACHIEVED_WITHIN_CAP",
+  "P2": "NOT_ACHIEVED_WITHIN_CAP",
+  "status": "SEARCH_INSUFFICIENT",
+  "compiler_records": 51902,
+  "states_checked": 10017,
+  "edges_checked": 10239,
+  "arms": {
+    "known": {
+      "states": 17,
+      "edges": 17,
+      "accepted_keys": 1,
+      "labelled_analyses_lower_bound": "1",
+      "status": "EXACT"
+    },
+    "unknown": {
+      "states": 10000,
+      "edges": 10222,
+      "accepted_keys": 0,
+      "labelled_analyses_lower_bound": "0",
+      "status": "CENSORED"
+    }
+  },
+  "independent_known_plaintext_inverse_count": "1",
+  "selection_and_canonical_renaming_replayed": true,
+  "unknown_input_dataflow_reviewed": true,
+  "unknown_security_isolation_claim": false,
+  "producer_helpers_imported": false,
+  "method": "Independent flat source compiler, repeat-distance patterns, bidirectional unification, all retained graph edges/states/parents, complete-node successor checks and DAG forward pathweights",
+  "no_unsearched_solution_count_claim": true,
+  "no_native_key_or_language_claim": true
+}

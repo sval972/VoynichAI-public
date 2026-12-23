@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "report_sha256": "196b3c45b00a0deebefc92f7aa63b962482ea1a4954c9031b5c159fd3022f151",
+  "writer_sha256": "5d558722f27deb25b813042abd3e9a09c62b0c681b1729c6a46fbaad805404a7",
+  "numeric_facts": {
+    "gates": {
+      "all_literal_key_parse_fields": true,
+      "independent_swap_trajectories": true,
+      "shape_invariance": true,
+      "stream_reset_and_empty_fixtures": true,
+      "zero_and_tie_retention": true,
+      "mass_bestpath_distinction": true
+    },
+    "joint_mathematical_qualification": true,
+    "instances": 2070,
+    "key_evaluations": 12420,
+    "searches": 24840,
+    "positive_paths_enumerated": 80496,
+    "literal_graph_records": 14148,
+    "independent_trajectory_points": 34634,
+    "proposal_evaluations": 103902,
+    "single_start_global_gaps": {
+      "2|total_mass": 64,
+      "2|best_path_product": 72,
+      "3|total_mass": 108,
+      "3|best_path_product": 100
+    },
+    "tied_global_sets": {
+      "2|total_mass": 717,
+      "2|best_path_product": 777,
+      "3|total_mass": 717,
+      "3|best_path_product": 787
+    },
+    "mass_vs_best_winner_set_disagreement_instances": 316,
+    "evaluations_total_mass_above_best_product": 7056,
+    "zero_objective_instances": 1368,
+    "all_key_starts_exhaustive_not_practical_recovery": true,
+    "no_truth_language_native_claim": true
+  },
+  "plain_language": true,
+  "local_global_and_objective_uncertainty_retained": true
+}

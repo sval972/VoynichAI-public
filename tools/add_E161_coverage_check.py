@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('tools/verify_balanced_multisource_fit.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("assert load(O/'sample_counts.json')==dict(counts);freeze=", "assert load(O/'sample_counts.json')==dict(counts);coverage=load(O/'sampling_coverage.json')['coverage']\nfor g,keys in groups.items():\n values=[counts[k] for k in keys];assert coverage[g]==dict(min_real_exposures_per_row=min(values),max_real_exposures_per_row=max(values),total_draws=sum(values),unique_rows=len(values))\nfreeze=");p.write_text(s,encoding='utf-8')

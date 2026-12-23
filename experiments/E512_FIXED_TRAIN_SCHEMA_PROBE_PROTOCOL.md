@@ -1,0 +1,9 @@
+# E512 — Fixed TRAIN chapter header/schema observations
+
+Registered TRAIN exploration13October2026 America/Chicago. E511rawsources/hashauditsready butparser/priornotqualified. Inspectexact first24physical linesper8frozenTRAINfiles, maximum16KBheadperfile; strictUTF8decode, noremovalBOM/normalization/whitespace/newheadselection. Preserveexactrawheadbytes andsourceordinals/checksums. Anyoversize/decodefailure refused, sourcepreserved, no alternatechapter. Do notmaterializefullfilesfortextstatistics; streamonlyheadlines. RecordTRAINbyte/text exposure honestly.
+
+Schema-onlylineclassification: BLANK, COMMENT or RECORD; countliteral tab-separated fields andclassifyASCIIpositiveinteger/MWTrange/empty-nodeIDs. No semanticrange/order-validation, fullparser, wordfrequency/scriptclassifier/tokenizer/normalization or contextscore. Tenfields predictedperREADME, field11description discrepancy kept. Comment/rawtext/MWTpresence exploratory, no guaranteedusabletext or replacementof85bytesource. HEAD/LEMMA/Unsandhied/FORMvalues remain separate rawcolumns, none adoptedaswordtruth.
+
+Ten sourcefreefixtures including9/11fieldrefusal, unknownunicodeID andliteralcombiningmarks. P1correctmechanicalclassification/integrity; P2ten-fieldrecordprediction evaluatedonlyontheseheads, notwholecorpus; P3empty/no-recordprobes retained; P4externalVAL/FINAL/native/protected/globallookupvaluesclosed. DocumentedheadexposuremayinformTRAINparserdesign; notpristinevalidation. Eachhead is sourcebyteprefix, noteditedsourceversion.
+
+Freezeprotocol/reader/inputs beforeobservations, outputfreeze beforeindependentaudit. Independent byte-prefix/fieldcount/ID checks withoutproductionprobe imported; verifyeveryline/status/count. LocalCPUunderoneminute/artifactsunder1MB, guardactive. Reportplainlanguage/localcommit, no network/GPU/cloud/modeltraining. Nextstrict10field/MWT/surfaceparserqualificationagainst theseTRAINobservations anddeliberateadversarialfixtures.

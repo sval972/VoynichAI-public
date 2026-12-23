@@ -1,0 +1,41 @@
+{
+  "utc": "2026-10-15T17:15:38.529664+00:00",
+  "before_recovery_or_prediction": true,
+  "bindings": {
+    "experiments/E663_MEDICAL_ANCHOR_RECOVERY_PROTOCOL.md": "45448c6040dc80a1fda856a1540d76d09cd716f040bf31a8df6a710fbbe3759a",
+    "tools/register_E663_recovery.py": "730c7b368c40e652df63ad8d87a0c0e16abeaae1496ba0cc707012265fd59e20",
+    "results/E662/report_artifact_manifest.json": "7f80da873eaa8de3f31546a52998092f0e58617da385978a297dfdefc6351dca",
+    "results/E662/v1/CONTROLS/summary.json": "8500374d5d70e8e16631a89e9fa93a37dfefe829fc55c4d270fe773f0ee10c30",
+    "results/E662/v1/CONTROLS/SOURCE_WINDOWS/source_words.jsonl.gz": "9a813757b61665fadc28d86ea97f86da0a232f1ee4b4684d7a9cdf1f81442159",
+    "results/E662/v1/CONTROLS/TRUTH_ONLY/teacher_codebooks.json": "685fdd98d301981f37a69b778d680aff821ad5dc53dc6a25d5457776dfff92f6",
+    "results/E662/v1/CONTROLS/TRUTH_ONLY/probe_answers.jsonl.gz": "1d7624be1e6e0c20ab4af1fb6c0631e186361922488fb9a78e11e52e7f7e1f4d",
+    "results/E662/v1/CONTROLS/WORKER_INPUT/probes.jsonl.gz": "5f95b8bf74d6cdeccd7d81c16c2f4dcf682e64ec46242a18d1d275ee4add0c91",
+    "src/statistics/unit_expansion_crib.py": "5ed92b398521234378c3c1860e5bd8cf5eb9c986097c748b25a3314dc39123a4",
+    "results/E662/v1/CONTROLS/WORKER_INPUT/C1_anchors.json": "fda99947594886dbc50042bfd4acee0df0e98360e838a0c61e197421a13486dc",
+    "results/E662/v1/CONTROLS/WORKER_INPUT/C2_anchors.json": "c3c26c9a9c51bfc99b9395004d322b3b693c191128347f19f26a2ae0bf1374a7",
+    "results/E662/v1/CONTROLS/WORKER_INPUT/C4_anchors.json": "c07f6fb4d9836cd90083a0154522f5999d23e5536203edc8cf9d9e3f555b9914"
+  },
+  "controls": [
+    "C1",
+    "C2",
+    "C4"
+  ],
+  "clue_counts": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16
+  ],
+  "wrong_first_K4": true,
+  "planned_queries": 21,
+  "qualification_questions": 1644,
+  "qualification_seed": 663,
+  "max_nodes": 250000,
+  "max_solutions": 256,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E663_STOP_AFTER_CURRENT_QUERY",
+  "no_native_or_teacher_values_in_fitting": true
+}

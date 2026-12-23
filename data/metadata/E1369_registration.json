@@ -1,0 +1,20 @@
+{
+  "bindings": {
+    "data/metadata/E1173_proposed_sources.json": "48442116016a2a6b0a8b71d93d32bccea1ee74fb5a294129cdfaf12a17fd6f6b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1369_SUBSTITUTION_SITE_TRIADS_PROTOCOL.md": "f59a797a06b4a3cba6139387e36031bdb399502f5cffbd441a62816cc290c5f3",
+    "src/statistics/local_composition_position.py": "3dc451d4ead6a04d8c6d5fe28b9dccb4ca0e52361bfe428dd3e171aada08d1eb",
+    "tools/E1354.py": "42338872a884f20d525c4ca40d5b197be1ac89169b216c3eb1bbc074b395a9c3",
+    "tools/E1367.py": "c28c1e86521e5f5ee298d6ccc9442aecb92c2c2ed05dfe45ad4ba29185e7e0ae",
+    "tools/E1369.py": "c703755c2e7a8274142dda20c63fcf380e01f8e5026b577893c325a255b097f6"
+  },
+  "lane": "adaptive TRAIN substitution position triads",
+  "passes_per_phase": 2,
+  "protected_access": false,
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "study": "E1369",
+  "wall_seconds_per_phase": 60
+}

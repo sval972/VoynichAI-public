@@ -1,0 +1,16 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E441 — Source-free fixed image-registration qualification
+
+No native or known-script images/corpus values opened by this experiment. Qualify only a fixed general-affine image/frame estimator using deterministic synthetic textures with known transformations and negative controls. Existing read-only CP313/OpenCV4.13.0/NumPy2.3.2/Pillow11.3.0 recorded, native extension hash preserved; no package installation. Official API documentation checked/preserved, <=120-word summary per source/no quotes. This is image geometry, not character recognition or linguistic inference.
+
+Freeze SIFT nfeatures3000, octaveLayers3, contrast0.04, edge10, sigma1.6; single CPU thread, fixed RNG441731. L2 BF two-neighbor matches, strict ratio<0.7 in both directions, mutual best correspondence. All accepted pairs retained. Source grid4×4: even checkerboard cells fit, odd cells geometric checks. These are source-free diagnostic partitions, not native VAL/FINAL roles. RANSAC estimateAffine2D uses fit pairs only: threshold3pixels/max2000/confidence0.99/refine10. No parameter sweep, rescue transform, model training or image views.
+
+Acceptance: finite2×3 matrix, determinant0.01<det<100, >=30fit inliers spanning>=6grid cells, >=20check pairs spanning>=6cells, check median<=2pixels and95thpercentile<=5pixels. Compute checks only after fit candidate matrix/pair arrays saved and hash receipt recorded. Do not discard mismatched check points to improve metrics. Rejection means this bounded estimator does not qualify, not proof that no geometric relation exists.
+
+Eight scientific fixtures cover affine axes, pixel-center resize coordinates, original-frame conversion, grid selection, true geometry, heldout mismatch, blank/insufficient features and bad arrays. Then exactly five512×512 source-free cases: PCG441001/441002 positives with fixed matrices [[1.035,.03,8],[-.02,.97,12]] and [[.92,-.08,30],[.05,1.04,-20]]; blank128; unrelated PCG441003; repeating8×8tile fromPCG441004 shifted16pixels. Textures use grain plus250primitive outlines, no textual/glyph labels. Pillow inverse affine warp supplies positive target pixels independently of OpenCV fitting; pixel-edge/pixel-center convention explicit.
+
+K1 fixtures pass. K2 both positives must ACCEPT and maximum fitted-vs-planted displacement at nine512-frame corner/edge/center probes<=2pixels. K3 all three negatives must REFUSE; repeated patterns intentionally challenge false correspondence. K4 all features/matches/fit arrays exactly replay, independent scalar residual/quantile/grid/true-probe arithmetic agrees and unchanged runtime bindings. Preserve individual failed/unknown controls; joint readiness only if all four gates pass. Synthetic success does not certify native registration, physical letter identity, source provenance or translation.
+
+Native image use, if ready, requires separate registration: original sources retained; grayscale/longest-side1536derivatives only for image geometry, exact pixel-center transforms, no native transcriptions/classes or protected values. Subsequent independent geometric checks before any transferred crop view. E439 unknown trace correspondence remains unchanged.
+

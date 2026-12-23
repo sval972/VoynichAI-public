@@ -1,0 +1,43 @@
+{
+  "utc": "2026-10-19T13:00:06.174108+00:00",
+  "before_implementation_or_actual_ZIP_parse": true,
+  "source_path": "data/raw/external_methods/E857/open_clip_torch-2.24.0-py3-none-any.whl",
+  "expected_bytes": 1497056,
+  "expected_SHA256": "2537dbe76c8008caa46652bc97cb32bceeae56baff6289e7b4eb22539a80c801",
+  "max_members": 2048,
+  "max_uncompressed_member": 8388608,
+  "max_uncompressed_total": 33554432,
+  "max_compression_ratio": 200,
+  "exact_dist_info": "open_clip_torch-2.24.0.dist-info",
+  "semantic_metadata_members": [
+    "METADATA",
+    "WHEEL",
+    "LICENSE"
+  ],
+  "fixed_code_paths": [
+    "open_clip/__init__.py",
+    "open_clip/factory.py",
+    "open_clip/transform.py",
+    "open_clip/tokenizer.py",
+    "open_clip/model.py",
+    "open_clip/pretrained.py"
+  ],
+  "no_code_AST_review_execution_extraction_install_model_or_native": true,
+  "requires_completed_committed_release_and_exclusive_launch_permit": true,
+  "bindings": {
+    "experiments/E858_OPENCLIP_WHEEL_INTEGRITY_METADATA_PROTOCOL.md": "0c52e9e9b71dae835f1fe43444a3509debe4d5ec4236f1df327fc75add7f0749",
+    "tools/register_E858.py": "1c73be2579681e8b4d018eb9ac8a0a7ba5a1abebca0bc26ab7394d6a0af68e06",
+    "data/metadata/E858_source_history_lookup.json": "1f6aa89eab968eac25036caecd5e8105abb1313186dc7ff8bd6ac4457092e868",
+    "data/raw/external_methods/E857/open_clip_torch-2.24.0-py3-none-any.whl": "2537dbe76c8008caa46652bc97cb32bceeae56baff6289e7b4eb22539a80c801",
+    "reports/E857_OPENCLIP_WHEEL_BYTE_ACQUISITION_REPORT.md": "56dfe85d2eb5e7fb69aac9e80e8735b2e7e4d9bca337e4c509718a4942c8a0ec",
+    "results/E857/v1/independent_audit.json": "62e14626bcda4c346b13be99d0851ee7b259d26896d2f5c3d2ebf8132dd77713",
+    "results/E857/report_artifact_manifest.json": "a72067c4e64e74ec229d4ce326bf98026da6485b6cf56268461194ce1f5ba811",
+    "data/metadata/E857_exposure_log.json": "34fd626df83ad309efe69f4d45dfad1d86c51be68edd36f8ddfea04f45f3c8dc",
+    "reports/LR161_PINNED_OPENCLIP_PACKAGE_METADATA_REPORT.md": "cca0c30f9349d2b16ede182500b13b4bfff996fe0fd7afaf404e0436e58a3595",
+    "results/LR161/v1/independent_audit.json": "0c3f417a8beeffb78dd36dd56be33d19d3bda8a17d6f4685131552554ff5e105",
+    "logs/resume_20261019_checkpoint_72.json": "67565d253a129319ea1625262cf823d68169a61166a62318549c973640697073",
+    "reports/E856_KNOWN_SOURCE_CONTROL_DESIGN_REPORT.md": "9cdfddcca3f6dd95431df5e977834fb4ab518f13984e15720c409be1b7bdc907",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "data/metadata/E855_process_partial.json": "02035a6c6a1c11698b0ba41d5c9dd52dc8bec072660d8fb79a7c272c057aa423"
+  }
+}

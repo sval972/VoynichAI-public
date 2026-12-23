@@ -1,0 +1,14 @@
+{
+  "status": "pass_execution",
+  "keys": 80,
+  "word_key_rows": 57440,
+  "distinct_full_reading_vectors": 80,
+  "source_components": 2,
+  "singleton_one_unit_components": 0,
+  "nonunique_witnesses": 0,
+  "P2": "FAIL_NO_SINGLETON_WITNESS",
+  "partial_list_unanimous_words": 714,
+  "partial_list_unanimous_wrong_words": 5,
+  "body_seconds": 10.795862599974498,
+  "no_native_values": true
+}

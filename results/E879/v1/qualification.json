@@ -1,0 +1,58 @@
+{
+  "utc": "2026-10-20T01:40:07.834424+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 19,
+  "cases": [
+    "hand_3files_12bytes_exact_rawcopies_independent_source_hashes",
+    "per_file_cap_refused_without_rescue",
+    "aggregate_cap_refused_without_rescue",
+    "wrong_exact_literal_refused_without_rescue",
+    "forbidden_component_refused_without_rescue",
+    "traversal_refused_without_rescue",
+    "duplicate_paths_refused_without_rescue",
+    "outside_rawroot_refused_without_rescue",
+    "copy_corrupt_reference_detected_preserved_original",
+    "copy_missing_reference_detected_preserved_original",
+    "source_changed_between_passes_reference_detected_preserved_original",
+    "tools.E879_producer_changed_during_read_mtime_refused",
+    "tools.E879_reference_changed_during_read_mtime_refused",
+    "tools.E879_producer_walk_refusal_before_body_open",
+    "tools.E879_reference_walk_refusal_before_body_open",
+    "actual_owned_synthetic_pair_False",
+    "actual_owned_synthetic_pair_True",
+    "summary_bound",
+    "summary_cap_refuses"
+  ],
+  "staged_failures": [
+    {
+      "variant": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "corrupt_receipt",
+      "rejected": true
+    }
+  ],
+  "reused_E865_reader5_process3_gate10_and_E874_walks_not_fresh": true,
+  "reused_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc",
+    "results/E874/v1/qualification_walks.json": "9394901551c5cd5e6421a14e0a3b349460dbea2d05f361151b7d732128ca5c4e"
+  },
+  "all_actual_fixture_payloads_and_copies_inside_project": true,
+  "no_actual_52source_payloads_or_target_imports": true,
+  "all_owned_children_ended": true
+}

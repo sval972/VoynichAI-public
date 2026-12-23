@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "5027cf2afc3582e03dd9f1fc96c197d388dcfa16e5946bc676bca6b857354893",
+  "writer_and_table_audit_sha256": "a41074686002a9ba8fe40c9b10619b09d2dfde07bc54ffaa8b1a565f20aa5176",
+  "rows_verified": 12,
+  "numeric_cells_verified": 72,
+  "scientific_verifier": "tools/verify_E187_source_free_pairs.py"
+}

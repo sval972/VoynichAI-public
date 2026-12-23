@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-16T17:25:58.916640+00:00",
+  "all_complete": true,
+  "fixtures": 21,
+  "pairs": 2743,
+  "blocks": 534,
+  "disposition_blocks": {
+    "NOT_ALL_COMPLETE_UNFLAGGED": 501,
+    "NOT_CONVERTIBLE_INPUT": 4,
+    "READY_IDENTITY": 29
+  },
+  "disposition_parent_tokens": {
+    "NOT_ALL_COMPLETE_UNFLAGGED": 2543,
+    "NOT_CONVERTIBLE_INPUT": 37,
+    "READY_IDENTITY": 163
+  },
+  "ready_groups": [
+    "4123cd5cb4aa7cc297722a64be1032a06db5abe9584ec1f1581393777203e73d",
+    "bb1d8d6b5a6e55f1ae556c26fa02ff06dff96c075d45b717663f863f6a1a65d1"
+  ],
+  "ready_changed_blocks": 0,
+  "R1": "PASS",
+  "R2": "FAIL_NEXT_COMPATIBILITY_NOT_READY",
+  "rule_compatibility_run": false,
+  "new_corpus_or_protected_used": false,
+  "source_QA_and_boundaries_are_oracles": true,
+  "seconds": 0.16006339999148622
+}

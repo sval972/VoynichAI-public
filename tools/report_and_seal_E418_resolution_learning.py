@@ -1,0 +1,31 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings,check_guard,seal
+reg=load('data/metadata/E418_preregistration.json');audit=load('data/metadata/E418_audit_freeze_v1.json');verify_bindings(reg['bindings']);verify_bindings(audit['bindings']);a=load('results/E418/v1/independent_validation.json');summary=load('results/E418/v1/summary.json');assert a['status']=='pass' and summary['predictions']==dict(P1='PASS',P2='FAIL',P3='FAIL',P4='PASS',P5='PASS') and not summary['joint_TRAIN_readiness']
+for tag in ['E418_RESOLUTION_CONTROLLED_GPU','E418_RESOLUTION_LEARNING_INDEPENDENT']:check_guard(tag)
+report='reports/E418_HIGHER_RESOLUTION_CONTROLLED_LEARNING_REPORT.md';text=f'''# E418 — Higher spatial resolution leaves the fixed reader blank on known medieval lines
+
+Execution audit PASS; reading readiness FAIL. P1/P4/P5 PASS, P2/P3 FAIL. Fixed80epochs/10,240updates/17checkpoints complete. Same32 TRAIN labels/alphabet/source roles, exactE405 initialweights/seed/orders/Adam/objective/target frequencies/donorrotation7, E417 fullheight64views/Readerwidthstride2. Bothpaired andmispaired endpointsource decodes are empty on32/32lines:4,446 edit errors outof4,446 rawcodepoints, CER1.0/0exactlines. Eacharm alsoempty on32white/32medianconstant probes. InitializationmatchespriorCER0.9943769681 withonepredictedcodepointperline.
+
+Independent audit checks all10,240draworders/rowroles/donorassignments/finitecosts/nonzero gradientnorms, all17checkpoint hashes/modelparameters/structuraloptimizerstepcounts, and384 initial/endpoint source/background GPUemissions. Everylogit exactlyreplays(maxdelta0); independentlyqualifiedNumPyCTC per-targetloss maxdifference {a['maximum_independent_NumPy_CTC_per_target_difference']}. Modelinitialization exact/repeat-aware newfeasibility all32/one-to-onedifferent-target donor valid. Full10,240gradient/optimizertrajectory replay notclaimed; thisaudit validates recorded execution/endpoints, nothistoricaltruth orfuturelearning.
+
+Finalepochmeansource loss3.0612892341 paired versus3.2558691667 mispaired, despiteidenticalCER1.0. A lowerloss withoutany decodedcharacters isnot reading success. E405originalheight32/finerstride1 alsoallblank; thisseparatelyregistered higherresolution/widthpooling intervention didnot resolveblankcollapse underthesefixedconditions. Itdoesnot establishthatresolution hasnoeffect generally, isolateallcauses, or showcorrectsourceannotationassociation byvisualtruth. Blackexterior cause/function UNKNOWN; no automaticpixelremoval, labelnormalization, longer-runretuning orbestcheckpointselection.
+
+Producer{summary['seconds']:.2f}seconds(~5.5minutes)/guard334.31seconds, fasterthan8–20minnotice andwithin40mincap. Producerartifacts{summary['artifact_bytes']}bytes; Torchallocatedpeak{summary['CUDA_peak_allocated_bytes']}bytes/reserved{summary['CUDA_peak_reserved_bytes']}bytes, wholedevice/RAMcontinuouspeaks notmeasured. Independentguard14.95seconds/clean physicalevents. Thirteenscientificfixtures pass beforetraining, distinctCP313images/CP312Torch2.6cu124ABIs remainintact. Allrawsources/oldfailures preserved; noadditionalcodec/manualimage/native/protectedresearchvalues/GPUjoboverlap/Azure/download/contact/publication.
+
+No protectedevaluation isopened, andno nativeunit/key/language/sound/meaning isadopted. The restrictednative lexical results E414/E416 andarbitraryblock E412 ambiguity remainunchanged. Next seek a discriminating diagnosis ofknown-reader preprocessing/objective/optimization ratherthan treating moredetail orlossreduction asrecognition. Primary sourcepreparation documentation isnow separatelyregistered LR047; generalmask behavior mustnotbeassumed exactsourcepixeltruth. A known pretrainedmodel's provenance-aware TRAIN-only canary may alsoinformimplementation readiness, butrequires separate source/runtime/acquisition scope before use.
+
+## Plain-language explanation
+
+**Question.** Would clearer images help our reader learn these known medieval lines?
+
+**Approach.** We trained two identical readers on the same32 lines: one with correct labels and one with deliberately mismatched labels. The images had twice the earlier height. We kept the training schedule and final evaluation fixed, then checked the saved results independently.
+
+**Findings.** Both readers still output nothing for every source line. The correctly paired reader has a lower training loss, but that did not produce readable characters. The larger images did not solve this failure in the tested setup.
+
+**Limitations.** This is a failure of our current controlled reader, not evidence that the known text or Voynich manuscript is unreadable. The reason is still uncertain, and several image-processing and learning choices need targeted diagnosis.
+
+**Next step.** Check the documented preparation of these images and design a test that separates likely causes. Keep the failed run intact and require actual character recovery before trusting visual interpretations.
+''';Path(report).write_text(text,encoding='utf8');dump(Path('results/E418/retention_validation.json'),dict(status='pass',reading_readiness=False,predictions=a['predictions'],updates=10240,checkpoints=17,emissions_exact_replay=384,all32_botharms_blank_CER1=True,old_E405_failure_and_rawsourceboundaries_preserved=True,no_protected_opening_or_native_claim=True));bindings=dict(reg['bindings']);bindings.update(audit['bindings']);bindings['data/metadata/E418_audit_freeze_v1.json']=sha('data/metadata/E418_audit_freeze_v1.json');note='E418 higherresolutionlearning:P1/P4/P5PASS/P2/P3FAIL/all32botharmsblankCER100%. Fixed80epochs/10240updates/17checkpoints/384emissions exactreplay/CTCdelta<=1.07e-14/clean guards. OriginalE405samefailure preserved, no protected/nativeopening; next targeted preprocessing/objective diagnosis and provenance-aware knownreader canary.';print(dict(status='sealed',paths=seal('E418',report,note,['tests/test_E405_controlled_learning.py','tests/test_E417_resolution_reader.py'],'Fixed higher-resolution paired/mispaired known-medieval TRAIN learning and independent recorded-endpoint audit',bindings)))

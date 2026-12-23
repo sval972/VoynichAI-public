@@ -1,0 +1,9 @@
+{
+  "protocol": "experiments/E048_synthesis_protocol_v1.md",
+  "sha256": "6d3f59b2df38dd2b6a90f2933eee54d18649665aacfa27273c1bf5dd47602db3",
+  "selector_plan": "data/metadata/E048_selector_plan.json",
+  "selector_plan_sha256": "faa559c3557ab2966bef5dcd906f74883d3ccbef07d37705c10ae479c612d782",
+  "prior_seal": "results/E047/report_artifact_manifest.json",
+  "prior_seal_sha256": "25f8d8900de3d7650227c4efb816dd212f61b7e3cc54cc5655e4f60bd3468b05",
+  "frozen_utc": "2026-09-22T23:46:35.030579+00:00"
+}

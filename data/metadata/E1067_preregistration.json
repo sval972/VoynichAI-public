@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-23T05:11:49.837205+00:00",
+  "before_implementation_or_request": true,
+  "primary_forecast": true,
+  "metadata_not_physical_identity": true,
+  "source_execution_requires_explicit_tool_review": true,
+  "bindings": {
+    "reports/E1064_ADD21164_INSTITUTIONAL_DISCOVERY_REPORT.md": "3efb2e6d18ccc8b6a4f740b2ed76268066920af5761b8975d308df37965d91d6",
+    "reports/E1065_ADD21164_RECORD_DIGITAL_POINTER_REPORT.md": "1d2d38d389e5c4200012263d27990817ea98d63a9c99e99fc863a058d2565a3d",
+    "reports/E1066_RENDERED_DIGITAL_LINK_ADAPTER_REPORT.md": "7d7bcc53b053e1b985e3232b7a40cf0f73095786685a22e692f692846432bae9",
+    "reports/LR093_HERBAL_CAPTION_CONTROL_READINESS_REPORT.md": "8f3bf8b3d73894cec74068330922397a156a8dee7f432216442c4f6b4d0b82db",
+    "reports/LR094_EGERTON_MANIFEST_METADATA_REPORT.md": "a41a0504d1355d2afd58422c27fe823f182e1f08d174cf1ababe06dde8591c96",
+    "reports/LR095_EXACT_ASSET_TECHNICAL_ACQUISITION_REPORT.md": "27ef3f48afdf917ee2d0ebbe2b8c83d34d914ab29f19538e2080f44b27b6ef53",
+    "experiments/LR095_EXACT_ASSET_TECHNICAL_ACQUISITION_PROTOCOL.md": "1e02f135bb2b3670f022f69104ad910b625d6db92a6fd5a2a2959bcaaa738431",
+    "reports/OP005_HTTP_ENTITY_PRESERVATION_REPORT.md": "77a7ff1a777540eefd2a96ee7541105e56fe64a53e344c4aa011e53310b4ba32",
+    "experiments/E772_CNT_NETWORK_PERMISSION_ENTITY_PROTOCOL.md": "0918fa272ffa22a43bbecb975080c5ef9a542908ce0d8c5b930fb0f9dcb3c3f7",
+    "reports/E772_CNT_NETWORK_PERMISSION_ENTITY_REPORT.md": "664541b0138a4800e8ab1966370c0b51f14af0b150809f27d4b6e3374c941715",
+    "reports/E1063_RECENT_BIBLIOGRAPHIC_INVENTORY_REPORT.md": "63dd09a3233131aaed67ad8751f138e9bb206e6b95f4c574773177b29f111e13",
+    "data/metadata/E1067_manifest_source_history.json": "40b4a844cbd8b62ec2a863d653597b394cbb66a54a74b66ba264057a3f55b96e",
+    "results/OP012/lookups/E1067_manifest.json": "33062f1f5d4b48b3e634b1a29a157c64de3002a62e9c3577ea27f3f6b4811e07",
+    "data/metadata/E1067_namespace_source_history.json": "41b68a715fed98f6085f6bd99e78312fb0eacf172623d412f8c2a1baac341b03",
+    "results/OP012/lookups/E1067_namespace.json": "82544ffaff2c4fc41b41ee7eee6d2549127e107b288421d9e3011a2522227aba",
+    "experiments/E1067_ADD21164_MANIFEST_METADATA_PROTOCOL.md": "f43b05cfe8260aa33bcb2ff67ec37bf87b7bdb232c7987612d49b2d4a1f42476",
+    "tools/register_E1067_OP.py": "8e72f814dd80b1cb65e3d6cabe057acb3d6d46c8c15d9a9fdcda8e98696d64c9",
+    "results/E1066/v1/independent_audit.json": "97b55d17e2d88a1fb07a987917fa705a7bd2af1e47c501eb2d93ed237c36bc0b",
+    "results/E1066/report_artifact_manifest.json": "85c54ad0631008e13cae138a5facc3dbf456060a50765d3f719525a4da458d43",
+    "data/metadata/E1067_input_spec.json": "94e1fb9b12787785cde91896184d9614d91dcced05a1d3930fc382573ea464bf",
+    "data/metadata/E1067_prior_source_review.json": "b15b9a86052a1388e02b686ba74dd4b9938e2f91cf800eea466281c5584f4ba3",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd"
+  }
+}

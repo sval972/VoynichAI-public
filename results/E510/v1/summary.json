@@ -1,0 +1,14 @@
+{
+  "status": "pass_execution",
+  "directories": 271,
+  "groups": 251,
+  "prefix_pairs": 20,
+  "roles": {
+    "PRIOR_TRAIN": 197,
+    "PRIOR_VAL": 35,
+    "PRIOR_FINAL": 39
+  },
+  "selected_train_folders": 8,
+  "all_values_unexposed": true,
+  "no_corpus_body_reads": true
+}

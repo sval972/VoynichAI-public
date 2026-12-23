@@ -1,0 +1,55 @@
+{
+  "utc": "2026-10-21T00:42:18.545922+00:00",
+  "protocol_path": "experiments/E912_JOINING_UNCERTAINTY_PROTOCOL.md",
+  "width": 4,
+  "height": 4,
+  "mask_count": 65536,
+  "conditions": [
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      8
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      3,
+      8
+    ]
+  ],
+  "minimum_run_length": 3,
+  "qualification_width": 3,
+  "qualification_height": 3,
+  "worker_timeout": 60,
+  "controller_deadline": 150,
+  "final_deadline": 45,
+  "scope_storage_cap": 50331648,
+  "synthetic_only_no_source_or_native_pixel_or_body_access": true,
+  "prediction": "All4conditions have a single-ink-addition score decrease and a positive completion despite empty/full zero endpoints",
+  "before_implementation_or_4x4_arithmetic": true,
+  "bindings": {
+    "experiments/E912_JOINING_UNCERTAINTY_PROTOCOL.md": "0c73e9f31859f37fda5d4d419eab3def110538826278ff47848fd8346b75c68d",
+    "tools/register_E912.py": "9b4019deff3913f66e67572c68cf1b350aa3a0f640adae58e418ae7d9b0303dd",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E364_DIGITAL_HOLE_TOPOLOGY_QUALIFICATION_REPORT.md": "7a750ebf7a02475e65c961cd8c7e2dd9051d024eae56d468a9c3d83e2aca9fc8",
+    "reports/E360_FIRST_HISTORICAL_WORD_PHYSICAL_REPORT.md": "6bd48818ebb04c85c6c995fc75d3b8f9564691b5e2a6711d566e85cf9b72ac22",
+    "reports/E361_PARIS_SUPPLIED_KEY_FIRST_WORD_CONTROL_REPORT.md": "ceb9d658de017e4ba4189caa3e9b54f371140aec46fd17b9679872ee7b9d5c11",
+    "reports/E487_HISTORICAL_WHOLE_PAGE_OBSERVATIONS_REPORT.md": "ae9019c25213fedfd18508a02ebecce5ebd516b04b075fb3750fbf571129e470",
+    "reports/E488_JAINA_NEXT_FACE_WRITING_READINESS_REPORT.md": "0f9e85d92623951023a505ed93001dab6bfe4592f6905490b8dfe1853c874246",
+    "reports/LR050_INDIC_AND_CALENDAR_CLUES_REPORT.md": "56e3a2a0e70ef12abb23805c178d14edaf529f2f74ca2bb36a8331147f9091ef",
+    "reports/E911_PLATE_ONE_PAIR_REPORT.md": "c187746072eb0c280018c4b7e126c8cce4fd428eddb3897c7c7b180a558e906b",
+    "results/E911/v1/independent_audit.json": "7d9dfb561352429ad23e6ac855c7b420e74ee909e34ec86594c7cb536cbd4712",
+    "results/E911/report_artifact_manifest.json": "6971350ceebff9d80784dc2e14fd8ff48c19b462ce2660b8e8d42a30ba07ee7e",
+    "logs/resume_20261019_checkpoint_127.json": "9e0f6abe4d7df6d9a46212782232b5dd388eff1a61417754ce115c79667e0371",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "data/metadata/E912_H012_pre_registration_excerpt.json": "39dcdf98573d67cd5b0fdd435cf78477e943699ccfe0564a1e36e638a1b10403"
+  }
+}

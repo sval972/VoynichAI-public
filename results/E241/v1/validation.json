@@ -1,0 +1,55 @@
+{
+  "status": "pass",
+  "verifier_sha256": "6a8aff36a7eb7097204ffcec318e0d134fce53711552b94e3286dd1811f00137",
+  "fixtures": 61,
+  "production_length_graph_imported": false,
+  "literal_short_buckets": 15672,
+  "positive_short_paths": 103524,
+  "long_facts": [
+    {
+      "order": 2,
+      "profile": "uniform",
+      "numeric_buckets": 51,
+      "selected_string_checks": 3,
+      "full_independent_lex_extrema": false
+    },
+    {
+      "order": 2,
+      "profile": "a_favored",
+      "numeric_buckets": 51,
+      "selected_string_checks": 3,
+      "full_independent_lex_extrema": false
+    },
+    {
+      "order": 2,
+      "profile": "b_favored",
+      "numeric_buckets": 51,
+      "selected_string_checks": 3,
+      "full_independent_lex_extrema": false
+    },
+    {
+      "order": 3,
+      "profile": "uniform",
+      "numeric_buckets": 51,
+      "selected_string_checks": 3,
+      "full_independent_lex_extrema": false
+    },
+    {
+      "order": 3,
+      "profile": "a_favored",
+      "numeric_buckets": 51,
+      "selected_string_checks": 3,
+      "full_independent_lex_extrema": false
+    },
+    {
+      "order": 3,
+      "profile": "b_favored",
+      "numeric_buckets": 51,
+      "selected_string_checks": 3,
+      "full_independent_lex_extrema": false
+    }
+  ],
+  "all_long_selected_masses_or_lex_extrema_qualified": false,
+  "prior_unique_hash_checks": 27230,
+  "seconds": 43.063482100005785
+}

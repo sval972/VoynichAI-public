@@ -1,0 +1,35 @@
+{
+  "experiment": "E208",
+  "frozen_utc": "2026-10-04T09:26:12.912757+00:00",
+  "protocol": "experiments/E208_length_model_integration_protocol_v1.md",
+  "sha256": "e33c6a768198baaa0a4680d03a5b6d8b26b79518efc4065da10fc0319c6a73d2",
+  "code": {
+    "src/imaging/expected_length_update.py": "af22e182917de3cfbcea70e1e7762fc9a054057825d8f6be197fe9d69668c37d",
+    "src/imaging/expected_length_replay.py": "460ffd69aae1bc4a3e254c28a1459a805c2a4f13d20949c9b1d10bb6b812c4f3",
+    "tests/test_expected_length_update.py": "a7dea11e86ff405e0f569a4ec4fb96d633bd70352be185cf8d13190a212a47ff",
+    "tools/E208_length_integration_helpers.py": "d753f3c2c1287d806eb07f9bcef59a06893c13768ea305a4dbce9e68eda51d7d",
+    "tools/run_E208_length_model_integration.py": "239f7d180049f92f91d96b6a2e73e43b6ad1011eb55d7170defa505844e373b3",
+    "tools/verify_E208_length_model_integration.py": "149d3367634f96dcfe6d3778c267f49584d71aae586d37c7f473c1274d5d9275",
+    "tools/register_E208_length_model_integration.py": "e0818bdb5ded7eaf3ea7d04ef398264b249386bccb42fd680d6e21a78ad0d964",
+    "src/imaging/ctc_expected_length.py": "7ad48402f19a929dfa3968872fc8c75bf94d2330ab2fb706daa570d2380b7714",
+    "src/imaging/context_pixel_reader.py": "e1fa2ac7a02ac922dde255bc4d45cb5b7cfee6ff36429abc5753cca9164ae31c",
+    "src/imaging/context_pixel_replay.py": "6d29acfad0ce62e4865edaea4e3f0656acd964a1a7110048c54955919e23fa41",
+    "src/imaging/local_pixel_reader.py": "7fc202765bebe4fe8607732a5c8918184ae0f59fdabe7354be0870d9343cb545",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "tools/E190_pixel_geometry_helpers.py": "0e1372259687e3f41110f0aa61d3ed6749a6db8182a62b126e6d9f959cecb0fe",
+    "tools/E189_pixel_runtime_helpers.py": "25e9dd052b3bc547880ffc518bb68b3112c008eb8b9458fdd7d984fa9856e59e"
+  },
+  "inputs": {
+    "results/E207/report_artifact_manifest.json": "169c1be994f5480612be0c19cb037e3f1963792df228fc3e08d81162828990f4",
+    "results/E196/report_artifact_manifest.json": "9742d8b19ac782dfd48639bb5449b98c88423026d75fa3d669fb3056287a6c6c",
+    "results/E198/v1/validation.json": "29d551598a7311820c534ef7d3699fcfb996d51d4b22b40fda423551dea58061"
+  },
+  "before_generated_model_outcomes": true,
+  "fixture_tests": 23,
+  "fresh_gradient_points": 16,
+  "experimental_updates": 320,
+  "oldzero_updates": 160,
+  "states": 5,
+  "no_FIT_corpus_CAL_FINAL_native": true,
+  "prior_unique_hash_checks": 16648
+}

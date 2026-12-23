@@ -1,0 +1,25 @@
+import unittest
+from src.statistics.retained_recovery_diagnostics import classify_retained
+class Tests(unittest.TestCase):
+    def test_true_exact(self):self.assertEqual(classify_retained(['EQ'],[True],[0])['diagnostic_category'],'TRUE_BEST_RETAINED')
+    def test_true_interval(self):self.assertEqual(classify_retained(['UNRESOLVED_OVERLAP'],[True],[0])['diagnostic_category'],'TRUE_BEST_RETAINED')
+    def test_wrong_higher(self):self.assertEqual(classify_retained(['GT'],[False],[0])['diagnostic_category'],'PRIOR_MISSELECTS_WITNESS')
+    def test_all_below(self):self.assertEqual(classify_retained(['LT','LT'],[False,False],[0])['diagnostic_category'],'SEARCH_INSUFFICIENT_RETAINED')
+    def test_wrong_equal(self):self.assertEqual(classify_retained(['EQ'],[False],[0])['diagnostic_category'],'UNRESOLVED_MODEL_ORDER')
+    def test_wrong_overlap(self):self.assertEqual(classify_retained(['UNRESOLVED_OVERLAP'],[False],[0])['diagnostic_category'],'UNRESOLVED_MODEL_ORDER')
+    def test_teacher_and_wrong_tie(self):self.assertEqual(classify_retained(['EQ','EQ'],[True,False],[0,1])['diagnostic_category'],'UNRESOLVED_MODEL_ORDER')
+    def test_teacher_found_but_wrong_better(self):self.assertEqual(classify_retained(['EQ','GT'],[True,False],[1])['diagnostic_category'],'PRIOR_MISSELECTS_WITNESS')
+    def test_conclusive_wrong_witness_takes_precedence(self):self.assertEqual(classify_retained(['EQ','GT'],[True,False],[0])['diagnostic_category'],'PRIOR_MISSELECTS_WITNESS')
+    def test_empty_rejected(self):
+        with self.assertRaises(ValueError):classify_retained([],[],[])
+    def test_empty_best_rejected(self):
+        with self.assertRaises(ValueError):classify_retained(['EQ'],[True],[])
+    def test_bad_relation_rejected(self):
+        with self.assertRaises(ValueError):classify_retained(['TIE'],[True],[0])
+    def test_bad_index_rejected(self):
+        with self.assertRaises(ValueError):classify_retained(['EQ'],[True],[1])
+    def test_true_relation_contradiction_rejected(self):
+        with self.assertRaises(ValueError):classify_retained(['GT'],[True],[0])
+    def test_repeated_teacher(self):self.assertEqual(classify_retained(['EQ','EQ'],[True,True],[0,1])['diagnostic_category'],'TRUE_BEST_RETAINED')
+    def test_overlap_never_excludes(self):self.assertEqual(classify_retained(['LT','UNRESOLVED_OVERLAP'],[False,False],[1])['diagnostic_category'],'UNRESOLVED_MODEL_ORDER')
+if __name__=='__main__':unittest.main()

@@ -1,0 +1,9 @@
+{
+  "status": "pass_execution",
+  "N1": "PASS_23_FIXTURES_SOURCE_AND_RUNTIME_BINDINGS",
+  "N2": "FAIL_OR_UNKNOWN",
+  "candidate_geometry_accepted": false,
+  "body_seconds": 6.140456099994481,
+  "manual_views": 0,
+  "no_annotation_crop_transfer_or_glyph_truth": true
+}

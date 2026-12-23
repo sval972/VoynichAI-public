@@ -1,0 +1,37 @@
+{
+  "status": "COMPLETE",
+  "fixtures": 12,
+  "strict_target_occurrences": 21,
+  "policy_slots": 126,
+  "union_types": [
+    "alal",
+    "amam",
+    "arar",
+    "dydy",
+    "dydydy",
+    "eeoseeos",
+    "olol",
+    "oror",
+    "sheshe"
+  ],
+  "all_slot_status_counts": {
+    "POLICY_INELIGIBLE": 25,
+    "DIFFERENT_TOKEN": 8,
+    "FULL_LOCUS_MATCH": 81,
+    "TOKEN_AGREEMENT_DIFFERENT_CONTEXT": 7,
+    "POSITION_MISSING": 5
+  },
+  "other_strict_status_counts": {
+    "POLICY_INELIGIBLE": 13,
+    "TOKEN_AGREEMENT_DIFFERENT_CONTEXT": 2,
+    "POSITION_MISSING": 1,
+    "FULL_LOCUS_MATCH": 4,
+    "DIFFERENT_TOKEN": 1
+  },
+  "source_loci_by_witness": {
+    "ZL": 18,
+    "IT": 18
+  },
+  "seconds": 1.271871299992199,
+  "no_boundary_repair_or_model_rerun": true
+}

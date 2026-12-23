@@ -1,0 +1,56 @@
+{
+  "utc": "2026-10-17T16:03:03.348227+00:00",
+  "before_source_geometry_or_render_or_views": true,
+  "source_path": "data/raw/external_methods/E805/01_entity.bin",
+  "source_sha256": "a11b4ac97ec4797bd5b274c765d9cf4b41b20d79eaf63c5a55544114af3f2a05",
+  "expected_page_count": 49,
+  "fixed_PDF_pages": [
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "ranges": [
+    [
+      33,
+      38
+    ],
+    [
+      39,
+      45
+    ]
+  ],
+  "DPI": 216,
+  "perpage_pixel_cap": 24000000,
+  "aggregate_RGB_cap": 402653184,
+  "compressed_output_byte_cap": 167772160,
+  "max_working_RAM_bytes": 1073741824,
+  "no_network_or_text_extraction": true,
+  "identity_status_before_views": "PRIOR_E806_PRINTED_IDENTITY_RETAINED_WITH_UNRESOLVED_PARATEXT_LAYERS",
+  "no_native_or_protected_or_original_manuscript": true,
+  "bindings": {
+    "experiments/E809_WILLIS_REMAINING_INSTRUCTIONS_PROTOCOL.md": "a7065f4a3057e77b68270fcba7908aabe843d8e90111dc27a8b4ff899c29cc79",
+    "tools/register_E809.py": "236e3f6e488ef83c2149872d338ad68ceee360a29fc4d60e45032b2874ab0509",
+    "logs/source_history_lookups/E809_fixed_pages_v1.json": "2fe7bdfe54eb0b7fe396957901722d44c3b3278f00ef690113bc756c56539421",
+    "logs/source_history_lookups/E809_manual_history_v1.json": "e8638d8bda2b0df917324e689599a5c4e12caf2c613ed0e58e23a6b2bf09a918",
+    "results/E808/report_artifact_manifest.json": "44e5e1234ae79de409fffd240871d11bc1195a700593aea447b315b676b635b2",
+    "reports/E808_WILLIS_LATER_WORD_RULES_REPORT.md": "8d7d1e6176d2b3a3d2e9bcb0098fe0bc4f8a1ffc9edd1d3713d9d272e35ef938",
+    "results/E808/v1/independent_audit.json": "dd491a21dfe782d9d59915308c9a14731577bcc6e5b6a9b957275096ecd62df8",
+    "data/metadata/E808_exposure_log.json": "632b60f00af1d4fe02daccaf0a132e785cc6122a3a78ebd6b0e78b61fbbd22d5",
+    "results/E808/v1/observations/32_observation.json": "e8a00c8615f5e5c42540e1654a96f947b29e33efdc8d6e255db50f21e7014ca3",
+    "results/E808/v1/observations/reading_decision.json": "99caeaa2e91d9d75d617a4a01f7d7c0005e392f28065cdfe205e3602e6bd6d90",
+    "results/E806/v1/independent_audit.json": "a69b983961818cf92541b2aa2d1a9ee784592a3473d856c5aa7171bd8f892f1e",
+    "results/E806/v1/observations/03_observation.json": "7676152e403732b12cdc4068c56a698fcfd71ea22e8266c3923a8947db6aced2",
+    "data/raw/external_methods/E805/01_entity.bin": "a11b4ac97ec4797bd5b274c765d9cf4b41b20d79eaf63c5a55544114af3f2a05",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "frozen_utc": "2026-10-09T14:32:04.305744+00:00",
+  "bindings": {
+    "experiments/E452_ELIGIBILITY_BEFORE_CAP_CONTROLS_PROTOCOL.md": "74c44b403b1ca6405ec8754b1a2f160c045d3ee20d2c885f604ee3b6170679ff",
+    "src/imaging/eligible_affine_registration.py": "285f528dce07bac78b62e334b77e08c03664f1638f8bc15447827553c49e96c5",
+    "tests/test_eligible_affine_registration.py": "10a0e2094186c04ebec14a8de919c9babf81a9991999bcc8c959980676a17d52",
+    "tools/E452_eligible_frames.py": "86c14f3aea495ff7eeb2d81488a1b4d4e920890ae74dfa61d17b0c0fd88f96ef",
+    "tools/E441_synthetic_frames.py": "7e569796d019c805ca77605fc5495d2bf0d837dc87c9f7ab448359173789f629",
+    "tools/E446_partial_frames.py": "c949f488058b5238995cbcb67f3ceb8844baf47796149f0ca93781f22f2d0e4a",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tests/test_affine_frame_registration.py": "fdde18f992086085677f8582c972f459697a4e9313e00210344d45cfacf2df04",
+    "src/imaging/feature_support_coverage.py": "629eac8fa931afe1918aacff2efe2fc06243aee581764faaad8450ac69826a59",
+    "tools/build_E452_entrypoints.py": "a64962f797f4d1054c519c008f3d5dee78b7cd70c712e48ad0cd219c228dd19e",
+    "tools/run_E452_eligible_registration.py": "faa4b603f25613426374c330ff611930471e80e64fd83f26d85011f6b43eb55f",
+    "tools/verify_E452_eligible_registration.py": "a2c5eee6ef8346bcbca6e22d02a41d2f915f28f3a5b64a1b1b0e16a4f4bb4644",
+    "tools/freeze_E452_outputs.py": "b282257cf3f8693e9e08b0755e6969b740ba800da0d80b0d4c202663c3dc24bf",
+    "tools/register_E452_eligible_registration.py": "86734f1b7603c712f52f14bbfd9933b5e8dc0d2f2e94acf8530d1d1e89fcc6ce",
+    "literature/raw/E452_OpenCV_mask_order_web_check.json": "5b375fb6164d1dc30682ebc1b732118c0c74a30073d5c4daa34906125cae6e00",
+    "data/metadata/E441_OpenCV_runtime_v1.json": "4ff812889631d8d68103de1ffb6d71d5d5f33fe112dca402ca5677e1702a9e0e",
+    "results/E451/retention_validation.json": "f0224e9d010efd14fde912667e3950e2a5f74762214ea167bdf99e6e613b4451",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "cases": [
+    "positive_eligible1",
+    "positive_eligible2",
+    "negative_blank",
+    "negative_unrelated",
+    "negative_repeating"
+  ],
+  "source_free_only": true,
+  "maximum_seconds": 300,
+  "maximum_image_views": 0,
+  "positive_true_max_displacement_limit": 2,
+  "independent_scalar_tolerance": 1e-10
+}

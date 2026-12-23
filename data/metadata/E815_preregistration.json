@@ -1,0 +1,58 @@
+{
+  "utc": "2026-10-17T17:18:43.282456+00:00",
+  "before_implementation_geometry_render_views": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "expected_page_count": 105,
+  "fixed_PDF_pages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "ranges": [
+    [
+      1,
+      8
+    ],
+    [
+      98,
+      105
+    ]
+  ],
+  "DPI": 216,
+  "perpage_pixel_cap": 24000000,
+  "aggregate_RGB_cap": 402653184,
+  "compressed_output_byte_cap": 167772160,
+  "max_working_RAM_bytes": 1073741824,
+  "metadata_copies": "2_UNINTERPRETED",
+  "identity_single_opening_leaf_only": true,
+  "no_network_or_text_extraction": true,
+  "no_native_or_protected_or_original_manuscript": true,
+  "bindings": {
+    "experiments/E815_WILLIS_1602_FIXED_READINESS_PROTOCOL.md": "4e1376b1e0a60f1b4396bde17f272b1b1896e4277d62a8cb58f4a9116370f1e6",
+    "logs/source_history_lookups/E815_fixed_readiness_v1.json": "7523e99a94097ea2a8a237109cb489c18d0749481e238f9f58220e7f3a2a4e44",
+    "logs/source_history_lookups/E815_manual_history_v1.json": "b89bff68464dfd97d6663c9a0a7147b76c7f71367c188d79a4b453582be911b9",
+    "reports/E814_WILLIS_1602_PDF_ADMISSION_REPORT.md": "e96bc71ac3f93c8a2060c77adf278d7a845baefe2e74d7bf27f861b6d62924d3",
+    "results/E814/v1/independent_audit.json": "0b49b4c3f7c8f98f3ccb67c5361e3f097863e3c1ac9c111c56707053c27ba35e",
+    "data/metadata/E814_exposure_log.json": "4b3b3e65247e484b2124518db7aca0379557efd972c038e10de6c45bcc8a606d",
+    "results/E814/report_artifact_manifest.json": "6fb7d00d4adb9e2128b54a55ca4fb2d65ce06ebfbc5e01af1efccc4ff3ad26cd",
+    "data/metadata/E814_protocol_correction_v2.json": "c684219ea8da213c6e9ee9f656641415762ae7005c47796e58ac28eb20071bef",
+    "data/raw/external_methods/E814/01_entity.bin": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "reports/E809_WILLIS_REMAINING_INSTRUCTIONS_REPORT.md": "b0a697c2980f87acd902e9b16654a5478766a061278df2f7b72fee4e786555aa",
+    "reports/E813_WILLIS_SYMMETRY_ATTACHMENT_REPORT.md": "5bd4a763d10832c25f4930829ec1ece772aec79e2742be5e33eec56cb15c23b0"
+  }
+}

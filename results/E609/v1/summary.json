@@ -1,0 +1,25 @@
+{
+  "status": "COMPLETE_PENDING_AUDIT",
+  "selected_words": [
+    "chedy",
+    "daiin",
+    "shedy",
+    "qokeedy",
+    "qokeey",
+    "qokain",
+    "chey",
+    "qokedy",
+    "qokaiin",
+    "shey",
+    "aiin",
+    "chol"
+  ],
+  "cohort_loci": 679,
+  "eligible_types": 187,
+  "selected_occurrences": 1784,
+  "source_route_records": 24,
+  "complete_routes": 24,
+  "censored_routes": 0,
+  "seconds": 0.8002359000020078,
+  "no_cipher_or_language_claim": true
+}

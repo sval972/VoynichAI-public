@@ -1,0 +1,11 @@
+# E510 — Metadata-only whole-text context source roles
+
+13October2026 America/Chicago, registered beforeany corpusbodyinspection. Use exact pinnedE509271textdirectorymetadata. Allocatewholetextfolders, never chapters/lineswithinonetext, intoPRIOR_TRAIN/PRIOR_VAL/PRIOR_FINAL. No claimingwriter/era/text-family independence; uncertainrelations retained. Nevermerge rawwitnesses/tokenizations/sourceversions.
+
+Conservative role coupling hypothesis: ifonewhole literaltitle is prefixofanother andbothnamesatleast6codepoints, connecttheir roles; transitivelyconnectedgroups shareone role. No NFC/lowercase/nameediting, no semanticidentityclaim; this canovergroup andmissactualrelatives. Preserveallpairrelations/everyfolder/versionidentity separately. Rolehash: SHA256(UTF8('DCS_CONTEXT_ROLE_V1'+NUL+NUL-joined sortedexactpaths)); first16hex asinteger mod100. Buckets0–69TRAIN,70–84VAL,85–99FINAL. This freezes role assignment, not randomindependenttrials or exact70/15/15samplecounts. Commit/treeSHAbound identities separatefromrolehashbasis; futureversionsneverreplacecurrentallocation.
+
+Eightsourcefreefixtures. Independent BFS-prefixgraph/hashlib reconstruction must matcheverygroup/path/role, no production allocator imported. Freeze outputbeforeaudit. All271rows metadataonly, values_exposedFalse. Fileorduplicatepathschemafailures refuse, no sourcecountrescue. Existingnative/knownrolesunchanged. ProtectednewPRIORVAL/FINALbodyvaluesmustnotenterfeatures/aggregatereportsuntilfrozenevaluation.
+
+Selectfornextschemaacquisitionexact firsteightPRIOR_TRAINfoldersinsortedrawpathorder, withoutreadingtextorselectingtopics. SelectionisTRAINexploration, notindependentsubtest; chosenwholefoldermetadata frozenhere. Laterchaptermanifest/bodyprobe separatelyregistered withpinnedcommit/path/blob/caps. No global lookupfileinspectionbecauseitsentries mayderivefromprotectedtexts. CurrentmodernUDHRcontrolunchanged; source-overlap/script/surface-schema qualification stillpending. No contextpriortrainedoradopted.
+
+LocalCPUunderoneminute/artifactsunder2MB, guardactive. Registercode/salt beforeoutcomes, preservefailed/negativecases; reportplainlanguage andcommitlocally. No networkrequest, native/protectedbody/imagevalues, GPU/Azure or externalcontact.

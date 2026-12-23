@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "29526979b8f0f76564d6759fee36646f6edae04282c7f1d40a0580e29abe26f3",
+  "writer_sha256": "ba8599ee1e2689a3d00168e39942ca26300408ae29b8722e8d0fbf243d9db1b4",
+  "witness_table_rows": 20,
+  "numeric_cells": 60,
+  "all56alternative_strings_present": true,
+  "original_v1_failure_retained": true
+}

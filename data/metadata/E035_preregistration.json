@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-09-21T19:52:11.468058+00:00",
+  "protocol": "experiments/E035_annotation_protocol_v1.md",
+  "sha256": "61088b5ec09f79edeb0d3c5fb037232893cd16da36f516fd58a8ed32bd726600",
+  "prior_seal": "results/E034/report_artifact_manifest.json",
+  "prior_seal_sha256": "da312f7f0d44247c58c3fa2423c1523932241f9fc3e3f7c213ed07f6502df3a9",
+  "broader_annotation_counts_or_contributions_inspected": false
+}

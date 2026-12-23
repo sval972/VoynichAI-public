@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "verifier_sha256": "c7171f860cf9f201d699ec3349bb321f7511412425ea2f8347545cf96fea3ba4",
+  "fixtures": 20,
+  "exact_rational_model_cases": 126,
+  "output_probability_and_expected_count_checks": 1376,
+  "exhaustive_paths": 1376,
+  "exact_expected_observation_counts": 32,
+  "independent_EM_likelihood_and_M_step_checks": 60,
+  "posterior_checks": 32,
+  "ambiguous_observations": 1,
+  "prior_unique_hash_checks": 33431,
+  "all_registered_predictions_PASS": true,
+  "no_producer_kernel_used_for_reference": true,
+  "seconds": 38.72866629999771
+}

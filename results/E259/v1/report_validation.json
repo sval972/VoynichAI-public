@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "writer_sha256": "ac14bf3b88b447cbc58eb471c825bc42ad0e7902d81ec74208405d2bb0be8d1e",
+  "report_sha256": "383ae9d5868b393fb29fa4e979b0566b20b7538e5cf87c4e71551247b69fee27",
+  "paired_requests": 16,
+  "matching_selected_scores_above_truekey": 16,
+  "registered_predictions": {
+    "shuffled_errors_greater_each_rate": true,
+    "shuffled_closed_set_profile_correctness_lower": true,
+    "some_matching_selected_shuffled_score_exceeds_truekey": true,
+    "all128_conditional_stops": true
+  },
+  "no_calibrated_semantic_acceptance_or_pure_causal_or_native_claim": true
+}

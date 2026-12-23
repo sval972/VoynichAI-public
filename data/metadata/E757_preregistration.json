@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-17T03:43:45.447463+00:00",
+  "before_new_views_code_and_measurements": true,
+  "source_role": "already exposed known-script documentary/TRAIN development",
+  "max_views": 6,
+  "thresholds": [
+    128,
+    64,
+    192
+  ],
+  "connectivity": 8,
+  "all_Roman_rows": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "max_GETs": 0,
+  "exhaustive_patterns": 65536,
+  "bindings": {
+    "experiments/E757_SPATIAL_COMPONENT_MEASUREMENT_PROTOCOL.md": "ff83d2e36b3591e468e72166cb380abb3ef63a2f2f262dc8564a55b580be4804",
+    "tools/register_E757.py": "57de11171155a31d75525efba962ab9ada3bfc1919a2cad8a3043b8a0fef0f64",
+    "results/E752/v1/pages/page-17.png": "5eff3a747697e84887f9ee1abc4f6a815df420d4a18ec9f906480ad4830057e5",
+    "results/E752/v1/render_freeze.json": "a4aae703d189afe6670527c0465dab24a4b8ce1897708428bd52717b6843ef78",
+    "results/E752/v1/visual_observations.json": "0aa870500e97bb9074f71d22f0e0ab68a418360ea66a9b9f77156f56754fcfc9",
+    "results/E752/v1/independent_audit.json": "ed3bdcb5e4c583e2b175650323458b90f74f29f6e077799bc58b7b77082d8c99",
+    "reports/E752_POSITIONAL_SHORTHAND_PAGE_REPORT.md": "345fdc87d6ad35bc66f038c5b49a0624b2a17848bb8559edfd7dbc7df95f92f4",
+    "reports/E756_JOHNEN_HISTORICAL_RULE_READING_REPORT.md": "cfc147771d906d66e08930be2341ca7fd9a8decc51191329844b543d859a4675",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd"
+  }
+}

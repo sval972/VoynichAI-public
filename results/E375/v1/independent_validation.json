@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "pixel_fate_records": 46,
+  "missing_reference_pixels": 1883,
+  "source_dimension_and_membership_oracle": true,
+  "exact_disjoint_pixel_fate_partitions": true,
+  "global_foreground_threshold_monotonicity": true,
+  "no_production_diagnostic_import": true,
+  "final_predictions": {
+    "D1": "PASS",
+    "D2": "PASS"
+  },
+  "not_independent_source_or_causal_evidence": true,
+  "seconds": 0.21545149997109547
+}

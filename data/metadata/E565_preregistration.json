@@ -1,0 +1,44 @@
+{
+  "frozen_utc": "2026-10-14T14:29:31.959348+00:00",
+  "before_fitted_annotation_to_primary_map": true,
+  "bindings": {
+    "experiments/E565_ANNOTATION_FILE_TO_PRIMARY_FRAME_PROTOCOL.md": "42acf0f3ef2142bd9bd8a12c18b72eb22701fe65d67f55d49ced8d8015a0d123",
+    "tools/prepare_E565_registration.py": "fcea93f9c493cbacd990bde24cf9509cc23bcd10a990bf755b3fd2695c994f51",
+    "tools/run_E565_annotation_pair.py": "2c31475544516519ea1e95efd17b936599b7b96a8542c45499585bee985534c8",
+    "tools/verify_E565_annotation_pair.py": "1fa219dbefc5defdb7fb7e129c449221833050b27c2f4810a2a5d1eb703ebd55",
+    "tools/freeze_E565_outputs.py": "425abf544f60c29219d5d77a3c2a5e8a13963acc281f8b6ffa82e98c36ca5f04",
+    "tools/run_E442_frozen_image_registration.py": "ee89703f305fda8569ea394afa647cf895cb06e822406fb3130fe4f581a2350d",
+    "tools/verify_E442_frozen_image_registration.py": "04b8b2e0b9e8c5603fa5591c251ebf297541bd6d16d8a5dc2f3beaaeb6b10e4f",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "src/imaging/fixed_base_tiff.py": "7b97c016cc1d39e2b2ff575fbb1d1dd86810c8ec519756ab4112fa7fc0e85a58",
+    "src/imaging/exact_tiff_crop.py": "292cd56fe797d7373d5625ace4e50b5fa5f1466099c9901bf8553309b18e4672",
+    "tools/E442_image_frames.py": "d9385eb3bbd36dbc81909719a5373f1d46bc50e7a89e7fca8532331e8c1b035c",
+    "tests/test_affine_frame_registration.py": "fdde18f992086085677f8582c972f459697a4e9313e00210344d45cfacf2df04",
+    "tests/test_E442_image_frames.py": "9c910adced80dc396cd5bd830baf6a091186cfb7c86a72cfb1f311a2291f1a16",
+    "data/metadata/E563_runtime.json": "9d22a97427c567b63505aa291dc59d04787bb26599167cbe34b60a16240a6cff",
+    "results/E564/retention_validation.json": "e79c5e4e38ee0c688fa36c31183aaf54c492820b2cbb9fce192c60ebc8b1b5e6",
+    "results/E547/native_pair/pair_comparison.json": "b6e86ca71471e60683e736f99dcfe281a874d33d1e409b274c7f2390a4be9f7f",
+    "data/raw/E545_selected_TRAIN_raster/image210_metadata_candidate.tif": "edef6f67bcf93fb7b39528e7498cf2bbf2852c5fc5bfdf267b38f09fd7bfff26",
+    "data/images/E547/f1r_primary_original.jpg": "d02e73e9d81daa461d39beda0340b2acccadcd9db898605fc00b4f126e3e60bf",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "source": {
+    "path": "data/raw/E545_selected_TRAIN_raster/image210_metadata_candidate.tif",
+    "size": [
+      2972,
+      3766
+    ],
+    "frame": 0,
+    "role": "TRAIN"
+  },
+  "target": {
+    "path": "data/images/E547/f1r_primary_original.jpg",
+    "size": [
+      2972,
+      3766
+    ],
+    "role": "TRAIN"
+  },
+  "maximum_working_side": 1536,
+  "maximum_manual_views": 0
+}

@@ -1,0 +1,5 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import dump,sha
+p=Path('tools/report_E195_reader_error_attribution_v2.py');assert not p.exists();s=Path('tools/report_E195_reader_error_attribution.py').read_text(encoding='utf-8-sig');s=s.replace("and ' / ' in line.split('|')[1]", "and line.split('|')[1].split('/')[0].strip().isdigit()").replace("O/'report_validation.json'", "O/'report_validation_v2.json'").replace("status='pass',report_sha256=sha(p),FIT_operation", "status='pass',report_sha256=sha(p),report_writer_sha256=sha(__file__),original_selector_failure_preserved=True,selector_correction_only=True,FIT_operation");p.write_text(s,encoding='utf8');dump(Path('logs/research_continuation_to_5pct/E195_report_selector_failure_v1.json'),dict(original_report_writer_sha256=sha('tools/report_E195_reader_error_attribution.py'),original_report_file_written=False,original_failure='class row selector included column header containing slash;33ratherthan32selectedrows',failure_preserved=True,version2_changes_only_data_row_selector=True,experiment_results_or_numeric_gates_changed=False))

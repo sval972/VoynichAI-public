@@ -1,0 +1,36 @@
+{
+  "utc": "2026-10-23T08:50:33.769133+00:00",
+  "before_implementation_or_actual_cached_label_parse": true,
+  "primary_forecast": true,
+  "fixed_targets_from_prior_catalogue_before_new_labels_or_pixels": true,
+  "source_status": "CACHED_METADATA_ONLY_TWO_FIXED_TARGETS",
+  "no_source_requests_or_images": true,
+  "bindings": {
+    "reports/E1078_SEGAR_CATALOGUE_TEXT_RELATION_REPORT.md": "c5c8ea3a339f8b6735dfbda6b9bb5e9f1df070ee6e1679e7b813c280635b9dc1",
+    "reports/E1079_SEGAR_MANIFEST_METADATA_REPORT.md": "97abc810f287a9ebe9b4e012a993b90fc44abe5756c864d15158cd4565f56314",
+    "reports/E1068_ADD21164_FIRST_LEXICON_CANVAS_REPORT.md": "03f036cc6e0e95f7b8d2db5ca6573654c863bf2b290b950454f8dc6c362a3d41",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E834_WILLIS_READINESS_AUDIT_REPORT_v2.md": "02d886aa2be265b6b599b65302d6c8163c5df5be4e9ad8173165905023c2c444",
+    "tools/E1068_projection_A.py": "178d56feb6dbc5396d8e62adaff5199938a1ba759c1dfc8c254e8353b0a38ecb",
+    "tools/E1068_projection_B.py": "a5a7e9f9564bcc33a635519dadbed84279f5375fc433ec5c12158767cb07e234",
+    "tools/E1079_projection_A.py": "c4df101b18afe956340c8f68aa5dcc15b9f7501a93230829b299a6c825b25597",
+    "tools/E1079_projection_B.py": "ba1f1684ffacbb87b141ebb43b156871ac66bbf2737ff56fdcfbdc867325afa1",
+    "experiments/E1080_SEGAR_FIRST_POEM_PAIR_MAPPING_PROTOCOL.md": "58ec21c4ca8298c3677a64c6e35afbcd0026d128fbb0e0bd49696885e75f06f2",
+    "tools/register_E1080_OP.py": "ecb472d66597b4180dac0aa22c2cd84a71cbeecc165b62f4457696c675d1dfb3",
+    "tools/prepare_E1080_history_OP.py": "dbf10522498f9f9c59e8909a199aa2718d126ad2a344a1110691fc2dac21b216",
+    "data/metadata/E1080_prior_source_review.json": "a35ccf9e072110330950b111c254f54d1ae6e94eab4983daa6608b5f0327b54c",
+    "data/metadata/E1080_cached_manifest_source_history.json": "555a52c7bbdfc33afa23c382ce71c3a4c315b08b6a12a3fde83d8040cfcb58e3",
+    "data/metadata/E1080_known_catalogue_locator_binding.json": "2dea4b00d84a9ec68531ab6884dfcfde09c08c79b72d807c201a1a2190465363",
+    "data/metadata/E1080_input_spec.json": "b34f32c6581cd4e3bc37bc16fb479913ced2d02ce38269ad78ddc2c10d21a3bf",
+    "results/E1079/report_artifact_manifest.json": "5a822d82248d8bad2208bdf96a7518f70975e69fd2223774e8917c808f5df820",
+    "results/E1079/v1/independent_audit.json": "1659994277cc5ee1a9ce454aa347c5e86172cc38e243c310836bd6753cb68438",
+    "results/E1079/v1/acquisition.json": "1b7d2c2ffa72f284e949ec3d2c70d46857707696e434983cef004fa7245b7441",
+    "results/E1079/v1/reading/return.json": "ff43ad3cd3db4d42f432f0a090f01b4d1ef7f1c843e1cd4f4ea89384d0a276c4",
+    "results/E1078/report_artifact_manifest.json": "81507034ebacc0e74a48f7d6602323211f9a40efc309ab680f18a4178ecd2c71",
+    "data/metadata/E1074_process_partial.json": "c418140869155cf0f2b177556b9680cb700037cad42e81d8623e9a817d90447c",
+    "tools/E1074_partial_preservation.py": "687164c900373cc66363dd1603cb954eacd9538809886d213d93245cc65991d8"
+  },
+  "local_input_hash_bindings": {
+    "data/raw/external_manuscripts/E1079/retained_entity.bin": "57db16984ddccf68ba450b567d26df95c99933459c1a8e8f8db6528d577adac6"
+  }
+}

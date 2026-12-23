@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T21:02:36.006420+00:00",
+  "verifier_sha256": "167b1eea74362e17ec9576faf121297b06a6decca028e18fec64fa77e7d677d7",
+  "fixture_tests": 13,
+  "conditions_verified": 85,
+  "sequences_verified": 10777,
+  "prefixes_verified": 62181,
+  "exact_rational_normalizations": 85,
+  "serialized_states_verified": 21554,
+  "resumed_predictions_verified": 31794,
+  "maximum_log_loss_difference": 5.329070518200751e-15,
+  "maximum_prefix_normalization_error": 4.440892098500626e-16,
+  "maximum_total_probability_error": 1.3322676295501878e-15,
+  "maximum_same_count_order_difference": 3.552713678800501e-15,
+  "extreme_controls_verified": 22,
+  "prior_unique_hash_checks": 12360,
+  "manuscript_content_parsed": false
+}

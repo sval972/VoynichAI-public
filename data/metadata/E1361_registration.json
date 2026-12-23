@@ -1,0 +1,27 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1361_LOCAL_GLYPH_EXTENT_PROTOCOL.md": "1665cbc37c61b2e56e41f2331ae89695ff0bb8a2bf3b61c42fb6e1d0d0dc3492",
+    "results/E1190/auditor_complete.json": "b30d133db291da8a21b7675677ddb0b683232edbd6849e5e5863aa07484c348d",
+    "results/E1190/producer_complete.json": "f1dacf62befc11effdd903e8b2ceb73a262fc0df80f6ba1dfa1aafce40542d09",
+    "tools/E1190.py": "0a21f62a8565f2217b184c4a6634ba3ff28ea97ebc0e0630ae2ad3c210db68ba",
+    "tools/E1358.py": "fe28631245f6ceeae008fff90daf226082e584adc41b0107d452c730238e9222",
+    "tools/E1361.py": "5246db34dabbcb196e2ece91d9b3a9311623b0450ff1ff417a84358d3dbe9da8"
+  },
+  "lane": "adaptive derived TRAIN line extent",
+  "passes_per_phase": 2,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1190/auditor/IT_EVA_readiness.json.gz": "5413721ec12b2d212fb7b66ea6b8a5d1e6f0212e81e2ba40b741900fe110c07a",
+      "results/E1190/auditor/ZL_EVA_readiness.json.gz": "f1d2f472428c4726102d076838177905fe2cfe21fb2f77a1017c86398cead9c6"
+    },
+    "producer": {
+      "results/E1190/producer/IT_EVA_readiness.json.gz": "5413721ec12b2d212fb7b66ea6b8a5d1e6f0212e81e2ba40b741900fe110c07a",
+      "results/E1190/producer/ZL_EVA_readiness.json.gz": "f1d2f472428c4726102d076838177905fe2cfe21fb2f77a1017c86398cead9c6"
+    }
+  },
+  "study": "E1361",
+  "wall_seconds_per_phase": 60
+}

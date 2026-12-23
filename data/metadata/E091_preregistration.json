@@ -1,0 +1,33 @@
+{
+  "experiment": "E091",
+  "frozen_utc": "2026-09-28T03:56:25.390847+00:00",
+  "protocol": "experiments/E091_context_score_protocol_v1.md",
+  "sha256": "fcf768143e482ee32087288b214364ab67afa493fc6e8b086bc68e890270171f",
+  "inputs": {
+    "results/E090/report_artifact_manifest.json": "fecf7ebe8cec6f4db6cf73676ede755f59a955cbb46e3ef0024c590d5d21b04e",
+    "results/E088/v1/models.json": "a65527301400409ebaedef88b60e13107a673c4e4d2168202811a93781bd2122",
+    "results/E089/v1/models.json": "ebb9d350049d59c5e57c811eeea1d04b79b122a88bc4a954d106c734fde5ca5f",
+    "src/models/known_key_context.py": "3bce7848ff200b66aea377304c21bf1ff8ea0ec1aa3e97f290f2d45f62b3ca62",
+    "src/models/context_path_reference.py": "8905624e40465f78a455aed809fe2b6a37a60aa37aa551e140730ba6b084a8d8",
+    "results/E090/v1/LA/PREFIX_PREFIX/segments.jsonl.gz": "5f6c696439c7367d94968c4884c61f82abab692a80c45f2dc14f144d176c0df4",
+    "results/E090/v1/LA/PREFIX_MIDDLE/segments.jsonl.gz": "4883e9528c126b5dfc71e890c2b4c0e254c4bc35c844edd28b247f531867a5e5",
+    "results/E090/v1/LA/PREFIX_TAIL/segments.jsonl.gz": "394b7173fd29735b7bdbd7c390b274d122aa9869a7cc7ac10564f2f072ec5390",
+    "results/E090/v1/LA/BALANCED_PREFIX/segments.jsonl.gz": "aa1092713ee236c6cd03fb8d0eaa8895ce50522c749b486722c39d8fa86d437b",
+    "results/E090/v1/LA/BALANCED_MIDDLE/segments.jsonl.gz": "49615ca8a6167faa24df9865b6da7fdcde43f2f9acc7e3c2abaacf3eda523630",
+    "results/E090/v1/LA/BALANCED_TAIL/segments.jsonl.gz": "f00f4901636dbd85933313aa9bd32ebf19618e07043778428cae455089368463",
+    "results/E090/v1/LA/BIBLE_PREFIX/segments.jsonl.gz": "323aeee319e61e684b44d3d2f83c4fa8fea6cbeb63184a345ee2d1174b56f6df",
+    "results/E090/v1/LA/BIBLE_MIDDLE/segments.jsonl.gz": "9c88292f53056c5ed14654d9fb9ba497ca951f0d8643cc93705f85ffdcc5fe78",
+    "results/E090/v1/LA/BIBLE_TAIL/segments.jsonl.gz": "d428a0377a08e580433d7d846386502c0f74f6c151ca4838abf05d9a3092d062",
+    "results/E090/v1/EN/PREFIX_PREFIX/segments.jsonl.gz": "cb9f9aafb13b480f44465fd1c9756ec7478acf79a081937a550cee12b68ff3ab",
+    "results/E090/v1/EN/PREFIX_MIDDLE/segments.jsonl.gz": "8ee4238b04add19215b769953746c4bda402a76e286cc0655dfcfd9eb8962bf3",
+    "results/E090/v1/EN/PREFIX_TAIL/segments.jsonl.gz": "e9866a5cfaac7409628bb52c8a30ac5a584c9b9e5cf8d5ff86ded5f30c7be154",
+    "results/E090/v1/EN/BALANCED_PREFIX/segments.jsonl.gz": "592aa136816e2e951f276cde05d1555e14a284b22f586ca7768d2bc30cf03450",
+    "results/E090/v1/EN/BALANCED_MIDDLE/segments.jsonl.gz": "8f871b6ef34288dae66527ea1308a25a1b5d6a71d2560725e8ad100a368cf2db",
+    "results/E090/v1/EN/BALANCED_TAIL/segments.jsonl.gz": "4b4704091b71b618f4beb571fadc856faeaaf3975b1a727b3092a53b3dfc46b1",
+    "results/E090/v1/EN/BIBLE_PREFIX/segments.jsonl.gz": "6622b6dd1d1432b61d95d086d5faac9ca3e96303dd91cc0b5f406d7119ec8149",
+    "results/E090/v1/EN/BIBLE_MIDDLE/segments.jsonl.gz": "6ab039cceff68d964e11d48dbc134c96c7ccb81aafe5737afeaea3fb494cdb7c",
+    "results/E090/v1/EN/BIBLE_TAIL/segments.jsonl.gz": "83a04e587750b831efd08b88d7fa6ce719ade186de3b329131180646dca27bd2"
+  },
+  "prior_unique_hashes": 4694,
+  "main_holdout_used": false
+}

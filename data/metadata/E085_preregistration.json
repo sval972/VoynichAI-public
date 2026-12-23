@@ -1,0 +1,17 @@
+{
+  "experiment": "E085",
+  "frozen_utc": "2026-09-28T03:02:44.127651+00:00",
+  "protocol": "experiments/E085_text_family_readiness_protocol_v1.md",
+  "sha256": "293c82f7cce1add67d518c5e7ee25654924a68ec1d0d0112549e37460548ff51",
+  "prior_seal": "results/E084/report_artifact_manifest.json",
+  "prior_seal_sha256": "7753bf3183da7b8858341b476ff36c7f81dc4566bf4267a664db8816880709ad",
+  "prior_unique_hashes": 3987,
+  "limits": {
+    "search_queries": 12,
+    "web_pages": 40,
+    "http_attempts": 48,
+    "payload_bytes": 20000000,
+    "total_bytes": 100000000,
+    "sample_payloads_per_candidate": 2
+  }
+}

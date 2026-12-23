@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-17T04:02:29.286912+00:00",
+  "before_new_views_annotations_and_measurement": true,
+  "source_role": "previously exposed native TRAIN image, physical group f85_f86",
+  "max_views": 2,
+  "max_GETs": 0,
+  "thresholds": [
+    128,
+    64,
+    192
+  ],
+  "connectivity": 8,
+  "body_function": "reference region only, no certified glyph identity",
+  "point_function": "UNKNOWN",
+  "bindings": {
+    "experiments/E758_RETAINED_TRAIN_POINT_MEASUREMENT_PROTOCOL.md": "51e37d979376ae2079e0e17508cdc9a391e78612499221423fad119f316e4054",
+    "tools/register_E758.py": "249ee84d03c88b2ec78bf13308dd2078e0d82c47f41d0179d61f33ae144a062d",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E034_visual_exposure.json": "effbe9ec9e0fbabd618d9a2d9cc20858b9fac8e3d42936905ec274768d313ed9",
+    "results/E034/v1/mapping.json": "ecaa30028123c49ec9343facaa59d09337a63f854617275cb5c856ec703517d7",
+    "results/E034/v1/regions.json": "c5937c67b4cfa070ee5556956d7bdb055e14c3a6c3b3443308ab12d9ab865cc9",
+    "results/E034/v1/validation.json": "1a41af846a977b4fc5b5716edd9e58b5225c2d977f0c62d5ec957421ece146f1",
+    "data/images/E034/P2_context.png": "e95d458ad46e40eb3ca496b2b09db4115368b84d0af0f949eec3a5341f480121",
+    "data/images/E034/P2_detail.png": "1daaf4c81cf386d283d3bc57000e9824763141922016c04e362512ae6a79932f",
+    "reports/E034_FOLDOUT_MAPPING_REPORT.md": "b4f2a32c4069ae583958c033fe676f08d85b21eeb7a80cc94d85516c1e6308f2",
+    "reports/E035_ANNOTATION_INFLUENCE_REPORT.md": "0d4102f6b78c69f9ce5b5c6e6b41b2167e0322d5cf154994e999f812edb50aaa",
+    "src/corpus/spatial_components.py": "e2d87e1b0277879ef58f6e560e61b1be31f5eeaca66da9d02df259c8236d8775",
+    "tools/spatial_component_oracle.py": "c554178ed53edd38edccd8523f65e3f6bd3cb1f741e172b7f8b8eecb82998a62",
+    "results/E757/v1/scientific_qualification.json": "25580dd361088310b0cc47b840a6a3f4d18919e0a9d6d1eabaedd4a8db3b3fea",
+    "results/E757/v1/independent_audit.json": "2dc76fd9788bebe771c0b0f4f054e2491662c9dedc36b93873e8001faf439d77"
+  }
+}

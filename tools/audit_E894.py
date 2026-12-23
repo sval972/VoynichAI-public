@@ -1,0 +1,10 @@
+from pathlib import Path
+import sys,json
+R=Path(__file__).resolve().parents[1];prefix=R/'cache/E894/final_child_source_cache';assert not prefix.exists();prefix.mkdir(parents=True);sys.pycache_prefix=str(prefix);assert sys.flags.isolated and sys.flags.no_site and sys.dont_write_bytecode;sys.path.insert(0,str(R))
+from tools import E894_io as io
+from tools.E894_verify import check
+io.verify();io.assert_permit();a=check(io.BASE+'/run',io.REG);start=io.read(io.BASE+'/run/start.json');end=io.read(io.BASE+'/run/summary.json');g=io.read('logs/storage_resume_2026_10_03/E894_pipeline_v1_guard.json');f=io.read('data/metadata/E894_code_freeze.json');permit=io.read(io.BASE+'/launch_permit.json');assert g['worker_returncode']==0 and not g['storage_events']and not g['stop_reason']and g['worker_pid']==start['parent_pid']and f['utc']<permit['utc']<start['utc']and g['started_utc']<=start['utc']<=end['utc']<=g['finished_utc']
+reg=io.read(io.REG);paths=list(reg['bindings'])+list(f['bindings'])+list(reg['artifact_bindings'])+[s['path']for s in reg['sources']]+[io.REG,'data/metadata/E894_code_freeze.json',io.BASE+'/launch_permit.json']+[p.relative_to(R).as_posix()for p in io.local(io.BASE+'/run').rglob('*')if p.is_file()]
+for tag in ['OP_E894_freeze_v1','OP_E894_launch_gate_v1','E894_pipeline_v1']:
+ gg=io.read('logs/storage_resume_2026_10_03/'+tag+'_guard.json');assert gg['worker_returncode']==0 and not gg['storage_events']and not gg['stop_reason'];paths+=['logs/storage_resume_2026_10_03/'+tag+s for s in ['.log','_guard.json']]
+assert sum(p.stat().st_size for base in [io.local(io.BASE),R/'cache/E894']for p in base.rglob('*')if p.is_file())<reg['new_output_cache_cap'];a.update(utc=io.now(),bindings={p:io.sha(p)for p in sorted(set(paths))},original_independent_final_once=True,total_original_P0_partial_scopes=15,no_recognition_score_or_decision_disclosure=True,no_model_sourcepixel_or_native_use=True,final_source_cache_prefix=str(prefix));a['checked_bindings']=len(a['bindings']);io.write(io.BASE+'/independent_audit.json',a);print(json.dumps({k:a[k]for k in ['P0','P1','checked_bindings']}))

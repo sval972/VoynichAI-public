@@ -1,0 +1,31 @@
+{
+  "status": "COMPLETE",
+  "cases": 1536,
+  "censored": 0,
+  "case_batches": [
+    "results/E571/v1/case_batches/batch_000.json",
+    "results/E571/v1/case_batches/batch_001.json",
+    "results/E571/v1/case_batches/batch_002.json",
+    "results/E571/v1/case_batches/batch_003.json",
+    "results/E571/v1/case_batches/batch_004.json",
+    "results/E571/v1/case_batches/batch_005.json",
+    "results/E571/v1/case_batches/batch_006.json",
+    "results/E571/v1/case_batches/batch_007.json",
+    "results/E571/v1/case_batches/batch_008.json",
+    "results/E571/v1/case_batches/batch_009.json",
+    "results/E571/v1/case_batches/batch_010.json",
+    "results/E571/v1/case_batches/batch_011.json",
+    "results/E571/v1/case_batches/batch_012.json",
+    "results/E571/v1/case_batches/batch_013.json",
+    "results/E571/v1/case_batches/batch_014.json",
+    "results/E571/v1/case_batches/batch_015.json"
+  ],
+  "total_retained_family_records": 2448,
+  "maximum_discovered_states": 16,
+  "maximum_retained_families": 9,
+  "total_nested_equation_nodes": 22960,
+  "P1": "PASS_22_FIXTURES",
+  "seconds": 0.397391099948436,
+  "witnesses_not_reading_domains": true,
+  "no_native_or_natural_corpus": true
+}

@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-14T06:00:40.162284+00:00",
+  "bindings": {
+    "experiments/E523_KNOWN_PRIOR_FAILURE_DECOMPOSITION_PROTOCOL.md": "cb7243aee52805f04696da217b532dbf42922ec6ea2a6c0faaf56b34f0cdca6c",
+    "tools/register_E523_decomposition.py": "beccaa48573fdf9b1de77a91d8cb7f7f546057f100194a44490c80b966290b0b",
+    "tools/run_E523_decomposition.py": "5d143da4b3a83e85cc4b80e91c16a8f6653ff45ce833c41cacc92b4a682c7232",
+    "tools/verify_E523_decomposition.py": "1feea202e2474c8f3f080ac8b9580ed71e83455eb180d1c7a74b5a0e9a29e6c1",
+    "src/statistics/word_score_decomposition.py": "77c8997ef8ff99759026ce7887bc992cbe546285d2634f00e5e971c762b8f60e",
+    "tests/test_word_score_decomposition.py": "3db580f55aab6a9312fea299b5836d5b24c7a661ddd016bfb14cb69f0d6aa388",
+    "src/statistics/segment_character_prior.py": "e435851f1cbc1d2a20d07f5700562cfa99a37b1631ad0a4a1e77c875977e61a1",
+    "results/E522/v1/frozen_fitted_model.json": "fb3fd262e1dce9dcd7a47ca652ddea3639dd1e16107a9084aadd7156f07d4684",
+    "results/E522/v1/candidate_and_order_control_inputs.json": "61b3388ab66d844e5e12b93a1ed3eaeda74633a3a2686cfe0aa9544ca8c3edca",
+    "results/E522/v1/all_scores.json": "e060e33d2a6a4e245a129ebbd432ad733605aee012b64d60feec252e7def1c1b",
+    "results/E522/v1/rankings.json": "3bec45e314fe06b2dfa0c1a9f50404d848468ded1f73bc5f4f3c512e06dac0e9",
+    "results/E522/retention_validation.json": "7dbe2aa948032370bd2792111f31798fb715deb084266aa14df9333a8fe96a69",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "orders": [
+    0,
+    2,
+    5
+  ],
+  "exploratory_outcome_informed": true,
+  "no_refit": true,
+  "maximum_seconds": 180
+}

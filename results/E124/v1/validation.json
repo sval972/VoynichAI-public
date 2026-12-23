@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T03:12:36.854234+00:00",
+  "verifier_sha256": "b369c39b371ee386830234424b5d7e2864ba432e681720e802d057239959587c",
+  "source_images": 2,
+  "preview_pixel_replays": 2,
+  "crop_pixel_replays": 3,
+  "target_documentary_judgments": 3,
+  "prior_unique_hash_checks": 7385,
+  "verification_scope": "Acquisition, image identity, recorded primed observations; not independent palaeographic/botanical certification",
+  "main_holdout_used": false
+}

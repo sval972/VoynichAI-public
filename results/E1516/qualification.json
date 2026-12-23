@@ -1,0 +1,13 @@
+{
+  "all_invariants": true,
+  "bridge_rank_cases": 27,
+  "disconnected_identity_valid": true,
+  "exact_fiber_states": 3,
+  "exact_rank_ties_conservative": true,
+  "geometry_cap_refused": true,
+  "independent_current_delta": true,
+  "independent_geometry": true,
+  "symmetric_lazy_kernel": true,
+  "synthetic_active_replays": 768,
+  "whole_word_involution": true
+}

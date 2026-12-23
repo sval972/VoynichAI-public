@@ -1,0 +1,73 @@
+{
+  "utc": "2026-10-20T02:08:10.177768+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 34,
+  "cases": [
+    "hand_exact_three_function_lines_inline_comment_hash_and_predicates",
+    "CRLF_exact_independent_agreement",
+    "Unicode_prefix_exact_independent_agreement",
+    "fake_def_string_exact_independent_agreement",
+    "conditional_indent_exact_independent_agreement",
+    "formfeed_whitespace_exact_independent_agreement",
+    "multiline_header_exact_independent_agreement",
+    "duplicate_after_anchor_exact_independent_agreement",
+    "duplicate_singleline_before_anchor_exact_independent_agreement",
+    "wrong_literal",
+    "call_arguments_not_tuple",
+    "raw_string_unsupported_predicate",
+    "shell_false",
+    "shell_wrapped_true",
+    "shell_conditional_not_literal",
+    "nested_keyword_not_outer",
+    "attribute_owner_different",
+    "private_attribute_not_direct",
+    "public_not_called",
+    "missing_refused",
+    "wrong_anchor_refused",
+    "async_refused",
+    "singleline_refused",
+    "ambiguous_nested_refused",
+    "lambda_argument_unsupported_refused",
+    "source_cap_refused",
+    "standalone_CR_refused",
+    "invalid_UTF8_refused",
+    "AST_node_cap_own_parser_refuses",
+    "token_cap_own_parser_refuses",
+    "actual_owned_synthetic_pair_False",
+    "actual_owned_synthetic_pair_True",
+    "fixed_source_view_bound",
+    "source_view_cap_refuses"
+  ],
+  "staged_failures": [
+    {
+      "variant": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "corrupt_receipt",
+      "rejected": true
+    }
+  ],
+  "reused_E865_reader5_process3_gate10_NOTfresh": true,
+  "reused_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc"
+  },
+  "no_actual_platform_source_parsed_or_human_viewed": true,
+  "no_source_execution_or_target_imports": true,
+  "lambda_argument_context_fails_closed_not_complete_Python_binding_analysis": true,
+  "all_owned_children_ended": true
+}

@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "69e87a3bcd97c8d65a019f057c847e496f6fa4cebe26463d7abf06356de951c0",
+  "writer_sha256": "66c9f05408ae37904c3a5928a3be4f8ca5162bb319dedac847a0d094134ac7ee",
+  "long_table_rows": 2,
+  "numeric_table_cells": 12,
+  "all_invariance_and_enumeration_counts_checked": true
+}

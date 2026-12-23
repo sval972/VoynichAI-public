@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "verifier_sha256": "a3ede2bb49ccece20c649fa0a2f2e7a0af9aef13b18efe90b53c39c1b0b23851",
+  "new_numeric_evidence_entries": 71,
+  "old_table_blocks_unchanged": 3,
+  "new_table_rows_verified": 16,
+  "figure_bars_verified": 21,
+  "copied_old_figure_bytes_unchanged": true,
+  "old_manuscript_sha256": "26514634a9d4d87084b3d9fa8fa3888c37c82cd2470730400a6590b662fae598",
+  "new_manuscript_sha256": "ddf5a1156796ae0560ed5be3afc3e0864dca4a37fab42f92acfeb8426776f527",
+  "prior_unique_hash_checks": 16273,
+  "new_measurements_or_exposure": false,
+  "scope": "prose/artifact evidence checks, no new scientific-test claim",
+  "visual_QA_separate": true
+}

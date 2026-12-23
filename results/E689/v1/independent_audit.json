@@ -1,0 +1,17 @@
+{
+  "all_complete": true,
+  "teacher_questions": 1080000,
+  "defined_teachers": 845424,
+  "undefined_teachers": 234576,
+  "defined_empty_teachers": 48384,
+  "proper_power_targets": 24,
+  "role_questions": 3888,
+  "word_unions": 432,
+  "family_cells": 144,
+  "independently_scanned_shape_queries": 252,
+  "resource_words": 50861,
+  "all_edges_zeros_and_existential_quantifiers_verified": true,
+  "all_null_empty_roles_retained": true,
+  "no_producer_nullable_decoder_shape_or_union_imports": true,
+  "no_global_common_key_or_word_meaning": true
+}

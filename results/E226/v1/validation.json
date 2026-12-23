@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "verifier_sha256": "24a98fae676774ee0259c23c181e0b81070141b7b47d758fe74e04b59d4a615b",
+  "fixtures": 26,
+  "source_interfaces_shared_random_starts_model_specific_frequency_exact": true,
+  "restarts_exact": 128,
+  "shared_qualified_full_proposal_replay": true,
+  "independent_literal_trajectory_scores": 2075,
+  "independent_literal_final_neighbors": 32384,
+  "true_profile_E223_baseline_trials_exact": 64,
+  "independent_model_key_tie_selection_metrics_gates": true,
+  "prior_unique_hash_checks": 18356,
+  "seconds": 448.5013764000032
+}

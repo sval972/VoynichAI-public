@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T06:47:23.420315+00:00",
+  "verifier_sha256": "c91e465debee8b033ffda813d67e2b2ea8e41e7d089ced81cf8d9b23d82a060c",
+  "fixture_tests": 28,
+  "control_outputs": 3648,
+  "metrics": 96,
+  "original_edit_operation_sets": 152,
+  "old_frozen_outputs_identical": 152,
+  "permutation_path_class_histograms_preserved": 3344,
+  "prior_unique_hash_checks": 9748,
+  "new_native_data": false,
+  "model_refitted": false,
+  "exploratory": true
+}

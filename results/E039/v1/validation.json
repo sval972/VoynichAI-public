@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-22T22:24:33.165857+00:00",
+  "prior_unique_hash_checks": 759,
+  "git_blobs": 8,
+  "anchors": 23,
+  "terminal_map_entries": 10,
+  "unchanged_adapted_files": 6,
+  "config_outside_initializer_identical": true,
+  "semantic_judgments_formally_verified": false,
+  "verifier_sha256": "5af3b55df81aa371354724bf56ccda03455964383cb8eb736379df51f054554f"
+}

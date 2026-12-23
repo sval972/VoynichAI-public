@@ -1,0 +1,14 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import numpy as np
+from tools.run_positional_inventory import dump,sha
+from src.imaging.affine_frame_registration import prepare_pair,evaluate,apply,resized_frame_matrix,original_frame_matrix
+def run_pair(source,target,frames,out):
+    bundle=prepare_pair(source,target);candidate=out/'fitted_candidate.npz';np.savez_compressed(candidate,**bundle);dump(out/'fit_before_checks.json',dict(frozen_utc=datetime.now(timezone.utc).isoformat(),candidate_path=candidate.as_posix(),sha256=sha(candidate),geometric_check_and_secondary_metrics_not_yet_evaluated=True,fit_uses_even_grid_cells_only=True));metrics,residual=evaluate(bundle);np.save(out/'all_pair_residuals.npy',residual);valid=bundle['matrix'].shape==(2,3) and np.isfinite(bundle['matrix']).all();ci=bundle['check_indices'];n=len(bundle['matched_source']);comparison=dict(status='UNKNOWN',cyclic_offset=1,pair_order='source_query_index_ascending',mismatch_check_median_pixels=None,mismatch_check_p95_pixels=None,paired_median_gap_pixels=None,dimension_baseline_check_median_pixels=None,dimension_baseline_check_p95_pixels=None);original=None
+    if valid:
+        original=original_frame_matrix(bundle['matrix'],frames[0]['original_size'],frames[0]['working_size'],frames[1]['original_size'],frames[1]['working_size']);base=np.linalg.inv(resized_frame_matrix(frames[1]['working_size'],frames[0]['working_size']))[:2];base_errors=np.sqrt(np.sum((apply(base,bundle['matched_source'])-bundle['matched_target'])**2,axis=1));np.save(out/'dimension_baseline_pair_residuals.npy',base_errors)
+        if n>=2:
+            wrong=np.roll(bundle['matched_target'],-1,axis=0);errors=np.sqrt(np.sum((apply(bundle['matrix'],bundle['matched_source'])-wrong)**2,axis=1));np.save(out/'cyclic_mismatch_pair_residuals.npy',errors)
+            if len(ci):comparison.update(status='EVALUATED',mismatch_check_median_pixels=float(np.median(errors[ci])),mismatch_check_p95_pixels=float(np.quantile(errors[ci],.95)),paired_median_gap_pixels=float(np.median(errors[ci]))-metrics['check_median_pixels'],dimension_baseline_check_median_pixels=float(np.median(base_errors[ci])),dimension_baseline_check_p95_pixels=float(np.quantile(base_errors[ci],.95)))
+    gap=comparison['paired_median_gap_pixels'];accepted=metrics['status']=='ACCEPT_FIXED_AFFINE' and gap is not None and gap>=20;dump(out/'metrics.json',dict(**metrics,comparison=comparison,N2='PASS_FIXED_GEOMETRY_AND_PAIR_GAP' if accepted else 'FAIL_OR_UNKNOWN',registered_prediction_met=accepted));dump(out/'original_frame_candidate.json',dict(working_affine_matrix=None if not valid else bundle['matrix'].tolist(),original_source_to_target_affine_matrix=None if original is None else original.tolist(),candidate_geometry_accepted=accepted,not_local_uncertainty_physical_ink_or_language_truth=True))
+    return dict(accepted=accepted,metrics=metrics,comparison=comparison)

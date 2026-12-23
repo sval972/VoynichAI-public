@@ -1,0 +1,625 @@
+{
+  "utc": "2026-10-21T06:55:15.853949+00:00",
+  "status": "PASS",
+  "pure_cases": [
+    {
+      "name": "HTTPS",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "HTTP_abstract",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "uppercase_context",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "context_NBSP",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "textblocks",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "canonical_JSON",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "content_ignores_nontext",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "split_URL",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "first_order",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "aliases",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "closed_only",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "closed_then_new",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "closed_alias",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "no_key",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "wrong_year",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "no_H",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "no_contest",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "unknown_hyphen",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_HTTPS_upper",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_host_upper",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_subdomain",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_credentials",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_port",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_query",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_empty_query",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_fragment",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_percent",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_entity",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_double_slash",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_leading_zero",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_13digits",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_no_ID",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_letter_ID",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_bad_path",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "URL_trailing_period",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_A",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_0",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix__",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_:",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_/",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_@",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_?",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_&",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_#",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_=",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_.",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "bad_prefix_-",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "trailing_0",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_1",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_2",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_3",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_4",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_5",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_6",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_7",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_8",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_9",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_10",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_11",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_12",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_13",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_14",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "trailing_15",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "Unicode_prefix_allowed",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "context_before_exact",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "context_left_512",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "context_left_513",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "context_right_512",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "context_right_513",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "window_edge_unread",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "true_EOF_8000",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "empty",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "raised",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "32occurrences",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "33occurrences",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "8IDs",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "9IDs",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "bool_index",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "int_raised",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "wrong_call",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "naive",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "nonUTC",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "reverse",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "surrogate",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "nonfinite",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "rawcap",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "nonstrkey",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "depth_15",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "depth_16",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "node_cap",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "nodes_below",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    }
+  ],
+  "fresh_full_final_entries": [
+    {
+      "name": "HTTPS",
+      "final": "results/E938/v1/qualification/fresh_0_final.json",
+      "P1": "RELATED_LITERAL_LOCATOR_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "HTTP_abstract",
+      "final": "results/E938/v1/qualification/fresh_1_final.json",
+      "P1": "RELATED_LITERAL_LOCATOR_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "textblocks",
+      "final": "results/E938/v1/qualification/fresh_2_final.json",
+      "P1": "RELATED_LITERAL_LOCATOR_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "canonical_JSON",
+      "final": "results/E938/v1/qualification/fresh_3_final.json",
+      "P1": "RELATED_LITERAL_LOCATOR_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "content_ignores_nontext",
+      "final": "results/E938/v1/qualification/fresh_4_final.json",
+      "P1": "NO_QUALIFYING_LITERAL_IN_WINDOW",
+      "prediction_pass": false
+    },
+    {
+      "name": "first_order",
+      "final": "results/E938/v1/qualification/fresh_5_final.json",
+      "P1": "RELATED_LITERAL_LOCATOR_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "aliases",
+      "final": "results/E938/v1/qualification/fresh_6_final.json",
+      "P1": "RELATED_LITERAL_LOCATOR_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "closed_only",
+      "final": "results/E938/v1/qualification/fresh_7_final.json",
+      "P1": "NO_QUALIFYING_LITERAL_IN_WINDOW",
+      "prediction_pass": false
+    },
+    {
+      "name": "closed_then_new",
+      "final": "results/E938/v1/qualification/fresh_8_final.json",
+      "P1": "RELATED_LITERAL_LOCATOR_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "no_key",
+      "final": "results/E938/v1/qualification/fresh_9_final.json",
+      "P1": "NO_QUALIFYING_LITERAL_IN_WINDOW",
+      "prediction_pass": false
+    },
+    {
+      "name": "wrong_year",
+      "final": "results/E938/v1/qualification/fresh_10_final.json",
+      "P1": "NO_QUALIFYING_LITERAL_IN_WINDOW",
+      "prediction_pass": false
+    },
+    {
+      "name": "window_edge_unread",
+      "final": "results/E938/v1/qualification/fresh_11_final.json",
+      "P1": "NO_QUALIFYING_LITERAL_IN_WINDOW",
+      "prediction_pass": false
+    },
+    {
+      "name": "true_EOF_8000",
+      "final": "results/E938/v1/qualification/fresh_12_final.json",
+      "P1": "RELATED_LITERAL_LOCATOR_ONLY",
+      "prediction_pass": true
+    },
+    {
+      "name": "empty",
+      "final": "results/E938/v1/qualification/fresh_13_final.json",
+      "P1": "NO_QUALIFYING_LITERAL_IN_WINDOW",
+      "prediction_pass": false
+    },
+    {
+      "name": "raised",
+      "final": "results/E938/v1/qualification/fresh_14_final.json",
+      "P1": "NOT_READY_TOOL_EXCEPTION",
+      "prediction_pass": null
+    },
+    {
+      "name": "bool_index",
+      "final": "results/E938/v1/qualification/fresh_15_final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "name": "wrong_call",
+      "final": "results/E938/v1/qualification/fresh_16_final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    },
+    {
+      "name": "reverse",
+      "final": "results/E938/v1/qualification/fresh_17_final.json",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction_pass": null
+    }
+  ],
+  "strict_raw_refusals": [
+    {
+      "name": "duplicate",
+      "final": "results/E938/v1/qualification/strict_duplicate_final.json"
+    },
+    {
+      "name": "nonfinite",
+      "final": "results/E938/v1/qualification/strict_nonfinite_final.json"
+    },
+    {
+      "name": "UTF8",
+      "final": "results/E938/v1/qualification/strict_UTF8_final.json"
+    },
+    {
+      "name": "surrogate",
+      "final": "results/E938/v1/qualification/strict_surrogate_final.json"
+    }
+  ],
+  "real_actor_partial_controls": [
+    {
+      "role": "A",
+      "kind": "failure",
+      "final": "results/E938/v1/qualification/control_A_failure_final.json"
+    },
+    {
+      "role": "A",
+      "kind": "missing",
+      "final": "results/E938/v1/qualification/control_A_missing_final.json"
+    },
+    {
+      "role": "A",
+      "kind": "deadline",
+      "final": "results/E938/v1/qualification/control_A_deadline_final.json"
+    },
+    {
+      "role": "B",
+      "kind": "failure",
+      "final": "results/E938/v1/qualification/control_B_failure_final.json"
+    },
+    {
+      "role": "B",
+      "kind": "missing",
+      "final": "results/E938/v1/qualification/control_B_missing_final.json"
+    },
+    {
+      "role": "B",
+      "kind": "deadline",
+      "final": "results/E938/v1/qualification/control_B_deadline_final.json"
+    }
+  ],
+  "missing_raw_control_final": "results/E938/v1/qualification/absent_final.json",
+  "all_owned_children_ended": true,
+  "no_actual_query_or_source_request": true,
+  "owned_only": true
+}

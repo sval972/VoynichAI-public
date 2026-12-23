@@ -1,0 +1,16 @@
+{
+  "independent_segment_audit": true,
+  "outcome": "COUNT_FREE_STATE_SUPPORTED",
+  "line_identities": 2257,
+  "local_factor_entries": 399792,
+  "cut_marginals": 99948,
+  "complete_mask_densities": 4514,
+  "same_k_postfreeze_controls": 2257,
+  "bootstrap_draws": 4000,
+  "max_line_bits_difference": 2.042810365310288e-13,
+  "max_marginal_difference": 1.7053025658242404e-13,
+  "max_same_k_log_probability_difference": 1.7053025658242404e-13,
+  "seconds": 39.309866399969906,
+  "held_count_input_to_predictions": false,
+  "new_raw_source": false
+}

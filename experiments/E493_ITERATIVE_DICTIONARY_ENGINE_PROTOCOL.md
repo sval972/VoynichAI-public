@@ -1,0 +1,7 @@
+# E493 — Iterative dictionary engine qualification for larger constraint sets
+
+Promote E492's frozen explicit-stack reference through a typed production adapter. This ancestry is explicit: calling it a second independent algorithm would be wrong. Model, ordering and conservative caps unchanged. Prior recursive/iterative tools and results intact.
+
+Use all twelve E491 source-free toy inputs, compare complete sets with independent exhaustive injective codebooks. Run exact result conformance to all twelve E492 known cases as already-exposed regression evidence, not fresh validation. P1 exact keys/status/counters and conservative caps; P2 one synthetic deep case of repeated identical opaque-unit words exceeds current Python recursion limit by500 and completes with one multi-letter expansion. Record the original recursive engine's RecursionError if it occurs, or UNKNOWN if it does not; never change recursion limit. Stress count frozen before outcomes, <=5000. This is stack-depth qualification, not a model-accuracy benchmark or novel decipherment.
+
+Thirteen inherited/added meaningful fixtures plus the inherited test class discovered by unittest if imported; record actual discovery count. Freeze outputs before independent finite-set and stress mathematical audit. No new natural text, native/protected data, images, cloud, training or corpus change. Known cases already frozen/exposed. Expected CPU under1minute/<5MBdisk, storageguard. Plain-language report. Next separately register larger fixed known word constraints using the qualified iterative engine.

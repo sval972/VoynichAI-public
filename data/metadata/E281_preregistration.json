@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-05T00:15:52.589551+00:00",
+  "protocol": "experiments/E281_shared_lexicon_qualification_protocol.md",
+  "sha256": "567c3fc180eb2d7143229f4916b9a6d2dff810a6a92098459c3f897088854e36",
+  "code": {
+    "src/statistics/shared_lexicon_wildcard.py": "da5894bd72a1e950baf3a2ac6dbc3bce953f858de6d82f5f362733b786fd8484",
+    "tests/test_shared_lexicon_wildcard.py": "3e4b0764cd8d9f7ebd90939c646b05e31dc8fd7bd7fa71788b3ec7608927b28d",
+    "tools/E281_control_spec.py": "3a2d9e6ea69b8d07b328d7d8d5062cbb24c839fe37ec240f4822291765f42ed6",
+    "tools/run_E281_shared_lexicon_qualification.py": "670457d49adbebb684ce471e19846227f66440cab8f46bfdb0851ff884883813",
+    "tools/register_E281_shared_lexicon_qualification.py": "a1e6dee77834887ee31463b94786a9dbaa826478f036bbae0fce711b8e409113"
+  },
+  "inputs": {
+    "src/statistics/wildcard_abbreviation_channel.py": "6deb5148d9893a7fac1de9e4ca218fccb4d7bc8901d263bc02e5b8113c99168b",
+    "src/statistics/latent_abbreviation_channel.py": "c9ee629c102e77eb0020575b9d4a6dd522a20f9dc2b1276c7b57bfd0b72d8d14",
+    "src/statistics/opportunity_abbreviation_channel.py": "60291fe411812ec114e73b35a787d88ba525e63cde97a7a8823bff7c144e4037",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E280/report_artifact_manifest.json": "f7dd6e31b10b922480e8822a0360ec8eeeaf4d3802f8c4152a92982bacbf2ef1",
+    "results/E279/report_artifact_manifest.json": "1113bccc2846ed6db32cae80c2e06b5407d092dc3de6a5391e10f0e23d05b962"
+  },
+  "before_tests_or_new_outcomes": true,
+  "source_free_only": true,
+  "no_native_or_historical_reads": true,
+  "EM_updates": 60,
+  "maximum_consumption": 2
+}

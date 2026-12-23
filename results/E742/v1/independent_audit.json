@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-16T18:55:52.623354+00:00",
+  "all_complete": true,
+  "inherited_claims": 1204,
+  "new_claims": 47,
+  "total_claims": 1251,
+  "new_display_instances": 49,
+  "common_population_case_joins": 526,
+  "plot_points_checked": 6,
+  "SVG_bar_heights_independently_checked": 6,
+  "local_links_checked": 1300,
+  "inherited_ledger_table_prefix_and_displays_unchanged": true,
+  "all_new_frozen_sources_and_contexts_checked": true,
+  "original_v014_preserved": true,
+  "no_new_experiment": true,
+  "no_protected_corpus_open": true,
+  "external_review": false,
+  "novelty_or_decipherment_claim": false,
+  "fresh_all_historical_source_byte_check": false,
+  "v1_identifier_coercion_failure_preserved": true
+}

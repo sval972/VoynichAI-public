@@ -1,0 +1,35 @@
+# Recognizable historical objects, insufficient whole scenes on the two manuscript sides
+
+**Close the two-sign comparison before object grading.** A blind reader recognized the fish at Pisces 29 and the large snakes at Scorpio 12 and 30 when the historical contours were preserved. The layout reader also located 26 additional stations on f73v. But removing writing and organizing clues without cutting informative outlines proved harder than locating the stations. The independent leakage reader accepted **zero of 12** masked candidates as a complete scene. Even if all twelve had passed, the two sides could not have selected a sign over its foil on any of the five frozen object categories.
+
+## Historical pictures at the new resolution
+
+We kept Aries/Pisces and Sagittarius/Scorpio from the earlier selection. All 30 numbered woodcuts per sign from the Munich copy of the 1488 *Astrolabium planum* contributed. Each whole vignette was rendered at 64 × 64 grayscale pixels with contour-preserving resampling. We removed the chart rim, withheld legends and degree numbers, and covered lettering embedded in one signboard. The native candidate apertures span 135–171 by 156–205 original pixels before padding. The test conservatively matches the available pixel footprint. Stroke width, medium and lost ink still differ. The failed 9 × 10 median-tile experiment retains its own result. Pre-observation rules · [Munich print](https://www.digitale-sammlungen.de/en/view/bsb00026866)
+
+One isolated AI observer received four shuffled boards with random numeric handles and an open-ended description task. The source, signs, degrees, hypotheses and key were withheld by instruction. The observer had no earlier conversation history. It returned **40 clear, 72 partial and eight unknown** readings. Aries 12 and Scorpio 8 were recognized as birds. Pisces 6 also has a bird, so recognition alone cannot identify a sign. The clear fish at Pisces 29 and snakes at Scorpio 12 and 30 agreed with the larger originals. Aries 8 remained a possible crossbow or tool, Sagittarius 2 a possible bow or frame, and Sagittarius 9 leaves or flames. Real negatives included a human head at Scorpio 10 and a generic standing figure at Aries 17. Genuine partial or obscure cases included forms hidden behind the Pisces 8 tub and the ambiguous hanging forms at Scorpio 23. The additional reporting mask on Sagittarius 29 caused an abstention and is separately identifiable. We kept the first 120 observations. One confident extra bird description at Pisces 16 lacks a secure source identification and remains uncertain. This is a one-observer visibility exercise. Original observations · Historical crop key
+
+The early Vatican wheel and later copies agree on the bird at Scorpio 8, the snake at Scorpio 30 and fire at Sagittarius 9. At Sagittarius 1, the early cranes give way to humans in the print. The cart that the reader clearly described at Sagittarius 16 has a road in the earlier description. The musical instrument at Scorpio 4 has no such identification in the early text. Heidelberg follows the late printed tradition. The early sequence we checked supplies no corresponding Aries/Pisces pair. These distinctions limit which source could support a prediction, even if the print scene is clear. [Vatican Scorpio wheel](https://digi.vatlib.it/view/MSS_Reg.lat.1283.pt.A/0024) · [Sagittarius wheel](https://digi.vatlib.it/view/MSS_Reg.lat.1283.pt.A/0026) · [Original source and dependence audit](ZODIAC_DEGREE_PICTURE_VISIBILITY.md)
+
+## Full-side geometry and leakage
+
+| Single eligible side | Localized stations | Sent for leakage check | Unsent | Whole scene passed |
+|---|---:|---:|---:|---:|
+| f71r, 1,400 × 1,886 | 15 (10 outer, 5 inner) | 10 (7 outer, 3 inner) | 5 | 0 |
+| f73v, 1,400 × 1,751 | 30 (4 upper, 16 outer, 10 inner) | 2 (both upper) | 28 | 0 |
+
+A separate layout reader inspected only the two eligible Yale sides, covering the central emblem, modern marks, writing, nearby uncertain ink and surrounding page structure. It assigned no object identities and exported only masked, neutrally padded crops. The per-station coordinates, omitted polygons, source hashes and crop digests are retained. Independent numerical replay checked 267,482 retained pixels against the originals. A third reader inspected only the shuffled opaque crops. It found no identifiable page organization; six crops retained possible glyph-like ink. All twelve contained clipped contours. A local visible feature cannot certify absence elsewhere in its station. The project records 45 physical stations, zero complete negative judgments and zero native object classifications. Masks and provenance · First leakage judgments
+
+## What even perfect classification could decide
+
+For a single category let a historical sign admit L to H occupied degrees. With n complete native stations and k positives, the possible full count is k through k+30−n. The two accounts remain compatible whenever their intervals intersect. For guaranteed separation of a more frequent target from its foil, at most L(target)−H(foil)−1 native stations may be missing. A negative result can refute a known minimum L only with at most L−1 missing. A positive can exceed a possible maximum H only with at least H+1 observed hits.
+
+Partial, unknown and independently unverified historical pictures can each supply the contested category to the rival. The table grants even the clear negatives the benefit of perfect specificity; further clipping uncertainty widens the possible counts. The ranges count degree slots, not impressions or objects within a single slot.
+
+| Historical sign | Bow or crossbow | Fish | Fire | Snake | Bird |
+|---|---:|---:|---:|---:|---:|
+| Aries | 0–24 | 0–24 | 0–24 | 0–24 | 1–25 |
+| Pisces | 0–24 | 1–25 | 0–24 | 0–24 | 1–25 |
+| Sagittarius | 0–20 | 0–20 | 0–20 | 0–20 | 0–20 |
+| Scorpio | 0–13 | 0–13 | 0–13 | 2–15 | 1–14 |
+
+No category has L(target) above H(foil), even with zero missing native slots. We also checked the more permissive question of whether *any* favorable native count could fit one range and miss its rival. Favoring Aries over Pisces would require **30/30** observable stations and zero fish (zero missing). Favoring Pisces over Aries would require at least **25/30** and 25 fish (at most five missing). Favoring Sagittarius over Scorpio first becomes arithmetically possible at **14/30** (at most 16 missing), for example 14 fire-positive stations. That extreme count has no affirmative historical forecast behind it. No single-category count favors Scorpio alone under these intervals. An absence of snakes could only refute the two-slot Scorpio minimum with at most one missing. On the actual pre-QC ceilings of ten and two stations respectively, every possible single-category count is compatible with both alternatives. The QA result tightens both usable counts to zero. This closes the specified comparison on the current masks. No caption owner or word reading follows. All integer checks and coverage bounds

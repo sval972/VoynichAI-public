@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "time": "2026-09-19T23:53:43.396796+00:00",
+  "result_sha256": "c72501b4c6546e34178c866237e7fea476538df1f774f75fab1ce8a25977d023",
+  "verification_script_sha256": "9f7d2c31daeb5ccb9b775804ecc7debf9da1f5c35003bef8a0c53faeac130437",
+  "pair_laws": 247528,
+  "distinct_cell_pair_laws_summed": 237676,
+  "configurations_scopes": 24,
+  "checks": [
+    "All prior and failed-v1 preservation hashes",
+    "Every pair law from independent frequency counts and full DP distances",
+    "Exact rational group/aggregate expectations and support identities",
+    "Observed counts and original weights identical to E022",
+    "Same-cell occurrence exclusion, attainable observations, metric support upper bound",
+    "All IT duplicate policies exact"
+  ],
+  "elapsed_seconds": 15.983299299958162,
+  "test_output_sha256": "2ce3cea7ddc1c7e85b128706f517e4a40b4c5fed9dde1a0b469407278286f31f"
+}

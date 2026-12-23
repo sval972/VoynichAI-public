@@ -1,0 +1,30 @@
+{
+  "experiment": "E164",
+  "frozen_utc": "2026-10-03T07:15:40.058874+00:00",
+  "protocol": "experiments/E164_singleton_protocol_v1.md",
+  "sha256": "10004cd0ea24c8d4efadf06da9612ebe88583e8209a9ba82f80588463a8e8e11",
+  "inputs": {
+    "results/E163/v1/score_blocks.npz": "c1a2e175ce68216f2dbfb4342457124757a4764eec831ea4e9d65c39f5b72fb4",
+    "results/E163/v1/score_manifest.json": "89a5cac575cc0f419822054a4f24eee6ce218c90034a1392c406d60eb7675cab",
+    "results/E163/v1/outputs.jsonl": "7c5d1c9b5251094ad7e3332ec908f5b6f3382a79e71c20ff148a6cc5eaeeca9c",
+    "results/E163/v1/summary.json": "a24a4ae6725c9bbe0895e58c19f153e856619b28cd06b7f0735ad5753031ae02",
+    "results/E163/v1/validation.json": "72ac8186b418bb65d81bec8e0a59b33d808b2d2d70d5da8e16b983a7dcf0fdb5",
+    "data/metadata/E163_preregistration.json": "b38303791140e75d4751aa4736c299b10c7329e2dc39ef1d0f124bbed7533ead",
+    "results/E163/report_artifact_manifest.json": "9531c1f965a3768e2cf35b471aa34a827c047eaa6f06172d1804a9965d38629c"
+  },
+  "code": {
+    "src/imaging/singleton_ctc.py": "51a35d20a3f67124efa84531a0160a1eac6b27f29bac2a2f3edb4eed841201da",
+    "tests/test_singleton_ctc.py": "66ae26fc4303959cbf569cb990a1e2c30ba71349dff9f13d81e70836556adad4",
+    "src/imaging/null_posterior_diagnosis.py": "c9416e4e5d9fd114b08d194b47a791603b7776a053189c03024f96d8cec15a31",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "tools/run_E164_singleton.py": "f429c7c196c1bb663e69bf4943a0e8e4e8eef2475b0df378538a0de81c78e003"
+  },
+  "planned_matrices": 512,
+  "planned_singleton_ratios": 14848,
+  "wall_cap_seconds": 180,
+  "primary": "At least one paired_varied matrix with every frame argmax blank has positive singleton maximum logratio.",
+  "secondary": "Every nonempty one-label paired_varied E163beam has positive corresponding singleton ratio, nonvacuously.",
+  "prior_unique_hash_checks": 10496,
+  "model_updates": 0,
+  "CAL_FINAL_author_test_native_exposed": false
+}

@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "seconds": 1.8649850999936461,
+  "configurations": [
+    {
+      "configuration": "ZL_EVA",
+      "eligible_lines": 307,
+      "occurrences": 2022,
+      "variable_occurrences": 175,
+      "ready": true
+    },
+    {
+      "configuration": "ZL_STA",
+      "eligible_lines": 307,
+      "occurrences": 2022,
+      "variable_occurrences": 175,
+      "ready": true
+    },
+    {
+      "configuration": "IT_EVA",
+      "eligible_lines": 702,
+      "occurrences": 5130,
+      "variable_occurrences": 673,
+      "ready": true
+    },
+    {
+      "configuration": "IT_STA",
+      "eligible_lines": 702,
+      "occurrences": 5130,
+      "variable_occurrences": 673,
+      "ready": true
+    }
+  ],
+  "occurrences": 14304,
+  "shared_qualified_page_filter_and_unit_mapper": true,
+  "independent_feature_counts_and_recurrence": true,
+  "validation_roles_unchanged": true,
+  "excluded_f57_no_body_feature_parse": true,
+  "no_final_or_provider_test": true,
+  "utc": "2026-10-26T22:00:15.323204+00:00",
+  "auditor_sha256": "77c041d749c18ed965dde1223c5d41a09aa563b92d6149f7da601e3cdef19166"
+}

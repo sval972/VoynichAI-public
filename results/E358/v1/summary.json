@@ -1,0 +1,248 @@
+[
+  {
+    "threshold": 100,
+    "connectivity": 8,
+    "global_filtered_count": 23,
+    "majority_owned_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "unowned_filtered_count": 0,
+    "boundary_checks": {
+      "key_q": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      },
+      "key_y": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      }
+    }
+  },
+  {
+    "threshold": 100,
+    "connectivity": 4,
+    "global_filtered_count": 24,
+    "majority_owned_counts": [
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "unowned_filtered_count": 0,
+    "boundary_checks": {
+      "key_q": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      },
+      "key_y": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      }
+    }
+  },
+  {
+    "threshold": 130,
+    "connectivity": 8,
+    "global_filtered_count": 23,
+    "majority_owned_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "unowned_filtered_count": 0,
+    "boundary_checks": {
+      "key_q": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      },
+      "key_y": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      }
+    }
+  },
+  {
+    "threshold": 130,
+    "connectivity": 4,
+    "global_filtered_count": 23,
+    "majority_owned_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "unowned_filtered_count": 0,
+    "boundary_checks": {
+      "key_q": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      },
+      "key_y": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      }
+    }
+  },
+  {
+    "threshold": 160,
+    "connectivity": 8,
+    "global_filtered_count": 23,
+    "majority_owned_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "unowned_filtered_count": 0,
+    "boundary_checks": {
+      "key_q": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      },
+      "key_y": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      }
+    }
+  },
+  {
+    "threshold": 160,
+    "connectivity": 4,
+    "global_filtered_count": 23,
+    "majority_owned_counts": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "unowned_filtered_count": 0,
+    "boundary_checks": {
+      "key_q": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      },
+      "key_y": {
+        "fragments": 1,
+        "all_owned_by_expected_neighbor": true
+      }
+    }
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-14T07:16:58.143325+00:00",
+  "bindings": {
+    "experiments/E531_IMAGE_ARCHIVE_TRANSFER_PROBE_PROTOCOL.md": "2741e17d27dccc76254a6290653a47f253dd870b57d790ef7f84a37e0351081e",
+    "tools/register_E531_probe.py": "8bface67682e3631f02480be3a7efac9695f364553ff99ca95daed568faf7eae",
+    "tools/run_E531_probe.py": "3b6d6f4525a2e73742cfd81d78d00b4b00036c67fde59508236bb91ad0cb9015",
+    "tools/verify_E531_probe.py": "914d0161d8eb740ced33ef5b4f61da49fc8918893466198dcce00a1dff7b6450",
+    "literature/raw/LR060/zenodo_record_18827108.json": "709425243cca8697cfabee6e6781b8772ea7ff110d99da548abd9d1bd0d2b518",
+    "results/E530/retention_validation.json": "a837f494c5e54e8174f72b2e480fe92eb52b8683ab6c73040756610d37803e1e",
+    "results/E530/v2/frozen_first_future_raster_candidate.json": "607edbd3443a3c8ab4d18fb1bdeac67308d4baf0c9617ea7778ea8cfb611929b",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "tests/test_E464_capped_metadata.py": "04163b7ffa20dc5cfc8e87be59fa2734fb242a2c4f494acb53136f54b7248eac",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "file": {
+    "id": "beed927a-8d28-475e-91e1-8b8f089c7a0a",
+    "key": "archetype-voynich-palaeography-images.tar.gz",
+    "size": 1900695910,
+    "checksum": "md5:58dd223e0684f2144c20212effcf0f13",
+    "links": {
+      "self": "https://zenodo.org/api/records/18827108/files/archetype-voynich-palaeography-images.tar.gz/content"
+    }
+  },
+  "range_start": 0,
+  "range_end": 1048575,
+  "expected_probe_bytes": 1048576,
+  "maximum_seconds": 120,
+  "no_image_decode": true
+}

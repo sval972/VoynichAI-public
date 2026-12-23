@@ -1,0 +1,14 @@
+{
+  "matrices": 1088,
+  "original_scalar_gate_failures": 5,
+  "maximum_emission_difference": 4.3927848025759886e-09,
+  "matrices_with_frame_argmax_changes": 0,
+  "matrices_with_greedy_changes": 0,
+  "original_vector_greedy_outputs_reproduced": 1088,
+  "decimal_selected_cases": 4,
+  "all_precision_predictions_pass": true,
+  "original_E177_gate_changed": false,
+  "E177_original_validation_pass_exists": false,
+  "weights_features_outputs_changed": false,
+  "held_out_text_parsed": false
+}

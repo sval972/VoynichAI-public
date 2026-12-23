@@ -1,0 +1,26 @@
+{
+  "experiment": "E079",
+  "frozen_utc": "2026-09-25T00:37:20.719335+00:00",
+  "protocol": "experiments/E079_context_order_protocol_v1.md",
+  "sha256": "6766442c1f4882a3f37fca459e4d0099aa395fd90c461ca5108a367df4dba45a",
+  "prior_seal": "results/E078/report_artifact_manifest.json",
+  "prior_seal_sha256": "85e287e14a5d9ef2c6e81307dc4db11a5d647250e69b6f6a919402f339ec4dfc",
+  "input_hashes": {
+    "src/models/known_key_context.py": "3bce7848ff200b66aea377304c21bf1ff8ea0ec1aa3e97f290f2d45f62b3ca62",
+    "results/E076/v1/selected_keys.json": "f0f9a2e8509f52e33d5b465044d9b6ad032e5f1f3149d218c49cf7daf6cf686e",
+    "results/E076/v1/evaluation_keys.json": "1c0c11db0fe1f39621dd33fe5a7fada8280f8d990a9b2a672e590dfb492a6b1d",
+    "results/E078/v1/dictionaries.json": "b672a8f75e404bbcc2e1e96c79df18e41ad535f0aa57b7b17fdc16e74376ea96",
+    "results/E078/v1/fitting_AR_LETTERS.jsonl.gz": "0cb10cab556c83be79c8b3399b426c0dd87a1906b4516eb1b10aac5c2e9c0308",
+    "results/E055/v1/Arabic_NUM_tokens.jsonl.gz": "b8d38c38ab77315fe73a91ebdcbcf612f11ed2cb9e82e56583037e16d0b518fe",
+    "results/E055/v1/Arabic_DEU_tokens.jsonl.gz": "b0fd7f80c0de30633f256337eec8a0b80751a65e5722dce2a41cbd09702ed234",
+    "results/E078/v1/fitting_EN_LETTERS.jsonl.gz": "294e873895fac28a5443120d819ee63ea2af7f2d907265c0b57c72875361f6e8",
+    "results/E055/v1/English_NUM_tokens.jsonl.gz": "690ba8662327dc6a5132a474ee40d3917222df3182824ad891a5e6c1b4ce09cc",
+    "results/E055/v1/English_DEU_tokens.jsonl.gz": "274ea73b5fea634b3d83e17cf4e819286b1c2d7800a1578baa6650dbfea4c030",
+    "results/E078/v1/fitting_HE_FINAL.jsonl.gz": "accb2458b362de73034a5e0d729d4725ab83b746f84372a764f1cdbd661b7412",
+    "results/E055/v1/Hebrew_NUM_tokens.jsonl.gz": "5cabf4ad190e8d5849b45f6bbb35ac4dcb1c0a3cc3f34385e555018ea2e7a446",
+    "results/E055/v1/Hebrew_DEU_tokens.jsonl.gz": "56e1c7b55da65cc6ed7cc169c8cc818cce2e736e8cf9d49f69135e7e063f7fd9",
+    "results/E078/v1/fitting_LA_EXPANDED.jsonl.gz": "c6a63d0a89f51a533a421fda145e063768ede0c494253c1fd55cdf06b0ea044c",
+    "results/E055/v1/Latin_NUM_tokens.jsonl.gz": "d5e5e16161f2624520000fdc6afd6ed3e4d2407921baca1fc5131888dcf06bae",
+    "results/E055/v1/Latin_DEU_tokens.jsonl.gz": "01b995746fb96f8d2c9f559abf1d143b12c76f3a089fc958bed6ef7a640be90e"
+  }
+}

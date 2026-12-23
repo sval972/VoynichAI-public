@@ -1,0 +1,15 @@
+# Three page comparisons at most
+
+18 December 2026. Could a set of inscriptions identify which of two pages supplied a passage? **Park both nominal designs.** With any P0/P1 the maximum is **3** disjoint sheet pairs. With an eligible P0/P1 the maximum is also **3**. These are alternative ceilings. Even three unanimous independent fair signs have a one-sided probability of 1/8. Five are needed to reach .05. Equal maxima need not use the same sheets. No target was scored.
+
+## Necessary conditions
+
+Followed the decision at e563bec2be after [the published outer bound](LOCALITY_LINES_AND_INSCRIPTIONS.md). For each positive development panel with one definite A/B, hand and section, omit the combined foldout. Union flags within physical side and that exact cell only. Never pool recto with verso. Require in **each** reading IT and ZL an L-class record and a separate P0/P1 record, enforcing eligible on the latter only in the strict variant. These are disjoint builder roles. No shared line, common position, same numbered subpanel, text agreement, line veto or minimum length required. Multiple records do not add votes. This can only overstate opportunity for the proposed test. It does not establish independent physical inscription placement, exchangeability or permission.
+
+Compute one set of qualifying cells per sheet. Assign each such sheet to one available cell. Pair arbitrarily within each cell, leaving one unused if odd. Conversely any feasible matching induces such an assignment by choosing a common cell for each edge and assigning unused sheets arbitrarily. Maximum pairs therefore equal half the represented sheet count less half the minimum number of odd cells. Toggle cell parity once per sheet and minimize the terminal popcount. Independently exhaust all assignments and sum integer halves within cells. Check both maxima before publishing either.
+
+## Execution record
+
+Local code frozen at a75ce18eb8. Manifest SHA-256 `f79186052ef6303dc363bda2b907d300632d6ab1c6f3b070fc283aab165d6eb5`. [Synthetic checks](../tools/inscription_scope/test_matching.py) passed direct matching on 1,716 small graphs, separated faces/cells and denied SQL. Isolated fixtures passed success plus replay refusal, identity drift, sidecar, writer lock, wrong object, incomplete roster and malformed final role. No synthetic failure was used to alter the rule.
+
+Separate entry, never rerun. Clean owner preflight checked unused names, disk, runtime, file attributes and writer exclusion. Only the two metadata objects and immutable December snapshot under the [existing trust limits](../experiments/LOCALITY_STRUCTURAL_LAUNCH.md). Exact schema and binary source/page index plans, exact panel/group/split, query-only, writer exclusion through close and identity rechecks. SQL returned role and eligibility only. No JSON field, text, transcriber, mask, old attempt or key export. SQLite necessarily handles physical storage pages internally. The accepted file identity and builder/index coverage remain assumptions. One successful guarded run, clean exit and exact completion markers, only the two integers above. No release or change to earlier holds.

@@ -1,0 +1,27 @@
+{
+  "created_utc": "2026-10-15T07:36:21.767494+00:00",
+  "before_source_free_table_solver": true,
+  "bindings": {
+    "experiments/E618_FINITE_SUPPORT_TABLE_QUALIFICATION_PROTOCOL.md": "e305fb2dd9081068dc0e6e28fb07906dac44c1da7d11b51d6a65f1e73575c999",
+    "src/statistics/finite_support_table_decision.py": "aeab43d70ef8836744908217f806e59d7455b38aec1ff39933cb0713f4f1802f",
+    "tests/test_finite_support_table_decision.py": "f13d7feb07255bf0c888ddd70d7d2b9fdccf47357787691b4705fdd807bd3087",
+    "results/E617/retention_validation.json": "9d9a12da7aac72f23310f6f1b8a5d857a09c15c671aa0cf6c6288f76d6ae4959",
+    "tools/freeze_E618_table_solver.py": "1121904632ca9fbf4cb22f2c8a0d98d142c5e8d9bc812fef301a2f5157c7ef02",
+    "tools/prepare_E618_table_solver.py": "406596a7be3a80047b5e7d9392614d3f092852f58e7e521d9ffda11541684c09",
+    "tools/register_E618_table_solver.py": "8a66cefba39c08b6efbe14f1ca648633978e851f3e5fd27b692617adb1ee43bf",
+    "tools/run_E618_table_solver.py": "7d8c781ee0e279f8d6181bcc84c38b1e58452acc69d3b6216b725f40c1f3e262",
+    "tools/verify_E618_table_solver.py": "1e72de689466194d1796eac09ee1d6d46f7e6bc005af687ee1d78968b24f1145"
+  },
+  "questions": 69792,
+  "fixtures": 14,
+  "tiny_questions": 57792,
+  "random_questions": 10000,
+  "large_questions": 2000,
+  "seed": 618,
+  "max_nodes": 100000,
+  "max_states": 100000,
+  "question_seconds": 1,
+  "max_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E618_STOP_AFTER_CURRENT_QUESTION"
+}

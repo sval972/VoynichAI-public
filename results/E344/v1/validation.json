@@ -1,0 +1,37 @@
+{
+  "status": "independent_audit_pass",
+  "scientific_joint_pass": true,
+  "gates": {
+    "source_math_and_independent_arithmetic": true,
+    "minimum_supported_pairs": true,
+    "FULL_WORD_EDIT_joint_detection": true,
+    "IID_ENDING_no_joint_detections": true,
+    "heldout_fitting_adequacy_improvement": true
+  },
+  "worlds": 24,
+  "generated_pairs": 18432,
+  "generated_words": 18456,
+  "trace_events": 94792,
+  "MAP_fits": 48,
+  "MAP_updates": 768,
+  "reserved_pairs": 6144,
+  "exact_density_checks": 67584,
+  "numerical_scalar_comparisons": 78264,
+  "maximum_numerical_absolute_error_across_quantities": 9.094947017729282e-13,
+  "Decimal_precision": 80,
+  "tolerated_negative_objective_changes": 0,
+  "joint_detections_by_role": {
+    "IID": 0,
+    "ENDING_ONLY": 0,
+    "FULL_WORD_EDIT": 8
+  },
+  "primary_near_margin_abstention": false,
+  "FULL_WORD_EDIT_MAP_LOCAL_over_HEURISTIC_mean_bits": 0.4137073261073917,
+  "FULL_WORD_EDIT_MAP_LOCAL_over_HEURISTIC_median_bits": 0.3996898457753706,
+  "all_arms_worlds_fallback_and_failures_retained": true,
+  "no_population_specificity_native_or_copying_identification": true,
+  "shared_Decimal_forward_backward_math_disclosed": true,
+  "math_seconds": 616.630238600017,
+  "total_seconds": 661.7448512000265,
+  "prior_unique_hash_checks": 37568
+}

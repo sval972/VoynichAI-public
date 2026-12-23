@@ -1,0 +1,49 @@
+{
+  "transfer": [
+    {
+      "threshold": 100,
+      "cases": 69,
+      "true_partition_in_graph": 61,
+      "accepted_correct": 31,
+      "accepted_wrong": 0,
+      "refused": 38,
+      "reason_counts": {
+        "NO_PATH": 8,
+        "PARTITION_AMBIGUITY": 30,
+        "UNIQUE_ROUTE": 31
+      },
+      "intervals": 123552
+    },
+    {
+      "threshold": 130,
+      "cases": 69,
+      "true_partition_in_graph": 69,
+      "accepted_correct": 34,
+      "accepted_wrong": 0,
+      "refused": 35,
+      "reason_counts": {
+        "PARTITION_AMBIGUITY": 35,
+        "UNIQUE_ROUTE": 34
+      },
+      "intervals": 125395
+    },
+    {
+      "threshold": 160,
+      "cases": 69,
+      "true_partition_in_graph": 69,
+      "accepted_correct": 35,
+      "accepted_wrong": 0,
+      "refused": 34,
+      "reason_counts": {
+        "PARTITION_AMBIGUITY": 34,
+        "UNIQUE_ROUTE": 35
+      },
+      "intervals": 130640
+    }
+  ],
+  "normalized_patterns": 194711,
+  "alias_cases": 23,
+  "wrong_key_cases": 69,
+  "cache": "CacheInfo(hits=168702, misses=210885, maxsize=4096, currsize=4096)",
+  "seconds": 702.5648616000544
+}

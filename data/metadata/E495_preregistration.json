@@ -1,0 +1,55 @@
+{
+  "frozen_utc": "2026-10-13T02:55:05.737466+00:00",
+  "bindings": {
+    "experiments/E495_PARTIAL_DICTIONARY_RELAXATION_PROTOCOL.md": "adc48b7cf7e48856497f2098a80da1667b6012e8c070eec33bab765a3f7aa7a8",
+    "src/statistics/partial_dictionary_relaxation.py": "4dc9e5b86f8e28231a1fb8ce85a433b2eef955556ba11c8532103713137b6201",
+    "tests/test_partial_dictionary_relaxation.py": "16a00e082436f492550d007623d64709c2e17cf7865c2fbecc1bfee96829e2f1",
+    "tools/register_E495_relaxation.py": "2bab3cd292c0ea6af81c4ad0e4e499014319f7f47f33e6f51c1080481a15fea0",
+    "tools/run_E495_relaxation.py": "ffb50d70d307168300d669bdeebda933a511ce6d1100968f6227240d4a869eb4",
+    "tools/verify_E495_relaxation.py": "6bfb3f0bfb1e4b0d9b894e57d76f5c7622aace42465a426408c1fd1406ac5617",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "vocabulary": [
+    "ab",
+    "ba",
+    "aab",
+    "bba",
+    "aba",
+    "bab",
+    "abba"
+  ],
+  "encoded": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      2
+    ],
+    [
+      2,
+      1,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "expansions": [
+    "a",
+    "b",
+    "aa",
+    "ab",
+    "ba",
+    "bb"
+  ],
+  "maximum_expansion": 2
+}

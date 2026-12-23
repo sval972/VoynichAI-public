@@ -1,0 +1,14 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E276 — Ranked page similarities and order identifiability
+
+2026-10-04. Generated known-order mathematical control motivated by LR021's consulted author-copy argument. Not reproduction of the unread2024figure/estimator, and no native/corpus evidence. E224 fixed-rule drift result remains distinct and unchanged. Test what a global descending similarity list loses, rather than fitting a copying mechanism.
+
+Two frozen six-page count-vector corpora with two opaque payload types. GRADIENT pages i=0..5 have counts(6-i,1+i), reference order0..5. TWO_TOPIC pages0..2 have(11+i,1), pages3..5 have(1,11+i) with local i0..2. Reference order0..5 has one topic switch; alternating order(0,3,1,4,2,5) has five. Payload identity and page counts are generated labels, not natural language or Voynich units. No ciphertext, frequency fit, reference-corpus scan or target answer claim.
+
+For nonnegative nonzero vectors, cosine is nonnegative; its square dot²/(norm² norm²) is exact rational and preserves similarity ranking. Reject negative/noninteger/zero vectors explicitly. Store all15unordered off-diagonal pair similarities. For all720permutations of each corpus, record sorted pair-profile fingerprint, sum and mean of the five adjacent squared cosines, reversal identity and known topic-switch count. Global profile is all15values sorted descending, without page/order labels. Direction and pair identities are intentionally discarded by this summary. Adjacency is a different statistic and remains order-sensitive. Do not call squared cosine ordinary cosine, invent linearity/smoothness evidence, or claim matching a published curve.
+
+Predictions frozen before enumeration: all1440profiles equal their own corpus reference; both corpora have nonzero adjacency-score range; every permutation and its reversal share adjacency score; TWO_TOPICreference/alternating have1/5topic switches but identical profiles; maximizing adjacency leaves at least the reversal direction ambiguity. Report maxima/minima and all tied optimizer orders without selecting a historically preferred answer. No native acceptance threshold, chronology, hand count, language/cipher/semantic family rejection or copying adoption follows.
+
+Scientific tests: exact hand examples, scalar invariance, pair symmetry, invalid inputs, permutation and reversal behavior. Independent audit implements dot products and rational normalization directly, enumerates permutations independently and reconstructs every saved pair/order/fingerprint/summary/gate without production mathematical helpers. Test counts qualify arithmetic, not historical correctness. No new native/protected exposure or downloads. Previously seen documentary examples remain excluded in any later native protocol.
+

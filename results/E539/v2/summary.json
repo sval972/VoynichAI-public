@@ -1,0 +1,13 @@
+{
+  "status": "pass_sourcefree_qualification",
+  "fixtures": 20,
+  "synthetic_cases": 1296,
+  "status_counts": {
+    "METADATA_MATCH_CANDIDATE_FRAME_UNVERIFIED": 192,
+    "REFUSED_UNQUALIFIED_MODE": 96,
+    "REFUSED_ORIENTATION_TRANSFORM": 1008
+  },
+  "route_cases": 9,
+  "native_archive_or_pixel_access": false,
+  "not_actual_frame_verification": true
+}

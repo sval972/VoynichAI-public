@@ -1,0 +1,13 @@
+# E224 — Fixed reversible rules with drifting population frequencies
+
+Prospective source-free mechanism-specificity control following LR014's abstract-only review. This is not replication of the paper's unexamined estimators or a claim it omitted controls. No corpus, native/CAL/FINAL, LLM fitting, parameter tuning, or closed copying-model repair.
+
+Freeze the design brief's five opaque payload labels/codewords aaa/aab/aba/abb/bbb, transition rows[3/4,1/4],[1/8,7/8], emission rows[4,4,4,6,2]/20,[3,4,5,6,2]/20, topic0initial[1,0] and stationaryinitial[1/3,2/3]. The alphabet has both a/b relabelings. All code, transition and emission parameters stay fixed. Payload IDs are lossless content, not natural-language meanings. The graph is population vocabulary one-edit adjacency, not a finite observed corpus graph.
+
+Evaluate times0..12,100,1000 (60 rows including bothinitials and bothalphabetlabels), and expected pooled prefixesN1..12,100,1000 (56rows). Topic1closedform=2/3+(initialtopic1-2/3)*(5/8)^n; meanprefix uses exact geometric sum. Statistics: complete probabilityvector, graphdegrees/connectivity, type-wise exact covariance/variances/squaredPearson, expected counts per encodedword for eachglyph. SquaredPearson>=9/10, covariance=1/25. Topic0initial probabilities drift strictly towardstationary; stationaryinitial constant. This is changing marginals under a time-homogeneous rule, not a stationary source under nonstationary initialization.
+
+All781 payload sequenceslength0..4 independently roundtrip, preserving their full ordered IDs. Independently calculate full edit-distance graph and direct type moments; enumerate all hidden-state paths up to12transitions for bothinitials (32,764 paths includingzero-weight paths), and recurrently compute longtimes/prefixes. No enumeration of all large whole-text emissions or finite-sample inference. Mathematical rationale applies beyond finite grid, but distinguish proof from checked cases.
+
+Six joint gates: all packet roundtrips; graph/degree/alphabet invariance; closed-form state and prefix probabilities agree with independentpath/recurrence; nonstationary drift and stationaryno-drift; positive covariance/squaredcorrelationbound; all exact prefix/statistic comparisons. Fourteen scientific fixtures before registration/audit. Report fullcontrols/limits/plainlanguage section; no historicalmeaning/familyrejection/novelty claim.
+
+CPUestimated<1minuteprimary and<2minutesaudit, <10MB; phasecap1200seconds/incomplete ifexceeded, storageguard/stopnewphysicalfault. Registercode/protocol/inputs/fixtures/localcommitbefore generatedgrid. Priorsealedresults preserved. NoGPU/Azure/reset/publication/contact. Any subsequent native or semantic comparison requires a separate exposure-controlled protocol.

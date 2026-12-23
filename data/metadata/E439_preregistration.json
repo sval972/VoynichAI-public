@@ -1,0 +1,40 @@
+{
+  "frozen_utc": "2026-10-09T12:15:16.535749+00:00",
+  "bindings": {
+    "experiments/E439_FIXED_TRACE_IMAGE_ALIGNMENT_PROTOCOL.md": "9ac08db5ffff848c8d0f6945c96e8ecf86d0caeeaa58a21c68ad5c95c4de4ad1",
+    "tools/E439_display_coordinates.py": "0d5d3729457a77d69f94f8c72b14dfd14058eb236e0842707264d29b5cda56f9",
+    "tests/test_E439_display_coordinates.py": "148158fb889f56a21a3c5f2b7c0434fd5a3becd0bca039904cb40ce898652b97",
+    "src/imaging/annotation_geometry.py": "c3f9078af173936967d4446ad8605e3fc2252949ba62087a3d8c76ba513289e6",
+    "tests/test_annotation_geometry.py": "07e0b26e7e504371baa2628c5675c58755631f7442e429745b9f621c3b86ec2b",
+    "tools/prepare_E439_fixed_alignment_display.py": "111a9e303821f2cbe9394fdaba71c8681f99483ba2a6a007dba86cf969f56616",
+    "tools/freeze_E439_display.py": "41d4a0952341e141fdf5f738524e8cda410d496d3124ca93fa83bd3c690ebcb8",
+    "tools/register_E439_fixed_alignment_view.py": "b2718b4dda1812bdad1f8a6f9ffd07f2481df6c688a313d28b24b852e102e194",
+    "tools/verify_E439_alignment_display.py": "ce90c4b911eadcb70008e09e6d926eaa48bc9bf36514d207518a164eb0973e1c",
+    "data/raw/E436_TRAIN_frame/raw_candidate.jpg": "1a8d58339c9b0636ac8f471838caed1930eb85a693e6a475962d272755a17a6d",
+    "results/E438/v1/mapped_records.json": "24738923d630e749828856785999127865f3841148df6413897cf2a0be310fd4",
+    "results/E438/v1/fixed_future_view_plan.json": "deccab91424d6c504d605b7ad596f72398e7aea53c2efad7f44ca98661bb7d27",
+    "results/E438/retention_validation.json": "76af749750bdc55203a11dea3106233586da800e7c9001c839dbcc0f429ae5c4",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "source_path": "data/raw/E436_TRAIN_frame/raw_candidate.jpg",
+  "selected_id": 1,
+  "source_index": 0,
+  "box": [
+    1296,
+    802,
+    1395,
+    898
+  ],
+  "display_scale": 8,
+  "line_color": [
+    255,
+    0,
+    255
+  ],
+  "line_width": 2,
+  "maximum_views": 2,
+  "no_post_view_coordinate_or_candidate_change": true
+}

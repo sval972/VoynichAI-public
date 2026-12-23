@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "d6395905a2e3f376853d817dbc98522d242188424d37229b4b86f4a3e6fe0259",
+  "writer_sha256": "273b1ce6146007e4bbf7033e953d1563be9a62ae787b8bbac73192608150e773",
+  "plain_language": true,
+  "explicit_oracle_length": true,
+  "exact_reading_not_complete_key": true,
+  "no_full_neighborhood_global_native_or_generalization_claim": true
+}

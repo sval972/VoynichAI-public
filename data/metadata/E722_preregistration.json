@@ -1,0 +1,40 @@
+{
+  "utc": "2026-10-16T16:13:38.282683+00:00",
+  "bindings": {
+    "experiments/E722_RETAINED_FIRST_CANDIDATE_ROLE_PROTOCOL.md": "5234ef1e7cbae2c615de326d0233c4144281628ad8836e7798aafadf990af843",
+    "tools/register_E722_retained_role.py": "1da9567113ff321c1ef6b0838f1f8be6dda5352c2872ede5613e676736ff8d5d",
+    "data/images/E045/f88r_original.jpg": "a1d21ccad0df430b47f3b3df2829bbefb8c4d1644cb70310e6d1de4b01c20013",
+    "results/E045/v1/acquisition.json": "17a2c6df84df1b5117fd54cd48277ff5bfe890dbe3067092718be4c43ec91fa6",
+    "data/metadata/E045_visual_exposure.json": "afacb2fde0c8a247cfc597dbbee92a12469969a9eff118e44255784b125bef64",
+    "results/E045/report_artifact_manifest.json": "b2261a7bc7c3539cdcf7750cf894ae7204d1a3c4495794cc806b1b0ae735c16c",
+    "results/E721/v1/source_selection.json": "bbf62a2153f20b9d15b8a3a89f38ef752deb71e9c6a3dd16db737db32b68a63a",
+    "results/E721/v1/primed_source_cues.json": "59aca740ee63dba9ee23c23d0d30e7424250734c72ae5ba0189df47b3d039dd2",
+    "results/E721/v1/acquisition_receipt.json": "7b1c21d3bc5d4904418edcbbe530eb3d955e2384cd9183486d8003bbfbb9d3ca",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "target": "f88r.13",
+  "page": "f88r",
+  "TRAIN_group": "f88",
+  "source": "data/images/E045/f88r_original.jpg",
+  "expected_source_sha256": "a1d21ccad0df430b47f3b3df2829bbefb8c4d1644cb70310e6d1de4b01c20013",
+  "expected_source_dimensions": [
+    2714,
+    3735
+  ],
+  "envelope": [
+    218,
+    150,
+    2496,
+    3585
+  ],
+  "expected_view_dimensions": [
+    2278,
+    3435
+  ],
+  "network_requests": 0,
+  "view_cap": 1,
+  "before_new_pixels": true,
+  "known_prior_page_exposure": true,
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864
+}

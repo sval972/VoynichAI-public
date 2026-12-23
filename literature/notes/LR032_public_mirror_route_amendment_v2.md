@@ -1,0 +1,7 @@
+# LR032 public repository mirror route amendment, before access
+
+The primary Kansas legacy PDF URL fails web retrieval and returns a200HTML application shell (827bytes) to the ordinary request, not aPDF. Status,headers,exact rawbody/hash retained. It does not establish document access or its methods; hosting Last-Modified is not publication date. The3searchquery budget is nowclosed; unrelated search hits are unused.
+
+Before another retrieval, allow exactly the surfaced public academic-repository mirror candidate `https://files01.core.ac.uk/download/pdf/213385262.pdf` operated by CORE. This is an explicitly versioned access alternative, not silently the same Kansas bytes or an original medieval witness. The scan's title/byline/publisher/edition must be visually checked before methods review. If identity doesnotmatch the identified scholarly translation or is inaccessible, retainfailure and stop thisscope; no nextmirror/libraryAPI/extraquery.
+
+Budgets unchanged: at most6webopens/clicks,2ordinaryrequests total,1successfulPDFbody,50MiBcap with retainedoversizeprefix,120stimeout,10fullselectedpages after a frozenselectionreceipt. Firstordinaryrequest is alreadyused, leaving1. No login,paidrepository,TLS/cookie/access-control bypass or thirdpartycodeexecution. Raw mirror response/URL/provider distinctions remain in sourceprovenance, and equality to the inaccessible Kansas scan cannot be claimed. No native data or glyph mapping.

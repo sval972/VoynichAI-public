@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-17T09:02:46.789783+00:00",
+  "before_data": true,
+  "queries": [
+    "title:hermes AND volume:8 AND mediatype:texts",
+    "title:hermes AND date:1873 AND mediatype:texts"
+  ],
+  "max_GETs": 5,
+  "byte_cap": 4194304,
+  "bindings": {
+    "experiments/E783_HERMES_VOLUME_NEIGHBOR_YEAR_PROTOCOL.md": "b215b285579b8344d2c6f7893ce1396ca614c4938cc36fd8db4bd120a6ac90cb",
+    "tools/register_E783.py": "102320511eff93b94ea9403f9546a77e7e3be93ab6c78feb538123bfeac7bb7e",
+    "results/E782/report_artifact_manifest.json": "f49aa13246d7e3a12459d806017fb9ffc27d6a2ff2227bd5fc4867cdd276fb2d",
+    "results/E782/v1/run/01_analysis.json": "f14e0c55dd014839e1c99e52020ff004aa35ec9e9b9598289afadcb57a07c963",
+    "tools/E781_contract.py": "6ce302017eefc94ae60664e1de704070ea159bd96db91527cdd015f542c09123",
+    "tools/E781_reference.py": "fc64fdbff34ec18592867d5da072cfe88cd118f0d45e82c694a1e52041692184",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

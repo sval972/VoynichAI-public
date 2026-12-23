@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-10-09T05:25:32.989633+00:00",
+  "bindings": {
+    "experiments/E404_CPU64_LOSS_DIAGNOSIS_PROTOCOL.md": "a74b9597a3c0c52b4f6d0c5209e9bd8b671437e518fcdc9779f5c435c52919ba",
+    "tools/E404_cpu64_loss.py": "8eefe95cc09ed28133861f1e58abb80e79814dcd5717d85f3203c984af284bdb",
+    "tests/test_E404_empty_ctc.py": "f7c64a1baffda6825773859d404094cc585b1f68f725b722df3dd848bb09ea79",
+    "tools/run_E404_cpu64_loss_diagnosis.py": "401d56f40660e3b242d5788af15aa16306271063394eef28dbb5ef8519bf56a0",
+    "tools/verify_E404_cpu64_loss_diagnosis.py": "59694c3d22f491c859c87ac90a35ec95f3de4a35f000215339a593863caad469",
+    "tools/register_E404_cpu64_loss.py": "b014f3bd84b7d0aada1b28e638c8a684458fbe3b3133101096a47d21f888c6ab",
+    "tools/E403_finer_reader.py": "5df0dac1196b46e64dddeb19e6d609593a00824a36ab1489ccbb4f78302bbd54",
+    "src/imaging/local_pixel_reader.py": "7fc202765bebe4fe8607732a5c8918184ae0f59fdabe7354be0870d9343cb545",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "reports/E403_FINER_TIMING_GPU_QUALIFICATION_REPORT.md": "b8dada677c133934ecb613531b11a23da6dc2a82fb2714403096b6bc208d06e6",
+    "results/E403/v1/chain_arrays.npz": "72dc9dc43820500e2c8dfae27266ce0c949c94560f186ff3bab4d2641c66fda8",
+    "results/E403/v1/case_records.json": "5cdbed6ec7e728a32a533f1dea50aedc97b9dbf944e30c4f26462a91f309103f",
+    "results/E403/retention_validation.json": "fe26445bb125282d092826d2384cd61745d789e9219ee7fede67ddad672c3b87",
+    "results/E402/v1/training_records.json": "ca6106be9730bf7c34204aacbf76736cdbfc2dcd7979eb1890212cb11505dc72",
+    "results/E402/v1/alphabet.json": "fe7b0adde1678e86b91ef1d014263d4a4d761627e11caff242f10bdfcf7187ea"
+  },
+  "same_input_diagnostics": 3,
+  "mixed_chains": 9,
+  "mixed_comparisons": 6,
+  "comparison_tolerance": 0.0001,
+  "old_baseline_tolerance": 1e-12,
+  "source_free_timing_updates": 2,
+  "maximum_seconds": 300,
+  "planned_storage_bytes": 52428800,
+  "planned_GPU_allocated_bytes": 1073741824,
+  "old_E403_failure_unchanged": true,
+  "CPU64_CTC_only": true
+}

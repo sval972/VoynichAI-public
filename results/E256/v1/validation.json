@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "verifier_sha256": "8337eddf85ced3db7df172f76d82542cfcd9d13e0bd91940029d79d0432edbf5",
+  "fixtures": 73,
+  "independent_reverse_line_book_records": 4514,
+  "independent_partition_invariance_checks": 4514,
+  "individual_word_product_checks": 4514,
+  "original_references_exact": 19933,
+  "all47_groups": true,
+  "production_boundary_kernel_imported_for_expected": false,
+  "prior_unique_hash_checks": 32439,
+  "seconds": 1065.6342124999937
+}

@@ -1,0 +1,29 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1376_exposure_and_closure.json": "0d5dbdd11af75c43efa5b76e88605d8cdf446fdb6439a434dbe9acf2a699d81a",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1377_SHAPE_WEIGHTED_SUBSTITUTION_PROTOCOL.md": "c38e01b3d830acde61472de2112bc6a3915b340942ece3bcb8c69dc0126ddc9b",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be",
+    "tools/E1376.py": "7f3404f9c63b7a3bf84096feca3dff35318e06eb57e3c1646f9bcaad454efe0b",
+    "tools/E1377.py": "cf1645038729f3fce5630baaf5fa7375717a952a2119450962b8bb6ef84c3c21"
+  },
+  "lane": "adaptive TRAIN spelling-weighted family persistence",
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1376/auditor.json.gz": "3bbe5f462062e244bc88d3b3ddd83249ae8736972233f9877a13308647bf16af"
+    },
+    "producer": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1376/producer.json.gz": "91e73c58d42d8ad5bb2a3ed5099388720d513bff4046e8a8844db8d8591d3136"
+    }
+  },
+  "study": "E1377",
+  "wall_seconds_per_phase": 180
+}

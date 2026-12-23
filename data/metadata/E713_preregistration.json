@@ -1,0 +1,34 @@
+{
+  "utc": "2026-10-16T14:28:36.812464+00:00",
+  "bindings": {
+    "experiments/E713_FINE_BOUNDARY_INFORMATION_PROTOCOL.md": "d61e6b39f6735ea09ae2f5237602d9df1719a402507dbcff3ed7ff757f427741",
+    "tools/register_E713_fine_information.py": "d57b5f61484a869223d4666445dd704a3bb8cddde37ace1581d6967f93aa0e94",
+    "results/E712/report_artifact_manifest.json": "ffcd3edcb20aff623ba8de9f616ebc9ae6ce53c171b4661d7a77e09b0468245a",
+    "results/E712/retention_validation.json": "cc42b4f2db3a6805d1fadd4fb958c58d1790c5e4cb265872e7a658cf64d73af5",
+    "results/E712/v1/configurations.json": "dc47916db1af375b809bc2ab43d8b85dc696ef0182afd79fd4bfe538c765a83a",
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "results/E030/v1/memberships.json": "46bdd081fd23cf2da49cac97453ccf6733d4deef817e2f6531dc5b91e722519b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "src/statistics/boundary_information.py": "5fed6e2a8426f0a735a37b7c96e0591c6844617a2f2a3974e837fd62aa703fb3",
+    "tools/E709_entropy_oracle.py": "0f3b6f9f59118f642a4d670b082e394fca5e497fa173fa201fabb50266196748",
+    "results/E712/v1/ZL_strict-v1_native_EVA/analysis.json": "690853088fb11a05b9a5544839502b3dd697bcd808ef18d70c5cda509ebe65c6",
+    "results/E712/v1/ZL_strict-v1_native_STA/analysis.json": "74ceee054eea67d9bb109a43b3c6d0273de847029e61a0f108c11269bbce38bc",
+    "results/E712/v1/ZL_strict-v1_witness_matched_EVA/analysis.json": "a6a754e8a0e473d73dd8ebf67f978b4cbb3fd3adaca12ad02e48f8da3b7f1d94",
+    "results/E712/v1/ZL_strict-v1_witness_matched_STA/analysis.json": "e6d6961712857019c4153b2ade646bf94a7dc784c68cb414bb75f36de3c1fbce",
+    "results/E712/v1/IT_strict-v1_native_EVA/analysis.json": "d537438696cf2b745ff3602c298a952658f6df329e7dc51d119c27c87c26aec9",
+    "results/E712/v1/IT_strict-v1_native_STA/analysis.json": "4f01a028b68368c963740f857de83a76dbb2d5f22aba5e3b15540333922ccf57",
+    "results/E712/v1/IT_strict-v1_witness_matched_EVA/analysis.json": "523844517973b6ae30fd33b1cd3d4b427e18615a9d4dae8b5aa809ad86ad8e6c",
+    "results/E712/v1/IT_strict-v1_witness_matched_STA/analysis.json": "f05b9f0ca13d1864654bfe3f0bda5ea688c543851a2ed9968ca9e489e1c67452"
+  },
+  "replicate_count": 1024,
+  "seed": 713,
+  "modes": [
+    "FREE",
+    "FIXED_EDGE"
+  ],
+  "information_tolerance": 1e-11,
+  "phase_seconds": 600,
+  "output_byte_cap": 134217728,
+  "before_new_code_or_results": true,
+  "no_additional_native_exposure": true
+}

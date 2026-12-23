@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-10-12T23:09:24.908948+00:00",
+  "bindings": {
+    "experiments/E466_FIXED_CATALOG_PERIOD_CANDIDATES_PROTOCOL.md": "bef6c6fe58b2c498dbf77cf24e796bccfc636a14116963a4178a08bbf44d8f96",
+    "tools/E466_catalog_candidates.py": "6a9f3a4bd3427389c6bc4a5ed2f2445bbec57665f36fde737c62571ee0071775",
+    "tests/test_E466_catalog_candidates.py": "4e19a58b640970a047698abd12a30aeec08fe509799b2fe87b49e808011f9e76",
+    "tools/run_E466_period_candidates.py": "32eeef674208614aa70be083a07cd4b84dd2d041371f84a571bd8d7ee026706b",
+    "tools/verify_E466_period_candidates.py": "30e211b2d2fb28a7496326bde03b792eb6324d7b25c041603f2d1714e7b5134d",
+    "tools/freeze_E466_outputs.py": "dc258ad6509c2d31c296f37998d7ccbad33c26c1c972fffb6fc17bf8a1465f52",
+    "tools/register_E466_period_candidates.py": "0d5da1834c3ba61640573461d574eb0ca8343f877c39c4843231059f6055e063",
+    "data/raw/E465_reference_catalog/0001.html": "f7bd8b8bbd0fe8a03e53b332cd68fd3abdd075df3be5cce58cab2273b7079523",
+    "results/E465/retention_validation.json": "a5d03018b2d8914703d81b402636114491a93520fb4066bc9c2a0a1a73f10a82",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "catalog_path": "data/raw/E465_reference_catalog/0001.html",
+  "maximum_seconds": 300,
+  "maximum_views": 0,
+  "maximum_selected_metadata_candidates": 3,
+  "period": [
+    1250,
+    1650
+  ],
+  "reference_metadata_only": true
+}

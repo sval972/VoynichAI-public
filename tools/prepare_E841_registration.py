@@ -1,0 +1,18 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import json,hashlib
+R=Path(__file__).resolve().parents[1];read=lambda p:json.loads((R/p).read_text());sha=lambda p:hashlib.sha256((R/p).read_bytes()).hexdigest();now=lambda:datetime.now(timezone.utc).isoformat()
+source='data/raw/external_methods/E838/00_entity.bin';h='40eeb61e00b794c05748e03a85107ea4edef24793efe13fe05c07b7ff964bcb0';assert sha(source)==h
+ap='results/E839/v1/independent_audit.json';a=read(ap);assert a['P0']=='PASS_SCOPED_PROVENANCE' and a['source_sha256']==h and a['printed_identity']['status']=='PRINTED_TITLE_AUTHOR_AGREEMENT_ONLY' and a['pages_viewed']==list(range(1,9))
+m=read('results/E840/v1/independent_audit.json');rows=m['comparison']['common_map']['rows'];assert m['P0']=='PASS_SCOPED_PROVENANCE' and {'level':1,'title':'9 Rare Event Detection: The Initial-Letter Sequence Hypothesis','PDF_page':25} in rows and {'level':2,'title':'9.13 Summary','PDF_page':30} in rows
+assert read('logs/source_history_lookups/E841_known_pastiche_section9_pages25_30.json')['query']['PDF_pages']==list(range(25,31))
+paths=['experiments/E841_PASTICHE_RARE_EVENT_REVIEW_PROTOCOL.md','tools/prepare_E841_registration.py',source,'reports/E839_PASTICHE_OPENING_METHOD_REVIEW_REPORT.md',ap,'data/metadata/E839_exposure_log.json','reports/E840_PASTICHE_OUTLINE_MAP_REPORT.md','results/E840/v1/independent_audit.json','results/E840/report_artifact_manifest.json','results/E840/v1/reading/ledger.txt','results/E840/v1/reading/return_00.json','logs/source_history_lookups/E841_known_pastiche_section9_pages25_30.json']
+manual='logs/source_history_lookups/E841_manual_history_v1.json'
+with (R/manual).open('x',encoding='utf8') as f:json.dump(dict(utc=now(),source_sha256=h,prior_visual_pages=list(range(1,9)),new_fixed_visual_pages=list(range(25,31)),prior_outline_rows=64,no25to30views_found_in_bounded_review=True,no_firstuse_or_independence_or_pristine_proof=True,public_native_exposure_quarantined=True,local_split_relation='UNKNOWN',prior_printed_identity_bound_without_review=True,old_page_and_delivery_budgets_closed=True),f,indent=2);f.write('\n')
+paths.append(manual)
+prior=dict(audit_path=ap,audit_sha256=sha(ap),source_sha256=h,status='PRINTED_TITLE_AUTHOR_AGREEMENT_ONLY',scope='E839_SAME_SOURCE_TITLE_AUTHOR_ONLY_NO_NEW_TITLE_VIEW')
+reg=dict(utc=now(),before_source_geometry_render_views_and_implementation=True,source_path=source,source_sha256=h,fixed_PDF_pages=list(range(25,31)),DPI=144,expected_page_count=37,max_page_pixels=6000000,max_RGB_bytes=134217728,max_compressed_output_bytes=67108864,prior_identity=prior,record_keys=['EVENT_DEFINITION','REFERENCE_DISTRIBUTION','SELECTION_POLICY','ALTERNATIVE_OR_LIMITATION'],allowed_bases=['DIRECT_PROSE','LABELLED_DIAGRAM','DISPLAYED_EQUATION'],bindings={p:sha(p) for p in paths})
+with (R/'data/metadata/E841_preregistration.json').open('x',encoding='utf8') as f:json.dump(reg,f,indent=2);f.write('\n')
+for name in ['EXPERIMENTS.md','HYPOTHESES.md','experiments/ROADMAP.md']:
+ with (R/name).open('ab') as f:f.write(('\n## E841\n\nREGISTERED: fixed knownpaper section9 PDF25–30at144dpi, qualifiedgeometry/PNG/process audits and one original view/pairedreturn each. Four event-null-selection-alternative records, displayed-equation basis/approximation marks preserved; reuse same-source E839title-author identity without1–8re-view. No numerical/native tests, sourcecode/corpus/text extraction or protectedbody; publicnative examples quarantined. Prospective clean guardfreeze before source. [Protocol]('+('../' if name.startswith('experiments/') else '')+'experiments/E841_PASTICHE_RARE_EVENT_REVIEW_PROTOCOL.md).\n').encode())
+print('E841 registered: six-page rare-event documentary review; no computation or native admission.')

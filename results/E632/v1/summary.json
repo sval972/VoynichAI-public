@@ -1,0 +1,52 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "processed": 32,
+  "counts": {
+    "POSSIBLE": 8,
+    "UNKNOWN_CENSORED": 24
+  },
+  "table_counts": {
+    "COMPLETE": 32
+  },
+  "case_paths": [
+    "results/E632/v1/cases/K0000_42.jsonl.gz",
+    "results/E632/v1/cases/K0001_42.jsonl.gz",
+    "results/E632/v1/cases/K0002_42.jsonl.gz",
+    "results/E632/v1/cases/K0003_42.jsonl.gz",
+    "results/E632/v1/cases/K0004_42.jsonl.gz",
+    "results/E632/v1/cases/K0005_42.jsonl.gz",
+    "results/E632/v1/cases/K0006_42.jsonl.gz",
+    "results/E632/v1/cases/K0007_42.jsonl.gz",
+    "results/E632/v1/cases/K0008_42.jsonl.gz",
+    "results/E632/v1/cases/K0009_42.jsonl.gz",
+    "results/E632/v1/cases/K0010_42.jsonl.gz",
+    "results/E632/v1/cases/K0011_42.jsonl.gz",
+    "results/E632/v1/cases/K0012_42.jsonl.gz",
+    "results/E632/v1/cases/K0013_42.jsonl.gz",
+    "results/E632/v1/cases/K0014_42.jsonl.gz",
+    "results/E632/v1/cases/K0015_42.jsonl.gz",
+    "results/E632/v1/cases/U0000_42.jsonl.gz",
+    "results/E632/v1/cases/U0001_42.jsonl.gz",
+    "results/E632/v1/cases/U0002_42.jsonl.gz",
+    "results/E632/v1/cases/U0003_42.jsonl.gz",
+    "results/E632/v1/cases/U0004_42.jsonl.gz",
+    "results/E632/v1/cases/U0005_42.jsonl.gz",
+    "results/E632/v1/cases/U0006_42.jsonl.gz",
+    "results/E632/v1/cases/U0007_42.jsonl.gz",
+    "results/E632/v1/cases/U0008_42.jsonl.gz",
+    "results/E632/v1/cases/U0009_42.jsonl.gz",
+    "results/E632/v1/cases/U0010_42.jsonl.gz",
+    "results/E632/v1/cases/U0011_42.jsonl.gz",
+    "results/E632/v1/cases/U0012_42.jsonl.gz",
+    "results/E632/v1/cases/U0013_42.jsonl.gz",
+    "results/E632/v1/cases/U0014_42.jsonl.gz",
+    "results/E632/v1/cases/U0015_42.jsonl.gz"
+  ],
+  "cache_entries": 30819,
+  "cache_hits": 2543631,
+  "fixtures": 32,
+  "artifact_bytes": 37914211,
+  "seconds": 606.1042100999985,
+  "halt": null,
+  "no_old_supplied_word_or_teacher_seed": true
+}

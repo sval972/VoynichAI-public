@@ -1,0 +1,76 @@
+{
+  "utc": "2026-10-20T03:07:01.436886+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 39,
+  "cases": [
+    "unadmitted_synthetic_host",
+    "HTTP",
+    "userinfo",
+    "wrongport",
+    "portparse",
+    "fragment",
+    "uppercase_netloc",
+    "cycle",
+    "unicode",
+    "backslash",
+    "space",
+    "admitted",
+    "wrong_reason",
+    "unknown_message",
+    "wrong_type",
+    "wrong_status_bool",
+    "duplicate_location",
+    "missing_location",
+    "duplicate_CL",
+    "gzip",
+    "TE_CL",
+    "header_control",
+    "header_count",
+    "Location_cap",
+    "staged_good",
+    "staged_wrong_reason",
+    "staged_unknown_message",
+    "staged_duplicate_location",
+    "staged_wrong_status",
+    "staged_wrong_source_URL",
+    "staged_admitted_location",
+    "summary_omits_signed_query_and_path",
+    "summary_cap_refusal",
+    "gate_refusal_projection",
+    "gate_refusal_denied",
+    "gate_refusal_identities",
+    "gate_refusal_cache",
+    "gate_refusal_query",
+    "gate_refusal_ready"
+  ],
+  "staged_failures": [
+    {
+      "mode": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "corrupt_receipt",
+      "corrupt_receipt_refused": true
+    }
+  ],
+  "external_requests_actual_metadata_semantic_reads": 0,
+  "reused_reader5_process3_gate10_NOTfresh": true,
+  "reused_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc"
+  },
+  "all_owned_children_ended": true
+}

@@ -1,0 +1,162 @@
+{
+  "frozen_utc": "2026-10-14T09:53:11.625051+00:00",
+  "bindings": {
+    "experiments/E543_FIXED_CENTRAL_INSCRIPTION_ROLE_PROTOCOL.md": "5c3a9b85da02417bbcc1592e80ab505c916d152328b4f62dece5f3e9443bf0fa",
+    "tools/register_E543_roles.py": "f0b696f99bcd3b359df1451f2a1e38bee3aaa1c3eafd816f8ca1782b80b6b585",
+    "tools/prepare_E543_roles.py": "d368bde3074406c76890f3cad7b116537f612346c98d8182a79e25a5e0bd146f",
+    "tools/verify_E543_roles.py": "ab29a26f2eddfa14856f72803048fee525bd21ea8b8b1d6d1b652310cc7486a8",
+    "data/metadata/E350_observations_v1.json": "aa75ca3989ea8f2123d4b2388d2eeca86064350bd0f2b2c4fe1b35cf6629b14f",
+    "results/E350/v2/acquisition_records.json": "6ecc7893017f548a1c537953acf869b144aaf90011a8d1681c58cad906a59e1f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/images/E350/f71r_original.jpg": "6405841a75a8fa24dd9e5c93ad090ee56bf26c77757f3b1634487e27b509e61b",
+    "data/images/E350/f71v_f72r_compound_original.jpg": "45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269",
+    "reports/E353_TRAIN_PHYSICAL_LABEL_ALIGNMENT_REPORT.md": "e21ed24e8f5eb692b4a83792beab4b291d06eb796cd2d9e00b3b72e637c09b95",
+    "reports/E373_FIXED_DIAGRAM_OKAIIN_PHYSICAL_REPORT.md": "001817e7eea560dd648038b03bfcbda58c6fd78663c31c7ef2bd9415e578a027"
+  },
+  "views": [
+    {
+      "identity": "f71r_OBJECT_1",
+      "source": "data/images/E350/f71r_original.jpg",
+      "source_sha256": "6405841a75a8fa24dd9e5c93ad090ee56bf26c77757f3b1634487e27b509e61b",
+      "source_dimensions": [
+        2793,
+        3762
+      ],
+      "object_raw_box": [
+        1010,
+        1500,
+        1560,
+        2055
+      ],
+      "frozen_context_box": [
+        735,
+        1222,
+        1835,
+        2333
+      ],
+      "physical_order": 1,
+      "image_path": "results/E543/v1/f71r_OBJECT_1_fixed_context.png",
+      "max_views": 1,
+      "covered_TRAIN_groups": [
+        "f71"
+      ]
+    },
+    {
+      "identity": "f71v_f72r_compound_OBJECT_1",
+      "source": "data/images/E350/f71v_f72r_compound_original.jpg",
+      "source_sha256": "45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269",
+      "source_dimensions": [
+        8865,
+        3018
+      ],
+      "object_raw_box": [
+        1145,
+        1245,
+        1655,
+        1680
+      ],
+      "frozen_context_box": [
+        890,
+        1027,
+        1910,
+        1898
+      ],
+      "physical_order": 1,
+      "image_path": "results/E543/v1/f71v_f72r_compound_OBJECT_1_fixed_context.png",
+      "max_views": 1,
+      "covered_TRAIN_groups": [
+        "f71",
+        "f72"
+      ]
+    },
+    {
+      "identity": "f71v_f72r_compound_OBJECT_2",
+      "source": "data/images/E350/f71v_f72r_compound_original.jpg",
+      "source_sha256": "45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269",
+      "source_dimensions": [
+        8865,
+        3018
+      ],
+      "object_raw_box": [
+        2950,
+        1220,
+        3440,
+        1625
+      ],
+      "frozen_context_box": [
+        2705,
+        1017,
+        3685,
+        1828
+      ],
+      "physical_order": 2,
+      "image_path": "results/E543/v1/f71v_f72r_compound_OBJECT_2_fixed_context.png",
+      "max_views": 1,
+      "covered_TRAIN_groups": [
+        "f71",
+        "f72"
+      ]
+    },
+    {
+      "identity": "f71v_f72r_compound_OBJECT_3",
+      "source": "data/images/E350/f71v_f72r_compound_original.jpg",
+      "source_sha256": "45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269",
+      "source_dimensions": [
+        8865,
+        3018
+      ],
+      "object_raw_box": [
+        4890,
+        1195,
+        5335,
+        1650
+      ],
+      "frozen_context_box": [
+        4667,
+        967,
+        5558,
+        1878
+      ],
+      "physical_order": 3,
+      "image_path": "results/E543/v1/f71v_f72r_compound_OBJECT_3_fixed_context.png",
+      "max_views": 1,
+      "covered_TRAIN_groups": [
+        "f71",
+        "f72"
+      ]
+    },
+    {
+      "identity": "f71v_f72r_compound_OBJECT_4",
+      "source": "data/images/E350/f71v_f72r_compound_original.jpg",
+      "source_sha256": "45f7caf4b58744fdcd4928887661b56a135538a5a40a24fea6ca6c5239898269",
+      "source_dimensions": [
+        8865,
+        3018
+      ],
+      "object_raw_box": [
+        6800,
+        1270,
+        7180,
+        1620
+      ],
+      "frozen_context_box": [
+        6610,
+        1095,
+        7370,
+        1795
+      ],
+      "physical_order": 4,
+      "image_path": "results/E543/v1/f71v_f72r_compound_OBJECT_4_fixed_context.png",
+      "max_views": 1,
+      "covered_TRAIN_groups": [
+        "f71",
+        "f72"
+      ]
+    }
+  ],
+  "maximum_native_views": 5,
+  "maximum_new_requests": 0,
+  "all_original_TRAIN_already_exposed": true,
+  "single_primed_nonexpert": true,
+  "no_character_reading_or_semanticassignment": true
+}

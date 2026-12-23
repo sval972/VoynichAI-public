@@ -1,0 +1,58 @@
+{
+  "frozen_utc": "2026-10-13T02:15:14.216392+00:00",
+  "bindings": {
+    "experiments/E484_FIXED_INDIC_MANIFEST_ACQUISITION_PROTOCOL.md": "9933120d0f27b43f871c33f2d55d639d58fc0aec7efb28ca850cd0b45445419c",
+    "tools/E484_manifest_leaf.py": "929d4a3bdd795c6fcf169972fb2da442be7c38c4deec33ee4b88cc8b7e3fdd65",
+    "tests/test_E484_manifest_leaf.py": "5cf6b12bcd91aad910749ffebd35e3174d62f03c9f310a55e5b7d5c603de99cc",
+    "tools/register_E484_manifests.py": "c71544999eba825c73191ca4e525cb965c093638e38da46d9b77e24a03a78079",
+    "tools/acquire_E484_manifests.py": "74011e006d629446f78081e5001edcf3352e42d511a893724aa4f99b6805a3ab",
+    "tools/verify_E484_manifests.py": "929f5b93a7885dcbba85ba5b27972d2089dfc481844a1c3a8ee6d795e04e29f6",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "tests/test_E464_capped_metadata.py": "04163b7ffa20dc5cfc8e87be59fa2734fb242a2c4f494acb53136f54b7248eac",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/LR058/advertised_manifest_routes.json": "93d47b58d01853c8a2f1b0d3c7f9ec7cb7725b3964e6cc07eb99f79086ba0b5d"
+  },
+  "selected": [
+    {
+      "rank": 3,
+      "shelfmark": "Bodleian Library MS. Sansk. e. 56",
+      "script": "Śāradā",
+      "language": "Sanskrit; modern catalog card German with Sanskrit",
+      "date_statement": "17th cent.? CE. ‘Probably first half of the 17th century.’",
+      "date_interval_estimate": [
+        1600,
+        1650
+      ],
+      "date_uncertainty": "Probably first half; century uncertain; not a securely bounded date",
+      "object_url": "https://digital.bodleian.ox.ac.uk/objects/2b276db3-7815-4ec3-b3a4-e3cdf7058621/",
+      "catalog_url": "https://south-asian.bodleian.ox.ac.uk/catalog/manuscript_03257",
+      "first_primary_text_label": "fol. 2r",
+      "first_primary_text_damaged": true,
+      "rights": "Photo © Bodleian Libraries, University of Oxford; CC BY-NC 4.0",
+      "image_route": "individual digital viewer; exact raw image and manifest unresolved",
+      "manifest_url": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/2b276db3-7815-4ec3-b3a4-e3cdf7058621.json",
+      "selected_first_text_leaf_label": "fol. 2r",
+      "label_role_status": "Catalog contents primary text; damaged"
+    },
+    {
+      "rank": 11,
+      "shelfmark": "Bodleian Library MS. Ind. Inst. Sansk. 109 (R)",
+      "script": "Jainanāgarī",
+      "language": "Ardhamāgadhī Prākrit",
+      "date_statement": "1652 Vikrama / 1596 CE",
+      "catalog_ce_date": 1596,
+      "date_uncertainty": "Institutional conversion retained; not independently dated",
+      "object_url": "https://digital.bodleian.ox.ac.uk/objects/f6e2a7fa-dba5-44fc-accb-3d376ea29106/",
+      "catalog_url": "https://south-asian.bodleian.ox.ac.uk/catalog/manuscript_00162",
+      "first_primary_text_label": null,
+      "rights": "Photo © Bodleian Libraries, University of Oxford; CC BY-NC 4.0",
+      "image_route": "individual digital viewer; exact raw image and manifest unresolved",
+      "manifest_url": "https://iiif.bodleian.ox.ac.uk/iiif/manifest/f6e2a7fa-dba5-44fc-accb-3d376ea29106.json",
+      "selected_first_text_leaf_label": "1r",
+      "label_role_status": "First numbered leaf; primary-text role not yet independently verified"
+    }
+  ],
+  "maximum_each_bytes": 2097152,
+  "maximum_seconds": 120,
+  "manual_views": 0
+}

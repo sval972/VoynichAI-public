@@ -1,0 +1,35 @@
+{
+  "experiment": "E268",
+  "frozen_utc": "2026-10-04T20:56:09.995880+00:00",
+  "protocol": "experiments/E268_historical_inverse_pilot_protocol_v1.md",
+  "sha256": "415a1b5ed768a11fbd3f8e0723f2fb7d509909b0b1fc1a836f3f9a7d4a5ff116",
+  "code": {
+    "src/statistics/closed_vocabulary_channel_decoder.py": "5f3175bfa9c3f43ba00f7319702a68fd75561e95a68cd59c17a4d4804b7345bc",
+    "tests/test_closed_vocabulary_channel_decoder.py": "8762ca06fb92958406a9c52809b6bf29bf623ad46f0779cae4e7cf486ab7e28b",
+    "tools/E268_control_spec.py": "31be36616797e64f5303472440832c63019b1a001f308e24c6bf904136230324",
+    "tools/run_E268_historical_inverse_pilot.py": "c3d5ef4650df1052982bb7b07100debb1d424e5c6c4fd5578b931f3d5a5ff9ef",
+    "tools/verify_E268_historical_inverse_pilot.py": "5184afa7bde9d4c58f3495784ead2e1bed68844d16ced465fce45ca6447e71c9",
+    "tools/register_E268_historical_inverse_pilot.py": "2057121681273954d236383dca4c16295aeb473b4abc6807300a630eb44aea93"
+  },
+  "inputs": {
+    "data/processed/E013/v1/aligned_records.jsonl.gz": "3d3d6105a13b3292b78e3bbbcc7cbc29cf49b2fe352dd9365ed57cad0a8f1d8d",
+    "results/E013/report_artifact_manifest.json": "e867f5ed634a2a44435287cebf6c0777b5d96cc89dc51e2a88911bc6657b9c88",
+    "results/E267/report_artifact_manifest.json": "7d99d87ae237abad4b0a2e96d29819f94cf4f4ef9efe7d6ec794facf3684b915",
+    "results/E267/v1/fold_models.jsonl.gz": "8639138f25a5857b6156c5cc3ed2e15a51e128386226f26dcb5bb6f706cbb4c1",
+    "results/E267/v1/source_decisions.jsonl.gz": "b7a729811a7fa6d2acfc9cb2008d0d7ba9718ca8d95f4f092278eab6dce17577",
+    "tools/E267_control_spec.py": "2568d9d5402d1d3b601913b9d5477d93639e90e2c93532c3f0392f8c54c3ab79",
+    "tools/verify_E267_conditional_historical_channel.py": "539c559b2a5f5003a45b60d43184a30243792f8ba22e3a3fd82f3a0a30518a68",
+    "src/statistics/conditional_abbreviation_channel.py": "f04cffa7d6bfcf11c296fdfcf857ce0582f857a78084de3846dfddc3f9fea697",
+    "tools/run_with_storage_base_guard_v2.py": "bf95a6ae0d396540ee5db552b5b225950dc97b16883a07a7230bd5520cf9b54f",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "before_target_selection_or_inverse_outcomes": true,
+  "reused_sealed_channel_count": 5,
+  "expected_targets": 100,
+  "expected_inverse_records": 600,
+  "sourcefree_queries": 312,
+  "fixtures": 26,
+  "no_target_expansion_or_length_input": true,
+  "known_learned_channel_and_closed_source_vocabulary": true,
+  "prior_unique_hash_checks": 33108
+}

@@ -1,0 +1,60 @@
+{
+  "frozen_utc": "2026-10-14T12:17:09.421982+00:00",
+  "bindings": {
+    "experiments/E552_PIXEL_BOTTLENECK_CONNECTION_PROTOCOL.md": "630ebabea9c3605e8b547c4faa20abb856d445ad2962c7c5ad7e6caffad6c746",
+    "src/imaging/minimax_pixel_path.py": "b3fdfc5f5284c676baa04187806f7c9101ca59c956814ef50780cccdcf9352d0",
+    "tests/test_minimax_pixel_path.py": "250153a65590fef70c33be68701c67005c4c6457e9c1b67d5c4b493ac99fdfd0",
+    "tools/E552_simple_path_oracle.py": "d30a83211bd399788cd7a5a8cb2a65a2b5ed50dfb09a9199d2efd31004940a2f",
+    "tools/register_E552_paths.py": "03e68db5f6ad8862b85bbbabdc19900edff72cf41eb6c283b0a8fa56d7ec41aa",
+    "tools/qualify_E552_paths.py": "a4f96706a76c2c446d32f7ee204bf2e76fd9bbacd232b738ac2958426be8267d",
+    "tools/run_E552_paths.py": "6524cd676319eb8461784c9ced76951ce3c87fc47d2002b7bf257e7226e29df1",
+    "tools/verify_E552_paths.py": "b77818dd50ef1351eba5f0829f12581daba4ccf1c78565ab3e9ad91692687d3e",
+    "tools/freeze_E552_stage.py": "92d019e9e12977a5b5e8d8f37f2d8340c1d5a43cbc1f26c4e1597a33ef32b333",
+    "src/imaging/box_moat_contrast.py": "490c8f6bd8a47e2cc4a18df94f7276d8068902b9efc7ed74bb97fe804bbd073a",
+    "src/imaging/exact_tiff_crop.py": "292cd56fe797d7373d5625ace4e50b5fa5f1466099c9901bf8553309b18e4672",
+    "data/metadata/E550_physical_observations.json": "fdb7210c1f5b0da36c1ea49cf3c5535027693620caa67eddfd60b477d7d95b16",
+    "results/E550/retention_validation.json": "a93192faf541e52faec99caa96e44230e083f012b0e202e24579e156758f9ac1",
+    "data/metadata/E551_category_unblinding_exposure.json": "b42d3c6c73423141a54523b260141d0452793bc1de83818b304eb95bc8f22668",
+    "results/E550/v1/1601_core_raw.png": "5cb94d7961001455bbcb94bf9d24fc946211e1eb962a219f8253625080907ec0",
+    "results/E550/v1/1602_core_raw.png": "6bc18802dbb323541af45b96a397ca185885a4060a06cbd34ad0ce77f2399583",
+    "results/E550/v1/1603_core_raw.png": "9b62261d7a34d0948a79d22995dee0f9f683b75c439451cc2adc6ee768f4d955"
+  },
+  "sources": [
+    {
+      "annotation_id": "1601",
+      "path": "results/E550/v1/1601_core_raw.png",
+      "source_SHA256": "5cb94d7961001455bbcb94bf9d24fc946211e1eb962a219f8253625080907ec0",
+      "dimensions": [
+        66,
+        71
+      ]
+    },
+    {
+      "annotation_id": "1602",
+      "path": "results/E550/v1/1602_core_raw.png",
+      "source_SHA256": "6bc18802dbb323541af45b96a397ca185885a4060a06cbd34ad0ce77f2399583",
+      "dimensions": [
+        72,
+        74
+      ]
+    },
+    {
+      "annotation_id": "1603",
+      "path": "results/E550/v1/1603_core_raw.png",
+      "source_SHA256": "9b62261d7a34d0948a79d22995dee0f9f683b75c439451cc2adc6ee768f4d955",
+      "dimensions": [
+        84,
+        71
+      ]
+    }
+  ],
+  "fixtures": 12,
+  "complete_ternary_cases": 21870,
+  "native_delta_strictly_greater_than_gray": 8,
+  "connectivities": [
+    4,
+    8
+  ],
+  "single_fixed_manual_view_budget": 1,
+  "registered_after_TRAIN_views_and_category_unblinding_not_fresh": true
+}

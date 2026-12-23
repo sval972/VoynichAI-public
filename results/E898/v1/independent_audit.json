@@ -1,0 +1,103 @@
+{
+  "utc": "2026-10-20T06:07:50.243293+00:00",
+  "P0": "PASS_SCOPED_PROVENANCE",
+  "P1": "METHOD_NOT_READY_IN_REGISTERED_WINDOW",
+  "evaluation": {
+    "implementation_ready": false,
+    "prediction_at_least_one_implementation_ready_generator_and_statistic": null,
+    "semantic_decoder_admitted": false,
+    "article_content_available": false,
+    "fields": {
+      "source_identity": {
+        "status": "NOT_READY",
+        "anchors": [
+          "is not accessible via this tool."
+        ]
+      },
+      "complete_generator": {
+        "status": "NOT_READY",
+        "anchors": [
+          "is not accessible via this tool."
+        ]
+      },
+      "known_input_contract": {
+        "status": "NOT_READY",
+        "anchors": [
+          "is not accessible via this tool."
+        ]
+      },
+      "complete_statistic": {
+        "status": "NOT_READY",
+        "anchors": [
+          "is not accessible via this tool."
+        ]
+      },
+      "stable_artifact_locator": {
+        "status": "NOT_READY",
+        "anchors": [
+          "is not accessible via this tool."
+        ]
+      },
+      "semantic_decoder": {
+        "status": "NOT_READY",
+        "anchors": [
+          "is not accessible via this tool."
+        ]
+      }
+    },
+    "P1": "METHOD_NOT_READY_IN_REGISTERED_WINDOW"
+  },
+  "all_owned_children_ended": true,
+  "same_human_observer_semantic_interpretation": true,
+  "independent_bytes_windows_and_gate_predicates_only": true,
+  "bindings": {
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "data/metadata/E898_code_freeze.json": "8b19079791417501ae6703af87c0f4c4460aa8e56c555a33102e7a422ef0b68f",
+    "data/metadata/E898_documentary_assessment.json": "8e184c418b41c804ee1e37b2f62525efb4ec4c2407c32a3f7fb7cbb9afae6ca5",
+    "data/metadata/E898_preregistration.json": "ba0651bfabdae252ab2f22cd38aab075a74368461f6e30cb7bff3ace2b397f88",
+    "data/metadata/E898_reading_input.json": "9216b0e04dd6b5ea7b1059bd9fe8a25029b992f45c6238d4338ce823a7296a8f",
+    "data/metadata/E898_source_history.json": "14501d5217785edaa1ee99ec2dead2425c9f7b2396365c66a9a439511166c386",
+    "data/metadata/E898_source_seed.json": "5f0ed2ad1eed7b348cd66013213a103055fd9b53c89fbecb118a2f27b9a22cf1",
+    "data/metadata/E898_tool_plan.json": "0a57946f307331572e75e5b9201e5f794c907f48df964b2037ff3f11dc0c311d",
+    "experiments/E898_STATISTICAL_MODEL_PRIMARY_READINESS_PROTOCOL.md": "3ea3d2fd2e9f585e8d34b402a73261e2e7435ad8f9e0ff6de2aa34cf7833d809",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "logs/resume_20261019_checkpoint_113.json": "4dd961f497fee6dbe772baf20fd31fdbfc225b3593eafbf923b1ef071f05eb0e",
+    "logs/storage_resume_2026_10_03/OP_E898_qualification_v1.log": "3f02de2fdbfa418d384199bedae9ae07a199bc64f6cc75020287e6924bdf49af",
+    "logs/storage_resume_2026_10_03/OP_E898_qualification_v1_guard.json": "ad04aadc97f38a2477da0a72c2289361502ae37ea35f23c4407233ad0e120c45",
+    "logs/storage_resume_2026_10_03/OP_E898_registration_v1.log": "bacfda51740cd804ae8fa0e50cef01d2047f4f5db8069bb8e35933d448dc5e49",
+    "logs/storage_resume_2026_10_03/OP_E898_registration_v1_guard.json": "73b823f01b26011391b963ac0c9df8c83f91cbec92421a4e899e9a5c61286f4a",
+    "reports/E896_RECENT_CATALOGUE_METADATA_REPORT.md": "96ba1654dd6cc2a110357322c5e68d402d2f0ba2a9df018a9974b8cfbdbc0ae3",
+    "reports/E897_OPERATOR_GRAMMAR_PRIMARY_READINESS_REPORT.md": "6de91ba7365763f22e9f4cc6f419dfb796ea84eac4a88798c97bfd061f9fb226",
+    "results/E896/v1/independent_audit.json": "326a2904e87c27b6185038aee5d1c02b7d46079a873441b6046ebbfc2c9d06aa",
+    "results/E897/report_artifact_manifest.json": "ebc118cc917473b53d5a2018f21a3fb662bd5bac8a13624dc00b47939f803388",
+    "results/E898/v1/launch_permit.json": "018a4a52b6df691dbe890f13acf9d44d037f7c2a4649e20cd98d7c540015a073",
+    "results/E898/v1/qualification/owned.json": "fe8f86e98f30442ed798490b437259034a2d3140bb27a17629beeeb5c526e05b",
+    "results/E898/v1/qualification/reference.json": "bd542b32e11c01c4208fbdf5cb114aae0efdd1574ef8d6d6435ccd48f945d0c9",
+    "results/E898/v1/qualification/suite.json": "2c996f2f0e43357429f5f91639f37c1e4069b1543abdc1fc53e06868f19e3ab4",
+    "results/E898/v1/raw/0.json": "34051739ec8f04b6e15112db0d0104c46f85ec168ac6fd3e74ce97588aa4cf86",
+    "results/E898/v1/reading/intent.json": "ae4522d0aadbda08121a43e00c2064a7266663d8db4f52ccd3069a7774499d51",
+    "results/E898/v1/reading/projection.txt": "932f2547224159b4de9198ab2b80b05666c86bdd09eef5dde9ee9e477bfcde9c",
+    "results/E898/v1/reading/return.json": "73a73f922c8510e522478f4c6b89a41099c99d82ed7d11af0ed768dec1d8c0de",
+    "results/E898/v1/reference_retention.json": "0dd157dbd325f82c01945cc9c487ad2c86533e1f9749b5cd6cbee173184483f3",
+    "results/E898/v1/retention_audit.json": "f3e53f16afa1eabe2a06862b1e976ca4937e3def0579f4075855b1ee9dbcf5a2",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "tools/E897_contract.py": "9f39cac7ff6fed15c7d2a62ea5b504e691f7ca6c4c9003369d85f5b0de6a5377",
+    "tools/E897_reference.py": "ae87fd839731a2931bcb331949d6b9861f6c80d83db47f256197047e4cc34749",
+    "tools/E898_contract.py": "26be86f19c451669ddb6756693ab82aaf5b6f49eb5d4a6c253801ce499bf47e3",
+    "tools/E898_reference.py": "f7bac6216a56f8b6a7bf14eb2432422162316626c7be17f90ab5fda792d5e4d6",
+    "tools/final_E898.py": "f7d148b8619e3581a956160a41d8bb17b1a020888552153086080771bdaaf122",
+    "tools/freeze_E898.py": "9ef0e89eb36f8d2fed39e2ec81421fc6d5311f905664c255eedf077157e3ad7e",
+    "tools/issue_E898_launch_permit.py": "11fb8a234f1d69417c75294c9e01fab94adc3a06632024e4e2e28a4f52864424",
+    "tools/prepare_E898_reading.py": "7e4aaf06fda8b478a3ffc13d9882b718b64c648f8b72a3b15a55bdef0a65ad5a",
+    "tools/prepare_E898_source_seed_OP.py": "81f80b7311611b17061ffb4e39f89018c9dca7435e4c50fce1eaa779553ecc8b",
+    "tools/prepare_frozen_scope_stage_OP_v2.py": "05e5bc7477dd6c88e82553fe055d2b2b5f92605544af1c063857aa14c0d7f5da",
+    "tools/project_stream_hash_OP.py": "da93db5f93b483e9af1ddd18841195398534b65a1b4314dc73e4b8e2686f826f",
+    "tools/qualify_E898.py": "647b0cf98dc469befb0de628c9b78c73e121bc921b5618f01d511c0ab83d5926",
+    "tools/record_E898_reading.py": "db1ae5625a0e9c75e6458983e97904dbc1181ce9c10015f16f7848235acf2c61",
+    "tools/register_E898.py": "6c0fe9335fa9f0d75a19ef841de09c9bcdf33058f15ad9f6730c39018c0bf16c",
+    "tools/research_checkpoint_helpers_scoped_v6_stream.py": "6033ed9a71960e82f36c7fd9eb4acf61298c8314b5918ae0adf59fa96917700a",
+    "tools/stage_completed_scope_OP_v5_stream.py": "a2db319832665cf5a4c1617ff391d8bebb423e8e987de3bc4844f69461bde946",
+    "tools/verify_E898_retention.py": "077e263565f87fb7ec24b9ac38f5beb91c3fab1e116310e25886d0fe5654c062"
+  }
+}

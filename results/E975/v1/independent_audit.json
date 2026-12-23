@@ -1,0 +1,1449 @@
+{
+  "utc": "2026-10-21T18:27:39.579025+00:00",
+  "P0": "PASS_SCOPED_PROVENANCE",
+  "P1": "OWNED_STDLIB_NOREDIRECT_CONTROL_PASS",
+  "prediction_pass": true,
+  "projection": {
+    "rows": [
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "GET",
+        "redirect_status": 301,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 301,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "GET",
+        "redirect_status": 301,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "GET",
+        "redirect_status": 302,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 302,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "GET",
+        "redirect_status": 302,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "GET",
+        "redirect_status": 303,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 303,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "GET",
+        "redirect_status": 303,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "GET",
+        "redirect_status": 307,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 307,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "GET",
+        "redirect_status": 307,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "GET",
+        "redirect_status": 308,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 308,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "GET",
+        "redirect_status": 308,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "HEAD",
+        "redirect_status": 301,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 301,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "HEAD",
+        "redirect_status": 301,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "HEAD",
+        "redirect_status": 302,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 302,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "HEAD",
+        "redirect_status": 302,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "HEAD",
+        "redirect_status": 303,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 303,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "HEAD",
+        "redirect_status": 303,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "HEAD",
+        "redirect_status": 307,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 307,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "HEAD",
+        "redirect_status": 307,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "HEAD",
+        "redirect_status": 308,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 308,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E969",
+        "client_source_SHA256": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+        "initial_method": "HEAD",
+        "redirect_status": 308,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "GET",
+        "redirect_status": 301,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 301,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "GET",
+        "redirect_status": 301,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "GET",
+        "redirect_status": 302,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 302,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "GET",
+        "redirect_status": 302,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "GET",
+        "redirect_status": 303,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 303,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "GET",
+        "redirect_status": 303,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "GET",
+        "redirect_status": 307,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 307,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "GET",
+        "redirect_status": 307,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "GET",
+        "redirect_status": 308,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 308,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "GET",
+        "redirect_status": 308,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "GET"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "GET"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "HEAD",
+        "redirect_status": 301,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 301,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "HEAD",
+        "redirect_status": 301,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "HEAD",
+        "redirect_status": 302,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 302,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "HEAD",
+        "redirect_status": 302,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "HEAD",
+        "redirect_status": 303,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 303,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "HEAD",
+        "redirect_status": 303,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "HEAD",
+        "redirect_status": 307,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 307,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "HEAD",
+        "redirect_status": 307,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "HEAD",
+        "redirect_status": 308,
+        "policy": "deny",
+        "effective_handler": "NoRedirect",
+        "outcome": "ERROR",
+        "status": 308,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          0
+        ],
+        "response_closed": [
+          true
+        ],
+        "pass_check": true
+      },
+      {
+        "client": "E973",
+        "client_source_SHA256": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+        "initial_method": "HEAD",
+        "redirect_status": 308,
+        "policy": "follow-control",
+        "effective_handler": "HTTPRedirectHandler",
+        "outcome": "RETURN",
+        "status": 200,
+        "transport_hits": [
+          {
+            "URL": "https://owned.invalid/start",
+            "method": "HEAD"
+          },
+          {
+            "URL": "https://owned.invalid/target",
+            "method": "HEAD"
+          }
+        ],
+        "response_read_calls": [
+          1,
+          0
+        ],
+        "response_closed": [
+          true,
+          true
+        ],
+        "pass_check": true
+      }
+    ],
+    "case_count": 40,
+    "full_registered_matrix": true,
+    "variant": "frozen",
+    "passed_cases": 40,
+    "prediction_pass": true,
+    "virtual_dispatch_not_wire_or_source_pipeline": true
+  },
+  "actors": [
+    {
+      "role": "producer",
+      "result": "results/E975/v1/run/producer.json",
+      "terminal": "results/E975/v1/run/producer_terminal.json"
+    },
+    {
+      "role": "reference",
+      "result": "results/E975/v1/run/reference.json",
+      "terminal": "results/E975/v1/run/reference_terminal.json"
+    }
+  ],
+  "bindings": {
+    "data/metadata/E975_spec.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/run/producer.json": "0d66682a19a5b69074dc629ac43abf5025364f9e24634e61845a6fc77e6d70b8",
+    "results/E975/v1/run/producer_launch.json": "a688209b8d98e57951de6ce703e103e83037a3a173ab6965f3cf30119e636307",
+    "results/E975/v1/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/run/producer_terminal.json": "f7d19a7accb536941d2971c06e2fa3059a778e3c2b42fd1bcee7a164f732c5a6",
+    "results/E975/v1/run/reference.json": "7ca7904a97ba6c37a4fcc1aea3b075931aee1b467266c1f11ec7b37e0654fe40",
+    "results/E975/v1/run/reference_launch.json": "35bfe18d91e3ccffed167588457dc8206398d8fdfa6444e3e26704db5b442153",
+    "results/E975/v1/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/run/reference_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/run/reference_terminal.json": "be2ddb4ff98b14cc7cf8bb06c7cb1b657cb3bf24062987e04f2336ad63e7b805",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E967_process_partial.json": "132fb56e40dfcecff52a3c1817794e69bea2a02206d55c5b678a77e45af52633",
+    "data/metadata/E968_process_partial.json": "324388fe69c807751af474340d161f9e597139103f06c99051c4e12b0d3a591b",
+    "data/metadata/E969_code_freeze.json": "5115134885a399f3fdd715c1664643e891f8599fe594be0d95673422fbbf5464",
+    "data/metadata/E973_code_freeze.json": "20eb0f699cbe27423119bed8c9f1fa6fbb804c4ca195fcd5d9036454ab8fe96f",
+    "data/metadata/E975_build_check.json": "ab9254dcd91f10ef5024fa5f0fcf61b1dd931f6f5d8caca652c777083148c7a4",
+    "data/metadata/E975_code_preparation.json": "706b3a9d63c9aca5cc8946ec397dc5284f8c93dab00a465d9b696b9d820acc16",
+    "data/metadata/E975_preregistration.json": "de9c968add1dc5f9ff8d88cde9533e1910ee57f77cd351c70be7c310a18d2791",
+    "data/metadata/E975_stage_manifest.json": "e7ad61a42396459946bc9ee1fe258d1cac40d4775a3c4da957cefba6b4f7ea71",
+    "data/metadata/E975_stage_preparation.json": "a4ad750fe26d81ebf1e8188c5420e619752ba305f8cd9b67000ac5a136e280a5",
+    "experiments/E975_OWNED_REDIRECT_INTEGRATION_PROTOCOL.md": "a209fed15ac9d93d4b35dbba1d4bdbe9dd572700e1ce6efb8094ee2e0c52f9a3",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "logs/resume_20261019_checkpoint_190.json": "8b9271bd8812eadad477ce56fb0b8fbc3c3c60489a413c752f1a6d1f8097f0d3",
+    "logs/stage_dispatch/OP_E975_build_v1/intent.json": "063902ffbb2365e4a858cfaf2a61d78b00db6be7ccb37f3f9628f0e1e463b6c6",
+    "logs/stage_dispatch/OP_E975_build_v1/return.json": "f7950d55927ff8343dc92df3b412697aeb3f30d5ceca5672e40a5e4b3c7cf71a",
+    "logs/stage_dispatch/OP_E975_build_v1/stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/stage_dispatch/OP_E975_build_v1/stdout.bin": "ecb92801955698b4817ffa8ff73a3c591f9a53a4ffa488bac8e9a7506f25a95c",
+    "logs/stage_dispatch/OP_E975_outer_qualification_v1/intent.json": "8e8a611706cd46120c134d3139f4083f1a5da2f18123ed3297c66cb2a3fac85c",
+    "logs/stage_dispatch/OP_E975_outer_qualification_v1/return.json": "409e8e64ecbad933661dd637c0641495ff1d41818df0f72cdb5454f646826d4e",
+    "logs/stage_dispatch/OP_E975_outer_qualification_v1/stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/stage_dispatch/OP_E975_outer_qualification_v1/stdout.bin": "91abc902bf8f93e8d9a9b46a493e066e813c9221e9fbc9e627ea4e01e709f4ce",
+    "logs/stage_dispatch/OP_E975_qualification_v1/intent.json": "031d2d5b9b6eb48e618f8574884f5ecadb079cbaf29fdd3a935780388b0629e6",
+    "logs/stage_dispatch/OP_E975_qualification_v1/return.json": "6efdcd0f03aecd8b14decda6394c815cb6e0e110384ac407aeb4c4aa876486d2",
+    "logs/stage_dispatch/OP_E975_qualification_v1/stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "logs/stage_dispatch/OP_E975_qualification_v1/stdout.bin": "cb5734bc422114fae0d7bb72a12f060a9068cdd24b3f6215c5e5a72fd7e5147c",
+    "logs/storage_resume_2026_10_03/OP_E975_build_v1.log": "5fb885f69588f80e11b72458bde24c2b9201358bf26b08524aae8537030be805",
+    "logs/storage_resume_2026_10_03/OP_E975_build_v1_guard.json": "80a5d0200c0890dd66bd58f5c3234000d7d599f00514c46cfe34ad4dd120005f",
+    "logs/storage_resume_2026_10_03/OP_E975_code_preparation_v1.log": "054ca60352e1645bc1ba8dda1eef80adaa50efed2daf2a5ff2aafaf487ef9a2b",
+    "logs/storage_resume_2026_10_03/OP_E975_code_preparation_v1_guard.json": "0fe2756641e93bb4e8072d624de8f56077957bf680e076cc411ef74fa355a435",
+    "logs/storage_resume_2026_10_03/OP_E975_outer_qualification_v1.log": "3f882b57b35f7b4abed79753f8a3126b4f1c853aa2e1318ed4770462b8fa48a4",
+    "logs/storage_resume_2026_10_03/OP_E975_outer_qualification_v1_guard.json": "2c815fe492a78996c70c0c8aade4dae0356919a3888ce4c4722a7ac4ba95aa6c",
+    "logs/storage_resume_2026_10_03/OP_E975_qualification_v1.log": "011911686cdabe1c059c607141e9a8aad44b771a8bb259988e8c1400a4266ebd",
+    "logs/storage_resume_2026_10_03/OP_E975_qualification_v1_guard.json": "44ea72a70930a3fae3d5e1358ca5d674fc1d1717e7702d2f15ad2ede112b235f",
+    "logs/storage_resume_2026_10_03/OP_E975_registration_v1.log": "463641fddb365148de343d7e9d801cdab28336c871e1439836100aa8bd42cb64",
+    "logs/storage_resume_2026_10_03/OP_E975_registration_v1_guard.json": "31b743f5041d6a0dca0bed6925de7ad3fcfa635decee728c6ea40aa4b4870931",
+    "logs/storage_resume_2026_10_03/OP_E975_stage_preparation_v1.log": "5a45d22b1250df127c421daa2828822a1d6983efdd14ecdb590315181a2d6825",
+    "logs/storage_resume_2026_10_03/OP_E975_stage_preparation_v1_guard.json": "1773ef46271ade06453b1b50ee87ceb977a21333a1894b7f27a510006e7e6e3d",
+    "reports/E967_PRE_SOURCE_RELEASE_PARTIAL_REPORT.md": "556b810ad917321fa61329242d3edc7f11d0fd37c2435e9ee7da6e561b7daf23",
+    "reports/E968_PRE_SOURCE_STAGE_ORDER_PARTIAL_REPORT.md": "10a904c8ba7dabebb83048fb5ec98d482d83188ae422a03e5f533da87ea81846",
+    "reports/E969_HEAD_LOCATION_READINESS_REPORT.md": "252f4b36c6acbd46d1bbb0fd2b85cc808ed548af4ec5d54f031f3d0a77af8272",
+    "reports/E973_KEY_INSTRUCTIONS_CATALOGUE_REPORT.md": "cfa406db9bfea4b0514e35682f00f574c8ddb8a060b376307c1d17e7888f0830",
+    "reports/E974_KEY_INSTRUCTIONS_READINESS_REPORT.md": "86cc7ad37b1bafd8e158b6ddb47ee3b8fe30b02bb8b93fc9078c9367878df017",
+    "reports/OP007_CHECKED_STAGE_DISPATCH_REPORT.md": "4886f49f9b6b702fdd85433a904a4b11436dc78a519dbc01273e8748cb5a7c8c",
+    "reports/OP007_OPERATIONAL_MANIFEST_ADDENDUM.md": "f55d709467c172a857e8888edabd06b11ee2e2ce5609396f864f6338720fb085",
+    "results/E975/v1/final_config.json": "de5518fd5fc3f3c4db38f17235503e38fe7f04e38e343ef438ea2fda0c6b8759",
+    "results/E975/v1/outer_qualification.json": "972b35994192b25738828818b9333505877bfb355c3ef1ac09c011d605696e1f",
+    "results/E975/v1/qualification.json": "23aae6a09386918d076eb62bec770b6d7f24738573d6aeb2be5bcc9c26c5af57",
+    "results/E975/v1/qualification/core/full_narrow/config.json": "37a89ddb94d00746674ce37834e256dc756a545de2c80e26ced45d1b4175bb19",
+    "results/E975/v1/qualification/core/full_narrow/config_controller_launch.json": "070e37951f99769286a59cfdf42aa2f24bfeb4976f9d00380ee946745b015066",
+    "results/E975/v1/qualification/core/full_narrow/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_narrow/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_narrow/config_controller_terminal.json": "1c37aca751c3b3153db454323e43489c06dd7e0b90895e928fab78fd997685b4",
+    "results/E975/v1/qualification/core/full_narrow/final.json": "06244f063099ab4ba548cfdd3b90f456db4f8227b07434a2176f0a440bdf1038",
+    "results/E975/v1/qualification/core/full_narrow/outer_launch.json": "7607de4cec3ad1ca52efb6a024743e9b69b67170b2d45b276c35404891bfa7a9",
+    "results/E975/v1/qualification/core/full_narrow/outer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_narrow/outer_stdout.bin": "92e462d0fda51a96af0868410e12b3cbaa873e1a032d40c19885c43d067cf209",
+    "results/E975/v1/qualification/core/full_narrow/outer_terminal.json": "33a218bf1f20e35ef7261cbc6fc499dc56266932897835bb88221ee5e32fe39f",
+    "results/E975/v1/qualification/core/full_narrow/run/producer.json": "0034323fc6f12eec4af831e9c6be857a6d89c8b594e6047726e4e77d2b0e36a8",
+    "results/E975/v1/qualification/core/full_narrow/run/producer_launch.json": "ce0cc8a352116167abdde66b2da7ae41722bf22a9bf56b3a7a02fe05f0a458be",
+    "results/E975/v1/qualification/core/full_narrow/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_narrow/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/full_narrow/run/producer_terminal.json": "d6ff845f5e4f865314811ba51f3aae56f782fdbc27688835b3a69a7ce13680bd",
+    "results/E975/v1/qualification/core/full_narrow/run/reference.json": "0636e0170c835923f36d6cc0dfd5a076c8399890ce0c0c43f8af76565b37efee",
+    "results/E975/v1/qualification/core/full_narrow/run/reference_launch.json": "a453ca1772cdb1d606164b7ae7f7d6232ddef9f3f95f5f820a23a32e3b64dee9",
+    "results/E975/v1/qualification/core/full_narrow/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_narrow/run/reference_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/full_narrow/run/reference_terminal.json": "942b2fd7b67f5ce7ba2e04df7c0c5aee829ecc8820fa90fe4acc05ded8f31ef6",
+    "results/E975/v1/qualification/core/full_narrow/source.json": "e71da6ed8244552e2d5dc44a8bad6f875d9bd805886932eaa30132316a02b9b1",
+    "results/E975/v1/qualification/core/full_negative/config.json": "574bf73e167a14d5bde549e59a5d125f5279b8764491db5f4e956dee45c6a879",
+    "results/E975/v1/qualification/core/full_negative/config_controller_launch.json": "29cef54192ea80a7ae18138ea10b43571cfb46a18812484689c44e2c819f16ac",
+    "results/E975/v1/qualification/core/full_negative/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_negative/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_negative/config_controller_terminal.json": "d5012063b0237705d85f31b72db28b04477c89448ddeca4e6e28d277767e4b14",
+    "results/E975/v1/qualification/core/full_negative/final.json": "d62ab362b54f54e3bbcf051db95e4b01cb3ca3193c989ab0772def66c6fc0b9c",
+    "results/E975/v1/qualification/core/full_negative/outer_launch.json": "80e3750b3a36056e6cf86acdbff2047cf9350bd14eb8b9093d170721023862ec",
+    "results/E975/v1/qualification/core/full_negative/outer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_negative/outer_stdout.bin": "92e462d0fda51a96af0868410e12b3cbaa873e1a032d40c19885c43d067cf209",
+    "results/E975/v1/qualification/core/full_negative/outer_terminal.json": "0bdce9062a13f48ed5d07192764f7f24e13e165d4f83fe8bc50112c390cfee19",
+    "results/E975/v1/qualification/core/full_negative/run/producer.json": "2fac3e03df21816bf012f877ea1caa65d0349c5dab27949fa65e7f2ba651de8e",
+    "results/E975/v1/qualification/core/full_negative/run/producer_launch.json": "8092268585ebdc057cb1cd551d1c32d4d0c75742638978fd5ccf4947a18738ae",
+    "results/E975/v1/qualification/core/full_negative/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_negative/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/full_negative/run/producer_terminal.json": "179f8adec69ed8289e869d8afef4d0834367cc6d333bb02efc88ceb8fae59059",
+    "results/E975/v1/qualification/core/full_negative/run/reference.json": "d3d9f1bbcdba5696b66e80e123da64e654b06540be8699f7f037cd83699407ef",
+    "results/E975/v1/qualification/core/full_negative/run/reference_launch.json": "06e994ba3ec005ff6d1f16f9444a841ab8d5b258acb06dcbf440e9c25ffc0d68",
+    "results/E975/v1/qualification/core/full_negative/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_negative/run/reference_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/full_negative/run/reference_terminal.json": "4e31e993fbfbf024ec89fad3f9e388deb05f8c5cc7cb97388392add7ea2401b8",
+    "results/E975/v1/qualification/core/full_negative/source.json": "cb217a4aefa88903094d7257c5ae64e379ed8adf273d1eb76ce6d7eb9ad8ddbf",
+    "results/E975/v1/qualification/core/full_positive/config.json": "d256bbf963ea2f29d7db89cce9d5403bab3e3c0d98df6b3dfa58375be99188a8",
+    "results/E975/v1/qualification/core/full_positive/config_controller_launch.json": "f9610a7248474fa615a865bd4d408779aece3249c3ac5a9f719087a53d9e54f9",
+    "results/E975/v1/qualification/core/full_positive/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_positive/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_positive/config_controller_terminal.json": "b3d44fd5e1c0ff9e61f1a6d4b0d8680b4aad2b6bf4e6ebffaf9ca2a5ccf89155",
+    "results/E975/v1/qualification/core/full_positive/final.json": "97958097fce3706c58b48e94c53db1a8c5a7428d177ce49841ae4c3a37d16a38",
+    "results/E975/v1/qualification/core/full_positive/outer_launch.json": "75b1929fb1b6651038b93955a04d31ceaceabd633e2e2f0123a9dae465c321b8",
+    "results/E975/v1/qualification/core/full_positive/outer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_positive/outer_stdout.bin": "92e462d0fda51a96af0868410e12b3cbaa873e1a032d40c19885c43d067cf209",
+    "results/E975/v1/qualification/core/full_positive/outer_terminal.json": "8947acc2804c31a254e1f3349762464b9538e98a173dd0ecabf0437ad47b80fb",
+    "results/E975/v1/qualification/core/full_positive/run/producer.json": "33f6058f2cea937efccff870da4ba92e039eb59fc45be843983d1a5694d1d329",
+    "results/E975/v1/qualification/core/full_positive/run/producer_launch.json": "60a4b8924f6506fc7ed07bad825a9f9c7551be3c1d18d31cedaeeed7b5bc0710",
+    "results/E975/v1/qualification/core/full_positive/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_positive/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/full_positive/run/producer_terminal.json": "f4bb0ecf908f94c1b2d338337b32ee66dbfd9bd1540435ee9774b68418323204",
+    "results/E975/v1/qualification/core/full_positive/run/reference.json": "8deee2783afba77abe59079a88ff14ea1e49cc7426221e5e0d7eb6f9e707c11d",
+    "results/E975/v1/qualification/core/full_positive/run/reference_launch.json": "708b08c884217258f6ea2ad01600753c11739ba63bdb759292e2a4cc1353df6d",
+    "results/E975/v1/qualification/core/full_positive/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_positive/run/reference_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/full_positive/run/reference_terminal.json": "bd4e1b9d72eb4e4b3ca5f78f8b1c839e7a2719ae87d4c8745a3dd82dba8940b6",
+    "results/E975/v1/qualification/core/full_positive/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/core/full_refusal/config.json": "6b1baa4c3d3d5e8399e2dfc648844c207112783a19eb1567c4b43d1e1c677deb",
+    "results/E975/v1/qualification/core/full_refusal/config_controller_launch.json": "5580981fe0821ae79a580571fdbd9fa77b4a740bd9609e9cf3fef13bb5d0f211",
+    "results/E975/v1/qualification/core/full_refusal/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_refusal/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_refusal/config_controller_terminal.json": "492ac8a905c66f799d206b866ace70b6ad9d4f87a7f970d395a5ebdf2abc5f0e",
+    "results/E975/v1/qualification/core/full_refusal/final.json": "ddbedebb02a97cb00598d135c98d67dc76b865b83c8cee45763e74ac636863d3",
+    "results/E975/v1/qualification/core/full_refusal/outer_launch.json": "ed2d59826404e1f81e22e7eee9bd0e02a34efbd2a512dcb44c12d0f2dfb42dc1",
+    "results/E975/v1/qualification/core/full_refusal/outer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_refusal/outer_stdout.bin": "92e462d0fda51a96af0868410e12b3cbaa873e1a032d40c19885c43d067cf209",
+    "results/E975/v1/qualification/core/full_refusal/outer_terminal.json": "04f2b06fe2a248bad31f8729278b5caa1b4d97f699e27a5d96c3ccb6fc94d973",
+    "results/E975/v1/qualification/core/full_refusal/run/producer.json": "703cbf88785ad249c043f8cba592fca2cc420225f5dd5214c470ea2cc0f50e58",
+    "results/E975/v1/qualification/core/full_refusal/run/producer_launch.json": "3081da1d094edf0d07bf8e883f28d427101cec683a8941fac030a726e9f93f0b",
+    "results/E975/v1/qualification/core/full_refusal/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_refusal/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/full_refusal/run/producer_terminal.json": "b634432044cf9d28e71344a1d5b065c426ddcc7c14119e673bbc234769ee85d0",
+    "results/E975/v1/qualification/core/full_refusal/run/reference.json": "818de9744c1c16672dd9fbe3f51adebe45a4f3037a358ad96c46bf72b38f7598",
+    "results/E975/v1/qualification/core/full_refusal/run/reference_launch.json": "7400a6d8240e619a489de30d10c739c568afec8d53c7f84f0a03f1d61601e830",
+    "results/E975/v1/qualification/core/full_refusal/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/full_refusal/run/reference_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/full_refusal/run/reference_terminal.json": "a5ddd9aca5c0a2a5e34d7daa34768985eb3cb52f92ece7607dd39e2662247d47",
+    "results/E975/v1/qualification/core/full_refusal/source.json": "fa5f2d939ca09108681a5e988105ea1ac0025c9ba2dcc20c6e630d357b7d0bea",
+    "results/E975/v1/qualification/core/partial_producer_deadline/config.json": "c715dfd9b8e931af39139fd94075aef75641f4d6fd6fc0b840b75f5bbd7c54d0",
+    "results/E975/v1/qualification/core/partial_producer_deadline/final.json": "1668125c292d54a565053f0dabe0e76778e130b41f2b29880a17ef7cf85622f1",
+    "results/E975/v1/qualification/core/partial_producer_deadline/run/producer_launch.json": "790e0c7a9d9c170cec7886f73fbe7234df851010cbd0795569c02e338471e420",
+    "results/E975/v1/qualification/core/partial_producer_deadline/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_producer_deadline/run/producer_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_producer_deadline/run/producer_terminal.json": "671bf0f85d7335a2194701df41a74781bf0782166d8fa24b898549ac158dddb4",
+    "results/E975/v1/qualification/core/partial_producer_deadline/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/core/partial_producer_failure/config.json": "fd56f0f829f9ec20d709ba890ae055447ff1e488dae1bc00688084bebac91f99",
+    "results/E975/v1/qualification/core/partial_producer_failure/final.json": "f197ca26d0697d8af9f15e812faf167b2537c439deff4752421a188fabf6e137",
+    "results/E975/v1/qualification/core/partial_producer_failure/run/producer_launch.json": "4e44075d8f0712a7e168613bfae09a0e3e0edd21d233089bcc17d1cca81f946b",
+    "results/E975/v1/qualification/core/partial_producer_failure/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_producer_failure/run/producer_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_producer_failure/run/producer_terminal.json": "202430536fe56fbaccad6d9303563173afc1b283a7dc2afb3145389025d539b6",
+    "results/E975/v1/qualification/core/partial_producer_failure/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/core/partial_producer_missing/config.json": "a3ec117ba48ccbc0b8d475f3b4b921646a5f3f314198a86fefde2f95c855acc6",
+    "results/E975/v1/qualification/core/partial_producer_missing/final.json": "d8e54408e67be195c1ede0566a1d0c2b185846c30312894dafa47b6f68894b2b",
+    "results/E975/v1/qualification/core/partial_producer_missing/run/producer_launch.json": "f87a59cef60a44fda00dc85ce4efffac680f175c84efd1dbf1cbbc54e5ec42b0",
+    "results/E975/v1/qualification/core/partial_producer_missing/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_producer_missing/run/producer_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_producer_missing/run/producer_terminal.json": "100cb4653f820c8b8c283f1de097a47e41550ad187c1cef6ab823ebc6308d151",
+    "results/E975/v1/qualification/core/partial_producer_missing/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/core/partial_reference_deadline/config.json": "c17f0cea2bbe6227409519244617b4f2f384b64e2c1035920fc84c037034a685",
+    "results/E975/v1/qualification/core/partial_reference_deadline/final.json": "5750579d31ed3b4bb832d83ba70caea1ff285e9b91d240520df4b55f9b1e6aa4",
+    "results/E975/v1/qualification/core/partial_reference_deadline/run/producer.json": "703cd97d87c7d0d27dfc5b1e2d9d2b2f8acaf09736cffab80894d9da76354bd2",
+    "results/E975/v1/qualification/core/partial_reference_deadline/run/producer_launch.json": "b585ff0e9447dcb23b2185d8afd5c9bf59e40d79f79e72101c00e7a4be0b302f",
+    "results/E975/v1/qualification/core/partial_reference_deadline/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_reference_deadline/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/partial_reference_deadline/run/producer_terminal.json": "60c8b85b43c0c15733f7d4df418b7eb771a2fb537331f676eeb0895f806d9af5",
+    "results/E975/v1/qualification/core/partial_reference_deadline/run/reference_launch.json": "358eea31197eadbfbeb5ef5cec9f7b644d870ca18a6118fa533798236477c93e",
+    "results/E975/v1/qualification/core/partial_reference_deadline/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_reference_deadline/run/reference_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_reference_deadline/run/reference_terminal.json": "2998c8dcbc91d6104d141559565990d5a66560e9dd214dfd8f210b2a4cebdc2b",
+    "results/E975/v1/qualification/core/partial_reference_deadline/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/core/partial_reference_failure/config.json": "ed8b944ab1dd5de494dc28c33af1f22660061fa5070cb22660ae1eade67e0363",
+    "results/E975/v1/qualification/core/partial_reference_failure/final.json": "14fd237276809b72fb05c275be0e66632609fa8a4581f3afff27bed792ce27ce",
+    "results/E975/v1/qualification/core/partial_reference_failure/run/producer.json": "bb26a211dcb00728fc1a734ad183b8edbbc4e721da05f57ba5d06751ca6eec75",
+    "results/E975/v1/qualification/core/partial_reference_failure/run/producer_launch.json": "d756aafe6ab2823498d9ecfab6f85aa727e5b01f283ba60c48ee46be7d70bf77",
+    "results/E975/v1/qualification/core/partial_reference_failure/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_reference_failure/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/partial_reference_failure/run/producer_terminal.json": "a81c3cfb88db70adefd905b6ede91004952e46387c5813cc34ef9d86616d3f8e",
+    "results/E975/v1/qualification/core/partial_reference_failure/run/reference_launch.json": "f9fb322d9653f10b00c83d3000a8cd9a0e54c249115df743deac2b188e68bf69",
+    "results/E975/v1/qualification/core/partial_reference_failure/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_reference_failure/run/reference_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_reference_failure/run/reference_terminal.json": "19efd3f308db72a2b081027444e6701e291de806c057e2d3e368aa1d305d8a33",
+    "results/E975/v1/qualification/core/partial_reference_failure/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/core/partial_reference_missing/config.json": "8948115e732dd67277821b967c749376284b8d5ab198c883477db99105f30343",
+    "results/E975/v1/qualification/core/partial_reference_missing/final.json": "0a1010a9029c959c714d67197f89b358e6f8c2d3159503d92d2e44c0e7e690b2",
+    "results/E975/v1/qualification/core/partial_reference_missing/run/producer.json": "aeb7a7fd88b049550c1629647316805c63bf40f93dcc02daf93dc2fad715e52d",
+    "results/E975/v1/qualification/core/partial_reference_missing/run/producer_launch.json": "adde78187686a945ba352aeb5b348133ed32e7edbdc96374e20b170d42109a98",
+    "results/E975/v1/qualification/core/partial_reference_missing/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_reference_missing/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/partial_reference_missing/run/producer_terminal.json": "64280c0f4d29e0af3b52d3a21b07d2ae5fac137570a9ae04ed9020fa9148b061",
+    "results/E975/v1/qualification/core/partial_reference_missing/run/reference_launch.json": "a5ec16a5f08ba941bca8154346ba809e952251a63112538469b50e9fdc15ac7c",
+    "results/E975/v1/qualification/core/partial_reference_missing/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_reference_missing/run/reference_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/partial_reference_missing/run/reference_terminal.json": "8d2312f10a45a83b6003de5f3810475011b8f571afb90e48f98c319fd590362e",
+    "results/E975/v1/qualification/core/partial_reference_missing/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/core/standalone.json": "5cc49043f91e9bb7731444c8f844dc9e8d4cc5db266729d2f7201db435b9a989",
+    "results/E975/v1/qualification/core/standalone_launch.json": "7fc60e515e8aa557c6299ebd8d72b9977e12259dd4e21089b5b87e5ad2c0ec9e",
+    "results/E975/v1/qualification/core/standalone_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/core/standalone_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/core/standalone_terminal.json": "51f98aa2ba01c0f6831ab52e58f6b78fb0f534232ae0f30959f57aabe20dff9a",
+    "results/E975/v1/qualification/outer/deadline/config.json": "0737d3b78bed0f78c546732e6b797deb99407a5b49f19351f4d6f1a2bf7afdf9",
+    "results/E975/v1/qualification/outer/deadline/config_controller_launch.json": "f59409e761e9d50be7eb94df5bff01769dddf49b5b70f54358527ac847ec902f",
+    "results/E975/v1/qualification/outer/deadline/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/deadline/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/deadline/config_controller_terminal.json": "9a559d09bb3da1bb5ecd9e02ee20d758cd953531a81855f122b7fbe7949079fb",
+    "results/E975/v1/qualification/outer/deadline/entry_launch.json": "f553304f4b6f55d5d4241793c79b0baa7490063237eda79134073f256539c402",
+    "results/E975/v1/qualification/outer/deadline/entry_stderr.bin": "0701e9685bf1bc9457a8042cf478d1dabc404add14d0198c029308bb98848608",
+    "results/E975/v1/qualification/outer/deadline/entry_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/deadline/entry_terminal.json": "0df377d8c7a5d96cbb07c1211bf867ba847a33ec57a2b6d3d638a32c96742f12",
+    "results/E975/v1/qualification/outer/deadline/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/outer/existing_dest/config.json": "86ac735ea103160e4581dc1c51fc0db1c9be29603e356f87163d4a587ddf6142",
+    "results/E975/v1/qualification/outer/existing_dest/entry_launch.json": "e8ef68a99b946800f1403c94747059e7dffb490850ab0170a5b9630cdd486305",
+    "results/E975/v1/qualification/outer/existing_dest/entry_stderr.bin": "ebf56eceef82d4061e50b6ab9df1479bab29d349f8ec1b9fe9232acc6151ae92",
+    "results/E975/v1/qualification/outer/existing_dest/entry_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/existing_dest/entry_terminal.json": "b2fbeae5c0035f381512c9431574d3b6f11c6e9ecf39b0a3daa39ebee47e2182",
+    "results/E975/v1/qualification/outer/existing_dest/final.json": "6418b617767fe968c6a7876bef54fc6516987c10e74ee5c3fbf2a86b78cbd8f7",
+    "results/E975/v1/qualification/outer/existing_dest/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/outer/failure/config.json": "2b07354dd26b037940f4be35cb0dd26c8a792e5becc07e59a96f69d53326bc49",
+    "results/E975/v1/qualification/outer/failure/config_controller_launch.json": "c44e9720992b48f930018c547fc86f6a10688c28436a0dd794267fa20069bb7f",
+    "results/E975/v1/qualification/outer/failure/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/failure/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/failure/config_controller_terminal.json": "bb1ee98db10c586a98813499c417b8cf6cbe98ec4a539b8267c1a05c32f874e3",
+    "results/E975/v1/qualification/outer/failure/entry_launch.json": "623ad747e2d9128c0198a53b16daa4dbdfd68ab75478327229ed98d31c018451",
+    "results/E975/v1/qualification/outer/failure/entry_stderr.bin": "0701e9685bf1bc9457a8042cf478d1dabc404add14d0198c029308bb98848608",
+    "results/E975/v1/qualification/outer/failure/entry_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/failure/entry_terminal.json": "716c9a1fb5d658da1f8a628d35e03872d9ddde2628cc4393c45ebb0ad92c9c99",
+    "results/E975/v1/qualification/outer/failure/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/outer/missing/config.json": "639075c7a2ea7c82f435543b641dce1f6bda98224918895e4764ebd666a02ae1",
+    "results/E975/v1/qualification/outer/missing/config_controller_launch.json": "68d8f40487588cbbb24e4fc7c659dfac477f1f3cc96d8676632a1053715187fc",
+    "results/E975/v1/qualification/outer/missing/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/missing/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/missing/config_controller_terminal.json": "35a8d78aa5d6133fac5603acff2839bf5bbe480928e1d9eaccf12ca6b9853a38",
+    "results/E975/v1/qualification/outer/missing/entry_launch.json": "ba877990184ea36602f5a347baf99ad072365f5e74ebff94440c2eb27363ba86",
+    "results/E975/v1/qualification/outer/missing/entry_stderr.bin": "0701e9685bf1bc9457a8042cf478d1dabc404add14d0198c029308bb98848608",
+    "results/E975/v1/qualification/outer/missing/entry_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/missing/entry_terminal.json": "d1278665b1684c5a03234ff38b85318f0924148046aa08c8670a23bf4c7ddedd",
+    "results/E975/v1/qualification/outer/missing/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/outer/missing_config/config.json": "f76623da6fe048f06d7932113ecd960523c876d735281c3b4008451c06fc6d2a",
+    "results/E975/v1/qualification/outer/missing_config/entry_launch.json": "9f1ec588c5d06d483cca6f8b12b2a34ecaf5b53e44084242ed0108faec5d7ee8",
+    "results/E975/v1/qualification/outer/missing_config/entry_stderr.bin": "df83858b04f1f7ece6a39712d767b22e5253bccca7d4b80cfd3a0467cd20ec4a",
+    "results/E975/v1/qualification/outer/missing_config/entry_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/missing_config/entry_terminal.json": "dd611fdf110eee67f3e62c7b0620eec49a8de3ca13c03790409d990c46d154b3",
+    "results/E975/v1/qualification/outer/missing_config/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/outer/narrow/config.json": "d93f51c1a83ff5249fe96e9a7d6cf8d951dbe0ab6f9d36f425b32461324546c2",
+    "results/E975/v1/qualification/outer/narrow/config_controller_launch.json": "689d7dd410d7e49f38b79a3dedc742068297d19001b2983f78eb94d71fd04ded",
+    "results/E975/v1/qualification/outer/narrow/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/narrow/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/narrow/config_controller_terminal.json": "25fb26889ac2dea6189b5c3ace6e259b052d5fa96da1b7da09e88ea683e75208",
+    "results/E975/v1/qualification/outer/narrow/entry_launch.json": "fcc8bce7a678c61f5e97f096748e102899973d1bfaede58f9b03faf07e1a4ccd",
+    "results/E975/v1/qualification/outer/narrow/entry_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/narrow/entry_stdout.bin": "92e462d0fda51a96af0868410e12b3cbaa873e1a032d40c19885c43d067cf209",
+    "results/E975/v1/qualification/outer/narrow/entry_terminal.json": "b9d6f40ac1bdec1d865b410c7713b2b9c10b2fe0824a1acab27f6164f9f16da1",
+    "results/E975/v1/qualification/outer/narrow/final.json": "379c04165af294f25e7570970de3d3c201ededd718ad0d6e3f35a66f69f49f76",
+    "results/E975/v1/qualification/outer/narrow/run/producer.json": "e8473862234d07f4284a63881b2e67f6940f63bc78738ad6e06233ba74359ccc",
+    "results/E975/v1/qualification/outer/narrow/run/producer_launch.json": "6c59c753b814d6b3837e47de713c647c0bdd63c9f2ce52bc5c6b99a0b2d64846",
+    "results/E975/v1/qualification/outer/narrow/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/narrow/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/outer/narrow/run/producer_terminal.json": "7f11fcebcee39d998f1a882f49a9baa4933148a845bdb38d7a6d405fa3c33c09",
+    "results/E975/v1/qualification/outer/narrow/run/reference.json": "279ab4ca956df271a3c83c707a31da156931c588fa07ecb27d9c81126b02c113",
+    "results/E975/v1/qualification/outer/narrow/run/reference_launch.json": "7bdc3381a3ad195639b4cf3cafc7647b1f46851950e7380b221739b4d22875a2",
+    "results/E975/v1/qualification/outer/narrow/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/narrow/run/reference_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/outer/narrow/run/reference_terminal.json": "efcc43fa094fd4b0fd74eba9b8ab7c47a6bbcfdc15cb585e887eb7d9044dfcbb",
+    "results/E975/v1/qualification/outer/narrow/source.json": "e71da6ed8244552e2d5dc44a8bad6f875d9bd805886932eaa30132316a02b9b1",
+    "results/E975/v1/qualification/outer/negative/config.json": "64c575cd833916e54ab1fb84274f4020026dfdd46965eebd02ada758c10e8efa",
+    "results/E975/v1/qualification/outer/negative/config_controller_launch.json": "2d6334106e8042481a43a890af541d55e2f90112555ab603b616d05b783a7820",
+    "results/E975/v1/qualification/outer/negative/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/negative/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/negative/config_controller_terminal.json": "459b73f0dd91be83ead2127c14aa4b0a6f96f3c1d3a6d1269380ef495bcf4f88",
+    "results/E975/v1/qualification/outer/negative/entry_launch.json": "c69edc5e4f79a2893c0aae1696cb0ad6c5ee2a3f987081520ca9f0d06f3ad924",
+    "results/E975/v1/qualification/outer/negative/entry_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/negative/entry_stdout.bin": "92e462d0fda51a96af0868410e12b3cbaa873e1a032d40c19885c43d067cf209",
+    "results/E975/v1/qualification/outer/negative/entry_terminal.json": "90e029742601fefd16dadc1e5ba3f32af24da339b081d5126aca47edcc2e0e4f",
+    "results/E975/v1/qualification/outer/negative/final.json": "600d0356f9ca154a76b25899302a470a3a7a562160e7108b916a976e88e0fe33",
+    "results/E975/v1/qualification/outer/negative/run/producer.json": "eb836d7766ec678b9c1b16b3ba27342915d8a7e553723446efb47506b203b654",
+    "results/E975/v1/qualification/outer/negative/run/producer_launch.json": "6942347a0feb6d5015e245935edac3380048565d9f8e4752353178ead558b00b",
+    "results/E975/v1/qualification/outer/negative/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/negative/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/outer/negative/run/producer_terminal.json": "a1f9dc7fa497eb9a1643e6c452a4b5b2fbf25d4f17d78b3e0dd843cf19475492",
+    "results/E975/v1/qualification/outer/negative/run/reference.json": "0962067f77e8aba3a9223a9af48be6d01233eba405cf74a1e6b8b7a3bb95d186",
+    "results/E975/v1/qualification/outer/negative/run/reference_launch.json": "d5ba0e48d7cb0ce2933ec43ca61f2265a208cdecf185207f7329e1bfa71b61dc",
+    "results/E975/v1/qualification/outer/negative/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/negative/run/reference_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/outer/negative/run/reference_terminal.json": "cb106eefbe97ed4d5fda72f97bae925a8644a435a68099812e456d752ae0512d",
+    "results/E975/v1/qualification/outer/negative/source.json": "cb217a4aefa88903094d7257c5ae64e379ed8adf273d1eb76ce6d7eb9ad8ddbf",
+    "results/E975/v1/qualification/outer/positive/config.json": "8d99d1ea9ea2e2c77c74861c1dc2f4af6ccbe233112b29f6d8966b7186b0043b",
+    "results/E975/v1/qualification/outer/positive/config_controller_launch.json": "004252cb4a03ba75f8ebc2ace66537443c40771c4000afab8d29e90932215ebd",
+    "results/E975/v1/qualification/outer/positive/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/positive/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/positive/config_controller_terminal.json": "1b9da164066fef0ad06385e0b990f3d47654f48fc538bb4ad8f29fba31c7b491",
+    "results/E975/v1/qualification/outer/positive/entry_launch.json": "2cc26e07db28b9059f0d97c8c487f1b4d61555968566bb6ff0224c0a022b94f2",
+    "results/E975/v1/qualification/outer/positive/entry_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/positive/entry_stdout.bin": "92e462d0fda51a96af0868410e12b3cbaa873e1a032d40c19885c43d067cf209",
+    "results/E975/v1/qualification/outer/positive/entry_terminal.json": "96db7488b391f6391a7181b08665c6f4249c593511052a30c412d6e8235ca960",
+    "results/E975/v1/qualification/outer/positive/final.json": "f937cdf12125d0adca0d3569454885286bd356c8b7a104ded9abc953c58aa602",
+    "results/E975/v1/qualification/outer/positive/run/producer.json": "1a4c254e07b57a128b54d130482827e77c59286afd433ceeb5590a74225a73c5",
+    "results/E975/v1/qualification/outer/positive/run/producer_launch.json": "60034b443a8e812f4768122ec87f8b9dc3ff2c7f2eaa242bb3c5ebaa7d3cc4b7",
+    "results/E975/v1/qualification/outer/positive/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/positive/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/outer/positive/run/producer_terminal.json": "fdd18b4d991984816e4f0b176f90abbf8932764cd4d7faab7e6511f315f3b212",
+    "results/E975/v1/qualification/outer/positive/run/reference.json": "405c3258d81bd3c819162de94fa1f144763bf04339342737b78c1393571bcc32",
+    "results/E975/v1/qualification/outer/positive/run/reference_launch.json": "56f5c6713bee23de2147fbc00c52d2de4aa6a8d057dbf713c52dbaca2bac84b0",
+    "results/E975/v1/qualification/outer/positive/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/positive/run/reference_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/outer/positive/run/reference_terminal.json": "34b86741e76f3f3d0a2d92e56b9fade80655d653ca3c1f8c8d1f8bfd775d60f1",
+    "results/E975/v1/qualification/outer/positive/source.json": "9528aa9793fa735e780f66eb0e72804813659751f3b00163c04b2686fbdfdc69",
+    "results/E975/v1/qualification/outer/refusal/config.json": "89290da8ebbdd361114de2a335d40d3a94577b593e2a1cc08fce78f12ad396be",
+    "results/E975/v1/qualification/outer/refusal/config_controller_launch.json": "7a0fdc119dbc1ef6f63733d9eae8e1f72f47b35bfa48ec517018dae4d0e39f5e",
+    "results/E975/v1/qualification/outer/refusal/config_controller_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/refusal/config_controller_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/refusal/config_controller_terminal.json": "77e0511f42d5a35bcda02a937a425afcf0400922003aef8109b530500695353b",
+    "results/E975/v1/qualification/outer/refusal/entry_launch.json": "44339645c39309eb15b6646e38e628e7cede829b55de1f13dcac6a0f46ebffcd",
+    "results/E975/v1/qualification/outer/refusal/entry_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/refusal/entry_stdout.bin": "92e462d0fda51a96af0868410e12b3cbaa873e1a032d40c19885c43d067cf209",
+    "results/E975/v1/qualification/outer/refusal/entry_terminal.json": "a484702dba687c55d308db2797ed23d9cafe7b4b3bf3a0b5ae1adcf2614af00c",
+    "results/E975/v1/qualification/outer/refusal/final.json": "3c9b711447257b51c21da3eacf7bf3ad2a79492622dd4a0a58e61ef700ac179c",
+    "results/E975/v1/qualification/outer/refusal/run/producer.json": "2cccce28e763d0e47f8f01a99a928d7781436471dcf351bf34d26fdefec2e8c0",
+    "results/E975/v1/qualification/outer/refusal/run/producer_launch.json": "1446e05e6a6ab98c096f6120396a4ee65878d9b190e80bd5134e16631205b18b",
+    "results/E975/v1/qualification/outer/refusal/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/refusal/run/producer_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/outer/refusal/run/producer_terminal.json": "7aae701225bad82c1dfe9c3008232d65224a09938b2061310fcb0775935ab0d7",
+    "results/E975/v1/qualification/outer/refusal/run/reference.json": "11dc799871aac8689bb03e339fbece84f893a630e3b3f1c033e6b799e5f0307c",
+    "results/E975/v1/qualification/outer/refusal/run/reference_launch.json": "b29d84084f63cbf21612b93a7c0e02435912ed62592600e04906dffddbc962d3",
+    "results/E975/v1/qualification/outer/refusal/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E975/v1/qualification/outer/refusal/run/reference_stdout.bin": "bd8640b8a3d1ffb426cd933dc67ea3eed4f35ee52bcad008f5e43b6e34c8864a",
+    "results/E975/v1/qualification/outer/refusal/run/reference_terminal.json": "117725c71c1dd22e560cef2ae9db55ca06dbd494f9c035766b075486eadaa1bb",
+    "results/E975/v1/qualification/outer/refusal/source.json": "fa5f2d939ca09108681a5e988105ea1ac0025c9ba2dcc20c6e630d357b7d0bea",
+    "tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "tools/E844_io.py": "7834f458fdb92d078b1ad421e5942ecd79319683946e6ca56e68beb8d21c0e55",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "tools/E918_controller.py": "f858d105a0c61f97f6e73f27347b460804a19f2ea52cb467a01094e9cb083c8c",
+    "tools/E918_io.py": "f6cb4332d12014f3bff0bc20e9a6c0d940e2ff428ab2d45159061f5aed805eab",
+    "tools/E969_request.py": "e4a6f539eb4f7caa9c3fdf25542de8c15d5d16c275795ccefdb472c1016a09e6",
+    "tools/E971_actual_driver_entry.py": "20979080fbfe1c8df4fe9eb9d6b5f1361a091b5ac7d025e0973d3bd5f8b31991",
+    "tools/E971_driver.py": "73655920f31490ae334d58ee53bf3fdb84b66303a18177c3887acf9da47c893a",
+    "tools/E971_io.py": "8c9e289d76f235fc4abc890695635f3846e673300a7297b1b163f3ac0fa96e86",
+    "tools/E971_qualification_helpers.py": "bd693f6eb14438baab11389024ef27fc7fac5d7f6daee6379166855d49099a30",
+    "tools/E971_worker.py": "ffe17fd470f252aba10044716e11abce74b1e2a55742e9ba0e13165803ab5aa0",
+    "tools/E973_request.py": "9c3d7621a069814559847eb9609e8fb6e44ca4293e96c8abff25d77f6f62a3bc",
+    "tools/E975_actual_driver_entry.py": "18a1b6fb44d3a8f1abfac3b95d745530e14b3519bf3f1448273ad726c813d85d",
+    "tools/E975_driver.py": "e4883274628c21b8c6152fa97229da66256fcaf828190579ee93f82c61560731",
+    "tools/E975_io.py": "401c998f52157962c959b2ec06767e4bf9e8a996c768c6ac98fd849f5f63ec72",
+    "tools/E975_qualification_helpers.py": "4d0b42987af030e8bc1a04ca1b13d82c73a9b9ee6067b5f93b8631122dd7db4f",
+    "tools/E975_redirect_A.py": "8fd6c744d413355e3ede2b6318544104fe79edd2203809d4b858dfa716bb452e",
+    "tools/E975_redirect_B.py": "1a46453f2530e6a5d99e0b44432bfb1d9713efc44507328532de2acf032b9653",
+    "tools/E975_worker.py": "4626c550033a019a365d8abb1c15f34563745429cc2ecb0a4e9522180c39f620",
+    "tools/OP007_plan_A.py": "bdf85c2ecc36e2d318d09fab6d75333d87a2694a9116384d6cc55ae55567b741",
+    "tools/OP007_plan_B.py": "e9af2d3d12fcca5c6b2842f83325efa6e28e7241dd1dcbd0e4dee935fda36890",
+    "tools/build_E971_OP.py": "8f00f83b84da6bfb74a2eecad86957200ec76d40c13618208f402347a65ca2d1",
+    "tools/build_E975_OP.py": "e595288385f407ef562987c96a511324709d64951f32606a64e7dd8880193cdf",
+    "tools/close_E971.py": "5ba6bd8f6d2695b876cb75141145d7fb2cdf5047e394f486aa95892bb5a872d7",
+    "tools/close_E975.py": "fa8fa2ff4bd2610943db2da0f4e51df7bdbd3ad51c3fac8523d7ee62c6022fe7",
+    "tools/final_E971.py": "6aed46176c055d95e96a672a9bd7cc78a9b8659c9b7dc2b89d39cf95f505c7ee",
+    "tools/final_E975.py": "fbd7a95f71a29f37a3c928707528c56035239664c945c76e85c714ceaaa13444",
+    "tools/freeze_E971.py": "6ae11d60c33db8ccf427df93f7c704393c33189a8d1488f18be154c66b13cb60",
+    "tools/freeze_E975.py": "91bd5be9263680ac43747d36aa968b98bbef8fd875d0ca601df829bfdddbf106",
+    "tools/issue_E971_launch_permit.py": "55475b4649d08e838cb328c7aaecdf4ab8b383a0bbb3abec27fabbe5a3bfa6ec",
+    "tools/issue_E975_launch_permit.py": "6cc718e47cf8957d7b64c3843b2816299bea1afc115080ac55643cf2779e152a",
+    "tools/prepare_E971_stage_manifest_OP.py": "037c5c69cdd8cc9085d2ee458d43ea03699a0e47d457f792ac951d344cc53bad",
+    "tools/prepare_E975_code_OP.py": "1f7fdecaafce96ed4487b83b690d0c830e5703cef0d74562be246952b342e803",
+    "tools/prepare_E975_stage_manifest_OP.py": "d9cda748bbb09c6fe1726eefaa4c9f040143895e95b0f17c9a5116cc21a69258",
+    "tools/prepare_frozen_scope_stage_OP_v2.py": "05e5bc7477dd6c88e82553fe055d2b2b5f92605544af1c063857aa14c0d7f5da",
+    "tools/project_stream_hash_OP.py": "da93db5f93b483e9af1ddd18841195398534b65a1b4314dc73e4b8e2686f826f",
+    "tools/qualify_E971.py": "323ad942a1424b0123e2238c8a4821670e905f436ae044815289f063d1b1eb34",
+    "tools/qualify_E971_outer.py": "19a650a96c72e849bf9696d1597c0509824aaad5c400280ee7f342912919ed3e",
+    "tools/qualify_E975.py": "fcabdd10de3f9b2ff0db36e329c0b5e3148a9db8a2121d0bdefa8aaa78c5c100",
+    "tools/qualify_E975_outer.py": "6ef250ccf6e42e8d20d1c69a4765459e2c5e607c1a463895e0f6eb108339c30a",
+    "tools/register_E975.py": "c96d41612cbceb7a7bb0d3e5afc0d54a4f01c7349a29c6938059d9db40096884",
+    "tools/research_checkpoint_helpers_scoped_v6_stream.py": "6033ed9a71960e82f36c7fd9eb4acf61298c8314b5918ae0adf59fa96917700a",
+    "tools/run_registered_stage_OP.py": "58034de085672e355286c381486a39e20b36bbdf9a2d911b1d17fa1e0e8332cd",
+    "tools/stage_completed_scope_OP_v5_stream.py": "a2db319832665cf5a4c1617ff391d8bebb423e8e987de3bc4844f69461bde946",
+    "data/metadata/E975_code_freeze.json": "ab3d32ad009c2526e35f18ccb24c2a2325f36a5ea8e4c264862f2b63c7816b8b",
+    "results/E975/v1/launch_permit.json": "ca3ff9406f91048c58f0a55fc31f0fdfeba9f393c156424edcec2ea72bb8b309"
+  },
+  "all_owned_children_ended": true,
+  "owned_virtual_transport_not_source_network": true
+}

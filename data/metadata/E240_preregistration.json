@@ -1,0 +1,50 @@
+{
+  "experiment": "E240",
+  "frozen_utc": "2026-10-04T15:23:48.575973+00:00",
+  "protocol": "experiments/E240_three_cycle_neighborhood_protocol_v1.md",
+  "sha256": "9cf114cb8134755a6a5db625903e64835a1fa28a1231f28f5ec04452216a7246",
+  "code": {
+    "tools/E240_three_cycle_helpers.py": "e2278303ee7615c71e037c058a03313b303e7934bffcf7d26588456b8112bcba",
+    "tests/test_E240_three_cycle_helpers.py": "f46291c7333c1c5232bb0c8bed2e164b41328435513721e1755898572b1ad44a",
+    "tools/prepare_E240_three_cycle_neighborhood.py": "015c001b5aa6a5d32367f0c5292316302b8e0bb7a41ea1579393b488b9137927",
+    "tools/run_E240_three_cycle_neighborhood.py": "2f7f2fbf60d92cd861e29010fe5508301fb0844c234adef3393bfbc75d9a7034",
+    "tools/verify_E240_three_cycle_neighborhood.py": "9799d2a48faf149ed64b546b08de6cdd21ec6dbdd840f0f9620c923bf836836f",
+    "tools/register_E240_three_cycle_neighborhood.py": "1e0c1bc6ddec8f7a68db2fbe92a9fbc5744da685594577d62777adff95896688"
+  },
+  "inputs": {
+    "results/E233/report_artifact_manifest.json": "cc46fcd5f33d07b7bd8e3f98d195741d169be069e5e4e9e9ff182cedad8b990d",
+    "results/E233/v1/validation.json": "545dd29f3d86eaf7a87ff892fb37a5f64a8210e2894f36681e0418fc72762a5e",
+    "results/E233/v1/requests.json": "274fd98e9f0a95ec938c73e4d1f0b09647ec67b0bb5a0f63d120d08cc7de4062",
+    "results/E233/v1/audit_only_truth.json": "149f1d4a098fba36f05af93112bc64fe25be0165e8f1b653f01f28e25e5c2ec5",
+    "results/E233/v1/searches/00.json": "805d245992bd90c7e4ccfda988665d60f44f49322bbfc435da06ee7537394d35",
+    "results/E233/v1/searches/02.json": "17dfd24e212cdac7613053debb7a768c6e77309125a72450c85e1ce1fbdc0248",
+    "results/E233/v1/full_neighbor_diagnostics.json": "74a92f08475b8ca438679de26ba394e4271c236b3b4bc80b674fc6d782bbdff3",
+    "results/E221/v1/context_weights.json": "1b17d84831e505a938df326b6c3bcbb043aa594e1ab8d7d86335ee395b82f1e4",
+    "results/E218/v1/letters.json": "b19fa8713a6b97b976b14507205bf97916ee08a1d89f575f76158ffb26e268dc",
+    "results/E239/report_artifact_manifest.json": "87ebee41722f128fd129f6ceabc79365b825df7a4d47e8319dc8cd8a069ebd4e",
+    "results/E239/v1/validation.json": "674cefd773dfe3e9dc10b629793b8bab7c63fad125d6c8bd7e1f876e20e232b5",
+    "src/statistics/partial_channel_key_bound.py": "fbc686e0f1fd76c400fa047d153ea3fdf35878170acd7e159a08eb6a90cd08d8",
+    "src/statistics/compiled_channel_key.py": "ec73b4119f4548c9c67995e21aab041ba66849830a4753364aced01b100854bb",
+    "src/statistics/sparse_trigram_channel_graph.py": "323f802a7bcf9279f642f3657ecdb99f4dbf1f7418e9d87ff81003f67e4572e3",
+    "src/statistics/trigram_channel_graph.py": "98f82c1f8d3dfa7ce5b53cae69ad8b276f7af0b923d8ed8be02f2ae6956a8473",
+    "src/statistics/component_channel_graph.py": "ebfc99502893679d4f186f68a1feeefe19cf36662074ed209d8e866b97da27b2",
+    "src/statistics/context_reading_graph.py": "5c6e2739a301eb26420a54ed8c2921f86f49e1cb8565614c1c2b0278adcfbb02",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "tests/test_partial_channel_key_bound.py": "705a3c1113f061e0c9a4a635666fc9846b157fc40798b48be4c9e5d82ac61fd3",
+    "tests/test_compiled_channel_key.py": "065419bc36bfdf1182b26641464b3fd6b493478dbb5abb14ce91ab4bf2f1880b",
+    "tests/test_sparse_trigram_channel_graph.py": "8e4fc459e68cd02ff4207f6be26ff46b5f7168d089a9dd3869de6683e6ae49da",
+    "tests/test_trigram_channel_graph.py": "e92e711559fd312889de5949cbb47f72d3bddf864c2165fd253ae931836c32bf",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "before_neighborhood_or_bound_outputs": true,
+  "fixtures": 95,
+  "request_indices": [
+    0,
+    2
+  ],
+  "moves": 7590,
+  "full_key_audit_parses": 7592,
+  "bound_compatible_completion_checks": 43516,
+  "one_neighborhood_not_climb": true,
+  "prior_unique_hash_checks": 27230
+}

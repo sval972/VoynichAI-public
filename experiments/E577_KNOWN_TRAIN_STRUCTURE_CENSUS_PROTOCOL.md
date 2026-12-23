@@ -1,0 +1,11 @@
+# E577 — Prospective structural census before another inference sample
+
+Register before census and candidate selection. Use only exact already exposed E498/v1/case_0.input.actual_plaintext; preserve literal spelling/BASE_MARK/Unicode and 718original occurrence indices. No new manuscript, language source, protected text, scoring or code inference. E576's two-unit refusal remains unchanged.
+
+For each maximum unit length in [2,3,4,6,8], retain first occurrences of distinct word types with2..maximumBASE_MARKgroups, each group starting with a Unicode letter. The fixed seed is E576's original literal word at source index30; do not replace it. Build connected components of the word-unit hypergraph, retaining every eligible type and unit. For the seed, run the same earliest-overlap/rescan rule to four types. Record full/partial selections and active units; refuse that limit if fewer thanfour or more thaneightactive units. No selecting an alternative at a limit after an inventory failure.
+
+Candidate rule, frozen before outcome: choose the first maximum in the fixed ordered list whose exact greedy selection is READY. If none, report no prospective sample. This is explicit training design based on source structure, not fresh validation or an outcome chosen for solving success. No inference in this experiment. A later registered pilot may use the frozen candidate with the existing eight-slot/254value domain and exact limits.
+
+P1 ten scientific fixtures pass. P2 maximum2reproduces E576's27eligible types and one-word seed component. P3 eligible sets and entire seed components are nested as maximum increases; independently verify connected components and every earliest choice. P4 candidate is precisely the earliestREADYlimit, with no word replacement or solver exposure. No prediction that a READYsample exists, is asymmetric or identifies a key.
+
+Use union-find production and independent word-unit breadth-first audit, with direct literal grouping reconstruction. Bound maximum120seconds/checkpoint each of5limits, expected below30secondsCPU/<10MB. Freeze outputs before independent audit. Every report includes plain-language findings/limits/nextstep. Preserve all failures and local commit; noGPU/Azure/publication/contact/reset.

@@ -1,0 +1,27 @@
+{
+  "full_budget_completed": true,
+  "completed_rounds": 600,
+  "updates_per_arm": 38400,
+  "total_updates": 153600,
+  "outputs": 2048,
+  "emission_matrices": 1024,
+  "primary_correspondence_pass": true,
+  "source_fit_pass": false,
+  "generated_background_refusal_pass": false,
+  "joint_engineering_pass": false,
+  "rows": 176,
+  "original92retained": true,
+  "added84retained": true,
+  "source_labels_changed": false,
+  "canonical_C_tensor_layout": true,
+  "width_augmentation_applied": true,
+  "balanced_sample_counts": {
+    "fit01": 4800,
+    "fit02": 4800,
+    "fit03": 4800,
+    "fit04": 4800
+  },
+  "adaptive_FIT_only": true,
+  "CAL_FINAL_native_unselected_author_test_exposed": false,
+  "physical_glyph_truth_certified": false
+}

@@ -1,0 +1,37 @@
+{
+  "utc": "2026-10-17T08:10:56.653896+00:00",
+  "before_implementation_GET": true,
+  "exact_HTML_URL": "https://www.jstor.org/stable/4471313",
+  "lead": {
+    "source": "literature/notes/LR133/05_record1_return.json",
+    "start": 21,
+    "end": 57,
+    "literal": "https://www.jstor.org/stable/4471313"
+  },
+  "max_GETs": 1,
+  "max_redirects": 0,
+  "max_retries": 0,
+  "byte_cap": 8388608,
+  "socket_seconds": 45,
+  "child_seconds": 120,
+  "requires_reviewed_network_permission": true,
+  "default_verified_TLS_unchanged": true,
+  "no_scripts_or_links_executed": true,
+  "max_PDF_downloads": 0,
+  "max_views": 0,
+  "bindings": {
+    "data/metadata/LR133_exposure_log.json": "a2c68fba43ba4b12414fafa533eb42c21c28a4305ba5cbe45b88b00e095e369f",
+    "data/metadata/OP005_code_freeze.json": "a3b581bcbfaa0a4c4cd3d226dcc458e9e5b890e6b37f66f661a018055227a00d",
+    "experiments/E779_JSTOR_LITERAL_HTML_DELIVERY_PROTOCOL.md": "84871bdeea8eef1a130cb35417ed5d14bf584499476512ae7853490725876b63",
+    "literature/notes/LR133/05_record1_return.json": "abfc2c3327fad1b336efa9cc9e3a3bfa26a26e5759f5225392e84bf632257186",
+    "reports/E771_EXACT_CNT_BW_ENTITY_REPORT.md": "d59d1bdebe7ce2e3cccfecb12997e002f074160fe4236b0e65cab2c16617f0fd",
+    "reports/E772_CNT_NETWORK_PERMISSION_ENTITY_REPORT.md": "664541b0138a4800e8ab1966370c0b51f14af0b150809f27d4b6e3374c941715",
+    "reports/LR133_ROSE_ARS_NOTARIA_IDENTITY_REPORT.md": "ec36622ef56f4bbfedeb43f3f505f6cc859e77b9b39148e5a49d766950a5b42c",
+    "results/LR133/v1/independent_audit.json": "4a02630eff6c49e2150e22c46016ceaf83454dcc92d76f0bdada53974db667c5",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "tools/register_E779.py": "3abe7b5f14e846a63937377ede3f883d1e6ec966b356237fb2872d34f9eae469",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

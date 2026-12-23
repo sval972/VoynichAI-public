@@ -1,0 +1,42 @@
+{
+  "utc": "2026-10-22T07:22:08.556121+00:00",
+  "protocol_path": "experiments/E1002_PROPOSED_CHARACTER_CONTROL_DOCUMENTARY_PROTOCOL.md",
+  "source_spec_path": "data/metadata/E1002_source_spec.json",
+  "before_implementation_and_external_request": true,
+  "primary_prediction": true,
+  "primary": "All three explicitly supported in fixed window: individual-character instances, multiple human drawers, named partitions",
+  "candidate_identity_and_provider_UNVERIFIED": true,
+  "manual_review_bindings": {
+    "reports/E912_JOINING_UNCERTAINTY_REPORT.md": "871880a824c27ac91501696a9107bb84763472b5375641e1ce0ff32bc23ec4c5",
+    "reports/E930_CONTINUITY_JOIN_CREATION_REPORT.md": "4d98901f93e132dd5c55013264b905fcaa0f5a93d0fb06dabb5119c6d47eaf88",
+    "reports/E948_EXACT_COMPONENT_INTERVAL_REPORT.md": "df5ae4878b451eee53f9452a04b9da6fa1f726a5caefa445daf216c357c19936",
+    "reports/LR006_SEEDLING_SOURCE_REVIEW.md": "1ec71f9bb3cb2030fdf0a461377f6cce8e9b52b85c93a13f83c96d0539a8603f",
+    "reports/E999_ANNOTATION_LOCATOR_REPORT.md": "c2d1e0d2c4feae0601e70214a3b5e3357b20a3ec9ce732e3cc2981e5788ff3e7",
+    "reports/E1000_CACHED_FRAME_DIAGNOSTIC_REPORT.md": "945bd21eb82395d96b313068e4076be12b2d177a15a7df26bcf36381503ce4bd",
+    "reports/E1001_FIXED_LENGTH_KEY_OVERLAP_REPORT.md": "049207920d9d348b5e75b595e89be92e5ac1e29cbfb0295a118c224292cb726e",
+    "reports/E1001_COMPUTABILITY_LIMIT_ADDENDUM.md": "93edd42e94bd1d55a684178e6468af20cce8cf37f4c65d7ce78db1cd67012c0d"
+  },
+  "bindings": {
+    "reports/E912_JOINING_UNCERTAINTY_REPORT.md": "871880a824c27ac91501696a9107bb84763472b5375641e1ce0ff32bc23ec4c5",
+    "reports/E930_CONTINUITY_JOIN_CREATION_REPORT.md": "4d98901f93e132dd5c55013264b905fcaa0f5a93d0fb06dabb5119c6d47eaf88",
+    "reports/E948_EXACT_COMPONENT_INTERVAL_REPORT.md": "df5ae4878b451eee53f9452a04b9da6fa1f726a5caefa445daf216c357c19936",
+    "reports/LR006_SEEDLING_SOURCE_REVIEW.md": "1ec71f9bb3cb2030fdf0a461377f6cce8e9b52b85c93a13f83c96d0539a8603f",
+    "reports/E999_ANNOTATION_LOCATOR_REPORT.md": "c2d1e0d2c4feae0601e70214a3b5e3357b20a3ec9ce732e3cc2981e5788ff3e7",
+    "reports/E1000_CACHED_FRAME_DIAGNOSTIC_REPORT.md": "945bd21eb82395d96b313068e4076be12b2d177a15a7df26bcf36381503ce4bd",
+    "reports/E1001_FIXED_LENGTH_KEY_OVERLAP_REPORT.md": "049207920d9d348b5e75b595e89be92e5ac1e29cbfb0295a118c224292cb726e",
+    "reports/E1001_COMPUTABILITY_LIMIT_ADDENDUM.md": "93edd42e94bd1d55a684178e6468af20cce8cf37f4c65d7ce78db1cd67012c0d",
+    "experiments/E1002_PROPOSED_CHARACTER_CONTROL_DOCUMENTARY_PROTOCOL.md": "7656331be646753b96c01b94ca3492b7fcc9dc08db9121123193c7658a5fa83d",
+    "data/metadata/E1002_proposed_README_history.json": "3aca5dddee8125dab7b3ed0a19beb10914878327e359031d0fef1dd2c0c5f954",
+    "reports/RESEARCH_DECISION_AFTER_E1001.md": "f365c149d9d4455eec6f558011e58105ea08c7b07790b2718faa0cbcae636987",
+    "tools/register_E1002.py": "3274ef1ae1de6634f7f6b91e8339fd25bee5646d9c7b8105c7bbdb8fe360b093",
+    "logs/resume_20261019_checkpoint_217.json": "507674f9c2c92ff0b028766124ae837a80a9e30d7df856c950da69de66233810",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "data/metadata/E1002_source_spec.json": "d2e61fe554b7f5551cafff699f0b44907b54fc415f7735f3b786505719664ef6"
+  },
+  "local_input_hash_bindings": {},
+  "scope_storage_cap": 67108864,
+  "reserve": 16777216,
+  "actor_seconds": 20,
+  "no_dataset_or_native_or_H012_admission": true
+}

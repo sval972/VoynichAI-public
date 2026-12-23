@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-10-14T21:05:12.775831+00:00",
+  "before_training_type_count": true,
+  "bindings": {
+    "experiments/E596_TRAIN_FUNCTIONAL_VOCABULARY_CAPACITY_PROTOCOL.md": "79152fc2703603399c5f68984aca2aa12e0204a862916a2049f839053716a82e",
+    "src/statistics/functional_vocabulary_capacity.py": "cec1e31f48d7271dfe079f868bb96842ebf0c58a053cac87deb63fd5b44a88e9",
+    "tests/test_functional_vocabulary_capacity.py": "b058598561eecbe1f369e887a54f4b5f122f3f075ca3bf5029c2478334a6cd46",
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "results/E030/v1/validation.json": "78fe060efd7b95aa2d4c6a551e3ac8a24bff8cd3f6e8eb99f6128a0c18da55f3",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "results/E377/v1/fitting_vocabularies.json": "482241048ddb9cc904cfa1c4c16dc225d1aa1204a33c592b6ea716a15674e8c2",
+    "results/E595/retention_validation.json": "a282d912780aaa2bc5235424717a54ac889435cbbca814e38ba5bbb31afcb31a",
+    "tools/register_E596_capacity.py": "cd5381a6f73b53408082c100f16f621a535750af8ffc5673ce51750b896e0ea8",
+    "tools/run_E596_capacity.py": "140ffd5e53aac40aa630f862c0a0be73b552fa0d967c37e4aa46438edbce5f93",
+    "tools/freeze_E596_capacity.py": "09cd57d44461007e5f492f975282bce629be4dc278a76734f4bd316b78cd7bd6",
+    "tools/verify_E596_capacity.py": "f282363960f082c1cb1fa973ddc7dbdc02283d4ca61d03f01ded18df64508c77"
+  },
+  "views": [
+    "ZL|strict-v1",
+    "IT|strict-v1"
+  ],
+  "vocabularies": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED"
+  ],
+  "fixtures": 5,
+  "max_seconds": 300,
+  "no_protected_exposure": true
+}

@@ -1,0 +1,20 @@
+{
+  "gates": {
+    "all_old_joint_evaluation_fields": true,
+    "all_old_search_trajectories": true,
+    "literal_compilation_structure_exact": true,
+    "all_K23_identity_source_fields": true,
+    "registered_K23_mappings_exact": true,
+    "invalid_reset_inverse_lex_fixtures": true
+  },
+  "joint_compiled_qualification": true,
+  "instances": 2070,
+  "key_evaluations": 12420,
+  "graph_records": 14148,
+  "searches": 24840,
+  "independent_compilation_streams": 2358,
+  "independent_feature_records": 15162,
+  "source_identity": 64,
+  "source_key_maps": 16,
+  "no_new_keyrecovery_or_native_claim": true
+}

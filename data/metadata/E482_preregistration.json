@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-13T01:04:02.476223+00:00",
+  "bindings": {
+    "experiments/E482_DIFFERING_UNIT_BOUNDARY_COVERAGE_PROTOCOL.md": "2b9fae5a4c8fc3e9c8f17169edac5f1bb3c74a3f0f1589ff65efbfd05f4a2781",
+    "src/statistics/unit_expansion_boundary_diagnostic.py": "a61aac848e82d2005de82cefa2c18e655174e8f09f0ee94e40e2115308b6cf75",
+    "tests/test_unit_expansion_boundary_diagnostic.py": "67eb0d0b8cb0fe1fc803423c289bf65f8796dab05537b96cd6a3e36899b67841",
+    "tools/register_E482_boundaries.py": "1b103f1b60d814fb6c982913450281b7c4ec2f754a9eac4bdd230e1ada27d14a",
+    "tools/run_E482_boundaries.py": "29bc72ee9836708519ae950a9f04595d59329fa2526cc083d7139d5c43344a18",
+    "tools/verify_E482_boundaries.py": "746086c30aa92f80baadcb55a25203f7b2605bc0d269b0adf8e543efe43bcb6c",
+    "tools/freeze_E482_outputs.py": "0ab90065db5887399acf59cada5b8efd0248aefff63f99f505a3797cd3e367ba",
+    "results/E475/v1/selected_systems.json": "38c66c0fb801df0858b81632b48f1fed50a6b46f210061c07f149184f7dec541",
+    "results/E475/v1/system_01.json": "4581ee62a857659b36eba0034d0329029dcaa7b26de4bc0158dd27c5ed220ebc",
+    "results/E480/v1/refinement_records.json": "64ae53c59871f183a60d72dd9fef935dcdbc06e241f6f7e39739378a0f219b1f",
+    "results/E481/v1/complete_source_word_ledger.json": "6262ddbbdb2590334ee9e98016f5105e909d27cc81ccef10201373ea342f6692",
+    "results/E481/v1/summary.json": "1d3536a5bcff4beb4398d46e80f7617415596bcb6c26d4f580e5bd36a7dff1b1",
+    "results/E481/v1/independent_full_source_audit.json": "65f3b2ed2f83438bebce417ec7d08140ef74d4ea21c581bca4548098cc912b2c",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source_system": 1,
+  "source_words": 718,
+  "maximum_seconds": 300,
+  "diagnostic_after_exposed_E481": true
+}

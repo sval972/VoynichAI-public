@@ -1,0 +1,40 @@
+{
+  "frozen_utc": "2026-10-09T02:04:53.235510+00:00",
+  "bindings": {
+    "tools/E387_interval_reader.py": "37535108d4c417e5d252deaf32c0c9b2d7759e00c6fb574cda458d6ff35b66ca",
+    "tests/test_E387_interval_reader.py": "f88613dc095999aec2a85dc29e641cc01daf9cdef34421f4f5adf05a8f8e4538",
+    "tools/E387_independent_interval_oracle.py": "6969f2c855a3f0a2911d44638370248f761b85d6fd0d53b51a5a1a69b3b20350",
+    "tools/construct_E387_printed_sequences.py": "2595c8c74022863d82f8a1fab4dfe16381471f3e4edb7b3e7314836cf23e8013",
+    "tools/run_E387_printed_sequences.py": "b9fef062754096e5903c74030dbac790d6abd5681503db367ea004023a129f45",
+    "tools/verify_E387_printed_sequences.py": "98dd4935504dc057db0cc8b77f35923391786846409716b763bc760dc30b76d4",
+    "tools/register_E387_printed_sequences.py": "99b79eed26aef1b97b99a2e2441bb664633d1e1b31eaadc527418c07f99b5899",
+    "tools/E374_template_shapes.py": "56b14f9b6e73315c8637c54c3f906096df3207bf6002eed695cc3d72cf54910e",
+    "tests/test_E374_template_shapes.py": "3388875c0011802c5738e00e577dd2d466ad691ea929e508a85fc3f7b0f46bf7",
+    "tools/E386_sequence_graph.py": "6f67b809f9ad60a631b7f4550ce625bce027e7afd11290f2302198cf0bfcfea7",
+    "tests/test_E386_sequence_graph.py": "175a9505b295681a992f7daa2d1487b47fd91f85bf5a6269759af5130e832a55",
+    "experiments/E387_PRINTED_SEQUENCE_CONTROL_PROTOCOL.md": "f7836b5dcccfecf45611807e461a371e7ba46b15a7d3c3dee3c3ff1db8061b90",
+    "data/metadata/E385_preregistration.json": "29f6e5df12bfeb1ef37e55413ebc1c38683f24e4a3670108d33afc553b87e92a",
+    "results/E385/v1/source_pixel_ledgers.json": "fbfc61ae29e35ff6bb00f83dc5cc0fbd70cb8561a173d1b5eff93454f8963231",
+    "results/E385/v1/normalized_representations.json": "d1e03963ac26e777bdb0c09708a8468235760c9f39acd485bddd459b651ac0ca",
+    "results/E385/v1/independent_validation.json": "59c7e310e1bd91d141075920906cde6db02fb855eda38df9ee129509e3474263",
+    "results/E386/v1/independent_validation.json": "140c63081289e10c20dc01bb270da86c9f49f8f735fd436fa47a4c3de903f2f1"
+  },
+  "thresholds": [
+    100,
+    130,
+    160
+  ],
+  "primary_threshold": 130,
+  "grid": 32,
+  "positive_cases": 207,
+  "primary_cases": 69,
+  "alias_cases": 23,
+  "wrong_key_cases": 69,
+  "route_cap": 10000,
+  "required_primary_correct": 63,
+  "seconds_cap": 1800,
+  "artifact_bytes_cap": 1073741824,
+  "fixtures": 36,
+  "no_expected_spelling_in_decoder": true,
+  "supplied_related_printed_controls_only": true
+}

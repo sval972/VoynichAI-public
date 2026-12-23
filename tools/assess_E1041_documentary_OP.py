@@ -1,0 +1,7 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools import E1041_io as io
+io.source();io.guard('OP_E1041_source_prepare_v1');a=io.read(io.BASE+'/mechanical_audit.json');p=a['projection'];assert p['complete_admitted_representation']is True and p['omitted_scalars']==0 and p['window_UTF8_SHA256']=='34366413c877e4e056e6591865f595e6c71e314cceeae6180b052460a5d0ee1b'
+names=['named_paper','publication_context','collection_scope'];io.write(io.BASE+'/documentary_assessment.json',dict(documentary_window_available=False,availability_reason='The complete291-byte managed representation is an Internal Error/fetch-timeout message, not usable paper-page documentation. It identifies one requested HTTP ref_id and mentions a failed HTTPS fetch; the managed backend scheme/request sequence is untraced and no deliberate second URL invocation occurred. An ordinary error STRING can pass framing with explicit service-errorFalse without becoming source evidence. No named-paper/publication/collection assertion is assessed; target identity, intended href and Version2lineage remain NOT_VERIFIED. Error content does not establish paper/page absence. No retry, scheme/period/host/client/query/copy rescue or linked/PDF/data/native access.',support={n:None for n in names},evidence={n:None for n in names}))
+print('E1041 ordinary timeout representation unavailable as documentation; all support/primaryNone, no source prose redisplayed.')

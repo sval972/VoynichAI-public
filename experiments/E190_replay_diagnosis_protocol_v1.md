@@ -1,0 +1,7 @@
+# E190 — Diagnostic scope after exact replay failure
+
+Preserve original exact-replay FAIL, original verifier/protocol/training/output bytes. At update195 (round2,coarse_mixed,var003), original saved versus functional-replay loss differs4.6980948e-8; norm differs6.9689e-8.194earlier update records match exactly. No disk events. This diagnostic doesnotrelax any original acceptance or rerun training to select an outcome.
+
+Run a bounded two-round/384update-per-pair maximum paired graph diagnostic on the same source-free dataset. Instantiate originalmodule and functional parameters together, compare each preupdate logit, CPUobjective, allparametergradient arrays, postupdate parameters/Adam state, using both native constructor and supplied identical initialweights. Stop/store the first bitwise discrepancy, its exactarray extent/maxabsdifference and operation metadata. If needed, compare explicit scalar float64 arithmetic for the discrepant logits/gradients. No manuscript/CAL/FINALinputs or metric selection. All results include failed equality and no inferred memory-layout cause without direct evidence.
+
+A separate endpoint audit can be registered after diagnosis, reconstructing all808matrices from frozen300checkpoint, independentgreedy/edit/CTC/probability predicates. Its tolerances mustbe specified before output comparisons and it cannot retroactivelyqualify57,600updates. New historical training requires a fresh reproducibility contract; do not silently weakenGPU exactreplay.

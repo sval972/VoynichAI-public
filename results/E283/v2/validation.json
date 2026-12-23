@@ -1,0 +1,33 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/E283_independent_reference.py": "d9d0cca04bf6685296546dc8ec16927c3e54474ad35565dc0deaa2887913242d",
+    "tools/verify_E283_historical_wildcard_fit.py": "39735764f52650d9170c04c286a331a9d8bfe13083d9c7d44513aee2aa1a3ea5",
+    "tools/register_E283_audit.py": "26dc2de96235273097e2ed4c808136c114a8b654bdad833f92ea5f2e205f3091"
+  },
+  "signature_fixtures": {
+    "likelihood_checks": 3024,
+    "same_signature_probability_moment_checks": 1368
+  },
+  "fixtures": 33,
+  "training_candidate_bindings": 129788,
+  "independent_training_likelihood_checks": 305,
+  "independent_Mstep_gradient_checks": 15,
+  "group_likelihood_evaluations": 114680,
+  "full_target_dictionary_membership_checks": 5093847,
+  "target_candidate_bindings": 134884,
+  "target_word_probability_posterior_moment_checks": 269768,
+  "complete_target_observations": 427,
+  "target_truth_checks": 1000,
+  "summary_scope_groups": 6,
+  "predictions": {
+    "all_fits_queries_complete_and_penalized_progress": true,
+    "latent_exact425_all100_changed": false,
+    "latent_changed_exceeds_uniform": false,
+    "latent_full_support_density_beats_RAW": false
+  },
+  "joint_descriptive_pass": false,
+  "prior_unique_hash_checks": 33667,
+  "no_producer_graph_kernel_in_reference": true,
+  "seconds": 83.20879229999264
+}

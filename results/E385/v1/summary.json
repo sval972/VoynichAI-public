@@ -1,0 +1,48 @@
+{
+  "transfer": [
+    {
+      "grid": 32,
+      "threshold": 100,
+      "cases": 23,
+      "accepted_correct": 21,
+      "accepted_wrong": 0,
+      "refused": 2,
+      "forced_unique_correct": 23,
+      "ties": 0
+    },
+    {
+      "grid": 32,
+      "threshold": 160,
+      "cases": 23,
+      "accepted_correct": 23,
+      "accepted_wrong": 0,
+      "refused": 0,
+      "forced_unique_correct": 23,
+      "ties": 0
+    },
+    {
+      "grid": 16,
+      "threshold": 100,
+      "cases": 23,
+      "accepted_correct": 23,
+      "accepted_wrong": 0,
+      "refused": 0,
+      "forced_unique_correct": 23,
+      "ties": 0
+    },
+    {
+      "grid": 16,
+      "threshold": 160,
+      "cases": 23,
+      "accepted_correct": 23,
+      "accepted_wrong": 0,
+      "refused": 0,
+      "forced_unique_correct": 23,
+      "ties": 0
+    }
+  ],
+  "primary_reference_distinct": 23,
+  "score_records": 232,
+  "invariance_records": 92,
+  "seconds": 1.4358820000197738
+}

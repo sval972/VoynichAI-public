@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T23:26:06.029457+00:00",
+  "result_sha256": "801e7af6a492058892d3e5d668b5fde1c506adead33b808fcfce88ea12a59501",
+  "verification_script_sha256": "f08ccb2ae5c3fd0f1938abea4cd6eb02eff2d346a99d16a10eee8fff568b1692",
+  "checks": [
+    "Every source role, text/omission/barrier event independently reconstructed with ElementTree",
+    "Every paired block/token span/run/window and public hash inventory replay",
+    "All exclusion counts/five-fold support and failed S1-S3 gates agree",
+    "176 scientific tests and all prior seals pass; no new predictive/entropy outcome or main holdout use"
+  ],
+  "test_output_sha256": "647fd8aa1df3de276a8addc710c4566f72963d8b5d5ec097a006fba60fe0ec04"
+}

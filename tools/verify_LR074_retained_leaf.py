@@ -1,0 +1,13 @@
+"""Independent raw ID walk; no leaf-selector import and no images decoded."""
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings,check_guard
+for n in ['preregistration','output_freeze']:verify_bindings(load('data/metadata/LR074_'+n+'.json')['bindings'])
+check_guard('LR074_LOCAL_RETAINED_LEAF_RECONCILIATION');a=load('data/raw/E484_Indic_manifests/case1.json');b=load('literature/raw/LR065/object_1_manifest.body');r=load('results/LR074/v1/leaf_crosswalk.json');assert a['@id']==b['id']==r['old_manifest_id']==r['new_manifest_id'];old=a['sequences'][0]['canvases'];new=b['items'];assert len(old)==len(new)==232
+for row in r['rows']:
+    identity=row['old']['canvas_id'];aa=[(i,c) for i,c in enumerate(old) if c['@id']==identity];bb=[(i,c) for i,c in enumerate(new) if c['id']==identity];assert len(aa)==len(bb)==1;i,x=aa[0];j,y=bb[0];assert i==j==row['old']['canvas_ordinal']==row['new']['canvas_ordinal'] and x['label']==row['label'] and list(y['label'].values())==[[row['label']]];u=x['images'][0]['resource'];v=y['items'][0]['items'][0]['body'];assert [x['width'],x['height']]==[y['width'],y['height']]==row['old']['canvas_dimensions']==row['new']['canvas_dimensions'] and [u['width'],u['height']]==[v['width'],v['height']]==row['old']['image_dimensions']==row['new']['image_dimensions'] and u['@id']==row['old']['image_url'] and v['id']==row['new']['image_url']
+for f in r['metadata']:
+    av=[m['value'] for m in a['metadata'] if m['label']==f['field']];bv=[list(m['value'].values())[0][0] for m in b['metadata'] if list(m['label'].values())==[[f['field']]]];assert av==bv==[f['old_literal']]==[f['new_literal']] and f['equal']
+obs=load('results/E488/v1/observer_record.json');assert obs['coarse_primary_writing_visible']=='SUPPORTED' and obs['physical_glyph_boundaries']=='UNKNOWN' and not obs['H012_confirmed'] and not obs['H012_refuted'];assert r['status']=='RECONCILED' and r['E488_exact_1v_selection_matches'] and r['E593_exact_1r_selection_matches'] and r['E593_closed_gate_unchanged'] and r['new_image_requests']==r['new_views']==0 and not r['native_H012_test'];assert 'Ran 6 tests' in Path('results/LR074/v1/fixtures.txt').read_text(encoding='utf8');dump(Path('results/LR074/v1/independent_reconciliation_audit.json'),dict(status='pass_exact_manifest_identity_leaf_crosswalk_and_recorded_scopes',P1=True,P2=True,P3=True,P4=True,P5=True,fixtures=6,canvases_each_manifest=232,paired_leaves=2,metadata_fields=6,no_leaf_selector_import=True,no_image_decoding_or_new_view=True,E593_failed_gate_unchanged=True,H012_untested=True));print(dict(status='AUDITED_RETAINED_1V_AND_ORNAMENT_1R'))

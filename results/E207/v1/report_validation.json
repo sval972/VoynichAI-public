@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "report_sha256": "b91714bbf85b3ed7e2fc95f54d77f744af71b159799f6642bd8dad6785de9689",
+  "writer_sha256": "1c42a8be3c10ef1f333cf0522afc9b1623d921d56c9aed472cc9843ba470a5de",
+  "numerical_discrepancy_selectors": [
+    "maximum_enumeration_difference",
+    "maximum_central_difference_error",
+    "maximum_float32_transfer_difference"
+  ],
+  "qualification_counts_checked": true
+}

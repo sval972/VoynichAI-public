@@ -1,0 +1,18 @@
+{
+  "experiment": "E087",
+  "frozen_utc": "2026-09-28T03:36:15.527347+00:00",
+  "protocol": "experiments/E087_source_views_protocol_v1.md",
+  "sha256": "1854e816d350aa543726886a8a6bcb84f4ba631e0f8f1bf969628450c906b7b7",
+  "inputs": {
+    "results/E086/report_artifact_manifest.json": "aafe91f105e7cf41d981b72c2ad9f2aaaed6f9065d1febe00ab8391757cab03b",
+    "results/E085/v1/culpeper_structure.json": "0b035de42948759e464541993ed53b68bf1aba4736500b85df6de4a8dc627731",
+    "data/raw/E085_sources/culpeper.html": "9a7fcd0de3c08fe50eb15c50a10ce44ae4923562e939ac913494685c93cb3ca1",
+    "results/E086/v1/LA/nodes.jsonl.gz": "3c33f5a3026d80d523d3da0a61ef55bc356c0792cda6e7282db733561957ab18",
+    "results/E086/v1/LA/body_text_events.jsonl.gz": "2c692c90af9aad315ce6fdee8b6077d2a73a53fb4386920dbf52bd9fb3cb1884",
+    "results/E086/v1/EN/nodes.jsonl.gz": "f4b50683ac16c9b94f3968aad77742331427958e9c3e3f3ef2e30cce9774daa0",
+    "results/E086/v1/EN/body_text_events.jsonl.gz": "21a06299d6db9ea58ef27a6ca84e2f0b719b59c506d9a8d195aea898fd5dd432",
+    "results/E086/v1/HE/paragraphs.jsonl.gz": "c6cba2e55edd715dc6d9aa447e983cc508cb3db930a37a6a032f9f88fb51e2b6"
+  },
+  "prior_unique_hashes": 4188,
+  "main_holdout_used": false
+}

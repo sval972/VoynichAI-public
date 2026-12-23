@@ -1,0 +1,42 @@
+{
+  "experiment": "E213",
+  "frozen_utc": "2026-10-04T10:28:15.849143+00:00",
+  "protocol": "experiments/E213_respacing_accounting_protocol_v1.md",
+  "sha256": "5ec6acf0a1b2c3cc70210a1534ea1459fc8cd7d71b656414287c0f4d5eaa26e0",
+  "code": {
+    "src/statistics/respacing_accounting.py": "62dd66832a363e26895d15fc43c413b55d880a87d96362c4a6cf06a0894b43ec",
+    "tests/test_respacing_accounting.py": "9a7ac13142aa17f7dd4d741bd5906435f94d86a66d2845e7ce7a600d04342d77",
+    "tools/run_E213_respacing_accounting.py": "be3ea6d4a596c82e22043e2a2d7d9b7609ece094e65b59385413e3e53fdd1ea2",
+    "tools/verify_E213_respacing_accounting.py": "2f2e203aa2a861a843c61c59fe837ad0cb9f42d150d7671d92ebb0fadc8b05a7",
+    "tools/register_E213_respacing_accounting.py": "19a8eab90ca9904df01c59cea19c0db6e8c69700ac60a47c36527196d6f7af3b"
+  },
+  "inputs": {
+    "results/LR011/report_artifact_manifest.json": "13ef1a49b85671899196eb9640e2e546c15e6bce40103b21802e5642bd736782",
+    "results/LR011/v1/validation.json": "0d68f95d16129f4c8e9021c492e5263453e2273f4b4d3ff9aff4083d19ab897a",
+    "results/LR007/report_artifact_manifest.json": "c065ff62684b6324f838ae2b844b1e813c8f5343ca2e671ebf8663a99d291e4f",
+    "results/E211/report_artifact_manifest.json": "fb37675fe20afdef3bce20f39426f957eeb304fd63ecacc3e0a0dc92752bf06b",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "src/statistics/naibbe_table_audit.py": "72bbe63d4bfdb11f07094ede3c86ce7c1c6ebf8e77688636c7c1f055ee36eaa0",
+    "data/raw/LR007_naibbe/v2_sources/06_naibbe.py": "3f5e353d2c50f4e6a6b81567ca31cee4f0537a490b6346d054d26661648a6003",
+    "data/raw/LR007_naibbe/v2_sources/07_naibbe_v2.py": "8a28fc7677a9a117ad79e8060b42059eb17069bea58d82ccf7ef1f0747ea06b7"
+  },
+  "before_distribution_and_source_support_outcomes": true,
+  "ideal_uniform_q": [
+    17,
+    36
+  ],
+  "ideal_space_loss": [
+    3,
+    100
+  ],
+  "fixture_tests": 12,
+  "distribution_cases": 66,
+  "long_lengths": [
+    64,
+    120,
+    256,
+    512
+  ],
+  "no_corpus_native_heldout_or_E212_outcome_inputs": true,
+  "prior_unique_hash_checks": 16767
+}

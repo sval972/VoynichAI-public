@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "93e395fa0a2780206af145e482a6846fe7eb6122325217c7867a6d18ca5da5c4",
+  "writer_sha256": "f828779b257927c57094355d75bf78c4ffa2903622cb138ca8d64f10a0996fbd",
+  "plain_language": true,
+  "failed_verifier_preserved": true,
+  "IID_not_actual_deck": true,
+  "no_actual_cipher_or_native_recovery_claim": true
+}

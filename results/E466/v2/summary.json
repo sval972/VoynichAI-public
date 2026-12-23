@@ -1,0 +1,12 @@
+{
+  "status": "pass_execution",
+  "records": 314,
+  "period_place_candidates": 0,
+  "unknown_geographic_dates": 1,
+  "selected_for_later_metadata_lookup": 0,
+  "P2": "NOT_READY",
+  "all_rows_exclusions_uncertainty_retained": true,
+  "script_not_selected_or_verified": true,
+  "manual_views": 0,
+  "body_seconds": 0.3333807000890374
+}

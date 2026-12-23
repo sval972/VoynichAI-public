@@ -1,0 +1,14 @@
+{
+  "utc": "2026-10-16T17:12:11.159905+00:00",
+  "all_complete": true,
+  "GETs": 12,
+  "source_files": 10,
+  "source_bytes": 49051,
+  "commit": "8da2f90bee3ce1c07505fa432fc3729e3f7e02ea",
+  "tree_entries": 450,
+  "gitblob_and_sha256_recomputed": true,
+  "all_client_EOF": true,
+  "source_execution": false,
+  "corpus_admission": false,
+  "audit_scope": "Exact source identity/bytes/requests/static anchors and manual-read scope; no Rust execution, rule count, Sanskrit accuracy or legal certification."
+}

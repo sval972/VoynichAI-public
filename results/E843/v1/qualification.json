@@ -1,0 +1,116 @@
+{
+  "utc": "2026-10-19T07:36:00.876168+00:00",
+  "status": "PASS",
+  "cases": [
+    "217-direct-enumeration-event-and-window-truth",
+    "rare-closed-form-7",
+    "rare-closed-form-8",
+    "longer-synthetic-integer-bound",
+    "domain-reject-(True, 8, 10)",
+    "domain-reject-(3, True, 10)",
+    "domain-reject-(3, 8, True)",
+    "domain-reject-(1, 8, 10)",
+    "domain-reject-(3, 1, 10)",
+    "domain-reject-(3, 8, -1)",
+    "domain-reject-(1001, 8, 10)",
+    "domain-reject-(3, 8, 50001)",
+    "unqualified-domain-12",
+    "unqualified-domain-13",
+    "unqualified-domain-14",
+    "unqualified-domain-15",
+    "rounding-1.23e-5",
+    "rounding-2",
+    "rounding-0.030",
+    "rounding-1e3",
+    "synthetic-assessment-certificate",
+    "certificate-reject-P1",
+    "certificate-reject-P2",
+    "certificate-reject-P3",
+    "certificate-reject-original_scientific_gates_unchanged",
+    "mismatch-not-model-result",
+    "wide-valid-bounds-not-precision-qualified",
+    "prospective-clean-guards",
+    "prospective-reject-script",
+    "prospective-reject-worker_returncode",
+    "prospective-reject-storage_events",
+    "prospective-reject-stop_reason",
+    "prospective-reject-started_utc"
+  ],
+  "case_count": 33,
+  "exhaustive_questions": 217,
+  "unique_enumerated_opaque_words": 59560,
+  "actual_stage_driver_cases": [
+    {
+      "case": "good",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_pipeline_and_final": true,
+      "synthetic_guards": true,
+      "negative_transport_injected": false,
+      "actual_two_owned_workers": true,
+      "source_free_parameters_only": true
+    },
+    {
+      "case": "disagreement",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "actual_pipeline_and_final": true,
+      "synthetic_guards": true,
+      "negative_transport_injected": true,
+      "actual_two_owned_workers": false,
+      "source_free_parameters_only": true
+    },
+    {
+      "case": "producer_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "actual_pipeline_and_final": true,
+      "synthetic_guards": true,
+      "negative_transport_injected": true,
+      "actual_two_owned_workers": false,
+      "source_free_parameters_only": true
+    },
+    {
+      "case": "reference_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "actual_pipeline_and_final": true,
+      "synthetic_guards": true,
+      "negative_transport_injected": true,
+      "actual_two_owned_workers": false,
+      "source_free_parameters_only": true
+    },
+    {
+      "case": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "actual_pipeline_and_final": true,
+      "synthetic_guards": true,
+      "negative_transport_injected": true,
+      "actual_two_owned_workers": false,
+      "source_free_parameters_only": true
+    },
+    {
+      "case": "missing_complete",
+      "P0": "FINAL_REJECTED_MISSING_COMPLETE",
+      "actual_pipeline_and_final": true,
+      "synthetic_guards": true,
+      "negative_transport_injected": true,
+      "actual_two_owned_workers": false,
+      "source_free_parameters_only": true
+    },
+    {
+      "case": "analysis_corrupt",
+      "P0": "FINAL_REJECTED_ANALYSIS_CORRUPT",
+      "actual_pipeline_and_final": true,
+      "synthetic_guards": true,
+      "negative_transport_injected": false,
+      "actual_two_owned_workers": true,
+      "source_free_parameters_only": true
+    }
+  ],
+  "real_owned_process_controls": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "negative_final_branches_qualified": true,
+  "source_free": true,
+  "actual26_47_grid_not_run": true,
+  "shared_Decimal_runtime_limits_disclosed": true
+}

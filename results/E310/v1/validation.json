@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all64_exact_global_word_modes_support_winning_mass": true,
+    "all_context_continuation_and_prefix_group_modes_exact": true,
+    "all8_fixtures_word_vs_path_underflow_source_isolation": true,
+    "operational_300seconds_1GiB": true
+  },
+  "joint_word_mode_qualification_pass": true,
+  "cases": 64,
+  "exact_original_terms": 462,
+  "labelled_writing_paths": 128,
+  "source_continuation_checks": 1428,
+  "prefix_group_mode_checks": 356,
+  "scientific_fixtures": 8,
+  "no_mode_max_trie_or_source_producer_import": true,
+  "exact_arithmetic_no_posterior_claim": true,
+  "prior_unique_hash_checks": 35033,
+  "numerical_seconds": 0.24050179999903776,
+  "total_seconds": 40.05982799999765
+}

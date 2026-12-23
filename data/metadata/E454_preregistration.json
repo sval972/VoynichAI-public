@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-10-09T14:43:04.475267+00:00",
+  "bindings": {
+    "experiments/E454_DOCUMENTED_WHOLE_PROCESSED_SOURCE_PROTOCOL.md": "dcb5bd7d81e996b740774db41a4e480b798586d7baee2cce2f30acd4bcb25822",
+    "tools/build_E454_whole_source_entrypoints.py": "3c75d58a02b47fa7f272cf35eda2ada2f8a8212fce58dee827db0c8fd7f839bc",
+    "tools/acquire_E454_whole_processed_source.py": "6d6d2968004b9391b5dc2301773a13ebb68df4fa17c972fe91a52c0ae7f5fd66",
+    "tools/verify_E454_whole_processed_source.py": "fe719a6c2b3e0bdbe727cfb9de5fa6ac6177e40280eabc769073beaecbe46f31",
+    "tools/freeze_E454_sources.py": "7926a9da27f3d8bf9096e4102b5b86b2739ee81ddf7a0880a7677ece02074b0c",
+    "tools/register_E454_whole_processed_source.py": "4e29f07352e9bda1ef7beb96b78b2a1ba948d337fdad680e4191d345b751fc4a",
+    "data/raw/E434_static_viewer/document.html": "5ef4360a486cbc08250cc25dce9639c4882316ea622a39d918af2b447951e2ad",
+    "results/E453/retention_validation.json": "a972ed3f5c814c95fdda6fae099404720b6c0f8ac1e021eb18c2cc837ce1f4ce",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source_url": "https://voynich-sh.netlify.app/assets/folii/f85v_86r/uv.jpg?v=5",
+  "query_literal_from_frozen_HTML": true,
+  "expected_size": [
+    2412,
+    2375
+  ],
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "maximum_requests": 1,
+  "maximum_seconds": 300,
+  "maximum_image_bytes": 20971520,
+  "maximum_decoded_pixels": 100000000,
+  "maximum_views": 0
+}

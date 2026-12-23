@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-02T07:06:41.555538+00:00",
+  "protocol": "experiments/E159_cohort_contract_protocol_v1.md",
+  "sha256": "e2a443e661264f346f596915c6a8b33594d99e703386ebe403e0d220e733ed5e",
+  "inputs": {
+    "results/E158/report_artifact_manifest.json": "050d94d7c6cb60ada3aa99bffb784f1e2e040e2d0d185956eb66c93264e505da",
+    "results/E158/v1/all_candidates.json": "b37e0ae7facb9855ff86fc860c4970b81c7dd16e8468cf643837ca2dacc86000",
+    "results/E158/v1/documentary_groups.json": "d9a9612bd640cac7b5b7b17e47077b2e4c00f6e5735340fb53cbfd43cede14d1",
+    "results/E158/v1/summary.json": "f22e8e19fe43383e08e9644251b15ff58cd1dbcefb00135736baa612fb462c09",
+    "results/E158/v1/planning_roster.json": "7fa4e0dc0d40a628d4eb9dbac43875f9d8f6124f1399af196c02aaf04fe19c74",
+    "results/E083/v1/biblia_inventory.json": "66def25b086c31667956fc611101c911ce44d721ca41c218597aa5031c385535"
+  },
+  "code": {
+    "src/corpus/cohort_contract.py": "fbf26123328faf0b8dd2d86aa15e33ebcad1b86e5e13bc2684ab3f190682b7f2",
+    "src/corpus/source_pair_identity.py": "3348012b0c5526c1d79b22258aa1582d008b2d0ce1b17dde0af8e982ae771ced",
+    "tools/run_cohort_contract.py": "d8954e7185db9ec33bcc78a97c9deea115c98c4edfe1b102c588a61682251a54"
+  },
+  "primary": "8uniqueauthortrain documentarygroups,4FIT/2CAL/2FINAL,59unselectedclosed, no priorpilot/mixedroles, allboundedrecipes ready",
+  "metadata_only": true,
+  "new_native_data": false,
+  "external_requests": 0,
+  "prior_unique_hash_checks": 9920
+}

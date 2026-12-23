@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all1198_complete_4640_prefixes_counts_exact": true,
+    "all254_rows_10_mass_identities_channel_preimages_16_fixtures_valid": true,
+    "old_E263_channel_and_inputs_preserved": true,
+    "operational_300seconds_peak512MiB": true
+  },
+  "joint_qualification_pass": true,
+  "complete_words": 1198,
+  "surviving_prefixes": 4640,
+  "conditional_contexts": 254,
+  "variants": 1966,
+  "finite_mass_identities": 10,
+  "scientific_fixtures": 16,
+  "independent_count_loops_bitmask_variants_no_producer_import": true,
+  "numerical_seconds": 1.0095755000365898,
+  "prior_unique_hash_checks": 36402,
+  "total_seconds": 45.05211440002313
+}

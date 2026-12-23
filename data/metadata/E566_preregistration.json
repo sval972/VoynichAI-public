@@ -1,0 +1,72 @@
+{
+  "frozen_utc": "2026-10-14T14:33:30.047157+00:00",
+  "before_local_residual_selection": true,
+  "registered_after_global_TRAIN_geometry_not_blind": true,
+  "bindings": {
+    "experiments/E566_THREE_MARK_LOCAL_GEOMETRIC_SUPPORT_PROTOCOL.md": "571b48a5f843260b2b4e1fe495dbf9b95973e80e506292919e4b36018c439cb3",
+    "src/imaging/local_frame_support.py": "e2d644e7a1bffabe71da18f8d0a1626d0a34dcc3e20c78de28dec1059f8612e9",
+    "tests/test_local_frame_support.py": "46a02b3ac7ed807f32b96104746b7c76ff115a3eb5781e39e73d14e7fc4e7a30",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tools/register_E566_local.py": "badc56dbdcbbcb5b6444463f6efc121e781998a19de343626ac28297a6f3453c",
+    "tools/run_E566_local.py": "377a3f92bca9f47a5a8efab1bd0e8ee959aedfe97c3872e31e6603f1088157cd",
+    "tools/verify_E566_local.py": "59b3a4e3881dc8193895093fb2165b70e1ff19e81b576f14c4f49ab5b5ac90da",
+    "data/metadata/E550_preregistration.json": "0ad00eb1280c0d6b5d8b2e4ff6484358c46fd03c0d964cea2d2ce0874f13e20f",
+    "results/E564/retention_validation.json": "e79c5e4e38ee0c688fa36c31183aaf54c492820b2cbb9fce192c60ebc8b1b5e6",
+    "results/E565/retention_validation.json": "3fbabbddf996ccb704128193f2d9e7b98ab311ffbe2fc626fe10903925349b22",
+    "results/E565/v1/working_frames.json": "8f7cf7bedcb4c90df5d0c62d8402155a24449457b657197dd2e96d0d63191c95",
+    "results/E565/v1/fitted_candidate.npz": "b68a0a09806970f9adcdc0967608497db2b5655077c89e6865660f3217c820a1",
+    "results/E565/v1/original_frame_candidate.json": "2919ab75d651e5d4daa3c65d85ff39a2bfab325c8a9fe19bb16c331555792130",
+    "results/E564/v1/working_frames.json": "88a95fb1a5c8d8255bb83caa5b2f56cad08af43d236964b8f1e53c2880357d25",
+    "results/E564/v1/fitted_candidate.npz": "39bb07f71619b8818622bb1a04749c68276aa97061eb8ffa1feb6ccbacccfa5d",
+    "results/E564/v1/original_frame_candidate.json": "ce86cd383fc5315ee3905a28e878a360352cb275e4baf066567c91b634926d37"
+  },
+  "targets": [
+    {
+      "annotation_id": "1601",
+      "conditional_box": [
+        1559,
+        564,
+        1625,
+        635
+      ],
+      "coordinate_intent_unverified": true
+    },
+    {
+      "annotation_id": "1602",
+      "conditional_box": [
+        566,
+        2208,
+        638,
+        2282
+      ],
+      "coordinate_intent_unverified": true
+    },
+    {
+      "annotation_id": "1603",
+      "conditional_box": [
+        751,
+        2132,
+        835,
+        2203
+      ],
+      "coordinate_intent_unverified": true
+    }
+  ],
+  "maps": [
+    {
+      "identity": "annotation_to_primary",
+      "root": "results/E565/v1"
+    },
+    {
+      "identity": "optical_to_primary",
+      "root": "results/E564/v1"
+    }
+  ],
+  "radius_primary_original_pixels": 250,
+  "minimum_checks": 8,
+  "minimum_quadrants": 3,
+  "p95_limit": 3,
+  "max_limit": 6,
+  "source_free_fixtures": 8,
+  "no_new_pixels_or_views": true
+}

@@ -1,0 +1,1 @@
+PASS independent exactclaim/document audit; 237bindings,193inherited. [Validation](../../../results/E322/v1/validation.json). Internal/unsubmitted/unpublished; not externalreplication/peerreview/noveltyassessment/decipherment.

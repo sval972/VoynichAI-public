@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "finite_cases": 98304,
+  "total_partial_key_entries": 144384,
+  "no_solution_cases": 28880,
+  "root_candidate_support_entries": 184320,
+  "capped_cases": 3,
+  "independent_injection_enumeration": true,
+  "independent_pair_equality_pattern_oracle": true,
+  "no_production_solver_import": true,
+  "unused_key_assignments_not_invented": true,
+  "censored_zero_not_no_match": true,
+  "final_predictions": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS"
+  },
+  "seconds": 5.681835700001102
+}

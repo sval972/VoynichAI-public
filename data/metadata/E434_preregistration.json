@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-09T11:25:38.602715+00:00",
+  "bindings": {
+    "experiments/E434_STATIC_VIEWER_IMAGE_FRAME_DISCOVERY_PROTOCOL.md": "197b3a5077285fd9a5e2c57bf3020be7ffa280aa1e535d824ce551aee2a1e146",
+    "tools/E434_static_viewer_refs.py": "61c9629d4cc4a565766261f8ff20a29052acc1ecdc2572034667e0b80ce2bfb7",
+    "tests/test_E434_static_viewer_refs.py": "2ffd4ce7dbda9b1c7f4d1a06e55550add372cd1080baec0b7642e9c3d867e98f",
+    "tools/register_E434_static_viewer.py": "d11b3c1bd630ba2497eb02c545cb5e5ff6c465c71ad187ca2ac9412d6e9c4e15",
+    "tools/acquire_E434_static_viewer.py": "69e1b551c9164eda64b010931fd0fd347c030cdcfb5037cd8fa98376f974b56b",
+    "tools/verify_E434_static_viewer.py": "41e7880e9803ed67f8b8b7a13caf80c3fcc032dd0738bd6c74d06d23f82501ba",
+    "tools/freeze_E434_static_outputs.py": "bed1899ccded4cc3762b965fcaffcb8bbb18eaf5f614c3323dc9b737af01ce2f",
+    "data/raw/E433_annotation_docs/README.md": "a9012df3a64de1b8e5a6637451003e5d2932d80d41f41f3bb19d17859283ef55",
+    "results/E433/retention_validation.json": "14f1675b78a2ad93f5f88aaefb05c38780e0c197a740083f47d46853fcd196b7",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source_url": "https://voynich-sh.netlify.app/overlay.html?folio=f85v_86r",
+  "maximum_requests": 3,
+  "maximum_redirects_each": 2,
+  "maximum_bytes_each": 2097152,
+  "maximum_total_bytes": 6291456,
+  "maximum_seconds": 300,
+  "no_images_tables_API_corpus_glosses_or_code_execution": true
+}

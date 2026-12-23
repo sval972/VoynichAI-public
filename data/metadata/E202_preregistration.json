@@ -1,0 +1,34 @@
+{
+  "experiment": "E202",
+  "frozen_utc": "2026-10-04T08:20:32.635568+00:00",
+  "protocol": "experiments/E202_naibbe_join_protocol_v1.md",
+  "sha256": "5029f292927d7361be6a626d68005cb59d8488a8f179ce9069eb132ca77f6169",
+  "code": {
+    "src/statistics/naibbe_join_controls.py": "53e512d24895181eb78f01cdeb136511773dda1a9920116b937886db1993e516",
+    "tests/test_naibbe_join_controls.py": "7c895b7fd2046d5b3ba9df4612d2f1ac9e373b54183e308e68b323e16948dbb7",
+    "src/statistics/naibbe_table_audit.py": "72bbe63d4bfdb11f07094ede3c86ce7c1c6ebf8e77688636c7c1f055ee36eaa0",
+    "tests/test_naibbe_table_audit.py": "15030e6feae731a489628229bb810cd20b7dd8c1fa4d5a17f208b7a772d51b97",
+    "tools/run_E202_naibbe_join_controls.py": "3fe7446d5c719f7d65ac6bbe149b7f4ddeb96507319c0bcfe04897287a8f3e34",
+    "tools/verify_E202_naibbe_join_controls.py": "e39150dd0921ae2c3d28df12b2d1c34872f6ee8f5eaf53dc05db3b0448e994ca",
+    "tools/register_E202_naibbe_join_controls.py": "838f2d4dec23714382aee1d24e898bc20da290580c52c01050d9bf64a365924b"
+  },
+  "inputs": {
+    "results/E201/v1/unigrams.jsonl": "16704e252613a58ca7af392b5cb90c7d12e99e8a21ba0da370a798036e6002f8",
+    "results/E201/v1/bigrams.jsonl": "2ff5265054b58127c6a852b9e624443642ec5c51fdec533aa09e1695f0a2cb8f",
+    "results/E201/v1/table_rows.json": "1bf61e71500e8b4120f2127843d157f2fe05261837f952fafbb1913fc71b1d8c",
+    "results/E201/v1/summary.json": "7d545aeead184534f761866d473a3867c1ad8b85412dc4057c049a7083d16231",
+    "results/E201/v1/validation.json": "2285012e144b24bfa6c47a5902ff9670e62ac143d5f540763f2f4271493c43f1",
+    "results/E201/report_artifact_manifest.json": "edeb62935fee1e3ceb27a9ab0d19281d6ae367fe56b7e8a3200d2bdd48017a74",
+    "data/raw/LR007_naibbe/v2_sources/09_decrypt_naibbe.py": "1c18514bbaba914989f1961f41a3930b7c1afe81d6db37b07b1dd7d9e6ea3b49",
+    "reports/E201_NAIBBE_TABLE_DECODER_REPORT.md": "1d36b4f5a30953554f53e74bc9d424dfa547e9f60c034de39e02b3acad6bb245"
+  },
+  "fixture_tests": 42,
+  "registered_before_join_outcomes": true,
+  "isolated_controls": 667,
+  "ordered_joined_cases": 444889,
+  "primary_predicates": 3,
+  "source_execution_scope": "qualified four decoder function ASTs only",
+  "worker_cap_seconds": 600,
+  "verifier_cap_seconds": 1200,
+  "prior_unique_hash_checks": 16364
+}

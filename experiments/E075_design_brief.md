@@ -1,0 +1,5 @@
+# E075 - Final-form set identifiability in known controls, proposed
+
+Return to the user's final-letter clue without assuming a Voynich reading. In Hebrew HE_FINAL, the five Unicode final forms are explicit source units. Under word-internal anagramming, position disappears but an at-most-one-final-form-per-word constraint may remain. Audit its actual validity first; preserve any exceptions.
+
+On the fixed E071 estimation bags, enumerate all observed five-symbol subsets satisfying the at-most-one constraint. Do this in all four PRIMARY alphabets, not Hebrew alone, to measure misleading structural matches. Freeze the candidate sets before scoring their violations on both existing evaluation intervals; label this an exposed-data diagnostic. Compare the true Hebrew final-symbol set and those implied by the frozen E071/E072 keys. Report uniqueness, ambiguity, support and failures. No new source/native text, normalization change, optimizer or general language claim. A new protocol must fix cardinality, handling of absent symbols, graph enumeration and independent verification before analysis.

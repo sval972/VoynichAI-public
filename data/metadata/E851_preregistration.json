@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-19T11:21:58.089351+00:00",
+  "before_implementation_or_actual_PDF_XML_parse": true,
+  "PDF_source": "data/raw/external_articles/E850/book.pdf",
+  "XML_source": "data/raw/external_articles/E850/scandata.xml",
+  "max_PDF_pages": 512,
+  "max_XML_pages": 512,
+  "box_tolerance_points": "0.0051",
+  "API_imagecount_source_assertion": 229,
+  "leaf_to_PDF_mapping_unverified_always": true,
+  "display_cap": 16384,
+  "no_network_render_text_extraction_pixels_model_or_native": true,
+  "bindings": {
+    "experiments/E851_BOTANICAL_PDF_XML_METADATA_PROTOCOL.md": "a62193897866626594b063a00e80ffb0ab10a26584e78e28935ec14095097b11",
+    "tools/register_E851.py": "0543e7a81e03bb43007e37badf3eb7e2b5e020c7ebf5bb311f43fa65901000b9",
+    "data/metadata/E851_PDF_history_lookup.json": "4610e306eb2fec06108a2f76f3da8f2021dd8d54ac6680a379fd54c98a855497",
+    "data/metadata/E851_scandata_history_lookup.json": "9ef59e7a6c72bc80dae8cd06edfe316273dfaaf380641b4b5176f0cce69c97b6",
+    "data/raw/external_articles/E850/book.pdf": "9470222a4ef0123c0fe3b8dabee6214c49f42494f2f00e9fc016123b01af4b3f",
+    "data/raw/external_articles/E850/scandata.xml": "26a4ad04872d88dbc36073d57b4980cf43ae9e603916fb5fc99c7104373fea5d",
+    "reports/E850_BOTANICAL_PDF_SCANDATA_BYTE_ACQUISITION_REPORT.md": "21792b0b8958e4c039cc2b56e33f023abcaeb766cf666a17dd007383b3cbdc22",
+    "results/E850/v1/independent_audit.json": "be9abc6325f6ce71e84e0928073e2ce59cc1ae3707aa728527c6d31b99f5e8aa",
+    "results/E850/report_artifact_manifest.json": "21ddd76c5aa9726d23ac03966cbde3c00a3b708b66da05a1781792cc6620ae15",
+    "data/metadata/E850_exposure_log.json": "63abcb86cd3e7b7a5c5f3e8b287bccbcbb487e24b5d10a681b246b369817a3ae",
+    "reports/LR160_SELECTED_BOTANICAL_ITEM_METADATA_REPORT.md": "7b72e48c8671379e4a51106950e626658cea91dfba5964825c6bcac4bcdcdd60",
+    "logs/resume_20261019_checkpoint_65.json": "e79e80e94314a20431a3f6bca19cf5d01a908c982e56609c465a62fbfa2af686",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "tools/make_E847_fixtures.py": "640de2e3f96e953b307ae93f38196591fd00a83f1bb7bb27b3f7b15c9b49eb63",
+    "results/E847/v1/qualification/v2/count_20.pdf": "e93ebeedc2d39339cc2e390d396864b998a976a66f41835d4a23fbd7621dda43",
+    "results/E847/v1/qualification/v2/count_21.pdf": "bff522a3734e3bc00d5f4540272a9ee8e4500567969e9527fadd4975068434a1",
+    "results/E847/v1/qualification/v2/count_22.pdf": "144c678c0e01508894a091857bac4d12265dde8735d6a86b0d93f6de917f8089"
+  }
+}

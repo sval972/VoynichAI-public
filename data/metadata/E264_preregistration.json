@@ -1,0 +1,43 @@
+{
+  "experiment": "E264",
+  "frozen_utc": "2026-10-04T20:03:48.133743+00:00",
+  "protocol": "experiments/E264_RAW_context_controls_protocol_v1.md",
+  "sha256": "032a45026cff3b739683a64ac503564b5683909051ff9f29acb1651c787cd5e3",
+  "code": {
+    "src/statistics/raw_token_probability.py": "ae04509c82bac7ed95ac476152fcc80c4ab242507d7fdc03aaf27a814332610b",
+    "tests/test_raw_token_probability.py": "fbcebb4b264f1acc8949df0c1f04cc211f9c6509da27c520a7961398443e7283",
+    "tools/run_E264_RAW_context_controls.py": "1b11c7fbf871eaf7055683a8508c77fd82475e3f60083a83f224b7cc9fcd93ef",
+    "tools/verify_E264_RAW_context_controls.py": "ec7b99df548e7d12cd7f5245ac75ebf60eba8bb805551da404a19a3af97592f1",
+    "tools/register_E264_RAW_context_controls.py": "fbaa42ba217e17fdc7d4323d6740e99d74567e699194627f3247ce4e09d03134"
+  },
+  "inputs": {
+    "results/E263/report_artifact_manifest.json": "1c64725fe2181e52a3dd12e3e71b2a50bea353b950b7975c18881ce8dc796f03",
+    "results/E263/v1/prediction_records.jsonl.gz": "22d3dd04f3494f8bbc3d8738842f289aaf7e97d42fe220b758150e2c33e41631",
+    "results/E263/v1/summary.json": "f2a264b411990c0c7b0d3de19859c73e4a1214c74775bc86dfaf6ae634cdc1ae",
+    "results/E263/v1/validation.json": "c4e1a2a1fa8fc4b9ed7f970420c65075a16d8e0df9cd213726f90b4ab7c779b7",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "src/statistics/canonical_surface_probability.py": "ce00cf14dff9525b5c0916889be06c17598dd9b382208c6296acfc2b0485d0c4",
+    "tests/test_canonical_surface_probability.py": "309c5da659cfa44579b0b0e088cea3b566a7d33940164565f3ba0d8822fca4ce",
+    "tests/test_abbreviation_rival_inventory.py": "3cc00f02843d751671a915961c8b42de82fc64dd00eb27c209110988aea9d62c",
+    "src/statistics/abbreviation_rival_inventory.py": "7ed0aa834409b40374e0f721dd185bbbf6293c68f6e4c7a4f80c7614c0b33f80",
+    "tools/run_with_storage_base_guard_v2.py": "bf95a6ae0d396540ee5db552b5b225950dc97b16883a07a7230bd5520cf9b54f",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "before_new_native_fold_scores": true,
+  "new_RAW_orders": [
+    1,
+    3,
+    4
+  ],
+  "old_RAW2_audit_reconstruction": true,
+  "fixtures": 68,
+  "sourcefree_mass_cases": 26240,
+  "new_fitted_models": 30,
+  "expected_reference_records": 11290,
+  "original_development_folds": 5,
+  "TRAIN_only": true,
+  "not_exact_capacity_match": true,
+  "no_length_oracle_or_representation_adoption": true,
+  "prior_unique_hash_checks": 32976
+}

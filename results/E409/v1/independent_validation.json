@@ -1,0 +1,24 @@
+{
+  "status": "pass",
+  "all17199_complete_result_dictionaries_exact_and_forward_oracle_equal": true,
+  "all160_cap_outputs_replayed_and_oracle_subsets": true,
+  "censored_by_budget": {
+    "root": 32,
+    "node": 18,
+    "time": 32,
+    "work": 5,
+    "solution": 5
+  },
+  "resource_counters_replayed_not_seconds": true,
+  "complete_answers_bound_to_unchanged_E406_full_ledger_no_duplicate_needed": true,
+  "full_state_node_traces_not_independently_replayed": true,
+  "predictions": {
+    "B1": "PASS",
+    "B2": "PASS",
+    "B3": "PASS",
+    "B4": "PASS",
+    "B5": "PASS"
+  },
+  "no_native_or_comparative_values": true,
+  "seconds": 2.542854300001636
+}

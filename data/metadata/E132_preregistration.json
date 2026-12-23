@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-02T04:04:32.592819+00:00",
+  "protocol": "experiments/E132_original_name_protocol_v1.md",
+  "sha256": "775751e4f8e3dc9576f202f40441b8383bd24ae96b2b0e7ec871e2a80fd9c70b",
+  "inputs": {
+    "results/E131/report_artifact_manifest.json": "f3fc0401d6e1ac982b4940d9294a78e7586f58eda3f504ea8640ab0978c68e3a",
+    "literature/notes/L001_bax_juniper_review.md": "3c36a95396bbf462c5b61b621056351bdcbcdaec40e0f7b99e405dc0aa797c8a",
+    "results/E131/v1/web_002.json": "d66ae2a4e71d598ffe7fae3835122af81d06adacbb026a6f20c52a987498dc0c",
+    "results/E131/v1/web_004.json": "604eecdaf30647989d432b31df7d3e969e648fd6b93279c18abe2c7854415b13"
+  },
+  "bounds": {
+    "queries": 6,
+    "opens": 10,
+    "candidate_manuscripts": 2,
+    "original_images": 2,
+    "extra_failed_metadata_resolution": 1
+  },
+  "target": {
+    "legacy_object": "2801pg40q",
+    "source_viewer_locator": 143
+  },
+  "prior_unique_hash_checks": 7632,
+  "source_only": true,
+  "native_final_test_used": false,
+  "prediction": "Identify exact cited object and resolve source locator without lexical search"
+}

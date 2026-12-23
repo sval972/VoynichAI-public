@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-23T01:32:04.057441+00:00",
+  "prior_unique_hash_checks": 2196,
+  "numeric_selectors": 65,
+  "table_rows": 15,
+  "manuscript_pdf_text_checks": 142,
+  "final_pdf_pages": 6,
+  "editions_preserved": 2,
+  "verifier_sha256": "0bd60a70192d1d95c59036f286c875903982b7fdd3c19c6d24c862efe49f7e3d",
+  "new_corpus_computation": false,
+  "visual_qa_status": "pass"
+}

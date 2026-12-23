@@ -1,0 +1,17 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-16T16:28:29.452191+00:00",
+  "fixtures": 16,
+  "exhaustive_questions": 17550,
+  "natural_pair_model_questions": 21944,
+  "finite_alignment_witnesses": 17136,
+  "witness_operations_checked": 144775,
+  "source_pairs": 2743,
+  "HJ2": "SUPPORTED_ON_FIXED_PAIRS",
+  "unflagged_B2_global_min_pairs": 356,
+  "flagged_B2_incompatible_pairs": 37,
+  "no_censors": true,
+  "every_mask_cost_exact_count_and_lexical_witness_replayed": true,
+  "seconds": 7.496309999987716,
+  "limits": "Independent forward shortest paths/counts/witnesses and complete masks/summary replay. Supplied component boundaries and provider annotations remain oracle inputs; no native, phonological grammar, historical causality or key recovery."
+}

@@ -1,0 +1,21 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-16T16:40:15.833450+00:00",
+  "fixtures": 12,
+  "targets": 356,
+  "records": 1068,
+  "explicit_emission_products_checked": 3651,
+  "context_changed_error_buckets": {
+    "AVAILABLE_BUT_NOT_CHOSEN": 20,
+    "MISSING_SELECTED_EMISSION_SUPPORT": 5,
+    "NO_CORE_DECOMPOSITION": 6,
+    "SHORT_INPUT_POLICY_MISS": 1
+  },
+  "context_oracle_selected_support": 344,
+  "global_oracle_selected_support": 346,
+  "oracle_support_not_prediction": true,
+  "all_memberships_counts_strata_and_original_bindings_replayed": true,
+  "no_refit_or_changed_output": true,
+  "seconds": 0.24284290001378395,
+  "limits": "Reference-aware decomposition/support ceiling from frozen models and known targets. Not achievable decoding accuracy, a new forecast, independent validation or proof of annotation/linguistic truth."
+}

@@ -1,0 +1,38 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1505_exposure_and_closure.json": "e66f1aeccbf0812795fd2a2c9057fa853173c78fc420118e6d59a258d4048ed0",
+    "data/metadata/E1506/owned_history.json": "dba66fd42835e11aec38f8ab5b0e441bc0fca234fa9f84c7bce043ed4b94dfd4",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/20261105_CYCLE88_CURRENT_DISTRIBUTION_DECISION.md": "f171902d27c4f3f24dfd46a4c6e38324445ebb8553edab6aeb790172fa536bd8",
+    "experiments/E1506_CURRENT_DISTRIBUTION_PROTOCOL.md": "7ec23abecbdc63461b66852bbf644afedbc1efd675506ecfca37180fbc6ead43",
+    "logs/E1506/sourcefree_qualification.json": "3bf771d189ada0c625e6907b336996a06e0884de869b21dea204cd9e9bd0c93f",
+    "reports/E1505_CONDITIONAL_ORDER_REPORT.md": "991a260cc08eecaf64c03c0f5c895a76edbbebc9c45d93ac72f68ee19b2e8071",
+    "tools/E1505.py": "82ba5ca289f4db4c54158e59b9cc414a1bd901805b7bc61b188ea427641a7595",
+    "tools/E1505_math.py": "42b3019132f26610f399b64e7a8649bc7e29a983681661de442b706eb86e8f72",
+    "tools/E1506.py": "e0698fdd0b8702225511261223dfb8b9c735520a41fa51ae50bd39eecf11c739",
+    "tools/E1506_math.py": "63bac8127b24a515abd6c2bea2eff17dae8894f4060e7dd7e9336c4a99ae02b8"
+  },
+  "exposure": "Heavily reused adaptive TRAIN-derived owned numeric archive; no independence or old-audit repair",
+  "protected_access": false,
+  "scientific_checks": {
+    "cap_refusal": true,
+    "complete_support": true,
+    "convolution": true,
+    "deterministic_short_tails": true,
+    "duplicates_and_length_classes": true,
+    "forward_backward": true,
+    "proper_mixture": true,
+    "tiny_enumeration": true,
+    "tiny_log_tail_retained": true
+  },
+  "sources": {
+    "auditor": {
+      "results/E1505/producer.json.gz": "6c90e4254171e4a5e674878bf21326eecfec304ca65958431e924328c3a4294d"
+    },
+    "producer": {
+      "results/E1505/producer.json.gz": "6c90e4254171e4a5e674878bf21326eecfec304ca65958431e924328c3a4294d"
+    }
+  },
+  "study": "E1506"
+}

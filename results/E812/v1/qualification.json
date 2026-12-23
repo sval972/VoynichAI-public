@@ -1,0 +1,88 @@
+{
+  "utc": "2026-10-17T16:41:06.860617+00:00",
+  "status": "PASS",
+  "case_count": 48,
+  "cases": [
+    "selection",
+    "selection-PDF_pageTrue",
+    "selection-PDF_page14",
+    "selection-pathother",
+    "selection-sha256zzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzzz",
+    "selection-pixels[True, 128]",
+    "annotation-overlap-valid",
+    "ready",
+    "rect-valid[0, 0, 96, 128]",
+    "rect-valid[1, 2, 3, 4]",
+    "rect-invalid[True, 0, 2, 2]",
+    "rect-invalid[-1, 0, 2, 2]",
+    "rect-invalid[0, -1, 2, 2]",
+    "rect-invalid[0, 0, 97, 2]",
+    "rect-invalid[0, 0, 2, 129]",
+    "rect-invalid[4, 2, 3, 4]",
+    "rect-invalid[1, 4, 3, 2]",
+    "rect-invalid[1, 2, 1, 4]",
+    "rect-invalidNone",
+    "rect-invalid(0, 0, 2, 2)",
+    "rect-invalid[0, 0, 2]",
+    "figure-slot",
+    "figure-slot",
+    "figure-vowel",
+    "figure-side",
+    "figure-level",
+    "figure-label",
+    "figure-confidence",
+    "figure-whole_complete",
+    "figure-whole",
+    "figure-body_hint",
+    "figure-affix_hint",
+    "figure-unknowns",
+    "figure-structure33",
+    "figure-structure34",
+    "figure-structure35",
+    "record-view_status",
+    "record-repeated_known_development",
+    "record-observations",
+    "record-inferences",
+    "record-unknowns",
+    "record-figures",
+    "partial-confidence",
+    "partial-whole_complete",
+    "partial-body_hint",
+    "technical-PARTIAL",
+    "technical-UNREADABLE",
+    "technical-TRUNCATED"
+  ],
+  "stage_cases": [
+    {
+      "mode": "complete",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_source_views": true
+    },
+    {
+      "mode": "technical_partial",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_source_views": true
+    },
+    {
+      "mode": "uncertain_roles",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_source_views": true
+    },
+    {
+      "mode": "pending",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_source_views": true
+    },
+    {
+      "mode": "extra_intent",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_source_views": true
+    }
+  ],
+  "owned_process_cases": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "no_source_image_views": true
+}

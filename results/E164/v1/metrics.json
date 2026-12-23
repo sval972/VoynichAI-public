@@ -1,0 +1,74 @@
+[
+  {
+    "arm": "paired_white",
+    "role": "original_grid",
+    "cases": 64,
+    "singleton_certificate_cases": 32,
+    "certificate_despite_all_frames_blank": 0,
+    "beam_nonempty_without_singleton_certificate": 0,
+    "beam_multiple_label_cases": 19
+  },
+  {
+    "arm": "paired_white",
+    "role": "score_repetition",
+    "cases": 64,
+    "singleton_certificate_cases": 32,
+    "certificate_despite_all_frames_blank": 0,
+    "beam_nonempty_without_singleton_certificate": 0,
+    "beam_multiple_label_cases": 27
+  },
+  {
+    "arm": "mispaired_white",
+    "role": "original_grid",
+    "cases": 64,
+    "singleton_certificate_cases": 32,
+    "certificate_despite_all_frames_blank": 0,
+    "beam_nonempty_without_singleton_certificate": 0,
+    "beam_multiple_label_cases": 31
+  },
+  {
+    "arm": "mispaired_white",
+    "role": "score_repetition",
+    "cases": 64,
+    "singleton_certificate_cases": 33,
+    "certificate_despite_all_frames_blank": 1,
+    "beam_nonempty_without_singleton_certificate": 0,
+    "beam_multiple_label_cases": 32
+  },
+  {
+    "arm": "paired_varied",
+    "role": "original_grid",
+    "cases": 64,
+    "singleton_certificate_cases": 3,
+    "certificate_despite_all_frames_blank": 1,
+    "beam_nonempty_without_singleton_certificate": 0,
+    "beam_multiple_label_cases": 0
+  },
+  {
+    "arm": "paired_varied",
+    "role": "score_repetition",
+    "cases": 64,
+    "singleton_certificate_cases": 6,
+    "certificate_despite_all_frames_blank": 2,
+    "beam_nonempty_without_singleton_certificate": 0,
+    "beam_multiple_label_cases": 3
+  },
+  {
+    "arm": "mispaired_varied",
+    "role": "original_grid",
+    "cases": 64,
+    "singleton_certificate_cases": 0,
+    "certificate_despite_all_frames_blank": 0,
+    "beam_nonempty_without_singleton_certificate": 0,
+    "beam_multiple_label_cases": 0
+  },
+  {
+    "arm": "mispaired_varied",
+    "role": "score_repetition",
+    "cases": 64,
+    "singleton_certificate_cases": 1,
+    "certificate_despite_all_frames_blank": 1,
+    "beam_nonempty_without_singleton_certificate": 0,
+    "beam_multiple_label_cases": 0
+  }
+]

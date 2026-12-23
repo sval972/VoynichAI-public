@@ -1,0 +1,25 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-15T20:38:56.895641+00:00",
+  "new_pipeline_cases": 1024,
+  "new_exhaustive_paths": 2962,
+  "original_reader_cases_replayed": 2048,
+  "body_rows": 1769,
+  "source_fields": 74860,
+  "arcs": 82724,
+  "status_counts": {
+    "ABSTAIN_PARTIAL": 810,
+    "SUPPLIED_LITERAL_RELATION_COMPATIBLE": 958,
+    "SUPPLIED_LITERAL_RELATION_MISMATCH": 1
+  },
+  "singleton_counts": {
+    "EXACT": 85
+  },
+  "old_literal_graphs_contained": 709,
+  "newly_literal_rows": 250,
+  "old_complete_lost": 0,
+  "old_singletons_become_multiple": 15,
+  "conditional_manifest_verified": true,
+  "all_source_and_target_bytes_replayed": true,
+  "no_producer_reader_job_matcher_imports": true
+}

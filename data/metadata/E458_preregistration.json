@@ -1,0 +1,74 @@
+{
+  "frozen_utc": "2026-10-09T15:43:02.316935+00:00",
+  "bindings": {
+    "experiments/E458_FROZEN_NATIVE_PIXEL_EVIDENCE_PROTOCOL.md": "baaabc4c511bf1c0bf3609c8834c7da1535d3896cfd65be2c9ff8abfdf96cdc4",
+    "tools/E458_working_pose.py": "50ea8c6e6c2520dac4f95d342daa854cbde516e34d61a7341e63c4461c7a84cd",
+    "tests/test_E458_working_pose.py": "6da7543e5b9d6bc367816ccb4559c188ad485eafe4fe730249bc89d5c1918720",
+    "src/imaging/image_patch_agreement.py": "d92811a45325d78e5d84c81fbfe10334a181dd9efe8204f92c213dd6e938ec71",
+    "tests/test_image_patch_agreement.py": "537ba4569eed581bb666def431375027c8f49c89ce02e9d558578f1815ae7202",
+    "tools/E457_independent_patch_audit.py": "8aeb51af0772d5e8450e36d78a70141b47556e712b7a3d070cf72eb1ae67fd23",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tools/run_E458_native_pixel_evidence.py": "5c0a58cdf129d231a02354c54dbe350367cfe37cd90ce959a97f7e4d6cc309b9",
+    "tools/verify_E458_native_pixel_evidence.py": "509e2e80c6cee2b5bbf29c028d4de6d18487ccd86eec0a32a149766c930171fe",
+    "tools/freeze_E458_outputs.py": "49c4683606fd8556fb6bd2055e82c82eb449ce3658058a678a18c61b390a2a49",
+    "tools/register_E458_native_pixel_evidence.py": "c560e4ee3deda5542caaf9126717053634536bb9d80573ba14b711ff6c5dc315",
+    "results/E456/v1/source_working.png": "6b0e44be5e46a5b8cae8a2cb4aa12ef2e5913071acb42b67f1bcc69e92db90cc",
+    "results/E456/v1/target_working.png": "72058c71c46ad55d93de424bbfc9e93988f15ea80a31a5fedfbca5101530486e",
+    "results/E456/v1/source_mask.npy": "c3700dfd932f766c1c0f3ab56ae606555e968e017c7fa26705f47ee276682fe7",
+    "results/E456/v1/working_frames.json": "7466a8db4715907e8d74ab554b45f792aae50107de7d09dd84e690de3a3f7061",
+    "results/E456/v1/original_frame_candidate.json": "c5c0d28becc8478d4035c483859959d684ff6b6de76378847b64f45ceff409ac",
+    "data/metadata/E456_preregistration.json": "a4378470b677005e8bc27588e4982007fb34ffa611067e0b17b515adde06cd4a",
+    "data/metadata/E456_nominal_reference_center_map.json": "2ddeca5145cefff824b9cc6fe47772ab66d05c042f2d344e223d44d41e14436c",
+    "results/E456/retention_validation.json": "b894cece1ddcdda7d3ea2f870ac2cc3a0195e42243fe04d1737ffb20ebd15d09",
+    "results/E457/retention_validation.json": "aba8345b73349c2cc3389a52fef11b7ba7f7f5de718cd996ab4c824c60d939b2",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source_path": "results/E456/v1/source_working.png",
+  "target_path": "results/E456/v1/target_working.png",
+  "support_path": "results/E456/v1/source_mask.npy",
+  "poses": {
+    "candidate": [
+      [
+        0.4869389714371674,
+        2.935737405862348e-05,
+        82.92142865912615
+      ],
+      [
+        -5.783034632237802e-05,
+        0.48718377150699993,
+        83.91895015927912
+      ]
+    ],
+    "wrong_shift64": [
+      [
+        0.4869389714371674,
+        2.935737405862348e-05,
+        146.92142865912615
+      ],
+      [
+        -5.783034632237802e-05,
+        0.48718377150699993,
+        83.91895015927912
+      ]
+    ],
+    "nominal_published": [
+      [
+        0.5076982632247394,
+        -5.286960578689496e-07,
+        68.60756611119511
+      ],
+      [
+        -5.487167526840823e-07,
+        0.5077287512094215,
+        68.7939276276616
+      ]
+    ]
+  },
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "maximum_views": 0,
+  "maximum_seconds": 300,
+  "secondary_nominal_score_gap_minimum": 0.1,
+  "E456_primary_refusal_preserved": true
+}

@@ -1,0 +1,3 @@
+from pathlib import Path
+p=Path('src/imaging/page_corner_controls.py');s=p.read_text(encoding='utf-8');s=s.replace("    if annotation['apparently_writing_free_paper']", "    if not any(annotation[k] for k in fields):raise ValueError('At least one visual qualification required')\n    if annotation['apparently_writing_free_paper']");p.write_text(s,encoding='utf-8')
+p=Path('tests/test_page_corner_controls.py');s=p.read_text(encoding='utf-8');s=s.replace("    def test_no_mutation(self):", "    def test_unqualified_record_rejected(self):\n        a=self.record();a['apparently_writing_free_paper']=False\n        with self.assertRaises(ValueError):check_annotation(a)\n\n    def test_no_mutation(self):");p.write_text(s,encoding='utf-8')

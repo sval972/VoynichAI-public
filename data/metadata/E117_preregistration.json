@@ -1,0 +1,20 @@
+{
+  "frozen_utc": "2026-10-02T02:27:12.521352+00:00",
+  "protocol": "experiments/E117_arabic_references_protocol_v1.md",
+  "sha256": "6180ff3594c9d54d0070e796792b403b4ebd91afa45e4ff535c6b5814586a6de",
+  "inputs": {
+    "results/E116/report_artifact_manifest.json": "71df701b548812556406212631ce1d70e593c9e445efba16d8661cc2d0ae28e0",
+    "src/statistics/conditional_targets.py": "8cc0dc114ad30701bc28268fdbb353f2d680335d982a47d2e8e1d39bc079b472",
+    "src/statistics/matched_prediction.py": "908957520ab5c386ef310aabcd6e25527b0579b35fadf92b2b0e659d0d75bd18",
+    "results/E116/v1/INCLUSIVE/models.jsonl.gz": "cc35562b49190b2670e37ee11dab63362230b67a793f9a40da7987953812ad9a",
+    "results/E116/v1/INCLUSIVE/predictions.jsonl.gz": "9a3e4a0507670ef685fa54bbb1113f389947d1aabd44284f51cf081c89abf033",
+    "results/E116/v1/INCLUSIVE/scores.jsonl.gz": "ccd3aaeee6324c4bc6b00468215f89b3e79f2d5c07123509ea0ad62ac13d77fa",
+    "results/E116/v1/UNMARKED_PARAGRAPHS/models.jsonl.gz": "4b996d6ccbaa3c341828ce1469561dc526f4ca5b952c6321111d81d0b65452ef",
+    "results/E116/v1/UNMARKED_PARAGRAPHS/predictions.jsonl.gz": "95dd9563cda875a76b72d5637a8a1c21c886a3fa75daf9b5d6bed8c01115c07a",
+    "results/E116/v1/UNMARKED_PARAGRAPHS/scores.jsonl.gz": "4512c8d913dc0afe15d5d98bd2a5c8c0507c58e4d77850870e6ede3217453129"
+  },
+  "prior_unique_hash_checks": 6970,
+  "main_holdout_used": false,
+  "new_book_exposure": false,
+  "prediction": "actual gain > reference mean for each fixed view."
+}

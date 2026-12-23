@@ -1,0 +1,39 @@
+import hashlib
+def build(raw,spec,outline):
+ if type(raw)!=bytes or len(raw)>80000 or type(spec)!=dict or type(outline)!=dict:raise ValueError('types')
+ role=spec.get('role');p=spec.get('source_path');h=spec.get('source_SHA256')
+ if role not in ('A','B')or outline.get('role')!=role or type(p)!=str or not 1<=len(p)<=1024 or p[:1]=='/'or '..'in p or '\\'in p or ':'in p:raise ValueError('rolepath')
+ if type(h)!=str or len(h)!=64 or any(c not in '0123456789abcdef'for c in h)or hashlib.sha256(raw).hexdigest()!=h:raise ValueError('hash')
+ text=raw.decode('utf8');n=0
+ for ch in text:
+  n+=1
+  if 55296<=ord(ch)<=57343:raise ValueError('scalar')
+ if n>20000:raise ValueError('cap')
+ for key in ('source_page_text_scalars','start_after_heading','end_at_page3_EOF','selected_section_scalars'):
+  if type(spec.get(key))!=int:raise ValueError('integer')
+ start=spec['start_after_heading'];end=spec['end_at_page3_EOF']
+ boundary=spec.get('next_section_boundary')
+ if type(boundary)!=dict or type(boundary.get('PDF_page'))!=int or type(boundary.get('start'))!=int:raise ValueError('boundary types')
+ if start<0 or end<=start or end!=n or spec['source_page_text_scalars']!=n or end-start>4096 or spec['selected_section_scalars']!=end-start or spec.get('next_section_boundary')!={'PDF_page':4,'Roman':'IV','start':0}:raise ValueError('bounds')
+ if type(outline.get('headings'))!=list or type(outline.get('page_counts'))!=list:raise ValueError('schema')
+ first=[];following=[];counts=[]
+ for row in outline['headings']:
+  if type(row)!=dict:continue
+  if row.get('PDF_page')==3 and row.get('Roman')=='III'and row.get('derived_title')=='evaluationmeasures':first.append(row)
+  if row.get('PDF_page')==4 and row.get('Roman')=='IV':following.append(row)
+ for row in outline['page_counts']:
+  if type(row)==dict and row.get('PDF_page')==3:counts.append(row)
+ if len(first)!=1 or len(following)!=1 or len(counts)!=1:raise ValueError('ambiguous')
+ a=first[0];b=following[0];c=counts[0]
+ for value in (a.get('PDF_page'),a.get('start'),a.get('end'),b.get('PDF_page'),b.get('start'),c.get('PDF_page'),c.get('text_scalars')):
+  if type(value)!=int:raise ValueError('types')
+ if a['start']<0 or a['start']>=a['end']or a['end']!=start or b['start']!=0 or c['text_scalars']!=n:raise ValueError('metadata')
+ literal=a.get('raw_line')
+ if type(literal)!=str or len(literal)!=a['end']-a['start']:raise ValueError('literal')
+ for i,ch in enumerate(literal):
+  if text[a['start']+i]!=ch:raise ValueError('scalar literal')
+ chars=[]
+ for i,ch in enumerate(text):
+  if start<=i<end:chars.append(ch)
+ window=''.join(chars)
+ return dict(role=role,source_path=p,source_SHA256=h,source_page_text_scalars=n,start=start,end=end,window_scalars=len(window),window_UTF8_SHA256=hashlib.sha256(window.encode('utf8')).hexdigest(),window=window,physical_PDF_page=3,next_section_boundary=dict(PDF_page=4,Roman='IV',start=0),no_page4_body_used=True)

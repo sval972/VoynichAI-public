@@ -1,0 +1,37 @@
+{
+  "ZL": {
+    "url": "https://voynich.nu/data/ZL3b-n.txt",
+    "retrieved_at": "2026-09-19T16:50:00.894959+00:00",
+    "license": "CC0 per maintainer",
+    "sha256": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "license_source": "https://voynich.nu/roadmap.html"
+  },
+  "IT": {
+    "url": "https://voynich.nu/data/IT2a-n.txt",
+    "retrieved_at": "2026-09-19T16:50:01.131951+00:00",
+    "license": "CC0 per maintainer",
+    "sha256": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "license_source": "https://voynich.nu/roadmap.html"
+  },
+  "CD": {
+    "url": "https://voynich.nu/data/CD2a-n.txt",
+    "retrieved_at": "2026-09-19T16:50:01.370602+00:00",
+    "license": "CC0 per maintainer",
+    "sha256": "edc18e6de699c50d575925d4f469685ccbbe22c9755b9b8a3b002f83253cbde5",
+    "license_source": "https://voynich.nu/roadmap.html"
+  },
+  "FG": {
+    "url": "https://voynich.nu/data/FG2a-n.txt",
+    "retrieved_at": "2026-09-19T16:50:01.590670+00:00",
+    "license": "CC0 per maintainer",
+    "sha256": "a1460a05ff610a406e62b4095a8f8e88c04653c1ef4aa5ad6428ddb1ac01fe06",
+    "license_source": "https://voynich.nu/roadmap.html"
+  },
+  "GC": {
+    "url": "https://voynich.nu/data/GC2a-n.txt",
+    "retrieved_at": "2026-09-19T16:50:01.783060+00:00",
+    "license": "CC0 per maintainer",
+    "sha256": "b09570cb6c993bc2d87134d115e60a978650a8a6495483ddbb1f6005a586096f",
+    "license_source": "https://voynich.nu/roadmap.html"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "verifier_sha256": "e7f417b68183e896c130d9915b66541aa3dc7c502a2e2496aa413e636f362ee4",
+  "fixtures": 11,
+  "independent_selection_frame_rows": 244,
+  "planned_slots": 6,
+  "pages": 3,
+  "exact_original_pixel_crops": 7,
+  "retained_failed_localization_crops": 2,
+  "overviews_presentation_only": 3,
+  "original_images_unchanged": true,
+  "operational_source_guided_coverage": true,
+  "visual_judgments_not_independently_validated": true,
+  "annotation_sha256": "5ff4a0269f85343f8131847a2e82ab825fd106f4a7a6f140430dbb689b9016ca",
+  "prior_unique_hash_checks": 32278
+}

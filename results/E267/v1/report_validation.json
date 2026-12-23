@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "report_sha256": "fec23dcbc0d996a2f1f83ef3ebaa87a8e2d2715eedd4b96361a53306047e6f44",
+  "writer_sha256": "b0872aa6781e388f4096dc4c0772130e1aa4b30b02605e227a205d586709fb8b",
+  "conditional_on_complete_editorial_expansion": true,
+  "all_full_set_losses_infinite": true,
+  "registered_predictions": {
+    "FULL_changed_coverage_at_least_95pct": true,
+    "MODE_unsupported_changed_at_least_10pct": true,
+    "FULL_POSITION_beats_FULL_token_and_equal_page_all_and_changed": true
+  },
+  "no_unknown_plaintext_or_native_claim": true
+}

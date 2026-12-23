@@ -1,0 +1,20 @@
+{
+  "frozen_utc": "2026-10-14T07:12:15.139615+00:00",
+  "bindings": {
+    "experiments/E530_POSITIVE_COORDINATE_CANDIDATE_PROTOCOL.md": "ce6cd86776faeefa6e9856b200990c87ec417ef3998e1882d4cf50de08ae4921",
+    "tools/register_E530_box.py": "25de0040a1c9392b8707dc6a6b226e97c951ca80cada1d462f58e085c0841a8a",
+    "tools/run_E530_box.py": "df2a5f7347cb7e6b839ba4de7d59d2aeb28cc64bb99a4d958cec469ee355632d",
+    "tools/verify_E530_box.py": "f22cdfa10d005eb6671ea43c496d76c90e0c6a6defd73d4dee3778746ce28aa7",
+    "src/imaging/archetype_positive_box.py": "3054cbece776968faaf8e77ac2302765533a9696ebc1299303f508875b3b7b09",
+    "tests/test_archetype_positive_box.py": "2f10b10556d0a879f098fc7dc4b5b42d75269a99dea1f6d14f5f30a0629ac356",
+    "results/E528/v2/TRAIN_serialization_and_geometry_readiness.json": "7462c0bdab6718a385b8921f19d7f18ba8078e4c993440f601024a8e6a769e18",
+    "results/E528/retention_validation.json": "a52d946b9f9e5908b8f16d6f821279c6ec99e299d8d0454db2fc2ea5de9deeea",
+    "results/E529/retention_validation.json": "6f95aff9f028875347650574de8056f6133906a10b2108c41195c7f33a097c75",
+    "data/raw/E529_Archetype_source/file_0.source.txt": "2186c3beb9c6f23017c19956d1748421e0a522756b318d71f647bb05b039ab7f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "maximum_seconds": 120,
+  "restricted_zero_rotation": true,
+  "no_native_pixels": true
+}

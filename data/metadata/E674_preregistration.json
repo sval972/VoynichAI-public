@@ -1,0 +1,24 @@
+{
+  "utc": "2026-10-15T19:04:21.205587+00:00",
+  "before_event_alignment_implementation": true,
+  "outcome_informed_generic_header_extension": true,
+  "bindings": {
+    "experiments/E674_AUTHENTIC_FORMAT_EVENT_ALIGNMENT_PROTOCOL.md": "e397af823183456eb9133b57dae1f7556adf4429ddc4aa49d6582cd2114edcc5",
+    "tools/register_E674_event_alignment.py": "3e2e8ca2638a158d28e75bb5303f741d3c4ee6d2068ece8e1fdb032c266e2b31",
+    "results/E673/report_artifact_manifest.json": "4df1ff9f0ef3ee0b8abc0bc9b63c3db3fb15fdaf6886c8cea36fe29ba71ce061",
+    "results/E673/v1/SOURCE/cipher_transcription_index.jsonl.gz": "c30421a4c3e1a6eef7a3e67071c0cdd0619b9c0ba4a56b3d35e8cb73db066a92",
+    "results/E673/v1/SOURCE/german_deciphered_index.jsonl.gz": "80c6fa59238da1e9ba7aff9dcba9c632f83537d5e501c9c319e8f5f1b91d9237",
+    "results/E673/v1/SOURCE/independent_audit.json": "8d09ab59d601838cde865a787ce2f7ebcd3fce38b42adfd19add4793a537e263",
+    "src/corpus/copiale_format.py": "26a728d388143a61c0408b37b679d79bad95b9fe218c4faac889fe0df1157a10",
+    "tools/E673_independent_format.py": "e04671f21e52618d77a48b68b4b9cdaf987de22fb7c7341c6997a0f14ffbe6da",
+    "data/raw/authentic_ciphers/LR080_delivery_v2/cipher_transcription/hop_0.body": "10a1d03ae1c85bf06ef1aa7c7ace604bb45e0011263b80b9a4b2333ec0c9f537",
+    "data/raw/authentic_ciphers/LR080_delivery_v2/german_deciphered/hop_0.body": "7ed027ae9af45893e68ed3054528e77f92ff97fd4b039930d34b8bc42cb6c4c2"
+  },
+  "fixtures": 16,
+  "qualification_cases": 1024,
+  "seed": 674,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E674_STOP_AFTER_CURRENT_PAIR",
+  "no_decoder_or_native_transfer": true
+}

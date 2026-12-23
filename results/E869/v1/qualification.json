@@ -1,0 +1,122 @@
+{
+  "utc": "2026-10-19T16:27:42.870424+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 53,
+  "cases": [
+    "allowed_pkg/__init__.py",
+    "allowed_pkg/sub/a.py",
+    "allowed_a-1.0.dist-info/entry_points.txt",
+    "allowed_pkg/CONX.txt",
+    "allowed_pkg/.hidden",
+    "allowed_a",
+    "refused_path_6",
+    "refused_path_7",
+    "refused_path_8",
+    "refused_path_9",
+    "refused_path_10",
+    "refused_path_11",
+    "refused_path_12",
+    "refused_path_13",
+    "refused_path_14",
+    "refused_path_15",
+    "refused_path_16",
+    "refused_path_17",
+    "refused_path_18",
+    "refused_path_19",
+    "refused_path_20",
+    "refused_path_21",
+    "refused_path_22",
+    "refused_path_23",
+    "refused_path_24",
+    "refused_path_25",
+    "refused_path_26",
+    "refused_path_27",
+    "refused_path_28",
+    "refused_path_29",
+    "refused_path_30",
+    "refused_path_31",
+    "refused_path_32",
+    "refused_path_33",
+    "refused_path_34",
+    "refused_path_35",
+    "refused_path_36",
+    "refused_path_37",
+    "good_multiarchive",
+    "shared_directory_same_case",
+    "source_empty_directory_not_materialized",
+    "same_file_collision",
+    "case_file_collision",
+    "file_parent_collision",
+    "case_directory_prefix_collision",
+    "last_archive_activation_refusal_no_partial",
+    "wrong_source_SHA",
+    "wrong_member_SHA",
+    "wrong_file_count",
+    "wrong_byte_count",
+    "payload_cap",
+    "boolean_count",
+    "summary_cap_refused"
+  ],
+  "actual_staged_driver_cases": [
+    {
+      "mode": "good",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "overlay_exists": true
+    },
+    {
+      "mode": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "overlay_exists": false
+    },
+    {
+      "mode": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "overlay_exists": true
+    },
+    {
+      "mode": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "overlay_exists": false
+    },
+    {
+      "mode": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "overlay_exists": false
+    },
+    {
+      "mode": "corrupt_receipt",
+      "corruption_rejected": true
+    },
+    {
+      "mode": "modified_destination",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "overlay_exists": true
+    },
+    {
+      "mode": "missing_destination",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "overlay_exists": true
+    },
+    {
+      "mode": "extra_destination",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "overlay_exists": true
+    },
+    {
+      "mode": "existing_root",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "overlay_exists": true
+    }
+  ],
+  "reused_E867_archive40_E865_reader5_controls3_gate10_not_fresh": true,
+  "reused_qualification_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc",
+    "results/E867/v1/qualification_archive.json": "db52035dfb80cbf61a5ea78dceecbc069fa97dbc2532516fc3c3c863dc3e0ff6"
+  },
+  "actual_overlay_root_created": false,
+  "no_actual_source_archive_extracted": true,
+  "no_target_execution_or_requests": true,
+  "all_owned_children_ended": true
+}

@@ -1,0 +1,42 @@
+{
+  "experiment": "E253",
+  "frozen_utc": "2026-10-04T18:09:22.925398+00:00",
+  "protocol": "experiments/E253_TRAIN_exact_witness_failure_concordance_protocol_v1.md",
+  "sha256": "49fb527ba5b49d7249ea91782c7b9b8548f5c54a3e27196b987de1b987a3ec46",
+  "code": {
+    "src/statistics/exact_line_concordance.py": "ad3a8f2896716763e0b666602ba5c88c6642e96ba4d35addbc7559e1d8be2038",
+    "tests/test_exact_line_concordance.py": "5a3e39dfa528c4313456afebc8ca8a9faebfabcb77b4ba511c631c340a44b774",
+    "tools/run_E253_TRAIN_exact_witness_failure_concordance.py": "ba48a6fe28e473304768810125f6e4f300b5dd62d050bdd999db3c32a9913ac2",
+    "tools/verify_E253_TRAIN_exact_witness_failure_concordance.py": "11f637470db33a4ef6ab25df925d9e6d496e9fb6055c47aeeea5ea8f423851ad",
+    "tools/register_E253_TRAIN_exact_witness_failure_concordance.py": "30f246ca8480c040d5dc7223913eb3ba6af6ec5ec4d5432ff3364f695061743e"
+  },
+  "inputs": {
+    "results/E251/report_artifact_manifest.json": "87e9bc4173b92c2c390fb7044f3dfa6acf6169ca23c4ebdc173c737d9893e393",
+    "results/E251/v1/word_diagnostics.jsonl.gz": "fd89834719a8e6612ad4d12f1b8aef2d7af8a1556d34d68a6713cc7dbb7524d4",
+    "results/E205/report_artifact_manifest.json": "d66cf65b0458bdfc437b0a999b1c7c8b426935d85806e21fc047a59b740f22e4",
+    "results/E205/v1/unique_words.json": "a88de028af2d21820232d65abe5bc7e6c5baf54c577ddd7751df9d971b5996c4",
+    "results/E205/v1/codebooks.json": "1f2907439a0ca83dd9ed7498c2785a89503db31fefac76949c229524e9b7fb9c",
+    "results/E205/v1/ZL_strict-v1_original_row_references.jsonl.gz": "3e926e3019db04dd7bb3647280e8e8490154050e332a4d8ff55da9a1bbba7aba",
+    "results/E205/v1/IT_strict-v1_original_row_references.jsonl.gz": "67519f65ef8acf08624330ed1557d2e637f1ab72859aaca7fe4addd0a9bf30d8",
+    "results/E180/report_artifact_manifest.json": "bab43fc5fa5809b1c983cd755aa7c4bf378ea2f55971bec95e0e85e655f9395d",
+    "results/E180/v1/ZL_strict-v1/token_predictions.jsonl.gz": "1176ca46c032b628e954e5d024f6863c9adfd8c554d55add4bf4f2ad96b03b07",
+    "results/E180/v1/IT_strict-v1/token_predictions.jsonl.gz": "cc5831bf465d2c6e1ad774188ad69bf837de82cfd3b9d8b08479b7668089006a",
+    "results/E201/v1/unigrams.jsonl": "16704e252613a58ca7af392b5cb90c7d12e99e8a21ba0da370a798036e6002f8",
+    "results/E201/v1/bigrams.jsonl": "2ff5265054b58127c6a852b9e624443642ec5c51fdec533aa09e1695f0a2cb8f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "tools/E205_codebook_helpers.py": "64b0653141072d957d3f5e2d8903d7312503044ccd4c2ed38b9f7b6bcc335151",
+    "tools/run_with_storage_base_guard_v2.py": "bf95a6ae0d396540ee5db552b5b225950dc97b16883a07a7230bd5520cf9b54f",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f",
+    "tests/test_codebook_failure_diagnostics.py": "125072501655eef2cbca009011870860b68585d9dbcd37ae3f0549a9a508a676",
+    "tests/test_reading_graph.py": "726610a597c1e8fbb8ee440618aee7eae771245c0a23c4f9dcefbacec8ed5495",
+    "tests/test_E205_codebook_contract.py": "812c565b3a8c6d0c19be61ee241965aa58545add1471a1e9abda0375348ff09f"
+  },
+  "before_native_line_pairing_or_failure_aggregates": true,
+  "fixtures": 69,
+  "original_rows": 19933,
+  "TRAIN_only": true,
+  "no_witness_merge_alignment_repair_or_physical_ground_truth": true,
+  "schema_only_first_reference_inspection": true,
+  "prior_unique_hash_checks": 32165
+}

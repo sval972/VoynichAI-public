@@ -1,0 +1,16 @@
+{
+  "status": "TIME_BUDGET_FAILURE",
+  "complete_mixtures": 33,
+  "planned_mixtures": 36,
+  "seconds": 310.5292596999934,
+  "joint_evaluation_pass": false,
+  "predictions": {
+    "all120_candidate_kernels_540_mixtures_exact_and_normalized": null,
+    "all504_nonempty_alias_word_caps_empty_unique_joint_gain_bound_valid": null,
+    "at_least10of12_n64_joint_forecasts_improve_uniform": null,
+    "operational_300seconds_peak512MiB": false
+  },
+  "scientific_gates_not_fully_evaluated": true,
+  "partial_not_zero_or_verified_full_evaluation": true,
+  "continuation": "E323"
+}

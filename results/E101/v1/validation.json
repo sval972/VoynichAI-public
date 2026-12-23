@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "f6833cc861ca7fc1ba2094ea7230322805ab206d41706c7c86327eb96a6d8595",
+  "prior_unique_hash_checks": 5863,
+  "configurations": 36,
+  "exact_paths": 383400,
+  "word_predictions": 7200000,
+  "group_scores": 14400,
+  "ranks": 144,
+  "tests": 15,
+  "main_holdout_used": false
+}

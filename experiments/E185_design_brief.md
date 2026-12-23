@@ -1,0 +1,7 @@
+# E185 design brief — Fixed TRAIN analytic mean companion
+
+E184 source-free qualification passes all18means/5,512allocations. A separately registered application may read only the existing six E182/E180TRAINarchive views, original fingerprints, observed/cache/base totals and original199-draw ledgers. No new corpus, heldout, CAL, source or alpha/scale tuning.
+
+Keep both scopes and literal page/leaf/fold/length slots fixed. Calculate exact-rational hypergeometric marginal weights and floating-point expected cache-loss terms with the qualified implementation. Compare analytical mean losses/effect magnitudes with the saved E182MonteCarlo means; preserve all differences and originaltails. Independent verifier should reconstruct weights by an exact rational consecutive-mass recurrence, check every mass/mean, reconstruct allmarginal/page/leaf totals and original observed endpoint. Scientific prediction (adaptive to E182, not independentconfirmation): allviews analytic nullmean exceeds observed under bothscopes. Do not change E182drawcount/floor or infer variance/exacttails from marginalmeans. Validate numeric agreement<=1e-10; save allmarginal terms rather than cherry-pick words. Compression/bounded memory advised.
+
+This is effect-size accounting, not newsemantic evidence or a native mechanismsearch. Rawsymbols/witnesses/uncertainspacing stay literal. No searching wordmeaning fromlargestcontributions or selectinglanguage/decoder. A larger native-domain numericalfailure must be preserved before any amendment.

@@ -1,0 +1,42 @@
+{
+  "status": "pass",
+  "cases": 16,
+  "runs": 112,
+  "found_answers_forward_verified": 2476269,
+  "explicit_root_sets_checked": 16,
+  "root_candidates_forward_verified": 1791581,
+  "filtered_root_references_checked": 96,
+  "classification_counts": {
+    "CENSORED": 63,
+    "TRUE_UNIQUE": 2,
+    "NO_MATCH": 16,
+    "TRUE_AMBIGUOUS": 5,
+    "AMBIGUOUS": 26
+  },
+  "censor_reasons": {
+    "solutions": 49,
+    "seconds": 1,
+    "compatibility_intersections": 13
+  },
+  "predictions": {
+    "R1": "UNKNOWN_CENSORED",
+    "R2": "PASS",
+    "R3": "PASS",
+    "R4": "PASS",
+    "R5": "PASS"
+  },
+  "all_positive_complete_readiness": false,
+  "positive_censored": 9,
+  "complete_positive_true_missing": 0,
+  "maximum_observed_search_seconds": 30.000477799971122,
+  "time_cooperative_not_hard_deadline": true,
+  "maximum_resource_counters": {
+    "root_visits": 4063,
+    "compatibility_intersections": 10000000,
+    "nodes": 407933,
+    "solutions": 50000
+  },
+  "complete_realistic_search_not_independently_exhaustive_beyond_finite_qualification": true,
+  "no_native_or_protected_values": true,
+  "seconds": 358.0641841000179
+}

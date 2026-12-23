@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('tools/verify_E165_weighted_empty.py');s=p.read_text(encoding='utf-8');s=s.replace("coefficient=int(a[-1]) if kind=='empty' else 1;g=g*(coefficient/normalizer);G=", "coefficient=int(a[-1]) if kind=='empty' else 1;g=g/normalizer;G=");s=s.replace("'W2':np.dot(b.T,g)};norm=", "'W2':np.dot(b.T,g)};G={k:coefficient*v for k,v in G.items()};norm=");s=s.replace('ls[a][kind].append(coefficient*loss/normalizer)','ls[a][kind].append(coefficient*(loss/normalizer))');p.write_text(s,encoding='utf-8');compile(s,str(p),'exec')

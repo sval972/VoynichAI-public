@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "body_seconds": 106.64000000001397,
+  "completed_cases": 96,
+  "artifact_bytes": 44425774,
+  "model_updates": 0,
+  "CPU_only_no_requested_GPU_computation": true,
+  "no_new_rows_or_Parquetdecode_or_manual_views": true,
+  "no_native_or_protected_values": true
+}

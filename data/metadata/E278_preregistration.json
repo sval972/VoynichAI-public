@@ -1,0 +1,35 @@
+{
+  "frozen_utc": "2026-10-04T23:34:23.219293+00:00",
+  "protocol": "experiments/E278_historical_unpaired_choice_protocol.md",
+  "sha256": "dab6e1f0461cfebb563e9f36eed26e4604c7bc6e45ed002abe2e365954e82176",
+  "code": {
+    "tools/E278_control_spec.py": "4ccfc879b07e5e84768151b9f3d83ff7c651519a823cd5a013ad5db31e01a88e",
+    "tools/run_E278_historical_unpaired_choice.py": "a89ed9fc5006206190cc5fff15c727b6edf8a7b70f109069c03370ca98d9051c",
+    "tools/register_E278_historical_unpaired_choice.py": "91243352f95a183cbfa5e22b17893825b8c09eff2a74f620153d58a9f1e05cdc",
+    "tests/test_E278_unpaired_scope.py": "8ee2e5282372591ec46f7c999703af23fb26369075bd2f432ec0388e28ace3d0"
+  },
+  "inputs": {
+    "src/statistics/latent_abbreviation_channel.py": "c9ee629c102e77eb0020575b9d4a6dd522a20f9dc2b1276c7b57bfd0b72d8d14",
+    "src/statistics/opportunity_abbreviation_channel.py": "60291fe411812ec114e73b35a787d88ba525e63cde97a7a8823bff7c144e4037",
+    "src/statistics/open_vocabulary_channel_decoder.py": "00441e28095c9f3a574817ea00e1d24b276ed9d169bf9767975f78b59b7c9594",
+    "src/statistics/surface_density_comparison.py": "91f819ba9ea02b8026e689c40932a904966c594fa9203d5268100dd70211cb10",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/E270_control_spec.py": "2aabd7eb5cd90830aef926a095d313aa8fec2463952163326355d1e8c7f3a4dd",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "data/processed/E013/v1/aligned_records.jsonl.gz": "3d3d6105a13b3292b78e3bbbcc7cbc29cf49b2fe352dd9365ed57cad0a8f1d8d",
+    "results/E267/v1/fold_models.jsonl.gz": "8639138f25a5857b6156c5cc3ed2e15a51e128386226f26dcb5bb6f706cbb4c1",
+    "results/E269/v1/canonical_source_models.jsonl.gz": "e1d3aebe9a0a27f5bb93d0622166f636ef2c9c3e701f7348009999ac46ac457a",
+    "results/E272/v1/observation_vectors.jsonl.gz": "e2aabf5e8557a44b2a890934e250ab0778522411ddad25c5c3ac326e3bc21fea",
+    "results/E272/v1/case_records.jsonl.gz": "907fb709fc8a9ea69ca0afb1a0b76d19d163d00a36683c5aa74e7f6af0eeeaa6",
+    "results/E272/v1/summary.json": "23136fa027caccf644362f56f18ef00b8be66ec5bd3c0782397cd578f2f532cb",
+    "results/E277/report_artifact_manifest.json": "5a9996cfcaaf0d451f9ba7e96fa0669fd68c3e79aa3e79a17f8c649cac5e64a4"
+  },
+  "before_selection_fit_or_new_outcomes": true,
+  "fit_occurrences_per_fold": 100,
+  "folds": 5,
+  "EM_updates": 60,
+  "evaluation_cases": 500,
+  "known_topology_language_source_and_prior_supervision": true,
+  "no_annotated_observation_path_in_rate_fit": true,
+  "no_native_or_new_source_import": true
+}

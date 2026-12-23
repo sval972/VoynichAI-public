@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-10-02T03:03:13.735634+00:00",
+  "prediction_pass": true,
+  "independent_authored_lexicon": true,
+  "independent_medieval_original_witness_added": false,
+  "Arabic_juniper_lexical_association": true,
+  "Hebrew_explicit_juniper_attestation_added": false,
+  "exact_species_certified": false,
+  "medieval_spelling_certified": false,
+  "Voynich_anchor_accepted": false,
+  "main_holdout_used": false,
+  "reserved_Arabic_book_used": false,
+  "next": "Prepare fixed discovery-anchor provenance and glyph-readiness audit on already exposed training folios only."
+}

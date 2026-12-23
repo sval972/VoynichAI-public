@@ -1,0 +1,14 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E241 frozen protocol — exact plaintext-length slices
+
+Question: can the qualified ideal-channel parser retain exact score/count/lexical results for each possible plaintext length, without choosing a length from the unknown text? Existing per-character normalization changes competition between lengths. Holding length fixed should make ANY common positive character scale cancel from reading ranks and within-length conditional masses. No native length or stopping distribution is inferred.
+
+Use E227's unchanged source-free two-letter book, three profiles, context orders2/3,323queries, enabled loss rates0/3%/100% and disabled-component arm:7752queries. Produce the full length spectrum twice, original weights and every character weight multiplied by1/23:15504spectra. Each bucket keeps exact paths, total mass, single-best-path weight/count/lexical extrema, selected-stream combined mass and its conditional mass within that length. Forward states retain base history AND emitted length; same-length prefixes permit safe lexical merging. Empty/unreadable/no-slice cases stay explicit. Original SparseGraph remains unchanged.
+
+Independent audit literally enumerates every short component path and groups by emitted length, with separately declared contexts/channel factors. All fields in every bucket must match exactly. Summing bucket counts/masses and recombining global best/tie/lexical fields must reconstruct all7752sealedE227results (score-scope except). For every bucket, scaled score/masses must be exactly23^-L times original, while paths/counts/lexical extrema/selected string/conditional ratio remain identical. No selected-length recovery experiment in E241.
+
+Six additional original-weight100glyph long spectra (two orders×threeprofiles) are numeric qualification only. Independent literal-component forward recurrence verifies every length bucket's paths/mass/best weight/count. Independently restrict to the reported selected string at first/middle/last supported lengths per spectrum (18checks) for selected combined mass and best weight. Full independent long lexical extrema, all long selected masses,500glyph performance and native decoding remain unqualified. Aggregate numeric fields match E227's corresponding100glyphrecords.
+
+Six acceptance gates: every short literal bucket exact;7752oldaggregates exact; fixed-length scaling invariant; all long numeric buckets exact;18long selected-string checks exact; empty/unreadable/invalid/barrier/context fixtures exact.61fixtures before outputs (20new+18sparse+23trigram), frozen source-free protocol/code/input hashes and local registration commit. No new source/native/CAL/FINAL/public text or model fitting. Plaintext length in any subsequent practice run must be labeled supplied diagnostic information, never assumed for Voynich.
+

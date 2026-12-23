@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "1220443670c06ba5888d4782208c8718a6599ffa0c5d4d4eee47d59bdf395e6e",
+  "source_table_rows": 32,
+  "macro_background_table_rows": 8,
+  "numeric_cells_checked": 184,
+  "all_failed_predicates_retained": true,
+  "plain_language": true
+}

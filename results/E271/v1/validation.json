@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "verifier_sha256": "b71a7bc9e3f926fc1570e530f7788d8f53e17925f76786d46182ecc730cfccfc",
+  "fixtures": 79,
+  "sourcefree_canonical_model_cases": 126,
+  "sourcefree_output_checks": 22754,
+  "sourcefree_action_paths": 22754,
+  "unique_historical_fits": 15,
+  "fit_checks": [
+    {
+      "trace_points": 31,
+      "mask_sets": 361,
+      "largest_gradient": 1.4385721628823488e-06,
+      "smallest_Hessian_eigenvalue": 0.9999999999999452
+    },
+    {
+      "trace_points": 31,
+      "mask_sets": 366,
+      "largest_gradient": 6.591061030292167e-09,
+      "smallest_Hessian_eigenvalue": 0.9999999999999472
+    },
+    {
+      "trace_points": 31,
+      "mask_sets": 351,
+      "largest_gradient": 9.794183103581323e-07,
+      "smallest_Hessian_eigenvalue": 0.9999999999999876
+    },
+    {
+      "trace_points": 31,
+      "mask_sets": 372,
+      "largest_gradient": 6.836441635016399e-09,
+      "smallest_Hessian_eigenvalue": 0.9999999999999821
+    },
+    {
+      "trace_points": 29,
+      "mask_sets": 349,
+      "largest_gradient": 1.4022445783809425e-07,
+      "smallest_Hessian_eigenvalue": 0.9999999999999464
+    }
+  ],
+  "exact_canonical_candidate_checks": 81412,
+  "new_inverse_records": 1200,
+  "new_density_comparisons": 1200,
+  "all_opportunity_masks_choice_counts_derivatives_traces_Hessians_rounding_rational_probabilities_modes_lengths_truths_density_metrics_and_predictions_verified": true,
+  "same_adaptive_pilot": true,
+  "no_native_or_calibrated_confidence_claim": true,
+  "prior_unique_hash_checks": 33209,
+  "seconds": 122.95445130000007
+}

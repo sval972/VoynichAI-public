@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-10-09T12:10:14.488977+00:00",
+  "bindings": {
+    "experiments/E438_FIXED_TRACE_COORDINATE_MAP_PROTOCOL.md": "559ee3f753f351d73ce78d24f76fe25b45ad83b00dcf8eacbd4b293f854eeaa1",
+    "src/imaging/annotation_frame_map.py": "e7d57cdd2147fccf564b9239c5de8ad17f742278e40e946690af1e3133424458",
+    "tests/test_annotation_frame_map.py": "1b3f8bffb21f78623063276654661f55a988ca587caa139ed90f36f95dcc1271",
+    "src/imaging/annotation_geometry.py": "c3f9078af173936967d4446ad8605e3fc2252949ba62087a3d8c76ba513289e6",
+    "tests/test_annotation_geometry.py": "07e0b26e7e504371baa2628c5675c58755631f7442e429745b9f621c3b86ec2b",
+    "tools/E435_region_geometry.py": "62019ef62c3f24e3cc7cb2bf0cb3f99c4bb898c3b7ab8ec0b581457140730435",
+    "tools/run_E438_fixed_trace_map.py": "3f22e392151fc9cc9a96234657b474ac20ceb3742051c5a908558730c3b86222",
+    "tools/verify_E438_fixed_trace_map.py": "eb5a2838170ee3f849898ccca20abcbd0634ec01fe817ed7330696b417ff946f",
+    "tools/freeze_E438_outputs.py": "49654fda52a637ba8fb0c07cf1856a66b5f89a0cd992d9a146592bd243b754aa",
+    "tools/register_E438_fixed_trace_map.py": "2dcd8debdb26df2e4c5f78c4615c272b457200dd96bd5844e1794ca690bddd6e",
+    "data/raw/E437_tracing_metadata/rosettes/gallows/f85v_86r_P1.json": "92b65661c07a09b8a6983f11ccccac094ff1354b14a70cdbcfcf66e7f5cad660",
+    "data/raw/E437_tracing_metadata/rosettes/poly_transforms_f85v_86r.csv": "6fdd34500eb8ad035d83b8a99dbf43806f8505d97e34595ca6a1cea84999ae54",
+    "data/raw/E436_TRAIN_frame/raw_candidate.jpg": "1a8d58339c9b0636ac8f471838caed1930eb85a693e6a475962d272755a17a6d",
+    "data/raw/E436_TRAIN_frame/polygons.json": "b2eb3b46c2ca10ae66eed7c7e818dc030e6d44947473c3268dec6108b39e390a",
+    "data/raw/E433_annotation_docs/scripts/rebuild_overlay_defaults.py": "350c70b814964d4e10742b1a8896790f115950e4b7759d0e53bfa1e7e2577a3a",
+    "data/raw/E434_static_viewer/document.html": "5ef4360a486cbc08250cc25dce9639c4882316ea622a39d918af2b447951e2ad",
+    "results/E437/retention_validation.json": "e311eb7e5a5d92c07f0b0c49ee611b4ffe07f46115275cff299036e180551258",
+    "results/E436/retention_validation.json": "dbff8a724173cdd8043c4ec82dc92701d5861bbc82b616e48a69e21746ebd181",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "image_size": [
+    2412,
+    2375
+  ],
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "region_id": 1,
+  "transform_equation": "origin + offset + crop/scale",
+  "candidate_polygon_count_prediction": 19,
+  "expected_trace_width": 3600,
+  "selected_future_candidate": "smallest_integer_id",
+  "no_image_views_or_numerical_fitting": true
+}

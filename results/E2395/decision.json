@@ -1,0 +1,312 @@
+{
+  "labels": {
+    "IT": 20,
+    "None": 16,
+    "ZL": 10
+  },
+  "release": {
+    "commit": "89ab28d67a7b29be3bd305fe15172363662111a0",
+    "original": "b90132fdb1f327426b3718f68d1c93e5a2be89c51c76946579417c0b82fba046",
+    "packet": "a76273c91ea2f5ec47eb4d5326296f40d1ef74f39bf5766f6fefbc3a7f2bf4c9",
+    "request": "e2395-reader-agreement-r01"
+  },
+  "summary": {
+    "calls": 45,
+    "decision": "criterion_not_met",
+    "delta": "-11/108",
+    "leave_one_sheet_out": {
+      "1/2": "-11/102",
+      "1/4": "-11/102",
+      "13/79": "-4/51",
+      "15/87": "-3/34",
+      "19/100": "-11/102",
+      "2/11": "-11/102",
+      "20/103": "-11/102",
+      "20/105": "-5/51",
+      "20/106": "-2/17",
+      "20/107": "-13/102",
+      "20/108": "-3/34",
+      "3/17": "-11/102",
+      "3/20": "-11/102",
+      "4/26": "-11/102",
+      "4/27": "-11/102",
+      "6/44": "-5/102",
+      "7/52": "-11/102",
+      "9/67": "-11/102"
+    },
+    "sheets": {
+      "1/2": {
+        "calls": 1,
+        "correct": 0,
+        "n": 1,
+        "scores": {
+          "IT": "0",
+          "ZL": "0",
+          "class": "0",
+          "context": "0",
+          "neither": "0",
+          "uniform": "0"
+        },
+        "unresolved": 1,
+        "wrong": 0
+      },
+      "1/4": {
+        "calls": 1,
+        "correct": 1,
+        "n": 1,
+        "scores": {
+          "IT": "1",
+          "ZL": "0",
+          "class": "1",
+          "context": "1",
+          "neither": "0",
+          "uniform": "1/2"
+        },
+        "unresolved": 0,
+        "wrong": 0
+      },
+      "13/79": {
+        "calls": 2,
+        "correct": 1,
+        "n": 2,
+        "scores": {
+          "IT": "1",
+          "ZL": "0",
+          "class": "1/2",
+          "context": "1/2",
+          "neither": "0",
+          "uniform": "1/2"
+        },
+        "unresolved": 0,
+        "wrong": 1
+      },
+      "15/87": {
+        "calls": 3,
+        "correct": 1,
+        "n": 3,
+        "scores": {
+          "IT": "2/3",
+          "ZL": "0",
+          "class": "0",
+          "context": "1/3",
+          "neither": "0",
+          "uniform": "1/3"
+        },
+        "unresolved": 1,
+        "wrong": 1
+      },
+      "19/100": {
+        "calls": 1,
+        "correct": 0,
+        "n": 1,
+        "scores": {
+          "IT": "0",
+          "ZL": "0",
+          "class": "0",
+          "context": "0",
+          "neither": "0",
+          "uniform": "0"
+        },
+        "unresolved": 1,
+        "wrong": 0
+      },
+      "2/11": {
+        "calls": 1,
+        "correct": 0,
+        "n": 1,
+        "scores": {
+          "IT": "0",
+          "ZL": "1",
+          "class": "0",
+          "context": "0",
+          "neither": "0",
+          "uniform": "1/2"
+        },
+        "unresolved": 0,
+        "wrong": 1
+      },
+      "20/103": {
+        "calls": 3,
+        "correct": 1,
+        "n": 3,
+        "scores": {
+          "IT": "1/3",
+          "ZL": "1/3",
+          "class": "1/3",
+          "context": "1/3",
+          "neither": "0",
+          "uniform": "1/3"
+        },
+        "unresolved": 1,
+        "wrong": 1
+      },
+      "20/105": {
+        "calls": 6,
+        "correct": 3,
+        "n": 6,
+        "scores": {
+          "IT": "2/3",
+          "ZL": "1/3",
+          "class": "1/2",
+          "context": "1/2",
+          "neither": "0",
+          "uniform": "1/2"
+        },
+        "unresolved": 0,
+        "wrong": 3
+      },
+      "20/106": {
+        "calls": 6,
+        "correct": 3,
+        "n": 6,
+        "scores": {
+          "IT": "1/3",
+          "ZL": "1/2",
+          "class": "1/3",
+          "context": "1/2",
+          "neither": "0",
+          "uniform": "5/12"
+        },
+        "unresolved": 1,
+        "wrong": 2
+      },
+      "20/107": {
+        "calls": 3,
+        "correct": 3,
+        "n": 3,
+        "scores": {
+          "IT": "2/3",
+          "ZL": "1/3",
+          "class": "2/3",
+          "context": "1",
+          "neither": "0",
+          "uniform": "1/2"
+        },
+        "unresolved": 0,
+        "wrong": 0
+      },
+      "20/108": {
+        "calls": 6,
+        "correct": 1,
+        "n": 6,
+        "scores": {
+          "IT": "1/2",
+          "ZL": "0",
+          "class": "1/6",
+          "context": "1/6",
+          "neither": "0",
+          "uniform": "1/4"
+        },
+        "unresolved": 3,
+        "wrong": 2
+      },
+      "3/17": {
+        "calls": 3,
+        "correct": 0,
+        "n": 3,
+        "scores": {
+          "IT": "0",
+          "ZL": "1/3",
+          "class": "0",
+          "context": "0",
+          "neither": "0",
+          "uniform": "1/6"
+        },
+        "unresolved": 2,
+        "wrong": 1
+      },
+      "3/20": {
+        "calls": 3,
+        "correct": 0,
+        "n": 3,
+        "scores": {
+          "IT": "0",
+          "ZL": "1/3",
+          "class": "0",
+          "context": "0",
+          "neither": "0",
+          "uniform": "1/6"
+        },
+        "unresolved": 2,
+        "wrong": 1
+      },
+      "4/26": {
+        "calls": 1,
+        "correct": 0,
+        "n": 2,
+        "scores": {
+          "IT": "0",
+          "ZL": "0",
+          "class": "0",
+          "context": "0",
+          "neither": "0",
+          "uniform": "0"
+        },
+        "unresolved": 2,
+        "wrong": 0
+      },
+      "4/27": {
+        "calls": 1,
+        "correct": 1,
+        "n": 1,
+        "scores": {
+          "IT": "1",
+          "ZL": "0",
+          "class": "1",
+          "context": "1",
+          "neither": "0",
+          "uniform": "1/2"
+        },
+        "unresolved": 0,
+        "wrong": 0
+      },
+      "6/44": {
+        "calls": 1,
+        "correct": 0,
+        "n": 1,
+        "scores": {
+          "IT": "1",
+          "ZL": "0",
+          "class": "1",
+          "context": "0",
+          "neither": "0",
+          "uniform": "1/2"
+        },
+        "unresolved": 0,
+        "wrong": 1
+      },
+      "7/52": {
+        "calls": 2,
+        "correct": 0,
+        "n": 2,
+        "scores": {
+          "IT": "0",
+          "ZL": "0",
+          "class": "0",
+          "context": "0",
+          "neither": "0",
+          "uniform": "0"
+        },
+        "unresolved": 2,
+        "wrong": 0
+      },
+      "9/67": {
+        "calls": 1,
+        "correct": 1,
+        "n": 1,
+        "scores": {
+          "IT": "1",
+          "ZL": "0",
+          "class": "1",
+          "context": "1",
+          "neither": "0",
+          "uniform": "1/2"
+        },
+        "unresolved": 0,
+        "wrong": 0
+      }
+    },
+    "total": 46,
+    "usable": 30
+  }
+}

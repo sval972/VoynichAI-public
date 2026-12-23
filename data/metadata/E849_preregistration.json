@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-19T10:20:02.455784+00:00",
+  "before_new_implementation_or_retained_source_analysis": true,
+  "network_requests": 0,
+  "image_views": 0,
+  "model_or_native_admission": false,
+  "input_cap": 4194304,
+  "candidate_cap": 64,
+  "display_cap": 16384,
+  "bindings": {
+    "experiments/E849_RETAINED_HERBAL_FIGURE_LINK_INVENTORY_PROTOCOL.md": "57fa513cb67e58d5172fbdae793532ad42c7c47c9b082fb2f88049eca567e252",
+    "tools/register_E849.py": "12d7f43fc927b22cbbc7f0a291d8ee05abddda8faf4e31e751b0f71aab5ed02f",
+    "data/metadata/E849_history_lookup.json": "837b08231ffd991aebb99a0436475adda7ac2b907d37d44483c0e1892dd42a77",
+    "literature/raw/LR098/02_primary_records.json": "1da65149d515f527ff4b37df6210a42deffd4b8fb510aacf8378267e46619064",
+    "reports/LR098_CUCUMIS_PRIMARY_METHODS_REPORT.md": "02da8ae37e23a8614ae7f453b3485ed787a4da6db539e55eb3066868b1dabcb1",
+    "reports/LR100_PUBLIC_FULLTEXT_CANDIDATE_REPORT.md": "ec2dd2659ba8a7c8cc9b6a5de333db755e1c2929dcce1f89cebd7fa8c45c2a24",
+    "reports/E718_HISTORICAL_CAPTION_RELATIONS_REPORT.md": "7765c8d3bdcb74ec0940b0d53f9ffa3014339192088838a4c2c7886ce379d082",
+    "results/E718/v1/annotation.json": "3bc85418db40beac4570b78323e952e4df122fb3a144cfc789b62636dd9c8232",
+    "results/E718/v1/independent_audit.json": "2e9eed085b9a537b654711fb83644826f30965da646217d605b2586f7cf21256",
+    "reports/E716_DOCUMENTED_CAPTION_ASSOCIATION_REPORT.md": "4b0f248788a2eea7bf76c2c5437950160aabfb1195a8bd8c4fa915245d03deb6",
+    "reports/LR158_PINNED_WEIGHT_FILE_METADATA_REPORT.md": "0ba541800655ac054eb4df32344ffa1a5eeee88de13b9af219bdb5f19c200123",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "logs/resume_20261019_checkpoint_63.json": "8626b1746c60dc2347e2e59bf124aa33004a1c45c56143cff449cb93785ebb40"
+  }
+}

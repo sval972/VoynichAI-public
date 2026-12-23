@@ -1,0 +1,13 @@
+{
+  "frozen_utc": "2026-10-01T03:09:59.341012+00:00",
+  "protocol": "experiments/E113_paragraph_eligibility_protocol_v1.md",
+  "sha256": "7dd182e26d7056a0eca7d1c2293d19408a931c014c90de69abfca5f540783902",
+  "input_hashes": {
+    "results/E112/report_artifact_manifest.json": "f4f6b7f888e59a9ef1da8c8b6df5ab482fea186731030084c14bb6159545f489",
+    "results/E112/v1/nodes.jsonl.gz": "c3e72913b9ceb924f5303966ba27e911e0ad69fcdd6f801b8772fa66521ab9e2",
+    "results/E112/v1/summary.json": "cedd81100be68a7a9bf7ae0c761cbef8de8f32fdf8dc7f32adfedfe4c5f91b90",
+    "data/raw/E111_sources/canon_current.xml": "4b28ffd17a2612dc557d7f53bb7e217b4e6d218ab300df54dca01acad53970bc"
+  },
+  "prior_unique_hash_checks": 6858,
+  "main_holdout_used": false
+}

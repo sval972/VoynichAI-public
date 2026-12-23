@@ -1,0 +1,463 @@
+{
+  "all_pass": true,
+  "binary_cases": 16384,
+  "checks": {
+    "italian": true,
+    "latin": true,
+    "productive": true,
+    "real": true
+  },
+  "column_counts": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    24,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2
+  ],
+  "natural": {
+    "EXO": {
+      "error_budget": 10,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 393,
+      "types": 509
+    },
+    "GEN": {
+      "error_budget": 6,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 247,
+      "types": 341
+    },
+    "IT0": {
+      "error_budget": 9,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 319,
+      "types": 455
+    },
+    "IT3000": {
+      "error_budget": 9,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 331,
+      "types": 478
+    },
+    "IT6000": {
+      "error_budget": 9,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 307,
+      "types": 462
+    },
+    "LEV": {
+      "error_budget": 6,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 255,
+      "types": 346
+    }
+  },
+  "panels": {
+    "author/23730_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 117,
+      "types": 391
+    },
+    "author/23730_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 120,
+      "types": 448
+    },
+    "author/23731_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 122,
+      "types": 391
+    },
+    "author/23731_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 126,
+      "types": 448
+    },
+    "author/23732_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 121,
+      "types": 391
+    },
+    "author/23732_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 123,
+      "types": 448
+    },
+    "author/23733_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 127,
+      "types": 391
+    },
+    "author/23733_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 129,
+      "types": 448
+    },
+    "author/23734_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 121,
+      "types": 391
+    },
+    "author/23734_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 124,
+      "types": 448
+    },
+    "author/23735_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 123,
+      "types": 391
+    },
+    "author/23735_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 124,
+      "types": 448
+    },
+    "author/full": {
+      "error_budget": 57,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 153,
+      "types": 2875
+    },
+    "print_hybrid/23730_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 116,
+      "types": 391
+    },
+    "print_hybrid/23730_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 119,
+      "types": 448
+    },
+    "print_hybrid/23731_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 121,
+      "types": 391
+    },
+    "print_hybrid/23731_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 125,
+      "types": 448
+    },
+    "print_hybrid/23732_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 120,
+      "types": 391
+    },
+    "print_hybrid/23732_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 122,
+      "types": 448
+    },
+    "print_hybrid/23733_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 126,
+      "types": 391
+    },
+    "print_hybrid/23733_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 128,
+      "types": 448
+    },
+    "print_hybrid/23734_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 120,
+      "types": 391
+    },
+    "print_hybrid/23734_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 123,
+      "types": 448
+    },
+    "print_hybrid/23735_391": {
+      "error_budget": 7,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 123,
+      "types": 391
+    },
+    "print_hybrid/23735_448": {
+      "error_budget": 8,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 124,
+      "types": 448
+    },
+    "print_hybrid/full": {
+      "error_budget": 57,
+      "exceeds": false,
+      "fits": true,
+      "minimum": 153,
+      "types": 2875
+    },
+    "productive_foil/23730_391": {
+      "error_budget": 7,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 220,
+      "types": 391
+    },
+    "productive_foil/23730_448": {
+      "error_budget": 8,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 235,
+      "types": 448
+    },
+    "productive_foil/23731_391": {
+      "error_budget": 7,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 222,
+      "types": 391
+    },
+    "productive_foil/23731_448": {
+      "error_budget": 8,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 236,
+      "types": 448
+    },
+    "productive_foil/23732_391": {
+      "error_budget": 7,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 219,
+      "types": 391
+    },
+    "productive_foil/23732_448": {
+      "error_budget": 8,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 231,
+      "types": 448
+    },
+    "productive_foil/23733_391": {
+      "error_budget": 7,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 219,
+      "types": 391
+    },
+    "productive_foil/23733_448": {
+      "error_budget": 8,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 235,
+      "types": 448
+    },
+    "productive_foil/23734_391": {
+      "error_budget": 7,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 214,
+      "types": 391
+    },
+    "productive_foil/23734_448": {
+      "error_budget": 8,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 237,
+      "types": 448
+    },
+    "productive_foil/23735_391": {
+      "error_budget": 7,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 238,
+      "types": 391
+    },
+    "productive_foil/23735_448": {
+      "error_budget": 8,
+      "exceeds": true,
+      "fits": false,
+      "minimum": 255,
+      "types": 448
+    }
+  },
+  "replaced_columns": [
+    31,
+    32,
+    33,
+    1,
+    77,
+    78
+  ]
+}

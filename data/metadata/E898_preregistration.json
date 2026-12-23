@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-20T06:03:44.216080+00:00",
+  "protocol_path": "experiments/E898_STATISTICAL_MODEL_PRIMARY_READINESS_PROTOCOL.md",
+  "plan_path": "data/metadata/E898_tool_plan.json",
+  "window_scalars": 16000,
+  "summary_scalar_cap": 200000,
+  "prediction_at_least_one_implementation_ready_generator_and_statistic": true,
+  "before_actual_tool_request_or_primary_reading": true,
+  "bindings": {
+    "experiments/E898_STATISTICAL_MODEL_PRIMARY_READINESS_PROTOCOL.md": "3ea3d2fd2e9f585e8d34b402a73261e2e7435ad8f9e0ff6de2aa34cf7833d809",
+    "tools/register_E898.py": "6c0fe9335fa9f0d75a19ef841de09c9bcdf33058f15ad9f6730c39018c0bf16c",
+    "tools/prepare_E898_source_seed_OP.py": "81f80b7311611b17061ffb4e39f89018c9dca7435e4c50fce1eaa779553ecc8b",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "data/metadata/E898_source_seed.json": "5f0ed2ad1eed7b348cd66013213a103055fd9b53c89fbecb118a2f27b9a22cf1",
+    "data/metadata/E898_source_history.json": "14501d5217785edaa1ee99ec2dead2425c9f7b2396365c66a9a439511166c386",
+    "data/metadata/E898_tool_plan.json": "0a57946f307331572e75e5b9201e5f794c907f48df964b2037ff3f11dc0c311d",
+    "reports/E897_OPERATOR_GRAMMAR_PRIMARY_READINESS_REPORT.md": "6de91ba7365763f22e9f4cc6f419dfb796ea84eac4a88798c97bfd061f9fb226",
+    "results/E897/report_artifact_manifest.json": "ebc118cc917473b53d5a2018f21a3fb662bd5bac8a13624dc00b47939f803388",
+    "results/E896/v1/independent_audit.json": "326a2904e87c27b6185038aee5d1c02b7d46079a873441b6046ebbfc2c9d06aa",
+    "reports/E896_RECENT_CATALOGUE_METADATA_REPORT.md": "96ba1654dd6cc2a110357322c5e68d402d2f0ba2a9df018a9974b8cfbdbc0ae3",
+    "logs/resume_20261019_checkpoint_113.json": "4dd961f497fee6dbe772baf20fd31fdbfc225b3593eafbf923b1ef071f05eb0e",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

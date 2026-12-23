@@ -1,0 +1,6 @@
+from pathlib import Path
+import sys,re,subprocess
+sys.path.insert(0,str(Path.cwd()))
+from pypdf import PdfReader
+from tools.run_positional_inventory import load,dump,sha
+r=load('data/metadata/LR009_HTTP_manifest_v2.json')['responses'][0];assert r['PDF_acquired'] and sha(r['path'])==r['sha256'];raw=Path(r['path']);O=Path('data/processed/LR009_naibbe_methods');assert not O.exists();O.mkdir(parents=True);reader=PdfReader(raw);assert 1<=len(reader.pages)<=100;pages=[dict(pdf_page=i+1,text=p.extract_text(),role='DOCUMENTARY_PUBLIC_DISCOVERY') for i,p in enumerate(reader.pages)];dump(O/'supplement_pages.json',pages);index=[dict(pdf_page=z['pdf_page'],characters=len(z['text']),opening=z['text'][:170],terms=[k for k in ('decrypt','ambigu','space','card','Naibbe','plain','decipher','key') if k in z['text'].lower()]) for z in pages];dump(O/'page_index.json',index);folios=sorted(set(re.findall(r'\bf\.?\s*\d{1,3}[rv](?:\d)?\b','\n'.join(z['text'] for z in pages),re.I)));dump(Path('data/metadata/LR009_documentary_exposure.json'),dict(source=r['path'],role='DOCUMENTARY_PUBLIC_DISCOVERY',all_pages_extracted=len(pages),folio_like_mentions=folios,published_examples_excluded_from_feature_design_and_confirmation=True,closed_files_opened=False,computational_split_roles_unchanged=True));print(dict(pages=len(pages),index=index,folio_like_mentions=folios))

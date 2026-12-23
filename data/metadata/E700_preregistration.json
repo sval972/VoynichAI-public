@@ -1,0 +1,41 @@
+{
+  "utc": "2026-10-15T23:13:44.978823+00:00",
+  "bindings": {
+    "experiments/E700_SPACE_MODEL_NEIGHBORHOOD_PROTOCOL.md": "ab2c6e525f2b1a2d37ffbd6eaa6b14b9bbe55c898dcd980ebdbb40c771e0b00a",
+    "tools/register_E700_space_model_diagnostic.py": "0bbb89ebc1db72b08d1edabbeddb634dbc04c4bca284bc2ae494d8f4957f124c",
+    "results/E699/report_artifact_manifest.json": "44fbda869ba62e8cbac1f2c124c49bcf7f9bc3b09c677d66a5af26d75412070b",
+    "results/E699/v1/QUALIFICATION/all_questions_bounds_and_comparisons.jsonl.gz": "dad093fb83f9c437dc679573aea46660c26c4edca8b0d2b1232244e681bf4c19",
+    "src/statistics/scaled_boundary_interval.py": "1909845822f82fdee0ed6d2af08bcb56e1aaf65458d0bb8c0d529b6924a22859",
+    "src/statistics/anchored_literal_prior.py": "493f1457734b5e56582ea7b7fd5f622e25c22820fe1a808dd35f49238359e88e",
+    "src/corpus/constructed_stream_control.py": "8c844fd728812f3301b8de4be1bdcc38ae83333b0762c6b7a6f6b4658a20bbd0",
+    "tools/E695_independent_literal_oracle.py": "445f8de995b8fc029974b351543ac52f09f70c94b8175cbb1bca03b4cc0baf47",
+    "results/E695/v1/MODELS/frozen_models.json": "973e8a0011e5408faad2efb4f258d3f887f0e081d9bab314d84c81a01d6691f9",
+    "results/E695/v1/MODELS/design.json": "e9f25918b30816788b5612b57432dd6fa72c77b03f2af5ce88fc0638a4c3a714",
+    "results/E651/v1/SOURCE/all_spans.jsonl.gz": "9952888047c0c3341e857beb721405cccd9ee23298cd5825184663ad7235597f",
+    "results/E653/v1/SOURCE/all_word_projection_ledger.jsonl.gz": "da1c9dafeb88f3c38f56293f0f32586e979a870b8ba3e57f9c2dcb0457981705",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862"
+  },
+  "training_indices": [
+    0,
+    20000
+  ],
+  "word_block": 24,
+  "window_starts": [
+    100000,
+    120000
+  ],
+  "word_lengths": [
+    24,
+    240
+  ],
+  "encoder_seed": 700,
+  "candidate_order_seed_base": 700000,
+  "precision_bits": 256,
+  "max_neighbors": 630,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E700_STOP_AFTER_CURRENT_WINDOW",
+  "before_new_source_preparation": true,
+  "teacher_neighborhood_oracle_diagnostic_not_keyrecovery": true,
+  "no_native_claim": true
+}

@@ -1,0 +1,159 @@
+{
+  "utc": "2026-10-19T08:26:59.111028+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 45,
+  "cases": [
+    "pagecount-36",
+    "pagecount-37",
+    "pagecount-38",
+    "pixel-domain-3",
+    "pixel-domain-4",
+    "pixel-domain-5",
+    "pixel-domain-6",
+    "pixel-domain-7",
+    "pixel-domain-8",
+    "pixel-domain-9",
+    "pixel-domain-10",
+    "schedule-11",
+    "schedule-12",
+    "schedule-13",
+    "schedule-14",
+    "schedule-15",
+    "schedule-16",
+    "PNG-good",
+    "PNG-wrongmode",
+    "PNG-wrongshape",
+    "PNG-bad-signature",
+    "aggregateRGB-cap",
+    "actual-Poppler-vs-pypdf-synthetic37-pages",
+    "pdfinfo-reject-pagecount",
+    "pdfinfo-reject-missing",
+    "pdfinfo-reject-encrypted",
+    "observation-Unicode-equation",
+    "observation-reject-badbasis",
+    "observation-reject-badrole",
+    "observation-reject-badconfidence",
+    "next-fixed-view-positive",
+    "view-stop-or-pending-31",
+    "view-stop-or-pending-32",
+    "view-stop-or-pending-33",
+    "empty-decision-not-wholepaperabsence",
+    "full-synthetic-decision",
+    "MEDIUM-not-full-requirement",
+    "prospective-guard-positive",
+    "prospective-guard-reject-38",
+    "prospective-guard-reject-39",
+    "prospective-guard-reject-40",
+    "prospective-guard-reject-41",
+    "prospective-guard-reject-42",
+    "prospective-guard-reject-43",
+    "prospective-guard-reject-44"
+  ],
+  "actual_stage_driver_cases": [
+    {
+      "mode": "good",
+      "ready": true,
+      "owned_stages": 4
+    },
+    {
+      "mode": "geometry_disagree",
+      "ready": false,
+      "owned_stages": 2
+    },
+    {
+      "mode": "producer_failed",
+      "ready": false,
+      "owned_stages": 1
+    },
+    {
+      "mode": "reference_failed",
+      "ready": false,
+      "owned_stages": 2
+    },
+    {
+      "mode": "deadline",
+      "ready": false,
+      "owned_stages": 0
+    },
+    {
+      "mode": "png_corrupt",
+      "ready": false,
+      "owned_stages": 4
+    },
+    {
+      "mode": "missing_png_audit",
+      "ready": false,
+      "owned_stages": 4
+    },
+    {
+      "mode": "malformed_geometry",
+      "ready": false,
+      "owned_stages": 2
+    }
+  ],
+  "actual_recorder_cases": [
+    {
+      "label": "COMPLETE",
+      "returncode": 0,
+      "child_ended": true
+    },
+    {
+      "label": "PARTIAL",
+      "returncode": 0,
+      "child_ended": true
+    },
+    {
+      "label": "UNREADABLE",
+      "returncode": 0,
+      "child_ended": true
+    },
+    {
+      "label": "TRUNCATED",
+      "returncode": 0,
+      "child_ended": true
+    },
+    {
+      "label": "BAD_UTF8",
+      "returncode": 1,
+      "child_ended": true
+    },
+    {
+      "label": "BAD_SCALAR",
+      "returncode": 1,
+      "child_ended": true
+    }
+  ],
+  "real_owned_render_process_cases": [
+    {
+      "label": "success",
+      "returncode": 0,
+      "timeout": false,
+      "cap": false,
+      "child_ended": true
+    },
+    {
+      "label": "failure",
+      "returncode": 7,
+      "timeout": false,
+      "cap": false,
+      "child_ended": true
+    },
+    {
+      "label": "timeout",
+      "returncode": 1,
+      "timeout": true,
+      "cap": false,
+      "child_ended": true
+    },
+    {
+      "label": "output_cap",
+      "returncode": 0,
+      "timeout": false,
+      "cap": true,
+      "child_ended": true
+    }
+  ],
+  "negative_final_branches_qualified": true,
+  "no_real_source_geometry_render_or_views": true
+}

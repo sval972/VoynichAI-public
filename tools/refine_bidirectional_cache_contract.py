@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('src/imaging/bidirectional_ctc32.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("if hf.shape!=hb.shape!=(len(X),H):raise ValueError('Invalid cached states')", "if hf.shape!=(len(X),H) or hb.shape!=(len(X),H) or extended.shape!=(len(X),2*H+1) or not all(np.isfinite(v).all() for v in (hf,hb,extended)):raise ValueError('Invalid cached states')");p.write_text(s,encoding='utf-8')

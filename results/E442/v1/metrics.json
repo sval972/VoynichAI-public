@@ -1,0 +1,37 @@
+{
+  "status": "ACCEPT_FIXED_AFFINE",
+  "gates": {
+    "finite_matrix": true,
+    "positive_plausible_determinant": true,
+    "at_least30_fit_inliers": true,
+    "at_least20_check_pairs": true,
+    "at_least6_fit_inlier_cells": true,
+    "at_least6_check_cells": true,
+    "check_median_at_most2": true,
+    "check_p95_at_most5": true
+  },
+  "source_keypoints": 3000,
+  "target_keypoints": 3001,
+  "mutual_ratio_matches": 1361,
+  "fit_pairs": 664,
+  "fit_inliers": 662,
+  "check_pairs": 697,
+  "fit_inlier_cells": 8,
+  "check_cells": 8,
+  "check_median_pixels": 0.046311068795492884,
+  "check_p95_pixels": 0.1887586863675163,
+  "check_max_pixels": 0.5947004988472723,
+  "determinant": 0.7979505872947522,
+  "comparison": {
+    "status": "EVALUATED",
+    "cyclic_offset": 1,
+    "pair_order": "source_query_index_ascending",
+    "mismatch_check_median_pixels": 514.7364936211978,
+    "mismatch_check_p95_pixels": 1129.3456607372004,
+    "paired_median_gap_pixels": 514.6901825524023,
+    "dimension_baseline_check_median_pixels": 59.343566904239815,
+    "dimension_baseline_check_p95_pixels": 115.57429505305961
+  },
+  "N2": "PASS_FIXED_GEOMETRY_AND_PAIR_GAP",
+  "registered_prediction_met": true
+}

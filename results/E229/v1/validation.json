@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "5e4e13bbdbc7eff719c62460e6f8090138a6d71fe1f9b25cddbff6fa28d44a42",
+  "fixtures": 46,
+  "production_key_or_graph_imported": false,
+  "independent_literal_graph_records": 14148,
+  "positive_paths_enumerated": 80496,
+  "independent_trajectories": 24840,
+  "independent_trajectory_points": 34634,
+  "prior_unique_hash_checks": 18449,
+  "seconds": 45.47231499999907
+}

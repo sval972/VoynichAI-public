@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "verifier_sha256": "da59a905ab2e15289206fc8a40e0013344ce7cc0b87395f2624112ef91119ce0",
+  "fixtures": 62,
+  "production_scoring_or_search_imported": false,
+  "independent_per_position_context_scores_and_choices": true,
+  "old_independent_fullpath_references": "E229",
+  "independent_full_final_neighbors": 37260,
+  "prior_unique_hash_checks": 22746,
+  "seconds": 45.89583479999419
+}

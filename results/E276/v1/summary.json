@@ -1,0 +1,308 @@
+{
+  "corpora": {
+    "GRADIENT": {
+      "permutations": 720,
+      "profile": "4e4247c6694c0cf396e01f35c6affdc7f8b2798d9343bd3df3bbbcabdc03ee6b",
+      "profile_values": [
+        {
+          "numerator": 1024,
+          "denominator": 1073
+        },
+        {
+          "numerator": 1024,
+          "denominator": 1073
+        },
+        {
+          "numerator": 676,
+          "denominator": 725
+        },
+        {
+          "numerator": 676,
+          "denominator": 725
+        },
+        {
+          "numerator": 576,
+          "denominator": 625
+        },
+        {
+          "numerator": 729,
+          "denominator": 925
+        },
+        {
+          "numerator": 729,
+          "denominator": 925
+        },
+        {
+          "numerator": 529,
+          "denominator": 725
+        },
+        {
+          "numerator": 529,
+          "denominator": 725
+        },
+        {
+          "numerator": 484,
+          "denominator": 925
+        },
+        {
+          "numerator": 484,
+          "denominator": 925
+        },
+        {
+          "numerator": 400,
+          "denominator": 841
+        },
+        {
+          "numerator": 289,
+          "denominator": 1073
+        },
+        {
+          "numerator": 289,
+          "denominator": 1073
+        },
+        {
+          "numerator": 144,
+          "denominator": 1369
+        }
+      ],
+      "unique_profiles": 1,
+      "min_adjacent_sum": {
+        "numerator": 1603138,
+        "denominator": 777925
+      },
+      "max_adjacent_sum": {
+        "numerator": 3148648,
+        "denominator": 670625
+      },
+      "range_adjacent_sum": {
+        "numerator": 51232342,
+        "denominator": 19448125
+      },
+      "maximizing_orders": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          3,
+          2,
+          1,
+          0
+        ]
+      ],
+      "minimum_orders": [
+        [
+          2,
+          5,
+          1,
+          4,
+          0,
+          3
+        ],
+        [
+          3,
+          0,
+          4,
+          1,
+          5,
+          2
+        ]
+      ],
+      "reference": {
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "profile_sha256": "4e4247c6694c0cf396e01f35c6affdc7f8b2798d9343bd3df3bbbcabdc03ee6b",
+        "adjacent_squared_cosine_sum": {
+          "numerator": 3148648,
+          "denominator": 670625
+        },
+        "adjacent_squared_cosine_mean": {
+          "numerator": 3148648,
+          "denominator": 3353125
+        },
+        "topic_switches": null
+      },
+      "reversals_equal": true,
+      "optimizer_direction_ambiguous": true
+    },
+    "TWO_TOPIC": {
+      "permutations": 720,
+      "profile": "cbb78c24814e314972af5c73371d1bd4e3aae40a85199c0268c73437cee24781",
+      "profile_values": [
+        {
+          "numerator": 24649,
+          "denominator": 24650
+        },
+        {
+          "numerator": 24649,
+          "denominator": 24650
+        },
+        {
+          "numerator": 17689,
+          "denominator": 17690
+        },
+        {
+          "numerator": 17689,
+          "denominator": 17690
+        },
+        {
+          "numerator": 5184,
+          "denominator": 5185
+        },
+        {
+          "numerator": 5184,
+          "denominator": 5185
+        },
+        {
+          "numerator": 121,
+          "denominator": 3721
+        },
+        {
+          "numerator": 529,
+          "denominator": 17690
+        },
+        {
+          "numerator": 529,
+          "denominator": 17690
+        },
+        {
+          "numerator": 144,
+          "denominator": 5185
+        },
+        {
+          "numerator": 144,
+          "denominator": 5185
+        },
+        {
+          "numerator": 576,
+          "denominator": 21025
+        },
+        {
+          "numerator": 25,
+          "denominator": 986
+        },
+        {
+          "numerator": 25,
+          "denominator": 986
+        },
+        {
+          "numerator": 169,
+          "denominator": 7225
+        }
+      ],
+      "unique_profiles": 1,
+      "min_adjacent_sum": {
+        "numerator": 2913977,
+        "denominator": 21802925
+      },
+      "max_adjacent_sum": {
+        "numerator": 184927719,
+        "denominator": 45861325
+      },
+      "range_adjacent_sum": {
+        "numerator": 5185151254,
+        "denominator": 1329978425
+      },
+      "maximizing_orders": [
+        [
+          2,
+          1,
+          0,
+          3,
+          4,
+          5
+        ],
+        [
+          5,
+          4,
+          3,
+          0,
+          1,
+          2
+        ]
+      ],
+      "minimum_orders": [
+        [
+          0,
+          5,
+          1,
+          4,
+          2,
+          3
+        ],
+        [
+          3,
+          2,
+          4,
+          1,
+          5,
+          0
+        ]
+      ],
+      "reference": {
+        "order": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "profile_sha256": "cbb78c24814e314972af5c73371d1bd4e3aae40a85199c0268c73437cee24781",
+        "adjacent_squared_cosine_sum": {
+          "numerator": 3028034,
+          "denominator": 751825
+        },
+        "adjacent_squared_cosine_mean": {
+          "numerator": 3028034,
+          "denominator": 3759125
+        },
+        "topic_switches": 1
+      },
+      "reversals_equal": true,
+      "optimizer_direction_ambiguous": true,
+      "alternating": {
+        "order": [
+          0,
+          3,
+          1,
+          4,
+          2,
+          5
+        ],
+        "profile_sha256": "cbb78c24814e314972af5c73371d1bd4e3aae40a85199c0268c73437cee24781",
+        "adjacent_squared_cosine_sum": {
+          "numerator": 3132880563,
+          "denominator": 22609633225
+        },
+        "adjacent_squared_cosine_mean": {
+          "numerator": 3132880563,
+          "denominator": 113048166125
+        },
+        "topic_switches": 5
+      }
+    }
+  },
+  "predictions": {
+    "all1440_rank_profiles_invariant": true,
+    "both_order_sensitive_ranges_positive": true,
+    "all1440_reversals_equal": true,
+    "one_vs_five_topic_switches_same_profile": true,
+    "both_optimizer_directions_unidentified": true
+  },
+  "joint_control_pass": true,
+  "not_unread_paper_estimator_replication": true,
+  "no_native_or_historical_chronology_or_semantics_claim": true
+}

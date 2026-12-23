@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-23T11:29:24.755678+00:00",
+  "before_new_code_or_owned_run": true,
+  "source_free_method_qualification": true,
+  "primary_forecast": true,
+  "no_E1086_original_retry": true,
+  "bindings": {
+    "tools/register_E1087_OP.py": "0b1e488f515ec21087e97908992a15c759d524d0b9e909e6e9308bc7abf690d0",
+    "experiments/E1087_ACTUAL_INTERPRETER_GATE_QUALIFICATION_PROTOCOL.md": "6a0c6578c9d14b660dc43cc8e7795bf679377cbafca1fb4c58c523d2a5cde0a3",
+    "data/metadata/E1087_input_spec.json": "102c015eff466733a74c09eed28c680079f17169cf3cb6ac2f3a8ddad72ac327",
+    "reports/E1086_ORIGINAL_PRE_EXTRACTION_RUNTIME_PARTIAL_REPORT.md": "7c97bd0d2a8bd6a7e6fbce472f3e0e96ff1bf13eeba6c3f25456771b32b9f34d",
+    "experiments/E1086_ORIGINAL_RUNTIME_STOP_ADDENDUM.md": "71181dc9ff1ceb75a7d389a147ea5180c0319dffe80d935e9871b7331558d108",
+    "data/metadata/E1086_process_partial.json": "3399e065458e8e3bb4521a602272f4ac4e191f9ac092ae3c866fd5c7e0b10991",
+    "results/E1086/report_artifact_manifest.json": "709802ad8ae75f25fee71773da864613aac108bd17deb04fd744d219a0f37e64",
+    "tools/E1086_partial_preservation.py": "1e4fdb87f157e7e1dead34a0c2d28cd06be732c88ffea9b65183cb14f9bf622c",
+    "tools/E1085_io.py": "a36aaaff1027db6045da034322d4354f9e335027acb314363439dc2458a0b737",
+    "tools/E1073_io.py": "e450a7bc87493254fb91bdda1eda5582bfed55d0a84d150e362dbc727d956193",
+    "tools/E1056_io.py": "3c67c694eb91f843c984251cd8a6b769cbdeb44f2ed3c2aea332c68db421ab4a",
+    "tools/E1069_io.py": "5017a1b19c9048fcc8846ee7ff96160abfeda3b53c27fd093f69d7553258b780",
+    "tools/E1067_io.py": "49f4b66259ab990bc34fe9d38d5c03de64e8050c75e4e7343a1ed708bac33150"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-01T02:53:48.351465+00:00",
+  "verifier_sha256": "c298c72618ae7bb480f109aa94b81fd55fcf0d05dbac731412828e90afd8757a",
+  "source_records": 6,
+  "pdf_pages_reextracted": 108,
+  "anchors": 20,
+  "claims": 8,
+  "visual_pages": 12,
+  "access_counts": {
+    "search_queries": 7,
+    "page_opens": 5,
+    "http_attempts": 6
+  },
+  "downloaded_bytes": 2045102,
+  "prior_unique_hash_checks": 6724,
+  "main_holdout_used": false,
+  "limitations": "Same-engine extraction replay. Visual and substantive interpretations are recorded judgments, not machine-verified truth."
+}

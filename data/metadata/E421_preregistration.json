@@ -1,0 +1,25 @@
+{
+  "frozen_utc": "2026-10-09T08:49:10.722266+00:00",
+  "bindings": {
+    "experiments/E421_PINNED_READER_STATIC_SOURCE_PROTOCOL.md": "3843f3ee9bee7c16d6ea42249b9c3eb1a5b8e1922424a9886c66ba73f9bf22a4",
+    "tools/E421_static_zip.py": "92fd1384c92f4eefc4d93cf9d2bb3a8ed30648b8117681ebb94739308e0af36d",
+    "tests/test_E421_static_zip.py": "eddd5aac88b7be7eb2a93277396c6c83dbc66432c767f2cf8f9a42fe296dd136",
+    "tools/register_E421_static_reader.py": "46ed636cb135af1cbfaae4bc8208da1329b67f216157f74e0de82203bc9ee19c",
+    "tools/run_E421_static_reader.py": "971fc5d3e0a8b9ce80294a8f29afe1533eef51d6470eca5e1e7e609c8473659a",
+    "tools/verify_E421_static_reader.py": "01c48343add42c1b15ade8358bdee8f34e308a0145b15d02fa04c3e57d0e6a94",
+    "data/raw/E420_runtime_sources/kraken-6.0.0-py3-none-any.whl": "5aea2523c3e3a351861854151a90123bd17be6225b9b6401568e9de29206ae15",
+    "results/E420/retention_validation.json": "2da536ca855fda1e6d8a773e500ae4976ba88f2c6536ce4f5a4c93b707d4025e",
+    "results/E420/v1/independent_audit.json": "14357863e712726e0c0c13061f192ca17187464cccb422cfbd2c355526705161",
+    "results/LR048/v1/selected_package_metadata.json": "74587007cc29a82cecdc51cc1e258179740d4e077e1432d24975f64725ce76a9"
+  },
+  "wheel": "data/raw/E420_runtime_sources/kraken-6.0.0-py3-none-any.whl",
+  "members": [
+    "kraken/lib/vgsl.py",
+    "kraken/lib/layers.py",
+    "kraken/lib/dataset.py",
+    "kraken/rpred.py",
+    "kraken/lib/codec.py",
+    "kraken-6.0.0.dist-info/METADATA"
+  ],
+  "no_execution_install_or_inference": true
+}

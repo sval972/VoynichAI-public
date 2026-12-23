@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-16T19:29:07.011158+00:00",
+  "before_implementation_and_outcomes": true,
+  "bindings": {
+    "experiments/E746_BOOLEAN_PATH_KEY_QUALIFICATION_PROTOCOL.md": "674e6ba9ecc645838c8a59e90fc4d3bf7265479d777851a186013b154ea744c1",
+    "tools/register_E746_boolean_qualification.py": "43b037f60e414fa8e8083e1cab9a6fcbe5cebe0cad9b4096da22c9fb05f1056e",
+    "tools/E744_cases.py": "da0502e3668ae7160e91b4b25b653737808ae6f0e8851d4dae42e772f8fbead0",
+    "results/E744/v1/qualification_cases.jsonl.gz": "519e7d85edf1eb75852226554187cd541ea167f72c052fba27f54ea3fe8e8ad1",
+    "results/E744/v1/independent_audit.json": "11b280175d00030ae304acd1cae0df942cab3a960fb375ff4a0ba54bebe1a6bc",
+    "src/statistics/relaxed_key_domains.py": "683d3bfca6f02f22590032c70b8ef852e0977b3c4be2db987565ee30a36e6e50",
+    "src/statistics/inverse_word_junction.py": "3dd59e6b061af345c95a51a265d4e044b51ef47b97c0c8f1bd0908f7e56f4808"
+  },
+  "source_free_only": true,
+  "max_decisions": 10000,
+  "seconds_per_call": 30,
+  "max_keys_per_case": 100,
+  "output_byte_cap": 268435456
+}

@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "verifier_sha256": "2f2e203aa2a861a843c61c59fe837ad0cb9f42d150d7671d92ebb0fadc8b05a7",
+  "cases66_exact": true,
+  "independent_closed_form_distribution": true,
+  "direct_composition_and_boundary_mask_oracle_paths": 2019,
+  "original_source_function_calls": 8076,
+  "fixtures": 12,
+  "long_cases": 4,
+  "prior_unique_hash_checks": 16767
+}

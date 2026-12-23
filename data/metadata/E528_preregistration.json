@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-10-14T06:51:06.951654+00:00",
+  "bindings": {
+    "experiments/E528_TRAIN_ANNOTATION_GEOMETRY_PROTOCOL.md": "d432550cae5bcded55a782379787b63b8f3cadfda3c7cf494d3f7544680f6137",
+    "tools/register_E528_geometry.py": "1cd5a34753160d731c14adedbf76c6b2b0f946add7dc95f38650d192dc661238",
+    "tools/run_E528_geometry.py": "331a34af6bab208060de060e600df79f5962b47e1cdb2152de320b42ed156614",
+    "tools/verify_E528_geometry.py": "559e76475c9adeafa29bf7589d3d13169f3624456356731fcd5127b9410314b0",
+    "src/corpus/train_copy_projection.py": "95a72862f0539bf355b6547fb889a7b44f06f2416409024e7559482c8bbf8cbd",
+    "src/corpus/copy_text_projection.py": "442a6c2d249d3dc2b4bf793bf863bc53f654a46c6358c8dadc3f10f226e019ba",
+    "src/corpus/copy_text_projection_v2.py": "9e66aa9420457420e72697fcf8c30bbcbb88b6b0447c98500c05a2f17af17602",
+    "src/imaging/annotation_geometry_probe.py": "1b141b987e2798b7c6a7a408d745df79ecbae1fd8c966c49bc4e805f2694c6a0",
+    "tests/test_training_geometry_projection.py": "6318d85a40ffb186903c6fec26fdc344836d8615b0a9e65caf9fd500c73b9a52",
+    "results/E527/v2/all_image_metadata_dispositions.json": "dbc5cad7260705f1ebb798a3ed75743ad6dcb6d4a7c7b8056239aea909f252f8",
+    "results/E527/retention_validation.json": "18a004ce945fb24fe54abe00590f719cc1454f95cae6966e015edf588cdc5d46",
+    "results/E526/v1/schema_prefix_metadata.json": "504f2406928cb4fd1b704cd581025d33cc90b177805c8ecfb8b7e49c47d60763",
+    "data/raw/E526_annotation_package/project.tar.gz": "1e79c1ebcce4aa18a8fa5ad83743e9204eb1b08ea52627264bc08bf036485ba4",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "columns": [
+    "id",
+    "image_id",
+    "graph_id",
+    "geo_json",
+    "rotation"
+  ],
+  "maximum_seconds": 120,
+  "TRAIN_selector_before_geometry": true,
+  "no_pixel_or_label_claim": true
+}

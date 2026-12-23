@@ -1,0 +1,18 @@
+{
+  "utc": "2026-10-31T06:35:41.736752+00:00",
+  "before_new_shared_count_code_and_joint_densities": true,
+  "derived_TRAIN_only": true,
+  "new_parameter_fit": false,
+  "phase_seconds": 900,
+  "output_cap_bytes": 33554432,
+  "primary": "complete physical-group content: shared versus independent word budgets with identical line marginals",
+  "bindings": {
+    "experiments/E1129_SHARED_WORD_EXTENT_PROTOCOL.md": "838597ef703bc965885db29ee1f3b27b0f3dccda5432efa0e393b45b03660113",
+    "experiments/20261031_CYCLE6_SHARED_EXTENT_DECISION.md": "f3f45b28eae8f07353c9581f92c80b54ccdc43d5037b6ce9ac5159f1d6110eda",
+    "tools/prepare_E1129.py": "9cdb5fac221946158c6947531aa188f29e4766d69ada614a7d7b1905bea78446",
+    "results/E1128/manifest.json": "63d3cbad7d7e7d1baf5a090a42063177e1e6b435ffbc0408beb9b10d8bbeb406",
+    "results/E1127/manifest.json": "91cea368d4860de964f54305271418577c7321a9a4140043b3b362c0d2913a80",
+    "results/E1126/manifest.json": "ab3a6eff37f22c47a9d1aaf36b894fb1d45b50e543278257530250531cd8ad86",
+    "data/metadata/E1128_code_freeze.json": "4f7d5debeb3577853534457717055464e93046668d649e23485544a217781010"
+  }
+}

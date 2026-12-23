@@ -1,0 +1,43 @@
+{
+  "experiment": "E189",
+  "frozen_utc": "2026-10-04T05:11:31.545052+00:00",
+  "protocol": "experiments/E189_pixel_runtime_protocol_v1.md",
+  "sha256": "07d587547c62153f40b08f7b3431f4a8af0be74fd8522619c1f63317c03b197f",
+  "code": {
+    "src/imaging/pixel_chain_reference.py": "546be42e74196a3aabd56b6892e37dd48928e276d7f66efc3469ef27c03a87a3",
+    "src/imaging/torch_pixel_chain.py": "ee21a6cbbac2d8d8139bb1447a4802343853f2ecaf7900d4a9ea6cea53ee6c08",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/recurrent_numerical_audit.py": "10fa00d2d64685d35192ec2040bded0e15cf6aba23c4b4bf66adfb1545315e0f",
+    "src/imaging/native_checkpoint_io.py": "5ac9c64495392c3055939c51d33b024f125a08b082f83d1c81c334ef3ba8b903",
+    "tools/E189_pixel_runtime_helpers.py": "25e9dd052b3bc547880ffc518bb68b3112c008eb8b9458fdd7d984fa9856e59e",
+    "tools/run_E189_pixel_runtime_qualification.py": "808abe7b07c9fbddd19e14fcf31eac7867275c1381ca09998c8391e951cd98ae",
+    "tools/verify_E189_pixel_runtime_qualification.py": "5b9626200bfb0f011b068804580d7aef7e050ac48851d3dbb2c71aed8ca9323f",
+    "tools/register_E189_pixel_runtime_qualification.py": "f9f0ea1728b674d6dce9168ef933ec9e53e922a48cb69b16a3251e57c9f28c4b",
+    "tests/test_pixel_chain_reference.py": "5c0fdae4c4232195d59b56f6b31f40e53d2c6999fd6d0937cade0674815f8a24",
+    "tests/test_recurrent_numerical_audit.py": "4d99321d6c116d0f057e46cc095a56e36fb08b91cbc05dc1e9a8ed12c2bf2870",
+    "tests/test_torch_pixel_chain.py": "f0601f00621e9f1dc4a7c0dc5193de484178f96fc423da5bd57ddfdc37699ed8",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "inputs": {
+    "results/E188/report_artifact_manifest.json": "f0642ffdb9f2c4298dbd4547a3ac5512b5054553b8b25bb51650ecee82563df7",
+    "results/E186/report_artifact_manifest.json": "ff5d0b24ecf38d8c5fe756c9c811eb084d24fd743bcd5d7adf64d1d0a211e9ca",
+    "results/E176/report_artifact_manifest.json": "d50d6516493d21158a7b495ff18df3203763ed5f56c2987bbe1b5d8737d5582a",
+    "experiments/E189_design_brief.md": "cc1a57c1281af38eab3b7f09a08661292603b6841e13578b08dc7f79187a30de",
+    "logs/runtime_torch260_cu124/setup_complete.json": "42a41d0cb70e5ca58f9edb21b262fcd40d5eb939cca8cb7b064d1a6d259ab1f3",
+    "logs/runtime_torch260_cu124/raw_wheel_manifest.json": "832ce542bbaada4c6cbf58f0e6a2f88b90d147c697cd561ac569cd60374883db",
+    "logs/runtime_torch260_cu124/environment_freeze.txt": "d73ddb97d3965344f8b1a0e5fe8ece3e77dd86831986d67176160863e5341e82",
+    "logs/runtime_torch260_cu124/device_preflight_v1.json": "fa6acc7da9add56364eae84e9ea1e81c3f2eeb6705df0b88c3ba6cafe2bae6db",
+    "logs/runtime_torch260_cu124/official_sources.json": "a6496b727bccb01b9cc2c47971d35bbf75bffbc760f9a36d0be27b1b9a9b3465",
+    "data/raw/runtime_torch260_cu124/official_document_0.response": "b77fa5343c53781fe64d60ef3907d9ab4450cbf98d4fbcf13eb1928b9be770d7",
+    "data/raw/runtime_torch260_cu124/official_document_1.response": "24c104224e29f2c606857b026f846db4abc368dc855834eb0abb4210cd2d14c8"
+  },
+  "fixture_tests": 12,
+  "finite_CTC_cases": 11,
+  "expected_infeasible_cases": 1,
+  "pixel_chains": 6,
+  "double_tolerance": 1e-10,
+  "float32_tolerance": 1e-05,
+  "source_free_only": true,
+  "CPU_CTC_only": true,
+  "prior_unique_hash_checks": 14150
+}

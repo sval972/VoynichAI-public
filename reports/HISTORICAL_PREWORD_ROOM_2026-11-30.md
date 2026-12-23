@@ -1,0 +1,47 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# Can available space predict a scribe’s choice to abbreviate?
+
+**The edited manuscript supplies one measurable example, but the historical calibration did not establish predictive value beyond word, hand and position.** On BnF français 24432, f.295r, the same hand wrote the second word of a line, *et*, shortened with about 7.7 line spacings left and in full with about 8.6 left. Both had ample space. Only the shortened instance passed the fixed automatic locator. The estimate for the full form comes from a subsequent inspection of successively longer prefixes that stopped before its spelling. These are two exposed occurrences in one column. They cannot distinguish a response to space from variation in how this scribe wrote *et*. The separate historical experiment on divided words did distinguish true continuations from many wrong ones, with substantial misses and false joins.
+
+## What the edition can locate
+
+Sebastian Dows-Miller’s TEI v20.0 (1 July 2024) provides physical breaks, hand changes, prose and verse divisions, and alternative abbreviated and expanded readings. The v1 ALTO release (16 June 2026) credits Dows-Miller and Malamatenia Vlachou-Efstathiou. Both records specify CC BY 4.0. The ALTO release aligns and corrects transcriptions from the same research project. It supplies a second representation of the layout, with shared textual ancestry. The project verified the TEI and page concordance against the deposited MD5 values and saved SHA-256 receipts. For ALTO it verified individual ZIP members by size and CRC and hashed the uncompressed originals. It downloaded three annotation members and two historical photographs. [TEI edition](https://zenodo.org/records/12608781) · [ALTO and image credits](https://zenodo.org/records/20715079) · Source receipts
+
+The XML body contains 5,756 literal `lb break="no"` elements. Some physical breaks appear in both alternatives of a single editorial choice. The parser followed one written branch, retained original spelling and case, and used the expansion only to identify recurring forms. It excluded headings tagged as incipits/explicits, the contents table, uncertain lines and incomplete word fragments from the matched-spelling inventory. Within included prose paragraphs, 4,787 internal breaks mark division. In verse units there are 210. Across works there are **748 prose and 2,717 verse hand–spelling combinations** with both an abbreviated and a full form. The 27 works containing included prose range from single short passages to substantial texts. Eight contributed evaluable prose divisions. Repeated occurrences of one word or passages written by the same hand cannot serve as independent manuscripts. Per-work and genre counts
+
+The concordance has 89 data rows, one combining two early views. The two hand columns disagree on eight rows. Requiring agreement, an exact Roman-folio label, the same work, hand, leaf and second-word position gives **11 possible mixed-form cells on eight leaves, in four works and five TEI hands, involving seven expanded spellings**. These are candidates before checking physical lines, ruling and starts. The second token of a paragraph segment need not be the second physical group on the page. An inventory count supplies no measurement of room. The verse material was kept separate.
+
+## Physical measurement and its failure modes
+
+The two photographed examples were Gallica views 125 and 597, respectively f.61r in *Aristote* and f.295r in *Songes*. The third annotation, view 706, is f.347v in *Lucidaires*. Its two published hand attributions differ. In all 224 inspected lines (76, 76 and 72), a single ALTO String contains multiple words and has exactly the bounding box of the whole TextLine. None supplies a glyph box. Line ends and block envelopes therefore cannot provide the two independent measurements needed here. [Frozen procedure](../experiments/HISTORICAL_ROOM_FEASIBILITY_2026-11-30.md) · Per-line checks
+
+The locator swept an image strip left to right and stopped at the first ink column after a sufficiently wide gap, normalized by baseline spacing on other lines. Against exposed visual reference intervals for the second written group, it located **3/4 starts on f.61r and 2/4 on f.295r**. On f.61r line 3 it skipped the expected onset by about 250 pixels. On f.295r it twice stopped before the preceding group was complete. An editor’s whitespace boundary and apparent whitespace between strokes need separate checks. Seeing both word forms elsewhere in an edition cannot repair a misplaced onset.
+
+Among the three selected folios, only f.295r had a second-position mixed-form cell. Six occurrences of *et* share the relevant hand and expanded spelling. Five matched a unique whole ALTO line after stripping surrounding punctuation from individual groups. One alignment stayed unresolved. At column 1, line 6, the masked prefix ended after *femme*. The locator reached x=809. At column 1, line 18 it stopped at x=521 before *richi* had been observed. For the exposed illustration, cuts at x=621, 659 and 684 established the preceding word and a gap. The next strip of body ink began at x=690. A faint bounding stroke away from both target lines was traceable at approximately x=1,508 at y=445 and x=1,397 at y=3,760. Linear interpolation and the 89-pixel independent line pitch produced the two estimates above. Each ruling estimate is approximate, and the pitches are units of page layout. At the three aligned right-column sites an independently traceable right ruling across the inspected reference bands remained uncertain. The fixed procedure therefore supplied **zero complete shortened/full contrasts**. The manually localized pair remains an illustration. Measured coordinates and retained failures
+
+Dows-Miller’s thesis figs. 2.45–46, pp. 122–125, measures abbreviation position in a completed character sequence that includes spaces. Initial abbreviation peaks at 5–10% of line length. The author relates several initial sequences to common clause openings and final *-ment* to rhyme. This helps explain why final position, line length and word identity alone are insufficient controls. The project’s E032/E037, E046–47, E1146, E2343–45 and E2350 remain at their original positional or join questions. [Thesis, fig. 2.45](https://ora.ox.ac.uk/objects/uuid:57feff4b-fa3e-4133-b1c9-7544b6874f4b/files/d2j62s5675#page=130)
+
+## Exposed positive and adversarial examples
+
+| Source | Documented observation | What it distinguishes |
+| --- | --- | --- |
+| Brantley, fig. 34, Beinecke MS 417, f.20v | The author describes full *mea* on line 2, contracted *mea* at the right edge on line 3 and abbreviated *timencium* on line 4. Yale describes the Psalter’s two ruled columns and vertical bounding lines. | A real same-word example in handwriting. These are the author’s readings. The catalogue does not give word-start coordinates and the figure supplied no blind trial here. [Brantley](https://www.pennpress.org/9780812253849/medieval-english-manuscripts-and-literary-forms/) · [Yale catalogue](https://pre1600ms.beinecke.library.yale.edu/docs/pre1600.ms417.htm) |
+| Shute, fig. 8, Pynson’s *Reynard*, f.1r | The printed example marks divisions on lines 3, 4, 7 and 8. It also splits *penthecoste* after *pen*, *smellynge* after *smel*, and *kynge* after *kyn* without a hyphen. | A visible boundary mark is unnecessary for genuine division. This compositor is a print control. [Shute, fig. 8 and accompanying text](https://eprints.whiterose.ac.uk/id/eprint/104200/8/04-01-2017_Pressed%20fo.pdf#page=16) |
+| Gutenberg Bible, Genesis XI, vol. I f.9r | In the reset state the compositor compresses wording, reduces spacing and begins another divided word on the same line. The account also identifies an erroneous replacement of the number in the reset text. | Abbreviation and division can coexist. The two states cannot be treated as repetitions of an identical message. [Ransom Center comparison](https://sites.utexas.edu/ransomcentermagazine/2015/10/13/gutenberg-bible-page-turning-genesis-chapter-xi-volume-i9r/) |
+
+## Can an exact join identify a real division?
+
+
+| Editorial condition | Prose joins / opportunities | Verse joins / opportunities |
+| --- | ---: | ---: |
+| True division | 2,012 / 4,662 | 102 / 197 |
+| True division without a marked hyphen | 1,773 / 4,117 | 33 / 73 |
+| True division with a marked hyphen | 239 / 545 | 69 / 124 |
+| Divided word also abbreviated | 90 / 463 | 6 / 12 |
+| Complete abbreviated line ending | 38 / 2,116 | 0 / 1,224 |
+| All complete line endings | 555 / 14,305 | 44 / 10,874 |
+| Wrong continuation | 322 / 18,921 | 25 / 11,011 |
+
+In prose the rule recovered 43.2% of true divisions and abstained on 2,650. It made false joins on 3.9% of all complete endings and 1.7% of constructed wrong continuations. The eight prose works contributed very different amounts. *Aristote* supplied 438/1,137 recovered divisions, *Lucidaires* 945/2,080 and *Songes* 356/819. In verse, 180 of 197 evaluable divisions came from *Serventois*. These findings describe a dictionary lookup on identified historical writing. A successful lookup can be coincidental, and an abstention can hide a genuine division even when the divided word is abbreviated. Neither outcome identifies an abbreviation. Every work, denominator and subgroup · [Parser and join rule](../tools/fr24432_words.py) · [Synthetic controls](../tools/fr24432_controls.py)
+

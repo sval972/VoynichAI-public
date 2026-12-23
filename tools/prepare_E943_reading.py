@@ -1,0 +1,5 @@
+from pathlib import Path
+import sys,json
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools import E943_io as io
+io.guard('OP_E943_final_v1');a=io.read(io.BASE+'/independent_audit.json');v={k:a.get(k)for k in ['P0','P1','prediction_pass','metadata','physical_PDF_pages','all_owned_children_ended','heading_pointer_only_no_annotation_GT_TRAIN_or_native_admission']};s=json.dumps(v,indent=2,ensure_ascii=True,allow_nan=False)+'\n';assert len(s)<=io.read(io.REG)['summary_scalar_cap'];io.local(io.BASE+'/reading').mkdir(exist_ok=False);io.local(io.BASE+'/reading/projection.txt').open('xb').write(s.encode('ascii'));io.write(io.BASE+'/reading/intent.json',dict(utc=io.now(),audit_SHA256=io.sha(io.BASE+'/independent_audit.json'),projection_SHA256=io.sha(io.BASE+'/reading/projection.txt'),projection_scalars=len(s),original_once=True,heading_metadata_only=True,no_rawfulltext_adjacent_body_figure_table_or_result=True));print('E943 original heading-only projection prepared, not read.')

@@ -1,0 +1,29 @@
+# E194 — Frozen known-source calibration on recovered SeedLing data
+
+## Scope and question
+
+After E193 reference qualification, evaluate the already declared CAL_CLOSED ranges once under fixed scores. All388source members stay in the ledger;360literal base IDs/variants are metadata, not certified independent languages. FINAL_CLOSED, native text/pixels, old image CAL/FINAL/unselected/author-test and oldE061query blocks remain untouched. No original2016accuracy/input replication claim, no trial decipherment or newnative rank.
+
+E193 observed permitted first-four-line prefixes include translation. Explicit reference assembly for E194 concatenates DOCUMENTARY_HEADER_REFERENCE+REFERENCE_TRAIN (adjacent exact allowed bytes), rather than dropping exposed translation material. This pooling is registered before CAL access, uses no closed ranges and leaves original E193 roles/counts/failednonemptydiagnostic unchanged. Every query is its original CAL_CLOSED range only. StrictUTF8 errors are preserved, no replacement/reassignment. Decode no FINAL byte range. Two frozen views exactlyE193 LITERAL_WS and LETTER_RUN_NFC_LOWER; no additional normalization, marked/final-folded variant or source/cohort tuning.
+
+## Features and scores
+
+Serialize nonempty view tokens with exactlyoneASCIIspace between andonefinalLF; emptyview serializesLF. Run unchanged Hauer/Kondrak2016CCBY-SA4.0 ProbDist.pm through unchanged hk_control_probe.pl, removalregexempty/threshold0, allreference/querycases and zero requestedpaircalls. Keep original feature output/runtime identity/serialization/hash/exclusions. Original pattern excludes tokens>50codepoints, frequency retainsalltokencharacters. Infer word-length masses from the same retainedpattern population, never independentunfilteredwordlength. Preserve emptydistributions and infinitedistances.
+
+Allquery×reference score matrices for bothviews and threefixedmethods: ORIGINAL_PATTERN (jointrepetitionpartitionBhattacharyya), ORIGINAL_FREQUENCY (sortedunigramBhattacharyya), LENGTH_ONLY (retainedpatternlengthmassBhattacharyya). Bhatdistance=-log(sum sqrt(pq)); no fittedweights/smoothing/thresholdoptimization/characterassignment. Sortedfrequency ignores symbolnames. Newmatriximplementation numericallyqualified on inventedcases and existing originalmodulefixtures; independentfullscalar audit required.
+
+Nearest finite reference documents use absolute1e-12ties; groupdecision is the set of baseIDs among alltiedreferences. OnebaseID is unique groupdecision evenif multiplevariantdocuments tie. MultiplebaseIDs or nofinitecandidate yieldsunresolved, never lexicographic forcedanswer. Save fullscores, everyclosestreference/IDtie and complete true-groupminimum and best-other-groupminimum. TrueID enters evaluation only; no hidden supervisionin inference. Absent evaluation removes everyreference with query'sbaseID beforeinference. Relatedvariants not independentvotes; noreferencevariants mergedinto fittedfeaturedistributions.
+
+## Registered outcomes and gates
+
+Primaryview LETTER_RUN_NFC_LOWER/primarymethod ORIGINAL_PATTERN. Other fiveconfigurations remain named diagnostics, no selectedwinner. Report all388queryrows including missingdecode/features, rawreference/querytoken support, scorablecoverage, strictdocument andbaseIDtop1, ranks/ties/confusion, equal-baseID macro correctfraction, and pattern-versus-length decisionagreement. Descriptive paired correctnessdifference, no semanticcausalinterpretation or adaptivep-value.
+
+Primary broadknown-source prediction: at least80% of the388nominal queries uniquelyidentify theirliteralbaseID. Missing/unscorable/wrong/tiedqueries count incorrect in thisnominalgate. This fixedcontrolledrecognition targetdoesnot certifylanguage/medievaltransport.
+
+Absence/separation diagnostic eligible queries require strictquerydecode, >=100viewtokens, nonempty reference/querypatternorfrequency asapplicable, finite known and absentminimums and at leastone ownbaseID reference. Save everyeligibilityreason and nominalcoverage, no silentpruning. Require>=300eligiblequeries; alltheircloseddecisionsuniqueandcorrect; maxknownminimum+1e-12<minabsentminimum. Onlyifallconjunctspass, thresholdmidpoint; else unavailable/noacceptedpilotpredictions. This is stringent same-sourcecontrolled calibration, not a validatedunknown-language acceptor. OriginalE06124failedgates remain unchanged. No FINAL run/threshold tuning afterresult; newindependent-sourcequestion separatelyregistered.
+
+## Verification and operations
+
+Inventedsourcefreefixtures coverjointpattern/longexclusion/empty, lengthmass/sortedfrequency, finite/infinite/matrix agreement, multiplevariantties/groupdecision, trulyabsentgroupremoval, epsilonnear-ties, eligibility/allconjuncts/strictseparation. Freezecode/tests/protocol/exposure/localcommit beforeCALdecoding. Independentverifier reconstructs exactallowedreference+CALbytes/normalization/serializedtokens and originalfeatures byindependentintegercounts; reconstructs allscores via math.fsum of scalar sqrt products, independentlyrebuildsties/grouptruth/eligibility/threshold/metrics. Requireallfeatureswithin1e-12, allfinite distanceswithin1e-12/exactinfinitypolicy, all decisionsand summariesexact, no tolerancerelaxation. Save anyoriginalfailure/versionedamendment. Existing40digit/Perlfidelityfixtures remainpreserved, sourcefreefixtureDecimalchecks verify matrixmath. Hashoriginalmodule/inputs/seals/exposure; sharednumericalprimitive independence limitationsexplicit.
+
+LocalCPUexpected5–10min includingfullpairaudit, under100MBnewartifacts, workerprogressperview/method, hard30minworkerlimit/no partialgateclaim. NoGPU/Azure/newpackage; storageguardstopnewfault. E191GPUreplayrunsseparately. Everyreportplain-languagequestion/approach/findings/limits/nextstep. Notranslationclaim/selectedlanguagepublication/contact/reset. Continue5%allowancegoal.

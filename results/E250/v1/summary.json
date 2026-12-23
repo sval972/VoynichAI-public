@@ -1,0 +1,25 @@
+{
+  "integrity_gates": {
+    "old_bound_and_baseline_replay_exact": true,
+    "all4048_independent_literal_new_bounds_exact": true,
+    "all22264_compatible_completion_envelopes_exact": true,
+    "new_bounds_no_looser_than_old": true,
+    "all_prunes_safe_and_no_fewer_each": true,
+    "original_candidate_choice_and_score_exact": true,
+    "all_source_code_prior_seals_exact": true
+  },
+  "joint_integrity_pass": true,
+  "practical_predictions": {
+    "strict_pruning_increase_both_cases": true,
+    "at_least_ten_percent_total_candidates_pruned": false,
+    "new_bound_time_no_more_than_twice_old": true
+  },
+  "joint_practical_prediction_pass": false,
+  "unique_groups": 4048,
+  "candidates": 7590,
+  "completion_score_checks": 22264,
+  "old_pruned": 1,
+  "new_pruned": 10,
+  "original_neighborhood_objective_winner_unchanged": true,
+  "no_full_reparse_runtime_or_global_native_claim": true
+}

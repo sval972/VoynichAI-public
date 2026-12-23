@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "time": "2026-09-19T23:35:53.481144+00:00",
+  "exact_claims": 16,
+  "local_links": 59,
+  "source_files": 2,
+  "source_bytes": 11046,
+  "new_scientific_test_count": 0,
+  "main_holdout_computation": false,
+  "checks": [
+    "All E020 and older seals",
+    "Every copied value via exact source selector",
+    "New raw SHA256 and README Git blob",
+    "All local links and plain-language sections",
+    "Missing pinned driver retained; no external code execution"
+  ],
+  "verifier_sha256": "22b219ca75283cc81706cd11b7119919f78733f3e1c14b886fbc7a5c25af2019"
+}

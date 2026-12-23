@@ -1,0 +1,17 @@
+{
+  "status": "pass",
+  "verifier_sha256": "e2d79781e068db8abafc53825a86aea7e9e7a79fbba9707ac94483554e8b6023",
+  "fixtures": 111,
+  "eligible_source_records": 59158,
+  "fold_pair_count_rows": 62165,
+  "corpus_collision_groups": 38,
+  "diagnostic_records": 500,
+  "model_diagnostics": 2000,
+  "exact_prior_channel_joint_ratio_checks": 1992,
+  "independent_oracle_bounds": 2,
+  "all_pair_counts_collision_refs_lookup_abstentions_categories_source_annotations_ratios_oracle_limits_and_predictions_verified": true,
+  "oracle_not_decoder_explicit": true,
+  "no_native_or_calibrated_confidence_claim": true,
+  "prior_unique_hash_checks": 33291,
+  "seconds": 42.11005190000287
+}

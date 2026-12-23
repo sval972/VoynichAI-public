@@ -1,0 +1,46 @@
+{
+  "utc": "2026-10-19T05:23:04.520521+00:00",
+  "before_implementation_source_geometry_or_pixels": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "source_bytes": 67216752,
+  "source_pages": 105,
+  "fixed_PDF_pages": [
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88
+  ],
+  "ranges": [
+    [
+      77,
+      82
+    ],
+    [
+      83,
+      88
+    ]
+  ],
+  "DPI": 216,
+  "bindings": {
+    "experiments/E835_WILLIS_SECRET_ASSIGNMENT_PROTOCOL.md": "9e301d471e983253b0d67e494980d1c74db37b7dc51bc3c125544fc937293f95",
+    "logs/source_history_lookups/E835_secret_scope_v1.json": "458a675b4a9abbf2712067c421a1200af34f00184ad24861098fa4b501efd10e",
+    "logs/source_history_lookups/E835_manual_history_v1.json": "ef59f8a234a3506b667466ae01862608ae486ac7dac250254e53d8bab5935c96",
+    "tools/prepare_E835_registration.py": "a019f9923466e870f9a6dabc442aa364139ff3fc94e98c2a94ce12df91d93d01",
+    "reports/E816_WILLIS_1602_RULE_READINESS_REPORT.md": "b1798010f419de2b8d2c85877408b1bdda515e6dc7403b22899bcf31a92f9b1f",
+    "reports/E817_WILLIS_FIVE_SECRET_RULES_REPORT.md": "da79019a6f4873e6f7d1d429a2ef1f549dbb5567d23682b226b7a6d39a503234",
+    "reports/E833_WILLIS_REPETITION_SCOPE_REPORT.md": "df66576ee2307090f9fcbe7e698959c4c3514f91bae73ed71d51bc17f10e7230",
+    "reports/E834_WILLIS_READINESS_AUDIT_REPORT_v2.md": "02d886aa2be265b6b599b65302d6c8163c5df5be4e9ad8173165905023c2c444",
+    "results/E817/v1/observations/97_observation.json": "e1165ddf1ef452f797d2d3011dabc35ffbffe32e1e1da0779fef3e8ed5d0d1ff",
+    "results/E833/v1/observations/stop.json": "10742f244f587b4c80d357d6df3246c3c1cb47fcb42d69ef4adfd5eece6968dc",
+    "data/metadata/E833_exposure_log.json": "f98f67b80866572520df930427634a0165bb3eefd6eb8ac7bfa0eec20e6cda4d"
+  }
+}

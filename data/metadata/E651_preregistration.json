@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-15T15:13:50.445923+00:00",
+  "before_index_implementation": true,
+  "bindings": {
+    "experiments/E651_LOSSLESS_EXTERNAL_MEDICAL_INDEX_PROTOCOL.md": "3ca2e43dcf96a2e7b857c2394dac9b4c3f1f8be78c0605918fb508c39091ac44",
+    "tools/register_E651_source_index.py": "400669651774011430fb7b7d20d4b737d992bc8550d3d9efa5b79e6f27264d6e",
+    "data/metadata/LR077_external_medical_candidate.json": "de4a4fb27990ceb94edd842bcbf6053962871236a20102c4edab02e0a44f642b",
+    "results/LR077/v1/source_frame.json": "1033386de0ead91e9950c14917fb475b1bf7c313b04d46d7952070fd179a720a",
+    "results/LR078/retention_validation.json": "6927c25d4d3f3a404eb86483e69f9168800208f02c37bca0b2c66ff9bdfa2703",
+    "results/LR078/v2/quality_readiness.json": "203dd047efa0acc552818f7aff39589d4af78a73d92ae99b250a7d0fab367208",
+    "results/LR078/v2/literal_metadata_blocks.json": "97da6acb9bf388da35fe0e6867761403568621f4a74e9ed9cbec6253f81e3154",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862",
+    "data/metadata/E651_external_work_role.json": "86aed3f8d23d1b1b978808ddb133a0d5933f71c16dc6e5a49fee578722ad807e"
+  },
+  "seed": 651,
+  "qualification_cases": 1000,
+  "phase_seconds": 1200,
+  "max_artifact_bytes": 524288000,
+  "max_spans": 2000000,
+  "stop_marker": "cache/E651_STOP_AFTER_CURRENT_BLOCK",
+  "no_native_or_active_dictionary_change": true
+}

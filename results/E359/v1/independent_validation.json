@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "records": 60,
+  "components_checked": 2725,
+  "candidate_units_checked": 299,
+  "foreground_membership_entries": 350342,
+  "independent_interval_union": true,
+  "no_production_projection_import": true,
+  "all_noise_and_unknown_reference_retained": true,
+  "final_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS",
+    "G4": "PASS",
+    "G5": "FAIL"
+  },
+  "seconds": 0.6529185000108555
+}

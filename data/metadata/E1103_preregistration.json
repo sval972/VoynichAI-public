@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-24T05:17:00.425401+00:00",
+  "status": "REGISTERED_BEFORE_OFFLINE_BOOTSTRAP_PDF_AUTHORING_OR_READING",
+  "bindings": {
+    "reports/E1086_ORIGINAL_PRE_EXTRACTION_RUNTIME_PARTIAL_REPORT.md": "7c97bd0d2a8bd6a7e6fbce472f3e0e96ff1bf13eeba6c3f25456771b32b9f34d",
+    "reports/E1087_ACTUAL_INTERPRETER_GATE_QUALIFICATION_REPORT.md": "3085b40daf64260965da2476b367d59f4166984e4a926078d1ea5b14be9590a0",
+    "reports/E1092_ORIGINAL_SOURCE_RECEIPT_PARTIAL_REPORT.md": "8e44ea64f9fe1fe9193b9ead6949089931770f8d1bfe35773a0638fdcca5b3d0",
+    "reports/E1093_OWNED_CONSOLE_BYTE_DELIVERY_REPORT.md": "c9c1d5f007ec6439041e1902b35666787407a9e2779f9bc645bb4a277b6d5269",
+    "reports/E1102_FIXED_STATE_PREFIX_ELIGIBILITY_REPORT.md": "2caa61ee6e1c125346989e2f1e0f329e81463d44e03703e0e6cec2913ab1388b",
+    "experiments/E1102_FULL_WORKER_INPUT_SUPPORT_NOTE.md": "3b82f78cf58f3334f20aae455c881a89f7655ed002c711c9aa9ffdd3fe486d45",
+    "data/metadata/E1056_dependency_wheel.json": "d4460b5c0c51478fb5ae1e55c288ee7cc57480341a998e4d1202c38f38558996",
+    "experiments/E1103_OWNED_PDF_TO_TOOL_PROTOCOL.md": "83820916175351cc0586e049e2faf689704ba885bde37ca9952dc745e6287c5f",
+    "tools/register_E1103_OP.py": "6312fa692040d7fb076ef1605684732cfb00aa43b901f5fea138d9587c57854c",
+    "data/metadata/E1103_input_spec.json": "00037372f802535e1cbb9ce4cf09d5163ad344596d5fc9ae439ad0f990e4f870",
+    "data/metadata/E1102_stage_profile_v1.json": "3a0fc2683dcc7216793e9c558ef2aa7f19d4080f5fd7944729208dfa51608bdb",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  },
+  "known_software_wheel_identity": true,
+  "software_hash_reads_only": true,
+  "actual_source_PDF_accesses": 0,
+  "old_private_payload_accesses": 0,
+  "source_history_not_external_owned_fixtures": true,
+  "permission_for_cached_source_NOT_inferred": true,
+  "forecast": true
+}

@@ -1,0 +1,56 @@
+{
+  "status": "pass",
+  "verifier_sha256": "b1063e7315770e6280a392425fb8139ed6e4a579a34a0605f6c77c1cf9d252b6",
+  "fixtures": 89,
+  "all128_graph_fields_replayed": true,
+  "all64_disabled_E235_fields_exact": true,
+  "independent_literal_forward": [
+    {
+      "case_id": "00_0",
+      "emission_enabled": true,
+      "literal_emission_context_channel_numeric_and_targets_exact": true
+    },
+    {
+      "case_id": "00_0.03",
+      "emission_enabled": true,
+      "literal_emission_context_channel_numeric_and_targets_exact": true
+    },
+    {
+      "case_id": "01_0",
+      "emission_enabled": true,
+      "literal_emission_context_channel_numeric_and_targets_exact": true
+    },
+    {
+      "case_id": "01_0.03",
+      "emission_enabled": true,
+      "literal_emission_context_channel_numeric_and_targets_exact": true
+    },
+    {
+      "case_id": "08_0",
+      "emission_enabled": true,
+      "literal_emission_context_channel_numeric_and_targets_exact": true
+    },
+    {
+      "case_id": "08_0.03",
+      "emission_enabled": true,
+      "literal_emission_context_channel_numeric_and_targets_exact": true
+    },
+    {
+      "case_id": "09_0",
+      "emission_enabled": true,
+      "literal_emission_context_channel_numeric_and_targets_exact": true
+    },
+    {
+      "case_id": "09_0.03",
+      "emission_enabled": true,
+      "literal_emission_context_channel_numeric_and_targets_exact": true
+    }
+  ],
+  "source_emission_rows_exact": 552,
+  "normalized_character_rows": 1106,
+  "shared_qualified_IID_graph": true,
+  "independent_large_lex_extrema": false,
+  "metrics_strata_gates_exact": true,
+  "prior_unique_hash_checks": 24997,
+  "seconds": 65.97261929999513
+}

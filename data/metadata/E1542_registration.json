@@ -1,0 +1,36 @@
+{
+  "study": "E1542",
+  "stage": "FROZEN_NATIVE",
+  "sources": {
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b"
+  },
+  "passes_per_source": {
+    "producer": 1,
+    "auditor": 1
+  },
+  "authority": "Standing ordinary new documented derived TRAIN research, no reopening old passes",
+  "bindings": {
+    "experiments/E1542_CONDITIONAL_PAIR_MOMENT_PROTOCOL.md": "04baa832a93e39f44b9873f1a419af0f3b27b57ed6fb0fe17e644c12863111eb",
+    "tools/E1542.py": "715a947a3e59d93edd73150fff2e045b2d03418dd9875bacc1be75bbe47ca51b",
+    "tools/E1491.py": "95fdd32d69ced9f9495f1091c69d738575726011962ec0a45ad4748f8d018eae",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1448.py": "0dd00058d322dc5ee7a0ad1efeea610acf35156064bcbd9339a9e60210093331",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1180_io.py": "e5cf4b636d1992d1c569c00a39e5e57da700ff9e2f03bb3dd7a4efddd8a693b3",
+    "tools/E1519_cost.py": "ae98ba83ff23596796b24edc28ba265d97b9c684175fa8a909dda5886a700260",
+    "results/E1542/owned_qualification.json": "a5cfe476d33a953e422b7290af8c8064b2bd5fa50b10eacf79e2f6e73cdef1eb",
+    "data/metadata/E1542_ZL_source_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/E1542_IT_source_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56"
+  },
+  "hard_seconds": 120,
+  "memory_bytes": 536870912,
+  "result_bytes": 16777216,
+  "failure": "Preserve originals, retire unused passes, no rerun/gate/direction/cap/source rescue",
+  "roles": "E005fold0 DESIGN; folds1..4 SCORE, extensively reused adaptive TRAIN",
+  "history": "UNKNOWN index; manual E1165/E1510/E1538/E1539 authored lineage; no first-use claim"
+}

@@ -1,0 +1,39 @@
+{
+  "frozen_utc": "2026-10-09T03:10:59.725240+00:00",
+  "bindings": {
+    "experiments/E392_HISTORICAL_LOCAL_SUPPORT_DIAGNOSIS_PROTOCOL.md": "b3c57a96f84ca8b7907a2ec9965f37dce4e27d89ba528644f33199ce7eaced2c",
+    "tools/E392_local_support.py": "76f0ec5c3fdc0cd75f8099405e23350104b9d84175c8e0768b6006f0cb5ace4a",
+    "tools/run_E392_local_support.py": "d500aa95d9fc429dae8d1c541146e004ff80ff2229b770a44fee4cbf7ad1df24",
+    "tools/verify_E392_local_support.py": "44a3286cc3407aeb317ec4a99cc6bed4b682ef82dd7673aff50e84f1e5103e3a",
+    "tools/register_E392_local_support.py": "b02ecaa5b4d4c4d8021e917b040e6142e7854caa2280e284092f4acc72cd769d",
+    "tests/test_E392_local_support.py": "fbe96d556accc22c50d5c521cc5ecaec40e474eaa7296ca1644e0e07ef5ac28b",
+    "tools/E386_sequence_graph.py": "6f67b809f9ad60a631b7f4550ce625bce027e7afd11290f2302198cf0bfcfea7",
+    "results/E391/v1/independent_validation.json": "7f392ec4f3233b7b796bc9ec40a6b4ae7e21ae9ebdd650e59b63345115648e88",
+    "results/E391/v1/interval_graph_t100.json": "ff46ffa1e69a0379440b071415a7984f6ebe42c2ba7d28b854c9060d40a122f9",
+    "results/E391/v1/all_patterns_t100.jsonl.gz": "e28263dd51fb91fb95805967779ec5b6aa917ebcf3928538a5e834b09aff31c8",
+    "results/E391/v1/interval_graph_t130.json": "0c556a04132cc8ed414aaba8692e11dde84c2d27975e67713ee4b045f89c8cec",
+    "results/E391/v1/all_patterns_t130.jsonl.gz": "e61616f0d97fb96a549413d0dfe85c96c7052011fd8dc7bf109ac65fffe6f89f",
+    "results/E391/v1/interval_graph_t160.json": "13248b0da2d8b4a4da96276d2ea741291fe568c65e85fd4c3c1e9c6c5c2d36b9",
+    "results/E391/v1/all_patterns_t160.jsonl.gz": "5a7de064f48e45b6be95bb12dfbe043590c81fa240fc2b62d8859df28ec94811"
+  },
+  "thresholds": [
+    100,
+    130,
+    160
+  ],
+  "target": [
+    "q",
+    "u",
+    "i",
+    "a"
+  ],
+  "seconds_cap": 120,
+  "artifact_bytes_cap": 20971520,
+  "predictions": [
+    "D1",
+    "D2",
+    "D3"
+  ],
+  "expected_sequence_diagnostic_only": true,
+  "outcome_informed_not_fresh_transfer": true
+}

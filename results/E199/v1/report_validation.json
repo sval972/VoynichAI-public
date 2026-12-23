@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_writer_sha256": "485f2a782532e688ccb12351ad0a33a26f637dc50d7ef20ecd5b1d080ce3697b",
+  "report_sha256": "c5aa77872ad7b0da20c37bfd4e600b6d7f5caa0023c81e11407d35f145bf4067",
+  "ranking_table_rows": 15,
+  "operator_table_rows": 10,
+  "numeric_cells_verified": 85,
+  "all_scenarios_methods_roles_retained": true
+}

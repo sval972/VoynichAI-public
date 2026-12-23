@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "0322ed81d1b40b17f4d7efdc60829037e8ddb6663b05c80619bf665e88bd4d22",
+  "plain_language_complete": true,
+  "all_workers_closed_before_seal": true,
+  "internal_paper_not_decipherment_or_published": true,
+  "old_editions_and_first_failed_draft_preserved": true
+}

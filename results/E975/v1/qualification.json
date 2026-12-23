@@ -1,0 +1,143 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "name": "full owned matrix",
+      "expected": true
+    },
+    {
+      "name": "allowing canary rejected",
+      "expected": false
+    },
+    {
+      "name": "narrow client",
+      "expected": false
+    },
+    {
+      "name": "narrow method",
+      "expected": false
+    },
+    {
+      "name": "narrow status",
+      "expected": false
+    },
+    {
+      "name": "narrow policy",
+      "expected": false
+    },
+    {
+      "name": "missing root",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "extra root",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "wrong version",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "bad variant",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "bool variant",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "empty clients",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "clients type",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "unknown client",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "unknown module",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "duplicate clients",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "empty methods",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "POST",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "bool method",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "duplicate method",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "empty statuses",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "unsupported status",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "float status",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "bool status",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "duplicate status",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "empty policies",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "unknown policy",
+      "expected": "REFUSED"
+    },
+    {
+      "name": "duplicate policy",
+      "expected": "REFUSED"
+    }
+  ],
+  "fresh_full_outer_flows": [
+    "positive",
+    "negative",
+    "refusal",
+    "narrow"
+  ],
+  "real_both_position_partial_controls": [
+    "producer_failure",
+    "producer_missing",
+    "producer_deadline",
+    "reference_failure",
+    "reference_missing",
+    "reference_deadline"
+  ],
+  "strict_JSON_refusals": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "duplicate_final_refused": true,
+  "standalone_success": true,
+  "owned_only": true,
+  "new_source_or_pixel_requests": 0,
+  "actual_frozen_evaluation_not_run": true,
+  "all_owned_children_ended": true
+}

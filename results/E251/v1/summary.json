@@ -1,0 +1,26 @@
+{
+  "integrity_gates": {
+    "all8958_native_paths_cuts_categories_exact": true,
+    "all2668_source_controls_correct": true,
+    "both_label_variants17916_graphs_exact": true,
+    "all69716_original_row_role_order_exact": true,
+    "all_category_denominators_match_E205": true,
+    "aliases_all47_group_and_zero_group_counts_exact": true,
+    "all_prior_seals_exact": true
+  },
+  "joint_integrity_pass": true,
+  "predictions": {
+    "known_character_sequence_failures_each_distinct_view_book": true,
+    "failures_span_multiple_train_groups_each_distinct_view_book": true
+  },
+  "joint_descriptive_prediction_pass": true,
+  "word_book_records": 8958,
+  "old_graph_comparisons": 17916,
+  "source_controls": 2668,
+  "row_view_occurrences": 69716,
+  "views": 6,
+  "distinct_views": 4,
+  "groups": 47,
+  "no_new_native_exposure": true,
+  "no_edit_repair_or_family_adoption": true
+}

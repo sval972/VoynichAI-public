@@ -1,0 +1,8 @@
+{
+  "status": "COMPLETE_PENDING_AUDIT",
+  "cells": 8,
+  "excluded": 5,
+  "seconds": 0.7672929000109434,
+  "no_protected_exposure": true,
+  "no_language_exclusion": true
+}

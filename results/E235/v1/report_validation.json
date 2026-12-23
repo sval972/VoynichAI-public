@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "report_sha256": "a2b1cd24ef97e523d94a0f27cca9dfe3e763433cee8d36e29dbbad5db15c4401",
+  "writer_sha256": "e815661eb33dff197abee9d3b3d36e07b0e4a1044569b508a9c18c727b63345d",
+  "plain_language": true,
+  "failed_discrimination_and_regression_retained": true,
+  "gates": {
+    "all_zero_exact": true,
+    "all_truth_retained": true,
+    "no_worse_matching_each": true,
+    "strict_pooled_matching_improvement": true,
+    "exact_messages_no_worse_each": true,
+    "matching_better_other_each": false
+  }
+}

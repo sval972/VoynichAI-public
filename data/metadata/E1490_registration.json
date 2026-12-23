@@ -1,0 +1,59 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1487/IT_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1487/ZL_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/E1487/metadata_history.json": "cfadd7eb26180ba033f9e654af5acdd22fe6e6826b94823f6ba3e2d25e76745d",
+    "data/metadata/E1487_exposure_and_closure.json": "ecf57e701516fd6f0b4ebd11e3d6902caf90d0326643bebf491e7e1981d2e29f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/proposed_stolfi_exception/human_authorization.json": "584157bc9210cb975a5b44856e30afd8ea4385370806cb64b88add70fdd1197e",
+    "experiments/20261105_CYCLE83_LAYER_DECISION.md": "b18d1ba661b1205137db48267cad5605708538c7d19c33b5be39c40093bdf869",
+    "experiments/E1490_LENGTH_MATCHED_LAYER_PROTOCOL.md": "9fba41b1e03acf2a5050da1a82ebab0be6cccabad5e2e379615d8e43fb374b5c",
+    "logs/E1490/owned_auditor_qualification.json": "3bdb7a4b48b39e416282073e452b3bde30acdacd077b448949f08c35574ab3bf",
+    "logs/E1490/owned_producer_qualification.json": "3bdb7a4b48b39e416282073e452b3bde30acdacd077b448949f08c35574ab3bf",
+    "results/stolfi_source_exception/assessment_and_closure.json": "988c38ae463ac6568135060e1cc34b73fc8b56a84d7431bf7a5166978bfc1005",
+    "tools/E1377.py": "cf1645038729f3fce5630baaf5fa7375717a952a2119450962b8bb6ef84c3c21",
+    "tools/E1479.py": "d4ced29695e3417fcd22400d751313a79b147e4dfdde7c5d324bb72a0b25e4f4",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1482.py": "1f7a255e90042511cf75a55c4f8d5311ceab48de1c978c12d34c35ba68bd2234",
+    "tools/E1490.py": "0eff9b7143f9ed5f8b36a3aaf3a0674fe6e3ffcf3530ed6745577d6deae71668"
+  },
+  "block": 4,
+  "budgets": {
+    "auditor_passes": 3,
+    "output_cap": 67108864,
+    "producer_passes": 3,
+    "progress_cap": 16777216,
+    "protected_access": 0,
+    "seconds_per_phase": 600,
+    "source_requests": 0
+  },
+  "cycle": 83,
+  "date": "2026-11-05",
+  "scientific_checks": {
+    "conditional_rows": true,
+    "e_mapping_sensitivity": true,
+    "exact_tiny_conditional_law": true,
+    "exhaustive_rank_strings": 9841,
+    "independent_lexer_and_valley": true,
+    "length_mass_forward_backward": true,
+    "profile_length_posterior": true,
+    "unknown_bounds": true,
+    "wrapped_units": true
+  },
+  "source_assessment": "Partial class-order diagnostic only, no complete grammar or source word/frequency fitting",
+  "source_history": "Literal TRAIN identities unchanged from E1487; bounded lookup unknown and manual completed E1137/E1166/E1183/E1480/E1482/E1487 review retained; this is adaptively reused TRAIN, not pristine. New six prospective derived passes; no old native verifier.",
+  "sources": {
+    "auditor": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+    },
+    "producer": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+    }
+  },
+  "status": "REGISTERED_BEFORE_NATIVE"
+}

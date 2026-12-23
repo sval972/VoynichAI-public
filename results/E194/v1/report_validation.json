@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "3746e6e6904033555e22370098554b525bd54e8ffbc7eb224a6cc4fb0ce30869",
+  "configuration_rows": 6,
+  "agreement_rows": 2,
+  "numeric_table_cells_verified": 50,
+  "all_failed_absence_gates_retained": true,
+  "FINAL_or_native_exposed": false
+}

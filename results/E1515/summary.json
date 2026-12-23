@@ -1,0 +1,54 @@
+{
+  "audit": "AUDIT_PASS",
+  "ceiling": 15.312682416094432,
+  "ceiling_bootstrap": {
+    "high": 22.57365034947982,
+    "low": 8.193689273682768,
+    "mean": 15.312682416094432,
+    "negative_groups": 6,
+    "pooled": 15.312682416094432
+  },
+  "ceiling_exact": "6759226792334885270991022043249/441413634049549906109147454672",
+  "certified_group_bounds": 86,
+  "floor": 11.647959026474334,
+  "floor_bootstrap": {
+    "high": 18.660857558806924,
+    "low": 4.699800485654719,
+    "mean": 11.647959026474332,
+    "negative_groups": 8,
+    "pooled": 11.647959026474332
+  },
+  "floor_exact": "2701586121835663520381715607/231936437593513240688705220",
+  "maximum_audit_delta": [
+    7.105427357601002e-15,
+    "root.floor_bootstrap.draws[62]"
+  ],
+  "outcome": "WITNESS_CHOICE_ROBUST_BODY_FLOOR",
+  "pure_matched_means": {
+    "IT_EVA": {
+      "exact": "5796159085780002556993/414791595619628507280",
+      "mean": 13.973665684140782
+    },
+    "ZL_EVA": {
+      "exact": "88193389049324711722567343/6794864383224652950973296",
+      "mean": 12.979418583696676
+    }
+  },
+  "support": {
+    "groups": 43,
+    "matched_tail_words": {
+      "IT_EVA": 5023,
+      "ZL_EVA": 4968
+    },
+    "original_lines": {
+      "IT_EVA": 1575,
+      "ZL_EVA": 682
+    },
+    "paired_loci": 679,
+    "passes": true,
+    "unmatched_lines": {
+      "IT_EVA": 896,
+      "ZL_EVA": 3
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "independent_projection_audit": true,
+  "outcome": "CRITERION_NOT_MET",
+  "line_identities": 2257,
+  "cut_posteriors": 99948,
+  "count_coefficients": 102205,
+  "same_k_baseline_controls": 2257,
+  "bootstrap_draws": 4000,
+  "max_marginal_difference": 1.816324868286756e-13,
+  "max_log_probability_difference": 1.1368683772161603e-12,
+  "max_gain_bits_difference": 2.4158453015843406e-13,
+  "max_brier_identity_difference": 3.9612757518625585e-13,
+  "max_count_mean_identity_difference": 1.744382416291046e-12,
+  "seconds": 27.114741600002162,
+  "new_raw_source": false,
+  "new_fit": false
+}

@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "d9fe3bd1146682055a022367d7569dc603508eca8c509514f2e13fc4dfcc6336",
+  "plain_language_complete": true,
+  "power_failure_and_high_confidence_cases_retained": true,
+  "workers_closed_before_seal": true,
+  "no_native_claim": true
+}

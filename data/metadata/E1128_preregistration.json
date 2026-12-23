@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-31T06:03:42.166882+00:00",
+  "before_new_count_kernel_code_and_budget_fits": true,
+  "derived_TRAIN_only": true,
+  "new_fits": "two budget means only, unchanged character law",
+  "phase_seconds": 900,
+  "output_cap_bytes": 33554432,
+  "primary": "proper complete eligible line: typed glyph budget versus word-event budget, fixed NB2family",
+  "bindings": {
+    "experiments/E1128_LATENT_LINE_BUDGET_PROTOCOL.md": "7c85e3e866215f1b0f4743acc62fc5f841725a5290fce0952bbfca9926a0e147",
+    "experiments/20261031_CYCLE6_STOPPING_DECISION.md": "61cbe7699d5a6a2ac3742dcee6ff95249350cde89dd11764e18a3fbbdec33982",
+    "tools/prepare_E1128.py": "753ee65c82fdee72abcbac96eea26458178a5fd4ea6bbc144168a5840cc52b7a",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1125/manifest.json": "c9845618ef2541dddafbd875a7e1c897cb276fb06a62cc056ad33786dc69fcf3",
+    "results/E1126/manifest.json": "ab3a6eff37f22c47a9d1aaf36b894fb1d45b50e543278257530250531cd8ad86",
+    "results/E1127/manifest.json": "91cea368d4860de964f54305271418577c7321a9a4140043b3b362c0d2913a80",
+    "data/metadata/E1125_code_freeze.json": "04c09d3b8ff3a06896da7b60a4569c9ee6faa754a046fe5815184ddc10bc41b5",
+    "src/statistics/productive_q_words.py": "d060daccd599ba8709f29fc426ea34ff1240dc3eeefa1eb980df4331f0143e92",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "frozen_utc": "2026-10-14T14:08:05.106477+00:00",
+  "before_any_selected_payload_or_header_request": true,
+  "bindings": {
+    "experiments/E560_OPTICAL_INSTRUCTIONS_AND_BOUNDED_HEADERS_PROTOCOL.md": "c9ae756693cf49702249b264296d89d3c0f01e0b4fc55068219bfcf3b9050c4b",
+    "src/imaging/bounded_classic_tiff_directory.py": "bc3604741cca9905f98565871dfd1d22e43bb529301bc1fda404b8068a9b21f7",
+    "tests/test_bounded_classic_tiff_directory.py": "bc910858aada45c00abf7bccc4a598fce51073feba7a3d781f1dae0a0d3f9c7a",
+    "tools/register_E560_headers.py": "773f0e9c630ddd3aaf43173d4b4eb32eb8d7ca2f1f1de8a30be00e48bbe40b00",
+    "tools/acquire_E560_sources.py": "e074d2ead0c1047e09415fe1a175dda0c01efdaae1521c5ecf6aab7b0c95a728",
+    "tools/inspect_E560_sources.py": "38d5f5a7e8204ce641310275d00d2ef240fe32a6034f03477db378aa33868e46",
+    "tools/verify_E560_sources.py": "df0f74a34ecf0d03aa865ed78b2b4997c20764a03a3e6c4acfa0e3e36c10e39d",
+    "results/E559/public_file_metadata_observations.json": "7df44e583f34051d92c5897ced2004a2c25cb421a6bb2e2a28b96ca717076df7",
+    "results/E559/retention_validation.json": "e4f7b09ee61528fe2763d6150919c0f0b2c54ece07a65498f39286f773d04975"
+  },
+  "requests": [
+    {
+      "identity": "README",
+      "doc_id": "1nzKNlV2BqCEz3VvheAFZ_4IULFwLExng",
+      "URL": "https://drive.usercontent.google.com/uc?id=1nzKNlV2BqCEz3VvheAFZ_4IULFwLExng&export=download",
+      "kind": "COMPLETE_SMALL_DOCUMENT",
+      "cap": 1048576
+    },
+    {
+      "identity": "processed_first_TIFF",
+      "doc_id": "10DGRgF8yj-mLPntC_7KqLIY53CzfzeDV",
+      "URL": "https://drive.usercontent.google.com/uc?id=10DGRgF8yj-mLPntC_7KqLIY53CzfzeDV&export=download",
+      "kind": "PREFIX_ONLY_NO_PIXEL_DECODE",
+      "cap": 65536
+    },
+    {
+      "identity": "raw_MB450RB_001",
+      "doc_id": "1ZeqB3jayhWObBQU2uXGE2HBDGkb2zZDj",
+      "URL": "https://drive.usercontent.google.com/uc?id=1ZeqB3jayhWObBQU2uXGE2HBDGkb2zZDj&export=download",
+      "kind": "PREFIX_ONLY_NO_PIXEL_DECODE",
+      "cap": 65536
+    }
+  ],
+  "max_seconds_each": 60,
+  "no_retries": true,
+  "max_logical_requests": 3,
+  "no_image_pixels_or_pdf_figures_decoded": true
+}

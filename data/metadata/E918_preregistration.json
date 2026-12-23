@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-21T01:53:41.626608+00:00",
+  "protocol_path": "experiments/E918_FINAL_OUTPUT_PATH_PROTOCOL.md",
+  "before_implementation_or_execution": true,
+  "owned_only": true,
+  "case_count": 12,
+  "worker_timeout": 4,
+  "outer_timeout": 20,
+  "deadline_timeout": 0.15,
+  "scope_storage_cap": 25165824,
+  "prediction": "All twelve frozen end-to-end fixture outcomes match, including positive and expected absent-audit controls",
+  "bindings": {
+    "experiments/E918_FINAL_OUTPUT_PATH_PROTOCOL.md": "ebafd43e17fc8d41aa148c88764d0787bbd9f107fcc34a80c0750749e69d22fb",
+    "experiments/E918_design_brief.md": "1a8d2b1429926a52c767fb2f53944b795b93ca765e2f7295ae6f3e4bec78cee4",
+    "tools/register_E918.py": "e9a9a89a1a17469fc7d18cfd86ea43689072ab5944f1fb3e96698484e0abfbb6",
+    "tools/E917_claims.py": "5f5a8ece728668b54c0ec0877bac60b0083c4b11e04d9ec82ac18c164a8df023",
+    "tools/E917_claims_reference.py": "c8b7cee9c1543c4389f12475cde8d08be4d5663519542c3b68ace1e0a1dff975",
+    "tools/final_E917.py": "85394623871803be3b5c0a296edb73edcafa98fac934ac912fb4407ed8fd4e9c",
+    "reports/E917_PUBLISHER_RECORD_PARTIAL_REPORT.md": "f015ea6a7dd97264a5fd76064277db7dc06f8420ec54aa38c61e6e559ec93773",
+    "data/metadata/E917_process_partial.json": "cbe671099367538b17d4af5bdb4382fa13f00d5be5fb3f55110e6d41e1e6402a",
+    "results/E917/report_artifact_manifest.json": "db5093bb052d5698193608ccecc0efee76156646e9304fe21ae374ff943d2a0d",
+    "logs/resume_20261019_checkpoint_133.json": "45b0d1fc8e014a604c84e026afbd2542b691f02bdd3c123ddc2b36624a1cb680",
+    "data/metadata/E901_technical_stop_addendum.json": "d6bfbc86cc2219f92dd8f68e82699aec48235795a3a8eee98db092650b6f7593",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  }
+}

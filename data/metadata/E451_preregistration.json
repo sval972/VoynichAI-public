@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-10-09T14:24:54.526443+00:00",
+  "bindings": {
+    "experiments/E451_FIXED_FEATURE_COVERAGE_PROTOCOL.md": "80f16dd95904c3f6384a247aca63d81febef19925f409090b38b8ace3b34ec46",
+    "src/imaging/feature_support_coverage.py": "629eac8fa931afe1918aacff2efe2fc06243aee581764faaad8450ac69826a59",
+    "tests/test_feature_support_coverage.py": "cfdfbdc23d6928628dad954dd95beee74d4e4c84865ecc31af465c33df37dd05",
+    "tools/run_E451_feature_coverage.py": "59e45b4fb037270d38f8701636dc3d51e4ac71f260a51c032cb426493c7edfdb",
+    "tools/verify_E451_feature_coverage.py": "f9e19e3b2b2e77a5d5e2833a970680f059e913216b7560055d310aa07fd0f2e4",
+    "tools/freeze_E451_outputs.py": "0eafac2d08c55a3896123044ef6af7c1cda8ecae03b08cdd563603fea6f9776a",
+    "tools/register_E451_feature_coverage.py": "cce2fc24921adbc6530c4e9b600c915f6d7c9d3c56d95c852cc42cadbb747cc8",
+    "data/raw/E444_TRAIN_reference/P1_uv_reference.jpg": "e2ce4f8a0b3aa42488ea3810f7829e7e8b7db5f8d1fff468ef0996639456ee87",
+    "data/raw/E437_tracing_metadata/rosettes/poly_transforms_f85v_86r.csv": "6fdd34500eb8ad035d83b8a99dbf43806f8505d97e34595ca6a1cea84999ae54",
+    "results/E442/v1/original_frame_candidate.json": "affd8bfc5c9039d961997ceffba7167abb31b4606a724861b98ed813807b4a10",
+    "results/E447/v1/fitted_candidate.npz": "4f89e8a806cb4f4ba95a9de758a969274eac818204c21d1929f34caa9bbc7f17",
+    "results/E447/v1/working_frames.json": "e160fb8c84c5362792e2250276f104c6179dc6a327bbe61144167e3cdc0340ab",
+    "data/metadata/E447_preregistration.json": "fca9df588ab8346d44b7d027fcf0d700810eef25ccaa36f2937126c8baf04db1",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "src/imaging/annotation_frame_map.py": "e7d57cdd2147fccf564b9239c5de8ad17f742278e40e946690af1e3133424458",
+    "tools/E443_fixed_projection.py": "2ef145b38cf600ec3d9f0b3586f63727d2ce90e60e28037b2d3d5988363d821a"
+  },
+  "threshold": 16,
+  "strong_competition_maximum_target_fraction_strict": 0.1,
+  "role": "TRAIN",
+  "physical_group": "f85_f86",
+  "maximum_views": 0
+}

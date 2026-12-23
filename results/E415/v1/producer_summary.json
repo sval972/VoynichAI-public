@@ -1,0 +1,16 @@
+{
+  "status": "complete_pending_independent_audit",
+  "finite_cases": 5733,
+  "cap_controls": 15,
+  "fixtures": 9,
+  "predictions": {
+    "A1": "PENDING_AUDIT",
+    "A2": "PASS",
+    "A3": "PENDING_AUDIT",
+    "A4": "PENDING_AUDIT",
+    "A5": "PASS"
+  },
+  "no_native_comparative_or_protected_values": true,
+  "seconds": 5.4771973000024445,
+  "artifact_bytes": 1255660
+}

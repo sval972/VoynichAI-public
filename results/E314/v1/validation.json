@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all692_exact_global_modes_match_frozen_E312": true,
+    "all70048_proofs_prefix_inequalities_bounds_and_certificates_valid": true,
+    "all24_fixtures_and_two_limit_frontiers_pass": true,
+    "operational_300seconds_1GiB": true
+  },
+  "joint_qualification_pass": true,
+  "cases": 692,
+  "exact_original_terms": 70048,
+  "labelled_paths": 8312,
+  "original_prefix_joint_bound_checks": 415604,
+  "search_prefix_bound_checks": 8456,
+  "scientific_fixtures": 24,
+  "deliberate_limits": 2,
+  "independent_all_length_subsetmax_no_producer_search_source_bound_import": true,
+  "no_evidence_posterior_or_native_claim": true,
+  "numerical_seconds": 26.151869699999224,
+  "prior_unique_hash_checks": 35164,
+  "total_seconds": 66.64638249999552
+}

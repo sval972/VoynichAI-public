@@ -1,0 +1,12 @@
+{
+  "exhaustive_cases": 42,
+  "numerical_gradient_cases": 30,
+  "numerical_gradient_entries": 360,
+  "extreme_cases": 8,
+  "max_exhaustive_loss_error": 4.440892098500626e-16,
+  "max_exhaustive_gradient_error": 8.881784197001252e-16,
+  "max_numerical_gradient_error": 8.012834840087635e-11,
+  "max_extreme_loss_error": 4.547473508864641e-13,
+  "max_extreme_gradient_error": 1.8784973576657649e-13,
+  "primary_correctness_prediction_pass": true
+}

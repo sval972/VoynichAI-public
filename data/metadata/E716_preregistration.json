@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-16T15:31:37.255418+00:00",
+  "bindings": {
+    "experiments/E716_DOCUMENTED_CAPTION_ASSOCIATION_PROTOCOL.md": "5656893852c9ee5ce7b679fb684ae0d2c1d471e97dc7b54036a4ac9491544653",
+    "tools/register_E716_documented_caption.py": "f0b977eab1fd447690f2c72a52b2d8b8ff9d375b5a1533c6e6c0a66e7fb2262c",
+    "literature/raw/LR098/02_primary_records.json": "1da65149d515f527ff4b37df6210a42deffd4b8fb510aacf8378267e46619064",
+    "results/LR098/v1/caption_lead.json": "08ce6dc6dcd5279639dbdbf346961d12ecbd5d2dacb666c29144004831aa87a1",
+    "results/LR094/v1/manifest_metadata.json": "71391f3d210394d8d935168d38db50ec4107b149fb4cd37c5e8fe1c20905aa44",
+    "results/OP005/retention_validation.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29"
+  },
+  "url": "https://bl.digirati.io/images/ark:/81055/vdc_100058663074.0x00003c/full/690,1024/0/default.jpg",
+  "canvas_id": "https://bl.digirati.io/images/ark:/81055/vdc_100058663074.0x00003c/canvas/c/60",
+  "canvas_index": 59,
+  "folio": "26v",
+  "expected_dimensions": [
+    690,
+    1024
+  ],
+  "supplied_documentary_name": "Cucurbita",
+  "supplied_object_slot": "right",
+  "author_taxon": "Lagenaria siceraria",
+  "source_role": "EXTERNAL_KNOWN_SOURCE_DEVELOPMENT_DECLARED_NAME_NOT_BLIND_READING",
+  "get_cap": 1,
+  "view_cap": 1,
+  "body_cap": 2097152,
+  "chunk_size": 65536,
+  "timeout_seconds": 60,
+  "before_pixels": true,
+  "no_native_assignment": true
+}

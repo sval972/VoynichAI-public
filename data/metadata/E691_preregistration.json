@@ -1,0 +1,557 @@
+{
+  "utc": "2026-10-15T22:03:54.775486+00:00",
+  "retrospective_synthesis_not_new_experiment": true,
+  "bindings": {
+    "experiments/E691_INTERNAL_V013_SYNTHESIS_PROTOCOL.md": "9cbd419c0c2de967c6705d7c3fe1a7ab00e559e703d443433fe3abfecfc1bcd4",
+    "tools/E691_claim_specs.py": "038b452477ffae130ddac80e0ebe412fa1e4be499fabe225a1fcb7b361a50862",
+    "tools/register_E691_paper.py": "2d325e6342dd220dcbac6d90d7b857929a339b06b6a9d7e36a2a0c4cb12e08e9",
+    "results/E645/v1/claims.json": "6b56188b2527d2e99b12cc948578c32542862fd8db8efd99b394cf8b182bebb3",
+    "papers/component_cipher_controls/v0.12/manuscript.md": "ba3febe6c71eb88d54afceeaf8368940bf12afd03d69e6f67a0e519bd3769abf",
+    "papers/component_cipher_controls/v0.12/claim_table.md": "bfcd9f5683ff1f9de05ccc6e6e0bc05fbf573fb8c86469ea03f42b6729fde40b",
+    "results/E690/report_artifact_manifest.json": "e4d460933236b6d7ef0809fd7be807d3ae7be465e73039f501a25fd4f9d06b18",
+    "results/E689/v1/independent_audit.json": "df8e48f10ea60901061227a4e5fd216aec86babdc5cc323c249c63cf4d9ffaf8",
+    "results/E684/v1/independent_audit.json": "9fc3685be5f9d6d24bc4ab7bd5fc7da4ba79edb1bc3320cfce249e7e37f83655",
+    "results/E685/v1/independent_audit.json": "a62d79303849acf4077f31a858d804b60ba7e1d8664389650a1dbf7686e31293",
+    "results/E690/v1/independent_audit.json": "8892d3e57f05e160a313a00a5df27b8e61a6287c439ac68126f3f86b98cdb8c9",
+    "results/LR080/v1/FRAMING_V2/paper_extracted_pypdf.txt": "02df30114fc52b68b019d4cf74a2d1da4b7ed255d48a1bb23eb23c728a5128d5",
+    "results/E683/retention_validation.json": "88ab3bd438ad52bc185239d10ba3ec455aff27d297df2d117e6728cc135e4013",
+    "results/E684/retention_validation.json": "d4464e3a5b66173f241a9ac87b649ba46ba909e980b80ff4b28614af26cc0ae9",
+    "results/E685/retention_validation.json": "0c44e522c3fff76c2774c047bda88e58c7bb9cfeeb563d4899da8d59f1b85d04",
+    "results/E685/v1/EVALUATION/summary.json": "5adeace8d055513d1a1b5cf69d2351ced9b7b75529bd7f06e150571ed9b0af53",
+    "results/E685/v1/threshold_source_strata.json": "b69b569224548c6ddb65a56b50e442eaabd2019b8bb2dcf7db5b7211b8e9586a",
+    "results/E689/retention_validation.json": "b30f86f5819aec3b3cff735c74f38cb3042ca0d0e80b3a8eddefc0d855c935ba",
+    "results/E690/retention_validation.json": "765029473441264eba25b1659aab704698e7448485802152f727b0580c8c7bc7",
+    "results/E690/v1/EVALUATION/summary.json": "36dcc9dd7653eeb8bec870029d4ec4023ad5a3961fc91956456736f4d1b7010f"
+  },
+  "claims": [
+    {
+      "id": "C1093",
+      "source": "results/E683/retention_validation.json",
+      "path": [
+        "body_rows"
+      ],
+      "description": "All supplied-key body-line candidates",
+      "operation": "value",
+      "expected": 1769
+    },
+    {
+      "id": "C1094",
+      "source": "results/E683/retention_validation.json",
+      "path": [
+        "partial"
+      ],
+      "description": "Incomplete lines retained as abstentions",
+      "operation": "value",
+      "expected": 810
+    },
+    {
+      "id": "C1095",
+      "source": "results/E683/retention_validation.json",
+      "path": [
+        "compatible"
+      ],
+      "description": "Complete lines compatible with edited answer",
+      "operation": "value",
+      "expected": 958
+    },
+    {
+      "id": "C1096",
+      "source": "results/E683/retention_validation.json",
+      "path": [
+        "mismatch"
+      ],
+      "description": "Complete supplied-relation disagreements",
+      "operation": "value",
+      "expected": 1
+    },
+    {
+      "id": "C1097",
+      "source": "results/E683/retention_validation.json",
+      "path": [
+        "source_only_projected_singletons"
+      ],
+      "description": "Source-only singleton strings",
+      "operation": "value",
+      "expected": 85
+    },
+    {
+      "id": "C1098",
+      "source": "results/E683/retention_validation.json",
+      "path": [
+        "old_false_singletons_become_multiple"
+      ],
+      "description": "Previously false singleton strings becoming ambiguous",
+      "operation": "value",
+      "expected": 15
+    },
+    {
+      "id": "C1099",
+      "source": "results/E684/retention_validation.json",
+      "path": [
+        "probe_rows"
+      ],
+      "description": "Later-page algorithmic model-probe lines",
+      "operation": "value",
+      "expected": 531
+    },
+    {
+      "id": "C1100",
+      "source": "results/E684/retention_validation.json",
+      "path": [
+        "U0_exact"
+      ],
+      "description": "Unigram exact probe selections",
+      "operation": "value",
+      "expected": 173
+    },
+    {
+      "id": "C1101",
+      "source": "results/E684/retention_validation.json",
+      "path": [
+        "U0_wrong"
+      ],
+      "description": "Unigram wrong probe selections",
+      "operation": "value",
+      "expected": 124
+    },
+    {
+      "id": "C1102",
+      "source": "results/E684/retention_validation.json",
+      "path": [
+        "M2_exact"
+      ],
+      "description": "Context-prior exact probe selections",
+      "operation": "value",
+      "expected": 220
+    },
+    {
+      "id": "C1103",
+      "source": "results/E684/retention_validation.json",
+      "path": [
+        "M2_wrong"
+      ],
+      "description": "Context-prior wrong probe selections",
+      "operation": "value",
+      "expected": 77
+    },
+    {
+      "id": "C1104",
+      "source": "results/E684/retention_validation.json",
+      "path": [
+        "probe_abstain"
+      ],
+      "description": "Probe abstentions under both priors",
+      "operation": "value",
+      "expected": 234
+    },
+    {
+      "id": "C1105",
+      "source": "results/E685/retention_validation.json",
+      "path": [
+        "probe_complete_rows"
+      ],
+      "description": "Complete probe lines used for conditional character error",
+      "operation": "value",
+      "expected": 297
+    },
+    {
+      "id": "C1106",
+      "source": "results/E685/retention_validation.json",
+      "path": [
+        "probe_reference_characters"
+      ],
+      "description": "Reference characters in complete probe lines",
+      "operation": "value",
+      "expected": 11725
+    },
+    {
+      "id": "C1107",
+      "source": "results/E685/retention_validation.json",
+      "path": [
+        "U0_edits"
+      ],
+      "description": "Unigram character edits on complete probe lines",
+      "operation": "value",
+      "expected": 166
+    },
+    {
+      "id": "C1108",
+      "source": "results/E685/retention_validation.json",
+      "path": [
+        "M2_edits"
+      ],
+      "description": "Context-prior character edits on complete probe lines",
+      "operation": "value",
+      "expected": 89
+    },
+    {
+      "id": "C1109",
+      "source": "results/E685/retention_validation.json",
+      "path": [
+        "M2_probe_wrong_above_99_percent"
+      ],
+      "description": "Wrong probe selections above fixed 99 percent preference",
+      "operation": "value",
+      "expected": 2
+    },
+    {
+      "id": "C1110",
+      "source": "results/E685/v1/EVALUATION/summary.json",
+      "path": [
+        "threshold_counts",
+        "MODEL_PROBE_LATER_PAGES",
+        "M2",
+        "99/100",
+        "ACCEPT_EXACT"
+      ],
+      "description": "Exact context-prior probe selections at 99 percent preference",
+      "operation": "value",
+      "expected": 57
+    },
+    {
+      "id": "C1111",
+      "source": "results/E685/v1/EVALUATION/summary.json",
+      "path": [
+        "threshold_counts",
+        "MODEL_PROBE_LATER_PAGES",
+        "M2",
+        "999/1000",
+        "ACCEPT_EXACT"
+      ],
+      "description": "Exact context-prior probe selections at 99.9 percent preference",
+      "operation": "value",
+      "expected": 43
+    },
+    {
+      "id": "C1112",
+      "source": "results/E685/v1/threshold_source_strata.json",
+      "path": [
+        "MODEL_PROBE_LATER_PAGES",
+        "M2",
+        "999/1000",
+        "SINGLETON",
+        "ACCEPT_EXACT"
+      ],
+      "description": "Source-singleton lines among stricter accepted probe outputs",
+      "operation": "value",
+      "expected": 32
+    },
+    {
+      "id": "C1113",
+      "source": "results/E689/retention_validation.json",
+      "path": [
+        "teacher_questions"
+      ],
+      "description": "Exhaustive nullable/copy teacher questions",
+      "operation": "value",
+      "expected": 1080000
+    },
+    {
+      "id": "C1114",
+      "source": "results/E689/retention_validation.json",
+      "path": [
+        "defined"
+      ],
+      "description": "Defined nullable/copy teacher outputs",
+      "operation": "value",
+      "expected": 845424
+    },
+    {
+      "id": "C1115",
+      "source": "results/E689/retention_validation.json",
+      "path": [
+        "undefined"
+      ],
+      "description": "Undefined nullable/copy teacher contexts",
+      "operation": "value",
+      "expected": 234576
+    },
+    {
+      "id": "C1116",
+      "source": "results/E689/retention_validation.json",
+      "path": [
+        "defined_empty"
+      ],
+      "description": "Defined empty teacher outputs retained",
+      "operation": "value",
+      "expected": 48384
+    },
+    {
+      "id": "C1117",
+      "source": "results/E689/retention_validation.json",
+      "path": [
+        "role_questions"
+      ],
+      "description": "Native necessary role questions",
+      "operation": "value",
+      "expected": 3888
+    },
+    {
+      "id": "C1118",
+      "source": "results/E689/retention_validation.json",
+      "path": [
+        "word_unions"
+      ],
+      "description": "Existential word-role unions",
+      "operation": "value",
+      "expected": 432
+    },
+    {
+      "id": "C1119",
+      "source": "results/E689/retention_validation.json",
+      "path": [
+        "family_cells"
+      ],
+      "description": "Fixed null/copy resource-family cells",
+      "operation": "value",
+      "expected": 144
+    },
+    {
+      "id": "C1120",
+      "source": "results/E689/retention_validation.json",
+      "path": [
+        "edge_exclusions"
+      ],
+      "description": "Conditional edge-cohort null/copy exclusions",
+      "operation": "value",
+      "expected": 72
+    },
+    {
+      "id": "C1121",
+      "source": "results/E689/retention_validation.json",
+      "path": [
+        "interior_exclusions"
+      ],
+      "description": "Conditional interior-cohort null/copy exclusions",
+      "operation": "value",
+      "expected": 16
+    },
+    {
+      "id": "C1122",
+      "source": "results/E689/retention_validation.json",
+      "path": [
+        "interior_weak_pass"
+      ],
+      "description": "Weak interior-cohort null/copy passes",
+      "operation": "value",
+      "expected": 56
+    },
+    {
+      "id": "C1123",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "source_words"
+      ],
+      "description": "Unchanged medical source word occurrences",
+      "operation": "value",
+      "expected": 363618
+    },
+    {
+      "id": "C1124",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "source_runs"
+      ],
+      "description": "Maximal source horizontal-whitespace word runs",
+      "operation": "value",
+      "expected": 53644
+    },
+    {
+      "id": "C1125",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "source_characters"
+      ],
+      "description": "Retained source word characters",
+      "operation": "value",
+      "expected": 1592820
+    },
+    {
+      "id": "C1126",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "scanned_windows"
+      ],
+      "description": "All scanned source-window positions",
+      "operation": "value",
+      "expected": 15485262
+    },
+    {
+      "id": "C1127",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "matching_windows"
+      ],
+      "description": "All matching source-window occurrences",
+      "operation": "value",
+      "expected": 25454
+    },
+    {
+      "id": "C1128",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "whole_word_matches"
+      ],
+      "description": "Matching exact whole-word occurrences",
+      "operation": "value",
+      "expected": 130
+    },
+    {
+      "id": "C1129",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "intra_word_matches"
+      ],
+      "description": "Matching within-word fragments",
+      "operation": "value",
+      "expected": 11173
+    },
+    {
+      "id": "C1130",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "cross_whitespace_matches"
+      ],
+      "description": "Matching whitespace-crossing windows",
+      "operation": "value",
+      "expected": 14151
+    },
+    {
+      "id": "C1131",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "medical_word_questions"
+      ],
+      "description": "Fixed medical proper-power word questions",
+      "operation": "value",
+      "expected": 72
+    },
+    {
+      "id": "C1132",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "whole_word_support"
+      ],
+      "description": "Fixed questions supported by exact whole words",
+      "operation": "value",
+      "expected": 60
+    },
+    {
+      "id": "C1133",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "intra_word_support"
+      ],
+      "description": "Fixed questions supported by intra-word fragments",
+      "operation": "value",
+      "expected": 72
+    },
+    {
+      "id": "C1134",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "cross_whitespace_support"
+      ],
+      "description": "Fixed questions supported by cross-gap windows",
+      "operation": "value",
+      "expected": 72
+    },
+    {
+      "id": "C1135",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "whole_word_group_support"
+      ],
+      "description": "Group/bound cells supported for all repeated types by whole words",
+      "operation": "value",
+      "expected": 12
+    },
+    {
+      "id": "C1136",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "intra_word_group_support"
+      ],
+      "description": "Group/bound cells supported for all repeated types by intra-word windows",
+      "operation": "value",
+      "expected": 24
+    },
+    {
+      "id": "C1137",
+      "source": "results/E690/retention_validation.json",
+      "path": [
+        "cross_whitespace_group_support"
+      ],
+      "description": "Group/bound cells supported for all repeated types by cross-gap windows",
+      "operation": "value",
+      "expected": 24
+    },
+    {
+      "id": "C1138",
+      "source": "results/E683/retention_validation.json",
+      "path": [
+        "fully_literal"
+      ],
+      "description": "Fully literal supplied-reader lines",
+      "operation": "value",
+      "expected": 959
+    },
+    {
+      "id": "C1139",
+      "source": "results/E690/v1/EVALUATION/summary.json",
+      "path": [
+        "group_bound_cells"
+      ],
+      "description": "All fixed medical group/bound cells in boundary stress",
+      "operation": "value",
+      "expected": 24
+    }
+  ],
+  "derived_displays": [
+    {
+      "id": "D001",
+      "numerator": "C1107",
+      "denominator": "C1106",
+      "multiplier": 100,
+      "decimal_places": 2,
+      "rounding": "ROUND_HALF_UP",
+      "display": "1.42",
+      "description": "Unigram conditional character error percent"
+    },
+    {
+      "id": "D002",
+      "numerator": "C1108",
+      "denominator": "C1106",
+      "multiplier": 100,
+      "decimal_places": 2,
+      "rounding": "ROUND_HALF_UP",
+      "display": "0.76",
+      "description": "Context-prior conditional character error percent"
+    },
+    {
+      "id": "D003",
+      "numerator": "C1102",
+      "denominator": "C1099",
+      "multiplier": 100,
+      "decimal_places": 1,
+      "rounding": "ROUND_HALF_UP",
+      "display": "41.4",
+      "description": "Context-prior exact coverage of all probe lines"
+    },
+    {
+      "id": "D004",
+      "numerator": "C1102",
+      "denominator": "C1105",
+      "multiplier": 100,
+      "decimal_places": 1,
+      "rounding": "ROUND_HALF_UP",
+      "display": "74.1",
+      "description": "Context-prior exact fraction of complete probe lines"
+    }
+  ],
+  "inherited_claims": 1092,
+  "new_claims": 47,
+  "total_claims": 1139,
+  "before_prose_instantiation": true,
+  "no_publication_or_contact": true
+}

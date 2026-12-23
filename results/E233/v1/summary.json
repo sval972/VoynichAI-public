@@ -1,0 +1,23 @@
+{
+  "gates": {
+    "zero_E226_all128trials_selection_exact": true,
+    "natural_loss_ten_percent_each": false,
+    "one_exact_natural_loss_each": false,
+    "all_natural_loss_models_correct": false,
+    "all_registered_conditional_converged": true,
+    "source_interface_score_metrics_exact": true
+  },
+  "joint_unknown_key_full_cipher_gate": false,
+  "requests": 32,
+  "models": 64,
+  "restarts": 256,
+  "conditional_proposals": 912824,
+  "zero_E226_baseline_trials": 128,
+  "loss_model_frequency_starts_different_from_zero": 22,
+  "conditional_not_full_neighborhood_convergence": true,
+  "full_neighborhood_diagnostic_cases": 2,
+  "full_neighborhood_diagnostic_neighbors": 506,
+  "language_families_known_two_profiles_only": true,
+  "adaptive_prior_exposed_FIT": true,
+  "no_native_or_translation_claim": true
+}

@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T23:44:08.098247+00:00",
+  "verifier_sha256": "8de73acbf7898e32a12be5b73dff2b8296e97ea2cd2f0d9e219307ff616db7f8",
+  "scope": "Fixed endpoint output replay, independent graph scores and metric reconstruction only; original whole-experiment scalar predicate remains failed",
+  "original_E177_gate_pass": false,
+  "original_E177_validation_pass_exists": false,
+  "original_scalar_gate_failures": 5,
+  "E183_verified_matrices_reused": 1088,
+  "fixture_tests": 157,
+  "outputs_verified": 2176,
+  "metrics_verified": 56,
+  "subset_metrics_verified": 64,
+  "independent_graph_probabilities": 4352,
+  "pruned_prefix_bounds": 34816,
+  "original_training_replay_evidence_preserved_not_rerun": true,
+  "prior_unique_hash_checks": 13859,
+  "CAL_FINAL_native_content_parsed": false,
+  "model_fitting": false,
+  "seconds": 683.2225584
+}

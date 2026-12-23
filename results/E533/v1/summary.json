@@ -1,0 +1,12 @@
+{
+  "status": "pass_execution",
+  "toy_cases": 1024,
+  "toy_complete_solutions": 768,
+  "known_key_identities": 82,
+  "P1": "SUPPORTED",
+  "P2": "SUPPORTED",
+  "known_predicates": 58876,
+  "body_seconds": 0.8896985000465065,
+  "extra_family_assumption_known_generator_only": true,
+  "no_full_source_key_inferred_yet": true
+}

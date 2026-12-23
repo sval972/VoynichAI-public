@@ -1,0 +1,16 @@
+{
+  "archive_cap_bytes": 4194304,
+  "bindings": {
+    "data/metadata/E1423_exposure_and_closure.json": "282450c429eed2f71139331314d2d3eae0e5f36bfab58f813ffb98f0d5f936b3",
+    "experiments/E1424_CROSS_RUN_SAVED_OUTPUT_CHECK_PROTOCOL.md": "d76d42aae129e44db438ead4bfd52907e90de50a5cc7927f27f72c84cb2a69eb",
+    "tools/E1424.py": "677973a0ccd7a590898c28d4ea12e4ae34c6ee030cb6e3a0f342264feef53da1"
+  },
+  "lane": "saved TRAIN output arithmetic",
+  "passes": 1,
+  "protected_access": false,
+  "source": {
+    "results/E1423/producer.json.gz": "68d9c766462befb8e8bef809093991df9955bf56edc646e35ef46d7f558721ae"
+  },
+  "study": "E1424",
+  "wall_seconds": 90
+}

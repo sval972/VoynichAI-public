@@ -1,0 +1,25 @@
+{
+  "frozen_utc": "2026-10-04T23:49:27.896693+00:00",
+  "protocol": "experiments/E279_wildcard_channel_qualification_protocol.md",
+  "sha256": "415264c85d8c77623056445f96c3c44b3c8d97a7a6d7b9e2de44e5efc91ae28a",
+  "code": {
+    "src/statistics/wildcard_abbreviation_channel.py": "6deb5148d9893a7fac1de9e4ca218fccb4d7bc8901d263bc02e5b8113c99168b",
+    "tests/test_wildcard_abbreviation_channel.py": "d40d355c58a0ede42eb2d7ed2096f1f68519521d9a9993a9fddbccf0ef1166d9",
+    "tools/E279_control_spec.py": "280d1b06c2c0ca7d78d82715ccc61463c7cccb1eaa20c6c10dcf28205cc9153f",
+    "tools/run_E279_wildcard_qualification.py": "58371caabe117a2c28786cd92f33565c60eee6b9115774415f48af33af361ff2",
+    "tools/register_E279_wildcard_qualification.py": "29da24e318a4395e29ace1d874c891fea1b5ee29713caa2b9bab47693c528b98"
+  },
+  "inputs": {
+    "src/statistics/latent_abbreviation_channel.py": "c9ee629c102e77eb0020575b9d4a6dd522a20f9dc2b1276c7b57bfd0b72d8d14",
+    "src/statistics/opportunity_abbreviation_channel.py": "60291fe411812ec114e73b35a787d88ba525e63cde97a7a8823bff7c144e4037",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E277/report_artifact_manifest.json": "5a9996cfcaaf0d451f9ba7e96fa0669fd68c3e79aa3e79a17f8c649cac5e64a4",
+    "experiments/E279_design_brief.md": "6b177b28dc71db439e1385df15aeb784ee5aae5c7fcfc6cd35a401b1f24eeee8"
+  },
+  "before_tests_or_new_outcomes": true,
+  "source_free_only": true,
+  "no_native_or_historical_source_reads": true,
+  "EM_updates": 60,
+  "maximum_consumption": 2
+}

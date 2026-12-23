@@ -1,0 +1,44 @@
+{
+  "thresholds": [
+    {
+      "threshold": 100,
+      "accepted_letter_edges": 0,
+      "required_identity_interval_counts": {
+        "q": 0,
+        "u": 0,
+        "i": 0,
+        "a": 0
+      },
+      "greatest_reachable_column": 0,
+      "width": 97,
+      "complete_target_state_reachable": false
+    },
+    {
+      "threshold": 130,
+      "accepted_letter_edges": 0,
+      "required_identity_interval_counts": {
+        "q": 0,
+        "u": 0,
+        "i": 0,
+        "a": 0
+      },
+      "greatest_reachable_column": 0,
+      "width": 115,
+      "complete_target_state_reachable": false
+    },
+    {
+      "threshold": 160,
+      "accepted_letter_edges": 0,
+      "required_identity_interval_counts": {
+        "q": 0,
+        "u": 0,
+        "i": 0,
+        "a": 0
+      },
+      "greatest_reachable_column": 0,
+      "width": 120,
+      "complete_target_state_reachable": false
+    }
+  ],
+  "seconds": 4.2617360999574885
+}

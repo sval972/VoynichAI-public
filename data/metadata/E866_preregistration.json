@@ -1,0 +1,42 @@
+{
+  "utc": "2026-10-19T15:35:36.765588+00:00",
+  "before_implementation_or_response_field_audit": true,
+  "exploratory_after_E865_negative": true,
+  "source_path": "data/raw/external_methods/E865/05/00_entity.bin",
+  "source_receipt": "results/E865/v1/run/05/receipt_00.json",
+  "expected_size": 34166,
+  "expected_SHA256": "3da69048e4540d84af32131829ff948f1e022c1c6bdb8d6102117aac784f6859",
+  "filename": "wcwidth-0.2.13-py2.py3-none-any.whl",
+  "predictions": [
+    "ORIGINAL_STATUS200_AND_MEDIA_OUTSIDE_OLD_ALLOWLIST",
+    "RETAINED_BYTES_EXPECTED_SIZE_SIGNATURE_PYTHON_NATIVE_SHA_MATCH"
+  ],
+  "no_request_or_original_gate_repair": true,
+  "bindings": {
+    "experiments/E866_RETAINED_WCWIDTH_BYTE_AUDIT_PROTOCOL.md": "b191a168c4a89949bfa88984fb55147919aed74b01c4c3508ef9ff14d88b128e",
+    "tools/register_E866.py": "42579dff1edd6ae8e58ddbc40cdafcb85306e04e5bcb175e928ef90d250af768",
+    "data/metadata/E866_source_history_lookup.json": "7dd9b0798593e19f9bf3ff2f1e63b258c9b30b47fe7e0d23e8885495be7cccf5",
+    "data/raw/external_methods/E865/05/00_entity.bin": "3da69048e4540d84af32131829ff948f1e022c1c6bdb8d6102117aac784f6859",
+    "results/E865/v1/run/05/receipt_00.json": "27f7c9c521dcd4a35dbab19710e11f5450f004c6f51b5ca80103654af15ed47a",
+    "results/E865/v1/run/05/producer_bytecheck.json": "8f639ff5a5a98507254f4623e143cf71a0860dddd916340582266bffb20c0d71",
+    "results/E865/v1/run/05/byte_result.json": "c62418f2a1af197d48a23ee316cc5f0076c658a2aa87ce45de9011455e470c2b",
+    "results/E865/v1/independent_audit.json": "e5b921939e3cf1112cf967c109f5bcffcba7a52c739c5f1050a0788950840bd6",
+    "results/E865/report_artifact_manifest.json": "8e0ee6d7801ba569bd61fb8952513ccd38c0acba0768bec47c415ecc4fcdd99c",
+    "reports/E865_SIX_DEPENDENCY_WHEEL_BYTES_REPORT.md": "8ec816b0ecddf5c784241eeab2e2db7b42836dc730598ab744f3e9c24905a3ed",
+    "data/metadata/E865_exposure_log.json": "d3040cab61c90c82d6f981302e769290b7028fc1b6edc548efc51e9f6504adfb",
+    "data/metadata/E865_preregistration.json": "830f34e092e21a7992e532ee9cc0a17110bdc9b11120dac395e16e85c0f7ba28",
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc",
+    "tools/E865_contract.py": "7df5921850ba0979ba57aef7ae03f8c7cf09e90811dd855ec24f027a2a50043e",
+    "tools/E865_reference.py": "5bc155cb98c8a4eb662fa8c6a35d1ca329de248dc0452022c9bcd3f58698bbcb",
+    "tools/E865_reader.py": "dcb9c3081ba09cea6f1ad172f90e566f5632b25c1efeaa9acfd2bbb36f3a8217",
+    "tools/E865_io.py": "a35a9b402dc7bc8e550649cd6b90f5d5d6b38eca13ecc9f955edea53309e7329",
+    "tools/E865_item_verify.py": "3b251ccfd0d79793b4dda2f7cc6a15a5d168ee17608783a76c16552a1556a72f",
+    "tools/E865_release_gate_contract.py": "ba031806e9d15f2669e5ede51b14ae051c98341aa6da6a13cb61b9330caebf43",
+    "reports/E856_KNOWN_SOURCE_CONTROL_DESIGN_REPORT.md": "9cdfddcca3f6dd95431df5e977834fb4ab518f13984e15720c409be1b7bdc907",
+    "reports/E861_LOCAL_CPU_NUMERIC_READINESS_REPORT.md": "ade536000f1c8092b869c4ca2b1a1fd650e3721fc7adea0c6327d8bef4467c12",
+    "data/metadata/E855_process_partial.json": "02035a6c6a1c11698b0ba41d5c9dd52dc8bec072660d8fb79a7c272c057aa423",
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "logs/resume_20261019_checkpoint_81.json": "a887d7c3f67f0e5b9f5b5882216b2ac3a3ef63847f84f158da69c547cacb308e"
+  }
+}

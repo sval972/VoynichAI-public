@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "77e6530be3a71686412d075a9fcf926676c5d66c3073d81007dd49a700b0d1db",
+  "writer_sha256": "3a809b4460294fd3d173f863222013b6a679c7e74697ec5a805c2e53cf0b9688",
+  "plain_language": true,
+  "negative_joint_recovery_result_preserved": true,
+  "no_paired_unrestricted_baseline_or_native_claim": true
+}

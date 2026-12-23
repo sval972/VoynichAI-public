@@ -1,0 +1,21 @@
+{
+  "frozen_utc": "2026-10-13T02:22:46.089213+00:00",
+  "bindings": {
+    "experiments/E487_FIXED_HISTORICAL_PAGE_OBSERVATION_PROTOCOL.md": "56fb62dd66d7744ec4e0ada87e364a0eed5541dc9aa31448b85eabf1ff146fc5",
+    "tools/register_and_prepare_E487_views.py": "8fc2e4a1bc73b4803580471f50ba8a2dbb8388c6cd926398f7dedfe3ce42c321",
+    "results/E486/v1/cases.json": "4618d24783535d7416dd5235f056f3665a4bc7938990fb8efcefb1ae7c38e697",
+    "results/E486/v1/refused_source_header_audit.json": "68d959dfa04fdad8c3d2fb243dca0f26793822527c011e2eb23c356d2adfd8a5",
+    "results/LR057/admitted_metadata_records.json": "13d6b33aaeb4d04fa075e0c9bd347f4377a17cba9ca1ddf733c46f64f4d45294",
+    "data/raw/E486_Indic_derivatives/case0.jpg": "4662c9faf51f7d4eceda4e4b7f13b788eff1c1987f65b3f7736afad9142824bf",
+    "data/raw/E486_Indic_derivatives/case1.jpg": "430169725154b7a0d70e54ba75e9eac098d96c4e86df5539db60aca57d3c8c9a"
+  },
+  "sources": [
+    "data/raw/E486_Indic_derivatives/case0.jpg",
+    "data/raw/E486_Indic_derivatives/case1.jpg"
+  ],
+  "width": 1800,
+  "manual_views": 2,
+  "whole_page": true,
+  "no_native_images": true,
+  "outcome_informed_source_gate": true
+}

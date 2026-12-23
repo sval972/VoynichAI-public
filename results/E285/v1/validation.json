@@ -1,0 +1,26 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/verify_E285_sparse_rule_qualification.py": "12c8f4ca3ef5eae004bb2dd8c3dc691da85610eada69a2addb64cf219c009f1a",
+    "tools/register_E285_audit.py": "7c32016a1431cf90c440cfbd2d1acbd918d5d05b4e2fbd9054599c940f2316f3"
+  },
+  "fixtures": 31,
+  "word_probability_fixedbase_rule_background_count_checks": 6086,
+  "exhaustive_paths": 15788,
+  "complete_candidate_posterior_observations": 998,
+  "conditional_word_posterior_checks": 6086,
+  "normalized_word_models": 124,
+  "normalized_mixture_models": 4,
+  "EM_likelihood_checks": 61,
+  "EM_fixed_base_Mstep_gradient_checks": 60,
+  "fit_posterior_checks": 20,
+  "predictions": {
+    "exhaustive_probability_moment_posterior_agreement": true,
+    "grouped_word_statistics_preserved": true,
+    "penalized_progress_and_improvement": true
+  },
+  "joint_qualification_pass": true,
+  "prior_unique_hash_checks": 33771,
+  "no_producer_statistics_or_optimizer_kernel_in_reference": true,
+  "seconds": 39.53629619999265
+}

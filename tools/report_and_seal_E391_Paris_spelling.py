@@ -1,0 +1,13 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings,check_guard,seal
+reg=load('data/metadata/E391_preregistration.json');verify_bindings(reg['bindings'])
+for tag in ['E391_Paris_spelling_producer_v1','E391_Paris_spelling_independent_v1']:check_guard(tag)
+v=load('results/E391/v1/independent_validation.json');assert v['status']=='pass' and v['all_candidate_intervals']==12882 and v['all_normalized_patterns']==12273 and v['all_base_score_entries']==282279 and v['all_omission_score_entries']==497992 and v['source_mask_checks']==6 and v['final_predictions']==dict(W1='PASS',W2='FAIL',W3='FAIL',W4='PASS',W5='PASS')
+s=load('results/E391/v1/summary.json');assert [(r['threshold'],r['source_foreground_pixels'],r['intervals'],r['patterns'],r['graph_routes'],r['decision']['reason']) for r in s['thresholds']]==[(100,111,210,192,0,'NO_PATH'),(130,899,5886,5659,0,'NO_PATH'),(160,1192,6786,6422,0,'NO_PATH')]
+report='reports/E391_PARIS_KNOWN_WORD_SPELLING_TRIAL_REPORT.md';text=Path(report).read_text(encoding='utf8');assert all('**'+k+'.**' in text for k in ('Question','Approach','Findings','Limitations','Next step'))
+dump(Path('results/E391/retention_validation.json'),dict(status='pass',all_source_foreground_noise_shared_strokes_scores_graphs_refusals_retained=True,failed_primary_and_robust_reading_predictions_preserved=True,old_physical_unknown_and_conditional_not_run_unchanged=True,exact_source_reader_policy_closed_without_tuning=True,no_native_or_language_claim=True));dump(Path('data/metadata/E391_historical_exposure.json'),dict(source_already_exposed_primed=True,new_views=0,new_downloads=0,new_native_features=False,original_source_pixels_computationally_replayed=True,not_blind_paleography=True,atomic_partition_unknown=True));bindings=dict(reg['bindings']);bindings['data/metadata/E391_preregistration.json']=sha('data/metadata/E391_preregistration.json')
+note='E391 fixed Paris quia spelling:W1/W4/W5PASS,W2/W3FAIL. All3cutoffsCOMPLETE/NO_PATH,0supported words; source111/899/1192pixels retained. 12882intervals/12273patterns/282279base+497992omission scores/6source masks/34fixtures independently replay; guards clean. Source/physicalUNKNOWN/oldFAIL preserved, exact reader/source routeclosedwithouttuning. No native readiness; next independently justified historical unit evidence or frozen failure diagnosis.'
+print(dict(status='sealed',paths=seal('E391',report,note,[],'Fixed primed Paris historical spelling trial with failed transfer and all-ink source retained',bindings)))

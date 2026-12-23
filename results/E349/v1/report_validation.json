@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "d865799fa0ecafd45a105bf464af07fea474e354c941923be6eaeaeb9c615ea4",
+  "prior_unique_E_hash_checks": 37929,
+  "plain_language_complete": true,
+  "original_two_groups_and_zero_eligible_retained": true,
+  "no_text_or_semantic_claim": true
+}

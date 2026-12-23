@@ -1,0 +1,100 @@
+{
+  "utc": "2026-10-16T17:55:59.270609+00:00",
+  "all_complete": true,
+  "fixtures": 33,
+  "source_blocks": 534,
+  "ready_blocks": 526,
+  "old_not_run": 8,
+  "inverse_queries": 2104,
+  "global_word_types": 2257,
+  "compiler_attempts": 527,
+  "scopes": {
+    "LOCAL_TYPES_ORACLE": {
+      "counts": {
+        "ACTUAL_EXACT": 526,
+        "ACTUAL_positive": 208,
+        "previously_compatible": 207,
+        "previously_compatible_with_alternative_sequence": 5,
+        "previously_incompatible_now_positive": 1,
+        "provider_sequence_unique_relative_to_oracle": 202,
+        "first_witness_equals_provider": 205,
+        "provider_diagnostic_EXACT": 526,
+        "FROZEN_NEGATIVE_EXACT": 526,
+        "FROZEN_NEGATIVE_positive": 2
+      },
+      "strata": {
+        "ALL_COMPLETE_UNFLAGGED|EXACT|ACTUAL": {
+          "EXACT": 29,
+          "positive": 29
+        },
+        "ALL_COMPLETE_UNFLAGGED|EXACT|FROZEN_NEGATIVE": {
+          "EXACT": 29,
+          "positive": 0
+        },
+        "COMPLETE_FLAG_PRESENT|EXACT|ACTUAL": {
+          "EXACT": 485,
+          "positive": 176
+        },
+        "COMPLETE_FLAG_PRESENT|EXACT|FROZEN_NEGATIVE": {
+          "EXACT": 485,
+          "positive": 2
+        },
+        "COMPLETE_FLAG_PRESENT|MISMATCH|ACTUAL": {
+          "EXACT": 12,
+          "positive": 3
+        },
+        "COMPLETE_FLAG_PRESENT|MISMATCH|FROZEN_NEGATIVE": {
+          "EXACT": 12,
+          "positive": 0
+        }
+      }
+    },
+    "EXPOSED_TRAIN_TYPES_ORACLE": {
+      "counts": {
+        "ACTUAL_EXACT": 526,
+        "ACTUAL_positive": 247,
+        "previously_compatible": 207,
+        "previously_compatible_with_alternative_sequence": 163,
+        "previously_incompatible_now_positive": 40,
+        "provider_sequence_unique_relative_to_oracle": 44,
+        "first_witness_equals_provider": 85,
+        "provider_diagnostic_EXACT": 526,
+        "FROZEN_NEGATIVE_EXACT": 526,
+        "FROZEN_NEGATIVE_positive": 47
+      },
+      "strata": {
+        "ALL_COMPLETE_UNFLAGGED|EXACT|ACTUAL": {
+          "EXACT": 29,
+          "positive": 29
+        },
+        "ALL_COMPLETE_UNFLAGGED|EXACT|FROZEN_NEGATIVE": {
+          "EXACT": 29,
+          "positive": 8
+        },
+        "COMPLETE_FLAG_PRESENT|EXACT|ACTUAL": {
+          "EXACT": 485,
+          "positive": 214
+        },
+        "COMPLETE_FLAG_PRESENT|EXACT|FROZEN_NEGATIVE": {
+          "EXACT": 485,
+          "positive": 38
+        },
+        "COMPLETE_FLAG_PRESENT|MISMATCH|ACTUAL": {
+          "EXACT": 12,
+          "positive": 4
+        },
+        "COMPLETE_FLAG_PRESENT|MISMATCH|FROZEN_NEGATIVE": {
+          "EXACT": 12,
+          "positive": 1
+        }
+      }
+    }
+  },
+  "P0": "PENDING_INDEPENDENT_AUDIT",
+  "P1": "PASS",
+  "P2": "PASS",
+  "P3": "PASS",
+  "word_units_and_vocabularies_are_oracles": true,
+  "no_ground_truth_or_key_recovery_claim": true,
+  "seconds": 6.513070999993943
+}

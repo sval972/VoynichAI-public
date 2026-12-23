@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-17T03:06:02.935859+00:00",
+  "all_complete": true,
+  "P0": "PASS",
+  "P1": "NOT_READY_AT_FIXED_HTML_CAP",
+  "P2": "NOT_READY",
+  "P3": "NOT_READY",
+  "HTML_GETs": 4,
+  "image_GETs": 0,
+  "views": 0,
+  "source_bytes": 17080,
+  "rows_checked": 25,
+  "image_anchor_links_checked": 100,
+  "visited_urls": [
+    "http://www.martinellus.de/snt2/notae/capita.htm",
+    "http://www.martinellus.de/snt2/notae/is.htm",
+    "http://www.martinellus.de/snt2/notae/quin_et.htm",
+    "http://www.martinellus.de/snt2/notae/uoluta.htm"
+  ],
+  "source_reference_absence_certificates": 4,
+  "all_entities_and_code_freezes_verified": true,
+  "backtracking_or_rescue": false,
+  "no_general_lexicon_availability_claim": true,
+  "no_native_or_protected_body": true,
+  "producer_imports": false,
+  "external_peer_review": false
+}

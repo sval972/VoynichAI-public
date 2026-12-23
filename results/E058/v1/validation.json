@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-23T01:06:29.296846+00:00",
+  "prior_unique_hash_checks": 1862,
+  "curves": 32,
+  "threshold_boundaries": 1316,
+  "scenario_acceptance_checks": 70272,
+  "tests": 8,
+  "verifier_sha256": "2b9fd3b7998f71c8db88cb4b35e57a9bd12c7cfd9ee92d96b90a4e1efc54d1be",
+  "oracle_only": true,
+  "native_text_accessed": false
+}

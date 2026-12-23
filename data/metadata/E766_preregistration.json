@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-17T05:51:18.289748+00:00",
+  "before_new_source_exposure": true,
+  "source": "data/raw/external_methods/E752/source_entity.bin",
+  "selected_PDF_pages": [
+    13,
+    14,
+    15,
+    18,
+    19
+  ],
+  "max_views": 5,
+  "dpi": 144,
+  "network_requests": 0,
+  "explicit_text_extractions": 0,
+  "OCR": 0,
+  "previous_E752_scope_unchanged": true,
+  "P1": "PENDING",
+  "P2": "PENDING",
+  "P3": "PENDING",
+  "bindings": {
+    "experiments/E766_MENTZ_TABLE_CONTEXT_READING_PROTOCOL.md": "84aade81b63a0e0a3d14fa0ab46cde4076d087e5239aeebdb12b1534ce89f01e",
+    "tools/register_E766.py": "276affd1b41ced80f93c587d6797d1933926aa0c2b12c77b83526641f6f1d484",
+    "data/raw/external_methods/E752/source_entity.bin": "9ea09b12e0c0e0683698f8703a4bc7de793bd0df7ccead0c009f7f170cde7ef7",
+    "data/metadata/E752_exposure_log.json": "409d32177a11f93f4fb747ea3b960aa3f456d2b8d71ca59801f9742e87ffe51d",
+    "results/E752/v1/independent_audit.json": "ed3bdcb5e4c583e2b175650323458b90f74f29f6e077799bc58b7b77082d8c99",
+    "reports/E752_POSITIONAL_SHORTHAND_PAGE_REPORT.md": "345fdc87d6ad35bc66f038c5b49a0624b2a17848bb8559edfd7dbc7df95f92f4",
+    "reports/E756_JOHNEN_HISTORICAL_RULE_READING_REPORT.md": "cfc147771d906d66e08930be2341ca7fd9a8decc51191329844b543d859a4675",
+    "reports/LR125_LITERAL_ARCHIVE_ITEM_INVENTORY_REPORT.md": "c2d26431c45e769010f3dd66a65510db262d6002363bf13af4fc7d8921aac6cd",
+    "results/LR125/v1/independent_audit.json": "28c72dc910ef09223aea47add75e23a6f855bf7a7bab53bac3f2a2282215de2c",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "utc": "2026-10-20T01:30:17.000425+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 30,
+  "cases": [
+    "hand_all_four_agree_no_indexabsence",
+    "hand_one_absent_not_changed_byte_claim",
+    "producer_identity_disagreement",
+    "reference_identity_disagreement",
+    "producer_flag_issue",
+    "producer_flag_inventory_match",
+    "reference_agreement_flag",
+    "alias_multiplicity_and_original_nonselected_ordinals",
+    "retained_provenance_command",
+    "retained_provenance_argv",
+    "retained_provenance_args",
+    "retained_provenance_executable",
+    "retained_provenance_stack",
+    "retained_provenance_traceback",
+    "retained_provenance_callsite",
+    "retained_provenance_stage",
+    "no_denials_not_positive_unknown_prediction",
+    "malformed_or_outside_lexical_path_17",
+    "malformed_or_outside_lexical_path_18",
+    "malformed_or_outside_lexical_path_19",
+    "malformed_or_outside_lexical_path_20",
+    "malformed_or_outside_lexical_path_21",
+    "reference_module_refused",
+    "reference_path_refused",
+    "missing_reference_refused",
+    "duplicate_index_refused",
+    "actual_owned_synthetic_pair_False",
+    "actual_owned_synthetic_pair_True",
+    "summary_complete_bounded",
+    "summary_overcap_refuses"
+  ],
+  "staged_failures": [
+    {
+      "variant": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "variant": "corrupt_receipt",
+      "rejected": true
+    }
+  ],
+  "reused_E865_reader5_process3_gate10_not_fresh": true,
+  "reused_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc"
+  },
+  "both_analyzers_run_with_open_stat_resolve_readlink_forbidden": true,
+  "no_actual_E877_ledger_or_referenced_payloads_or_target_imports": true,
+  "all_owned_children_ended": true
+}

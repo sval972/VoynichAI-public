@@ -1,0 +1,121 @@
+{
+  "frozen_utc": "2026-10-08T23:03:14.143749+00:00",
+  "bindings": {
+    "tools/register_E365_source_holes.py": "8db5f6076a92a5c57a9ccfac2ccbafa79a82cb7ff0b7b2f648e8f1c449d44b6c",
+    "tools/E365_component_hole_records.py": "57a6c4ac13edd7f118c9825a16cc682395c6226d5e577f87878ca1c28f80036f",
+    "tests/test_E365_component_hole_records.py": "845cd254ccf227bb405831685a822765a8ede5ece167f86714b3b0adfa916e09",
+    "tools/run_E365_source_holes.py": "6837598dc40da94aab5484a53c2138220f581a2f8bce5164fa17c8ea48930cc1",
+    "tools/verify_E365_source_holes.py": "c0a1e4751248ec76868a189df219f0853c39fdffee48365fcdbc82d70fb81dce",
+    "results/E358/v1/ownership_t100_c8.json": "858151ff7a943f69211f05405263afaa459fa5eccd148721c72d32ac980e1577",
+    "results/E358/v1/ownership_t100_c4.json": "d46ea82ab38ea09e26bb5649ea384a22ab227827cbc225e3e77b64805ae851ac",
+    "results/E358/v1/ownership_t130_c8.json": "51aef31b7bf1a6f52d85ffd02a3d8d25c512a7eb7f2a9ea1a4fcc7bacacf3989",
+    "results/E358/v1/ownership_t130_c4.json": "4dbb5c3c467464825aa146045d131df45b2390341a44fa7f16616f2eb5c65200",
+    "results/E358/v1/ownership_t160_c8.json": "01239c315f888333f2a60ac78b69a95b39cc64d31779a54ce5a5cd92a0d19563",
+    "results/E358/v1/ownership_t160_c4.json": "9b5bb9e01505ae9be10738b0503f646af15bf0a71a3eef1ecc8e02aa632e3055",
+    "data/metadata/E358_preregistration.json": "50a392b361412d3cb84957fbe3f0f48cd16fd0c6b46b9b0b84c8882d0b58e4e7",
+    "data/metadata/E361_preregistration.json": "2ae9346cfd2770a02cc6d80cc21614e98a28e9cdf6b1e6d1450b5fd3a136df5c",
+    "data/metadata/E361_physical_observations_v1.json": "283bc7a4e02ae677659fe788c5de071930056c564a5a2a3e89e30c5b8d7aad6c",
+    "data/metadata/E361_physical_observation_freeze.json": "349f033d037d7a0fc5bf475e15032845cb2d535bb3a637f468b3e4a3eb6f80c3",
+    "data/metadata/E364_preregistration.json": "0aaeeb1e8c5c533eb01b2f70f9523aad419ae6b0ab308097e176b7b0bbc60a6d",
+    "results/E364/qualification_v1/validation.json": "9f7afe079cb196fda8fe2e3050e687860e25e00573b22b129865a12f7ebe183a",
+    "tools/E364_digital_holes.py": "40573a7c850b63e99da328ddb02f4bd82fcc5dbbebb0f856d620720c47c63c77",
+    "tools/E364_independent_holes.py": "559d24f8182631b65dc08041c39f3f4aaa9fddc99b6201f6d79fa6b31292605a",
+    "tools/E357_ink_components.py": "b5ac5b3e61c617e9ac4b2192f15a8d6b6ff18a4f3d0a6ebb17b15edb9afe50e2",
+    "tools/E357_independent_run_components.py": "64f0e4ed7c8a034364d5781c01ca69b957460748002e2f6eb4ee3d5ccf6007dd",
+    "data/metadata/LR038_original_alphabet_observations_v1.json": "9d59221128bd33b2a019809e5089b85573522dec8efd3cb7641380334ce568b0",
+    "literature/raw/LR039/image_pageplate.jpg": "0eb470b533af766496811df45a56a80bc85fbfce5ef8f5daaf21a40176de00cf",
+    "experiments/E365_known_source_loop_application_protocol.md": "1303f994a2beef887dfc1261b9dc5090b2c5e2572220dcd81067d6680cbc9b1f"
+  },
+  "printed_records": [
+    {
+      "threshold": 100,
+      "connectivity": 8,
+      "source": "results/E358/v1/ownership_t100_c8.json"
+    },
+    {
+      "threshold": 100,
+      "connectivity": 4,
+      "source": "results/E358/v1/ownership_t100_c4.json"
+    },
+    {
+      "threshold": 130,
+      "connectivity": 8,
+      "source": "results/E358/v1/ownership_t130_c8.json"
+    },
+    {
+      "threshold": 130,
+      "connectivity": 4,
+      "source": "results/E358/v1/ownership_t130_c4.json"
+    },
+    {
+      "threshold": 160,
+      "connectivity": 8,
+      "source": "results/E358/v1/ownership_t160_c8.json"
+    },
+    {
+      "threshold": 160,
+      "connectivity": 4,
+      "source": "results/E358/v1/ownership_t160_c4.json"
+    }
+  ],
+  "printed_band_size": [
+    1249,
+    88
+  ],
+  "printed_labels": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "x",
+    "y",
+    "z"
+  ],
+  "vowel_labels": [
+    "a",
+    "e",
+    "i",
+    "o",
+    "u"
+  ],
+  "word_source": "literature/raw/LR039/image_pageplate.jpg",
+  "word_box": [
+    1258,
+    382,
+    1380,
+    436
+  ],
+  "thresholds": [
+    100,
+    130,
+    160
+  ],
+  "connectivities": [
+    8,
+    4
+  ],
+  "min_area": 12,
+  "primary_connectivity": 8,
+  "primary_word_mask": "ALL_INK",
+  "fixtures": 6,
+  "math_seconds_cap": 300,
+  "no_new_source_view_or_native_data": true,
+  "already_primed_known_source_word": true,
+  "not_letter_count_truth": true
+}

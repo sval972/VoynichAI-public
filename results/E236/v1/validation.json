@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "verifier_sha256": "cd0ad9658833ae6d2f11a8ee153e68fa901f9faf7c6f157deb4b14303f618359",
+  "fixtures": 98,
+  "source_book_keys_requests_random_starts_reconstruction_exact": true,
+  "shared_qualified_full_alternating_proposal_replay": 256,
+  "independent_literal_context_trajectory_points": 4069,
+  "independent_literal_conditional_final_neighbors": 64768,
+  "independent_renamed_book_sparse_full_neighbors": 506,
+  "zero_E233_entire_rescaled_trial_and_selection_exact": 128,
+  "independent_endpoint_selection_metrics_gates": true,
+  "prior_unique_hash_checks": 27372,
+  "seconds": 2253.761880799997
+}

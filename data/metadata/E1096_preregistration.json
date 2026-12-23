@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-23T17:28:49.803003+00:00",
+  "before_implementation_or_owned_execution": true,
+  "forecast": true,
+  "source_free": true,
+  "no_E1095_or_denied_runtime_retry": true,
+  "bindings": {
+    "tools/register_E1096_OP.py": "5503412ce8811a7ee97bc07857b87a62605fcd5d7d0526804c4337f1420dd9f6",
+    "experiments/E1096_STAGE_SPECIFIC_RUNTIME_REGRESSION_PROTOCOL.md": "1134ba6a809aa938a6e3adc94cd8b04dfffda5244d76ca21198ba0a61f681024",
+    "data/metadata/E1096_input_spec.json": "8b22d0813054ecb80a69e037d7927441657d03fd31ec05d15325d460e3be70ce",
+    "reports/RESEARCH_DECISION_AFTER_E1095.md": "f659e0e5bcb1fd672388ea5e8a13b2bbcbef4dbe3699fbf5ef317cf79840df25",
+    "data/metadata/E1084_owned_network_preflight_manifest.json": "9330e74f274e06ed9c50c68876878a2a2d354be41b4bb0e34787aa8402e7c30b",
+    "tools/E1067_io.py": "49f4b66259ab990bc34fe9d38d5c03de64e8050c75e4e7343a1ed708bac33150",
+    "tools/E1084_io.py": "dea650fcc6488475c78ac50dc445b9f19a453d8a7349afe727450c6ba996b059",
+    "tools/E1047_lifecycle.py": "60111e084b3948f444e24043bd664740e04997785eecce496a34127dc976b7b7",
+    "tools/E1039_lifecycle.py": "beb931c6346c168b40bf10a9176ac0cf59e3e158e9cef9f845fea9a827cba663",
+    "tools/E1095_technical_preservation.py": "a42d6aee224b961f55f9d73c07afd35e1d11de6a0288eecb116b6f9ab6c7e126",
+    "data/metadata/E1095_pre_source_gate_stop.json": "2604e6aff1c53bbf09a497719fc863bb45e5077a41f4b590e2b5058d743848f3",
+    "results/E1095/report_artifact_manifest.json": "39fc85a729b95bb96197de52aac97121dd88938985c8d960b08dd4de71c8b9b2",
+    "logs/resume_20261023_checkpoint308_E1095_technical_extension.json": "1799286ec5b9be50c5caf8324cf07745bfb662e266a482c185b8bf0f9360b6bd",
+    "tools/console_ascii_bytes_v1.py": "7976e0610222f92ef5eb9e471c5bce499ad94913241ad22872a7ba448cd1745d"
+  }
+}

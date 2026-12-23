@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-10-05T01:48:22.111207+00:00",
+  "protocol": "experiments/E291_matched_sample_spelling_proposals_protocol.md",
+  "sha256": "f13e2aed31de033715db076a723a6f5580cd138a9f56cf1d6eb2bfd0124b2813",
+  "code": {
+    "tools/E291_control_spec.py": "4a197385510efa8e4dcd5e0de6da6a9c3ecf9fb373c084a2a1fa907ade555b82",
+    "tests/test_E291_rule_inventory.py": "03745fc3078724e5f37e220f28322c113a2c347585cf559fa98f3cd7141c4bdc",
+    "tools/run_E291_matched_sample_proposals.py": "d4259c390619d1ff8ac60f48d4001ac7a4cd5af49153c8e0e3c5c82dc34a9925",
+    "tools/register_E291_matched_sample_proposals.py": "dc346020ca5a2f36012e087cf6ff22afebe27fc39b362c09069ab256fcb0f2ff"
+  },
+  "inputs": {
+    "src/statistics/sparse_rule_expansion_counts.py": "1ffcc8bd19498a745898802dcc369b828c615bced8729830f548241c2390d083",
+    "src/statistics/sparse_spelling_rule_channel.py": "bb19adf22eb3cb2d818f4c89f78a5e8cb9fd04c8dea0cf15c72fdedda796f28c",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "results/E280/v1/fold_lexicons.jsonl.gz": "832799ad8444a14261f653dd404a05752cf656e841d3b5894e023aef64a0ec75",
+    "results/E280/v1/candidate_rows.jsonl.gz": "0b5093afae28a3e641f6afcda1be69077c16ba3c2bb899fbf27f07989d6da250",
+    "results/E290/v1/candidate_rows.jsonl.gz": "4e545a46a67dc77cc89a351748fc916f814b2a313fda5ed5a58a024194d12dbf",
+    "results/E290/report_artifact_manifest.json": "618809e255121d7149758ef8f94992c606537c4a95f0bba6758b01732adbf63c",
+    "results/E288/report_artifact_manifest.json": "445dd7d0687af7431f80e5299ac4c7a51fb3537b27a6c80670f470c896f87de6",
+    "results/E267/v1/fold_models.jsonl.gz": "8639138f25a5857b6156c5cc3ed2e15a51e128386226f26dcb5bb6f706cbb4c1",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "before_matched_proposal_outcomes": true,
+  "TOP1_unit_total_threshold": 0.1,
+  "TOP3_additional_spelling_threshold": 0.1,
+  "maximum_rules_per_unit": 3,
+  "no_fitting_or_annotation_selected_rules": true
+}

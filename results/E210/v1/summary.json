@@ -1,0 +1,21 @@
+{
+  "predicates": {
+    "constant_F2_100_above_white_null": true,
+    "mixed_F2_100_below_white_null": true,
+    "full32_white_variance_all1000": true,
+    "all_books_covariance_zero_lags5through40": true,
+    "same_IIDtwo_letter_source_retained": true,
+    "first_two_asymptotic_slopes_differ": true
+  },
+  "fixture_tests": 12,
+  "books": 3,
+  "covariance_rows": 123,
+  "exact_variance_rows": 3000,
+  "simulation_cells": 105,
+  "generated_source_arrays": 10,
+  "letters_per_source": 50000,
+  "overlapping_windows_not_independent_trials": true,
+  "no_native_corpus_or_heldout": true,
+  "constant_amplitude_not_exponent_change": true,
+  "seconds": 2.1074068999951123
+}

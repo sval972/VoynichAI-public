@@ -1,0 +1,13 @@
+"""Preserve first metadata preparation and bind correct nested direction lookup."""
+from pathlib import Path
+from datetime import datetime,timezone
+import sys,shutil
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+from tools.research_checkpoint_helpers import registration_commit
+verify_bindings(load('data/metadata/E616_preregistration.json')['bindings']);g=load('logs/storage_resume_2026_10_03/E616_NATIVE_QUERY_PREPARATION_guard.json');assert g['worker_returncode']==1 and not g['storage_events'] and g['stop_reason'] is None;assert "KeyError: 'direction'" in Path('logs/storage_resume_2026_10_03/E616_NATIVE_QUERY_PREPARATION.log').read_text(encoding='utf8');assert not Path('data/metadata/E616_input_freeze.json').exists();new=[];originals={}
+for old,dest in [('tools/prepare_E616_native_query_keys.py','tools/prepare_E616_native_query_keys_v2.py'),('tools/run_E616_native_query_keys.py','tools/run_E616_native_query_keys_v2.py'),('tools/verify_E616_native_query_keys.py','tools/verify_E616_native_query_keys_v2.py')]:
+    text=Path(old).read_text(encoding='utf8');fixed=text.replace("m['source_cell']['direction']","m['source_cell']['source_cell']['direction']").replace("'E616_NATIVE_QUERY_PREPARATION'","'E616_NATIVE_QUERY_PREPARATION_V2'");assert text!=fixed;path=Path(dest);assert not path.exists();path.write_text(fixed,encoding='utf8');originals[old]=sha(old);new.append(dest)
+source=Path('results/E616/v1').resolve();target=Path('results/E616/failed_preparation_v1').resolve();assert source.is_relative_to(Path.cwd().resolve()) and target.is_relative_to(Path.cwd().resolve()) and not target.exists() and sorted(x.name for x in source.iterdir())==['fixtures.stderr.txt'];shutil.move(source,target)
+paths=new+['tools/amend_E616_direction_metadata_v2.py','results/E616/failed_preparation_v1/fixtures.stderr.txt','logs/storage_resume_2026_10_03/E616_NATIVE_QUERY_PREPARATION.log','logs/storage_resume_2026_10_03/E616_NATIVE_QUERY_PREPARATION_guard.json'];m=Path('data/metadata/E616_direction_metadata_amendment_v2.json');assert not m.exists();dump(m,dict(created_utc=datetime.now(timezone.utc).isoformat(),reason='E610 source_cell retains full original cell; direction is nested one level below it',before_native_enumeration=True,original_sources_unchanged=originals,bindings={x:sha(x) for x in paths},scientific_equations_model_bounds_and_rendering_rule_unchanged=True,no_native_preparation_output_existed=True));registration_commit('E616V2',paths+[m.as_posix()],'Preserve E616 metadata failure and bind nested source direction lookup')

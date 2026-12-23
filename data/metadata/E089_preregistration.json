@@ -1,0 +1,19 @@
+{
+  "experiment": "E089",
+  "frozen_utc": "2026-09-28T03:45:17.027980+00:00",
+  "protocol": "experiments/E089_breadth_overlap_protocol_v1.md",
+  "sha256": "5d27b9bd1f1dbd95f93d129ab20242107d645d6ccca533409ae1cc7033d109d3",
+  "inputs": {
+    "results/E088/report_artifact_manifest.json": "1794d9d88367a9640d2727b21249ba35869dfa622f6098761de1e3a2b2ff47e3",
+    "src/statistics/domain_transfer.py": "c9978222a5e4b44ff8dd7ed6831afdd91af9eec3576a63230eda3426c05941e4",
+    "src/models/known_key_context.py": "3bce7848ff200b66aea377304c21bf1ff8ea0ec1aa3e97f290f2d45f62b3ca62",
+    "tools/run_domain_transfer.py": "1adde3ab38658ec039085428e55f7f282488b6d91ffe496699edfd08b4706d8d",
+    "results/E088/v1/frozen.json": "8fffde304f651a5ef28a26ffbea84af7799b1bd3a50f39b6e07c80945d27dd3c",
+    "results/E087/v1/LA/paragraph_spans.jsonl.gz": "a3e1faade917b2b7037bfdce5e8f17b49daa8b5aca14fe1c47b8160d9f04f203",
+    "results/E087/v1/EN/paragraph_spans.jsonl.gz": "db537b0033dd2c04eabde24e96886e4ed6885740c2a561f04ceb0266785f727f",
+    "results/E088/v1/query_LA.jsonl.gz": "2f2c972e0fa7bbd2bc8740f2304fb1395c5c4fc27724aca25d351a6e65da2199",
+    "results/E088/v1/query_EN.jsonl.gz": "42775642d2d75dd44104d51d49f8c85e3c435ad5a178ddb9df2db73ca001b7eb"
+  },
+  "prior_unique_hashes": 4370,
+  "main_holdout_used": false
+}

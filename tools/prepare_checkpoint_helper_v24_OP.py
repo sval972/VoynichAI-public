@@ -1,0 +1,7 @@
+from pathlib import Path
+import sys,ast
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import write,sha,now
+old='tools/checkpoint_next_closed_scope_OP_v23.py';h=sha(old);s=(R/old).read_text().replace('from tools.checkpoint_selected_scopes_target1_v36_stream import run','from tools.checkpoint_selected_scopes_target1_v37_stream import run')
+needle="scope=sys.argv[1];number=int(sys.argv[2]);remaining=int(sys.argv[3])";assert needle in s;s=s.replace(needle,"q=read('data/metadata/E1032_no_body_checkpoint_qualification.json');assert q['status']=='PASS'\nfrom tools.project_stream_hash_OP import sha\nassert sha('tools/checkpoint_selected_scopes_target1_v37_stream.py')==q['helper_SHA256']\ng=read('logs/storage_resume_2026_10_03/OP_E1032_no_body_checkpoint_qualification_v1_guard.json');assert g['worker_returncode']==0 and not g['stop_reason'] and not g['storage_events']\n"+needle)
+ast.parse(s);new='tools/checkpoint_next_closed_scope_OP_v24.py';(R/new).open('x',encoding='utf8',newline='\n').write(s);assert sha(old)==h;write('data/metadata/E1032_checkpoint_helper_preparation.json',dict(utc=now(),prior_helper_unchanged_SHA256=h,new_helper_SHA256=sha(new),qualified_no_body_extension_SHA256=sha('tools/checkpoint_selected_scopes_target1_v37_stream.py'),qualification_SHA256=sha('data/metadata/E1032_no_body_checkpoint_qualification.json'),no_scientific_result_or_original_seal_change=True));print('Checkpoint wrapperv24 uses qualified immutable no-body extensionv37; older helpers unchanged.')

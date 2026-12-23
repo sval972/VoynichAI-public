@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('tools/document_biblia_policy_v2.py');s=p.read_text(encoding='utf-8-sig').replace("out=root/'results/E099/v1'","out=root/'results/E099/v2'").replace("a=t.index(s);anchors.append", "s=s.replace('\\n','\\r\\n');a=t.index(s);anchors.append").replace("registration_deviation=False,notes=[", "registration_deviation=False,notes=['Initial documentary builder failed matching LF anchors to CRLF derivatives; partial v1 and original builder retained. V2 uses exact CRLF anchors. No source or scientific result changed.',")
+p.write_text(s,encoding='utf-8')
+Path('results/E099/v1/failure.txt').write_text('Document builder failed at exact substring matching: ValueError substring not found. Windows write_text produced CRLF while supplied anchors used LF. Partial discovery only; no policy output. See v2 correction.\n',encoding='utf-8')

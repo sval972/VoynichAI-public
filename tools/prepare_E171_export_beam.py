@@ -1,0 +1,2 @@
+from pathlib import Path
+s=Path('src/imaging/ctc_prefix_beam.py').read_text(encoding='utf-8-sig').replace('def prefix_beam(', 'def prefix_beam_export32(').replace('<=30','<=32').replace('C1..30','C1..32');s=s.replace('"""Bounded CTC prefix beam with explicit pruning and lower-bound path masses."""','"""Distinct <=32class prefix contract; unchanged recursion/pruned path lower bounds."""');Path('src/imaging/export_prefix_beam32.py').write_text(s,encoding='utf-8')

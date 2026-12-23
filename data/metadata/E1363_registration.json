@@ -1,0 +1,22 @@
+{
+  "bindings": {
+    "data/metadata/E1361_exposure_and_closure.json": "ed4e8037a17d5d0d99c08cb693828ad36a58bc4aaa360a901f9794fe885642ca",
+    "experiments/E1363_ENDPOINT_FIXED_EXTENT_PROTOCOL.md": "ba51517e783d436515bebe919a5b36a22da269f47f45d0c1c6c54d813bf9c1aa",
+    "tools/E1361.py": "5246db34dabbcb196e2ece91d9b3a9311623b0450ff1ff417a84358d3dbe9da8",
+    "tools/E1362.py": "002df04e72e495dd3b169da0eec84e93421305646ab6e73a8538c80bdc85ee5b",
+    "tools/E1363.py": "cd7f66eac88234b346b41510dca72f0472461088f66c07e445bb0202c767a4a1"
+  },
+  "lane": "adaptive derived TRAIN endpoint-conditioned extent",
+  "passes_per_phase": 1,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1361/auditor.json.gz": "093aa8f8383398bcc6c3cbf7a78f930a8304cf499167b2d32d683bf542d71e90"
+    },
+    "producer": {
+      "results/E1361/producer.json.gz": "e861526991854aef5df1e165cc6be5f9bc84f9fa195c26cd8d9254c40a9847ad"
+    }
+  },
+  "study": "E1363",
+  "wall_seconds_per_phase": 60
+}

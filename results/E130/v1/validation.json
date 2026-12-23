@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T03:56:09.018396+00:00",
+  "verifier_sha256": "5ca3d8d164927fc3dcf372049a98cc21b6fe5d4feb34e0f986a1f425cb0c5a6c",
+  "independent_scorer_sha256": "9bc747df366de60b71d20bf16b378590210afa12532d2e8681633195f364812e",
+  "source_paragraphs_replayed": 817,
+  "source_chunks_replayed": 98130,
+  "pool_windows": {
+    "INCLUSIVE": 24160,
+    "UNMARKED_PARAGRAPHS": 4149
+  },
+  "frozen_models_verified": 32,
+  "target_predictions_verified": 24576,
+  "rational_probabilities_verified": 73728,
+  "tests": 34,
+  "prior_unique_hash_checks": 7561,
+  "native_final_test_used": false,
+  "Arabic_book2_now_exposed": true
+}

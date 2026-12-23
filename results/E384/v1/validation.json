@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "claims": 936,
+  "inherited_claims": 746,
+  "new_claims": 190,
+  "figure_values": 28,
+  "numeric_display_checks": 276,
+  "local_link_checks": 948,
+  "inherited_definitions_and_old_editions_unchanged": true,
+  "all_new_negative_unknown_gates_preserved": true,
+  "original_fixture_version_gap_not_repaired": true,
+  "prior_fresh_defined_archive_audit": "E383",
+  "no_second_global_byte_scan_claim": true,
+  "no_new_corpus_analysis": true,
+  "not_external_replication_or_peer_review": true,
+  "plain_language_complete": true,
+  "seconds": 1.3646504000062123
+}

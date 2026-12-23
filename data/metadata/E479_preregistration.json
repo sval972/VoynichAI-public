@@ -1,0 +1,400 @@
+{
+  "frozen_utc": "2026-10-13T00:50:15.660129+00:00",
+  "bindings": {
+    "experiments/E479_INTERNAL_METHODS_V08_PROTOCOL.md": "8aac22f6482539b5e4df45237a90f159fd1c47ece04f7bfce13c64d58323fdc9",
+    "tools/register_E479_paper.py": "55d5746eddd6e9cc0bfb9551973a2c14148d2f2c1045d3e1bc0abd007052304d",
+    "tools/build_E479_paper.py": "65102b3dc4ad93031d7e02bca66fe0a3ecafc55a51dc749f90ea881514a62b75",
+    "tools/verify_E479_paper.py": "8f453d7a98a23c7aa270662c4f0516d9eedf86aef50f4bcf64b9af8898f648eb",
+    "tools/freeze_E479_build.py": "29007bdf9e1510b8e5a5790a2015388a1f06dd874b7e5737d7a5729c75dac720",
+    "tools/record_E479_figure_review.py": "024a61ec3c1bd2ec7aae9d4cdcfe2c0467f67c3bc53db6dea354b7c715b88718",
+    "results/E384/v1/claims.json": "413b50c270626447029a9aa5749d20ed3f66b7d5ed3c71b52a083d28e448a4d0",
+    "papers/component_cipher_controls/v0.7/manuscript.md": "1b968aee62c817cd70ec09f08cef4fd8311b2b0814f7c8936eff69fb0a6f9f87",
+    "papers/component_cipher_controls/v0.7/claim_table.md": "14061e8d207114e883945d5d49c01fe995cae8e67a5c5e3e264926bf01203f7f",
+    "reports/LR053_WEAK_ANNOTATION_PROVENANCE_NOTE.md": "1b9842cb0532ebbb8aae5d3e3e0d4cc36e9955ed1ff6ca6460b08b31e5639bd4",
+    "reports/E475_KNOWN_TEXT_UNIT_EXPANSION_INFERENCE_REPORT_v2.md": "894aa6894c0d98169398dddac6f51572de70d18bb25c4ece42476587661737f4",
+    "data/metadata/E475_preregistration.json": "0baeb1b1f887d732a45fa8e3482abe4cb7558683207f6932044aa3cc35753cfd",
+    "data/metadata/E476_preregistration.json": "8326af31936894a858d167c7d603ddbc8d40d90fc0c20a74360a5e77b6c534b4",
+    "experiments/E468_REFERENCE_COMPLEX_UNIT_CONTROLS_PROTOCOL.md": "f4957cc277a1a31ab4f1bbf7d397005d076ad27ac51e51cd9cf5b1885936ece9",
+    "reports/E478_NATIVE_WEAK_LABEL_TRANSFER_CANARY_REPORT.md": "861c6edd512283e2e190bddbb80bf6fd83411846961cfaea08d9f8cbf3f7681f",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E473/v1/summary.json": "07d75adb31a05fd7b051355a751646c30b53b522dc625bda5f017a27201f3ff0",
+    "results/E474/v1/independent_affix_audit.json": "0183f7e79bf057c2ef6afbd44d02d65c540f679b9c479076c087ba53276962ad",
+    "results/E474/v1/summary.json": "aded3a55daa7cb05c4461e70e58d3827c3def4bb30337497c6494eb5bb1bbbd4",
+    "results/E475/v1/independent_inference_audit.json": "9b636d9fb4616926f67d250a75c254e5d03ff434f4c89b3f53953defa6247639",
+    "results/E475/v1/summary.json": "5297a3cd30076e963fcbb93e24895c0492f2b6532674e66969b4bc3fa88e2435",
+    "results/E476/v1/independent_prediction_audit.json": "168ba1df1fa104a6b7efd0d5f0fdc603108e0860c1d1166509b5ffa8ea67f04b",
+    "results/E476/v1/summary.json": "f249605170baca79b12187f8e49bcfaea4caf19b21e7533178c39dc1b83a4dca",
+    "results/E477/v1/summary.json": "0203d84dd00f3fb7ad889b954208861e7513880e1b77aa7b799f8707cd840a20",
+    "results/E478/v1/canary_summary.json": "93047a1e3d5d54fd2762f8fd2ccd6a44feb06512f589910d2fe006098da065ad",
+    "results/E478/v1/endpoint_metrics.json": "3d8da53623d91808802442d3714bdf3ca36cc66bddaefdc4d6d083830ea1fd8b",
+    "results/E478/v1/independent_canary_audit.json": "5314b0df135bd8658bafaa71e723dc6da548dec1eb62f68c937aff0c57e60b3c"
+  },
+  "claims": [
+    {
+      "id": "C937",
+      "source": "results/E475/v1/summary.json",
+      "path": [
+        "systems"
+      ],
+      "operation": "value",
+      "expected": 12,
+      "description": "Known-source document/view systems"
+    },
+    {
+      "id": "C938",
+      "source": "results/E475/v1/summary.json",
+      "path": [
+        "cases"
+      ],
+      "operation": "value",
+      "expected": 36,
+      "description": "Correct, rotated and missing-expansion cases"
+    },
+    {
+      "id": "C939",
+      "source": "results/E475/v1/summary.json",
+      "path": [
+        "complete"
+      ],
+      "operation": "value",
+      "expected": 25,
+      "description": "Complete key searches"
+    },
+    {
+      "id": "C940",
+      "source": "results/E475/v1/summary.json",
+      "path": [
+        "censored"
+      ],
+      "operation": "value",
+      "expected": 11,
+      "description": "Censored key searches"
+    },
+    {
+      "id": "C941",
+      "source": "results/E475/v1/summary.json",
+      "path": [
+        "true_key_returned_correct"
+      ],
+      "operation": "value",
+      "expected": 6,
+      "description": "Correct systems whose returned list contains truth"
+    },
+    {
+      "id": "C942",
+      "source": "results/E475/v1/summary.json",
+      "path": [
+        "complete_unique_correct"
+      ],
+      "operation": "value",
+      "expected": 4,
+      "description": "Complete unique correct systems"
+    },
+    {
+      "id": "C943",
+      "source": "results/E475/v1/summary.json",
+      "path": [
+        "wrong_crib_complete_unique"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "Unique wrong keys in this rotated-crib corpus batch"
+    },
+    {
+      "id": "C944",
+      "source": "results/E475/v1/summary.json",
+      "path": [
+        "missing_true_complete_unique"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "Unique keys in this missing-expansion batch"
+    },
+    {
+      "id": "C945",
+      "source": "results/E476/v1/summary.json",
+      "path": [
+        "total_queries"
+      ],
+      "operation": "value",
+      "expected": 9807,
+      "description": "All eligible TRAIN continuation word/view queries"
+    },
+    {
+      "id": "C946",
+      "source": "results/E476/v1/summary.json",
+      "path": [
+        "classifications",
+        "UNSEEN_UNIT_ABSTAIN"
+      ],
+      "operation": "value",
+      "expected": 7673,
+      "description": "Unseen-unit abstentions"
+    },
+    {
+      "id": "C947",
+      "source": "results/E476/v1/summary.json",
+      "path": [
+        "classifications",
+        "MODEL_UNIQUE_READING"
+      ],
+      "operation": "value",
+      "expected": 1351,
+      "description": "Complete model-unique readings"
+    },
+    {
+      "id": "C948",
+      "source": "results/E476/v1/summary.json",
+      "path": [
+        "classifications",
+        "AMBIGUOUS_PROVED_BY_CANDIDATES"
+      ],
+      "operation": "value",
+      "expected": 101,
+      "description": "Proved ambiguous readings"
+    },
+    {
+      "id": "C949",
+      "source": "results/E476/v1/summary.json",
+      "path": [
+        "classifications",
+        "UNKNOWN_NO_RETURNED_KEYS"
+      ],
+      "operation": "value",
+      "expected": 162,
+      "description": "Covered words with censored zero returned keys"
+    },
+    {
+      "id": "C950",
+      "source": "results/E476/v1/summary.json",
+      "path": [
+        "classifications",
+        "PARTIAL_LIST_UNANIMITY_UNCERTIFIED"
+      ],
+      "operation": "value",
+      "expected": 520,
+      "description": "Uncertified partial-list unanimous readings"
+    },
+    {
+      "id": "C951",
+      "source": "results/E476/v1/summary.json",
+      "path": [
+        "partial_unanimity_wrong"
+      ],
+      "operation": "value",
+      "expected": 53,
+      "description": "Wrong partial-list unanimous readings"
+    },
+    {
+      "id": "C952",
+      "source": "results/E476/v1/summary.json",
+      "path": [
+        "complete_unique_correct"
+      ],
+      "operation": "value",
+      "expected": 1351,
+      "description": "Correct complete model-unique readings"
+    },
+    {
+      "id": "C953",
+      "source": "results/E476/v1/summary.json",
+      "path": [
+        "wrong_target_unique_hits"
+      ],
+      "operation": "value",
+      "expected": 2,
+      "description": "Cyclic wrong-target hits, retaining identical-word coincidences"
+    },
+    {
+      "id": "C954",
+      "source": "results/E476/v1/independent_prediction_audit.json",
+      "path": [
+        "direct_key_word_reconstructions"
+      ],
+      "operation": "value",
+      "expected": 80214,
+      "description": "Direct prediction reconstructions"
+    },
+    {
+      "id": "C955",
+      "source": "results/E475/v1/independent_inference_audit.json",
+      "path": [
+        "independently_replayed_search_nodes"
+      ],
+      "operation": "value",
+      "expected": 275097,
+      "description": "Independently replayed search nodes"
+    },
+    {
+      "id": "C956",
+      "source": "results/E475/v1/independent_inference_audit.json",
+      "path": [
+        "returned_keys_directly_validated"
+      ],
+      "operation": "value",
+      "expected": 956,
+      "description": "Returned keys directly checked"
+    },
+    {
+      "id": "C957",
+      "source": "results/E474/v1/summary.json",
+      "path": [
+        "complete_minimum"
+      ],
+      "operation": "value",
+      "expected": 93,
+      "description": "Fixed panel-affix shared-value minimum"
+    },
+    {
+      "id": "C958",
+      "source": "results/E474/v1/independent_affix_audit.json",
+      "path": [
+        "combinations_enumerated"
+      ],
+      "operation": "value",
+      "expected": 8,
+      "description": "Independent complete affix combinations"
+    },
+    {
+      "id": "C959",
+      "source": "results/E473/v1/summary.json",
+      "path": [
+        "available_vector_tokens"
+      ],
+      "operation": "value",
+      "expected": 47,
+      "description": "Available proposed vector labels"
+    },
+    {
+      "id": "C960",
+      "source": "results/E473/v1/summary.json",
+      "path": [
+        "exact_nonempty_agreements"
+      ],
+      "operation": "value",
+      "expected": 19,
+      "description": "Source-internal duplicate label agreements"
+    },
+    {
+      "id": "C961",
+      "source": "results/E477/v1/summary.json",
+      "path": [
+        "accepted"
+      ],
+      "operation": "value",
+      "expected": 47,
+      "description": "Geometrically available broad image contexts"
+    },
+    {
+      "id": "C962",
+      "source": "results/E477/v1/summary.json",
+      "path": [
+        "total_sampled_pixels"
+      ],
+      "operation": "value",
+      "expected": 852390,
+      "description": "Independently sampled original-context pixels"
+    },
+    {
+      "id": "C963",
+      "source": "results/E478/v1/endpoint_metrics.json",
+      "path": [
+        "source",
+        "raw_edit_errors"
+      ],
+      "operation": "value",
+      "expected": 150,
+      "description": "Native weak-label literal edit errors"
+    },
+    {
+      "id": "C964",
+      "source": "results/E478/v1/endpoint_metrics.json",
+      "path": [
+        "source",
+        "raw_target_codepoints"
+      ],
+      "operation": "value",
+      "expected": 188,
+      "description": "Proposed native typed-character denominator"
+    },
+    {
+      "id": "C965",
+      "source": "results/E478/v1/endpoint_metrics.json",
+      "path": [
+        "source",
+        "raw_CER"
+      ],
+      "operation": "value",
+      "expected": 0.7978723404255319,
+      "description": "Weak-label agreement error ratio, not true native accuracy"
+    },
+    {
+      "id": "C966",
+      "source": "results/E478/v1/endpoint_metrics.json",
+      "path": [
+        "source",
+        "raw_exact_lines"
+      ],
+      "operation": "value",
+      "expected": 1,
+      "description": "Exact agreement with provisional full labels"
+    },
+    {
+      "id": "C967",
+      "source": "results/E478/v1/endpoint_metrics.json",
+      "path": [
+        "mismatched_source",
+        "raw_edit_errors"
+      ],
+      "operation": "value",
+      "expected": 225,
+      "description": "Fixed mismatched weak-label errors"
+    },
+    {
+      "id": "C968",
+      "source": "results/E478/v1/endpoint_metrics.json",
+      "path": [
+        "white",
+        "valid_empty_decodes"
+      ],
+      "operation": "value",
+      "expected": 47,
+      "description": "White-background empty outputs"
+    },
+    {
+      "id": "C969",
+      "source": "results/E478/v1/endpoint_metrics.json",
+      "path": [
+        "median",
+        "valid_empty_decodes"
+      ],
+      "operation": "value",
+      "expected": 47,
+      "description": "Median-background empty outputs"
+    },
+    {
+      "id": "C970",
+      "source": "results/E478/v1/canary_summary.json",
+      "path": [
+        "provisional_usefulness"
+      ],
+      "operation": "value",
+      "expected": false,
+      "description": "Native raw-context transfer usefulness gate fails"
+    },
+    {
+      "id": "C971",
+      "source": "results/E478/v1/independent_canary_audit.json",
+      "path": [
+        "cases_checked"
+      ],
+      "operation": "value",
+      "expected": 141,
+      "description": "Exactly audited native/control recognition cases"
+    }
+  ],
+  "inherited_claims": 936,
+  "retrospective_known_outcomes": true,
+  "internal_unsubmitted_unpublished": true,
+  "maximum_seconds": 300
+}

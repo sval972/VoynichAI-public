@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-28T04:42:00.798176+00:00",
+  "verifier_sha256": "e6497da9977352fb6b848e7222fadfd1ad6f9b69ba18540e333d974a303d2242",
+  "prior_unique_hash_checks": 5219,
+  "numeric_selectors": 140,
+  "new_table_rows_independently_checked": 22,
+  "tables": 6,
+  "manuscript_pdf_text_checks": 112,
+  "pdf_pages": 8,
+  "documentary_anchors": 18,
+  "new_primary_papers": 3,
+  "new_corpus_computation": false,
+  "visual_qa": "pass"
+}

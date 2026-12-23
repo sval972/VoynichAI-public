@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "report_sha256": "ea9ae585c584c5ad568d4754892caecb8ded2f0ac0d0055a388c56c57e0a8709",
+  "writer_sha256": "53abed906aee1059d78a6c42c3280e87a8080b7155191762680e4b9b4899a2f5",
+  "numeric_facts": {
+    "fixtures": 14,
+    "small_ratios": 4932,
+    "large_ratios": 24288,
+    "searches": 1644,
+    "global_failures": 0,
+    "tied_record_count": 996
+  },
+  "plain_language": true,
+  "no_large_alphabet_global_claim": true
+}

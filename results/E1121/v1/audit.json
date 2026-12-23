@@ -1,0 +1,15 @@
+{
+  "independent_audit": true,
+  "outcome": "LEXICAL_CONTRIBUTION_NOT_ESTABLISHED",
+  "line_identities": 2257,
+  "segment_weights": 2592128,
+  "cut_marginals": 99948,
+  "complete_mask_densities": 2257,
+  "bootstrap_draws": 4000,
+  "max_segment_log_difference": 1.7053025658242404e-13,
+  "max_line_bits_difference": 1.2301271112846734e-13,
+  "max_marginal_difference": 1.0014211682118912e-13,
+  "seconds": 21.8573365000193,
+  "new_raw_source": false,
+  "E1120_source_audit_reused": true
+}

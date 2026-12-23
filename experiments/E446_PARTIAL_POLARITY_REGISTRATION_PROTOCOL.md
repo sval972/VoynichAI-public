@@ -1,0 +1,9 @@
+# E446 — Source-free partial-frame and polarity qualification
+
+Registered before estimator outputs. E445 suggests a tracing-reference/folio frame gap; this experiment contains no manuscript images or values. It qualifies only a fixed inversion with an annular missing-area pattern, not the author's undocumented image processing.
+
+Use unchanged E441 SIFT/mutual-ratio/general-affine estimator, grid fit/check partition, seed and acceptance thresholds. Five deterministic cases: PCG446001/2 worlds768 square and two512-square crops. First crop origin(128,96), second(140,100). Keep radii165–235 around(255.5,255.5), invert inside and black outside. Fixed source-only inverse grayscale precedes matching. Target1 unchanged; target2 independently Pillow-warped by [[1.03,.04,-15],[-.03,.96,20]]. True crop→target maps [[1,0,128],[0,1,96]] and [[1.03,.04,133.2],[-.03,.96,111.8]]. Negative blank, unrelatedPCG446003 and64-periodicPCG446004 targets retained.
+
+K1: five new preprocessing/warp fixtures plus eight unchanged estimator fixtures pass. K2: both positives ACCEPT and maximum error at nine fixed crop probes(0,255.5,511 Cartesian product)<=2px. K3: all three negatives REFUSE. K4: all fitted arrays exactly replay; independent scalar grid/residual/determinant/quantile/truth arithmetic agrees<=1e-10. Freeze candidates before check metrics, completed outputs before audit. Joint readiness requires all gates. A failed positive is a limited method failure, not proof of no image relationship. No threshold sweep, manual view, native source, class/transcription string or protected text.
+
+CPU one thread, producer maximum300seconds, expected<2minutes; <25MB outputs/<1GB RAM. Storage guard stops on physical Disk154/NTFS140; preserve partials. No GPU, Azure, external contact or publication. Only after joint readiness may a separately registered native partial-frame test proceed. Preserve E443/E445 observations unchanged.

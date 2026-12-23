@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-15T22:54:00.825884+00:00",
+  "bindings": {
+    "experiments/E697_UNANCHORED_KNOWN_SOURCE_PROTOCOL.md": "246909c803d31c2f487487eeb7e4377ccbf00d511417318dac19a358444406e2",
+    "tools/register_E697_unanchored_transfer.py": "caf87f4872e1b3024363922a8bb1de911e0357fcfc1714c51835b8c57bfebb6e",
+    "results/E696/report_artifact_manifest.json": "0f4db1fed3d26d9328e3a904f09b878c768e47954665bff930629f86ce403a45",
+    "src/statistics/unanchored_literal_search.py": "eac3d44f198d7bcda9ad8f9a7efa65eec19d490a7dafd20e413ce8a150c4ec6e",
+    "tools/E696_independent_search.py": "3dd77f73756923314be7e9a68c9fdd4e1e661966721284c4965aa756263f92f2",
+    "results/E695/v1/MODELS/frozen_models.json": "973e8a0011e5408faad2efb4f258d3f887f0e081d9bab314d84c81a01d6691f9",
+    "results/E695/v1/MODELS/design.json": "e9f25918b30816788b5612b57432dd6fa72c77b03f2af5ce88fc0638a4c3a714",
+    "results/E651/v1/SOURCE/all_spans.jsonl.gz": "9952888047c0c3341e857beb721405cccd9ee23298cd5825184663ad7235597f",
+    "results/E653/v1/SOURCE/all_word_projection_ledger.jsonl.gz": "da1c9dafeb88f3c38f56293f0f32586e979a870b8ba3e57f9c2dcb0457981705",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862"
+  },
+  "window_starts": [
+    60000,
+    80000
+  ],
+  "word_lengths": [
+    24,
+    240
+  ],
+  "encoder_seed": 697,
+  "optimizer_seed_base": 697000,
+  "restarts": 8,
+  "steps_per_restart": 10000,
+  "queries": 4,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "stop_marker": "cache/E697_STOP_AFTER_CURRENT_QUERY",
+  "before_new_probe_parsing": true,
+  "no_key_anchors": true,
+  "alphabet_and_language_model_supplied": true,
+  "no_native_or_global_optimum_claim": true
+}

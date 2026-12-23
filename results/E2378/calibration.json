@@ -1,0 +1,310 @@
+{
+  "Egyptian/0": {
+    "panel_keys": [
+      2,
+      10,
+      2,
+      1,
+      1,
+      1
+    ],
+    "fit_keys": 1,
+    "joint_keys": 1,
+    "expected_fit_only": true,
+    "support": true
+  },
+  "Egyptian/1": {
+    "panel_keys": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      1
+    ],
+    "fit_keys": 1,
+    "joint_keys": 1,
+    "expected_fit_only": true,
+    "support": true
+  },
+  "Valens/0": {
+    "panel_keys": [
+      2,
+      10,
+      2,
+      0,
+      1,
+      1
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "Valens/1": {
+    "panel_keys": [
+      2,
+      2,
+      1,
+      0,
+      1,
+      1
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "alternative/0": {
+    "panel_keys": [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "alternative/1": {
+    "panel_keys": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "sign_shift_1/0": {
+    "panel_keys": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "sign_shift_1/1": {
+    "panel_keys": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "sign_shift_2/0": {
+    "panel_keys": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "sign_shift_2/1": {
+    "panel_keys": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "sign_shift_3/0": {
+    "panel_keys": [
+      0,
+      10,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "sign_shift_3/1": {
+    "panel_keys": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "sign_shift_4/0": {
+    "panel_keys": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "sign_shift_4/1": {
+    "panel_keys": [
+      2,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "sign_shift_5/0": {
+    "panel_keys": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "sign_shift_5/1": {
+    "panel_keys": [
+      0,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "six_each/0": {
+    "panel_keys": [
+      4,
+      24,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "six_each/1": {
+    "panel_keys": [
+      0,
+      5,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "swap_terms_2_3/0": {
+    "panel_keys": [
+      2,
+      10,
+      1,
+      1,
+      0,
+      1
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "swap_terms_2_3/1": {
+    "panel_keys": [
+      2,
+      5,
+      1,
+      0,
+      1,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "move_first_boundary/0": {
+    "panel_keys": [
+      0,
+      10,
+      2,
+      0,
+      1,
+      2
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  },
+  "move_first_boundary/1": {
+    "panel_keys": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fit_keys": 0,
+    "joint_keys": 0,
+    "expected_fit_only": false,
+    "support": false
+  }
+}

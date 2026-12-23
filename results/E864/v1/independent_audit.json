@@ -1,0 +1,1112 @@
+{
+  "P0": "PASS_SCOPED_PROVENANCE",
+  "P1": "STANDARD_TARGET_TAG_CANDIDATES",
+  "P2": "UNIQUE_BEST_DESCRIPTOR_EXPLORATORY",
+  "P3": "NO_REQUEST_PACKAGE_BYTES_INSTALL_RUNTIME_MODEL_OR_NATIVE",
+  "producer_reference_agree": true,
+  "projection": {
+    "target": "CPython3.12_WIN_AMD64",
+    "ordered_target_tags": [
+      [
+        "cp312",
+        "cp312",
+        "win_amd64"
+      ],
+      [
+        "cp312",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "cp312",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "cp311",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "cp310",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "cp39",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "cp38",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "cp37",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "cp36",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "cp35",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "cp34",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "cp33",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "cp32",
+        "abi3",
+        "win_amd64"
+      ],
+      [
+        "py312",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py3",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py311",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py310",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py39",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py38",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py37",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py36",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py35",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py34",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py33",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py32",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py31",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "py30",
+        "none",
+        "win_amd64"
+      ],
+      [
+        "cp312",
+        "none",
+        "any"
+      ],
+      [
+        "py312",
+        "none",
+        "any"
+      ],
+      [
+        "py3",
+        "none",
+        "any"
+      ],
+      [
+        "py311",
+        "none",
+        "any"
+      ],
+      [
+        "py310",
+        "none",
+        "any"
+      ],
+      [
+        "py39",
+        "none",
+        "any"
+      ],
+      [
+        "py38",
+        "none",
+        "any"
+      ],
+      [
+        "py37",
+        "none",
+        "any"
+      ],
+      [
+        "py36",
+        "none",
+        "any"
+      ],
+      [
+        "py35",
+        "none",
+        "any"
+      ],
+      [
+        "py34",
+        "none",
+        "any"
+      ],
+      [
+        "py33",
+        "none",
+        "any"
+      ],
+      [
+        "py32",
+        "none",
+        "any"
+      ],
+      [
+        "py31",
+        "none",
+        "any"
+      ],
+      [
+        "py30",
+        "none",
+        "any"
+      ]
+    ],
+    "source_file_count": 110,
+    "rejection_reason_counts": {
+      "OUTSIDE_STANDARD_TARGET_TAG_UNION": 108,
+      "NOT_BDIST_WHEEL": 1
+    },
+    "qualified_candidates": [
+      {
+        "source_row_index": 35,
+        "rank": 2,
+        "descriptor": {
+          "filename": "safetensors-0.4.2-cp312-none-win_amd64.whl",
+          "packagetype": "bdist_wheel",
+          "size": 270711,
+          "python_version": "cp312",
+          "requires_python": ">=3.7",
+          "yanked": false,
+          "url": "https://files.pythonhosted.org/packages/7c/22/27ba66710dda4cdca147ad5d8666d9cf0e2035c0aecb5f4de4e6b0e1bc49/safetensors-0.4.2-cp312-none-win_amd64.whl",
+          "SHA256": "dcff0243e1737a21f83d664c63fed89d1f532c23fc6830d0427279fabd789ccb"
+        },
+        "expanded_tags": [
+          [
+            "cp312",
+            "none",
+            "win_amd64"
+          ]
+        ],
+        "expanded_tag_count": 1,
+        "expanded_tag_SHA256": "f3501bde0561a5497243a303a7fe472887a27fcc70c2478b7db33a9700de41ba",
+        "matched_allowed_tags": [
+          [
+            "cp312",
+            "none",
+            "win_amd64"
+          ]
+        ]
+      }
+    ],
+    "qualified_count": 1,
+    "best_rank": 2,
+    "best_rank_count": 1,
+    "selected_candidate": {
+      "source_row_index": 35,
+      "rank": 2,
+      "descriptor": {
+        "filename": "safetensors-0.4.2-cp312-none-win_amd64.whl",
+        "packagetype": "bdist_wheel",
+        "size": 270711,
+        "python_version": "cp312",
+        "requires_python": ">=3.7",
+        "yanked": false,
+        "url": "https://files.pythonhosted.org/packages/7c/22/27ba66710dda4cdca147ad5d8666d9cf0e2035c0aecb5f4de4e6b0e1bc49/safetensors-0.4.2-cp312-none-win_amd64.whl",
+        "SHA256": "dcff0243e1737a21f83d664c63fed89d1f532c23fc6830d0427279fabd789ccb"
+      },
+      "expanded_tags": [
+        [
+          "cp312",
+          "none",
+          "win_amd64"
+        ]
+      ],
+      "expanded_tag_count": 1,
+      "expanded_tag_SHA256": "f3501bde0561a5497243a303a7fe472887a27fcc70c2478b7db33a9700de41ba",
+      "matched_allowed_tags": [
+        [
+          "cp312",
+          "none",
+          "win_amd64"
+        ]
+      ]
+    },
+    "unique_best": true,
+    "prediction_unique_rank2": true,
+    "parser": "packaging26.3_vs_independent_manual",
+    "original_LR162_negative_unchanged": true,
+    "exploratory_after_negative": true,
+    "no_package_bytes_or_runtime_compatibility_proof": true
+  },
+  "original_records": [
+    {
+      "utc": "2026-10-19T15:20:52.790375+00:00",
+      "mode": "producer",
+      "source_sha256": "b12cb0f874ca687a2ed6a5fce33f4bfab35ec850c74dd64b4b9a8c1510cd4537",
+      "source_bytes": 100252,
+      "ready": true,
+      "value": {
+        "target": "CPython3.12_WIN_AMD64",
+        "ordered_target_tags": [
+          [
+            "cp312",
+            "cp312",
+            "win_amd64"
+          ],
+          [
+            "cp312",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp312",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "cp311",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp310",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp39",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp38",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp37",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp36",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp35",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp34",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp33",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp32",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "py312",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py3",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py311",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py310",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py39",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py38",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py37",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py36",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py35",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py34",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py33",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py32",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py31",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py30",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "cp312",
+            "none",
+            "any"
+          ],
+          [
+            "py312",
+            "none",
+            "any"
+          ],
+          [
+            "py3",
+            "none",
+            "any"
+          ],
+          [
+            "py311",
+            "none",
+            "any"
+          ],
+          [
+            "py310",
+            "none",
+            "any"
+          ],
+          [
+            "py39",
+            "none",
+            "any"
+          ],
+          [
+            "py38",
+            "none",
+            "any"
+          ],
+          [
+            "py37",
+            "none",
+            "any"
+          ],
+          [
+            "py36",
+            "none",
+            "any"
+          ],
+          [
+            "py35",
+            "none",
+            "any"
+          ],
+          [
+            "py34",
+            "none",
+            "any"
+          ],
+          [
+            "py33",
+            "none",
+            "any"
+          ],
+          [
+            "py32",
+            "none",
+            "any"
+          ],
+          [
+            "py31",
+            "none",
+            "any"
+          ],
+          [
+            "py30",
+            "none",
+            "any"
+          ]
+        ],
+        "source_file_count": 110,
+        "rejection_reason_counts": {
+          "OUTSIDE_STANDARD_TARGET_TAG_UNION": 108,
+          "NOT_BDIST_WHEEL": 1
+        },
+        "qualified_candidates": [
+          {
+            "source_row_index": 35,
+            "rank": 2,
+            "descriptor": {
+              "filename": "safetensors-0.4.2-cp312-none-win_amd64.whl",
+              "packagetype": "bdist_wheel",
+              "size": 270711,
+              "python_version": "cp312",
+              "requires_python": ">=3.7",
+              "yanked": false,
+              "url": "https://files.pythonhosted.org/packages/7c/22/27ba66710dda4cdca147ad5d8666d9cf0e2035c0aecb5f4de4e6b0e1bc49/safetensors-0.4.2-cp312-none-win_amd64.whl",
+              "SHA256": "dcff0243e1737a21f83d664c63fed89d1f532c23fc6830d0427279fabd789ccb"
+            },
+            "expanded_tags": [
+              [
+                "cp312",
+                "none",
+                "win_amd64"
+              ]
+            ],
+            "expanded_tag_count": 1,
+            "expanded_tag_SHA256": "f3501bde0561a5497243a303a7fe472887a27fcc70c2478b7db33a9700de41ba",
+            "matched_allowed_tags": [
+              [
+                "cp312",
+                "none",
+                "win_amd64"
+              ]
+            ]
+          }
+        ],
+        "qualified_count": 1,
+        "best_rank": 2,
+        "best_rank_count": 1,
+        "selected_candidate": {
+          "source_row_index": 35,
+          "rank": 2,
+          "descriptor": {
+            "filename": "safetensors-0.4.2-cp312-none-win_amd64.whl",
+            "packagetype": "bdist_wheel",
+            "size": 270711,
+            "python_version": "cp312",
+            "requires_python": ">=3.7",
+            "yanked": false,
+            "url": "https://files.pythonhosted.org/packages/7c/22/27ba66710dda4cdca147ad5d8666d9cf0e2035c0aecb5f4de4e6b0e1bc49/safetensors-0.4.2-cp312-none-win_amd64.whl",
+            "SHA256": "dcff0243e1737a21f83d664c63fed89d1f532c23fc6830d0427279fabd789ccb"
+          },
+          "expanded_tags": [
+            [
+              "cp312",
+              "none",
+              "win_amd64"
+            ]
+          ],
+          "expanded_tag_count": 1,
+          "expanded_tag_SHA256": "f3501bde0561a5497243a303a7fe472887a27fcc70c2478b7db33a9700de41ba",
+          "matched_allowed_tags": [
+            [
+              "cp312",
+              "none",
+              "win_amd64"
+            ]
+          ]
+        },
+        "unique_best": true,
+        "prediction_unique_rank2": true,
+        "parser": "packaging26.3_vs_independent_manual",
+        "original_LR162_negative_unchanged": true,
+        "exploratory_after_negative": true,
+        "no_package_bytes_or_runtime_compatibility_proof": true
+      },
+      "diagnostic": null,
+      "tooling_packaging_import_allowed_producer_only": true,
+      "no_request_package_bytes_install_model_or_native": true
+    },
+    {
+      "utc": "2026-10-19T15:20:53.244848+00:00",
+      "mode": "reference",
+      "source_sha256": "b12cb0f874ca687a2ed6a5fce33f4bfab35ec850c74dd64b4b9a8c1510cd4537",
+      "source_bytes": 100252,
+      "ready": true,
+      "value": {
+        "target": "CPython3.12_WIN_AMD64",
+        "ordered_target_tags": [
+          [
+            "cp312",
+            "cp312",
+            "win_amd64"
+          ],
+          [
+            "cp312",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp312",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "cp311",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp310",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp39",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp38",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp37",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp36",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp35",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp34",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp33",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "cp32",
+            "abi3",
+            "win_amd64"
+          ],
+          [
+            "py312",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py3",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py311",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py310",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py39",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py38",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py37",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py36",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py35",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py34",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py33",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py32",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py31",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "py30",
+            "none",
+            "win_amd64"
+          ],
+          [
+            "cp312",
+            "none",
+            "any"
+          ],
+          [
+            "py312",
+            "none",
+            "any"
+          ],
+          [
+            "py3",
+            "none",
+            "any"
+          ],
+          [
+            "py311",
+            "none",
+            "any"
+          ],
+          [
+            "py310",
+            "none",
+            "any"
+          ],
+          [
+            "py39",
+            "none",
+            "any"
+          ],
+          [
+            "py38",
+            "none",
+            "any"
+          ],
+          [
+            "py37",
+            "none",
+            "any"
+          ],
+          [
+            "py36",
+            "none",
+            "any"
+          ],
+          [
+            "py35",
+            "none",
+            "any"
+          ],
+          [
+            "py34",
+            "none",
+            "any"
+          ],
+          [
+            "py33",
+            "none",
+            "any"
+          ],
+          [
+            "py32",
+            "none",
+            "any"
+          ],
+          [
+            "py31",
+            "none",
+            "any"
+          ],
+          [
+            "py30",
+            "none",
+            "any"
+          ]
+        ],
+        "source_file_count": 110,
+        "rejection_reason_counts": {
+          "OUTSIDE_STANDARD_TARGET_TAG_UNION": 108,
+          "NOT_BDIST_WHEEL": 1
+        },
+        "qualified_candidates": [
+          {
+            "source_row_index": 35,
+            "rank": 2,
+            "descriptor": {
+              "filename": "safetensors-0.4.2-cp312-none-win_amd64.whl",
+              "packagetype": "bdist_wheel",
+              "size": 270711,
+              "python_version": "cp312",
+              "requires_python": ">=3.7",
+              "yanked": false,
+              "url": "https://files.pythonhosted.org/packages/7c/22/27ba66710dda4cdca147ad5d8666d9cf0e2035c0aecb5f4de4e6b0e1bc49/safetensors-0.4.2-cp312-none-win_amd64.whl",
+              "SHA256": "dcff0243e1737a21f83d664c63fed89d1f532c23fc6830d0427279fabd789ccb"
+            },
+            "expanded_tags": [
+              [
+                "cp312",
+                "none",
+                "win_amd64"
+              ]
+            ],
+            "expanded_tag_count": 1,
+            "expanded_tag_SHA256": "f3501bde0561a5497243a303a7fe472887a27fcc70c2478b7db33a9700de41ba",
+            "matched_allowed_tags": [
+              [
+                "cp312",
+                "none",
+                "win_amd64"
+              ]
+            ]
+          }
+        ],
+        "qualified_count": 1,
+        "best_rank": 2,
+        "best_rank_count": 1,
+        "selected_candidate": {
+          "source_row_index": 35,
+          "rank": 2,
+          "descriptor": {
+            "filename": "safetensors-0.4.2-cp312-none-win_amd64.whl",
+            "packagetype": "bdist_wheel",
+            "size": 270711,
+            "python_version": "cp312",
+            "requires_python": ">=3.7",
+            "yanked": false,
+            "url": "https://files.pythonhosted.org/packages/7c/22/27ba66710dda4cdca147ad5d8666d9cf0e2035c0aecb5f4de4e6b0e1bc49/safetensors-0.4.2-cp312-none-win_amd64.whl",
+            "SHA256": "dcff0243e1737a21f83d664c63fed89d1f532c23fc6830d0427279fabd789ccb"
+          },
+          "expanded_tags": [
+            [
+              "cp312",
+              "none",
+              "win_amd64"
+            ]
+          ],
+          "expanded_tag_count": 1,
+          "expanded_tag_SHA256": "f3501bde0561a5497243a303a7fe472887a27fcc70c2478b7db33a9700de41ba",
+          "matched_allowed_tags": [
+            [
+              "cp312",
+              "none",
+              "win_amd64"
+            ]
+          ]
+        },
+        "unique_best": true,
+        "prediction_unique_rank2": true,
+        "parser": "packaging26.3_vs_independent_manual",
+        "original_LR162_negative_unchanged": true,
+        "exploratory_after_negative": true,
+        "no_package_bytes_or_runtime_compatibility_proof": true
+      },
+      "diagnostic": null,
+      "tooling_packaging_import_allowed_producer_only": false,
+      "no_request_package_bytes_install_model_or_native": true
+    }
+  ],
+  "all_owned_children_ended": true,
+  "utc": "2026-10-19T15:20:57.371861+00:00",
+  "bindings": {
+    "data/metadata/E847_reserved_group_public_exposure_notice_v1.json": "19f628917e756b7db29b424252edb30531a030e1cec4d09db6900898e5b7a9d8",
+    "data/metadata/E855_process_partial.json": "02035a6c6a1c11698b0ba41d5c9dd52dc8bec072660d8fb79a7c272c057aa423",
+    "data/metadata/E863_exposure_log.json": "abaf0ef5952d376b4b6c663b8a1762b72d52003682159a3de4b3d0593ffc884e",
+    "data/metadata/E864_code_freeze.json": "5e30fceeb041a722c9ffedbed850991fa1e8ba8ba448e73517fcb43f22028782",
+    "data/metadata/E864_preregistration.json": "aa5efe755f0ad9463277e450ea7e5c00a69ac5e4c589ec4072d34545e655d4a8",
+    "data/metadata/E864_registration_state_update.json": "5a3f32783376a9b4dd28ccf3f99263f621e4de96f916c9329b134d58527534d8",
+    "data/metadata/E864_source_history_lookup.json": "f2ac180d78e7fba13ab28318d47e530898e5154568ed5bea5581f4569fb37ddf",
+    "data/metadata/E864_support_build_manifest.json": "89c5bd0c42a2cedcd87b79131deb0f554d402a345c70f90aef487b22f4bbd60c",
+    "data/raw/external_methods/LR162/04_entity.bin": "b12cb0f874ca687a2ed6a5fce33f4bfab35ec850c74dd64b4b9a8c1510cd4537",
+    "experiments/E864_STANDARD_TARGET_TAG_SELECTION_PROTOCOL.md": "951d627aa19c7966aaa0031781f2dcdea4ad0a06bfe8c6b54270cf988cfd5ab9",
+    "logs/resume_20261019_checkpoint_79.json": "bbccb7856c8603cf6c5ae7ef77e6461a869915e1dc7f8452f02b90b4ad17e0a7",
+    "logs/storage_resume_2026_10_03/E864_pipeline_v1.log": "6fb3546d07d74dd474ccb8d42cdb3eb716402b6b6786b45b5ab13e1c364fa4d9",
+    "logs/storage_resume_2026_10_03/E864_pipeline_v1_guard.json": "25fdec4d12c0ae0c5e46e814d67d0d19bd05462bb578792b409d18ca63ba23e9",
+    "logs/storage_resume_2026_10_03/E864_qualification_v1.log": "4922f8b37dab8504391d49533c18b0fbda5e68bff7474ba67907a896b6594636",
+    "logs/storage_resume_2026_10_03/E864_qualification_v1_guard.json": "1e2ced50dc7f652f0b84cd1926ba9ebe173b2551bbca4b44af289751aa31f85b",
+    "logs/storage_resume_2026_10_03/E864_registration_v1.log": "f7aa92a38fb82c3951e098eca8669e16e0fdaa0b487734573b05d3e78f23712f",
+    "logs/storage_resume_2026_10_03/E864_registration_v1_guard.json": "0bd3437101920e62072b31199e2e1e0a556939ffd651f9f29aa1db7b456a0ef2",
+    "logs/storage_resume_2026_10_03/E864_release_qualification_v1.log": "c70a7eab844a2841a292fa60527261dcc02195d61396a8308cb8b3cf0c14006c",
+    "logs/storage_resume_2026_10_03/E864_release_qualification_v1_guard.json": "c3b2adb3bd4e07153bb758aefe5e38365814afc40c5a3534878c0b65d98a7d1b",
+    "logs/storage_resume_2026_10_03/OP_E864_build_v1.log": "c63f1db6a9538401a3168a82dfc0f020f49b88b708230083a73c0b6398e96d3a",
+    "logs/storage_resume_2026_10_03/OP_E864_build_v1_guard.json": "292639cf69546260b409781b9d1493bdfef4009a82d376ecc0efc619130f95a0",
+    "logs/storage_resume_2026_10_03/OP_E864_freeze_v1.log": "6757a95886079775704b95c20a0c75da297afeac59f8af25c29a67a37953ffcf",
+    "logs/storage_resume_2026_10_03/OP_E864_freeze_v1_guard.json": "736c661ab2e4a16f5c796d200abcf64925f41c280e240fb8cc973b2f05b14dd9",
+    "logs/storage_resume_2026_10_03/OP_E864_launch_gate_v1.log": "7e745a5c2b35d5a220dd5f35fb9cd967b080b6503c28388307e763dea2cc4371",
+    "logs/storage_resume_2026_10_03/OP_E864_launch_gate_v1_guard.json": "159bc5d73985e37db6ed104bf3e578843a59a1b02102f0c8e9a3f8717b93ff78",
+    "reports/E856_KNOWN_SOURCE_CONTROL_DESIGN_REPORT.md": "9cdfddcca3f6dd95431df5e977834fb4ab518f13984e15720c409be1b7bdc907",
+    "reports/E861_LOCAL_CPU_NUMERIC_READINESS_REPORT.md": "ade536000f1c8092b869c4ca2b1a1fd650e3721fc7adea0c6327d8bef4467c12",
+    "reports/E862_FIXED_SAFETENSORS_SELECTION_AUDIT_REPORT.md": "0d5fda61d85d1f88b66912fb75697b61e06cbfd465c614b0e53c719391a81ded",
+    "reports/E863_CONSERVATIVE_TAG_SELECTION_REPORT.md": "dc6b080422ac139131c4dc4f3471cefaa48be1170a5bd23f7fd20aeb41aa8ed3",
+    "reports/LR162_COMPUTATIONAL_INVENTORY_SCOPE_CLARIFICATION.md": "9aab590ef1ff23cef2ffa495f6e76ed22a53db86f9aa0ba7e5817d6e054ef78a",
+    "reports/LR162_PINNED_DEPENDENCY_METADATA_REPORT.md": "ec08bc80f40e38065aa518ee49d26e5a9184cf105b3fa0818b7527364310b195",
+    "reports/PACKAGING263_ANALYSIS_TOOLING_IDENTITY_NOTE.md": "5690baf5a9d4d76ebaaf5e9e51a46ffa18c90919e5240b2806baaa12c60b6574",
+    "results/E863/report_artifact_manifest.json": "15c5840a319afdcf3cf9682239c6f1a3ea81060bcf1b0335b61b0896e59fe4d6",
+    "results/E863/v1/independent_audit.json": "c5d71dec44690cdd0a3535d048b623fa2f6874759d6c25a51fdbe909ac29f853",
+    "results/E864/v1/launch_permit.json": "5b9c14307ddf71940d81baab42b92ffc1bcaae713dbf2b6ca794afe396a7c4f1",
+    "results/E864/v1/qualification/release/qualification.json": "0dfe91a3364dae11b3c89245ac5cacd09ef6a9801759ab7efdffebf6eac5006f",
+    "results/E864/v1/qualification/v1/fixture.json": "7a0457c4040422e169b8682ac4a29de2967a2e7d19783bca03c1b4c01c119e01",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_SCALAR/child_launch.json": "996ce6af91bf79c2376f741aa0284aa1eacc4ec4fafc6b616e25b5da6119b229",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_SCALAR/child_stderr.bin": "a3b372e136c1a898bf45446b75bb909516ab3b8eb86c18c56865d4f205cd2fa3",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_SCALAR/child_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_SCALAR/input.json": "5226ff704bf7aa261cc0ae1d44a422cc163c566e9593053ca72cbdc8262e5d86",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_SCALAR/intent.json": "e47a152ad35d271f7cc9bd8a2c19bc9d96ba14aabf03a2d3d8f840647dd3343c",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_SCALAR/terminal.json": "b94789a5e2ed46a1befa6f338fa00380bfc6a1cbdc46857c52276c23ba6c9d57",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_UTF8/child_launch.json": "4334e0ffc88646ca9bd3bcba462c4b25ad47ba8c112fab8bac8caee53b04dd44",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_UTF8/child_stderr.bin": "dad13909f7ec706d71bf140364493794e964d5ac2ca0a3845b95cfbe86a7fb82",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_UTF8/child_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_UTF8/input.json": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_UTF8/intent.json": "1abbf76e517fa885686d8a1c126c3d2dd4f61a1c71c4c1367d37269c6edf5e3b",
+    "results/E864/v1/qualification/v1/nested/reading_BAD_UTF8/terminal.json": "faae758a287c533475649409ef014c2074cd5e8170ca3e5324e8960bf5bcb302",
+    "results/E864/v1/qualification/v1/nested/reading_COMPLETE/child_launch.json": "2ba7de38fc1b3f4ce6428863e71f260274368cc7c6e05be79057b8514e654c7e",
+    "results/E864/v1/qualification/v1/nested/reading_COMPLETE/child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/nested/reading_COMPLETE/child_stdout.bin": "c108c2e31bff01f5eac1e844b6564537232d4fd1b34290123132b7c25aeb7bed",
+    "results/E864/v1/qualification/v1/nested/reading_COMPLETE/input.json": "c7cca481e3a8294ab2f6d7de0ddc0637a631a7edf55dc1e57a126182f6f6e6c9",
+    "results/E864/v1/qualification/v1/nested/reading_COMPLETE/intent.json": "3afc56966b2fde272337ab38207399e6c73f1951d3d139ddb82edc678c9e397e",
+    "results/E864/v1/qualification/v1/nested/reading_COMPLETE/return.json": "1420f737b75899200447c1f2f30d40cde1263a4484a454a3f714c723a366b132",
+    "results/E864/v1/qualification/v1/nested/reading_COMPLETE/terminal.json": "011a905f4532c39ea10ac2f36c03e4868f34b72ec2e78b4c888591299c6cf502",
+    "results/E864/v1/qualification/v1/nested/reading_PARTIAL/child_launch.json": "fd4b02d1a789604877ce5f7cd1fc923b5c80fd3332177ac3cc737893c0ce1e35",
+    "results/E864/v1/qualification/v1/nested/reading_PARTIAL/child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/nested/reading_PARTIAL/child_stdout.bin": "c108c2e31bff01f5eac1e844b6564537232d4fd1b34290123132b7c25aeb7bed",
+    "results/E864/v1/qualification/v1/nested/reading_PARTIAL/input.json": "9b9fdfaaa2371bed93503558397c9705495e70a07864a887b16c1390e69af84e",
+    "results/E864/v1/qualification/v1/nested/reading_PARTIAL/intent.json": "52de2aa45422f1885da946a5778b9ab4414ea856d0d36c110759c7693bc17928",
+    "results/E864/v1/qualification/v1/nested/reading_PARTIAL/return.json": "1da1078f2b2cf243c7aaf75522c31b7fb963944b1b8a45b76bb3e25e9862722d",
+    "results/E864/v1/qualification/v1/nested/reading_PARTIAL/terminal.json": "1ae5d852d037c84d503e52d06a8fbb156985782bdc0facb3f54a13e0060f373c",
+    "results/E864/v1/qualification/v1/nested/reading_TRUNCATED/child_launch.json": "8509cdc8607835b8e8bd232cb7a46931323ae950feb9b2f69c76719127d4e63c",
+    "results/E864/v1/qualification/v1/nested/reading_TRUNCATED/child_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/nested/reading_TRUNCATED/child_stdout.bin": "c108c2e31bff01f5eac1e844b6564537232d4fd1b34290123132b7c25aeb7bed",
+    "results/E864/v1/qualification/v1/nested/reading_TRUNCATED/input.json": "e97048cd7d4538862c59c254e9d3ea79e3f2582a007a4b1566ddeae944e1ff14",
+    "results/E864/v1/qualification/v1/nested/reading_TRUNCATED/intent.json": "d79a00ffb87bdc27c996f086abbfd6fd1e01b2e91896ac8f752de52bcdf47815",
+    "results/E864/v1/qualification/v1/nested/reading_TRUNCATED/return.json": "cf90d995b726064fc7605e3ebe46de0f90793334139610191ee2ccad4a04ff21",
+    "results/E864/v1/qualification/v1/nested/reading_TRUNCATED/terminal.json": "b8b0dbedaee6bcdf0b776392ec94bddb3405c51d37d067b88f0bb788ea311568",
+    "results/E864/v1/qualification/v1/process_failure_launch.json": "4a7b7f4b2e42f3bab1cc8ce608c237d64d6833fc2b18594c6a9d7e2c9590dac1",
+    "results/E864/v1/qualification/v1/process_failure_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/process_failure_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/process_failure_terminal.json": "702b228cf3d0678b3b09648573db81a7b428cbe850d3c6c343124a09703dec21",
+    "results/E864/v1/qualification/v1/process_success_launch.json": "517bac7915dd006a025fecc70384b5ece27f86fe484694c86a6a52b5ac5ad489",
+    "results/E864/v1/qualification/v1/process_success_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/process_success_stdout.bin": "f1b2f662800122bed0ff255693df89c4487fbdcf453d3524a42d4ec20c3d9c04",
+    "results/E864/v1/qualification/v1/process_success_terminal.json": "61e48c4cbfa3600cbd901ea90f1520c22d031f65b47df07dee6fc814f07f0369",
+    "results/E864/v1/qualification/v1/process_timeout_launch.json": "5c15e034a479e5b02032a368e2940761acbbecb75a0bda91c61094234b9aa4b6",
+    "results/E864/v1/qualification/v1/process_timeout_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/process_timeout_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/process_timeout_terminal.json": "256f5bfd9ef08ee3b91a96f9ebb15e3fd7c15a253f024f4726c381fdb3ae96a1",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/original_reference.json": "f2e418f997eed6dfa228a25eddb4b111764373be57867dddd09b0cb3f9988190",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/producer.json": "046c9d4317d3ea48d9393fa768cd6f340822c77f9ad8a1cf291b7f34490b67e0",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/producer_launch.json": "5b31e8dc6840eedc9c9b5924ba65dedfde434a03126d0c06a2ee898b487b2e09",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/producer_stdout.bin": "36ef7ec5ecb6069968c7d26c9e5b5ead542dcb53aa56f4ee40509f6abca9c0ff",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/producer_supervisor.json": "07bfd18e63f2410fc0464ef63fd97e90e1a5d3739435b32d169d5d06df8a9274",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/reference.json": "4dc28bc178dc301aec2e2e8695ac34077016b32ef761cff1ed1a802fa43bf937",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/reference_launch.json": "2355922e65dacaa98f1b83d7dbf556c9dd9fa08cd0a8975d7a2df8f9eeb48681",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/reference_stdout.bin": "9fd9f5ac712b604670fd868fa91b98858505d8e6b4824bdbf45844718d619521",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/reference_supervisor.json": "4ab3bcd43f8b6bc841c1bf0833e8736e3acc2afec839ae4f5bedf35831665e10",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/start.json": "351c21deb3de3c5920b9e305384a3e65f5d7435b68022602a8fde5ccdda7fee6",
+    "results/E864/v1/qualification/v1/stage_corrupt_result/summary.json": "550e28f9ef2ab7fd216b68de182965df628880d1f2313e3793280236bc53a7de",
+    "results/E864/v1/qualification/v1/stage_deadline/start.json": "fa97f519ef7f643ac5e7564fa7a3adc9226725a51844e62c6642074d1e18ef46",
+    "results/E864/v1/qualification/v1/stage_deadline/summary.json": "861aca08f0e8546c100275579bfc17af73ba0897422f3c639521a3325a0bc7b8",
+    "results/E864/v1/qualification/v1/stage_failed_worker/producer.json": "ae1cb4e3a654a81d81632c480cc625e511032f349e3e8df42c61e7cccc994cb3",
+    "results/E864/v1/qualification/v1/stage_failed_worker/producer_launch.json": "00b1ee99350e24a5911c09040dffd21a0110394fcf3bdae2d59374646336e94e",
+    "results/E864/v1/qualification/v1/stage_failed_worker/producer_stderr.bin": "2dfe9ca4befc012ac9750e2d7342b8a26c121151216f454508a6c0929b04902b",
+    "results/E864/v1/qualification/v1/stage_failed_worker/producer_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/stage_failed_worker/producer_supervisor.json": "5262bac99c4a253c1570940663b120fc5fa2ef7465470007d2f52080afc3c0be",
+    "results/E864/v1/qualification/v1/stage_failed_worker/start.json": "22a0f735aee9f662fe4c95e265b7af0b7f7929830f9fe2e06b9f608f59b02bb8",
+    "results/E864/v1/qualification/v1/stage_failed_worker/summary.json": "602c972871fe9ec9999e939c47ba77050d60ba7698cde392848f603ca860776c",
+    "results/E864/v1/qualification/v1/stage_good/producer.json": "eddba7e3ffa0ffe0ebb3b7b3689aacd7aa877b8b8baee007a3545347d5c7b0c2",
+    "results/E864/v1/qualification/v1/stage_good/producer_launch.json": "d9f89818ab362d3c01a2da8cabd53d2475c1c1c0e5ec4e2ffb597efc79282e3c",
+    "results/E864/v1/qualification/v1/stage_good/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/stage_good/producer_stdout.bin": "36ef7ec5ecb6069968c7d26c9e5b5ead542dcb53aa56f4ee40509f6abca9c0ff",
+    "results/E864/v1/qualification/v1/stage_good/producer_supervisor.json": "b21b3c7f1a457b466ad7ee83aff8234247b8c0085e4a571108241b8bf503f8f2",
+    "results/E864/v1/qualification/v1/stage_good/reference.json": "645308113c34c6eb2d514914bc412b4cc1a4c152e8c11968d51c042dceee382c",
+    "results/E864/v1/qualification/v1/stage_good/reference_launch.json": "79fdfb7cefacf6d3357db926370413f6d476240c282d2dc0a662f8f894a5d5de",
+    "results/E864/v1/qualification/v1/stage_good/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/stage_good/reference_stdout.bin": "9fd9f5ac712b604670fd868fa91b98858505d8e6b4824bdbf45844718d619521",
+    "results/E864/v1/qualification/v1/stage_good/reference_supervisor.json": "2a19ca8b159d2ba58b58ee228d9cd6c9e841be6578c84a7980f9b2f370758a9c",
+    "results/E864/v1/qualification/v1/stage_good/start.json": "41b635ed674e8774e37ac1951d908a828e5cc0ef6976e2701ddaad6659acec74",
+    "results/E864/v1/qualification/v1/stage_good/summary.json": "4f8d6c8d81481ecc50539c6ccc9e2585d018bc1df80468f68005c0e150978641",
+    "results/E864/v1/qualification/v1/stage_missing_result/producer.json.preserved": "7a0f6aea6a6d5be77ee5f513c6359d873f1c023b2883401318c49d080252a4e3",
+    "results/E864/v1/qualification/v1/stage_missing_result/producer_launch.json": "3443189080cd7f4251fba6024ba6812905593577a091d9288781ade92eef48f3",
+    "results/E864/v1/qualification/v1/stage_missing_result/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/stage_missing_result/producer_stdout.bin": "36ef7ec5ecb6069968c7d26c9e5b5ead542dcb53aa56f4ee40509f6abca9c0ff",
+    "results/E864/v1/qualification/v1/stage_missing_result/producer_supervisor.json": "ff193e9fd2cf1f20a7a5b4fc11271417bb8b547b88ff40e99a6eae8aa0f6306b",
+    "results/E864/v1/qualification/v1/stage_missing_result/start.json": "811d274f26e760c8b37a52bbc49b6a687e26b0f44d56118eb35068862b19b2ba",
+    "results/E864/v1/qualification/v1/stage_missing_result/summary.json": "73aa9d7073fc9bf1dc8cae75103e881f722d0c9b44998948ba145e90ad3781b4",
+    "results/E864/v1/qualification/v1/stage_timeout/producer_launch.json": "efe862300c6c978c5f0e62917492c70eb9686928919c56df93be2671c1d86078",
+    "results/E864/v1/qualification/v1/stage_timeout/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/stage_timeout/producer_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/qualification/v1/stage_timeout/producer_supervisor.json": "374ccd9c82e0ee6b437c50234f7ed99152e6e91ac018794ea959140146b1de59",
+    "results/E864/v1/qualification/v1/stage_timeout/start.json": "5e687b9124cfe36fc13b946e8dd8b32b30538882b4b1d53eed5f43f272799f1d",
+    "results/E864/v1/qualification/v1/stage_timeout/summary.json": "1e79b3ebf7d84a508300031311fc26f3b9124e48ad965d7c4953234509146fe1",
+    "results/E864/v1/qualification_v1.json": "8e70d42a51c4c54b04763ae48d53664b0a75580ed5296d33111d43dd7c4b2e8d",
+    "results/E864/v1/run/producer.json": "189139227a690cadbc30e9ff90859b4af7d65d4c1b437933af71eebc5b81ab4a",
+    "results/E864/v1/run/producer_launch.json": "39b05878d8495146b656e72114a8fa30581fe81c17bbc3eb4c2e5a3ac8c08515",
+    "results/E864/v1/run/producer_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/run/producer_stdout.bin": "36ef7ec5ecb6069968c7d26c9e5b5ead542dcb53aa56f4ee40509f6abca9c0ff",
+    "results/E864/v1/run/producer_supervisor.json": "93f66b48ff2fc8d098f479737fe01a6729a2fda8a690d0a1abfcba25717137dd",
+    "results/E864/v1/run/reference.json": "a793dfd1fe194f99f31e41925d0abee305aaf7c0d1f76fb4ae07438f4e2a5a83",
+    "results/E864/v1/run/reference_launch.json": "29fb699787ecd4ba1feac5f1df349e90d937de04d1fe5048571e2b8f9c2ce078",
+    "results/E864/v1/run/reference_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E864/v1/run/reference_stdout.bin": "9fd9f5ac712b604670fd868fa91b98858505d8e6b4824bdbf45844718d619521",
+    "results/E864/v1/run/reference_supervisor.json": "7cb59625e85b4b3f404372e8fc14cb256ee2d282f282c91d36dd76df066f87de",
+    "results/E864/v1/run/start.json": "37abbb60497398fbc24cc240c21267a0b84e7bc4ef3f1048459c79572c9317a5",
+    "results/E864/v1/run/summary.json": "092c6572739292b06fad37af280cc499ae2769b7925f8fe3ed4e9c86c0bab566",
+    "results/E864/v1/target_tags.json": "67e5622c454ddca43df28530e3f4ca867919f889d6e62d82310a0a48e487f269",
+    "results/LR162/v1/independent_audit.json": "7174db4190c10f26824526ace1fbc3f64c4fc42493f4fce61c6163e19530a8a5",
+    "results/operations/packaging263_tooling_identity_20261019/artifact_manifest.json": "53a22901fc8d0cc23b3b85f7a9687c90f5c031b026334e314c05d7d10bcf4795",
+    "results/operations/packaging263_tooling_identity_20261019/inventory.json": "db13292483e39e53587061049fd06d7f330ffd448184bfb4fc28ac37417e3643",
+    "results/operations/packaging263_tooling_identity_20261019/raw/000___init__.py.source_bytes": "6e758cdd0028b2cad74c739b9adc9c9f06f054932306280b878bfe59d39219b5",
+    "results/operations/packaging263_tooling_identity_20261019/raw/001__elffile.py.source_bytes": "1f025f54c573f1a85740c4fbd908cc1d1fb0c177c14377ebf5f09d6cd5368780",
+    "results/operations/packaging263_tooling_identity_20261019/raw/002__manylinux.py.source_bytes": "5b6e84324c42538ab4cdb148e2430fdba36f04427b0efda55bea083a35fa6136",
+    "results/operations/packaging263_tooling_identity_20261019/raw/003__musllinux.py.source_bytes": "0328fb827b1170c77df4c107d49be8df8d37262103490a61e8acad8a2f9cadff",
+    "results/operations/packaging263_tooling_identity_20261019/raw/004__parser.py.source_bytes": "88a348115209327497e453b635e5db099fd592f9335d710c7313b29cdb30c50c",
+    "results/operations/packaging263_tooling_identity_20261019/raw/005__ranges.py.source_bytes": "b7b595f2e692aeb3697c545b85c24cbbcb4552f2adc6d9059aa82d0877e816b7",
+    "results/operations/packaging263_tooling_identity_20261019/raw/006__structures.py.source_bytes": "eb48d16c5efca7ccf930a9cd77a700a6b80e69d0891d5d03966526441a8565cb",
+    "results/operations/packaging263_tooling_identity_20261019/raw/007__tokenizer.py.source_bytes": "cc25e57c0d564c89e15073471d6e1c264299ca946fb17c0e1e4af54ef7713ee6",
+    "results/operations/packaging263_tooling_identity_20261019/raw/008_dependency_groups.py.source_bytes": "5309cc564ca3022dfb594816e9d593bb09cdf34208c1fb8c5ec9afb6c670278c",
+    "results/operations/packaging263_tooling_identity_20261019/raw/009_direct_url.py.source_bytes": "843baa95d04cbb49288de9d9fd77ee946e862cb603123e7e46a69e171fa7d06b",
+    "results/operations/packaging263_tooling_identity_20261019/raw/010_errors.py.source_bytes": "ea17c461701ff2ffc817ae7e94569d24e30889e04fdb120ab721178c6d67188b",
+    "results/operations/packaging263_tooling_identity_20261019/raw/011___init__.py.source_bytes": "590d12eee73ddbec53b4e9ee5bfc64d9cb3aacb4940e8ebcba260757ce56740b",
+    "results/operations/packaging263_tooling_identity_20261019/raw/012__spdx.py.source_bytes": "596ec35e2ca0ebcba9fd8343ff0a51625af548786257815f24b41f7e08613314",
+    "results/operations/packaging263_tooling_identity_20261019/raw/013_markers.py.source_bytes": "6cbe860d35d98d2b599e7f0ec73feab124e015711b30be9045e678c92940d9cc",
+    "results/operations/packaging263_tooling_identity_20261019/raw/014_metadata.py.source_bytes": "934149f420a5449e6f376aa61d6f26a0823eb82cc7c6a1c8cde5aa7be43d0f63",
+    "results/operations/packaging263_tooling_identity_20261019/raw/015_py.typed.source_bytes": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/operations/packaging263_tooling_identity_20261019/raw/016_pylock.py.source_bytes": "1bce0a9fe63e42b87e8ced05da272baf16a68aa704b3718405e2735a6112467c",
+    "results/operations/packaging263_tooling_identity_20261019/raw/017_ranges.py.source_bytes": "b4781ce913e5dff9e07906f20585c54c3028e1f7ff56341828e79d522ddbfab6",
+    "results/operations/packaging263_tooling_identity_20261019/raw/018_requirements.py.source_bytes": "459476eb2107fe30e6b1310051a5bdb44c7d3b7f78e0e87bada268282cba62f5",
+    "results/operations/packaging263_tooling_identity_20261019/raw/019_specifiers.py.source_bytes": "661ad31ddf45ffb861d2626734f4e3d66966029b8fdb79586bb105825d8d9d59",
+    "results/operations/packaging263_tooling_identity_20261019/raw/020_tags.py.source_bytes": "0e717a082a79620d79cf0321b420df15593c4916fcda03c27cb9d82e07ef5d6e",
+    "results/operations/packaging263_tooling_identity_20261019/raw/021_utils.py.source_bytes": "a13742cd9994eeca5adfb0249d126408c478026eb1f48cb97afbf2fe9f28ecc6",
+    "results/operations/packaging263_tooling_identity_20261019/raw/022_version.py.source_bytes": "558b2fb50fd198c660a4c082f96b8919c565911b6b4b6e07f34b6b60c074be97",
+    "results/operations/packaging263_tooling_identity_20261019/raw/023_METADATA.source_bytes": "70fdb89fc4d4a9a043bf7372b8972bcc883fddff34ab55e9cf80d73875384763",
+    "results/operations/packaging263_tooling_identity_20261019/raw/024_RECORD.source_bytes": "a2cd431afc6ca596c9bf35faf2b902709cad9c48a55d264a71c71e70c6cb2e7a",
+    "tools/E781_contract.py": "6ce302017eefc94ae60664e1de704070ea159bd96db91527cdd015f542c09123",
+    "tools/E781_reference.py": "fc64fdbff34ec18592867d5da072cfe88cd118f0d45e82c694a1e52041692184",
+    "tools/E841_io.py": "38ba0576551401c94870665e7ddf9091ce991c2d908715b26141a040a9ad11da",
+    "tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "tools/E844_io.py": "7834f458fdb92d078b1ad421e5942ecd79319683946e6ca56e68beb8d21c0e55",
+    "tools/E856_release_gate_contract.py": "7a4c3a96f98b5978269434726a9773e3d3b3bd15d86d0f951c7dfaeaffd9ddfe",
+    "tools/E864_contract.py": "db9225386b4f057fb51abb1b990e420b634c0815b56419ee8c7f66e36c659323",
+    "tools/E864_io.py": "db4c45414cdda60c3aae8019895b3a58dc8d91517538156adbf94f52033dbead",
+    "tools/E864_reader.py": "873a4dba71f8a93a7bec16ed7b1c0014bae96e1ceb125f8a0baddbae213201e2",
+    "tools/E864_reference.py": "32bdd178b09f2eac2c991e3c1e0f79226acda0bbc6579e5ec4cc3918cc687034",
+    "tools/E864_release_gate_contract.py": "ba031806e9d15f2669e5ede51b14ae051c98341aa6da6a13cb61b9330caebf43",
+    "tools/E864_target_reference.py": "27edf53ac4f3a4ce414e84e16f7bb948d4623a37d673a6b22964ef313e286868",
+    "tools/E864_target_tags.py": "e7e67d9558543ee190e29bd5427a4c721aa1cb988f6ea37c13834a20f63c6724",
+    "tools/E864_tooling.py": "977dd5945887a0a4099b56fdbf3a433236bdae485f1d96bf44aedee2367dc531",
+    "tools/E864_verify.py": "1425e5b149206e0b17cf9453d1f4d92a4c50c72aede5956d8b21b1875cfd01e5",
+    "tools/E864_worker.py": "e764d622c864f466d8c4d17747708af38850d8c831d92a7cffef7d9e95355cb8",
+    "tools/LR154_io.py": "77062a01c4f66b354351e4e58bef2c6a1e807154ea54cfbae3ff49b6f7ae22d5",
+    "tools/LR154_reference.py": "1d0697da831fca401612ae68cd3b96fb8319a3cd15abfdf70efb6a71460afd1b",
+    "tools/LR154_verify.py": "e41806f3e84cd21cffb88cba629d806aefc92931bf917af4ce4d459daed42daa",
+    "tools/audit_E864.py": "a1cc4606e0fd12f431eaddd46ff1377c896af00552ae0246a08ff4ac900c7f22",
+    "tools/build_E864_support.py": "ec9fb1045fa7f9f7c1a8e4d20426e5544793521131757e1ef16c592cf1592226",
+    "tools/freeze_E864.py": "54f6a22ed8718f5cb91865138b2c5f63b8b3c321c6e2546f40a8ebc9daeb9690",
+    "tools/issue_E864_launch_permit.py": "0ae9e85c7aaf3b33cd694cbbb45c93cedc50cfa787ee0849cda82d3244fda0d7",
+    "tools/prepare_E864_reading.py": "65bd3a78f60b35ffab067ca24e1d70db36697a97d5139310fc2950b90fb5eba2",
+    "tools/qualify_E864.py": "8d4a59eeac0c574c964f54ac49757d71e87d4a3087ae92de9f3f3b9805070d0f",
+    "tools/qualify_E864_release.py": "17ed0a7afe02c4668f9d99b00507b01b7f199ac348acb73964a00fe13ec43044",
+    "tools/record_E864_reading.py": "61d50112ebfd882824046399907657839b5b2d4846c4749868dab5532ff1c6b5",
+    "tools/register_E864.py": "f6c6947269176f98999dd0bdd698ed431577b724331c126400fbcad3f70a94d2",
+    "tools/run_E864.py": "1602a1e636bb157567022c596788d65f41c3fca55bb5264559c4e6c2dfa5559e",
+    "tools/run_E864_final.py": "d669b44bb5dbefa4d67eb3c6d367008224cf1ae1d05c65c6b75e602e980de6f6",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "original_independent_final_once": true,
+  "original_LR162_negative_unchanged": true,
+  "no_request_package_bytes_install_model_or_native": true,
+  "checked_bindings": 202
+}

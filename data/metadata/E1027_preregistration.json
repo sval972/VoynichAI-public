@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-22T15:53:23.840649+00:00",
+  "source_free": true,
+  "primary_forecast": true,
+  "secondary_forecast": true,
+  "bindings": {
+    "experiments/E1027_CENTERED_ISOTROPIC_DOMAIN_PROTOCOL.md": "6517713872c5a0614bfcd8241a8b2e6ffd46806d2b8a29abba98c0bbe7e2f5d4",
+    "reports/RESEARCH_DECISION_AFTER_E1026.md": "f2c535ea85d036237c9631ea55038fd870c5700528ac9c8c9c0a3107e10eee56",
+    "reports/E1018_FULL_COHORT_MODEL_DOMAIN_REPORT.md": "4b20f39c00a469b92455aa8d835fa7020daab84b3db1d6493f04c792b141c757",
+    "reports/E1019_COLLAPSED_AXIS_LIMIT_REPORT.md": "436011ab7ad2b9a22295002a98209b84ffab2efbc72faece36e0b54ab5f248f9",
+    "results/E1018/v1/independent_audit.json": "b178b09894499d24bc7ff3108c5abe4dc5d9c43f2d04761bb595ac6bda9557c7",
+    "results/E1019/v1/independent_audit.json": "960fd32b2289a89574e80678d8546dff57ce91331b0cb9695fec34b8450c54f6",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1026_process_outcome.json": "6dff18ad781475e8b44b35f79cc5f52f81c59de97cd4da2e26459cbab170e48e",
+    "data/metadata/E1027_input_spec.json": "ccfb091c661f7d81e974566aa18cc330323cbcf0f10cba61d5b4e393affd80e0"
+  }
+}

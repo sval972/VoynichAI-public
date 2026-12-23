@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-23T13:29:13.653170+00:00",
+  "status": "REGISTERED_SOURCE_FREE",
+  "prediction": "NESTED_FORM_FONT_COVERAGE_GAP",
+  "bindings": {
+    "experiments/E1090_NESTED_FONT_SCOPE_DIAGNOSTIC_PROTOCOL.md": "1b1ea7eea0ccd097c18b50213d4befbddb998676676d3a428d520988ef3123d0",
+    "tools/register_E1090_OP.py": "d02b99d7c28cb78cd097a631a96e6e4a5e57c50506e003cb44342422e691e71f",
+    "tools/E1089_font_A.py": "b1f4df8f79dd9fdc8ed72e88a0679def76d93cf7e651f94ba07f7e45ec17e6fc",
+    "tools/E1089_font_B.py": "5ef980e2eb0af6afed606838ca4de9068ba4177835a206873fd776352d60b240",
+    "data/metadata/E1089_input_spec.json": "3c0648778c2eb880b3385dabe3a6378e0881d444f5ea0847a5b281b10fd2f17d",
+    "data/metadata/E1089_code_freeze.json": "31ca9c04c1e8335490a71328741b14b87408eaa0df0282e78e69ae77a5ecedaf",
+    "data/metadata/E1087_code_freeze.json": "aa56a404274c7da09d7a87810e0ef5fad9bd7686410b0c175a4fde9a36fd33e7"
+  },
+  "E1089_source_stages_held": true,
+  "E1089_original_absent_source_stage_paths": [
+    "results/E1089/v1/font_config.json",
+    "results/E1089/v1/font_run",
+    "results/E1089/v1/font_audit.json",
+    "results/E1089/v1/font_gate_decision.json",
+    "results/E1089/v1/raster_config.json",
+    "results/E1089/v1/raster_run",
+    "results/E1089/v1/raster_audit.json",
+    "results/E1089/v1/rasters",
+    "results/E1089/v1/captures",
+    "results/E1089/v1/source_view_intent.json",
+    "results/E1089/v1/view",
+    "results/E1089/v1/observation.json",
+    "results/E1089/v1/reading"
+  ],
+  "source_document_APIs": 0,
+  "new_image_calls": 0,
+  "no_native_or_holdout_access": true
+}

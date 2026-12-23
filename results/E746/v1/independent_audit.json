@@ -1,0 +1,87 @@
+{
+  "utc": "2026-10-16T19:32:04.912788+00:00",
+  "all_complete": true,
+  "P0": "PASS",
+  "P1": "PASS",
+  "P2": "PASS",
+  "cases": [
+    {
+      "id": "A",
+      "keys": 2,
+      "variables": 10,
+      "clauses": 19,
+      "viable_relaxed_root": true
+    },
+    {
+      "id": "B",
+      "keys": 2,
+      "variables": 8,
+      "clauses": 14,
+      "viable_relaxed_root": true
+    },
+    {
+      "id": "C",
+      "keys": 2,
+      "variables": 8,
+      "clauses": 14,
+      "viable_relaxed_root": true
+    },
+    {
+      "id": "D",
+      "keys": 3,
+      "variables": 9,
+      "clauses": 15,
+      "viable_relaxed_root": true
+    },
+    {
+      "id": "E",
+      "keys": 3,
+      "variables": 11,
+      "clauses": 22,
+      "viable_relaxed_root": true
+    },
+    {
+      "id": "F",
+      "keys": 0,
+      "variables": 3,
+      "clauses": 5,
+      "viable_relaxed_root": false
+    },
+    {
+      "id": "G",
+      "keys": 0,
+      "variables": 6,
+      "clauses": 12,
+      "viable_relaxed_root": false
+    },
+    {
+      "id": "H",
+      "keys": 0,
+      "variables": 10,
+      "clauses": 19,
+      "viable_relaxed_root": true
+    },
+    {
+      "id": "I",
+      "keys": 0,
+      "variables": 17,
+      "clauses": 45,
+      "viable_relaxed_root": true
+    }
+  ],
+  "scientific_fixtures": 16,
+  "complete_graphs_checked": 9,
+  "full_injective_assignments_checked": 35,
+  "valid_reference_keys": 12,
+  "cnf_variables_checked": 82,
+  "cnf_clauses_checked": 165,
+  "proofs_checked": 58,
+  "proof_tree_nodes_checked": 77,
+  "unit_inferences_checked": 430,
+  "decision_nodes_checked": 15,
+  "independent_path_model_extensions": 12,
+  "intentional_censors_checked": 2,
+  "producer_helpers_imported": false,
+  "source_free_only": true,
+  "no_natural_scalability_or_native_claim": true
+}

@@ -1,0 +1,217 @@
+{
+  "utc": "2026-10-19T11:05:22.154564+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "qualified_version": "v4_NATIVE_CERTUTIL_SIZE_REFUSAL_NESTED_READER",
+  "case_count": 68,
+  "cases": [
+    "exact-registered-assets-and-expectations",
+    "empty-file-native-outcome-recorded-never-source-admitted",
+    "actual-independent-native-Certutil-positive-binary-digest-1",
+    "actual-independent-native-Certutil-positive-binary-digest-2",
+    "actual-independent-native-Certutil-positive-binary-digest-3",
+    "raw-ASCII-hex-parser-locale-bytes-32",
+    "raw-ASCII-hex-parser-reject-6",
+    "raw-ASCII-hex-parser-reject-7",
+    "raw-ASCII-hex-parser-locale-bytes-40",
+    "raw-ASCII-hex-parser-reject-9",
+    "raw-ASCII-hex-parser-reject-10",
+    "raw-ASCII-hex-parser-locale-bytes-64",
+    "raw-ASCII-hex-parser-reject-12",
+    "raw-ASCII-hex-parser-reject-13",
+    "URL-policy-14",
+    "URL-policy-15",
+    "URL-policy-16",
+    "URL-policy-17",
+    "URL-policy-18",
+    "URL-policy-19",
+    "URL-policy-20",
+    "URL-policy-21",
+    "URL-policy-22",
+    "URL-policy-23",
+    "URL-policy-24",
+    "URL-policy-25",
+    "URL-policy-26",
+    "URL-policy-27",
+    "URL-policy-28",
+    "URL-policy-29",
+    "URL-policy-30",
+    "URL-policy-31",
+    "URL-policy-32",
+    "URL-policy-33",
+    "redirect-policy-34",
+    "redirect-policy-35",
+    "redirect-policy-36",
+    "redirect-policy-37",
+    "redirect-policy-38",
+    "redirect-policy-39",
+    "redirect-policy-40",
+    "redirect-policy-41",
+    "ambiguous-Location-42",
+    "ambiguous-Location-43",
+    "ambiguous-Location-44",
+    "ambiguous-Location-45",
+    "nominal-signature-46",
+    "nominal-signature-47",
+    "nominal-signature-48",
+    "nominal-signature-49",
+    "nominal-signature-50",
+    "isolated-synthetic-profile",
+    "bad-profile-max_GETs",
+    "bad-profile-max_redirects_per_asset",
+    "bad-profile-SYNTHETIC",
+    "bad-profile-no_retries",
+    "synthetic-profile-refused-in-production",
+    "transfer-reject-status",
+    "transfer-reject-resolved_url",
+    "transfer-reject-error",
+    "transfer-reject-content_encoding",
+    "stream-reject-complete",
+    "stream-reject-eof_seen",
+    "stream-reject-termination",
+    "stream-reject-exception",
+    "stream-reject-declared_length_matches",
+    "bounded-ASCII-metadata-only-display",
+    "metadata-display-cap-refused"
+  ],
+  "actual_native_Certutil_positive_binary_digest_cases": 3,
+  "empty_native_outcome": {
+    "result": "REFUSED_ZERO_BYTE_FIXTURE_FAIL_CLOSED",
+    "returncode": 2147943406
+  },
+  "unchanged_HTTPResponse_framing_tests": 13,
+  "actual_staged_driver_cases": [
+    {
+      "mode": "good",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "DECLARED_FILE_BYTES_ONLY",
+      "GET_intents": 4
+    },
+    {
+      "mode": "first_refusal",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY",
+      "GET_intents": 1
+    },
+    {
+      "mode": "second_refusal",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "PDF_BYTES_ONLY_SCANDATA_NOT_ADMITTED",
+      "GET_intents": 3
+    },
+    {
+      "mode": "bad_redirect",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY",
+      "GET_intents": 1
+    },
+    {
+      "mode": "redirect_loop",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY",
+      "GET_intents": 1
+    },
+    {
+      "mode": "redirect_limit",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY",
+      "GET_intents": 3
+    },
+    {
+      "mode": "checksum_bad",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY",
+      "GET_intents": 1
+    },
+    {
+      "mode": "empty200",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY",
+      "GET_intents": 1
+    },
+    {
+      "mode": "partial",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY",
+      "GET_intents": 1
+    },
+    {
+      "mode": "missing",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY",
+      "GET_intents": 2
+    },
+    {
+      "mode": "failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY",
+      "GET_intents": 2
+    },
+    {
+      "mode": "network_failed",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY",
+      "GET_intents": 0
+    },
+    {
+      "mode": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE",
+      "P1": "NOT_READY",
+      "GET_intents": 0
+    },
+    {
+      "mode": "corrupt",
+      "corruption_rejected": true
+    }
+  ],
+  "synthetic_profiles_and_network_receipts_no_external_GETs": true,
+  "real_owned_process_controls": [
+    {
+      "mode": "success",
+      "returncode": 0,
+      "timeout": false,
+      "child_ended": true
+    },
+    {
+      "mode": "failure",
+      "returncode": 7,
+      "timeout": false,
+      "child_ended": true
+    },
+    {
+      "mode": "timeout",
+      "returncode": 1,
+      "timeout": true,
+      "child_ended": true
+    }
+  ],
+  "actual_reader_cases": [
+    {
+      "mode": "COMPLETE",
+      "returncode": 0,
+      "child_ended": true
+    },
+    {
+      "mode": "PARTIAL",
+      "returncode": 0,
+      "child_ended": true
+    },
+    {
+      "mode": "TRUNCATED",
+      "returncode": 0,
+      "child_ended": true
+    },
+    {
+      "mode": "BAD_UTF8",
+      "returncode": 1,
+      "child_ended": true
+    },
+    {
+      "mode": "BAD_SCALAR",
+      "returncode": 1,
+      "child_ended": true
+    }
+  ],
+  "negative_final_branches_qualified": true,
+  "real_external_GETs": 0
+}

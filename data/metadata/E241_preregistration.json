@@ -1,0 +1,37 @@
+{
+  "experiment": "E241",
+  "frozen_utc": "2026-10-04T15:30:00.831536+00:00",
+  "protocol": "experiments/E241_length_spectrum_protocol_v1.md",
+  "sha256": "ea8e5e9f86b87a19d8cc673da14f4ef460aeeb38d940d8364ffa80af4a923ce3",
+  "code": {
+    "src/statistics/length_conditioned_channel_graph.py": "1c6dc7fee9293a0a77a8422b6f212f5dd8b4be42e888691e90f363f71cae91ab",
+    "tests/test_length_conditioned_channel_graph.py": "194456c77954fa80e4a7829ab1baa1f7ea954dd869dcacf98258a719694840ae",
+    "tools/run_E241_length_spectrum.py": "fbed0595a777d898823e6b3f69664fc3a5b8e6a0d9659e5c2317df548bab9afc",
+    "tools/verify_E241_length_spectrum.py": "6a8aff36a7eb7097204ffcec318e0d134fce53711552b94e3286dd1811f00137",
+    "tools/register_E241_length_spectrum.py": "fcd4fae07e21bdc31712af947aea64ffbe7a59af22cc7caa13ab322abbd83515"
+  },
+  "inputs": {
+    "results/E227/report_artifact_manifest.json": "2bc5f1c330f27ff23e49eeee6c17daf2d7bfce87e087745d1002e3f68af44dee",
+    "results/E227/v1/validation.json": "c331bc43bfc2d2c3a8af4e4d9a4dd956d6ea147ddbe621ff212077dcfe90746d",
+    "results/E227/v1/grid.json": "fcd3bf1e6965678704aa66098609273ca22ffecae77bc107f6ede60aa709f0a3",
+    "results/E227/v1/disabled.json": "5634bb88e6ce6cfbf8fdca0ca358936b5165a4a76025e490343a98b7977e8da7",
+    "results/E227/v1/long.json": "b325a041b9fc4e59289a336ecd7611456a8a25b4e731587afb074200ee6b944b",
+    "tools/run_E227_trigram_channel_graph.py": "e7b2aeb8abc9c8575173c38d2aeda73e9ebc8aa5a3a95dc1d66febf55942b1e0",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "src/statistics/sparse_trigram_channel_graph.py": "323f802a7bcf9279f642f3657ecdb99f4dbf1f7418e9d87ff81003f67e4572e3",
+    "src/statistics/trigram_channel_graph.py": "98f82c1f8d3dfa7ce5b53cae69ad8b276f7af0b923d8ed8be02f2ae6956a8473",
+    "src/statistics/component_channel_graph.py": "ebfc99502893679d4f186f68a1feeefe19cf36662074ed209d8e866b97da27b2",
+    "src/statistics/context_reading_graph.py": "5c6e2739a301eb26420a54ed8c2921f86f49e1cb8565614c1c2b0278adcfbb02",
+    "tests/test_sparse_trigram_channel_graph.py": "8e4fc459e68cd02ff4207f6be26ff46b5f7168d089a9dd3869de6683e6ae49da",
+    "tests/test_trigram_channel_graph.py": "e92e711559fd312889de5949cbb47f72d3bddf864c2165fd253ae931836c32bf",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "before_length_spectrum_outputs": true,
+  "fixtures": 61,
+  "short_queries": 7752,
+  "short_spectra": 15504,
+  "long_spectra": 6,
+  "long_selected_checks": 18,
+  "source_free": true,
+  "prior_unique_hash_checks": 27230
+}

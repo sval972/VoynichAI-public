@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "writer_sha256": "dec11c3a5b01e3d518886f7978411fd37324875439968286b882d0394422e7c4",
+  "report_sha256": "4c9589a6a84713ce902711cee29623f26aee83e2c5dc9c7ba73e79d7a4f55a49",
+  "all_workers_closed_before_seal": true,
+  "plain_language_complete": true,
+  "guard_seconds": [
+    12.93884820000676,
+    55.863572899994324
+  ],
+  "E280_failure_unchanged": true
+}

@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "source_cells": 256,
+  "unique_cases": 128,
+  "keys": 0,
+  "word_memberships": 0,
+  "nodes_replayed": 6518720,
+  "gate_calls_replayed": 1543953,
+  "all_rules_route_reconstruction": true,
+  "no_adapter_imported": true,
+  "shared_previously_qualified_relaxation_predicate": true,
+  "body_seconds": 416.48863480007276
+}

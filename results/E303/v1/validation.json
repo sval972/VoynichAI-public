@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/verify_E303_compact_source_qualification.py": "118d86814d07dea25314878ed7ce53489fad9d39f62e9c612ffbd0197e8a67e0",
+    "tools/register_E303_audit.py": "295338866ac5ec7facd5737eb361fda43848aa1fa02bfa51ade64bb1e46fbeb5"
+  },
+  "complete_observations": 692,
+  "original_probability_path_terms": 70048,
+  "labelled_writing_paths": 8312,
+  "exact_moment_entries": 6386,
+  "source_boundary_words": 254,
+  "source_models": 2,
+  "supported_score_checks": 52,
+  "unsupported_score_cases": 18,
+  "maximum_score_error": 6.754688475218984e-11,
+  "predictions": {
+    "all692_exact_evidence_and_moment_comparisons_complete": true,
+    "source_boundaries_tail_and_action_conservation": true,
+    "evidence_only_equality_and_supported_scores_within_1e_minus6": true,
+    "operational_within_300seconds_1GiB_and_state_caps": true
+  },
+  "joint_qualification_pass": true,
+  "scientific_fixtures": 26,
+  "old_new_scientific_records_equal": 692,
+  "strict_growth_savings": 0,
+  "old_total_growth_states": 11836,
+  "new_total_growth_states": 11836,
+  "no_reverse_producer_automaton_probability_source_potential_imports": true,
+  "prior_unique_hash_checks": 34767,
+  "seconds": 45.87657969999418
+}

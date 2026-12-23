@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-10-08T21:35:57.236237+00:00",
+  "bindings": {
+    "experiments/E355_historical_supplied_reference_audit_protocol.md": "4433734973503254878c4e9d8fe0ebeb05b7e2b169303165431201e464695d58",
+    "tools/register_E355_reference_audit.py": "15c50a90577aee014b9eabce14f33f2e4a9e6e0cbf317775d40c6e09dc9381c3",
+    "data/metadata/E348_preregistration.json": "af88ebfbb0787b02480f4eb9a67f5687bac2cc62f81a5d2eab16ec3dabe70b60",
+    "data/metadata/E354_keyed_physical_observations_v1.json": "b7bcd8240f011d75f98abca6c1d661ab3a68d6163ae72c45a625e00f12968901",
+    "data/metadata/E354_physical_observation_freeze.json": "7b8460d0bda163bf91e612570609b6edde51f20f0fb63c9b542d3d0803765a57",
+    "literature/raw/LR033/bsb00015141_folio1r.jpg": "48695491c68a884e34a5573d945e93aa65ce4f8f98be26d8b6c255d61672b6d7",
+    "results/LR033/report_artifact_manifest.json": "d73999c50e6f20542b890ebd3c8e260dca74db35f39013c8823e60ccc7286b64",
+    "results/LR034/readiness_predictions.json": "197d994a1aaeb8fb9546bfac9ef8cfad4d19c8827651f681c16e8556602e9c54"
+  },
+  "source": "literature/raw/LR033/bsb00015141_folio1r.jpg",
+  "original_supplied_words": [
+    "Aperta",
+    "in",
+    "anteriori",
+    "parte",
+    "super",
+    "fortem",
+    "lignum"
+  ],
+  "whole_page_views_max": 1,
+  "maximum_word_alternatives": 2,
+  "word_candidates": 7,
+  "after_E354_discrepancy": true,
+  "single_primed_observer": true,
+  "no_retroactive_word_replacement": true,
+  "no_native_or_protected_data": true
+}

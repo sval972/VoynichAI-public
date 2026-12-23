@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-10-02T06:27:43.823935+00:00",
+  "protocol": "experiments/E153_nonlinear_fit_protocol_v1.md",
+  "sha256": "975f52397fe62810c4e82c3e1f0bfdcf89ec0712c562d326ceda306859e5c52f",
+  "inputs": {
+    "results/E152/report_artifact_manifest.json": "27d71a28deb0e43010bc39b5caa670b6f43ce8c033e4296ef99c3e18ba04ac2f",
+    "results/E145/v1/features.npz": "c73984991d7283e5d6d3679be9b2ab30e2bad8143275ac5ccf37e6a9eeb61f1e",
+    "results/E143/v1/line_contract.json": "2326fd7f78a07733cc14fa81c156ba4852538608465e5e0dee85e3cabd4b4c75",
+    "results/E151/v1/sample2_acquisition_recipe.json": "3b9e845b7bd470541b8a19e0e27e04022dda713b612daccc0bae0248e2360d18"
+  },
+  "code": {
+    "src/imaging/nonlinear_ctc.py": "45690d614e1f9b6535e58495fbf63706aadbedb7863261c50a852e9a57a02b24",
+    "src/imaging/nonlinear_scores.py": "e150e15ca6ce9b825c877a3a4d44269d18584c7385fedcc1aee3f9f780eeb9cd",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/ctc_prefix_beam.py": "ff5a8dd1f0a740ce0cd231e9f8146a0f341859e47cc35f3b97db6d15025d75b3",
+    "src/imaging/line_ctc_control.py": "29c58abc10529bd83312aa3bb0032c6b06fc73b1f4f47b5bad394219b0cbdec2",
+    "src/imaging/qualified_lines.py": "22e323d8347a6fe5c5b8f8ced3037dc32d657cff445e3a5dba7c330ac0dbacae",
+    "tools/run_nonlinear_source_fit.py": "653fb19c42d04f13bdaa42abf91db82636a211a6fbe9616d339e14b405de0bbc"
+  },
+  "prior_unique_hash_checks": 9612,
+  "primary": "paired source-fit beam32CER<=.50 and below mispaired, with zero nonempty fixed blank outputs",
+  "epochs": 200,
+  "real_rows": 42,
+  "empty_rows": 42,
+  "updates_per_arm": 16800,
+  "hidden": 64,
+  "CPU_only": true,
+  "total_wall_cap_seconds": 600,
+  "training_wall_cap_seconds": 480,
+  "source2_pixels_used": false,
+  "new_native_data": false
+}

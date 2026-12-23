@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "body_seconds": 27.93700000003446,
+  "no_model_forward_or_training": true,
+  "CPU_parameters_no_requested_GPU_computation": true,
+  "no_corpus_or_graphic_exposure": true
+}

@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "frame_occurrences": 15,
+  "selected_cases": 4,
+  "exact_crops": 12,
+  "source_pixels_compared": 3815250,
+  "original_failed_request_preserved": true,
+  "sourceguided_visual_judgments_not_independently_verified": true,
+  "no_protected_text_read": true,
+  "no_production_selection_imports": true
+}

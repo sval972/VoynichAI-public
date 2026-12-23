@@ -1,0 +1,9 @@
+{
+  "frozen_utc": "2026-09-21T20:06:35.277062+00:00",
+  "protocol": "experiments/E037_conditional_protocol_v1.md",
+  "sha256": "a509fc8259004c450a3c7f908fdc18984f3c85e1099d595eaab53f22fac83eab",
+  "prior_seal": "results/E036/report_artifact_manifest.json",
+  "prior_seal_sha256": "c0f750b728741d8ae41f159234950f119d4e1977222ecdf6ee2e63b74224d3d4",
+  "conditional_outcomes_computed": false,
+  "source_contingency_tables_previously_inspected": true
+}

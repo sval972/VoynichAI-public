@@ -1,0 +1,28 @@
+{
+  "experiment": "E193",
+  "frozen_utc": "2026-10-04T06:20:40.039339+00:00",
+  "protocol": "experiments/E193_seedling_reference_protocol_v1.md",
+  "sha256": "f457d8e08e2fe30d57b8cc3e72edce231b8e21d1cee873e29ef5f51177128982",
+  "code": {
+    "src/corpus/seedling_reference.py": "9b83e9792c1de0bc3b2e83386f5f4228c252e0bfdd0d5385d37b3f3aaa251cdc",
+    "tests/test_seedling_reference.py": "44b2d3259d2d3b17c231e572c5da075a631cb14dae9e8f5a757e2008648e9fcf",
+    "tools/run_E193_seedling_reference.py": "d9a66ebf4e7be1d49e8749744d1a231c23edc06b343397af2d85353245bfbe0d",
+    "tools/verify_E193_seedling_reference.py": "5c492b080e5195b1f412b21a3e41785f9d1338ba85a66b282a40265a118e6d2c",
+    "tools/register_E193_seedling_reference.py": "c19638cc2b9f7f243339aefc1b95780eb812bd9c2b8b6140fb9a83b83f832f0b",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "inputs": {
+    "results/E192/report_artifact_manifest.json": "c2d5488482f5e7d40bc944eec00280a5f86d03bc64242ee8ea371cf93e7d1791",
+    "results/E192/v2/validation.json": "c869f307c824374e6e93dcda51be6ab20cdbd63c619dbcdc3b7dc9e81c73ecf6",
+    "results/E192/v2/member_inventory.json": "bddbd804263b4f95ef13c40b2ff77aeb0a219b5d75099212f502eeda8d1e3580",
+    "data/raw/E192_seedling_archive/udhr_unicode_pre2016.tar": "df1f1819b47b21d287d80a6c272994bc14e52cbdabd9fed927c1122e2feeb25e"
+  },
+  "fixture_tests": 14,
+  "roles_frozen_before_any_translation_decode": true,
+  "member_rows": 388,
+  "header_lines": 4,
+  "body_reference_percent": 66,
+  "body_CAL_percent": 17,
+  "body_FINAL_remainder": true,
+  "prior_unique_hash_checks": 14350
+}

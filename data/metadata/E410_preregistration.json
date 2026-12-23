@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-10-09T06:23:30.256352+00:00",
+  "bindings": {
+    "experiments/E410_BOUNDED_KNOWN_BLOCK_REPLAY_PROTOCOL.md": "2243b28d121351257b30db218ff6ad5e7aabd7179a49c524d50a56abcc84ac1b",
+    "tools/run_E410_known_block_replay.py": "376eae0b529b772e08a58b865b31043808623f4bfec26aa58b6f69082d808984",
+    "tools/register_E410_known_block_replay.py": "7a75c42091325f6821f09887bfa9ce4aad18d563906108996ea6446bdd7ee89b",
+    "tools/E409_bounded_bitset_blocks.py": "1c053c545b1517e3cf4c8cb4f2ded2e15e07a63d9b189a368fd6203f81515739",
+    "tests/test_E409_bounded_bitset_blocks.py": "a4b82759d8ee86929b21df44a4f31c9ddf4ded73e69d2725d45e63093edc9b5a",
+    "tools/E406_prefix_free_blocks.py": "e319386656acc67736e1d4ef57b9ff8e67ade7e9418ca67e6df7eb29a23ac162",
+    "tools/E407_indexed_block_solver.py": "b5cb437355a5d1ab91c87e722ec4e45798450d193198b23442f1be7145af5834",
+    "results/E409/v1/independent_validation.json": "04d4d1efbaad8ddc5cc6625afac5b0a54ac16fc031f6f3f8cfcad4f451414ecb",
+    "results/E409/retention_validation.json": "6b3d6441cc6d36626688effd4f74921eeddcd9d01ed1211e9140c827595a6267",
+    "results/E407/v1/cases.json": "bee9f1315cdbdd755f93a0491935a7136a5bffa30c1b85453cfa59c0997d67f2",
+    "results/E407/retention_validation.json": "a59a8680a5e35ef1cfe6b3abb2f9f7e987033d33d905f48b96143e56b95adea5",
+    "results/E377/v1/fitting_vocabularies.json": "482241048ddb9cc904cfa1c4c16dc225d1aa1204a33c592b6ea716a15674e8c2",
+    "results/E377/v1/source_truth.json": "94f8948bbd6ee9b1ae427f172250d1eebdb942281d36eb81cf06bea07022471c",
+    "results/E377/v1/cipher_cases.json": "d8bd2121de6d95cc3e8eadc9771c40ec553c90e14069ed0c559e080c79249b85"
+  },
+  "cases": 16,
+  "runs": 112,
+  "maximum_unit_length": 3,
+  "solution_cap": 50000,
+  "node_cap": 500000,
+  "root_visit_cap": 1000000,
+  "compatibility_cap": 10000000,
+  "seconds_cap_per_run": 30,
+  "overall_cooperative_seconds_cap": 1200,
+  "artifact_cap_bytes": 1073741824,
+  "planned_process_RAM_bytes": 2147483648,
+  "no_native_or_protected_values": true
+}

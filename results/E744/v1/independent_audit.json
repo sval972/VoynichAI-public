@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-16T19:16:04.124256+00:00",
+  "all_complete": true,
+  "P0": "PASS",
+  "P1": "PASS",
+  "P2": "PASS",
+  "scientific_fixtures": 14,
+  "registered_cases": 9,
+  "full_injective_assignments_checked": 35,
+  "valid_reference_keys": 12,
+  "complete_relaxed_graphs_checked": 11,
+  "relaxed_states_checked": 18,
+  "relaxed_edges_checked": 34,
+  "full_key_witnesses_checked": 24,
+  "intentional_censors_checked": 4,
+  "all_stage_domains_sound": true,
+  "complete_filtered_and_baseline_keysets_equal_reference": true,
+  "source_copy_diff_exact": true,
+  "original_solver_unchanged": true,
+  "producer_pruner_search_helpers_imported": false,
+  "natural_or_native_inputs": false,
+  "limits": "Source-free necessary-domain qualification, not key recovery benchmark or language/meaning inference"
+}

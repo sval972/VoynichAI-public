@@ -1,0 +1,25 @@
+{
+  "bindings": {
+    "data/metadata/E1358_exposure_and_closure.json": "188b82a0b3822f6420534a2665a365a1b43283b837b952b746904fc858c3c589",
+    "data/metadata/E1364_exposure_and_closure.json": "2ad16df9638ec61d7ffa4b78ce0d004c1d379d6eb33ee2d70b4445608f09f921",
+    "experiments/E1365_BREAK_LENGTH_GIVEN_COUNT_PROTOCOL.md": "28aeb1ada647cd45d1796c054a46c9cc5d36b1307dc4b4a5ebec98ed5ad19849",
+    "tools/E1358.py": "fe28631245f6ceeae008fff90daf226082e584adc41b0107d452c730238e9222",
+    "tools/E1364.py": "4171dc31ca91ad49630df42267be676d8073a4bbfc5675a4ff05256b9d847586",
+    "tools/E1365.py": "e6485a131dd76904acfbeaa4b1496b55a8a84cd9af7f1e53d656467a11a8e81e"
+  },
+  "lane": "adaptive derived TRAIN conditional shortening",
+  "passes_per_phase": 2,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1358/auditor.json.gz": "03cce3c8d1374fbb2ee557aa071ad554c347a0b45197edce1a67e3e26598d746",
+      "results/E1364/auditor.json.gz": "304b2f8ede38901f49fcbbdef13ce835f18c90d39aa6d2e02857da0298141b65"
+    },
+    "producer": {
+      "results/E1358/producer.json.gz": "3381fa8f3831e9c1473c99b7b9dedaa4757f9cad2d2fc9bbc19abd87f2ae9b73",
+      "results/E1364/producer.json.gz": "2fd874bcf3926791c4bf2d02989edb25952e232c1c259be78bde7cfc4cc02439"
+    }
+  },
+  "study": "E1365",
+  "wall_seconds_per_phase": 60
+}

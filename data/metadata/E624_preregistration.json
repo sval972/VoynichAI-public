@@ -1,0 +1,29 @@
+{
+  "created_utc": "2026-10-15T09:11:51.053054+00:00",
+  "before_sourcefree_qualification": true,
+  "bindings": {
+    "experiments/E624_WORD_PATTERN_TABLE_PROTOCOL.md": "f6bd0b51b4e1a62690bd8479b651cb2931c836d8e13640d43443d7d575d0c3c9",
+    "src/statistics/word_pattern_support.py": "3c1860b2461a2bf644c80999b984e6c23264853eb6fbef2ae251853dde029d60",
+    "src/statistics/query_key_enumeration.py": "645772974ffc46b2ca6c78a59974f5400c21fbb328bfc7df6bb8c73f16a225c5",
+    "tests/test_word_pattern_support.py": "b51a1f4e94a4ba6dc4fff146cdad4394702e5d0883fd2d75784b45fe661cba62",
+    "tests/test_query_key_enumeration.py": "e05d25edb2db5ab34b8af1575f183c1cd68e7a0fe7be00c9710e45be59e1e4f0",
+    "results/E598/v1/models.json": "74bbf5ef140a3ac05221fc7237690e4289a81abf6196176fdb67459cc23d68c6",
+    "results/E615/retention_validation.json": "ca509ddfa67c54fda2e4a4fea299c1c600da96ec14c8a06e9db6d0c21d7e036a",
+    "results/E623/retention_validation.json": "722c7c23ecd0ea7bc6a18a9ea538f401246592cc829c642b1e2b846282e81302",
+    "tools/freeze_E624_word_patterns.py": "c1f5433a929553084293a7edb087ff13744d648399655f951d21c83a13c2d804",
+    "tools/register_E624_word_patterns.py": "41f90866fc2c686aad6cb6c5b8fbb822f7c633f398da91681588fe72b81e6290",
+    "tools/run_E624_word_patterns.py": "8ed158965e6ddb6296a4bc59c2050cfeb115f887f7c9e5eab128e98c23edc3c1",
+    "tools/verify_E624_word_patterns.py": "ffa0c854dee819c361e0a8b1c22e031745994442e338220f9b7f6db9a5ecd34e"
+  },
+  "models": 8696,
+  "scale_cases": 5000,
+  "seed": 624,
+  "test_modules": [
+    "tests.test_word_pattern_support",
+    "tests.test_query_key_enumeration"
+  ],
+  "max_seconds": 600,
+  "max_artifact_bytes": 157286400,
+  "stop_marker": "cache/E624_STOP_AFTER_CURRENT_CASE",
+  "no_native_search": true
+}

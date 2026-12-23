@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-17T04:45:10.866500+00:00",
+  "status": "PASS",
+  "P0": "PASS_SCOPED_CORRECTNESS",
+  "P1": "PASS",
+  "P2": "PASS_DIAGNOSTIC",
+  "P3": "PASS_EXPECTED_REFUSALS",
+  "checked_bindings": 45,
+  "cases": 35,
+  "measurements": 55,
+  "components": 95,
+  "ink_memberships": 525054,
+  "exact_derived_L_samples": 2362500,
+  "max_float_error": 2.220446049250313e-16,
+  "float_tolerance": 1e-12,
+  "producer_imports": false,
+  "independent_method": "NumPy transforms, direct within-class rational SSE, union-find and rational gates",
+  "shared_assumptions": "Pillow L/PNG codec, primed E757 hints, Python runtime; not external peer review",
+  "no_native_or_protected_body": true,
+  "views": 0,
+  "original_sources_unchanged": true,
+  "scope_closed": true
+}

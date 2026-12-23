@@ -1,0 +1,26 @@
+{
+  "experiment": "E083",
+  "frozen_utc": "2026-09-28T02:29:40.557786+00:00",
+  "protocol": "experiments/E083_historical_readiness_protocol_v1.md",
+  "sha256": "9f05a564457da64b3b4389e985572bc173702005da3144cf7299c847721b45aa",
+  "prior_seal": "results/E082/report_artifact_manifest.json",
+  "prior_seal_sha256": "06b4169661b9c544caf83af1ba8771bc6a407fd3837b92c3c112a11d3f46595c",
+  "prior_hash_count": 3779,
+  "inputs": {
+    "experiments/E083_design_brief.md": "b18eaeab7eb10f999201836ecf53e7b3b3fef435f00fed84006bd908236a8e64",
+    "reports/E038_TERMINAL_CONTROL_READINESS_REPORT.md": "91c96976383a19ce5a94100169c6603d833a1406b9eb89f398a7ce833993f6ab",
+    "results/E038/v1/readiness.json": "d42feed6e5341b877beb15595fe06912dc9d382a6c31b74990d75b871da7f6f1",
+    "data/metadata/E038_acquisition.json": "cff7c0c14528d2f988d0eba4f5b90387e633fd5f143c7407ca2e18cf6cd84e17",
+    "data/raw/E038_sources/vienna_tree.json": "5e74e25c673b8ce5df164c9bef328102882f35b16a5f0b0fa478f35bc3f19b1e"
+  },
+  "limits": {
+    "search_queries": 6,
+    "web_pages": 30,
+    "http_attempts": 48,
+    "nonimage_bytes": 20000000,
+    "image_bytes": 10000000,
+    "total_bytes": 100000000,
+    "images": 2,
+    "annotations_per_candidate": 2
+  }
+}

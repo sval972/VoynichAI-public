@@ -1,0 +1,16 @@
+{
+  "utc": "2026-10-16T19:04:27.493357+00:00",
+  "before_profiles_implementation_outcomes": true,
+  "max_tested": 1000000,
+  "max_certificates": 10000,
+  "phase_seconds": 60,
+  "output_byte_cap": 16777216,
+  "no_cipher_or_reference_stream_input": true,
+  "bindings": {
+    "experiments/E743_GRAMMAR_RELABELING_PROTOCOL.md": "581a7f7666f584926e8c626953cf95c6566ba9b554bc79487ddcdc500008468c",
+    "tools/register_E743_grammar_symmetry.py": "c6cbf665b05dd8d9f973f80b6eeed130e027d473c2d62437b72442a6f5774d04",
+    "results/E734/v1/vocabulary_oracles.jsonl.gz": "ddc5309487d040781f605ce0fd709b8d7cd590b400b7d77c4b2bd2602516dcdb",
+    "results/E732/v1/compiled_inventory.json": "1c9adca872aab41051faf076b609a27698452ffcac1634450d7c26bfe8a8b83c",
+    "results/E734/v1/independent_audit.json": "bbe642b9ca96d2b5796269cf6d483b183ea865cd4e7f0d0d05fa89c169cc2752"
+  }
+}

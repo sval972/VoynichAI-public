@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-15T21:37:59.079646+00:00",
+  "bindings": {
+    "experiments/E689_NULL_COPY_ROLE_RELAXATION_PROTOCOL.md": "340e0a71effa8b670c54184584661d50b29a2aeb4ddd44f0530e7ccc19c86ba5",
+    "tools/register_E689_null_copy.py": "c63950c56dc8b6e2a892e47cea9feea125075b9c0abe7b0502622be42544e876",
+    "results/E688/report_artifact_manifest.json": "96c987add48a0cdd4e1fc197d1653ba89827fc0f8350c0034338c1c4ed20a1d4",
+    "results/E688/v1/INPUT/all_proper_power_targets.json": "a3d647c23843e634a704ac371f30e0763d1c386ec5452c6b3de95822aff3995d",
+    "results/E660/v1/INPUT/source_type_powers.jsonl.gz": "0743f470c86e2278b221e165413eb28c8a2eb1f9d4c6c6d7f7fe674a0960fabc",
+    "results/E671/v1/INPUT/native_types.jsonl.gz": "40feb0b867b5421de0aebc787ffe941c2d582a452b8a443d21b2201e80703a6a",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/E660_independent_powers.py": "0a75f7f298d67883b92765b6e31bc77ca3d56122e16b897fe39577dea4174d7b"
+  },
+  "before_nullable_multi_copy_implementation_or_outputs": true,
+  "control_models": 1000,
+  "control_questions": 1080000,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E689_STOP_AFTER_CURRENT_QUESTION",
+  "bounds": [
+    1,
+    2,
+    4
+  ],
+  "roles": [
+    "NULL",
+    "COPY",
+    "LITERAL"
+  ],
+  "close_copy_null_word_power_hierarchy_afterward": true,
+  "native_scope": "Existing TRAIN proper-power records only; no word dropped as null"
+}

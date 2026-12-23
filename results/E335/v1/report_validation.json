@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "bb628347c18f85405c49c84bf8ab1dfc72a68d563fc3f26abeb54debfccbae0e",
+  "independent_audit_pass": true,
+  "plain_language_complete": true,
+  "all_prior_editions_preserved": true,
+  "retrospective_not_new_native_analysis": true,
+  "workers_closed_before_seal": true
+}

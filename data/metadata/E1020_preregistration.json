@@ -1,0 +1,15 @@
+{
+  "utc": "2026-10-22T14:14:10.886704+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_external_call": true,
+  "candidate_status": "AGENT_PROPOSED_UNVERIFIED",
+  "bindings": {
+    "experiments/E1020_STROKE_GROUPING_LOCATOR_PROTOCOL.md": "3de721587b76bd5595a6689929545cb09cc05c90b03c9602cdcd62d794ce669e",
+    "data/metadata/E1020_input_spec.json": "6aee63d4219f4fc92f7604d6f3c97c36cc1bc7164423a6da1417cc49bb3b4dd5",
+    "data/metadata/E1020_proposed_namespace_history.json": "2b258939cc564df671ab6c4687e15d0c6bb92e47702759228f15c1651b83ee89",
+    "reports/RESEARCH_DECISION_AFTER_E1019.md": "7af5f87dc0cc6ff0d154d2c7f8eb6d98b945c71b29127b8f00e0caea28af2bc0",
+    "reports/E1019_COLLAPSED_AXIS_LIMIT_REPORT.md": "436011ab7ad2b9a22295002a98209b84ffab2efbc72faece36e0b54ab5f248f9",
+    "results/E1019/v1/independent_audit.json": "960fd32b2289a89574e80678d8546dff57ce91331b0cb9695fec34b8450c54f6",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "outcome": "UNASSESSABLE_SUPPORT",
+  "effect_score": "NOT_RUN",
+  "allocations": 0,
+  "readiness": [
+    {
+      "configuration": "ZL_EVA",
+      "ready": false,
+      "aligned_pairs": 1250,
+      "groups": 35,
+      "variable_pairs": 78,
+      "variable_groups": 20,
+      "movement_is_not_power": true
+    },
+    {
+      "configuration": "IT_EVA",
+      "ready": true,
+      "aligned_pairs": 7890,
+      "groups": 43,
+      "variable_pairs": 376,
+      "variable_groups": 34,
+      "movement_is_not_power": true
+    }
+  ]
+}

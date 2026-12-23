@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-10-13T04:01:05.540406+00:00",
+  "bindings": {
+    "experiments/E499_COMPATIBLE_KEY_IDENTIFIABILITY_DIAGNOSTIC_PROTOCOL.md": "0b0b98dc1352d4d3d0f6ebdfcfbc44eea7ebd086af2ee91fea6e6698ae196221",
+    "src/statistics/unit_word_incidence.py": "9373bd921b56bc9ea6dc35760c4743c63816b17cd4035af5b4867694622a1841",
+    "src/statistics/unit_expansion_boundary_diagnostic.py": "a61aac848e82d2005de82cefa2c18e655174e8f09f0ee94e40e2115308b6cf75",
+    "tests/test_unit_word_incidence.py": "b81228c9dd575cbe0dd2806ea0cb77b823b00a0f0b5aa96c3f95aa81d3e370a7",
+    "tests/test_unit_expansion_boundary_diagnostic.py": "67eb0d0b8cb0fe1fc803423c289bf65f8796dab05537b96cd6a3e36899b67841",
+    "tools/register_E499_identifiability.py": "930cc59a04e4d0332daef31fe83658695b7ff66a0ed0f7d0030387c106149ea9",
+    "tools/run_E499_identifiability.py": "12e4ccc01f417a1fc6400950f4e61e2a657e3b3b59a7fd6bd78d5e59e56da2bb",
+    "tools/verify_E499_identifiability.py": "a7e19f344f071d45dca735471930571a4a2cc3a00d66fd56b8bb897081bf4bce",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f",
+    "results/E498/retention_validation.json": "7939c677e0683c73f77ddbbc2d738154fc358020d5b80fd105adf73a5b7d1b1b",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source": "results/E498/v1/case_0.json",
+  "all_keys": 80,
+  "maximum_expansion": 16
+}

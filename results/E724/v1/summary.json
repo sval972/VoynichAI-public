@@ -1,0 +1,304 @@
+{
+  "pairs": 2743,
+  "models": [
+    "ID",
+    "I1",
+    "I2",
+    "E1",
+    "E2",
+    "B1",
+    "B2",
+    "UNRESTRICTED"
+  ],
+  "classes": {
+    "COMPLETE_RECONSTRUCTION_KEY_PRESENT": {
+      "ID": {
+        "pairs": 2383,
+        "statuses": {
+          "COMPLETE": 1111,
+          "INCOMPATIBLE": 1272
+        },
+        "global_min_attained": 1111,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 0
+      },
+      "I1": {
+        "pairs": 2383,
+        "statuses": {
+          "COMPLETE": 1464,
+          "INCOMPATIBLE": 919
+        },
+        "global_min_attained": 1464,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 162,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 353
+      },
+      "I2": {
+        "pairs": 2383,
+        "statuses": {
+          "COMPLETE": 1487,
+          "INCOMPATIBLE": 896
+        },
+        "global_min_attained": 1487,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 184,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 376
+      },
+      "E1": {
+        "pairs": 2383,
+        "statuses": {
+          "COMPLETE": 1645,
+          "INCOMPATIBLE": 738
+        },
+        "global_min_attained": 1645,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 1,
+        "universal_output_support": 190,
+        "nonidentical_protected_core_global_fits": 528
+      },
+      "E2": {
+        "pairs": 2383,
+        "statuses": {
+          "COMPLETE": 1838,
+          "INCOMPATIBLE": 545
+        },
+        "global_min_attained": 1826,
+        "finite_higher_cost": 12,
+        "ambiguous_minimum_paths": 158,
+        "universal_output_support": 443,
+        "nonidentical_protected_core_global_fits": 612
+      },
+      "B1": {
+        "pairs": 2383,
+        "statuses": {
+          "COMPLETE": 2119,
+          "INCOMPATIBLE": 264
+        },
+        "global_min_attained": 2119,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 227,
+        "universal_output_support": 190,
+        "nonidentical_protected_core_global_fits": 1002
+      },
+      "B2": {
+        "pairs": 2383,
+        "statuses": {
+          "COMPLETE": 2346,
+          "INCOMPATIBLE": 37
+        },
+        "global_min_attained": 2346,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 423,
+        "universal_output_support": 512,
+        "nonidentical_protected_core_global_fits": 1070
+      },
+      "UNRESTRICTED": {
+        "pairs": 2383,
+        "statuses": {
+          "COMPLETE": 2383
+        },
+        "global_min_attained": 2383,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 439,
+        "universal_output_support": 2383,
+        "nonidentical_protected_core_global_fits": 0
+      }
+    },
+    "COMPLETE_UNFLAGGED": {
+      "ID": {
+        "pairs": 356,
+        "statuses": {
+          "COMPLETE": 324,
+          "INCOMPATIBLE": 32
+        },
+        "global_min_attained": 324,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 0
+      },
+      "I1": {
+        "pairs": 356,
+        "statuses": {
+          "COMPLETE": 326,
+          "INCOMPATIBLE": 30
+        },
+        "global_min_attained": 326,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 1,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 2
+      },
+      "I2": {
+        "pairs": 356,
+        "statuses": {
+          "COMPLETE": 326,
+          "INCOMPATIBLE": 30
+        },
+        "global_min_attained": 326,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 1,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 2
+      },
+      "E1": {
+        "pairs": 356,
+        "statuses": {
+          "COMPLETE": 350,
+          "INCOMPATIBLE": 6
+        },
+        "global_min_attained": 350,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 18,
+        "nonidentical_protected_core_global_fits": 25
+      },
+      "E2": {
+        "pairs": 356,
+        "statuses": {
+          "COMPLETE": 350,
+          "INCOMPATIBLE": 6
+        },
+        "global_min_attained": 350,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 94,
+        "nonidentical_protected_core_global_fits": 13
+      },
+      "B1": {
+        "pairs": 356,
+        "statuses": {
+          "COMPLETE": 355,
+          "INCOMPATIBLE": 1
+        },
+        "global_min_attained": 355,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 3,
+        "universal_output_support": 18,
+        "nonidentical_protected_core_global_fits": 30
+      },
+      "B2": {
+        "pairs": 356,
+        "statuses": {
+          "COMPLETE": 356
+        },
+        "global_min_attained": 356,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 4,
+        "universal_output_support": 94,
+        "nonidentical_protected_core_global_fits": 19
+      },
+      "UNRESTRICTED": {
+        "pairs": 356,
+        "statuses": {
+          "COMPLETE": 356
+        },
+        "global_min_attained": 356,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 4,
+        "universal_output_support": 356,
+        "nonidentical_protected_core_global_fits": 0
+      }
+    },
+    "INCOMPLETE": {
+      "ID": {
+        "pairs": 4,
+        "statuses": {
+          "NOT_EVALUABLE": 4
+        },
+        "global_min_attained": 0,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 0
+      },
+      "I1": {
+        "pairs": 4,
+        "statuses": {
+          "NOT_EVALUABLE": 4
+        },
+        "global_min_attained": 0,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 0
+      },
+      "I2": {
+        "pairs": 4,
+        "statuses": {
+          "NOT_EVALUABLE": 4
+        },
+        "global_min_attained": 0,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 0
+      },
+      "E1": {
+        "pairs": 4,
+        "statuses": {
+          "NOT_EVALUABLE": 4
+        },
+        "global_min_attained": 0,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 0
+      },
+      "E2": {
+        "pairs": 4,
+        "statuses": {
+          "NOT_EVALUABLE": 4
+        },
+        "global_min_attained": 0,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 0
+      },
+      "B1": {
+        "pairs": 4,
+        "statuses": {
+          "NOT_EVALUABLE": 4
+        },
+        "global_min_attained": 0,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 0
+      },
+      "B2": {
+        "pairs": 4,
+        "statuses": {
+          "NOT_EVALUABLE": 4
+        },
+        "global_min_attained": 0,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 0
+      },
+      "UNRESTRICTED": {
+        "pairs": 4,
+        "statuses": {
+          "NOT_EVALUABLE": 4
+        },
+        "global_min_attained": 0,
+        "finite_higher_cost": 0,
+        "ambiguous_minimum_paths": 0,
+        "universal_output_support": 0,
+        "nonidentical_protected_core_global_fits": 0
+      }
+    }
+  },
+  "HJ2": "SUPPORTED_ON_FIXED_PAIRS",
+  "HJ2_failure_pair_ids": [],
+  "HJ2_censored_pair_ids": [],
+  "nonidentical_unflagged_protected_core_B2_exists": true,
+  "known_boundaries_supplied": true,
+  "no_native_language_or_phonological_rule_identified": true
+}

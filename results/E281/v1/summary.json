@@ -1,0 +1,72 @@
+{
+  "observations": 1502,
+  "groups": [
+    {
+      "case": 0,
+      "weight_index": 0,
+      "queries": 341,
+      "sum_evidence": 1.0000000000000002,
+      "graph_states": 23869,
+      "graph_edges": 25860,
+      "seconds": 0.20052759999816772
+    },
+    {
+      "case": 0,
+      "weight_index": 1,
+      "queries": 341,
+      "sum_evidence": 1.0000000000000002,
+      "graph_states": 23869,
+      "graph_edges": 25860,
+      "seconds": 0.07243090000702068
+    },
+    {
+      "case": 1,
+      "weight_index": 0,
+      "queries": 69,
+      "sum_evidence": 1.0000000000000002,
+      "graph_states": 6315,
+      "graph_edges": 11932,
+      "seconds": 0.09027549999882467
+    },
+    {
+      "case": 1,
+      "weight_index": 1,
+      "queries": 69,
+      "sum_evidence": 1.0,
+      "graph_states": 6315,
+      "graph_edges": 11932,
+      "seconds": 0.011666200007312
+    },
+    {
+      "case": 2,
+      "weight_index": 0,
+      "queries": 341,
+      "sum_evidence": 1.0,
+      "graph_states": 17781,
+      "graph_edges": 18540,
+      "seconds": 0.1616470000008121
+    },
+    {
+      "case": 2,
+      "weight_index": 1,
+      "queries": 341,
+      "sum_evidence": 1.0000000000000004,
+      "graph_states": 17781,
+      "graph_edges": 18540,
+      "seconds": 0.05668950000836048
+    }
+  ],
+  "fixtures": 25,
+  "EM_updates": 60,
+  "initial_log_likelihood": -3036.7183250940466,
+  "final_log_likelihood": -2590.5014760577837,
+  "final_parameter_change": 1.0282485973789335e-10,
+  "producer_predictions": {
+    "independent_exhaustive_agreement_pending": true,
+    "all_six_total_evidences_normalized": true,
+    "penalized_progress_and_improvement": true
+  },
+  "independent_agreement_requires_audit": true,
+  "no_historical_native_or_recovery_claim": true,
+  "seconds": 1.5739173000038136
+}

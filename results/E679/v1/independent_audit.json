@@ -1,0 +1,37 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-15T20:05:47.101581+00:00",
+  "font_programs": 2,
+  "used_units": 95,
+  "source_embedded_font_bytes": 34536,
+  "decomposed_commands": 10113,
+  "cross_pairs": 276,
+  "statuses": {
+    "EMPTY_OUTLINE_RETAINED": 94,
+    "OUTLINE_MISMATCH": 181,
+    "QUALIFIED_IDENTICAL_PROGRAM_OUTLINE_METRICS": 1
+  },
+  "qualified_aliases": [
+    {
+      "a": {
+        "font_object": [
+          25,
+          0
+        ],
+        "encoded_hex": "3d"
+      },
+      "b": {
+        "font_object": [
+          84,
+          0
+        ],
+        "encoded_hex": "0020"
+      },
+      "status": "QUALIFIED_IDENTICAL_PROGRAM_OUTLINE_METRICS"
+    }
+  ],
+  "manual_recursive_component_expansion": true,
+  "no_producer_mapping_canonicalizer_comparator_imports": true,
+  "external_pypdf_fontTools_shared": true,
+  "no_answers_images_or_key_extension": true
+}

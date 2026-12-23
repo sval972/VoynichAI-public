@@ -1,0 +1,37 @@
+{
+  "frozen_utc": "2026-10-09T12:25:27.109310+00:00",
+  "bindings": {
+    "experiments/E440_INSTITUTIONAL_TRAIN_FOLDOUT_ACQUISITION_PROTOCOL.md": "0bc963dc4a335292afd318124b28e36d0570bcd51c700e5c31d68c96c2fb0700",
+    "tools/E440_institutional_selection.py": "80cc73a122dff88732f96d729ddeac20169815151a042f3f8b6fb6fe6e6862b7",
+    "tests/test_E440_institutional_selection.py": "80987b816aab7209328e8fafbd3a2d1caaf944ebdb9147871113f9a4787e4b20",
+    "tools/register_E440_institutional_foldout.py": "797c657f38802512f709baffb2f9953699319caad3c8fcfdbd50ce3f4955d13c",
+    "tools/acquire_E440_institutional_foldout.py": "7a8e5c3787a1d4a0e618d200558e9fa38d72a18ab9fb26397c13ad458acf7770",
+    "tools/freeze_E440_sources.py": "10d26cd2e55b6198b2f92f21ad4b4aea133a41f7128c8065a2074edae15efa0c",
+    "tools/verify_E440_institutional_foldout.py": "284e58266638eaa74aa2d5e76656901d7d39d0da8ad83db02ec3d1c3ba1215c1",
+    "data/metadata/yale_canvases.json": "502adcf4c277b8269c779166290a34baf1376866f57e15165c08377aa3c518f5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/source_inventory.json": "87315564e279f8bc4d3b717b69506f46bc18addcf668e105267f47b6bdc40450",
+    "results/E439/retention_validation.json": "8b32f60daa668a12ea19443affa895de5f9a66f5122f4a2f287fcb82ed098102",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "selection": {
+    "physical_group": "f85_f86",
+    "role": "TRAIN",
+    "canvas_index": 157,
+    "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006231",
+    "label": "85v and 86r (foldout)",
+    "expected_size": [
+      7925,
+      7268
+    ],
+    "source_image_url": "https://collections.library.yale.edu/iiif/2/1006231/full/full/0/default.jpg",
+    "source_info_url": "https://collections.library.yale.edu/iiif/2/1006231/info.json"
+  },
+  "maximum_requests": 2,
+  "maximum_seconds": 300,
+  "maximum_metadata_bytes": 1048576,
+  "maximum_image_bytes": 67108864,
+  "maximum_decoded_pixels": 120000000,
+  "maximum_manual_views": 0,
+  "no_annotation_coordinate_transfer": true
+}

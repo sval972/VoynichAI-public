@@ -1,0 +1,9 @@
+# LR056 — Text-only interactive catalog metadata for the observed Oxford lead
+
+Separately registered after LR055's static loading limitation. Use the observed institution search URLhttps://digital.bodleian.ox.ac.uk/search/and browser APIs. No native Windows application automation, external code download or guessed item IDs. At most two search submissions using the documented title forms "Jyotiratnamala" and "Jyotiṣaratnamālā", six navigations and twelve text/DOM state reads. Inspect first metadata-ranked matching item; no shape-based selection.
+
+Same admission gates: namedinstitutionalitem, explicitIndic script, copydatewholly1250–1650withqualifiers, individualdigitalimage route/identifier/rights or explicitunknown. Acquisitiondate1666notcopydate1644. Search generic collections are leads only. Preserve all refusals and metadatauncertainty; no broadened dates or replacement sourcechosenbyresemblance.
+
+No explicit screenshots, source image download/fullimage navigation, transcription/gloss extraction, native/protected values or resemblance measurement. A browser tool's automatic initialUIthumbnail exposure, ifany, is recorded as incidentalpriming, not used for selection or a freshpaleographic test. Capturetext states/observed metadata and exactarguments insideproject; distinguish DOM/provider text from originalHTTP/image bytes and from observer receipts. Do not label partial/truncated receipts as complete source copies.
+
+Read browserAPI documentation beforedependentinteraction. No hiddennetwork/JS-pageexecution, auth, contact, purchase, upload, cloud provisioning or outsideprojectfiles. Read-onlyinstitutional searches reversiblewithinuserresearchauthorization. Ifinteractiveinterface cannotprovide metadata, NOT_READY; keepH012untested. Newreportplainlanguagequestion/approach/findings/limitations/nextstep. Exactimages/comparison requirelaterseparateprotocol.

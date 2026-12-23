@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-19T06:21:28.052801+00:00",
+  "before_implementation_or_request": true,
+  "url": "https://arxiv.org/pdf/2609.20835v1",
+  "byte_cap": 8388608,
+  "max_GETs": 1,
+  "known_work_not_new_discovery": true,
+  "version_pin_operational_hypothesis": true,
+  "external_size_or_checksum_or_printed_identity_known": false,
+  "no_parser_or_page_reading": true,
+  "bindings": {
+    "experiments/E838_KNOWN_PASTICHE_PDF_ACQUISITION_PROTOCOL.md": "4aeaba04e22c8d5793ca31f67986f9b2239efb7967a3998e40a2a211f77d03f7",
+    "tools/register_E838.py": "397410ad15b5062b5127faa1073de0877ccb0aa96a12c339d2534217fb0872da",
+    "reports/LR003_TOPIC_AND_PASTICHE_ABSTRACT_SCREEN.md": "c38ff458642fab2c4d096eb4109d6a1a8a26ffd72613fa22e128691400ea586d",
+    "results/LR003/v1/source_anchors.json": "22f384de922c943a7518acec06299dc958ab94ff6b864e1f1b0d38b8662d4eda",
+    "results/LR003/v1/reading_scope.json": "32f67ce7bff9a006fcce34bb68ca128ced0ac7ffc9f8f000bcc385a65957d9bf",
+    "data/metadata/LR003_abstract_sources.json": "7dff794d4d9c3d931bbc60d1124d7d550a3cc48d3b7897f7ffb07b995dda3b5c",
+    "reports/LR152_RECENT_PRIMARY_RESEARCH_REPORT.md": "a654fdcc8eb5194adcf2fd9d23c315fca1fd331f0beb44cc20307ffbf35d8ebe",
+    "literature/notes/LR152/history_reconciliation.json": "a96e9a84432f316fbb496937788bea90df1f202a0665d7c85ee3cd0a20ab2a95",
+    "logs/source_history_lookups/LR153_proposal_rejected_v1.json": "c3eb18412280614af16052a4a1eaf4a96299d346178a6b422d421edee7624932",
+    "logs/source_history_lookups/E838_pastiche_v1_pdf_pages1_8.json": "cb7298cdcdc9c74972fda451969f144fb918d263d54233f152df0a1636ac95ad",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E837_EXACT_MORPHOLOGY_PDF_ACQUISITION_REPORT.md": "5d43774191085b4cff483ac9f8e20169a50c6f426461efa3f0c64acfa0796c46",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "results/OP005/v1/independent_audit_v2.json": "2c59ab3f27aacf9bfd85ea9155b7d55ba505d6e0bf5ff658782a9b51b38359b2",
+    "logs/source_history_lookups/E838_manual_history_v1.json": "9d500eb62b15fbb1deba472d11a4a81106cb0ffb71271c0e87cb327e647ac7b1"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "utc": "2026-10-22T14:26:28.619860+00:00",
+  "primary_forecast": false,
+  "before_implementation_or_external_call": true,
+  "candidate_identity_and_annotation_UNVERIFIED": true,
+  "semantic_observers": 1,
+  "bindings": {
+    "experiments/E1021_GROUPING_DOCUMENTARY_PROTOCOL.md": "eb5d484219ce80a601bf08991191ca87df9408b6b8f5d2318616d7e9464acaa5",
+    "data/metadata/E1021_input_spec.json": "2425249019bde68034b34348aad56d559455cae9f3022ce2a5579c12b41746a7",
+    "data/metadata/E1021_proposed_README_history.json": "823b9f63f7ef2d917533e2c3cbfef5b7f80657fff5844b84ed09b1a7cae21bf0",
+    "reports/RESEARCH_DECISION_AFTER_E1020.md": "b4b20043554fcdc5c9b1344ec44d5a9e9c59fcd4e4fe3bed1c99b683d0ec4680",
+    "results/E1020/v1/independent_audit.json": "4097fa882ebf974bc9b970649777073ea9f344541c6c266aa2fed824950e6d9f",
+    "data/metadata/E1020_selector_refusal_preservation_note.json": "c157b4f9498400b81510926a394d727f9063f5e50ad8ad29fc79e5c4fb1776cc",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d"
+  }
+}

@@ -1,0 +1,23 @@
+from pathlib import Path
+import sys,ast
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import read,write,sha,now
+reg=read('data/metadata/E1044_preregistration.json');entries=[]
+def add(key,path):
+ assert path in reg['bindings']and sha(path)==reg['bindings'][path];entries.append(dict(key=key,path=path,SHA256=sha(path),kind='COMPLETED_AUTHORED_METADATA_NOT_SOURCE_WINDOW'))
+for n in range(1025,1044):add('E'+str(n)+'_outcome','data/metadata/E'+str(n)+'_process_outcome.json')
+for scope in ['E1027','E1028','E1037','E1038','E1039','E1040','E1042','E1043']:add(scope,'results/'+scope+'/v1/independent_audit.json')
+for scope in ['E1025','E1029','E1030','E1034','E1041','E1043']:add(scope+'_assessment','results/'+scope+'/v1/documentary_assessment.json')
+for key,path in [('absence','data/metadata/E1017_original_unsupported_absences_note.json'),('extra_exposure','data/metadata/E1022_postseal_additional_exposure_note.json'),('no_body_E1026','data/metadata/E1026_no_body_preservation_note.json'),('no_body_E1032','data/metadata/E1032_no_body_preservation_note.json')]:add(key,path)
+write('data/metadata/E1044_context_inputs.json',dict(utc=now(),inputs=entries,selected_only_from_registered_metadata=True,documentary_source_windows_NOT_DECODED=True,E1043_original_return_NOT_DECODED=True,no_new_source_reading=True))
+before={};after={}
+for name in ['E1024_io','E1024_contract','build_E1024','audit_E1024','E1024_lifecycle','qualify_E1024','qualify_E1024_release','freeze_E1024','issue_E1024_launch','prepare_E1024_reading','record_E1024_reading','close_E1024']:
+ old='tools/'+name+'.py';new=old.replace('E1024','E1044');before[old]=sha(old);s=(R/old).read_text().replace('E1024','E1044').replace('v0.18','__NEW__').replace('v0.17','v0.18').replace('__NEW__','v0.19').replace('v017','v018').replace('results/E994/v1/claims.json','results/E1024/v1/claims.json')
+ if name=='E1024_io':s=s.replace('\ndef permit():',"\n for f in ['data/metadata/E1026_no_body_preservation_note.json','data/metadata/E1032_no_body_preservation_note.json']:\n  n=read(f);assert sha(n['packet'])==n['packet_SHA256']and not local(n['original_missing_entity_path']).exists()\n assert not local('results/E1043/v1/source_reading/whole_source_utf8.txt').exists()\n\ndef permit():",1)
+ if name=='audit_E1024':
+  start=s.index(' required=[');end=s.index('\n normalized=',start);s=s[:start]+" required=['**Question.**','**Approach.**','**Findings.**','**Limitations.**','**Next step.**','forecasts remain None, not False','not observed history','not independent new confirmation','not external researchers','No paper has been submitted or published','Statistical prediction with justified priors is not excluded','Main native validation/test text stays closed','No native source, model, feature, anchor or corpus was admitted','not a fresh full historical payload byte audit','additional TRUNCATED exposure','exact additional original return not retained/recorded','Original UJIpenchars and Version2 remain separate witnesses','Frame.prediction_pass=True there records a failed cap check','negative coordinate tokens','not authenticated physical pen contacts','No larger cap, source prefix/tail or query/domain/client/copy rescue']"+s[end:]
+ if name=='E1024_lifecycle':s=s[:s.index('def close():')]+"def close():\n from tools.E1044_finish import close as finish\n finish()\n"
+ if name=='qualify_E1024':
+  start=s.index(' mutations=[');end=s.index('\n for key,path,value in mutations:',start);s=s[:start]+" mutations=[('absence',['original_scientific_predictions'],[False,None]),('E1028',['prediction_pass'],True),('E1034_assessment',['support','pen_contact_boundary_semantics'],True),('E1040',['physical_or_native_reference_admission'],True),('E1042',['projection','construction','not_observed_history'],False),('E1042',['projection','construction','status'],'OBSERVED_HISTORY'),('E1043',['prediction_pass'],False),('E1043',['projection'],{}),('E1043_assessment',['support','manuscript_study'],False),('E1038',['projection','test_character_or_body_decodes'],1),('E1037',['projection','text_or_record_parses'],1),('no_body_E1032',['entity_retained_bytes'],1),('extra_exposure',['exact_original_additional_tool_return_retained'],True)]"+s[end:]
+ ast.parse(s);(R/new).open('x',encoding='utf8',newline='\n').write(s);after[new]=sha(new)
+assert all(sha(p)==h for p,h in before.items());write('data/metadata/E1044_framework_preparation.json',dict(utc=now(),original_sources_unchanged=before,new_bindings=after,no_builder_or_auditor_run=True,context_inputs_metadata_only=True));print('E1044 retrospective framework/context inputs prepared; prior files unchanged, actual paper/ledger absent.')

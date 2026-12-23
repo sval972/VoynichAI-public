@@ -1,0 +1,11 @@
+import json,collections,hashlib
+from tools.E865_reader import record
+def text(a):
+ v={k:a[k] for k in ['P0','P1','P2','P3','prediction_all_gates_pass']};v['evaluation']=a['evaluation'];p=None if a['producer_record']is None else a['producer_record']['value'];q=None if a['reference_record']is None else a['reference_record']['value']
+ if p is not None:
+  v.update(distribution_versions={r['name']:r['version'] for r in p['distribution_metadata']},primary_imports=p['primary_imports'],runtime_probes_completed=p['runtime_probes_completed'],diagnostic=p['diagnostic'],module_ledger_diagnostic=p['module_ledger_diagnostic'],module_origin_counts=dict(collections.Counter(r['kind'] for r in p['loaded_module_files'])),denied_audit_attempts=p['denied_audit_attempts'],source_cache_pyc_count=p['source_cache_pyc_count'],tokenizer=None if p['tokenizer']is None else {k:p['tokenizer'][k] for k in ['model_name','shape','dtype','device']},synthetic_serialization=p['serialization'])
+ if q is not None:
+  v['independent_reference']=dict(primary_all_exact=q['primary_all_exact'],loaded_all_exact=q['loaded_all_exact'],site_order_match=q['site_order_match'],tokenizer_match=q['tokenizer_match'],expected_token_ID_matrix_SHA256=hashlib.sha256(json.dumps(q['expected_token_IDs'],separators=(',',':')).encode('ascii')).hexdigest(),serialization_strict_pass=q['serialization']is not None and q['serialization_error']is None,serialization_error=q['serialization_error'],issues=q['issues'],no_target_imports=q['no_target_imports'])
+ v['limits']='Fixed import/current-byte/source-cache and limited synthetic ASCII tokenizer/F32 safetensors probes only. Current bytes not publisher/security/full DLL/OS/model readiness; Python audit not OS firewall or all FD/native side-effect proof. Loaded ledgers depend on frozen producer enumeration; reference freshly hashes reported selected files and independently checks probes, not target import failure cause. UNKNOWN version attributes/differences remain UNKNOWN. No real weights/model/source images/native/language/key/translation. E870/E872partials/E873unregistered draft/E855absences/E856design/E861differences/E867capstop/E847reserved flags preserved;14originalP0partials.';s=json.dumps(v,ensure_ascii=True,indent=2,allow_nan=False)+'\n'
+ if not s.isascii() or len(s)>14000:raise ValueError('runtime probe summary cap')
+ return s

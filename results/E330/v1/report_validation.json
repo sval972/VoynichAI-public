@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "report_sha256": "17e7eef1c50f53bc89af2e9dc7b0376754d034f3ef13732ebf28e1af4e0b5854",
+  "plain_language_complete": true,
+  "workers_closed_before_seal": true,
+  "limited_reused_TRAIN_not_confirmation": true
+}

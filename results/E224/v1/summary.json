@@ -1,0 +1,28 @@
+{
+  "gates": {
+    "all_packets_lossless": true,
+    "graph_degree_alphabet_invariance": true,
+    "closedforms_match_paths_recurrence": true,
+    "nonstationary_drift_stationary_constant": true,
+    "positive_covariance_correlation_bound": true,
+    "all_prefix_moments_exact": true
+  },
+  "joint_generated_control": true,
+  "packets": 781,
+  "positions": 60,
+  "prefixes": 56,
+  "hidden_state_paths": 32764,
+  "covariance": [
+    1,
+    25
+  ],
+  "minimum_squared_correlation": [
+    9,
+    10
+  ],
+  "fixed_code_transition_emissions": true,
+  "nonstationary_initial_not_stationary_source": true,
+  "population_not_finite_sample_measurement": true,
+  "source_free": true,
+  "no_native_or_paper_replication": true
+}

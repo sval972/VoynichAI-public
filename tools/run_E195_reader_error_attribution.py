@@ -1,0 +1,13 @@
+from pathlib import Path
+import sys,gzip,json,itertools,time,subprocess
+sys.path.insert(0,str(Path.cwd()));sys.set_int_max_str_digits(0)
+from tools.run_positional_inventory import load,dump,sha
+from src.statistics.optimal_edit_attribution import alignment_attribution
+from src.statistics.edit_attribution_summary import summarize_attributions
+O=Path('results/E195/v1');r=load('data/metadata/E195_preregistration.json');assert not (O/'qualification_grid.json').exists();start=time.perf_counter()
+for p,h in {**r['inputs'],**r['code']}.items():assert sha(p)==h,p
+assert sha(r['protocol'])==r['sha256'];assert load('results/E191/v1/validation.json')['status']=='pass';seq=[list(x) for n in range(4) for x in itertools.product((2,3),repeat=n)];grid=[alignment_attribution(a,b) for a in seq for b in seq];assert len(grid)==225;dump(O/'qualification_grid.json',grid);q=subprocess.run([sys.executable,'-X','utf8','tools/verify_E195_reader_error_attribution.py','--qualification-only'],capture_output=True,text=True);dump(O/'qualification_process.json',dict(returncode=q.returncode,stdout=q.stdout,stderr=q.stderr));assert q.returncode==0 and load(O/'qualification_validation.json')['status']=='pass';source=[json.loads(t) for t in Path('results/E191/v1/endpoint_outputs.jsonl').read_text(encoding='utf8').splitlines()];records=[]
+for i,z in enumerate(source):
+ a=alignment_attribution(z['target_labels'],z['predicted_labels']);assert a['edit_distance']==z['edit_errors'];records.append(dict(index=z['index'],arm=z['arm'],mode=z['mode'],role=z['role'],subset=z['subset'],attribution=a))
+ if (i+1)%256==0:print(dict(attributed=i+1,total=2048,seconds=time.perf_counter()-start),flush=True)
+assert len(records)==2048;(O/'attributions.jsonl.gz').write_bytes(gzip.compress(''.join(json.dumps(z,ensure_ascii=False,separators=(',',':'))+'\n' for z in records).encode('utf8'),mtime=0));s=summarize_attributions(records);dump(O/'attribution_summary.json',s);dump(O/'summary.json',dict(status='complete_pending_independent_verification',qualified_small_pairs=225,endpoint_rows=2048,FIT_rows=sum(z['role'].startswith('fit') for z in records),background_rows=sum(not z['role'].startswith('fit') for z in records),ambiguous_endpoint_alignments=sum(z['attribution']['optimal_alignment_paths']>1 for z in records),group_summary_rows=len(s['groups']),class_summary_rows=len(s['classes']),position_summary_rows=len(s['positions']),substitution_pair_rows=len(s['substitution_pairs']),uniform_optimal_alignment_is_diagnostic_not_physical_posterior=True,no_new_training_or_decoder_selection=True,exploratory_after_endpoint_metrics_seen=True,CAL_FINAL_native_exposed=False,seconds=time.perf_counter()-start));print(load(O/'summary.json'))

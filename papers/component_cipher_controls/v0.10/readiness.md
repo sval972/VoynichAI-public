@@ -1,0 +1,1 @@
+Frozen internal draft awaiting exact-claim/link/figure audit and generated-figure visual review. Unsubmitted/unpublished; no manuscript language or decipherment. Human responsibility, novelty, source redistribution and external review unresolved.

@@ -1,0 +1,6 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+p=load('data/metadata/E550_preregistration.json');verify_bindings(p['bindings']);verify_bindings(load('data/metadata/E550_observation_freeze.json')['bindings']);obs=load('data/metadata/E550_physical_observations.json');ready=[r['annotation_id'] for r in obs['rows'] if r['writing_like_primary_ink']=='YES' and r['context_adequate']=='YES' and r['core_edge_connection_or_clipping']=='NO'];geometry=[r['annotation_id'] for r in obs['rows'] if r['visible_upper_path_at_least_half_core_width']=='YES' and r['two_distinct_downward_projections_on_same_upper_path']=='YES'];target=Path('results/E550/v1/observer_prediction_grades.json');assert not target.exists();dump(target,dict(status='graded_single_observer_discovery_only',ready_rows=ready,ready_count=len(ready),P1=len(ready)>=p['P1_minimum_ready_rows'],specified_geometry_rows=geometry,specified_geometry_count=len(geometry),P2=len(geometry)>=p['P2_minimum_geometry_rows'],visual_judgments_not_independently_validated=True,no_H012_composition_or_Indic_origin_established=True))

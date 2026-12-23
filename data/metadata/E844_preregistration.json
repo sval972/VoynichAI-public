@@ -1,0 +1,58 @@
+{
+  "utc": "2026-10-19T07:50:27.565025+00:00",
+  "before_implementation_qualification_selection_or_counts": true,
+  "registration_v1_failed_before_preregistration_and_source_use": "absent E843 producer.json path; original script/log/guard retained; use actual producer/complete.json",
+  "book_path": "/TEI[1]/text[1]/body[1]/div[3]",
+  "views": [
+    "UNMARKED_PARAGRAPHS",
+    "INCLUSIVE"
+  ],
+  "quota": 40000,
+  "run_length": 8,
+  "unicode_version": "15.1.0",
+  "letters": "\u0621\u0622\u0623\u0624\u0625\u0626\u0627\u0628\u062a\u062b\u062c\u062d\u062e\u062f\u0630\u0631\u0632\u0633\u0634\u0635\u0636\u0637\u0638\u0639\u063a\u0641\u0642\u0643\u0644\u0645\u0646\u0647\u0648\u064a\u0649\u0629\u0671",
+  "removed_marks": [
+    "\u064b",
+    "\u064c",
+    "\u064d",
+    "\u064e",
+    "\u064f",
+    "\u0650",
+    "\u0651",
+    "\u0652",
+    "\u0670"
+  ],
+  "max_expectation_interval_width": "1e-35",
+  "predictions": {
+    "primary_run_at_least8": true,
+    "iid_expectation_over_E843_uniform26_factor_gt10_both": true
+  },
+  "bindings": {
+    "experiments/E844_AUTHENTIC_INITIAL_RUN_PROTOCOL.md": "fb686d91d3d0b62c61e4fb2be04c8f9c03224eb65924c50da9e4806051457da6",
+    "tools/register_E844.py": "b35e699e33454fd0c625998018d692427d3ddc5818920deca4dd25d56ef85075",
+    "data/metadata/E844_source_history_lookup.json": "bb7aaac201a7d03d2f407b606c93560105ddf35f8d36b5e79ac62ad1fe64f011",
+    "data/metadata/E115_preregistration.json": "dc5f287a79e7b617c4e9573f6277c99a72fef1f5d1444f70c5b5a77813f7058c",
+    "experiments/E115_arabic_views_protocol_v1.md": "93418f53a4a42ef29e1d060b475bc1774f4aab8715fa34c6246e88ea4c531191",
+    "results/E115/v1/validation.json": "f97521e601d75342215ed7349b9a7f05cf9b7c8ff7050631d265956597ccb3e4",
+    "results/E115/v1/summary.json": "7d0ee2a5952c007db19802f41f939f052bbce8d36f5e84cbd9c5a02ea8a7c527",
+    "results/E115/v1/FIT_paragraphs.jsonl.gz": "170f1d923abc00a5e9148bc4e4a3a407e483aacf484d50b4ac656aa919fc75a3",
+    "results/E115/v1/FIT_chunks.jsonl.gz": "2a808aca27e7240b2afb92b829be557942146d8d93aab13cc361f782817aee55",
+    "data/raw/E111_sources/canon_current.xml": "4b28ffd17a2612dc557d7f53bb7e217b4e6d218ab300df54dca01acad53970bc",
+    "reports/E111_ARABIC_STRUCTURE_REPORT.md": "757eb05c9e68a0696ee6a364e3dd2888dbb231c7668d017d3eb710af3afd2dbf",
+    "reports/E115_ARABIC_VIEWS_REPORT.md": "29d1b050543d002b40631879772cfe4657a789639f8fe3553da71267a7ef5970",
+    "reports/E117_ARABIC_REFERENCES_REPORT.md": "7f760ee73f7fc86af6c90357bee5b222f9bac7cdaf339a76e3b3e739dfaa2f62",
+    "reports/E119_ARABIC_SYNTHESIS_REPORT.md": "79e67504ad480e60d0d4b8880caf97381723c03d898fce2172c89cfe1caade55",
+    "reports/E130_ARABIC_RESERVED_REPORT.md": "9d667ee5d8864fe290268f9f85567080802ad5453f0253421ca8d1291b9b05ec",
+    "data/metadata/E130_exposure.json": "00d5d645013d2e93ec38c77c4762718e845cbbcaed01764a206326a844331df1",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E339_NATURAL_CAUSAL_CONTEXT_CONTRAST_REPORT.md": "f6f3d91e19c2d30ffea52032bff8a7e979919c38b27a4b4679dfdb3858a28ec5",
+    "reports/E843_UNIFORM_RARE_RUN_AUDIT_REPORT.md": "d62fba91e7c8afe74ada6a3f0d3a58f703f04fe2a5e7d37747a249f65b234eab",
+    "results/E843/v1/independent_audit.json": "3029e20263d867d9bb8ad6042565cc59d7cdc938bb9f81300ac225bca8602e66",
+    "results/E843/v1/run/producer/complete.json": "e80694446d3afef906dd873a646b7e2e3d1d34263412eb1abbbb7553e2996a85",
+    "results/E843/report_artifact_manifest.json": "a50d20cca1d9d52f64435f7343367638c81b8324d6cad83d62a9b89c5f8f46c5",
+    "tools/register_E844_v2.py": "5aeabd946fad4de33c344bd38e91dfb83197639fae0191fac0a4023fb84ad697",
+    "data/metadata/E844_source_role_review.json": "fefc46b7557a66ea3ce6d915b2e38aaa538e1ae7fb7523cb0bd8e3cac071e653",
+    "logs/storage_resume_2026_10_03/E844_registration_v1.log": "3a3579f12089372cceb1a18cf4fbdc11b30a8026bc53e8e2acb8a283aeea313e",
+    "logs/storage_resume_2026_10_03/E844_registration_v1_guard.json": "a7424549b3c6153c181dafd3404c1e95d9f0c449add0441e1bc89529f33f5216"
+  }
+}

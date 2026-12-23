@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "verifier_sha256": "3d580b42ded78edc016b5eb328d39b42b83c556a1b99e4eb09d00e516f1052e0",
+  "report_sha256": "d7a801c8dccb19af298ad40b61f4db75467b987debd7f35adb2c04d2006a978e",
+  "rows_verified": 8,
+  "numeric_cells_verified": 36,
+  "original_gate_failure_preserved": true
+}

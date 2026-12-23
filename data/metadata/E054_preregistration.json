@@ -1,0 +1,33 @@
+{
+  "protocol": "experiments/E054_control_extraction_protocol_v1.md",
+  "sha256": "c6b2b3b97753d9ae50e63c0e86efd1f6de634fe5c10994dad16c9b633d1d5eae",
+  "frozen_utc": "2026-09-23T00:40:38.107951+00:00",
+  "prior_seal": "results/E053/report_artifact_manifest.json",
+  "prior_seal_sha256": "8b6ee9fda332075e3a1399b17764360e8c4a6743dd94b552517515dc49cef118",
+  "input_hashes": {
+    "data/raw/E053_sources/heb_GEN.xml": "0526e5c9a5fb4d907847645f954ed3d1268fa69decbd872056cedd2668d86449",
+    "data/raw/E053_sources/heb_EXO.xml": "04868367cdacb6ccdc61488e923e20f918172042e6437842a0621f63ac5b847f",
+    "data/raw/E053_sources/heb_LEV.xml": "e21e70265c9ef500182f8ccb4f4e1186e5a79e1169d24cef23cc479baf07b191",
+    "data/raw/E053_sources/heb_NUM.xml": "02e4febfcc027d10b3e35e4f091eae67a40d26f37b6254faac6b4af053fe4896",
+    "data/raw/E053_sources/heb_DEU.xml": "04f8087442a1e67a631cd70f2ac4e42fe0a780ae132edb165a3a29f3f290358f",
+    "data/raw/E053_sources/extracted_arb/02-GENarb-vd.usfm": "66786072cb85e8459689f934bcfc8330f637b747d203792a25da942050fe1a76",
+    "data/raw/E053_sources/extracted_arb/03-EXOarb-vd.usfm": "65c6dc6d3f5ef55c5709f02dd0c89919693b151e3d8a0b25938ace2e9b8811fc",
+    "data/raw/E053_sources/extracted_arb/04-LEVarb-vd.usfm": "c3818d3beb7168ebce1e20eb5fbe7599b3c0c35f60dd104852e99adbbc68865f",
+    "data/raw/E053_sources/extracted_arb/05-NUMarb-vd.usfm": "26927a9ca65864c4f3f2f960dd71d6e80971cddbe20700175ace9b1606f873e0",
+    "data/raw/E053_sources/extracted_arb/06-DEUarb-vd.usfm": "eaacf5f6a3299793417bf7877878819cf1c27a7436fda7f6a0bf5c1375880365",
+    "data/raw/E053_sources/extracted_eng/02-GENengwebp.usfm": "3db41c54512c3e1e492b197a78450844b8a59af0cffeeeff3061b29a1f9e5ab0",
+    "data/raw/E053_sources/extracted_eng/03-EXOengwebp.usfm": "7bdac7b5d3e5ae92255a2acf16f2c5cb9a63815371ae86e803394ecf9c092e88",
+    "data/raw/E053_sources/extracted_eng/04-LEVengwebp.usfm": "3be6201d27aeb2e98a2afd07e7b7c0aa93f12300f846640f7c92c36509e4d2b6",
+    "data/raw/E053_sources/extracted_eng/05-NUMengwebp.usfm": "1dfa98661e56f2d59fbc9f2bf7c6edec095e7c86a025a3cb0ee6d3adc89d11b6",
+    "data/raw/E053_sources/extracted_eng/06-DEUengwebp.usfm": "0effdfbb95faf0df9a8808bc026ce22d35fcd78db8be6077756f946882f30766",
+    "data/raw/E053_sources/lat_GEN.html": "b630bd5c9cf128ed80068db6195b9d6d069246f8852c8e9fe569ff219bdfc272",
+    "data/raw/E053_sources/lat_EXO.html": "950c72c125eb10216589ab47298bd6bf69a3d5352ef11aaebb68a943ee281429",
+    "data/raw/E053_sources/lat_LEV.html": "3a754843648ee5bdf8b6c4873f905d66b80c72ec36ea234ba2a70823cf30c1fb",
+    "data/raw/E053_sources/lat_NUM.html": "de9a5a3b15e0539313d4f325fae64b62572ebeee649763f8b44dc6ad76cc86d3",
+    "data/raw/E053_sources/lat_DEU.html": "66a66d12dd09ced484a365865f83960edaeb97d018b7a8ed69d4a615a6eccaa3",
+    "results/E053/v1/source_inventory.json": "8f6f0e42146b17ab2f184827d2ca4991a3eec91874029624c8f7a48d68ba5862",
+    "results/E053/v1/samples.json": "a9628f7037d44838fac7ab96e66b127018dc29d685f3edf912a7b87ef090c669",
+    "results/E053/v1/readiness.json": "645012edc84c938e6c18fef2465ea9ddb73aea084143810fbf4c585ce9029d3f"
+  },
+  "preprotocol_inspection": "XML grammar child/type inventory only; no extracted language statistics."
+}

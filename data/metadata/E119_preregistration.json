@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-10-02T02:37:31.772145+00:00",
+  "protocol": "experiments/E119_synthesis_protocol_v1.md",
+  "sha256": "a024d7b37439081a48bb0cf07cfddb76942afa78bb14973b1e968e88e9feb2e3",
+  "inputs": {
+    "papers/boundary_prediction/v0.1/manuscript.md": "c60c0c9b3c7082a0ddcacf896cab81162c656b6b469ea20dde7786e1fdf3e800",
+    "experiments/ROADMAP.md": "6d41b73141f4b482152ecae4eb7b3303d4e2b1592582ce4f0104846d1be69c6c",
+    "results/E115/report_artifact_manifest.json": "d46a5fbc32312149a3a7b1c7f893a0eb48ac35885656b04d15956bef1c2b2c51",
+    "results/E116/report_artifact_manifest.json": "71df701b548812556406212631ce1d70e593c9e445efba16d8661cc2d0ae28e0",
+    "results/E117/report_artifact_manifest.json": "bf97f0d50868d85a6b0a16467e8ebf6b107724887bf6d7f07c128bd869abc36a",
+    "results/E118/report_artifact_manifest.json": "29044e1380240c246c1dad08fb5946e1cfb29bd8cbfbee18e4bf064f600cd8dc",
+    "results/E116/v1/summary.json": "cd3b369a55431bce2b2b3b9aafbd0585597276896e38ca5d467f890e258f868f",
+    "results/E117/v1/summary.json": "2d1557d355df3f51e96f7ff33f79a24528187c2f2a217dbab9816caaf9a12d8c",
+    "results/E118/v1/summary.json": "0980fb3d2605e4d0ef570e82cd78b316f4f510dbd3e2974c4e6f811d22e24294"
+  },
+  "prior_unique_hash_checks": 7247,
+  "new_text_exposure": false,
+  "main_holdout_used": false
+}

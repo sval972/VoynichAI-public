@@ -1,0 +1,7 @@
+# E465 — Dated institutional manuscript catalog index
+
+Exactly1ordinarypublicHTTPSGET https://openn.library.upenn.edu/html/0001.html, observed in LR052results; sibling institutional collection, not E464Indic-index membership. Web reader timedout; preserve that failure. Same qualified capped metadata transfer:<=2MiB/90seconds/socket30seconds/<=2sameexactresource redirects. Current catalogsnapshot hashed/rawbytes preserved; noauthentication/alternateURL/script execution/manuscript image or native/protected text.
+
+This index may include date/origin fields absent from the E464title/link list. Availability only:HTTP200text/html/validUTF8/Schoenbergmarker/Dataitemlinks. No period/script eligibility decision or glyphsimilarity selection until separately frozen metadata extraction. Retain all failures/partials. Independent SHA/length/staticlink audit after sourcebinding, fourexisting transferfixtures beforeget. Sourcecontent interpreted as untrusted catalogmetadata only.
+
+Derived entrypoints are exact copies of E464acquisition/auditor with experiment/sourcefilename/collectionmarker substitutions, keeping sharedcapped-transfer helpers/tests immutable. Preserve buildrecipe/originalbindings before registration. No claim of independentfetch replication; audit independentbytes/staticparser. Expected<1minute/2MiB; physicalguardCPU. No GPU/Azure/contact/publication/reset. Later selection criteria remain explicit1250–1650script/access, no relaxedperiod or language-as-script substitute.

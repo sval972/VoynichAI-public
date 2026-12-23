@@ -1,0 +1,30 @@
+{
+  "frozen_utc": "2026-10-14T05:52:31.659201+00:00",
+  "bindings": {
+    "experiments/E521_SEGMENT_PRIOR_QUALIFICATION_PROTOCOL.md": "b271c3ff079ec9377761c2ce7a8ec8b7cdedc64e025a3208c9cc7ee41516a4c7",
+    "tools/register_E521_prior.py": "035168fac2968b3bd31b516dc01f59028166345d65235b36749cc2fc06bd5704",
+    "tools/run_E521_prior.py": "09eae551120bd2f3523ad0748429411cec3ccb982f96ea175b6a2e66aa443f8d",
+    "tools/verify_E521_prior.py": "0fc09eb07e62aac62a29b36e8075bcfcc8a35a7226d4a02a23f6696e75f5ca05",
+    "src/statistics/segment_character_prior.py": "e435851f1cbc1d2a20d07f5700562cfa99a37b1631ad0a4a1e77c875977e61a1",
+    "tests/test_segment_character_prior.py": "586aa0f454939c7bd03152a9b4898743f4b5461a1d4a09730013f5dafe284c63",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "alpha": 0.5,
+  "tau": 5.0,
+  "orders": [
+    0,
+    2,
+    5
+  ],
+  "training_strings": [
+    "",
+    "a",
+    "b",
+    "ab",
+    "ba",
+    "aa",
+    "bb"
+  ],
+  "maximum_seconds": 120,
+  "source_free": true
+}

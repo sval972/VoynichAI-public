@@ -1,0 +1,61 @@
+{
+  "frozen_utc": "2026-10-14T03:25:49.486129+00:00",
+  "bindings": {
+    "experiments/E502_REPEATED_FRAME_INVENTORY_PROTOCOL.md": "ee8bc7125358e9f0a4260fee78df533b37f36082ca9adbd59a461d583ff0e9f7",
+    "src/statistics/repeated_frame_dictionary.py": "8f231b8415ebdb370c864b18a89afb8e5d502f1f13e3af8edf1237931db59280",
+    "tests/test_repeated_frame_dictionary.py": "14ee4e42a738399bb3c9629dd8fba718ffbf94481a56e94d15097861bdcffeb3",
+    "tools/register_E502_frames.py": "285431c77d4be33eb80d66dc0a63f682db8aea8a0652b75d70f944e5b20245cb",
+    "tools/run_E502_frames.py": "2b7bc173528c138c5d7ada484a42377abe667098618d9ba4c000fd246005ffb2",
+    "tools/verify_E502_frames.py": "d7d120bca9c873954b573091d9d1f6cb790a43240db1e70c35b9965c2b88c07d",
+    "results/E377/v1/fitting_vocabularies.json": "482241048ddb9cc904cfa1c4c16dc225d1aa1204a33c592b6ea716a15674e8c2",
+    "results/E501/v1/inputs.json": "dce266c4fb4616f6bd20970c65daade6c997613fbc98313fea4c8e47bc1da26f",
+    "results/E501/v1/source_table_cells.json": "2ad49a2d02f1dc78f7abb8947d9f26236af3248cd3b63ed5f16c39f41196bacb",
+    "data/metadata/E501_preregistration.json": "4d89b5807d38506945415d4f6b1a7d6f006093819231de66c1b1edb1dbffafca",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "bounds": {
+    "max_expansion": 16,
+    "max_local_rows": 100000,
+    "max_solutions": 100000
+  },
+  "views": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED"
+  ],
+  "directions": [
+    "FORWARD",
+    "REVERSED_UNITS"
+  ],
+  "toy_vocabularies": [
+    [],
+    [
+      "ababb"
+    ],
+    [
+      "ababb",
+      "aaaabb"
+    ],
+    [
+      "aababb",
+      "abaabb"
+    ],
+    [
+      "aaaa",
+      "bbbb"
+    ],
+    [
+      "abba",
+      "baab"
+    ],
+    [
+      "ababb",
+      "ababb"
+    ],
+    [
+      "ALL_BINARY_LENGTHS_1_TO_8"
+    ]
+  ],
+  "toy_max_expansion": 2
+}

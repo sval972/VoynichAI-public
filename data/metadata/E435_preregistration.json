@@ -1,0 +1,40 @@
+{
+  "frozen_utc": "2026-10-09T11:50:54.681810+00:00",
+  "bindings": {
+    "experiments/E435_TRAIN_RAW_POLYGON_FRAME_PLAUSIBILITY_PROTOCOL.md": "954b20ef265e6294650768975edc1693947b6bfd168eb256d8cdaf20093efe00",
+    "tools/E435_region_geometry.py": "62019ef62c3f24e3cc7cb2bf0cb3f99c4bb898c3b7ab8ec0b581457140730435",
+    "tests/test_E435_region_geometry.py": "dfbc2962660b53bf7271b76cb7cf368e136f7fe7ad0f5829ff1bfac56d1f85d2",
+    "src/imaging/annotation_geometry.py": "c3f9078af173936967d4446ad8605e3fc2252949ba62087a3d8c76ba513289e6",
+    "tests/test_annotation_geometry.py": "07e0b26e7e504371baa2628c5675c58755631f7442e429745b9f621c3b86ec2b",
+    "tools/E433_git_blob.py": "d933c91521f1c02879f0ab28b6bf0196ad0f77422f1d96d6918ea0fac8ab0aa4",
+    "tools/register_E435_frame_plausibility.py": "619d7c8239d32209b0c7426e95a72042978c662d04e76ea75702d17b0a4bdb90",
+    "tools/acquire_E435_frame_plausibility.py": "6fc04ee0b254f8b8854bbd5738747fa4008e618fdf13d880f9d084f7ddfb3972",
+    "tools/freeze_E435_source_outputs.py": "87a7d4efe633582a434641c8758cdc1ff768029677db067804efea0d7458e340",
+    "tools/prepare_E435_fixed_region_crop.py": "31f0648581af2259b7161b4ed3540edc491a117e49a6e20054343b617b1ae14c",
+    "tools/verify_E435_frame_plausibility.py": "3f9c692201e1f935cf2ee4ccbe554185705358e1cec0edcaf1e624158776b85b",
+    "results/E434/v1/manual_template_reference_review.json": "ae5882b61ac6f8ee7ea736fb3a2d0b423a4b78517df5dc7c244b4154dad8f92e",
+    "results/E434/retention_validation.json": "9ca9815a5c4d480fad33294086263a7b6245513d475a76249341f1467c35f174",
+    "results/LR049/metadata/commit_tree.response": "5c1bb4c79294df994a3a5881eb06e2eeb7c5e1bbd1f4c3e1c76e8cad5ce3598f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "source_url": "https://voynich-sh.netlify.app/assets/folii/f85v_86r/raw.jpg",
+  "polygon_url": "https://raw.githubusercontent.com/alessandroplaca-uro/voynich-spatial-data/7580dafa624cf23a63665f4819022003f8d128ef/rosettes/polygons_f85v_86r.json",
+  "polygon_bytes": 164632,
+  "polygon_git_blob_sha1": "7426a58503b03a6aafe65bf849db989549609858",
+  "expected_size": [
+    2412,
+    2375
+  ],
+  "selected_region_id": 1,
+  "maximum_requests": 2,
+  "maximum_seconds": 300,
+  "maximum_image_bytes": 20971520,
+  "maximum_polygon_bytes": 1048576,
+  "maximum_decoded_pixels": 100000000,
+  "maximum_views": 2,
+  "skip_all_views_on_frame_gate_failure": true,
+  "no_semantic_or_glyph_truth_adoption": true
+}

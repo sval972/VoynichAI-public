@@ -1,0 +1,35 @@
+{
+  "utc": "2026-10-19T02:43:20.695877+00:00",
+  "before_implementation_source_geometry_or_pixels": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "source_bytes": 67216752,
+  "source_pages": 105,
+  "fixed_PDF_pages": [
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36
+  ],
+  "ranges": [
+    [
+      29,
+      32
+    ],
+    [
+      33,
+      36
+    ]
+  ],
+  "DPI": 216,
+  "bindings": {
+    "experiments/E824_WILLIS_WORD_COMPOSITION_PROTOCOL.md": "2d8a64abbd36f9732484d087bbfd364257d50b15ed3e6388aa088ad721b94f82",
+    "logs/source_history_lookups/E824_composition_v1.json": "5bb1ddb9a1776a7eda7a4fb82320a1f5fe65b854579b69422062e5dece996366",
+    "logs/source_history_lookups/E824_manual_history_v1.json": "877abb832306856b6ad33da7b9348978abc8be3dfb00ca9ab5cddb52032219b9",
+    "tools/prepare_E824_registration.py": "75b2e8c16b92641e23e97b636c3dffee70c8f35a380f3504e84058b0dd214ac8"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "frozen_utc": "2026-10-09T12:46:24.633910+00:00",
+  "bindings": {
+    "experiments/E442_FROZEN_TRAIN_IMAGE_REGISTRATION_PROTOCOL.md": "955d3ea6aaa6ccb2137192d7b52ac82bbd05143d9112548913f1b0233821dc9d",
+    "src/imaging/affine_frame_registration.py": "f4f483df5c3e617b75d853a189f878621a929147df9250193a820a01451384a2",
+    "tests/test_affine_frame_registration.py": "fdde18f992086085677f8582c972f459697a4e9313e00210344d45cfacf2df04",
+    "tools/E442_image_frames.py": "d9385eb3bbd36dbc81909719a5373f1d46bc50e7a89e7fca8532331e8c1b035c",
+    "tests/test_E442_image_frames.py": "9c910adced80dc396cd5bd830baf6a091186cfb7c86a72cfb1f311a2291f1a16",
+    "tools/run_E442_frozen_image_registration.py": "ee89703f305fda8569ea394afa647cf895cb06e822406fb3130fe4f581a2350d",
+    "tools/verify_E442_frozen_image_registration.py": "04b8b2e0b9e8c5603fa5591c251ebf297541bd6d16d8a5dc2f3beaaeb6b10e4f",
+    "tools/register_E442_frozen_image_registration.py": "8ebee5de62421b77e35329e06c8e6629ff240d9aff70492e44164711b666bb7d",
+    "tools/freeze_E442_outputs.py": "deac3e52b854371ecc878c0efd85e427c42af124645008eba7fd5c84979afd63",
+    "data/raw/E436_TRAIN_frame/raw_candidate.jpg": "1a8d58339c9b0636ac8f471838caed1930eb85a693e6a475962d272755a17a6d",
+    "data/raw/E440_Yale_TRAIN/foldout.jpg": "4b08afeee514691b0a511099ca299aed544d6fd1782b7dee8df163dfc06354ed",
+    "results/E440/v1/image_binding.json": "43e8af38d4aa1b92f1ff0a73b1ecfb76e02df03e2b403090af76bed66ae16227",
+    "results/E441/retention_validation.json": "6f07bf607c057e4e195f9530f72b1d062f761088cf132d5d8cb7840781d0b112",
+    "data/metadata/E441_OpenCV_runtime_v1.json": "4ff812889631d8d68103de1ffb6d71d5d5f33fe112dca402ca5677e1702a9e0e",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "source": {
+    "path": "data/raw/E436_TRAIN_frame/raw_candidate.jpg",
+    "size": [
+      2412,
+      2375
+    ]
+  },
+  "target": {
+    "path": "data/raw/E440_Yale_TRAIN/foldout.jpg",
+    "size": [
+      7925,
+      7268
+    ]
+  },
+  "maximum_working_side": 1536,
+  "minimum_cyclic_median_gap": 20,
+  "maximum_views": 0,
+  "no_annotation_transfer": true
+}

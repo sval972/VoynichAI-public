@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-08T15:21:28.471866+00:00",
+  "protocol": "experiments/E329_native_backoff_readiness_protocol.md",
+  "sha256": "054d58e1644fba83986aade9dc22a7d280cd5d76c99d7a68655ef16637598111",
+  "code": {
+    "tools/run_E329_native_backoff_readiness.py": "593ba04ed383e25f8f0d80ee66dc9ac6f8d700bb873b31c8415e44ae5841bee9",
+    "tools/verify_E329_native_backoff_readiness.py": "afee40c62885acbd27c3a241f484bab72b80867554297274a78d482d6b9be914",
+    "tools/register_E329_native_backoff_readiness.py": "186035a73d1022e6f22b27a0ecd302e46f14a32263620a3ef6ed7b8003be023b"
+  },
+  "inputs": {
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E262_preregistration_v2.json": "cdf8285b0227ece5f4d471ea37c05f3f7c0b0667d3b214a6d6ef7f03cdf1f92b",
+    "results/LR021/v1/documentary_exposure.json": "f599c224af040a63724beb64dc686298f16b581b45c33bb7097d9cd2ba7ced21",
+    "results/LR022/v1/documentary_exposure.json": "673454d3b75e61e2b07faec4ee1fa5729dde258bcb71bd88ec509b84daa4bc0e",
+    "results/LR023/v1/documentary_exposure.json": "517e242eb7bd694e9f590c678530771b8f5d638b2040640917d9ba05975d68c2",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_eligibility_support_counts": true,
+  "metadata_only_no_text_or_model": true,
+  "minimum_eligible_train_groups": 5,
+  "all_five_original_folds_required": true,
+  "synthetic_fixtures": 3,
+  "seconds": 60,
+  "peak_memory_bytes": 268435456
+}

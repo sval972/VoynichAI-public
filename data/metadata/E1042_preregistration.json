@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-22T19:43:22.148343+00:00",
+  "primary_forecast": true,
+  "conditional_secondary_forecast": true,
+  "before_implementation_or_incidence": true,
+  "only_complete_declared_TRAIN_records": true,
+  "physical_and_native_role": false,
+  "bindings": {
+    "experiments/E1038_UJI_OPAQUE_TEST_ROUTING_PROTOCOL.md": "8b2587567083b2f703487b1af78581188f5abfc5315c2b9f1d91a5197a1803e9",
+    "experiments/E1039_UJI_TRAIN_RECORD_GRAMMAR_PROTOCOL.md": "e5f1f5eebc641d12eda80a8a33473767cc9190e76341d7beb234d6155c64092e",
+    "experiments/E1040_TRAIN_POLYLINE_GROUP_COMPONENT_PROTOCOL.md": "57ef6ea682c97e77ae1a1542a349ba6ab425d9a6cc8c82df5790091996a1e141",
+    "experiments/E1041_PROPOSED_PAPER_IDENTITY_DOCUMENTARY_PROTOCOL.md": "7a8f30fca7d4d41287779090b2e624c1873b955f8144b9701882ad95a79e947c",
+    "reports/E1039_UJI_TRAIN_RECORD_GRAMMAR_REPORT.md": "90291b5191ce75b0366c896d3173f5238335ceddb49876d4e8384e2ad65fa75e",
+    "reports/E1040_TRAIN_POLYLINE_GROUP_COMPONENT_REPORT.md": "02af09ea91ff0dc9c0663542449df9e8a50321d511ed537ba26fcfe72f46c86c",
+    "reports/E1040_SOURCE_FREE_COMPONENT_ARGUMENT.md": "e856f487c1860c328c506bfbfd46dcf6eabe9bb08f57f15cd7420b20d55f3b87",
+    "reports/E1041_UNAVAILABLE_TARGET_PLAIN_LANGUAGE_ADDENDUM.md": "1fdb989ed3e2a64437ed16cabf9a4a8b4e8c131d53de01040e56777ca56d2530",
+    "data/metadata/E1039_exposure_log.json": "d18cf431723f8f0ae807e52bd546c88e20acfb1ce0c64bae0f1b31386783c9e6",
+    "data/metadata/E1040_exposure_log.json": "895aa8586f6485743cb9819e973acd9d95909fbfe65a08509022502910bb797a",
+    "data/metadata/E1041_exposure_log.json": "5d1860cd2f233677bb786b55bd02e225dd896ca7d579a06d1ec8d529e75ecc8f",
+    "data/metadata/E1042_TRAIN_ledger_history.json": "65bd81fcd28f5f5c6e3b93b91d595c4928bb401982501f8ccbee2ba197a3df85",
+    "experiments/E1042_INTEGER_GROUPING_AMBIGUITY_PROTOCOL.md": "b77ab7efdaa7bed70ffec7f31357171ac659a4595bbaee59c3e1b838c44274ad",
+    "data/metadata/E1042_input_spec.json": "3438fa068117ea12037b100eaf56941131ea0e9d342c896a0dd933bd59712e34",
+    "data/metadata/E1042_TRAIN_ledger_review.json": "c423bbeb02993a8d59777ecc644eb5168fec01b2d52af0f629a5b19f041e4786",
+    "tools/register_E1042_OP.py": "c256eca2dfe35eedf3c3f4b1b90e215bb9f11027dcdb7048ed1ff01a7e51896c"
+  }
+}

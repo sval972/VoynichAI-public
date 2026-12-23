@@ -1,0 +1,12 @@
+{
+  "status": "pass_execution",
+  "files": 8,
+  "ready_heads": 8,
+  "head_bytes_read": 12097,
+  "head_lines": 172,
+  "record_rows": 80,
+  "all_observed_records_ten_columns": true,
+  "no_record_heads": 1,
+  "protected_values": 0,
+  "no_context_features_or_model": true
+}

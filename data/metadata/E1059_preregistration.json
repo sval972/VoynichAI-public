@@ -1,0 +1,343 @@
+{
+  "utc": "2026-10-23T02:06:43.303390+00:00",
+  "before_builder_auditor_implementation": true,
+  "bindings": {
+    "data/metadata/E1053_process_partial.json": "f677a48634b7100a43fac2f2a5c8ceaa5abc58c1b788b816a047ce550b17d9dd",
+    "data/metadata/E1059_context_inputs.json": "bc9ac2dc8f0ed9a297e2fb6c9dec808da2396bdd2b9c681c09b716606b845efb",
+    "data/metadata/OP012_exposure_log.json": "eaf76653f8dde38abcc211feebe0e12f4c64fe4f6a397b34a51d298d9fdd07b1",
+    "data/metadata/OP013_exposure_log.json": "5d0628e8d433687f4013ce46deac3ce1b512026fd66566de8ffca8264cd695e2",
+    "experiments/E1059_INTERNAL_V021_EVIDENCE_BOUNDARIES_PROTOCOL.md": "814fa99fcc768ca90e8e165fb09ef6bc9b04a0d8ebdfc82c08f89ea2542b58a1",
+    "papers/component_cipher_controls/v0.20/claim_table.md": "bcddbdc063beba9d6a5494b2f5a0bb297233c38444d4b65322018f89e7b93ed6",
+    "papers/component_cipher_controls/v0.20/compatibility_counts.png": "65b94de91643242a244a457984b1b34e8e8520880607e7e61b76cb061aa464f2",
+    "papers/component_cipher_controls/v0.20/compatibility_counts.svg": "8852072a83a1b0544c1561f838a049fd4f3223d8d5d5780dd9d93ea75f2c39fb",
+    "papers/component_cipher_controls/v0.20/compatibility_plot_data.json": "c0a46e136c74bfb7044f1523f9d30863324d90344c3914541edc980fabab1db7",
+    "papers/component_cipher_controls/v0.20/derived_displays.json": "260953a318167be100a8a18615445cdc5dbcbe84865c92d03bf0a77e808dd0c0",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v014.md": "ed55f46051cc77dd5c4094072ae4f12b9696eabef4c198f0295d848bfe18a1a0",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v015.md": "77a81c513f3ce188f46e0778eaed3b47ffb6e6bb4f208ee68c669908ff1185ec",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v016.md": "80b0a82d68d167d8d6f1c3475a2fdbb3c34c577f67450044849b8a451174ac47",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v017.md": "154d54c56119ed7355066306b476c579225717cb6bbf2245df0073132cdb2d44",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v018.md": "89cf760bf2f0e75b375d11dafb4aa2fb19f78098dad0d55838876e0ef1122764",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v019.md": "f2caf51d1ccefe393d0553a95dbfcb0be83ae061488a63e6b19cf9a11b6e9e3a",
+    "papers/component_cipher_controls/v0.20/earlier_readiness_v017.md": "8cc1bd5b9a763ffef0449e46ec1e77378ba8c0bd4d5cf41955c39de5f5693217",
+    "papers/component_cipher_controls/v0.20/earlier_readiness_v018.md": "b06ad431d4cc1d8477d61ce497653c4d98467ee3534aaec290977252e21fb307",
+    "papers/component_cipher_controls/v0.20/earlier_readiness_v019.md": "5da4113a01b650f2ac5034252ddeb640e2dcfba5a24c824e5d9d93f42cf6f7fa",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v014.json": "a2230fc18b2fb4a29188a272b69535e1e8f4a2380eb01174e9a396d2ec698f43",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v015.json": "3273c824f724619d44de91993be595596cddcb93bc899ea7ff54a48c8e5026c4",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v016.json": "c18c9404212881293cfb4f1b8627a8ad1909da2c94c72b0550af444b672ce8aa",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v017.json": "e90b718e6ce9c385b11f6e048a1410610c4c3a23151f38b6e928e6922ca52549",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v018.json": "01318011e0e94ae55dcaed8367c8011962f93dd12ed5b8d9a1fe12e4d72b6eb5",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v019.json": "109fe03675261e0c7893d6ee35a778973d879b47900750f52702e72dec94b051",
+    "papers/component_cipher_controls/v0.20/manuscript.md": "12bc5ca3cdd92b262665a0709f41888eb7f347257a97bfa0b0cce7768078c45c",
+    "papers/component_cipher_controls/v0.20/manuscript_pre_spacing.md": "d0555cdc8348365d2b1e5fa5891f3ee4d5c7d6d703204a41ad0a36cbb1a3086a",
+    "papers/component_cipher_controls/v0.20/readiness_audited.md": "8ddf94649f111f0b1f9b48b440f8d4417a5c5c85a37832c2425cf6b85f5fa724",
+    "papers/component_cipher_controls/v0.20/readiness_pending.md": "7d2265f29a28c6128657fa6d5e99c8534084f493963d46ca41fbcb34d990ba6e",
+    "papers/component_cipher_controls/v021_template.md": "915d937187d706ee2c2f3f7163c93a6ef4a818971f3ca00fc1e621cc03d1fda0",
+    "results/E1051/report_artifact_manifest.json": "29051c100b356703c4a88a1a3f13b419cbbd9aaaebf6108c38d07d1f285ce24e",
+    "results/E1051/v1/claims.json": "00901c77bd65decd1a3c817a358634a0836ac4669902f1d155da720da1d075a5",
+    "results/E1054/v1/independent_audit.json": "985ba58e82e2b5745700279ade57be4cb511ef19e5756f7868ee948c976532e9",
+    "results/E1056/v1/independent_audit.json": "ece9fe0bfe6de498f170f1205831e6d9405000c02d77414a69b97704f6c758a8",
+    "results/E1057/v1/independent_audit.json": "1d13c05f06a96b9fb9901405b108218d7f8688c52459e043a847727b751a0fd2",
+    "results/E1058/v1/independent_audit.json": "38f18843fb38e92cfa5a72f0fa6c4a383203670f18ea4f3afd1d1318b32d0379",
+    "results/OP012/v1/independent_audit.json": "f735dfdeaab158272fa99499726cc21eb2f58637ef0ebd543b018cf297328f83",
+    "results/OP013/v1/independent_audit.json": "58e8bde891d98c9f0661d6453c25a74024aa67e81b8d113ddb5303db9b354e60",
+    "tools/E1059_claim_specs.py": "80fc264a6640bab682bad92ffd65ec71de5eca05b4728e8884bdb66a9fb4fd8e",
+    "tools/register_E1059_OP.py": "21dc04a91e9d8a419e41ea91a73057a01445456be04191b932eb0a3140fa0d45"
+  },
+  "claims": [
+    {
+      "id": "C1418",
+      "label": "MIX_PROFILES",
+      "source": "results/E1054/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "counts",
+        "profiles"
+      ],
+      "expected": 19525,
+      "description": "Exact constructed independent-position family profiles",
+      "operation": "value"
+    },
+    {
+      "id": "C1419",
+      "label": "MIX_ZERO",
+      "source": "results/E1054/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "counts",
+        "zero_delta"
+      ],
+      "expected": 1135,
+      "description": "Exact constructed independent-position family zero_delta",
+      "operation": "value"
+    },
+    {
+      "id": "C1420",
+      "label": "MIX_POSITIVE",
+      "source": "results/E1054/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "counts",
+        "positive_delta"
+      ],
+      "expected": 5380,
+      "description": "Exact constructed independent-position family positive_delta",
+      "operation": "value"
+    },
+    {
+      "id": "C1421",
+      "label": "MIX_NEGATIVE",
+      "source": "results/E1054/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "counts",
+        "negative_delta"
+      ],
+      "expected": 13010,
+      "description": "Exact constructed independent-position family negative_delta",
+      "operation": "value"
+    },
+    {
+      "id": "C1422",
+      "label": "MIX_NONDEGENERATE",
+      "source": "results/E1054/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "counts",
+        "strictly_nondegenerate_profiles"
+      ],
+      "expected": 1089,
+      "description": "Exact constructed independent-position family strictly_nondegenerate_profiles",
+      "operation": "value"
+    },
+    {
+      "id": "C1423",
+      "label": "PDF_ENTRIES",
+      "source": "results/E1056/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "named_entry_count"
+      ],
+      "expected": 0,
+      "description": "Complete agreeing cached-PDF embedded-directory entries",
+      "operation": "value"
+    },
+    {
+      "id": "C1424",
+      "label": "API_ENTRIES",
+      "source": "results/E1057/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "entry_count"
+      ],
+      "expected": 1,
+      "description": "Complete fixed version-record response entries",
+      "operation": "value"
+    },
+    {
+      "id": "C1425",
+      "label": "DESIGN_VIEWS",
+      "source": "results/E1058/v1/independent_audit.json",
+      "path": [
+        "projection"
+      ],
+      "expected": 6,
+      "description": "Related saved metadata views, not independent replications",
+      "operation": "length"
+    },
+    {
+      "id": "C1426",
+      "label": "DESIGN_RANK",
+      "source": "results/E1058/v1/independent_audit.json",
+      "path": [
+        "projection",
+        0,
+        "design",
+        "rank"
+      ],
+      "expected": 11,
+      "description": "Common hypothetical additive design rank",
+      "operation": "value"
+    },
+    {
+      "id": "C1427",
+      "label": "DESIGN_FULL_RANK",
+      "source": "results/E1058/v1/independent_audit.json",
+      "path": [
+        "projection",
+        0,
+        "design",
+        "full_design_rank"
+      ],
+      "expected": 14,
+      "description": "Common hypothetical additive design full_design_rank",
+      "operation": "value"
+    },
+    {
+      "id": "C1428",
+      "label": "DESIGN_NULLITY",
+      "source": "results/E1058/v1/independent_audit.json",
+      "path": [
+        "projection",
+        0,
+        "design",
+        "nullity"
+      ],
+      "expected": 5,
+      "description": "Common hypothetical additive design nullity",
+      "operation": "value"
+    },
+    {
+      "id": "C1429",
+      "label": "DESIGN_ALIASES",
+      "source": "results/E1058/v1/independent_audit.json",
+      "path": [
+        "projection",
+        0,
+        "design",
+        "additional_aliases"
+      ],
+      "expected": 3,
+      "description": "Common hypothetical additive design additional_aliases",
+      "operation": "value"
+    },
+    {
+      "id": "C1430",
+      "label": "DESIGN_COMPLETION",
+      "source": "results/E1058/v1/independent_audit.json",
+      "path": [
+        "projection",
+        0,
+        "design",
+        "minimum_additional_profile_rows"
+      ],
+      "expected": 3,
+      "description": "Common hypothetical additive design minimum_additional_profile_rows",
+      "operation": "value"
+    },
+    {
+      "id": "C1431",
+      "label": "DESIGN_CONTRASTS",
+      "source": "results/E1058/v1/independent_audit.json",
+      "path": [
+        "projection",
+        0,
+        "design",
+        "contrasts"
+      ],
+      "expected": 41,
+      "description": "Complete retained within-field contrasts",
+      "operation": "length"
+    },
+    {
+      "id": "C1432",
+      "label": "DESIGN_ESTIMABLE",
+      "source": "results/E1058/v1/independent_audit.json",
+      "path": [
+        "projection",
+        0,
+        "design",
+        "contrasts"
+      ],
+      "expected": 25,
+      "description": "Contrasts algebraically estimable under the declared additive model",
+      "operation": "count_true",
+      "field": "estimable"
+    },
+    {
+      "id": "C1433",
+      "label": "HISTORY_FILES",
+      "source": "results/OP012/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "coverage",
+        "selected_files"
+      ],
+      "expected": 1453,
+      "description": "Frozen authored metadata files in optional occurrence supplement",
+      "operation": "value"
+    },
+    {
+      "id": "C1434",
+      "label": "HISTORY_OCCURRENCES",
+      "source": "results/OP012/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "records"
+      ],
+      "expected": 2271,
+      "description": "Separate literal scalar occurrences, not source identities",
+      "operation": "length"
+    },
+    {
+      "id": "C1435",
+      "label": "PACKET_CASES",
+      "source": "results/OP013/v1/independent_audit.json",
+      "path": [
+        "case_count"
+      ],
+      "expected": 6,
+      "description": "Unchanged printed-control cases in local unannotated packet",
+      "operation": "value"
+    },
+    {
+      "id": "C1436",
+      "label": "PACKET_REVIEWERS",
+      "source": "results/OP013/v1/independent_audit.json",
+      "path": [
+        "reviewer_count"
+      ],
+      "expected": 0,
+      "description": "Actual reviewers in the packet-preparation scope",
+      "operation": "value"
+    },
+    {
+      "id": "C1437",
+      "label": "PACKET_IMAGE_VIEWS",
+      "source": "results/OP013/v1/independent_audit.json",
+      "path": [
+        "source_image_human_views"
+      ],
+      "expected": 0,
+      "description": "New source-image human views in packet preparation",
+      "operation": "value"
+    }
+  ],
+  "inherited_claims": 1417,
+  "new_claims": 20,
+  "old_paper": "papers/component_cipher_controls/v0.20",
+  "new_paper": "papers/component_cipher_controls/v0.21",
+  "prior_claims": "results/E1051/v1/claims.json",
+  "old_files": {
+    "papers/component_cipher_controls/v0.20/claim_table.md": "bcddbdc063beba9d6a5494b2f5a0bb297233c38444d4b65322018f89e7b93ed6",
+    "papers/component_cipher_controls/v0.20/compatibility_counts.png": "65b94de91643242a244a457984b1b34e8e8520880607e7e61b76cb061aa464f2",
+    "papers/component_cipher_controls/v0.20/compatibility_counts.svg": "8852072a83a1b0544c1561f838a049fd4f3223d8d5d5780dd9d93ea75f2c39fb",
+    "papers/component_cipher_controls/v0.20/compatibility_plot_data.json": "c0a46e136c74bfb7044f1523f9d30863324d90344c3914541edc980fabab1db7",
+    "papers/component_cipher_controls/v0.20/derived_displays.json": "260953a318167be100a8a18615445cdc5dbcbe84865c92d03bf0a77e808dd0c0",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v014.md": "ed55f46051cc77dd5c4094072ae4f12b9696eabef4c198f0295d848bfe18a1a0",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v015.md": "77a81c513f3ce188f46e0778eaed3b47ffb6e6bb4f208ee68c669908ff1185ec",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v016.md": "80b0a82d68d167d8d6f1c3475a2fdbb3c34c577f67450044849b8a451174ac47",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v017.md": "154d54c56119ed7355066306b476c579225717cb6bbf2245df0073132cdb2d44",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v018.md": "89cf760bf2f0e75b375d11dafb4aa2fb19f78098dad0d55838876e0ef1122764",
+    "papers/component_cipher_controls/v0.20/earlier_addendum_v019.md": "f2caf51d1ccefe393d0553a95dbfcb0be83ae061488a63e6b19cf9a11b6e9e3a",
+    "papers/component_cipher_controls/v0.20/earlier_readiness_v017.md": "8cc1bd5b9a763ffef0449e46ec1e77378ba8c0bd4d5cf41955c39de5f5693217",
+    "papers/component_cipher_controls/v0.20/earlier_readiness_v018.md": "b06ad431d4cc1d8477d61ce497653c4d98467ee3534aaec290977252e21fb307",
+    "papers/component_cipher_controls/v0.20/earlier_readiness_v019.md": "5da4113a01b650f2ac5034252ddeb640e2dcfba5a24c824e5d9d93f42cf6f7fa",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v014.json": "a2230fc18b2fb4a29188a272b69535e1e8f4a2380eb01174e9a396d2ec698f43",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v015.json": "3273c824f724619d44de91993be595596cddcb93bc899ea7ff54a48c8e5026c4",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v016.json": "c18c9404212881293cfb4f1b8627a8ad1909da2c94c72b0550af444b672ce8aa",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v017.json": "e90b718e6ce9c385b11f6e048a1410610c4c3a23151f38b6e928e6922ca52549",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v018.json": "01318011e0e94ae55dcaed8367c8011962f93dd12ed5b8d9a1fe12e4d72b6eb5",
+    "papers/component_cipher_controls/v0.20/inherited_claims_v019.json": "109fe03675261e0c7893d6ee35a778973d879b47900750f52702e72dec94b051",
+    "papers/component_cipher_controls/v0.20/manuscript.md": "12bc5ca3cdd92b262665a0709f41888eb7f347257a97bfa0b0cce7768078c45c",
+    "papers/component_cipher_controls/v0.20/manuscript_pre_spacing.md": "d0555cdc8348365d2b1e5fa5891f3ee4d5c7d6d703204a41ad0a36cbb1a3086a",
+    "papers/component_cipher_controls/v0.20/readiness_audited.md": "8ddf94649f111f0b1f9b48b440f8d4417a5c5c85a37832c2425cf6b85f5fa724",
+    "papers/component_cipher_controls/v0.20/readiness_pending.md": "7d2265f29a28c6128657fa6d5e99c8534084f493963d46ca41fbcb34d990ba6e"
+  },
+  "template": "papers/component_cipher_controls/v021_template.md",
+  "metadata_file_cap": 8388608,
+  "metadata_total_cap": 67108864,
+  "actor_seconds": 60,
+  "artifact_cap": 33554432,
+  "reserve": 8388608,
+  "retrospective_no_new_empirical_experiment": true
+}

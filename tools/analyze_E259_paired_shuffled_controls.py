@@ -1,0 +1,22 @@
+from pathlib import Path
+from collections import Counter
+from fractions import Fraction as F
+from hashlib import sha256
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers import check_guard
+O=Path('results/E259/v1');reg=load('data/metadata/E259_preregistration.json');assert load(O/'validation.json')['status']=='pass';check_guard('E259_broader_shuffled_hidden_key_v1');check_guard('E259_independent_broader_shuffled_hidden_key_v1')
+for p,h in {**reg['code'],**reg['inputs'],reg['protocol']:reg['sha256']}.items():assert sha(p)==h
+assert not (O/'paired_summary.json').exists();cases=load('results/E243/v1/cases.json');paired=[];natural=load('results/E249/v1/recovery_rows.json');nt=load('results/E249/v1/audit_only_truth.json');rows=load(O/'recovery_rows.json');truth=load(O/'audit_only_truth.json');modelrows=load(O/'model_rows.json');pairs=[]
+for c in cases:
+    if c['message']['kind']!='shuffled':continue
+    s=c['message'];matches=[x for x in cases if (x['message']['language'],x['message']['kind'],x['message']['group'],x['rate'])==(s['language'],'natural',s['group'],c['rate'])];assert len(matches)==1;n=matches[0]['message'];assert Counter(n['truth'])==Counter(s['truth']) and s['natural_truth_sha256']==sha256(n['truth'].encode()).hexdigest()
+    for field in ('language','group','paragraph_id','normalized_source_sha256','eligible_span_ids','prefix_start','prefix_end'):assert s[field]==n[field]
+    assert len(s['truth'])==len(n['truth'])==120;paired.append(dict(shuffled_case_id=c['case_id'],natural_case_id=matches[0]['case_id'],sourceidentity_and_multiset_exact=True))
+for sr,tr in zip(rows,truth):
+    j=next(i for i,n in enumerate(nt) if (n['source_key_request_id'],n['language'],n['replicate'],n['rate'])==(tr['source_key_request_id'],tr['language'],tr['replicate'],tr['rate']));nr=natural[j];assert sr['request_id']==tr['request_id'] and nr['request_id']==nt[j]['request_id'];assert nt[j]['truth_key']==tr['truth_key'] and nt[j]['plaintext_to_symbol']==tr['plaintext_to_symbol'] and nt[j]['source_groups']==tr['source_groups'];mm=next(m for m in modelrows if m['request_index']==sr['request_index'] and m['matching']);pairs.append(dict(language=tr['language'],replicate=tr['replicate'],rate=tr['rate'],natural_request_index=j,shuffled_request_index=sr['request_index'],natural_errors=nr['edit_errors'],shuffled_errors=sr['edit_errors'],shuffled_minus_natural_errors=sr['edit_errors']-nr['edit_errors'],natural_exact=nr['exact_request'],shuffled_exact=sr['exact_request'],natural_profile_correct=nr['model_correct'],shuffled_profile_correct=sr['model_correct'],shuffled_matching_true_key_errors=sr['known_key_edit_errors'],shuffled_selected_matching_score_exceeds_truekey=F(*mm['selected_score'])>F(*mm['true_key_full_bestpath_score'])))
+assert len(paired)==len(pairs)==16;rates={}
+for rate in ('0','0.03'):
+    a=[r for r in pairs if r['rate']==rate];assert len(a)==8;rates[rate]=dict(paired_requests=8,target_characters=3840,natural_errors=sum(r['natural_errors'] for r in a),shuffled_errors=sum(r['shuffled_errors'] for r in a),natural_exact_requests=sum(r['natural_exact'] for r in a),shuffled_exact_requests=sum(r['shuffled_exact'] for r in a),natural_profile_correct=sum(r['natural_profile_correct'] for r in a),shuffled_profile_correct=sum(r['shuffled_profile_correct'] for r in a),shuffled_matching_truekey_errors=sum(r['shuffled_matching_true_key_errors'] for r in a))
+pred=dict(shuffled_errors_greater_each_rate=all(r['shuffled_errors']>r['natural_errors'] for r in rates.values()),shuffled_closed_set_profile_correctness_lower=sum(r['shuffled_profile_correct'] for r in pairs)<sum(r['natural_profile_correct'] for r in pairs),some_matching_selected_shuffled_score_exceeds_truekey=any(r['shuffled_selected_matching_score_exceeds_truekey'] for r in pairs),all128_conditional_stops=all(r['all_conditional_converged'] for r in rows));dump(O/'paired_rows.json',pairs);dump(O/'source_pairing.json',paired);dump(O/'paired_summary.json',dict(predictions=pred,joint_descriptive_pass=all(pred.values()),rates=rates,paired_requests=16,source_twin_rate_records=16,not_pure_causal_order_contrast=True,no_semantic_falseacceptance_or_native_confidence_claim=True));dump(O/'paired_validation.json',dict(status='pass',verifier_sha256=sha(__file__),source_twin_rate_records=16,key_rate_request_pairs=16,input_hashes_exact=True,full_scalar_comparisons=True));print(load(O/'paired_summary.json'))

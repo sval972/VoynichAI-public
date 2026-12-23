@@ -1,0 +1,13 @@
+# E099 - BiblIA primary transcription-policy recovery, v1
+
+Registered 2026-09-27 before new discovery. Documentary audit only, following E083's inaccessible primary paper. Target DOI10.1145/3476887.3476896, BiblIA - a General Model for Medieval Hebrew Manuscripts and an Open Annotated Dataset, and directly linked author/institutional transcription guidelines. No corpus substitution, bulk archive, new manuscript images, terminal statistics, OCR/model run, native holdout access or author contact.
+
+Use at most eight web search queries and twelve distinct primary-page/PDF web opens; at most twelve raw requests totaling20MB. Prefer author/institutional repositories, primary publisher and public scholarly archives. Record exact URLs, versions, response failures/challenges, raw checksums, PDF page-text derivatives and claim anchors. Do not treat search snippets, an inaccessible paper or a later related dataset as the missing policy. No circumvention of access controls. Existing E083 raw files remain immutable; new evidence has separate versions.
+
+Policy checklist: (P1) explicit ordinary/final letter identity treatment, especially atypical terminal forms; (P2) graphic normalization/allographs/ligatures/fillers; (P3) uncertainty, illegibility and corrections; (P4) human transcription/quality control; (P5) exact linkage between policy/paper and the2021 deposit/version; (P6) language/script/source metadata; (P7) component reuse terms and unresolved restrictions. Classify each as explicit supported, partially described, absent in reviewed material, or inaccessible. Absence in reviewed material is not proof that no policy exists.
+
+Read the entire recovered target paper if feasible; when a claim relies on a table, glyph figure or layout, render and visually inspect its page. No new authoring PDF required. Preserve brief paraphrases and page-specific evidence without reproducing the paper. Register all read pages and newly exposed documentary manuscript examples; no computational holdout use.
+
+Outcome rule: change an E083 gate only when new specific evidence satisfies its original definition. In particular, generic accurate transcription or standard Hebrew output does not settle atypical-final-form normalization. Different source components keep separate terms. No legal/paleographic certainty inferred from computational checks. A negative result closes this document route; do not extend search beyond caps.
+
+Independent verification checks source/derivative hashes, acquisition counts/byte caps, page anchors, gate-status consistency and all prior seals. No scientific analysis code or corpus statistic changes. Report plain language, limitations, next evidence requirement and local commit. CPU short document extraction only; no GPU/Azure.

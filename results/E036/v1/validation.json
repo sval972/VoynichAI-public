@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-21T20:02:05.471850+00:00",
+  "score_rows": 65226,
+  "added_probabilities_and_losses": 260904,
+  "fit_panel_snapshots": 40,
+  "numeric_checks": 1644938,
+  "maximum_absolute_difference": 7.105427357601002e-15,
+  "prior_unique_hash_checks": 621,
+  "baseline_audit": "E032 verified inputs reused by hash; no M2P refit",
+  "main_holdout_used": false,
+  "seconds": 14.500901199993677,
+  "verifier_sha256": "23ec26377383348fd81a8c9e8a6506249707f56178c60e4e861204a4859de3e4"
+}

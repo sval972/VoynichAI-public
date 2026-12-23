@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T06:18:12.951748+00:00",
+  "report_sha256": "176c1198b7a270584990ee662ef021ae7b7ee1359251e2cab2e9d6e57589f8d7",
+  "verifier_sha256": "8c1657d7fc73644b4ecddd46c0469ca54f1f86dbfd445575f53c562b394683a5",
+  "numeric_cells": 32,
+  "complete_table_rows": 8,
+  "extra_line_and_reference_counts": 8,
+  "source_metrics_sha256": "0723dba9530747f30e54751efd98eb2e10c2f66c3f5b7ce1879de8d51ad9e650",
+  "figure_sha256": "944e90681ed940af5513db4c5f78b17fee197de72106993477cfc455e69daf63",
+  "figure_visually_checked": true,
+  "figure_notes": "Both panels and annotations readable; axes and controls match source metrics."
+}

@@ -1,0 +1,32 @@
+{
+  "utc": "2026-10-15T23:48:47.310480+00:00",
+  "bindings": {
+    "experiments/E704_KNOWN_LETTER_WORD_DIVISION_PROTOCOL.md": "7edc4e8d3ad4ac84a1879ee37cc762fbaf0490a85f0aa16694e0bf76c7e27160",
+    "tools/register_E704_known_letter_segmentation.py": "e741dcd57fb2e8da7cc5cd7496b17c078e611026cba45494254c10a040297cae",
+    "results/E703/report_artifact_manifest.json": "a63adc65793c068b40d6a2f95f6c17e1bfe44e99a9c53a3d6768fb218d365ff3",
+    "results/E700/v1/MODELS/frozen_models.json": "ca9d2bd84389d3d64017255dd49cb9169365db125254c91ac8f927c0e24a84ad",
+    "results/E700/v1/MODELS/design.json": "e941d4476bab289e644f83e926a9b6c0e84bc0518e0a4a25cf1a353a3c65dd66",
+    "src/statistics/soft_boundary_viterbi.py": "b6ef32b41a69bafb162a188ada264aa7ce5818cd8d995bc8ad514f2c8d5dd20f",
+    "tools/E703_reverse_boundary_oracle.py": "87125de66dcc46282be7240103f5e373452a0bbe3782eaa0e36e6401dcd76978",
+    "results/E651/v1/SOURCE/all_spans.jsonl.gz": "9952888047c0c3341e857beb721405cccd9ee23298cd5825184663ad7235597f",
+    "results/E653/v1/SOURCE/all_word_projection_ledger.jsonl.gz": "da1c9dafeb88f3c38f56293f0f32586e979a870b8ba3e57f9c2dcb0457981705",
+    "data/raw/external_medical/LR077/text/hop_0.body": "7cd5618a5ee2c8a195fa552a46d46da333803671fe21227585981323ef371862"
+  },
+  "window_starts": [
+    180000,
+    200000
+  ],
+  "window_words": 240,
+  "baseline_period": 4,
+  "baseline_from_training_letters_words": [
+    87574,
+    20000
+  ],
+  "primary_witness_index": 0,
+  "phase_seconds": 120,
+  "max_artifact_bytes": 67108864,
+  "stop_marker": "cache/E704_STOP_AFTER_CURRENT_WINDOW",
+  "before_new_source_values": true,
+  "oracle_letters_supplied_reference_cuts_hidden": true,
+  "no_keyrecovery_or_native_claim": true
+}

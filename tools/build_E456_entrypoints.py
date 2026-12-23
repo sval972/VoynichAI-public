@@ -1,0 +1,17 @@
+from pathlib import Path
+def create(name,text):
+    p=Path('tools')/name;assert not p.exists();p.write_text(text,encoding='utf8')
+s=Path('tools/run_E453_native_eligible_registration.py').read_text(encoding='utf8').replace('E453','E456')
+s=s.replace('from tools.E456_working_eligibility import build_masks','from tools.E453_working_eligibility import build_masks')
+s=s.replace("'tests.test_E456_working_eligibility','tests.test_E456_mask_audit'","'tests.test_E453_working_eligibility','tests.test_E453_mask_audit','tests.test_E456_exact_frame_chain'")
+s=s.replace('Ran 23 tests','Ran 27 tests').replace('PASS_23_FIXTURES','PASS_27_FIXTURES').replace("inverted=key=='source'","inverted=False").replace("source_only_inversion=key=='source'","source_only_inversion=False")
+create('run_E456_processed_crop_frame.py',s)
+s=Path('tools/verify_E453_native_eligible_registration.py').read_text(encoding='utf8').replace('E453','E456').replace('Ran 23 tests','Ran 27 tests').replace('E456_NATIVE_ELIGIBLE_REGISTRATION','E456_PROCESSED_CROP_FRAME')
+s=s.replace('from tools.E456_mask_audit import audit_masks','from tools.E453_mask_audit import audit_masks\nfrom tools.E456_chain_audit import audit_chain')
+s=s.replace("gray=Image.fromarray(255-np.asarray(gray)) if key=='source' else gray;",'')
+s=s.replace("load('results/E440/v1/image_binding.json')['decoded_native_mode_pixel_bytes_sha256']","load('results/E454/v1/reference_binding.json')['pixel_bytes_sha256']")
+s=s.replace('mask_audit=audit_masks(p,frames,o);','chain_audit=audit_chain(p);mask_audit=audit_masks(p,frames,o);')
+s=s.replace("status='pass',mask_audit=mask_audit","status='pass',chain_audit=chain_audit,mask_audit=mask_audit")
+create('verify_E456_processed_crop_frame.py',s)
+s=Path('tools/freeze_E453_outputs.py').read_text(encoding='utf8').replace('E453','E456');create('freeze_E456_outputs.py',s)
+print('E456 entrypoints derived; old failures unchanged')

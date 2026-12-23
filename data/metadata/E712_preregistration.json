@@ -1,0 +1,39 @@
+{
+  "utc": "2026-10-16T14:23:55.755749+00:00",
+  "bindings": {
+    "experiments/E712_TRAIN_BOUNDARY_INVENTORY_PROTOCOL.md": "71ac2dd423791bf71d770d66337bcb14e82c97ffac881b7b96ad686b892758e2",
+    "tools/register_E712_train_boundary.py": "4fc69864b3a582e4f630be6bf631a9adb6d5ec8ef8fca6f59723fdb39162d267",
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "results/E030/v1/memberships.json": "46bdd081fd23cf2da49cac97453ccf6733d4deef817e2f6531dc5b91e722519b",
+    "results/E030/v1/validation.json": "78fe060efd7b95aa2d4c6a551e3ac8a24bff8cd3f6e8eb99f6128a0c18da55f3",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "src/corpus/atomic_units.py": "cff42d936f74730dfb0bf36a1d5d42741e26cb0069d1bc7247a04c52dc626a79",
+    "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+    "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c",
+    "results/E711/retention_validation.json": "95e461bd1f9dca6abb6338b5e1a77db39007e25dbab9226922a9313072692860",
+    "src/statistics/word_inventory_null.py": "350c4674c3009659f9bacbcf480ff9b1cdee8595e113e04e4e5b462645ee371d",
+    "tools/E711_ordered_event_oracle.py": "deb1aadae4a00de7f0043494e127fc90d06813efa3c51af9f8665012445ba0db",
+    "src/statistics/boundary_information.py": "5fed6e2a8426f0a735a37b7c96e0591c6844617a2f2a3974e837fd62aa703fb3",
+    "tools/E709_entropy_oracle.py": "0f3b6f9f59118f642a4d670b082e394fca5e497fa173fa201fabb50266196748",
+    "reports/E711_EXACT_WORD_INVENTORY_NULL_REPORT.md": "147ac55d7f7fbc19c0ae0e717d04a4c7a4c7d90a9c743032959bb0a278883239"
+  },
+  "views": [
+    "ZL|strict-v1",
+    "IT|strict-v1"
+  ],
+  "cohorts": [
+    "native",
+    "witness_matched"
+  ],
+  "representations": [
+    "EVA",
+    "STA"
+  ],
+  "preference_ratio": 2,
+  "information_tolerance": 1e-11,
+  "phase_seconds": 600,
+  "output_byte_cap": 134217728,
+  "before_analysis_code_or_new_native_results": true,
+  "reuse_existing_train_only": true,
+  "protected_text_closed": true
+}

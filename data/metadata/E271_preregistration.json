@@ -1,0 +1,43 @@
+{
+  "experiment": "E271",
+  "frozen_utc": "2026-10-04T21:48:10.447835+00:00",
+  "protocol": "experiments/E271_opportunity_channel_protocol_v1.md",
+  "sha256": "95518604419be382258aa4f9278be1c5482d63aa44b2549f0fe9c77144f8acbc",
+  "code": {
+    "src/statistics/opportunity_abbreviation_channel.py": "60291fe411812ec114e73b35a787d88ba525e63cde97a7a8823bff7c144e4037",
+    "tests/test_opportunity_abbreviation_channel.py": "c14f49e22054917878a932a3b3e858becca8dacb9e6ad0b2507a04cb1be57d2b",
+    "tools/E271_control_spec.py": "32adc7e5142acdf518638ef4b096d5fc30196a0abf54746f64170f187d698201",
+    "tools/run_E271_opportunity_channel.py": "15ca2e842dd114994b16113277b8a313a0187882fefe89db3ed76b419ca98594",
+    "tools/verify_E271_opportunity_channel.py": "c503e3bd172cdf0156d3803bca4a425699402648313e31ac074b9ab98aeeaf2e",
+    "tools/register_E271_opportunity_channel.py": "0f88ae72284ebd24ef807e542d9b4138865d555172b4caaa0f61d5120d20635e"
+  },
+  "inputs": {
+    "data/processed/E013/v1/aligned_records.jsonl.gz": "3d3d6105a13b3292b78e3bbbcc7cbc29cf49b2fe352dd9365ed57cad0a8f1d8d",
+    "results/E267/report_artifact_manifest.json": "7d99d87ae237abad4b0a2e96d29819f94cf4f4ef9efe7d6ec794facf3684b915",
+    "results/E267/v1/fold_models.jsonl.gz": "8639138f25a5857b6156c5cc3ed2e15a51e128386226f26dcb5bb6f706cbb4c1",
+    "results/E268/report_artifact_manifest.json": "ebd7a04ba4756134bf36d954116333039f907f075bcdeb4710e3569c1a244f00",
+    "results/E268/v1/selected_targets.jsonl.gz": "71c773fb39c55f4dbff82c065786df9cc7f9a539f73d9a339e10c87a15c8289c",
+    "results/E269/report_artifact_manifest.json": "1e923184db411b34d8f2a69939a39090a3f107a09fb711b45f53074258ab8487",
+    "results/E269/v1/inverse_records.jsonl.gz": "52552b82610b6e0bd6239a1fa3085f16a69a579df5e8639f6d702fa9ad12b030",
+    "results/E269/v1/summary.json": "f1eedb0394e2f8ce7f9fbcbf1e0f39bef611230fefab3f13fefee809d29a2c18",
+    "results/E270/report_artifact_manifest.json": "d86f02345ac85b05c0581902a76f90a2a209ac53e5831a195231430f0229c832",
+    "results/E270/v1/comparison_records.jsonl.gz": "8785cf3bb6ed467fccba105fb1e0b6b10395e20b0ba39914a12dbfa66e29a7cb",
+    "results/E270/v1/summary.json": "1a0ca7e2dbeabe39da1fd1d5f5de21a4aa54c606d747c279574b37f352e6e4a0",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/verify_E267_conditional_historical_channel.py": "539c559b2a5f5003a45b60d43184a30243792f8ba22e3a3fd82f3a0a30518a68",
+    "tools/verify_E270_historical_surface_density.py": "90a1acfe2f85e50b2730ebf90f857717573fb09fc9082f0e725130e733058f1a",
+    "tools/E267_control_spec.py": "2568d9d5402d1d3b601913b9d5477d93639e90e2c93532c3f0392f8c54c3ab79",
+    "src/statistics/conditional_abbreviation_channel.py": "f04cffa7d6bfcf11c296fdfcf857ce0582f857a78084de3846dfddc3f9fea697",
+    "tools/run_with_storage_base_guard_v2.py": "bf95a6ae0d396540ee5db552b5b225950dc97b16883a07a7230bd5520cf9b54f",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f"
+  },
+  "before_historical_masks_fits_or_outcomes": true,
+  "unique_historical_fits": 15,
+  "new_inverse_records": 1200,
+  "new_density_comparisons": 1200,
+  "fixtures": 79,
+  "same_adaptive_pilot": true,
+  "annotated_path_supervision_not_hidden_key_learning": true,
+  "no_native_or_calibrated_confidence_claim": true,
+  "prior_unique_hash_checks": 33209
+}

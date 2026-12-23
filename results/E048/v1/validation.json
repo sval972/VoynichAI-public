@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-23T00:04:11.537146+00:00",
+  "prior_unique_hash_checks": 1469,
+  "selectors": 212,
+  "claim_ledger_entries": 10,
+  "documentary_anchor_entries": 7,
+  "table_rows": 22,
+  "pdf_pages": 9,
+  "pdf_text_lines_checked": 109,
+  "figures": 3,
+  "verifier_sha256": "3473788f1dee029e9d34a708c4b5e80e32bafee8f7879669ed254b5d92708de0",
+  "scope": "Document consistency and rendering; no new scientific experiment or peer review"
+}

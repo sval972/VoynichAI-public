@@ -1,0 +1,81 @@
+[
+  {
+    "language": "LA",
+    "position": "PREFIX",
+    "groups": 7,
+    "naive_beats_all": 7,
+    "adjusted_beats_all": 7,
+    "weakened": 0,
+    "max_rank_change": 0,
+    "winner_counts": {
+      "PREFIX": 2,
+      "BALANCED": 5
+    }
+  },
+  {
+    "language": "LA",
+    "position": "MIDDLE",
+    "groups": 7,
+    "naive_beats_all": 6,
+    "adjusted_beats_all": 6,
+    "weakened": 0,
+    "max_rank_change": 0,
+    "winner_counts": {
+      "PREFIX": 3,
+      "BALANCED": 4
+    }
+  },
+  {
+    "language": "LA",
+    "position": "TAIL",
+    "groups": 7,
+    "naive_beats_all": 6,
+    "adjusted_beats_all": 6,
+    "weakened": 1,
+    "max_rank_change": 6,
+    "winner_counts": {
+      "BALANCED": 6,
+      "PREFIX": 1
+    }
+  },
+  {
+    "language": "EN",
+    "position": "PREFIX",
+    "groups": 65,
+    "naive_beats_all": 65,
+    "adjusted_beats_all": 65,
+    "weakened": 0,
+    "max_rank_change": 0,
+    "winner_counts": {
+      "BALANCED": 49,
+      "PREFIX": 16
+    }
+  },
+  {
+    "language": "EN",
+    "position": "MIDDLE",
+    "groups": 65,
+    "naive_beats_all": 65,
+    "adjusted_beats_all": 65,
+    "weakened": 0,
+    "max_rank_change": 0,
+    "winner_counts": {
+      "PREFIX": 43,
+      "BALANCED": 22
+    }
+  },
+  {
+    "language": "EN",
+    "position": "TAIL",
+    "groups": 65,
+    "naive_beats_all": 64,
+    "adjusted_beats_all": 63,
+    "weakened": 2,
+    "max_rank_change": 2,
+    "winner_counts": {
+      "PREFIX": 53,
+      "BALANCED": 10,
+      "BIBLE": 2
+    }
+  }
+]

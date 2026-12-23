@@ -1,0 +1,29 @@
+{
+  "experiment": "E072",
+  "frozen_utc": "2026-09-24T23:46:27.149525+00:00",
+  "protocol": "experiments/E072_search_budget_protocol_v1.md",
+  "sha256": "30cfed2030e3ed57329247ca9533895364af24206b11b5f82b4710c9ae33a466",
+  "prior_seal": "results/E071/report_artifact_manifest.json",
+  "prior_seal_sha256": "6244773e3b102517ea166246b16fbce702fae14341b7b7627667c549cb6cef82",
+  "input_hashes": {
+    "src/models/bag_key_search.py": "dd6d287b8221183c2e9abca5436bb9d299b4d73f2d5140c7972734d7e8e8ffdb",
+    "tools/key_search_worker.py": "cd958a51a3d53d2e563f1338b0ddde82532a3f81ddcaa1f5988e95330f2fc582",
+    "src/statistics/separate_passage.py": "fb93f199e60b93abbd8947be18b91922bdd23487df86d1243d2db78eea410252",
+    "tools/replay_bag_search.py": "b0f263da76054a8b9a5fe836902d00f153cb1721f26f67b113a47c48fac769d6",
+    "results/E071/v1/selected_keys.json": "49ebd4569fdc0dcb6572e80cafe149891d77328fde3c59ab98688357f0a815bc",
+    "results/E071/v1/evaluation_keys.json": "1c0c11db0fe1f39621dd33fe5a7fada8280f8d990a9b2a672e590dfb492a6b1d",
+    "results/E063/v1/lexicons.jsonl.gz": "f83e55cbf65a1b9b361b7e872fa83bcc68749af14863d07893bac0003bda9cd9",
+    "results/E071/v1/request_AR_LETTERS.json": "1a21d735d01092ed044fbb9881d4b8e712bdc8841ef0d56cbe2e06496519fec2",
+    "results/E071/v1/request_EN_LETTERS.json": "9b5210e06cc4b0be36cc0f1d58d45da717a5039a6b89fe7c1f7ab2294fe6ae8c",
+    "results/E071/v1/request_HE_FINAL.json": "823af36e5c9932cf479a8355727b7131c6e47d1bc8436bfaec341999033aa344",
+    "results/E071/v1/request_LA_EXPANDED.json": "e6763a254411ae39dfd53371aad6767b253e925e26a6f7c82a53195cecfbe19c",
+    "results/E055/v1/Arabic_NUM_tokens.jsonl.gz": "b8d38c38ab77315fe73a91ebdcbcf612f11ed2cb9e82e56583037e16d0b518fe",
+    "results/E055/v1/Arabic_DEU_tokens.jsonl.gz": "b0fd7f80c0de30633f256337eec8a0b80751a65e5722dce2a41cbd09702ed234",
+    "results/E055/v1/English_NUM_tokens.jsonl.gz": "690ba8662327dc6a5132a474ee40d3917222df3182824ad891a5e6c1b4ce09cc",
+    "results/E055/v1/English_DEU_tokens.jsonl.gz": "274ea73b5fea634b3d83e17cf4e819286b1c2d7800a1578baa6650dbfea4c030",
+    "results/E055/v1/Hebrew_NUM_tokens.jsonl.gz": "5cabf4ad190e8d5849b45f6bbb35ac4dcb1c0a3cc3f34385e555018ea2e7a446",
+    "results/E055/v1/Hebrew_DEU_tokens.jsonl.gz": "56e1c7b55da65cc6ed7cc169c8cc818cce2e736e8cf9d49f69135e7e063f7fd9",
+    "results/E055/v1/Latin_NUM_tokens.jsonl.gz": "d5e5e16161f2624520000fdc6afd6ed3e4d2407921baca1fc5131888dcf06bae",
+    "results/E055/v1/Latin_DEU_tokens.jsonl.gz": "01b995746fb96f8d2c9f559abf1d143b12c76f3a089fc958bed6ef7a640be90e"
+  }
+}

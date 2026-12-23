@@ -1,0 +1,105 @@
+{
+  "frozen_utc": "2026-10-14T03:33:15.687538+00:00",
+  "bindings": {
+    "experiments/E504_SEEDED_FORWARD_QUALIFICATION_PROTOCOL.md": "79babc4d77967421e1d5917c2e8a3b72f6147e36c3a361a05fa84197bbbd546d",
+    "src/statistics/unit_expansion_dictionary_seeded.py": "0cca1c3c133465dc26747a5b494b82e5dc2cd34d438943eb555a05201e3ccd6d",
+    "src/statistics/unit_expansion_dictionary_forward.py": "0d36b4fa556da550211222d417417679d9340ecb596d1b124e7d14854b355e48",
+    "src/statistics/partial_dictionary_relaxation.py": "4dc9e5b86f8e28231a1fb8ce85a433b2eef955556ba11c8532103713137b6201",
+    "tests/test_unit_expansion_dictionary_seeded.py": "ef052e8e671a35020c975101558a6321b54b8b09a98a71ac6e66d5a3b451cecf",
+    "tools/prepare_E504_seeded_engine.py": "c62369040ec4b6388167e1a69171cacde12283ba880ca8bfae72588877a47ca8",
+    "tools/E504_independent_recursive_seeded.py": "730d575a821268b1e9dcd14bd625510e188be262d1c18d1f12a9b8b49eac7112",
+    "tools/E498_independent_recursive_forward.py": "76faa97afb76e6a5053daee6792d799a64d2b90e67dabe0c1d586ca2a6ab7695",
+    "tools/register_E504_seeded.py": "970722b4ba8f0bef34708d0de0f9398b309311e3f29edc15f312787ac4dd2ef0",
+    "tools/run_E504_seeded.py": "466bc73b5a264eee747a94d310ae5f5033cc092e12b92dde2b7e1e878f6e9680",
+    "tools/verify_E504_seeded.py": "e6874df70bcf3e78b0233136e26cec48bf3ad26843f6b89906c90c3e3a6c78bc",
+    "results/E497/v2/cases.json": "6d9839655f9f5f076406e271b258a4af3ecc927b4e9bd913a295a17ed2f52f2e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "bounds": {
+    "max_expansion": 2,
+    "max_nodes": 100000,
+    "max_word_checks": 100000,
+    "max_solutions": 1000,
+    "max_gate_calls": 100000,
+    "gate_cache_entries": 20000
+  },
+  "encoded_cases": [
+    [
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        0,
+        1,
+        0,
+        3
+      ],
+      [
+        0,
+        2,
+        0,
+        3
+      ]
+    ]
+  ],
+  "dictionary_cases": [
+    [],
+    [
+      "ab"
+    ],
+    [
+      "ab",
+      "ba"
+    ],
+    [
+      "aba",
+      "ba"
+    ],
+    [
+      "aab",
+      "baa"
+    ],
+    [
+      "ababb",
+      "aaaabb"
+    ],
+    [
+      "aaa",
+      "bbb"
+    ],
+    [
+      "ALL_BINARY_LENGTHS_1_TO_8"
+    ]
+  ],
+  "alphabet": "ab",
+  "expansion_lengths": [
+    1,
+    2
+  ]
+}

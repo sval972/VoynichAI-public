@@ -1,0 +1,23 @@
+{
+  "utc": "2026-10-16T19:57:25.609521+00:00",
+  "all_complete": true,
+  "P0": "PASS",
+  "P1": "PASS",
+  "P2": "PASS",
+  "descriptive_fixtures": 10,
+  "independent_literal_certificate_fixtures": 3,
+  "labels_checked": 17,
+  "positions_checked": 41,
+  "unit_profiles_independently_rebuilt": 52,
+  "reference_steps_checked": 7,
+  "candidate_steps_checked": 23,
+  "agreement_runs_checked": 7,
+  "differing_labels": 15,
+  "differing_positions": 33,
+  "profile_conflicts": 15,
+  "all_emission_boundaries_checked": true,
+  "producer_diagnostic_helpers_imported": false,
+  "no_new_search_or_corpus": true,
+  "one_witness_per_key_not_all_derivations": true,
+  "no_native_or_causal_claim": true
+}

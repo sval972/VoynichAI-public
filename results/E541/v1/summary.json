@@ -1,0 +1,10 @@
+{
+  "status": "pass_execution_explanatory_only",
+  "P1_exact_four_factor_family": true,
+  "equal_length_subset_is_actual_swap_state": true,
+  "P2_additive_disjoint": true,
+  "toy_footprint_cases": 2046,
+  "fixtures": 12,
+  "score_refit_or_new_scoring": false,
+  "no_native_inference": true
+}

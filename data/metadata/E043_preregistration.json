@@ -1,0 +1,8 @@
+{
+  "frozen_utc": "2026-09-22T22:54:38.378144+00:00",
+  "protocol": "experiments/E043_evidence_review_protocol_v1.md",
+  "sha256": "3eb2e396cc6b215507995c00e73ef3fab871840d83fbfe8e5112a094cf640d15",
+  "prior_seal": "results/E042/report_artifact_manifest.json",
+  "prior_seal_sha256": "5163669e2616e3d227a1b0efe9c1fd33756bbab27ee08dc3e13f7916fd1abb59",
+  "new_external_review_started": false
+}

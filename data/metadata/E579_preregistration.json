@@ -1,0 +1,47 @@
+{
+  "frozen_utc": "2026-10-14T16:44:22.636407+00:00",
+  "before_evidence_inputs_or_inference": true,
+  "bindings": {
+    "experiments/E579_CONNECTED_EVIDENCE_LADDER_PROTOCOL.md": "30b2de4afbb2468c3bcb3a0129a075939e3e82779ba7ba181266043421fa6c96",
+    "tools/E579_evidence_ladder_inputs.py": "893d6feb47b7539a274fae9b0c0012847cba86a90128c9f7152fa864be582404",
+    "tests/test_evidence_ladder_inputs.py": "6635d8bdf42761da21a82757d0d606a89a74591378a7b3c2dc2553a250b065c3",
+    "tools/register_E579_evidence.py": "1e439a060fc5dd41f5add7fb257a0b4c8ada869fa2905c473f67ac8e6afcd771",
+    "tools/prepare_E579_evidence.py": "a85ef199eaacdbe19a0ef238b67b89e4d096d638add4148330d06b379433d384",
+    "tools/run_E579_evidence.py": "90763951eb06eff528f038236092b185b57028bf28396703d17320694e15cd66",
+    "tools/freeze_E579_evidence.py": "686d54c1f04c5c8bf91bcaf25ad8428b98b6b4fa94198e31115ddf2b29f75283",
+    "tools/verify_E579_evidence.py": "76b7f0aa728f5eed1ef177f0c8c5fef36c5aeefaaa903961a032a1100436dd37",
+    "src/statistics/partial_inverse_code_families.py": "ad01798dfa109dcdb220486a38610cb205ab2c2e85d66c86dad3f4e567431baf",
+    "src/statistics/partial_family_reading_queries.py": "fd9868e0cf8f9465a5739572d2463c4a67f007d7ac82ff63b7b4fe652a052dee",
+    "src/statistics/finite_cylinder_cover.py": "92e407f00071fad1cd34946c234441151b6b6e6562eb0e8abf58fbb49121b840",
+    "src/statistics/unit_expansion_crib.py": "5ed92b398521234378c3c1860e5bd8cf5eb9c986097c748b25a3314dc39123a4",
+    "tools/E574_independent_word_relations.py": "9db34ccdf21982eb3344caef6b0fa0e48a718efbd2093eac309665dadde24b29",
+    "results/E578/v1/selection.json": "a2cf8bce357562308543d049ad6fdb3583df8c01106afd22ff97e921122eb5d6",
+    "results/E578/v1/audit_truth.json": "2d21be2bb01afb6c83ea55cafa48226cd866683ae23ba3658510c7d37a8c9c15",
+    "results/E578/v1/solver_inputs.json": "6abf789dca051c2437c0f1b88a4345c80396b8f4f776d9b897a08ce3fc923674",
+    "results/E578/retention_validation.json": "07ecc2829e9837478bdf00e5821a8285516d0da938e2478047dc1da0d596829f",
+    "results/E578/v1/case_1_families.json": "db15d6450ff9c3bd8d26a094db424f4934f7526b832f0efe307db9718281a243",
+    "results/E578/v1/case_1_readings.json": "7ce70e512e185698a3d977a359968ef014a31b4eb4f8aa8d30fce952be046354",
+    "results/E578/v1/case_3_families.json": "198ff9712460d2951a2f8af6f53605a3f247fb487012331be0185a1ab2e01c19",
+    "results/E578/v1/case_3_readings.json": "63b9e270315b21d46e3ab01383fd254aef132c509ba74da9b9431a655077fe38"
+  },
+  "max_seconds": 180,
+  "family_bounds": {
+    "max_states": 10000,
+    "max_families": 256,
+    "max_local_calls": 100000,
+    "max_local_nodes": 10000,
+    "max_local_solutions": 256
+  },
+  "query_bounds": {
+    "max_local_nodes": 10000,
+    "max_local_solutions": 256,
+    "max_family_calls": 256
+  },
+  "oracle_bounds": {
+    "max_states": 100000,
+    "max_attempts": 1000000
+  },
+  "expected_cases": 6,
+  "fixtures": 8,
+  "no_new_text": true
+}

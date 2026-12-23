@@ -1,0 +1,24 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-16T16:02:06.824826+00:00",
+  "fixtures": 19,
+  "TRAIN_rows_rebuilt": 5464,
+  "all_source_spans_and_parser_fields_identical": true,
+  "protected_metadata_headers_skipped": 224,
+  "protected_bodies_parsed": 0,
+  "unique_loci": 2817,
+  "paired_loci": 2647,
+  "missing_witness_loci": 170,
+  "candidate_labels": 17,
+  "candidate_pages": [
+    "f88r",
+    "f88v"
+  ],
+  "candidate_physical_groups": [
+    "f88"
+  ],
+  "recurrence_measured": false,
+  "source_role_or_meaning_certified": false,
+  "seconds": 1.7109831999987364,
+  "limits": "Independent metadata-first selection/readiness/count code; uses unchanged independently qualified IVTFF parser. Concordance is not independent physical reading or object-role truth; one physical-group candidate set."
+}

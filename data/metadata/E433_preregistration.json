@@ -1,0 +1,57 @@
+{
+  "frozen_utc": "2026-10-09T11:04:38.597281+00:00",
+  "bindings": {
+    "experiments/E433_PINNED_ANNOTATION_DOCUMENTATION_PROTOCOL.md": "26262a48f3094b1e78891cfc278037a0bc3ddf0b0c0369a58a955a6c3397c710",
+    "tools/E433_git_blob.py": "d933c91521f1c02879f0ab28b6bf0196ad0f77422f1d96d6918ea0fac8ab0aa4",
+    "tests/test_E433_git_blob.py": "bbf192505f86c4a6602c3700764c729be62e6a39aa7113968617f41ffcac67db",
+    "tools/register_E433_annotation_docs.py": "7739d862b85d86c23e3c89b7ef6c300cf4f90b4db72b1a93caefbe3badc469ec",
+    "tools/acquire_E433_annotation_docs.py": "e7d5608c39788e48a9112b167e62d68964b26e04e5ea04723ae8a0ff2ec2d876",
+    "tools/verify_E433_annotation_docs.py": "cf69f6b6fd8dbd31494bedcd332e312e9fba389a55b0cdea3d0d0b371efaaa5b",
+    "tools/freeze_E433_acquisition.py": "d449ce5d92f0dfad66db78b4df5fb3526e0b9bd35d891e49d9457b74f5de9f8d",
+    "results/LR049/metadata/main_ref.response": "c169bedbdb579de8df20261ea3c46f118579d1f49baed598d901b5d58fceeb03",
+    "results/LR049/metadata/commit_tree.response": "5c1bb4c79294df994a3a5881eb06e2eeb7c5e1bbd1f4c3e1c76e8cad5ce3598f",
+    "results/LR049/metadata/selected_metadata.json": "688be9b1861aa84639e7844c64fea4b7dc0f5ff7f1f1a5baa443562777c1a42d",
+    "results/LR049/retention_validation.json": "2d5b3e80d7f1d643fe6c52136ce63ee330898cac4ddc1dfd8110786735e29f4d",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "selected_commit": "7580dafa624cf23a63665f4819022003f8d128ef",
+  "selected_files": [
+    {
+      "path": "README.md",
+      "size": 6843,
+      "git_blob_sha1": "fd0086d515876205a3b4b0ac5801b18f745ead42",
+      "url": "https://raw.githubusercontent.com/alessandroplaca-uro/voynich-spatial-data/7580dafa624cf23a63665f4819022003f8d128ef/README.md"
+    },
+    {
+      "path": "VERSION.json",
+      "size": 303,
+      "git_blob_sha1": "973d1239f3933257a74c3d9bb9ee08a6a1944b34",
+      "url": "https://raw.githubusercontent.com/alessandroplaca-uro/voynich-spatial-data/7580dafa624cf23a63665f4819022003f8d128ef/VERSION.json"
+    },
+    {
+      "path": "LICENSE",
+      "size": 701,
+      "git_blob_sha1": "fe504f6be78118e9a99f1e8c98d02a617c8a2e32",
+      "url": "https://raw.githubusercontent.com/alessandroplaca-uro/voynich-spatial-data/7580dafa624cf23a63665f4819022003f8d128ef/LICENSE"
+    },
+    {
+      "path": "scripts/rebuild_overlay_defaults.py",
+      "size": 3227,
+      "git_blob_sha1": "2947f769a65edffd32f35e341d1b4640bb270a48",
+      "url": "https://raw.githubusercontent.com/alessandroplaca-uro/voynich-spatial-data/7580dafa624cf23a63665f4819022003f8d128ef/scripts/rebuild_overlay_defaults.py"
+    },
+    {
+      "path": "scripts/gen_uv_plate.py",
+      "size": 913,
+      "git_blob_sha1": "275849984aa12934df0fb91ff8895a99e4f5963f",
+      "url": "https://raw.githubusercontent.com/alessandroplaca-uro/voynich-spatial-data/7580dafa624cf23a63665f4819022003f8d128ef/scripts/gen_uv_plate.py"
+    }
+  ],
+  "maximum_requests": 5,
+  "maximum_redirects_per_request": 2,
+  "maximum_bytes_each": 1048576,
+  "maximum_total_bytes": 5242880,
+  "maximum_seconds": 300,
+  "external_code_execution_images_tables_corpus_or_glosses": false
+}

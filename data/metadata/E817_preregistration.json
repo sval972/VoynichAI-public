@@ -1,0 +1,36 @@
+{
+  "utc": "2026-10-19T01:45:09.649990+00:00",
+  "before_source_geometry_pixels_views": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "source_bytes": 67216752,
+  "source_pages": 105,
+  "fixed_PDF_pages": [
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97
+  ],
+  "ranges": [
+    [
+      89,
+      92
+    ],
+    [
+      93,
+      97
+    ]
+  ],
+  "DPI": 216,
+  "bindings": {
+    "experiments/E817_WILLIS_FIVE_SECRET_RULES_PROTOCOL.md": "335eed57c2ce707c52f74d3b0339b65d83dd755d79f8871ae83962e01ff22e46",
+    "logs/source_history_lookups/E817_five_rules_v1.json": "3f5ca8f537bfac6b5975f15f0065eb4b0bed23e06302f01a212c8d2349288f52",
+    "logs/source_history_lookups/E817_manual_history_v1.json": "6f177af2939a6eaaa6d5a112ea4fe52cb9e01959be0d84321886426bd8a7ae0b",
+    "tools/prepare_E817_registration.py": "95364830412c03980b8f872a2c7d02975d8be896b9916b81d06aef99f2a22978"
+  }
+}

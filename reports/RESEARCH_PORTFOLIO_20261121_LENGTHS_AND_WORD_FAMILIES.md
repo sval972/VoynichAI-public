@@ -1,0 +1,15 @@
+# Portfolio review: vocabulary persistence and generated word lengths
+
+## Plain-language account
+
+**Question.** What did the last two complete studies resolve, and what could change the remaining explanation?
+
+**Approach.** Compare the verified E2232 whole-word-state experiment with E2233's individual-length-generation experiment, preserving their complete prediction and generation decisions. Consult the original earlier component, splicing and grammar records before selecting another question.
+
+**Findings.** E2232's empirical whole-word experts improve familiar-word forecasts, while leaving unfamiliar-word probabilities at baseline exactly. No persistence schedule wins, and all new generators fail jointly. E2233 shows that learned length shapes matter greatly compared with uniform partitions, while page-specific updates remain within the practical band. Generating individual widths still leaves the close-spelling shortage, including after length/familiarity adjustment. Uniform lengths reverse the raw discrepancy, showing why matching an unadjusted statistic is insufficient. Neither package supplies an adequate generator, a privileged language or an intended reading.
+
+**Limits.** These are heavily reused training records and related transcriptions, with omitted original first words and supplied layout. E2233 also supplies count and total extent. Software reconstruction is not independent manuscript evidence. Class contributions are descriptive; a large ZL unfamiliar-pair contribution rests on only eight raw near pairs. An uncertainty about productive word formation does not alone justify another family or parameter variant.
+
+**Next step.** The bounded packet experiments/20261121_INTERNAL_TEMPLATE_DECISION.md selects one source-free feasibility question: can sharing a fitting-derived internal template alter word identity while keeping the strong model's boundary/familiarity/return probabilities fixed? The proposed template can combine two fitting-observed internal alternatives, including a new combination, and reset its state by word, record or page. Earlier fixed-marginal product bounds, independent halves, one-edit families, learned productions and stripped-core results constrain this proposal. It earns no native study until normalization, distinguishability, support and cost qualify within two preparation blocks. Physical evidence lacks a better concrete locator here; a readable-generation transport lacks an adequate new candidate. Both remain complementary routes.
+
+Cycle13 substantive blocks1(E2232) and4(E2233) are complete; blocks2/3 were bounded E2233 preparation. Block5 now begins source-free preparation1 for the selected question. Review the strategy at block6, execute or park after preparation2, and continue while allowance remains. Latest measured weekly84%used16%remaining; Goal ACTIVE to1%. E2233 local commit0030050e426e90dcf738b68dc5ebe11a66696b19, clean at completion. No protected/raw/image/external/configuration/source archive is admitted by this review.

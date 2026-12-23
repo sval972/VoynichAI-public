@@ -1,0 +1,61 @@
+{
+  "frozen_utc": "2026-10-14T03:21:15.377549+00:00",
+  "bindings": {
+    "experiments/E501_NATIVE_POLYGRAPHIC_COMPATIBILITY_PROTOCOL.md": "973823ca52afe001caedbdfdf5566e950333ce3a92c5477f77464ed659215c8b",
+    "src/statistics/source_route_adapter.py": "3aee02812ef57b5859c98806c2997a5615b01f0ad0e551e95b79f2ea6a691d99",
+    "tests/test_source_route_adapter.py": "a251cee222654cfc4b0478c6aff06aff87319181a860ccb77369639edfeb47ea",
+    "src/statistics/unit_expansion_dictionary_forward.py": "0d36b4fa556da550211222d417417679d9340ecb596d1b124e7d14854b355e48",
+    "src/statistics/partial_dictionary_relaxation.py": "4dc9e5b86f8e28231a1fb8ce85a433b2eef955556ba11c8532103713137b6201",
+    "tests/test_unit_expansion_dictionary_forward_v2.py": "4ddc6343898daa5c1b7f406d7907b339f48af498bb151a7a467b10c616fa0e2e",
+    "tools/E498_independent_recursive_forward.py": "76faa97afb76e6a5053daee6792d799a64d2b90e67dabe0c1d586ca2a6ab7695",
+    "tools/register_E501_native_polygraphic.py": "5e75dae0500d36807afda2ee1617b1c579dbe852636f690b1a61dfeb560b7163",
+    "tools/run_E501_native_polygraphic.py": "7a083076f60b1be52f990bf1e89841fe503e419ac207265036fab7b3b0a2c48b",
+    "tools/verify_E501_native_polygraphic.py": "01d2f15e08cdf41c859df36e7032c9f46d273cefe86a150f0bc4da5d46e4f5bf",
+    "results/E413/v1/source_relations.json": "096eafc0a54885b1e2f287b995151c3fa7df9b35b60aa4b9b2af4e9d8cd75971",
+    "results/E377/v1/fitting_vocabularies.json": "482241048ddb9cc904cfa1c4c16dc225d1aa1204a33c592b6ea716a15674e8c2",
+    "data/metadata/E416_preregistration.json": "bb36fa589978e0af38b92c5bf596e1a110335b39c328b2d14345a22bbf608154",
+    "results/E378/v1/source_witness_references.json": "6f4f7a0685a5668955581528876249df2f876f8354820a441952658ae4979a5f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "results/E498/retention_validation.json": "7939c677e0683c73f77ddbbc2d738154fc358020d5b80fd105adf73a5b7d1b1b",
+    "results/E500/retention_validation.json": "1f2d60f4ce57900b6d2f6820e0277fc91eadb880a92751439a1186a8cef124b3",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+    "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c"
+  },
+  "queries": [
+    "okaiin",
+    "otol",
+    "otaiin",
+    "okol",
+    "okaly",
+    "otaldy"
+  ],
+  "sources": [
+    "data/raw/E008_sources/STA-Eva_def.bit",
+    "data/raw/E008_sources/STA-EvaT_def.bit"
+  ],
+  "views": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED"
+  ],
+  "directions": [
+    "FORWARD",
+    "REVERSED_UNITS"
+  ],
+  "bounds": {
+    "max_expansion": 16,
+    "max_nodes": 250000,
+    "max_word_checks": 100000,
+    "max_solutions": 64,
+    "max_gate_calls": 100000,
+    "gate_cache_entries": 20000
+  },
+  "maximum_phase_seconds": 1200,
+  "artifact_cap_bytes": 104857600,
+  "expected_cells": 256,
+  "expected_unique_inputs": 128,
+  "all_six_required": true,
+  "exploratory_not_translation": true
+}

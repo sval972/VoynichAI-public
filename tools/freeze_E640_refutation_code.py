@@ -1,0 +1,7 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+verify_bindings(load('data/metadata/E640_preregistration.json')['bindings']);paths=['src/statistics/finite_support_table_refutation_decision.py','src/statistics/finite_support_refutation_verifier.py','tests/test_finite_support_refutations.py']+[p.as_posix() for p in Path('tools').glob('*E640*.py')];p=Path('data/metadata/E640_code_freeze.json');assert not p.exists();receipt=load('data/metadata/E640_derivation_receipt.json');target=receipt['target'];dump(Path('data/metadata/E640_derivation_cleanup_v2.json'),dict(created_utc=datetime.now(timezone.utc).isoformat(),before_qualification=True,original_derived_sha256=receipt['target_sha256'],current_sha256=sha(target),change='Remove unused empty-comprehension placeholder from digest payload; immediate following groups assignment unchanged',original_derivation_receipt_preserved=True));paths+=['data/metadata/E640_derivation_receipt.json','data/metadata/E640_derivation_cleanup_v2.json'];dump(p,dict(created_utc=datetime.now(timezone.utc).isoformat(),before_qualification=True,bindings={x:sha(x) for x in paths},fixtures=30,test_modules=['tests.test_finite_support_table_decision','tests.test_finite_support_table_bitset_decision','tests.test_finite_support_refutations'],max_proof_nodes=100000,max_proof_bytes=67108864))

@@ -1,0 +1,9 @@
+# Historical source for testing dictionary decisions against recorded headwords
+
+## Plain-language account
+
+A readable text can show whether two nearby spellings actually have the same recorded headword. We identified a release of the Gothic PROIEL treebank with manually sourced headwords and parts of speech. Its text comes from Wulfila's New Testament translation. The Gothic genre and editorial conventions differ from both the Voynich manuscript and the earlier Latin control. No comparison of language identity is planned.
+
+The release records Dag Haug's conversion of the PROIEL 20180408 annotation, with text and tokenization from the Wulfila Project. It identifies CC BY-NC-SA 3.0 licensing. Only the r2.15 training artifact was saved. Reading the release notes exposed descriptions of development and test chapters; their text files were never requested. The next block must qualify the calculation on invented annotated sentences, then execute or park the actual headword comparison. The captured corpus has not been read semantically, so annotation coverage in its actual records is still unknown.
+
+Both exact URL and received-hash lookups were reconciled with the receipts and earlier authored evidence. The bounded index returned UNKNOWN, which cannot establish independence or first use. The first request for each file failed locally with zero bytes. Each single permitted retry returned the exact URL without redirection. Release notes 2,676 bytes, SHA256 682c659acc6aa6b6986693d10dd43bf73d6bf4e4340316745bc5c63872eba0b1. Training source 3,310,717 bytes, SHA256 328b605afa4d7f962e5840eb820723ce661b24ded68dfee482d590defe850639. Both original receipts, all failures, bytes and role decisions are preserved in results/preparation/20261123_gothic_dictionary. Source capture and the single documentation read are closed. [Release documentation](https://raw.githubusercontent.com/UniversalDependencies/UD_Gothic-PROIEL/r2.15/README.md)

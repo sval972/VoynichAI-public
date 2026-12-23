@@ -1,0 +1,42 @@
+{
+  "utc": "2026-10-19T04:21:30.412861+00:00",
+  "before_implementation_source_geometry_or_pixels": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "source_bytes": 67216752,
+  "source_pages": 105,
+  "fixed_PDF_pages": [
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "ranges": [
+    [
+      53,
+      56
+    ],
+    [
+      57,
+      60
+    ]
+  ],
+  "DPI": 216,
+  "bindings": {
+    "experiments/E831_WILLIS_GROUPING_DISTINCTION_PROTOCOL.md": "9687c7d2cde64f18bd8a418baefd516b2c5bdcf105c9c500b5ab6599420505e4",
+    "logs/source_history_lookups/E831_grouping_v1.json": "5c8053628b5ba6b7f3c4602ac13c703b055f3fe95e7e1046d1c2f9739ac59d50",
+    "logs/source_history_lookups/E831_manual_history_v1.json": "a03f8df772ccf63208add48b93f8a6af56bbbbcd778da2dbbd9adc57a5283df4",
+    "tools/prepare_E831_registration.py": "309ae10f0d4517398f09abc325e0a1e079799da1b962111dcedb7ab0f0aad7c2",
+    "reports/E829_WILLIS_DEFECTIVE_NOTE_CONTINUATION_REPORT.md": "8b7124591335a12f490f0fdd474aca05e91981da0dd2e60951de4a61c5cf5a45",
+    "reports/E830_WILLIS_TWO_LETTER_CONTINUATION_REPORT.md": "5f309a8939d7890699e89659b5b8e153f420502e0114c020a78bd95446c42ac5",
+    "results/E829/v1/observations/40_observation.json": "a2d0f59e4ecd94198963b3ee6eb8cb072c7d610c4567653d56b2bdec1f1b4719",
+    "results/E830/v1/observations/52_observation.json": "d503fc04ef6ef8111696d5dc2b6703ac748c6630e8439d3be04753503134eff3",
+    "results/E830/v1/independent_audit.json": "63053fcab759f9dd3f54fe88254a8f89d2ba9415bdf63b719d939238b1bd935b",
+    "data/metadata/E830_exposure_log.json": "5d0b3023318b865269b8eba5f32995b47f87edf39162fc458b7cc189513935dd",
+    "results/E830/report_artifact_manifest.json": "b0f74d39c78a929203b891672178a2de2a866c4044aa911c9c5d28b8f747236e"
+  }
+}

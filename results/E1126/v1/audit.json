@@ -1,0 +1,17 @@
+{
+  "independent_seeded_line_audit": true,
+  "model_results": {
+    "RESET": "SAME_DIRECTION_MISMATCH_UNDER",
+    "CONTINUOUS": "SAME_DIRECTION_MISMATCH_UNDER"
+  },
+  "accepted_line_replays": 176046,
+  "total_attempt_replays": 222381,
+  "fold_cohort_checkpoints": 780,
+  "generated_group_pair_counts": 6864,
+  "observed_line_identities": 2257,
+  "seconds": 69.13901899999473,
+  "no_censors": true,
+  "new_fit": false,
+  "new_raw_source": false,
+  "protected_scope": false
+}

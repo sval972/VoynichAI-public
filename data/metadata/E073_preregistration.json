@@ -1,0 +1,31 @@
+{
+  "experiment": "E073",
+  "frozen_utc": "2026-09-24T23:57:55.646454+00:00",
+  "protocol": "experiments/E073_dictionary_counterexample_protocol_v1.md",
+  "sha256": "9d9fd11f52945c8f39cd06cd85ace253ac50c4698002beb7baf89508271949a0",
+  "prior_seal": "results/E072/report_artifact_manifest.json",
+  "prior_seal_sha256": "14243f149cd57eb6a17634cb0a599e8be3517196eac339c0cb399d0107ab1d98",
+  "input_hashes": {
+    "results/E071/v1/evaluation_keys.json": "1c0c11db0fe1f39621dd33fe5a7fada8280f8d990a9b2a672e590dfb492a6b1d",
+    "results/E071/v1/selected_keys.json": "49ebd4569fdc0dcb6572e80cafe149891d77328fde3c59ab98688357f0a815bc",
+    "results/E072/v1/selected_keys.json": "1e41b068ca4f1cdd81fc4abb84dd0ea17a909dffd81ee3697f487bf7f0ceeeda",
+    "results/E072/v1/evaluation.json": "a1a165b5d0d321a78450d6fed9acd1c8fa9ade61283fd48ff19700fa02f1dcac",
+    "src/statistics/dictionary_counterexample.py": "d2a27407d19c8daaba10edfc49e69ff8aad6135b8cd4a03c61217f6ff9a33dc2",
+    "results/E071/v1/request_AR_LETTERS.json": "1a21d735d01092ed044fbb9881d4b8e712bdc8841ef0d56cbe2e06496519fec2",
+    "results/E071/v1/request_EN_LETTERS.json": "9b5210e06cc4b0be36cc0f1d58d45da717a5039a6b89fe7c1f7ab2294fe6ae8c",
+    "results/E071/v1/request_HE_FINAL.json": "823af36e5c9932cf479a8355727b7131c6e47d1bc8436bfaec341999033aa344",
+    "results/E071/v1/request_LA_EXPANDED.json": "e6763a254411ae39dfd53371aad6767b253e925e26a6f7c82a53195cecfbe19c",
+    "results/E071/v1/estimation_AR_LETTERS.jsonl.gz": "4de2b7bcf098dc7ef5208ea76ea7fad19792d152b71711c011c6ac49af84f2b5",
+    "results/E071/v1/estimation_EN_LETTERS.jsonl.gz": "472e653c144043189e08e809ee189267dc200ee50118ee85acc351dc45aa8af4",
+    "results/E071/v1/estimation_HE_FINAL.jsonl.gz": "5acb83a5089a97809df4a31bde03cf7ed1670ffe325bfd3e84a7b7eccf6a5c8b",
+    "results/E071/v1/estimation_LA_EXPANDED.jsonl.gz": "3dc226f1214aacc1d47617998dc6e14bf4b2b5b430eaf98bc22a3deb38cc219f",
+    "results/E071/v1/evaluation_AR_LETTERS.jsonl.gz": "1199a1bc04212a51cccfce6c8e32c7768544f30cf266fe0894aa7585edf3c979",
+    "results/E071/v1/evaluation_EN_LETTERS.jsonl.gz": "a30be877fc00d19ddde3c938187967d4ed4b95c107694d962c39eff6bf801432",
+    "results/E071/v1/evaluation_HE_FINAL.jsonl.gz": "49128050e94db08672ae022720dad2fb9e96a92c0f582609be2daadfc50371d9",
+    "results/E071/v1/evaluation_LA_EXPANDED.jsonl.gz": "6c4c4428040f118d68f6c2122241929d562931c53b5c534a19de89e19f443a84",
+    "results/E072/v1/evaluation_AR_LETTERS.jsonl.gz": "3218567f7a622d89eeaad33e82b46f2b1d08b826d6b57efb0d5c82df156936da",
+    "results/E072/v1/evaluation_EN_LETTERS.jsonl.gz": "a3784ba541d8ae741b81fc88084b9859b0f0c46abc789b8d9a6831ac467d6039",
+    "results/E072/v1/evaluation_HE_FINAL.jsonl.gz": "89fbae74b92d255630927594a6aef0683b4aee2af247bd3df8e8e2c9d420e179",
+    "results/E072/v1/evaluation_LA_EXPANDED.jsonl.gz": "5c53ac06a5d3213860c8c2a1791579cf3af205cbad557b1912675cec8426267c"
+  }
+}

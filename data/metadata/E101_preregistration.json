@@ -1,0 +1,20 @@
+{
+  "frozen_utc": "2026-10-01T01:48:31.285571+00:00",
+  "protocol": "experiments/E101_local_fragments_protocol_v1.md",
+  "sha256": "8604d50776c31612758af631fe286ce646deb2440e91ecc232e8694d76aa7621",
+  "input_hashes": {
+    "results/E100/report_artifact_manifest.json": "71e3df633d12887a66776999a2654c70df4ff62a003d910038ea6c5b4f53506d",
+    "results/E079/v1/models.json": "18f30ae530a1457edbda7d93342ad68f36c043b80f318ee6258e1e33e15941c7",
+    "results/E097/v1/keys.json": "9bbaffd911fefebd7c086a11f4563cdb2c10e32e011eee0b7fdd70c371d74b5d",
+    "results/E097/v1/requests/EN_LETTERS_U.jsonl.gz": "7cd28a2d286b7e4c379f23a6a3c0fabca3ca884628543fd1a9913ccbe8443c77",
+    "results/E078/v1/fitting_EN_LETTERS.jsonl.gz": "294e873895fac28a5443120d819ee63ea2af7f2d907265c0b57c72875361f6e8",
+    "results/E097/v1/EN_LETTERS_U_ALL/paths.jsonl.gz": "db846465cdcbda2c7693e791425a7b5919e1cd54718d918116d09335625b6265",
+    "results/E097/v1/EN_LETTERS_U_ALL/verification.json": "d8fd0eefc86cc71fbbde6ef79b29850162cef61415c7d94d7af0d22a34df94b1",
+    "results/E097/v1/requests/HE_FINAL_U.jsonl.gz": "a7fc173a1df36ada213b1e925f2339602e49fb2a104787458b1f39a20af95da7",
+    "results/E078/v1/fitting_HE_FINAL.jsonl.gz": "accb2458b362de73034a5e0d729d4725ab83b746f84372a764f1cdbd661b7412",
+    "results/E097/v1/HE_FINAL_U_ALL/paths.jsonl.gz": "32af7a64d0344b047e0b01e96a2aaf8b481c2faf6f4370a330b786820ade4108",
+    "results/E097/v1/HE_FINAL_U_ALL/verification.json": "ff74c144abaaa874aaef35ff503ff12cf20ae963756c50ac94d06121aeaa4d92"
+  },
+  "prior_unique_hash_checks": 5863,
+  "main_holdout_used": false
+}

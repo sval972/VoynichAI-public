@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-24T14:32:22.451597+00:00",
+  "status": "REGISTERED_BEFORE_NEW_QUERY_CODE_OR_MANAGED_CALL",
+  "bindings": {
+    "experiments/E1105_ISO_IR169_REGISTRY_LOCATOR_PROTOCOL.md": "b166e73da6e64c398f115df3c56b0c7728c74546b139e8978bde005b38b23f07",
+    "tools/register_E1105_OP.py": "fddfa9d0729ce7293ab454c284f0c4790a7a2de551367e2e48cdc1e65b4f1732",
+    "data/metadata/E1105_input_spec.json": "2c26483f3829b98445fc6ae1b9a705c40bb1c140692c5f6103adacfffb64f80c",
+    "data/metadata/E1105_registry_namespace_history.json": "681ce50bb3e7a3f45740da1633089849422883b6491b256f34f7c8cdfe109cc7",
+    "reports/E1104_AUTHORIZED_PAGE3_COMPOSITION_REPORT.md": "4378342d4c92d35d3cec70440ff4c54009368cfa4c1d7a32fe8dc8b5fe581e46",
+    "data/metadata/E1104_human_authorization.json": "1d6bff5538a60681b8ab6ae734d6e704cdda7fee7a1828348f13914078e5be4a",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02"
+  },
+  "history_unknown_not_novelty_or_independence": true,
+  "manual_registry_review_completed": true,
+  "old_sources_private_returns_or_unread_tails_read": false,
+  "E1104_primary_unchanged": null,
+  "primary_host_and_reference_unverified": true,
+  "forecast": true
+}

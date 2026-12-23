@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-10-14T17:02:52.562016+00:00",
+  "before_exact_metadata_wheel_install_or_smoke": true,
+  "bindings": {
+    "experiments/E582_LOCAL_Z3_DEPENDENCY_PROTOCOL.md": "0cc2db7eadca7f2d853507ddb3a1b994b9b517a83bbaf2da7407c955a00c2ce6",
+    "research/notes/E582_Z3_FEASIBILITY_PLAN.md": "c7eec2a0d6cc3f704c99a39ae45909d15b0ade3089c1043e8930f1fc3b26cf2a",
+    "literature/raw/E582_z3_primary_search_representation.json": "ecff0a5d99e05c27ced0347b6cfaec4583ab02cc4fae298ff67ce7aa2c9134e7",
+    "literature/raw/E582_z3_primary_open_representations.json": "0d406443761c488c3184b32b45fa8e8218cb8eca9005105b953e3016d8f62dfe",
+    "tools/register_E582_dependency.py": "83c79cf1d295f33776b9a895243f7623d7673d5345e979a606dfe8c110f8e5d3",
+    "tools/read_E582_package_metadata.py": "31668d1ab2e6caf397954eae7e63e2de6234fd4232758c61f8875f523c63f6c9",
+    "tools/install_E582_local_z3.py": "5f9b623e3db041cf7fe37035561cdf28320d5565ebf46db91b3d8ab4c0d67949",
+    "tools/freeze_E582_dependency.py": "ab176666c9552753cbd580f4a32df4ac4be2431330c254c5f71142067512e8c9",
+    "tools/verify_E582_dependency.py": "ab92f9492400b6d370378136fe7b73d438a7a213bb6fe680edd7f8574b1f26ab"
+  },
+  "metadata_url": "https://pypi.org/pypi/z3-solver/5.1.0.0/json",
+  "filename": "z3_solver-5.1.0.0-py3-none-win_amd64.whl",
+  "published_sha256": "1561efd36e06f4cb7cbf11b63a2fba8fc8fdeb9c5754df90c84f9bd7a4864552",
+  "review_budget_closed": {
+    "search_queries": 2,
+    "page_opens": 4
+  },
+  "remaining_network_budget": {
+    "exact_metadata_GET": 1,
+    "selected_wheel_GET": 1
+  },
+  "no_corpus_or_inverse_model_use": true
+}

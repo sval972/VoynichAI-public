@@ -1,0 +1,16 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E270 — Does the composed model predict observed surfaces better than direct RAW?
+
+2026-10-04. Register before RAW fits/outcomes. E269's known-channel inverse pilot reached 94/95 exact words but supports all altered strings. Its complete-observation evidence is already proper and sealed. Compare that evidence with direct source models on exactly the same 300 observations and source/page folds, without computing a target-dependent canonical score or taking a best latent path.
+
+
+Compute 600 new RAW probabilities and reuse 600 sealed canonical-channel evidence values. For each pair retain exact Fractions, each NLL, difference RAW NLL minus canonical NLL, and equal-label closed-set posterior Pcanonical/(Pcanonical+Praw). This posterior concerns only the two declared fitted model labels, not meaningfulness or truth. Preserve zero probabilities: full-set loss is infinite if any observed word is unsupported; odds are undefined for both-zero cases and gains are not replaced by finite approximations. No epsilon, log-score offset, fixed target length, threshold or tuning.
+
+Report 100 original cases under each pair with full coverage, common-support token and equal-source-page means and every group/record. Report 67 genuinely changed perturbations separately from 33 identical permutations; all sentinel cases remain. Compare paired original-versus-altered mean likelihood gains on the same 67 source targets with finite probabilities in both observations/models. A comparison conditional on smaller support must state its denominator and cannot satisfy a full-support registered gate.
+
+Predictions: OPEN_M2 beats RAW_M2 on both original token/equal-page mean bits with all 100 originals supported by both; composed mixture beats RAW mixture on both original means with full support; for both pairs, mean canonical gain on originals exceeds altered strings over all 67 genuinely altered paired targets. All can fail. No significance/semantic rejection/acceptance calibration or independent-data claim. Same adaptive pilot; do not extrapolate one historical source to native script.
+
+Scientific fixtures cover exact probability odds, signs of NLL gains, zero/infinite/undefined cases, long integers and equal priors. Run these plus the sealed Unicode source's 32 tests. Complete RAW toy source mass through length four plus surviving length-five mass equals one for RAW_M2 and the fixed mixture (7,812 complete/prefix cases). Independent audit rebuilds five RAW source fits and vocabulary counts from original records, verifies source rows/EOS bounds, computes all 600 RAW Fractions and all 600 paired comparisons from independent source arithmetic, checks reused canonical hashes, all references/folds, metrics, paired target sets and predictions. No production comparison function used by the oracle.
+
+Short local CPU primary <2 minutes / audit <5 minutes, <100 MB disk / <1 GB RAM; actual-base storage guards, progress each fold, 10-minute between-fold checkpoint cap. No GPU/Azure/new source/native/protected split/reset/contact/publication. Every new report includes plain-language explanation, preservation seal/local commit, and research continues toward the user allowance stop near5%.

@@ -1,0 +1,21 @@
+{
+  "utc": "2026-10-15T19:46:44.976961+00:00",
+  "bindings": {
+    "experiments/E677_AUTHOR_MANIFEST_SOURCE_FIDELITY_PROTOCOL.md": "f8bfcab1af2df03621ebb840e07eddfa441b24da5c7d320eb9bf59dcaa59ac2d",
+    "tools/register_E677_source_fidelity.py": "67aba388e1806c7c66fe4703461a3bdbfde97c8ad42928188ead62bab1b137a8",
+    "results/LR082/report_artifact_manifest.json": "7669e6a214bfa8f26f7d15534a56ff27a0127cef4b49f1e95e9066231996de85",
+    "data/metadata/LR082_acquired_output_freeze.json": "8883143fbd6f521e1700b40f651fe4babca6c27dac5f1b31bb50782980a71dc1",
+    "results/E674/v1/SOURCE/source_alignment.jsonl.gz": "0e2d2e7c21b20377e8e64c11182295af5b360228af71c1054edcd8abf7db231c",
+    "results/E673/v1/SOURCE/german_deciphered_index.jsonl.gz": "80c6fa59238da1e9ba7aff9dcba9c632f83537d5e501c9c319e8f5f1b91d9237"
+  },
+  "before_manifest_parser_or_source_comparison": true,
+  "qualification_cases": 2048,
+  "seed": 677,
+  "views": [
+    "RAW_PAYLOAD",
+    "ASCII_OUTER_TRIM",
+    "NONLAYOUT"
+  ],
+  "source_roles": "ENTIRE_WORK_DEVELOPMENT",
+  "no_fuzzy_or_answer_repair": true
+}

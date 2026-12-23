@@ -1,0 +1,23 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../../EDITION.md)._
+
+# Three row comparisons | 22 December 2026
+
+
+## Precedents and decisions
+
+* A compares two explicit conflicting donors of the same width, using all qualifying cases. E1134 lacked variable support for ordinal exact recurrence. E1441 used same-half exchanges. The staggered-lines assessment found no validated physical comparator. E2422 compared same-character indices. None resolved this head-to-head transcription comparison. A pass refers the prefix rule only for independent geometry assessment, a miss retires the comparison in both directions.
+* B uses equal-length agreement at like minus unlike ordinals to choose between the actual and middle-exchanged order. E1398 addressed within-row length returns and E1115 whole-line word affinity. E2418's allocation was sensitive to divisions. A pass refers only a row-specific description of lengths.
+* C uses only clipped strings of letters with spaces removed. E1766 compared exact words by distance and E2420 long exact spans across gatherings. Here vote by the sign of the exact residual dot contrast for all qualifying windows. A pass refers short combinations for later assessment against inventory and drift. A miss in B or C ends its criterion.
+* The [literature map](../../literature/notes/CAMPAIGN_EVIDENCE_MAP_2026-11-23.md), especially its LR021 generation-order and LR016 adjacency entries, motivates comparisons against structured rivals. This is a local distinction among tests. No literature priority claim.
+
+## Fixed implementation choices
+
+Use zero-based original slots. A common choice requires identical page, upper row, lower ordinal and both donor ordinals. Earlier/later refers to the selected start relative to same ordinal. Report exactly one edit separately from equality. Report the last lower row before a recorded end and the last eligible lower row per page for concentration. The geometric assessment counts an earlier sham only on the uninterrupted chain of compatible joins including breaks. Map the two pitch flags separately, ordinary requires neither top, red, gap nor ambiguity. Keep overlapping flags.
+
+B and C use all inside links. Limit only C runs to rows of 24 letters or more. Never bridge an ineligible window. Disjoint means earliest finish within side. Common B requires at least three shared original indices and uses precisely their intersection. Common C requires the same four addresses. For each common window tabulate the 16 whole-row combinations and optimize the equal-sheet mean over shared binary row choices. No mark or row edits. Secondary C pair and triple fractions count all overlapping substrings of their specified length in the same clipped cores. Compare signs and ties without replacing the primary.
+
+For all three, preserve inclusive ranks (observed plus disruptions at least as high). Each disruption acts on the whole specified row or run, reused through overlaps. Use exact integers or fractions including omissions. Average equally within sheet and then across sheets. Require the assigned size, positive excess over neutral on every omission, and rank at most 10/200 for real data. Controls use rank at most 2/40. Require ≥16/20 strong plants and ≤1/20 nulls in each reading and jointly. Wilson ranges conditional on the artificial process. The extra template, alternating and drift cases are explanatory only.
+
+All control arms use 20 fixed books, paired IT/ZL seeds keyed by SHA256 of Python repr with prefix 'ordered22', study letter, replicate 0–19 and physical side or address. Reuse common random numbers across arms. Shuffles use distinct streams keyed also by edition, arm and replicate, real tagged separately. A plant uses independent half-probability switches per choice. Use a separate independent target role on the same row. Template is one page stream at nominal starts. B uses independent binary starts per column at each maximal run, carries through holes and uses switches with probability .25. Additional fixed and alternating cases keep or invert each column at every step. Drift uses independently drawn binary lengths with probability of five changing linearly .1 to .9 over the run or the reverse, fair direction per column. C uses the two specified cores, drift .1 to .9. No threshold choices from any outcome.
+
+Compare each real result once, preserve both readings and give no pooled significance. A successful diagnostic cannot promote a failed study. Save exposure, masks, stage digests, fixed seeds and simulated decisions before measurement. Only rerun tests and read-only checks after closure.

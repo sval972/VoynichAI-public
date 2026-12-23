@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-15T21:27:31.280851+00:00",
+  "bindings": {
+    "experiments/E688_CARRY_COPY_REPEATED_BLOCK_PROTOCOL.md": "8c0828a8c0f89fb7f33b34bba6a654d1011881136ff833a5216e403446a11fe0",
+    "tools/register_E688_carry_copy.py": "c67d3768ced5f232addc9ebcc2f085ceb809177a0e1361b3979ba79e8b99e745",
+    "results/E687/report_artifact_manifest.json": "862f0055202fe40746decfef63207e53189651c61d8c42c1ad2e3b3759da078c",
+    "results/E687/v1/QUALIFICATION/models.json": "67c45c4dae5c799ecd47beeab776fdb9c986f9e0413fede2e11373f5ccfffe94",
+    "results/E687/v1/NATIVE/initial_unit_inventories.json": "c56b17f64c1650e3fa23d776e0fadfffdda5415ae30d7586824cf3bbcebf965d",
+    "results/E671/v1/INPUT/native_types.jsonl.gz": "40feb0b867b5421de0aebc787ffe941c2d582a452b8a443d21b2201e80703a6a",
+    "results/E660/v1/INPUT/source_type_powers.jsonl.gz": "0743f470c86e2278b221e165413eb28c8a2eb1f9d4c6c6d7f7fe674a0960fabc",
+    "tools/E687_independent_copy.py": "49ace123503cd6e70256dda424705ebff26ccbc7944866f91b0ed533c1855c73",
+    "tools/E660_independent_powers.py": "0a75f7f298d67883b92765b6e31bc77ca3d56122e16b897fe39577dea4174d7b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "before_CARRY1_code_or_native_shape_neighbors": true,
+  "models": 1344,
+  "control_questions": 749952,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E688_STOP_AFTER_CURRENT_QUESTION",
+  "native_scope": "Existing E671 TRAIN only",
+  "family": "One fixed observed COPY unit plus nonempty literal chunks; per-word free incoming memory necessary relaxation",
+  "bounds": [
+    1,
+    2,
+    4
+  ]
+}

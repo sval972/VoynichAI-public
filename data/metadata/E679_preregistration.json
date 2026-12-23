@@ -1,0 +1,31 @@
+{
+  "utc": "2026-10-15T20:00:27.236249+00:00",
+  "bindings": {
+    "experiments/E679_EMBEDDED_FONT_OUTLINE_ALIAS_PROTOCOL.md": "7759d67a614bb526f979e59a4309e70f662c3b9fb42aa26c3eb4c384e93fa422",
+    "tools/register_E679_font_alias.py": "e1bb58433cb07871481cd37917ee74e8a0654d820209d7573b90e93b5e0b724a",
+    "literature/notes/E679_font_alias_planning_scope.md": "932958137c191f77e26c7cd7dcb86e0443e4c04ba44651c693638d3013b840ed",
+    "results/E679/v1/DOCS/planning_call_01.json": "6a77fb28f0beee1ab7d5ab4414d575a6d06412b2e62b56d08f390b838dc8e37d",
+    "results/E679/v1/DOCS/planning_call_02.json": "36e6b242452fdf2ea4619d7bce89ae85439cefcb52542bd455c0fcbec0163291",
+    "data/raw/authentic_ciphers/LR080_delivery_v2/paper_2011/hop_0.body": "5ec2ac44f61841278fcf2ec05a04c089e4716425846fa5c0aeb71180651eea7a",
+    "results/E676/v1/ASSOCIATION_V2/all_table_cells.jsonl.gz": "b5d49eefa6d2b05df4579b30d37daec799a4a8acf78889c9426f69d9dbf47b6d",
+    "results/E678/report_artifact_manifest.json": "990d19c952c434af34086f4699a0e2d4575be9ae1037e391075b802686a0baa7"
+  },
+  "before_actual_font_outline_analysis": true,
+  "font_objects": [
+    [
+      25,
+      0
+    ],
+    [
+      84,
+      0
+    ]
+  ],
+  "qualification_cases": 2048,
+  "seed": 679,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 33554432,
+  "stop_marker": "cache/E679_STOP_AFTER_CURRENT_FONT",
+  "no_answers_or_key_extension": true,
+  "planning_docs_budget_closed": true
+}

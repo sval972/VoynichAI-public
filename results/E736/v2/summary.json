@@ -1,0 +1,122 @@
+{
+  "counts": {
+    "labelled_root_edges": 11045,
+    "retained_edges": 10222,
+    "omitted_edges": 823,
+    "terminal_edges": 0,
+    "reference_consistent_edges": 1,
+    "retained_reference_consistent_edges": 1,
+    "known_successful_first_edges": 1,
+    "retained_known_successful_first_edges": 1,
+    "distinct_child_states": 10778,
+    "retained_distinct_child_states": 9999,
+    "omitted_distinct_child_states": 779,
+    "duplicate_nonterminal_labelled_edges": 267
+  },
+  "by_emitted_length": {
+    "12": {
+      "edges": 2,
+      "retained": 2,
+      "reference_consistent": 0,
+      "known_first": 0
+    },
+    "11": {
+      "edges": 38,
+      "retained": 38,
+      "reference_consistent": 0,
+      "known_first": 0
+    },
+    "10": {
+      "edges": 162,
+      "retained": 162,
+      "reference_consistent": 0,
+      "known_first": 0
+    },
+    "9": {
+      "edges": 324,
+      "retained": 324,
+      "reference_consistent": 0,
+      "known_first": 0
+    },
+    "8": {
+      "edges": 817,
+      "retained": 817,
+      "reference_consistent": 0,
+      "known_first": 0
+    },
+    "7": {
+      "edges": 2000,
+      "retained": 2000,
+      "reference_consistent": 0,
+      "known_first": 0
+    },
+    "6": {
+      "edges": 2553,
+      "retained": 2553,
+      "reference_consistent": 0,
+      "known_first": 0
+    },
+    "5": {
+      "edges": 2521,
+      "retained": 2521,
+      "reference_consistent": 1,
+      "known_first": 1
+    },
+    "4": {
+      "edges": 2091,
+      "retained": 1805,
+      "reference_consistent": 0,
+      "known_first": 0
+    },
+    "3": {
+      "edges": 355,
+      "retained": 0,
+      "reference_consistent": 0,
+      "known_first": 0
+    },
+    "2": {
+      "edges": 169,
+      "retained": 0,
+      "reference_consistent": 0,
+      "known_first": 0
+    },
+    "1": {
+      "edges": 13,
+      "retained": 0,
+      "reference_consistent": 0,
+      "known_first": 0
+    }
+  },
+  "unique_children_by_bound_labels": {
+    "1": 13,
+    "2": 158,
+    "3": 334,
+    "4": 2007,
+    "5": 2437,
+    "6": 2492,
+    "7": 1994,
+    "8": 817,
+    "9": 324,
+    "10": 162,
+    "11": 40
+  },
+  "no_child_expanded": true,
+  "no_unsearched_solution_count_claim": true,
+  "utc": "2026-10-16T18:21:05.321401+00:00",
+  "P0": "PENDING_INDEPENDENT_AUDIT",
+  "P1": true,
+  "P2": true,
+  "P3": false,
+  "known_first_edge_details": [
+    {
+      "ordinal": 6014,
+      "record": 2339,
+      "width": 5,
+      "bound_labels": 5,
+      "retained": true,
+      "outgoing_prefix": "A"
+    }
+  ],
+  "source_reference_is_posthoc_oracle": true,
+  "no_unknown_key_search": true
+}

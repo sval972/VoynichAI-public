@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "verifier_sha256": "c2f7bfd3636343dea6747129e9875da81c97468ad90271b0995e6053d421e6c2",
+  "fixture_tests": 23,
+  "exhaustively_qualified_pairs": 225,
+  "complete_small_alignment_paths_examined": 6185,
+  "endpoint_successor_graphs_verified": 2048,
+  "exact_edge_attributions_verified": 66655,
+  "group_rows_verified": 80,
+  "class_rows_verified": 2560,
+  "position_rows_verified": 2776,
+  "substitution_rows_verified": 7424,
+  "all_rational_coverage_and_error_identities_exact": true,
+  "exact_E195_near_attribution_records": 1024,
+  "all_near_summary_families_bit_exact": true,
+  "context_predicates_verified": 3,
+  "CAL_FINAL_native_exposed": false,
+  "prior_unique_hash_checks": 16586,
+  "seconds": 28.653801200001908
+}

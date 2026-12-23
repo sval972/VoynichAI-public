@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "report_sha256": "26d736738c0052e7414ffe7b2741201164bfec7418e6595518fd71f179e36d83",
+  "writer_sha256": "0a9bd081f1d81da5e9ed4289c1789bb417644208a1b9a7355184a25b0f0234a9",
+  "counts_from_summary": {
+    "inconclusive_tie": 360,
+    "score_defect": 1128,
+    "search_defect": 16
+  },
+  "table_rows": [
+    {
+      "language": "EN",
+      "version": "v1",
+      "values": [
+        29,
+        29,
+        0,
+        0
+      ]
+    },
+    {
+      "language": "EN",
+      "version": "v2",
+      "values": [
+        29,
+        29,
+        0,
+        0
+      ]
+    },
+    {
+      "language": "LA",
+      "version": "v1",
+      "values": [
+        18,
+        18,
+        0,
+        0
+      ]
+    },
+    {
+      "language": "LA",
+      "version": "v2",
+      "values": [
+        18,
+        18,
+        0,
+        0
+      ]
+    }
+  ],
+  "plain_language": true
+}

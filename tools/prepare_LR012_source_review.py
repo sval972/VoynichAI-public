@@ -1,0 +1,18 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys,json
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+source=Path('data/metadata/LR012_search1.json');s=load(source)
+anchors=['# The DescryptTool: agentic LLM-based workbench for decipherment of historical ciphers','Nils Kopal','Beáta Megyesi','Published online: 07 Sep 2026','the Observer, a read-only assistant','the Orchestrator, an execution mode','persistent SQLite-based memory','stochastic solvers are not bit-reproducible without recorded random seeds','LLM recommendations may be wrong','one baseline run and at most two further runs per solver','the underlying plaintext was likely Latin','with German as the target language','dots separate ciphertext symbols and dashes represent word boundaries','the plaintext language is expected to be English','https://github.com/descrypt-project/DescryptTool']
+records=[]
+for phrase in anchors:
+ i=s.find(phrase);assert i>=0,phrase;records.append(dict(phrase=phrase,start=i,end=i+len(phrase),source=source.as_posix(),source_sha256=sha(source)))
+O=Path('results/LR012/v1');O.mkdir(parents=True,exist_ok=True);p=O/'method_anchors.json';assert not p.exists();dump(p,records)
+ret=[]
+for name,n in [('LR012_search1',32787),('LR012_access2',33467),('LR012_access3',644)]:
+ p=Path('data/metadata')/(name+'.json');chunks=sorted(Path('data/metadata').glob(name+'_chunk*.json'));ret.append(dict(path=p.as_posix(),sha256=sha(p),characters=n,chunks={q.as_posix():sha(q) for q in chunks}))
+dump(Path('data/metadata/LR012_source_retention.json'),dict(created_utc=datetime.now(timezone.utc).isoformat(),tool_payload_type='exact UTF8 JSON encoded tool-result strings',retained=ret,total_characters=66898,primary_methods_scope='indexed publisher excerpts only',queries_used=4,opens_used=4,cached_finds_used=0,full_HTML_PDF_and_repository_unexamined=True,no_HTTP_status_inferred=True,irrelevant_backend_search_results_retained_but_excluded=True,original_console_cp1252_failure_after_first_source_write_preserved='tools/assemble_LR012_retention.py',repair='separate v2 checks first-source bytes and writes remaining sources; no overwrite'))
+dump(Path('data/metadata/LR012_documentary_exposure.json'),dict(created_utc=datetime.now(timezone.utc).isoformat(),role='DOCUMENTARY_PUBLIC_DISCOVERY',examples=['controlled English Vigenere/Caesar published example','Borg supplied likely Latin','Maximilian II supplied German excerpt','Brougham supplied English/segmentation'],excluded_from=['native feature design','key selection','new native aggregate reports','fresh confirmation','future unexposed solver performance claims'],no_new_native_text_or_closed_roles=True,no_corpus_code_weights_installer_API_or_cloud=True))
+dump(O/'identity_and_scope.json',dict(title='The DescryptTool: agentic LLM-based workbench for decipherment of historical ciphers',authors=['Nils Kopal','Beáta Megyesi'],online_date='2026-09-07',DOI='10.1080/01611194.2026.2693460',publisher='https://www.tandfonline.com/doi/full/10.1080/01611194.2026.2693460',author_linked_repository='https://github.com/descrypt-project/DescryptTool',repository_version_license_requirements_unverified=True,published_success_not_locally_verified=True,full_benchmark_denominators_splits_and_leakage_controls_unverified=True,ready_for_installation_or_native_decipherment=False))
+print(dict(status='retained',anchors=len(records)))

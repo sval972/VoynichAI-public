@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "report_sha256": "47708153bde096090203622421252865ee8fa8283c828cb8edcac278916a45c2",
+  "writer_sha256": "bf4d18ec7426bc88609dbe999b919873b0528e3258429acb43521b0558380231",
+  "table_rows": 6,
+  "native_supported": 5,
+  "native_gap_only": 4,
+  "mandatory_cut_locators": 0,
+  "plain_language": true,
+  "no_new_visual_adjudication_or_vacuous_necessity": true
+}

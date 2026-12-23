@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-10-05T02:03:47.958210+00:00",
+  "protocol": "experiments/E293_sparse_fit_resume_qualification_protocol.md",
+  "sha256": "4244d2b24add534916070da076e6a88bae96d950cd5b9e6b67e284f51bf38e1e",
+  "code": {
+    "src/statistics/resumable_sparse_rule_fit.py": "fdde41523ab950ec6ee48ef956b55920616bff04dd16fa01d5680ae089943ebe",
+    "tests/test_resumable_sparse_rule_fit.py": "c46bbd69cba0dd0423f263dd1b52e3c8a4410a851c0c826f218317e44ebd211d",
+    "tools/run_E293_sparse_resume_qualification.py": "970e6ca510b9d3e93afa578309ece4d05d48782380a61950a4bfa475b1ed98b5",
+    "tools/register_E293_sparse_resume.py": "410f822ea3506c50a83c2cf896006fa3798e4e7617ed076b53da95dbeca61660"
+  },
+  "inputs": {
+    "src/statistics/sparse_spelling_rule_channel.py": "bb19adf22eb3cb2d818f4c89f78a5e8cb9fd04c8dea0cf15c72fdedda796f28c",
+    "tools/E285_control_spec.py": "d4a0f7a4957fda3867933a42b7c6eb35420d615b238bc94779d5ec890b8e1500",
+    "tools/E285_independent_reference.py": "75266782222f4076259a86487b669b75321efcdf47602dde790be1a602e9b0ab",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E292/report_artifact_manifest.json": "6eacfd6671a29f4ac4d01e4317bf40d96bc6e7f67d07ea472deaec65a8036a20"
+  },
+  "before_resume_tests_or_control_outcomes": true,
+  "source_free_only": true,
+  "no_mathematical_channel_or_Mstep_change": true,
+  "cuts": [
+    7,
+    23,
+    60
+  ]
+}

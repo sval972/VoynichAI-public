@@ -1,0 +1,27 @@
+{
+  "experiment": "E219",
+  "frozen_utc": "2026-10-04T11:35:08.413347+00:00",
+  "protocol": "experiments/E219_exact_code_format_entropy_protocol_v1.md",
+  "sha256": "aac66e216bdff396bbdd7229196f531f65d7881cd78382f201968678b44e46b0",
+  "code": {
+    "src/statistics/exact_positional_entropy.py": "d281ced626548f19dcbf7916c35be2851048362922abac1efb24d38083f76822",
+    "tests/test_exact_positional_entropy.py": "33ab0484f4c7dced128e28cea0e9b4fb32cefc57d20940676ab4b27e8d8acf7f",
+    "tools/run_E219_exact_code_format_entropy.py": "52a3c1b3a690b0218e175fa3514600833fdab0587f43b5dd7459425fabc0e393",
+    "tools/verify_E219_exact_code_format_entropy.py": "80533d342ace0ede1b2cc2a456a7d51667d831cc18fddfb5770c04fc5f4332f5",
+    "tools/register_E219_exact_code_format_entropy.py": "fa435bc0cd92f26151d15e0f68567ca3e4214516e18e1f48d6e2e4d1a1057948"
+  },
+  "inputs": {
+    "results/LR013/report_artifact_manifest.json": "d0352f6270f9fe7331e8b7a365a7ba22be3082d97e948782def1bc10ed64c642",
+    "results/LR013/v1/validation.json": "ebe10d36c1e4714ee6a7dcb210891c337a4a66478b97bd5d8243f63e8b1436fd",
+    "results/E210/report_artifact_manifest.json": "84e350beccfa5a4f7a18c10f8ae30ca3056397dd895d30fe21930c9549cf0cfc",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44"
+  },
+  "before_generated_entropy_grid": true,
+  "fixtures": 18,
+  "base_cases": 18,
+  "renamed_cases": 2160,
+  "sympy_version": "1.13.1",
+  "no_source_native_or_E218_outcome": true,
+  "unexamined_paper_estimator_not_replicated": true,
+  "prior_unique_hash_checks": 17984
+}

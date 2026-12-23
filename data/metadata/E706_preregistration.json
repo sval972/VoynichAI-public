@@ -1,0 +1,933 @@
+{
+  "utc": "2026-10-16T00:09:38.057650+00:00",
+  "bindings": {
+    "experiments/E706_INTERNAL_V014_SYNTHESIS_PROTOCOL.md": "5faa1ca503d2ac285a58aa7988b1403f8ff32e9289f3f5f2aa1fccea85d96a30",
+    "tools/E706_claim_specs.py": "d5447fb634e6c030437b1c17c1687ec194ee19904cc2dac2ffa6ae18e24d0b88",
+    "tools/register_E706_internal_v014.py": "7dc557eb463e8f933d7372903af4c20e550dbaddb139c789ef9362bd61f21afc",
+    "results/E691/v1/claims.json": "6b701066ab64866d5950bc0416ae06183d2034c91c53cc6912a349166ccf7034",
+    "papers/component_cipher_controls/v0.13/manuscript.md": "710bb82f8bfcdb955a0cc37ed24ea9b8a715a0972cc70e2ee7665c0d7c513fc9",
+    "papers/component_cipher_controls/v0.13/claim_table.md": "4ddfb3112447ef7bae9da192d82236156c01b40660cc492e7bd14b54de14e7de",
+    "papers/component_cipher_controls/v0.13/derived_displays.json": "260953a318167be100a8a18615445cdc5dbcbe84865c92d03bf0a77e808dd0c0",
+    "literature/notes/LR015_JOINT_DECIPHERMENT_REVIEW.md": "cf84f81a55b5c808c64dbda198a70484ab89bd5e706eb9116abc8a56dc701ff7",
+    "reports/LR024_FINITE_STATE_EVIDENCE_METHODS_REVIEW.md": "b1a275510e6d40105b4e7b0938c19c08dfef79b02c88437547c8d0c264f37523",
+    "experiments/E700_INTEGRITY_HASH_ROLE_CLARIFICATION.md": "d6f6564e229a080521c4738590ad82d8aaadcac63a658b01f18f418bc2132b6e",
+    "results/E705/report_artifact_manifest.json": "def2f58a4a979aa694b0624c65815fe00a00c7477d4450973386c91e7c1c99de",
+    "results/E692/retention_validation.json": "ce69919cfba5a1e382ba2df53eb7f9d119e7a42aa760527ac1ab2a354f8655be",
+    "results/E693/v1/EVALUATION/all_query_outcomes.json": "ca2849f719e9d87871f130b2157aa262ab4d6211e833a165f8838322b33ad5b7",
+    "results/E693/v1/EVALUATION/summary.json": "a3f87b6cc5c5206c968a6279b944101b9f8de9ee28744cf89cf9c7f19c73cf56",
+    "results/E695/retention_validation.json": "56c4dc601efb866eba772b98dc03c6c93ff79f5ebe3fc67c9ff285598f9b32d9",
+    "results/E695/v1/EVALUATION/summary.json": "4b8e63f338c910bfb166a2e8d722acafe3eba403daf6c445d51cdc37b40fc250",
+    "results/E697/v1/EVALUATION/all_query_outcomes.json": "901a3a14e6af393423fae396751ba55136c2e72a231e4ca9e5c4c9d715d82e74",
+    "results/E697/v1/EVALUATION/summary.json": "5bd3143f7eea800172a06eaf0492f388548ecba0d33b458e5f68709c41c1b7dd",
+    "results/E698/retention_validation.json": "cddabea373b0023eec8fdd57f4754efee4615253398f91908b657a6260793bb5",
+    "results/E699/retention_validation.json": "22eff6623959526af316b66f6a096e17f2b1511e1060ee6393b44cf8942e5860",
+    "results/E700/retention_validation.json": "07c0471cd8825eae0f4f31c5728a4b418dba1f787ae5c81230110aabb84d0760",
+    "results/E700/v1/EVALUATION/summary.json": "5cc051f12ba7a8ef3cd9387fa2094a1ebee57c29031431e1b06eb96cc0dddc52",
+    "results/E701/v1/QUALIFICATION/summary.json": "24817654cbc623856d42d8a8cd26b178896a0fd2139670543fb811c556ba9211",
+    "results/E702/retention_validation.json": "5a4abcacb2b15f93a3ab09088f1d0bbbbadf6a6e7e3279a739fe287d0fdfa8c7",
+    "results/E702/v1/EVALUATION/all_query_outcomes.json": "572b8b0c22e48023f37ef584b94265c20d772efb54b76e38385f65731db6ff6a",
+    "results/E702/v1/EVALUATION/summary.json": "7dad739e66da3e72f7b66615c739d222d86384812ead6682c8905a56ac376be3",
+    "results/E704/v1/EVALUATION/micro_aggregates.json": "2f9169370be130908562a0e626fa29cc0740e0752da4e8020e89d9eed87af116",
+    "results/E704/v1/EVALUATION/summary.json": "291454244e5e780008bd3e1c7f61db1f79eb6d5c7cb2e5eff9c414beced3c88c",
+    "results/E705/v1/EVALUATION/per_keyset_mode_aggregates.json": "2640f8621af4e38333a8a154a4af053295e36e8594b79e9e8c4ad12f5b806f27",
+    "results/E705/v1/EVALUATION/summary.json": "1d7fbe19476079fae99ca135638ae551c295fc713414c26671f3305e571e3643"
+  },
+  "claims": [
+    {
+      "id": "C1140",
+      "label": "JOINT_CASES",
+      "source": "results/E692/retention_validation.json",
+      "path": [
+        "base_questions"
+      ],
+      "description": "Finite common-key baseline questions",
+      "operation": "value",
+      "context": null,
+      "expected": 1024
+    },
+    {
+      "id": "C1141",
+      "label": "JOINT_FULL_MAPS",
+      "source": "results/E692/retention_validation.json",
+      "path": [
+        "full_assignments"
+      ],
+      "description": "Independently enumerated full assignments",
+      "operation": "value",
+      "context": null,
+      "expected": 19582
+    },
+    {
+      "id": "C1142",
+      "label": "JOINT_MANY_KEYS_ONE_TEXT",
+      "source": "results/E692/retention_validation.json",
+      "path": [
+        "unique_text_many_maps"
+      ],
+      "description": "Unique projected text with multiple observed keys",
+      "operation": "value",
+      "context": null,
+      "expected": 15
+    },
+    {
+      "id": "C1143",
+      "label": "JOINT_CENSORS",
+      "source": "results/E692/retention_validation.json",
+      "path": [
+        "intentional_node_censors"
+      ],
+      "description": "Fixed intentional node censors",
+      "operation": "value",
+      "context": null,
+      "expected": 2
+    },
+    {
+      "id": "C1144",
+      "label": "ASSISTED_QUERIES",
+      "source": "results/E693/v1/EVALUATION/summary.json",
+      "path": [
+        "queries"
+      ],
+      "description": "Constructed oracle-assisted W+ transfer queries",
+      "operation": "value",
+      "context": null,
+      "expected": 48
+    },
+    {
+      "id": "C1145",
+      "label": "ASSISTED_CENSORS",
+      "source": "results/E693/v1/EVALUATION/summary.json",
+      "path": [
+        "status_counts",
+        "CENSORED_NODE_LIMIT"
+      ],
+      "description": "Node-censored assisted queries",
+      "operation": "value",
+      "context": null,
+      "expected": 17
+    },
+    {
+      "id": "C1146",
+      "label": "ASSISTED_UNIQUE",
+      "source": "results/E693/v1/EVALUATION/summary.json",
+      "path": [
+        "unique_teacher_key_recoveries"
+      ],
+      "description": "Unique teacher maps including supplied-key roundtrips",
+      "operation": "value",
+      "context": null,
+      "expected": 8
+    },
+    {
+      "id": "C1147",
+      "label": "ASSISTED_FOUND",
+      "source": "results/E693/v1/EVALUATION/summary.json",
+      "path": [
+        "teacher_key_found"
+      ],
+      "description": "Assisted queries retaining the teacher map",
+      "operation": "value",
+      "context": null,
+      "expected": 15
+    },
+    {
+      "id": "C1148",
+      "label": "SEGMENTATIONS_FIRST",
+      "source": "results/E693/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        1,
+        "teacher_stream_segmentation_count"
+      ],
+      "description": "First assisted true stream W+ word divisions",
+      "operation": "value",
+      "context": {
+        "query_id": "W20000_LITERAL_ONLY_K0_FULL_ORACLE"
+      },
+      "expected": 123648
+    },
+    {
+      "id": "C1149",
+      "label": "SEGMENTATIONS_SECOND",
+      "source": "results/E693/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        25,
+        "teacher_stream_segmentation_count"
+      ],
+      "description": "Second assisted true stream W+ word divisions",
+      "operation": "value",
+      "context": {
+        "query_id": "W30000_LITERAL_ONLY_K0_FULL_ORACLE"
+      },
+      "expected": 11520
+    },
+    {
+      "id": "C1150",
+      "label": "PARTIAL_MAPS",
+      "source": "results/E695/retention_validation.json",
+      "path": [
+        "actual_maps"
+      ],
+      "description": "Exact bounded partial-key maps",
+      "operation": "value",
+      "context": null,
+      "expected": 80690
+    },
+    {
+      "id": "C1151",
+      "label": "PARTIAL_SCORES",
+      "source": "results/E695/retention_validation.json",
+      "path": [
+        "actual_exact_scores"
+      ],
+      "description": "Exact bounded partial-key model scores",
+      "operation": "value",
+      "context": null,
+      "expected": 161380
+    },
+    {
+      "id": "C1152",
+      "label": "PARTIAL_CONTEXT_TRUE",
+      "source": "results/E695/v1/EVALUATION/summary.json",
+      "path": [
+        "unique_true_withheld_preferences_by_model",
+        "M2"
+      ],
+      "description": "Unique correct context-prior partial-key preferences",
+      "operation": "value",
+      "context": null,
+      "expected": 4
+    },
+    {
+      "id": "C1153",
+      "label": "PARTIAL_UNIGRAM_TRUE",
+      "source": "results/E695/v1/EVALUATION/summary.json",
+      "path": [
+        "unique_true_withheld_preferences_by_model",
+        "U0"
+      ],
+      "description": "Unique correct unigram partial-key preferences",
+      "operation": "value",
+      "context": null,
+      "expected": 0
+    },
+    {
+      "id": "C1154",
+      "label": "FIRST_UNANCHORED_QUERIES",
+      "source": "results/E697/v1/EVALUATION/summary.json",
+      "path": [
+        "queries"
+      ],
+      "description": "First unanchored constructed queries",
+      "operation": "value",
+      "context": null,
+      "expected": 4
+    },
+    {
+      "id": "C1155",
+      "label": "FIRST_UNANCHORED_EXACT",
+      "source": "results/E697/v1/EVALUATION/summary.json",
+      "path": [
+        "all_best_retained_true_queries"
+      ],
+      "description": "First unanchored queries with true best retained text",
+      "operation": "value",
+      "context": null,
+      "expected": 1
+    },
+    {
+      "id": "C1156",
+      "label": "RECOVERED_LETTERS",
+      "source": "results/E697/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        1,
+        "character_positions"
+      ],
+      "description": "Exactly recovered constructed letterstream length",
+      "operation": "value",
+      "context": {
+        "query_id": "W60000_N240"
+      },
+      "expected": 1046
+    },
+    {
+      "id": "C1157",
+      "label": "RECOVERED_UNITS",
+      "source": "results/E697/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        1,
+        "observed_mappings"
+      ],
+      "description": "Observed units of exactly recovered constructed key",
+      "operation": "value",
+      "context": {
+        "query_id": "W60000_N240"
+      },
+      "expected": 34
+    },
+    {
+      "id": "C1158",
+      "label": "NEAR_FIRST_CORRECT",
+      "source": "results/E697/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        3,
+        "best_correct_character_positions_range",
+        0
+      ],
+      "description": "Correct positions in other first-control long output",
+      "operation": "value",
+      "context": {
+        "query_id": "W80000_N240"
+      },
+      "expected": 999
+    },
+    {
+      "id": "C1159",
+      "label": "NEAR_FIRST_TOTAL",
+      "source": "results/E697/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        3,
+        "character_positions"
+      ],
+      "description": "Positions in other first-control long text",
+      "operation": "value",
+      "context": {
+        "query_id": "W80000_N240"
+      },
+      "expected": 1002
+    },
+    {
+      "id": "C1160",
+      "label": "SPACE_CASES",
+      "source": "results/E698/retention_validation.json",
+      "path": [
+        "cases"
+      ],
+      "description": "Exact softspace finite questions",
+      "operation": "value",
+      "context": null,
+      "expected": 1024
+    },
+    {
+      "id": "C1161",
+      "label": "SPACE_RENDERINGS",
+      "source": "results/E698/retention_validation.json",
+      "path": [
+        "renderings"
+      ],
+      "description": "Explicit softspace rendering comparisons",
+      "operation": "value",
+      "context": null,
+      "expected": 32143
+    },
+    {
+      "id": "C1162",
+      "label": "INTERVAL_BOUNDS",
+      "source": "results/E699/retention_validation.json",
+      "path": [
+        "bounds"
+      ],
+      "description": "Qualified conservative likelihood bounds",
+      "operation": "value",
+      "context": null,
+      "expected": 18432
+    },
+    {
+      "id": "C1163",
+      "label": "INTERVAL_STRICT",
+      "source": "results/E699/retention_validation.json",
+      "path": [
+        "strict_certificates"
+      ],
+      "description": "Correct strict interval certificates",
+      "operation": "value",
+      "context": null,
+      "expected": 7469
+    },
+    {
+      "id": "C1164",
+      "label": "INTERVAL_UNRESOLVED",
+      "source": "results/E699/retention_validation.json",
+      "path": [
+        "unresolved_retained"
+      ],
+      "description": "Preserved unresolved interval comparisons",
+      "operation": "value",
+      "context": null,
+      "expected": 4819
+    },
+    {
+      "id": "C1165",
+      "label": "LOCAL_CANDIDATES",
+      "source": "results/E700/retention_validation.json",
+      "path": [
+        "candidates"
+      ],
+      "description": "Teacher-neighborhood candidate texts",
+      "operation": "value",
+      "context": null,
+      "expected": 2433
+    },
+    {
+      "id": "C1166",
+      "label": "LOCAL_SCORES",
+      "source": "results/E700/retention_validation.json",
+      "path": [
+        "model_scores"
+      ],
+      "description": "Teacher-neighborhood model scores",
+      "operation": "value",
+      "context": null,
+      "expected": 4866
+    },
+    {
+      "id": "C1167",
+      "label": "LOCAL_SPACE_MAX",
+      "source": "results/E700/v1/EVALUATION/summary.json",
+      "path": [
+        "by_model",
+        "WORD_SPACE_M2",
+        "strict_local_maximum_conditions"
+      ],
+      "description": "Space-aware strict teacher-local maxima",
+      "operation": "value",
+      "context": null,
+      "expected": 2
+    },
+    {
+      "id": "C1168",
+      "label": "LOCAL_BASE_MAX",
+      "source": "results/E700/v1/EVALUATION/summary.json",
+      "path": [
+        "by_model",
+        "BASE_CONTINUOUS_M2",
+        "strict_local_maximum_conditions"
+      ],
+      "description": "Continuous strict teacher-local maxima",
+      "operation": "value",
+      "context": null,
+      "expected": 1
+    },
+    {
+      "id": "C1169",
+      "label": "LOCAL_SPACE_WRONG",
+      "source": "results/E700/v1/EVALUATION/summary.json",
+      "path": [
+        "by_model",
+        "WORD_SPACE_M2",
+        "strictly_better_neighbor_witnesses"
+      ],
+      "description": "Space-aware wrong neighbors strictly above teacher",
+      "operation": "value",
+      "context": null,
+      "expected": 16
+    },
+    {
+      "id": "C1170",
+      "label": "LOCAL_BASE_WRONG",
+      "source": "results/E700/v1/EVALUATION/summary.json",
+      "path": [
+        "by_model",
+        "BASE_CONTINUOUS_M2",
+        "strictly_better_neighbor_witnesses"
+      ],
+      "description": "Continuous wrong neighbors strictly above teacher",
+      "operation": "value",
+      "context": null,
+      "expected": 12
+    },
+    {
+      "id": "C1171",
+      "label": "HEURISTIC_CASES",
+      "source": "results/E701/v1/QUALIFICATION/summary.json",
+      "path": [
+        "cases"
+      ],
+      "description": "Space-aware finite heuristic qualification cases",
+      "operation": "value",
+      "context": null,
+      "expected": 512
+    },
+    {
+      "id": "C1172",
+      "label": "HEURISTIC_OPTIMA",
+      "source": "results/E701/v1/QUALIFICATION/summary.json",
+      "path": [
+        "global_optimum_found_cases"
+      ],
+      "description": "Small exhaustive model optima found",
+      "operation": "value",
+      "context": null,
+      "expected": 511
+    },
+    {
+      "id": "C1173",
+      "label": "HEURISTIC_MISSES",
+      "source": "results/E701/v1/QUALIFICATION/summary.json",
+      "path": [
+        "global_optimum_missed_cases"
+      ],
+      "description": "Preserved small heuristic misses",
+      "operation": "value",
+      "context": null,
+      "expected": 1
+    },
+    {
+      "id": "C1174",
+      "label": "PAIRED_PROPOSALS",
+      "source": "results/E702/retention_validation.json",
+      "path": [
+        "proposals_independently_replayed"
+      ],
+      "description": "Replayed paired unanchored proposals",
+      "operation": "value",
+      "context": null,
+      "expected": 64000
+    },
+    {
+      "id": "C1175",
+      "label": "PAIRED_EXACT",
+      "source": "results/E702/v1/EVALUATION/summary.json",
+      "path": [
+        "all_possible_best_true_queries"
+      ],
+      "description": "Paired queries whose possible-best saved maps are all true",
+      "operation": "value",
+      "context": null,
+      "expected": 0
+    },
+    {
+      "id": "C1176",
+      "label": "PAIRED_TEACHER_FOUND",
+      "source": "results/E702/v1/EVALUATION/summary.json",
+      "path": [
+        "teacher_found_queries"
+      ],
+      "description": "Paired queries retaining teacher key",
+      "operation": "value",
+      "context": null,
+      "expected": 1
+    },
+    {
+      "id": "C1177",
+      "label": "PAIRED_POOR_BASE",
+      "source": "results/E702/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        0,
+        "possible_best_correct_character_positions_range",
+        0
+      ],
+      "description": "Correct first-window continuous positions",
+      "operation": "value",
+      "context": {
+        "query_id": "W140000_BASE_CONTINUOUS_M2"
+      },
+      "expected": 344
+    },
+    {
+      "id": "C1178",
+      "label": "PAIRED_POOR_SPACE",
+      "source": "results/E702/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        1,
+        "possible_best_correct_character_positions_range",
+        0
+      ],
+      "description": "Correct first-window space-aware positions",
+      "operation": "value",
+      "context": {
+        "query_id": "W140000_WORD_SPACE_M2"
+      },
+      "expected": 239
+    },
+    {
+      "id": "C1179",
+      "label": "PAIRED_POOR_TOTAL",
+      "source": "results/E702/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        0,
+        "character_positions"
+      ],
+      "description": "First paired-window letter positions",
+      "operation": "value",
+      "context": {
+        "query_id": "W140000_BASE_CONTINUOUS_M2"
+      },
+      "expected": 1023
+    },
+    {
+      "id": "C1180",
+      "label": "PAIRED_NEAR_CORRECT",
+      "source": "results/E702/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        2,
+        "possible_best_correct_character_positions_range",
+        0
+      ],
+      "description": "Second paired continuous correct positions",
+      "operation": "value",
+      "context": {
+        "query_id": "W160000_BASE_CONTINUOUS_M2"
+      },
+      "expected": 1117
+    },
+    {
+      "id": "C1181",
+      "label": "PAIRED_NEAR_TOTAL",
+      "source": "results/E702/v1/EVALUATION/all_query_outcomes.json",
+      "path": [
+        2,
+        "character_positions"
+      ],
+      "description": "Second paired-window letter positions",
+      "operation": "value",
+      "context": {
+        "query_id": "W160000_BASE_CONTINUOUS_M2"
+      },
+      "expected": 1118
+    },
+    {
+      "id": "C1182",
+      "label": "CUT_TP",
+      "source": "results/E704/v1/EVALUATION/micro_aggregates.json",
+      "path": [
+        0,
+        "boundary_true_positives"
+      ],
+      "description": "Correct model internal reference cuts",
+      "operation": "value",
+      "context": {
+        "method": "M2_VITERBI_FIRST"
+      },
+      "expected": 428
+    },
+    {
+      "id": "C1183",
+      "label": "CUT_FP",
+      "source": "results/E704/v1/EVALUATION/micro_aggregates.json",
+      "path": [
+        0,
+        "boundary_false_positives"
+      ],
+      "description": "Extra model internal cuts",
+      "operation": "value",
+      "context": {
+        "method": "M2_VITERBI_FIRST"
+      },
+      "expected": 54
+    },
+    {
+      "id": "C1184",
+      "label": "CUT_FN",
+      "source": "results/E704/v1/EVALUATION/micro_aggregates.json",
+      "path": [
+        0,
+        "boundary_false_negatives"
+      ],
+      "description": "Missed model internal reference cuts",
+      "operation": "value",
+      "context": {
+        "method": "M2_VITERBI_FIRST"
+      },
+      "expected": 50
+    },
+    {
+      "id": "C1185",
+      "label": "CUT_SPANS",
+      "source": "results/E704/v1/EVALUATION/micro_aggregates.json",
+      "path": [
+        0,
+        "matching_token_spans"
+      ],
+      "description": "Exact reference word spans from model cuts",
+      "operation": "value",
+      "context": {
+        "method": "M2_VITERBI_FIRST"
+      },
+      "expected": 365
+    },
+    {
+      "id": "C1186",
+      "label": "CUT_REFERENCE_WORDS",
+      "source": "results/E704/v1/EVALUATION/micro_aggregates.json",
+      "path": [
+        0,
+        "reference_tokens"
+      ],
+      "description": "Oracle-letter reference WORD occurrences",
+      "operation": "value",
+      "context": {
+        "method": "M2_VITERBI_FIRST"
+      },
+      "expected": 480
+    },
+    {
+      "id": "C1187",
+      "label": "CUT_F1_NUM",
+      "source": "results/E704/v1/EVALUATION/micro_aggregates.json",
+      "path": [
+        0,
+        "boundary_F1",
+        "numerator"
+      ],
+      "description": "Model cut F1 numerator",
+      "operation": "integer_string",
+      "context": {
+        "method": "M2_VITERBI_FIRST"
+      },
+      "expected": 107
+    },
+    {
+      "id": "C1188",
+      "label": "CUT_F1_DEN",
+      "source": "results/E704/v1/EVALUATION/micro_aggregates.json",
+      "path": [
+        0,
+        "boundary_F1",
+        "denominator"
+      ],
+      "description": "Model cut F1 denominator",
+      "operation": "integer_string",
+      "context": {
+        "method": "M2_VITERBI_FIRST"
+      },
+      "expected": 120
+    },
+    {
+      "id": "C1189",
+      "label": "PERIODIC_SPANS",
+      "source": "results/E704/v1/EVALUATION/micro_aggregates.json",
+      "path": [
+        1,
+        "matching_token_spans"
+      ],
+      "description": "Exact word spans under fixed-period baseline",
+      "operation": "value",
+      "context": {
+        "method": "FIXED_TRAIN_MEAN_PERIOD"
+      },
+      "expected": 25
+    },
+    {
+      "id": "C1190",
+      "label": "CUT_TEACHER_MAX",
+      "source": "results/E704/v1/EVALUATION/summary.json",
+      "path": [
+        "teacher_global_best_windows"
+      ],
+      "description": "Reference cut renderings that are model maxima",
+      "operation": "value",
+      "context": null,
+      "expected": 0
+    },
+    {
+      "id": "C1191",
+      "label": "FUTURE_CORRECT",
+      "source": "results/E705/v1/EVALUATION/per_keyset_mode_aggregates.json",
+      "path": [
+        4,
+        "correct_emissions"
+      ],
+      "description": "Good saved map correct future emissions",
+      "operation": "value",
+      "context": {
+        "keyset_id": "W160000_BASE_CONTINUOUS_M2",
+        "mode": "OBSERVED_ONLY"
+      },
+      "expected": 2021
+    },
+    {
+      "id": "C1192",
+      "label": "FUTURE_WRONG",
+      "source": "results/E705/v1/EVALUATION/per_keyset_mode_aggregates.json",
+      "path": [
+        4,
+        "wrong_emissions"
+      ],
+      "description": "Good saved map wrong future emissions",
+      "operation": "value",
+      "context": {
+        "keyset_id": "W160000_BASE_CONTINUOUS_M2",
+        "mode": "OBSERVED_ONLY"
+      },
+      "expected": 1
+    },
+    {
+      "id": "C1193",
+      "label": "FUTURE_ABSTAIN",
+      "source": "results/E705/v1/EVALUATION/per_keyset_mode_aggregates.json",
+      "path": [
+        4,
+        "abstentions_unseen"
+      ],
+      "description": "Good saved map unseen future abstentions",
+      "operation": "value",
+      "context": {
+        "keyset_id": "W160000_BASE_CONTINUOUS_M2",
+        "mode": "OBSERVED_ONLY"
+      },
+      "expected": 1
+    },
+    {
+      "id": "C1194",
+      "label": "FUTURE_TOTAL",
+      "source": "results/E705/v1/EVALUATION/per_keyset_mode_aggregates.json",
+      "path": [
+        4,
+        "total_positions"
+      ],
+      "description": "Good saved map future reference positions",
+      "operation": "value",
+      "context": {
+        "keyset_id": "W160000_BASE_CONTINUOUS_M2",
+        "mode": "OBSERVED_ONLY"
+      },
+      "expected": 2023
+    },
+    {
+      "id": "C1195",
+      "label": "FUTURE_WORDS_CORRECT",
+      "source": "results/E705/v1/EVALUATION/per_keyset_mode_aggregates.json",
+      "path": [
+        4,
+        "exact_reference_word_occurrences"
+      ],
+      "description": "Reference WORDs with all letters correctly emitted",
+      "operation": "value",
+      "context": {
+        "keyset_id": "W160000_BASE_CONTINUOUS_M2",
+        "mode": "OBSERVED_ONLY"
+      },
+      "expected": 478
+    },
+    {
+      "id": "C1196",
+      "label": "FUTURE_WORDS_TOTAL",
+      "source": "results/E705/v1/EVALUATION/per_keyset_mode_aggregates.json",
+      "path": [
+        4,
+        "reference_words"
+      ],
+      "description": "Future reference WORD occurrences",
+      "operation": "value",
+      "context": {
+        "keyset_id": "W160000_BASE_CONTINUOUS_M2",
+        "mode": "OBSERVED_ONLY"
+      },
+      "expected": 480
+    },
+    {
+      "id": "C1197",
+      "label": "FUTURE_FORCED_WRONG",
+      "source": "results/E705/v1/EVALUATION/per_keyset_mode_aggregates.json",
+      "path": [
+        5,
+        "wrong_emissions"
+      ],
+      "description": "Good saved map wrong emissions with conditional completion",
+      "operation": "value",
+      "context": {
+        "keyset_id": "W160000_BASE_CONTINUOUS_M2",
+        "mode": "SINGLE_REMAINDER_EXTENSION"
+      },
+      "expected": 2
+    },
+    {
+      "id": "C1198",
+      "label": "FUTURE_POOR_BASE",
+      "source": "results/E705/v1/EVALUATION/per_keyset_mode_aggregates.json",
+      "path": [
+        0,
+        "correct_emissions"
+      ],
+      "description": "Poor continuous map correct future emissions",
+      "operation": "value",
+      "context": {
+        "keyset_id": "W140000_BASE_CONTINUOUS_M2",
+        "mode": "OBSERVED_ONLY"
+      },
+      "expected": 662
+    },
+    {
+      "id": "C1199",
+      "label": "FUTURE_POOR_SPACE",
+      "source": "results/E705/v1/EVALUATION/per_keyset_mode_aggregates.json",
+      "path": [
+        2,
+        "correct_emissions"
+      ],
+      "description": "Poor space-aware map correct future emissions",
+      "operation": "value",
+      "context": {
+        "keyset_id": "W140000_WORD_SPACE_M2",
+        "mode": "OBSERVED_ONLY"
+      },
+      "expected": 501
+    },
+    {
+      "id": "C1200",
+      "label": "FUTURE_QUERIES",
+      "source": "results/E705/v1/EVALUATION/summary.json",
+      "path": [
+        "queries"
+      ],
+      "description": "Dependent frozen-key future conditions",
+      "operation": "value",
+      "context": null,
+      "expected": 16
+    },
+    {
+      "id": "C1201",
+      "label": "FUTURE_WHOLE_EXACT",
+      "source": "results/E705/v1/EVALUATION/summary.json",
+      "path": [
+        "whole_exact_query_conditions"
+      ],
+      "description": "Entirely correct future query conditions",
+      "operation": "value",
+      "context": null,
+      "expected": 0
+    },
+    {
+      "id": "C1202",
+      "label": "FORCED_POSITION_INSTANCES",
+      "source": "results/E705/v1/EVALUATION/summary.json",
+      "path": [
+        "forced_emitted_positions"
+      ],
+      "description": "Forced-emission condition instances, including duplicate model maps",
+      "operation": "value",
+      "context": null,
+      "expected": 2
+    },
+    {
+      "id": "C1203",
+      "label": "FORCED_CORRECT_INSTANCES",
+      "source": "results/E705/v1/EVALUATION/summary.json",
+      "path": [
+        "forced_correct_positions"
+      ],
+      "description": "Correct forced-emission condition instances",
+      "operation": "value",
+      "context": null,
+      "expected": 0
+    },
+    {
+      "id": "C1204",
+      "label": "FORCED_WRONG_INSTANCES",
+      "source": "results/E705/v1/EVALUATION/summary.json",
+      "path": [
+        "forced_wrong_positions"
+      ],
+      "description": "Wrong forced-emission condition instances",
+      "operation": "value",
+      "context": null,
+      "expected": 2
+    }
+  ],
+  "inherited_claims": 1139,
+  "new_claims": 65,
+  "total_claims": 1204,
+  "retrospective_synthesis_not_new_experiment": true,
+  "before_numerical_prose_instantiation": true,
+  "no_publication_or_native_claim": true
+}

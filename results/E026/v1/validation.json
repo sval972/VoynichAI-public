@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "time": "2026-09-20T19:42:27.907399+00:00",
+  "java_sources_per_build": 30,
+  "upstream_unchanged_per_build": 25,
+  "modified_upstream_per_build": 2,
+  "rng_draws_per_build": 256,
+  "rng_rejected_draws_per_seed_pair": 20,
+  "fixture_builds": 2,
+  "fixture_checks_per_build": 7,
+  "complete_runs": 4,
+  "lines_each_including_seed": 1200,
+  "seed_internal_words": 11,
+  "seed_display_words": 9,
+  "seed_display_characters": 59,
+  "generated_tokens_seed19": 10823,
+  "generated_tokens_seed55": 10468,
+  "work_bytes": 721139,
+  "manifest_sha256": "0ba55a0ad3fac8d94786b02e462e3494c729056a50964abd37e2209f181405e1",
+  "verifier_sha256": "e9a5770322310f5454893d9f7d35fb37aa0de1a3d95d0e5fca347b8ebbd99095",
+  "unmodified_original_equivalence": false
+}

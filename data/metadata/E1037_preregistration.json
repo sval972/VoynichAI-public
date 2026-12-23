@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-22T18:07:26.530132+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_member_open": true,
+  "prior_index_miss_not_firstuse": true,
+  "source_payloads_opaque_only": true,
+  "bindings": {
+    "experiments/E1037_UJI_OPAQUE_MEMBER_INTEGRITY_PROTOCOL.md": "e638428b0de2aa43a6405ed1e8fd4116be5bd100ecb005dc923421b3d48976a2",
+    "data/metadata/E1037_input_spec.json": "e089a274af1ad7078bd9cb55cd2ae4eedfbe65a0280ffbcedf18307fe8340ef2",
+    "data/metadata/E1037_cached_bundle_history.json": "fbf13843bdc6fd782f5fe2ad4528cfc8a6bfa33dd7890801f7329b200707991e",
+    "reports/E1036_UJI_OPAQUE_BUNDLE_DIRECTORY_REPORT.md": "f4a2cf236cab5d5a59da03a511a66955671d05c3521919c17b82e3405e761a96",
+    "reports/E1036_SOURCE_SCOPE_CORRECTION_ADDENDUM.md": "d6cd96be0dd918efeacce0e3086beb8fc63c638e1c41f5d1f2580c6354c6eaee",
+    "data/metadata/E1036_report_correction_note.json": "1fd4956c6a4fe14cc1bec7c4cf8f9c791abca420c17ea0e205fe59306e37457a",
+    "results/E1036/report_artifact_manifest.json": "5a3818d460694226d07da2de33a11f2b10f646d6c3046a3e6ba603b82f1a4917",
+    "results/E1036/v1/independent_audit.json": "7fd8034bb88bfcef177a93ea9c13d58ccd74f13934d0beef5c1ce0f115de3ede",
+    "results/E1036/v1/run/A_ledger.jsonl": "9db7127848c15fd5ecb1409c91ee35982a63fa6627a37c0613fc2c462e7df387",
+    "results/E1036/v1/run/B_ledger.jsonl": "9db7127848c15fd5ecb1409c91ee35982a63fa6627a37c0613fc2c462e7df387",
+    "data/metadata/E1036_exposure_log.json": "b8a39a2df4b0924fc25f66879450daef61b4a6f024b1a85390666572b2c08335",
+    "data/metadata/E1032_no_body_preservation_note.json": "18273a18ec56c8e1e8729214d32c98da3ee966563fd9cc13b90f5cb3a450bd51",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "tools/E1007_zip_A.py": "9c746712f5d4adbd92a9fef95b0e87a54c1d736ccd7ec3fdc4775a77a5d1c1d2",
+    "tools/E1007_zip_B.py": "6bea493cf4135680157f93979d62241a9ba498e8ca9f20fa720d354fd45560f8",
+    "tools/E1010_local_A.py": "375543167463aad6d468304f890a96fd964601dd8e06596eb0cb4349639d6d77",
+    "tools/E1010_local_B.py": "85d5fe2a29e613aebc87132cb3e70a9b613e7d8cd2da2c4e47ad99bfdeb30194",
+    "tools/E1010_crc_B.py": "b0ff42426d783fa49a80952e31d7337e01a49ea7a15a7930f71293290a78c61a",
+    "tools/E1016_native.py": "92f977078412d851f3a130436eab41b2b56a2089612374a0d9ed29e3818915ed"
+  }
+}

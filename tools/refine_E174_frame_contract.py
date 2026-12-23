@@ -1,0 +1,4 @@
+from pathlib import Path
+p=Path('experiments/E174_literal_CAL_protocol_v1.md');s=p.read_text(encoding='utf-8-sig');s=s.replace('oneString, blank/space/27Hebletters/ligature/apostrophe/colon','one String drawn from space/27 Hebrew letters/ligature/apostrophe/colon (CTC blank is separate)');p.write_text(s,encoding='utf-8')
+p=Path('tools/run_E174_literal_CAL.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("g=source['source_id'];raw=", "g=source['source_id'];assert load(f'results/E166/v1/{g}/summary.json')['frame_ready'];raw=");p.write_text(s,encoding='utf-8')
+p=Path('tools/verify_E174_literal_CAL.py');s=p.read_text(encoding='utf-8-sig');s=s.replace("g=source['source_id'];assert source['role']=='CAL';raw=", "g=source['source_id'];assert source['role']=='CAL' and load(f'results/E166/v1/{g}/summary.json')['frame_ready'];raw=");p.write_text(s,encoding='utf-8')

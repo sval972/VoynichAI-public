@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-16T16:37:51.464129+00:00",
+  "bindings": {
+    "experiments/E726_FROZEN_FORECAST_ATTRIBUTION_PROTOCOL.md": "59c87165d57a6e72a5e5b6454e1dede8007a66ef741d1084c91a8f6297471ae5",
+    "tools/register_E726_attribution.py": "06c623883c6922b87e6bdd52062d22011a4e35690552711697b5b97e6a50d2b9",
+    "results/E725/v1/feature_target_table.json": "c597a0feed3a8003dc97b68443049328e7c099934746fa5ec59397900acf0e37",
+    "results/E725/v1/predictions.jsonl.gz": "9f8bdb02b7b5ff1c3a8fca2840fd046e4b32113d72b1c451d5907fb7cd399653",
+    "results/E725/v1/folds.json": "7ecf68245734b54f0a984457d14a69597323c0be46cb8baf2022c644906587c0",
+    "results/E725/v1/summary.json": "0cfc87660f8c649c79d4b8efdadd2a2bc541ea223e3d66d6af2ebcdc75d82777",
+    "results/E725/v1/independent_audit.json": "3d9f58f5dcf6fc895d72581197f16edf503af3e7ddd05d066d278b0fb5f4a2f3",
+    "results/E725/v1/feature_provenance_qualification.json": "7c15aa1840b15b953c7b82018532f4e6905ab289f1a824f6f0ff007d96b3f75a",
+    "reports/E725_END_REWRITE_FORECAST_REPORT.md": "bbda63ec43f7f4ada907738b65f45811b34552d9b21e1deccc72464e35e6f9a5",
+    "results/E725/v1/fit_0ed7cce6746cf150b59fd351ffe60aff4f525e5b2f063adb9de98a79dca6d2a5.json": "fc45c7ad46ef254f5f67e0b09eb736ae313ad9b9a3c40f9e4ceecce457e02843",
+    "results/E725/v1/fit_2bdbb155dd01c4ebc089a2ac163b844897feb7ff4917fe9e7c0c511103f6e650.json": "8628c209abbf4a01044ffb694675e38471fe73275143e57a9749d526ea90aa8a",
+    "results/E725/v1/fit_406a2a201a68c1822dde54232b2e43cd980e21ac83396bc02cccb9e14bd00756.json": "ae8e5bf237a6c544841f7ba0a6bf8e7680c06d3ffed3f64477f62b7ba42a0d2d",
+    "results/E725/v1/fit_4123cd5cb4aa7cc297722a64be1032a06db5abe9584ec1f1581393777203e73d.json": "cb055e43b800782d8cb08413ae7a98427c8bd0d8217a7812deb5e790ae179f15",
+    "results/E725/v1/fit_b510e1221b70de4ef9155f5ee3e18ebdcb93d0351daad82bd5ba2e0bd10a2d9f.json": "57000f327a838fc6bcc48a43da4765dc6e2148aa84ded597b3dce8b318156627",
+    "results/E725/v1/fit_bb1d8d6b5a6e55f1ae556c26fa02ff06dff96c075d45b717663f863f6a1a65d1.json": "02803c9584f9316bef4c7a223ec8883c6dbbbba98d4786bd93ce50e1134a1357"
+  },
+  "retrospective_failed_forecast_analysis": true,
+  "before_new_support_attribution_counts": true,
+  "no_refitting_or_prediction_changes": true,
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864
+}

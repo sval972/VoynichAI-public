@@ -1,0 +1,434 @@
+[
+  {
+    "native_config": "IT|strict-v1|native|EVA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.03255363571302838,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.13932739241610292,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|strict-v1|native|EVA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.10066951638921788,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.21839621993030295,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|strict-v1|native|EVA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.03255363571302838,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.07864387024337648,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|strict-v1|native|EVA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.10066951638921788,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.15322489019592836,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|strict-v1|native|STA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.0010788374186393225,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.10785259412171386,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|strict-v1|native|STA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.05234917758690098,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.17007588112798605,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|strict-v1|native|STA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.0010788374186393225,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.04716907194898742,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|strict-v1|native|STA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.05234917758690098,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.10490455139361146,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-join-v1|native|EVA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.03255363571302838,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.13932739241610292,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-join-v1|native|EVA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.10066951638921788,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.21839621993030295,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-join-v1|native|EVA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.03255363571302838,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.07864387024337648,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-join-v1|native|EVA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.10066951638921788,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.15322489019592836,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-join-v1|native|STA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.0010788374186393225,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.10785259412171386,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-join-v1|native|STA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.05234917758690098,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.17007588112798605,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-join-v1|native|STA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.0010788374186393225,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.04716907194898742,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-join-v1|native|STA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.05234917758690098,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.10490455139361146,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-split-v1|native|EVA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.03255363571302838,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.13932739241610292,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-split-v1|native|EVA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.10066951638921788,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.21839621993030295,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-split-v1|native|EVA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.03255363571302838,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.07864387024337648,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-split-v1|native|EVA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.10066951638921788,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.15322489019592836,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-split-v1|native|STA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.0010788374186393225,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.10785259412171386,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-split-v1|native|STA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.05234917758690098,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.17007588112798605,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-split-v1|native|STA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.0010788374186393225,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.04716907194898742,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "IT|uncertain-split-v1|native|STA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.05234917758690098,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.10490455139361146,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|strict-v1|native|EVA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.03513699063687507,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.14191074733994963,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|strict-v1|native|EVA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.09690304609277099,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.21462974963385606,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|strict-v1|native|EVA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.03513699063687507,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.08122722516722317,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|strict-v1|native|EVA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.09690304609277099,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.14945841989948147,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|strict-v1|native|STA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.006951716230076355,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.1137254729331509,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|strict-v1|native|STA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.059231676131325885,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.17695837967241096,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|strict-v1|native|STA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.006951716230076355,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.05304195076042446,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|strict-v1|native|STA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.059231676131325885,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.11178704993803637,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-join-v1|native|EVA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.031800559068259175,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.13857431577133372,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-join-v1|native|EVA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.09125258333949202,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.2089792868805771,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-join-v1|native|EVA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.031800559068259175,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.07789079359860727,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-join-v1|native|EVA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.09125258333949202,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.14380795714620248,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-join-v1|native|STA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.005169537187434315,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.11194329389050886,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-join-v1|native|STA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.06087877275918452,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.1786054763002696,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-join-v1|native|STA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.005169537187434315,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.05125977171778241,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-join-v1|native|STA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.06087877275918452,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.113434146565895,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-split-v1|native|EVA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.04277108670544867,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.1495448434085232,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-split-v1|native|EVA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.09935565201122484,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.21708235555230992,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-split-v1|native|EVA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.04277108670544867,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.08886132123579676,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-split-v1|native|EVA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.09935565201122484,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.1519110258179353,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-split-v1|native|STA",
+    "source": "LA",
+    "budget": 128,
+    "native_mean": 0.01570240641315422,
+    "source_mean": -0.10677375670307454,
+    "difference": 0.12247616311622876,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-split-v1|native|STA",
+    "source": "LA",
+    "budget": 512,
+    "native_mean": 0.06322934766108484,
+    "source_mean": -0.11772670354108508,
+    "difference": 0.18095605120216993,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-split-v1|native|STA",
+    "source": "EN",
+    "budget": 128,
+    "native_mean": 0.01570240641315422,
+    "source_mean": -0.0460902345303481,
+    "difference": 0.06179264094350232,
+    "scope": "Difference of source means; not paired groups"
+  },
+  {
+    "native_config": "ZL|uncertain-split-v1|native|STA",
+    "source": "EN",
+    "budget": 512,
+    "native_mean": 0.06322934766108484,
+    "source_mean": -0.05255537380671048,
+    "difference": 0.11578472146779532,
+    "scope": "Difference of source means; not paired groups"
+  }
+]

@@ -1,0 +1,182 @@
+{
+  "status": "pass_execution",
+  "systems": [
+    {
+      "system_id": 0,
+      "name": "udhr-san.txt",
+      "mode": "CODEPOINT",
+      "queries": 429,
+      "classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 271,
+        "MODEL_UNIQUE_READING": 158
+      },
+      "partial_unanimity_wrong": 0,
+      "complete_unique_correct": 158,
+      "wrong_target_unique_hits": 1
+    },
+    {
+      "system_id": 1,
+      "name": "udhr-san.txt",
+      "mode": "BASE_MARK",
+      "queries": 662,
+      "classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 581,
+        "MODEL_UNIQUE_READING": 41,
+        "AMBIGUOUS_PROVED_BY_CANDIDATES": 40
+      },
+      "partial_unanimity_wrong": 0,
+      "complete_unique_correct": 41,
+      "wrong_target_unique_hits": 0
+    },
+    {
+      "system_id": 2,
+      "name": "udhr-san.txt",
+      "mode": "DEVANAGARI_VIRAMA",
+      "queries": 699,
+      "classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 632,
+        "UNKNOWN_NO_RETURNED_KEYS": 67
+      },
+      "partial_unanimity_wrong": 0,
+      "complete_unique_correct": 0,
+      "wrong_target_unique_hits": 0
+    },
+    {
+      "system_id": 3,
+      "name": "udhr-nep.txt",
+      "mode": "CODEPOINT",
+      "queries": 629,
+      "classifications": {
+        "MODEL_UNIQUE_READING": 270,
+        "UNSEEN_UNIT_ABSTAIN": 359
+      },
+      "partial_unanimity_wrong": 0,
+      "complete_unique_correct": 270,
+      "wrong_target_unique_hits": 0
+    },
+    {
+      "system_id": 4,
+      "name": "udhr-nep.txt",
+      "mode": "BASE_MARK",
+      "queries": 737,
+      "classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 676,
+        "AMBIGUOUS_PROVED_BY_CANDIDATES": 15,
+        "PARTIAL_LIST_UNANIMITY_UNCERTIFIED": 46
+      },
+      "partial_unanimity_wrong": 0,
+      "complete_unique_correct": 0,
+      "wrong_target_unique_hits": 0
+    },
+    {
+      "system_id": 5,
+      "name": "udhr-nep.txt",
+      "mode": "DEVANAGARI_VIRAMA",
+      "queries": 740,
+      "classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 690,
+        "PARTIAL_LIST_UNANIMITY_UNCERTIFIED": 46,
+        "AMBIGUOUS_PROVED_BY_CANDIDATES": 4
+      },
+      "partial_unanimity_wrong": 4,
+      "complete_unique_correct": 0,
+      "wrong_target_unique_hits": 0
+    },
+    {
+      "system_id": 6,
+      "name": "udhr-hin.txt",
+      "mode": "CODEPOINT",
+      "queries": 1109,
+      "classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 488,
+        "MODEL_UNIQUE_READING": 621
+      },
+      "partial_unanimity_wrong": 0,
+      "complete_unique_correct": 621,
+      "wrong_target_unique_hits": 1
+    },
+    {
+      "system_id": 7,
+      "name": "udhr-hin.txt",
+      "mode": "BASE_MARK",
+      "queries": 1162,
+      "classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 962,
+        "PARTIAL_LIST_UNANIMITY_UNCERTIFIED": 180,
+        "AMBIGUOUS_PROVED_BY_CANDIDATES": 20
+      },
+      "partial_unanimity_wrong": 22,
+      "complete_unique_correct": 0,
+      "wrong_target_unique_hits": 0
+    },
+    {
+      "system_id": 8,
+      "name": "udhr-hin.txt",
+      "mode": "DEVANAGARI_VIRAMA",
+      "queries": 1166,
+      "classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 970,
+        "PARTIAL_LIST_UNANIMITY_UNCERTIFIED": 180,
+        "AMBIGUOUS_PROVED_BY_CANDIDATES": 16
+      },
+      "partial_unanimity_wrong": 22,
+      "complete_unique_correct": 0,
+      "wrong_target_unique_hits": 0
+    },
+    {
+      "system_id": 9,
+      "name": "udhr-mar.txt",
+      "mode": "CODEPOINT",
+      "queries": 701,
+      "classifications": {
+        "MODEL_UNIQUE_READING": 261,
+        "UNSEEN_UNIT_ABSTAIN": 440
+      },
+      "partial_unanimity_wrong": 0,
+      "complete_unique_correct": 261,
+      "wrong_target_unique_hits": 0
+    },
+    {
+      "system_id": 10,
+      "name": "udhr-mar.txt",
+      "mode": "BASE_MARK",
+      "queries": 882,
+      "classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 787,
+        "UNKNOWN_NO_RETURNED_KEYS": 95
+      },
+      "partial_unanimity_wrong": 0,
+      "complete_unique_correct": 0,
+      "wrong_target_unique_hits": 0
+    },
+    {
+      "system_id": 11,
+      "name": "udhr-mar.txt",
+      "mode": "DEVANAGARI_VIRAMA",
+      "queries": 891,
+      "classifications": {
+        "UNSEEN_UNIT_ABSTAIN": 817,
+        "PARTIAL_LIST_UNANIMITY_UNCERTIFIED": 68,
+        "AMBIGUOUS_PROVED_BY_CANDIDATES": 6
+      },
+      "partial_unanimity_wrong": 5,
+      "complete_unique_correct": 0,
+      "wrong_target_unique_hits": 0
+    }
+  ],
+  "total_queries": 9807,
+  "classifications": {
+    "UNSEEN_UNIT_ABSTAIN": 7673,
+    "MODEL_UNIQUE_READING": 1351,
+    "AMBIGUOUS_PROVED_BY_CANDIDATES": 101,
+    "UNKNOWN_NO_RETURNED_KEYS": 162,
+    "PARTIAL_LIST_UNANIMITY_UNCERTIFIED": 520
+  },
+  "partial_unanimity_wrong": 53,
+  "complete_unique_correct": 1351,
+  "wrong_target_unique_hits": 2,
+  "TRAIN_continuation_not_pristine_validation": true,
+  "body_seconds": 0.8876166000263765,
+  "native_values": false,
+  "language_or_meaning_not_inferred": true
+}

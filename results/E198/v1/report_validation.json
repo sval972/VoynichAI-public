@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "report_sha256": "11aff5fecb72917b52948d293765cb3a1d29f86d153a88c58d82089200499a30",
+  "writer_sha256": "6e36588010437c464af6faa848feb35c672190080c82fabf40f6bb254b526950",
+  "historical_rows": 8,
+  "source_denominator_rows": 4,
+  "background_rows": 8,
+  "numeric_table_cells": 64,
+  "all_registered_predicates": 5
+}

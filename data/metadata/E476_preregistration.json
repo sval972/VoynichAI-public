@@ -1,0 +1,58 @@
+{
+  "frozen_utc": "2026-10-13T00:34:15.112581+00:00",
+  "bindings": {
+    "experiments/E476_INFERRED_KEY_CONTINUATION_PROTOCOL.md": "8c7eb5f01f6d81e3d11f6c361db58f026542a46d1c0894cf1483d32e088e4c0a",
+    "src/statistics/unit_expansion_prediction.py": "0b7c8862bce654fa80e63bcc732a3604d7dd8a73cd9cf52534e3ec82a1f242d9",
+    "tests/test_unit_expansion_prediction.py": "6fc201e837f179e9e387aefa36418b9f36672e83f6f510a10fc7e1b440cf8b02",
+    "tools/register_E476_predictions.py": "bec9c0a8c18dc4d8c56595fca97ce6deee7fa85850dc64b4b6045ceb4d103482",
+    "tools/run_E476_predictions.py": "e999dfcfee127a2563f1984dbb1d0f86700006e8d7eb8f7327f14c8bf1bd014e",
+    "tools/verify_E476_predictions.py": "e24b47416584e6a800425aa3e0404611ac3fdd950b1347325c4ae41fa276813c",
+    "tools/freeze_E476_outputs.py": "88f671650d35164f45b09208f85f556080e3ece23cb063837837ccf5e1dce606",
+    "results/E475/v1/selected_systems.json": "38c66c0fb801df0858b81632b48f1fed50a6b46f210061c07f149184f7dec541",
+    "results/E475/v1/summary.json": "5297a3cd30076e963fcbb93e24895c0492f2b6532674e66969b4bc3fa88e2435",
+    "results/E475/v1/independent_inference_audit.json": "9b636d9fb4616926f67d250a75c254e5d03ff434f4c89b3f53953defa6247639",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E468/v1/document_058.json.gz": "194c1df09cbaa1b8f49d7f134b11605b6ef1c9a343ecd17756341de03ae02e95",
+    "results/E468/v1/document_161.json.gz": "113b174b083ee74aceb4ea6545f9e86971ecb5c4d353a8081ef0113f3c931ec3",
+    "results/E468/v1/document_353.json.gz": "18461d0da00af408a0cea362d32fe3447a4af9b67cdd4a4a345944e29b99ab96",
+    "results/E468/v1/document_356.json.gz": "7865d441244fa11d658556cd9dadfe24503695fed051e3333e1ad13892e3a8bf",
+    "results/E475/v1/system_00.json": "2f81603b74d91ca2d809d440d5b16e17e71a6bb453c6c4f10f80a3d5748190f9",
+    "results/E475/v1/system_01.json": "4581ee62a857659b36eba0034d0329029dcaa7b26de4bc0158dd27c5ed220ebc",
+    "results/E475/v1/system_02.json": "62a8ca03234b2d26fd1efda569133f99edb37c03a866450d4fd3ff0f36b4e02f",
+    "results/E475/v1/system_03.json": "55b0438cef40f5f9f85ebaea39d9d1014ffcc0736ec659ad07040a3e27c3d6a9",
+    "results/E475/v1/system_04.json": "cc03a38ec9115fc5735ee76e5b4382752144d9a413c3650ce63810cedf37a6b0",
+    "results/E475/v1/system_05.json": "35601caf491a5c733b94b43aee1f1905e7f2be3a63b750d3fab6fe079f6c9b8a",
+    "results/E475/v1/system_06.json": "b450d1bb1bb1b85b2ca1a3c98a61a67ffdc0006a4f71a487fb02535a4060beec",
+    "results/E475/v1/system_07.json": "f2e980b05c971e67187acdc316e958a845d4b805c473adc74dad9148aa666ce3",
+    "results/E475/v1/system_08.json": "d356d0ecf421dae4134f080a6ce939478b166b98c4507f85c9422ccff78ecaf2",
+    "results/E475/v1/system_09.json": "28814b30f7c04f5106ce64fee38c74f826032516be192f6a40cef7063badd538",
+    "results/E475/v1/system_10.json": "e94aa8c9d32b7430f361cc90bf1b58d985f886ef55d4f445ab5d0e9c8eaa7345",
+    "results/E475/v1/system_11.json": "0aa3354c5f4206424fa13ab8d0786d45d6c7e52cfbe70418972b9ed1bec1d509"
+  },
+  "cohort": [
+    {
+      "name": "udhr-san.txt",
+      "path": "results/E468/v1/document_058.json.gz"
+    },
+    {
+      "name": "udhr-nep.txt",
+      "path": "results/E468/v1/document_161.json.gz"
+    },
+    {
+      "name": "udhr-hin.txt",
+      "path": "results/E468/v1/document_353.json.gz"
+    },
+    {
+      "name": "udhr-mar.txt",
+      "path": "results/E468/v1/document_356.json.gz"
+    }
+  ],
+  "modes": [
+    "CODEPOINT",
+    "BASE_MARK",
+    "DEVANAGARI_VIRAMA"
+  ],
+  "maximum_encoded_length": 8,
+  "maximum_literal_length": 24,
+  "maximum_seconds": 300
+}

@@ -1,0 +1,11 @@
+# E382 — One existing auxiliary image, fixed first botanical inscription
+Freeze before first view of E381 asset. Its raw-size prediction FAILED; remains unchanged. Smaller file could show a different framing, so separately ask a content/readability question, not regrade size or replace E380 source.
+
+Existing firstadvertised additional body only, SHA25615bc37165ae5bf42ec7b268e2cb38c4e9cd7492f392dc669be3c91d473ef4205,JPEG374×600. Byte-identical .jpg inspection copy with receipt allowed; no pixel conversion/network/extraasset. One wholeview at actualsize, at mostone first-inscription detail if present, frozen afterwhole beforegen/view. No replacement/rotation/enhancement/OCR; first supplied inscription fixed HERBA DE Q(UI) FIT ALOEN. If asset depicts only another entry or lacks firstcaption, reportFAIL/UNKNOWNanddo not substitute secondcaption or fetch anotherasset.
+
+C1 content-source gate: visible drawing/layout corresponds to parent folio under same primed observer, describe whether same fullpage/detail/different framing; not independent codicology.
+C2 prospective coverage: first supplied inscription present completely (both original flanking groups); absent/clippedFAIL, unresolvedUNKNOWN.
+C3 prospective known-reading readiness: complete ordered source-guided ink correspondence and visible abbreviated-form support. Parenthetic UI remains catalogue expansion; never assert visible U/I or exact unit count without evidence. Independent diplomatic transcription remains uncertified regardless.
+Approximate ink spans/marks retained onlywhenvisible; no native reading/plantidentity/key/dictionary inference. Catalogue identifiescontextbutnotgroundtruthletterownership. Preserve original lowresolution/partialreadinguncertainties, no protected content or auxiliaryvariantgrid.
+
+Bound E381receipt/gates/asset/LR041source and E380obs/crops beforeview. Registercodeforcopy; lateradaptivegeometry/observationcode bound atretention ratherthanclaimed preregistration. Exactpixel/bytes/source/budgets/freezes independentlychecked, sameprimedreader notindependent. ShortlocalPIL/CPU,noGPU/Azure/network/publication/contact. Reportplainlanguage,scopedseal/localcommit; continue research aftercheckpoint.

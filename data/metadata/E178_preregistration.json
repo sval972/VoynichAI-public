@@ -1,0 +1,36 @@
+{
+  "experiment": "E178",
+  "frozen_utc": "2026-10-03T20:42:16.816779+00:00",
+  "protocol": "experiments/E178_source_free_confound_protocol_v1.md",
+  "sha256": "f46c58a552ee2069a8a1788d3154c265e1ccd23ae36e6355be1426c975335648",
+  "inputs": {
+    "results/LR003/report_artifact_manifest.json": "92f53cbbc22bf1a727174e2658384ee0f49a7b15afbc1fea24b1d4a3fbc900a2",
+    "results/LR003/v1/validation.json": "f8f1303a1c57bbba12db74d9126e400f9d5fb5e25dd963460b7e939cbc2e0886",
+    "reports/LR003_TOPIC_AND_PASTICHE_ABSTRACT_SCREEN.md": "c38ff458642fab2c4d096eb4109d6a1a8a26ffd72613fa22e128691400ea586d",
+    "reports/E007_METADATA_SUPPORT_REPORT.md": "99a937b66536580047d7aee0b6a20854f2d44e69c8a12fb2c528aca05cc515e2",
+    "experiments/E007_metadata_protocol_v1.md": "b2ad2719abdf10e998a065bccd705328927f21b604ae3dd67fb740b2517bb3ba"
+  },
+  "code": {
+    "src/statistics/folio_confounds.py": "bcf0b3a609710aa5b4a8ef42ea96802cd1a67da89a891713ca8f57bd9f8ffe8b",
+    "tests/test_folio_confounds.py": "452d682809e534eb9c3c485f1b43be6edcbf056d4047898b1fe6a920bc04dab3",
+    "tools/run_E178_folio_confounds.py": "d5bfb6687527810c018ce03356a3723c40afb429423f456f7892d1ad9d1c1aa4",
+    "tools/verify_E178_folio_confounds.py": "e6b9ad89f844db8bd5f5a2d7cf4a15f30be78bb657b95a52da8791199b13c014",
+    "tools/register_E178_folio_confounds.py": "d1a7ae8c37bfd6534a9690322a3e7a928eb92a37a4b80d50935e11e54e6faedf",
+    "src/imaging/native_checkpoint_io.py": "5ac9c64495392c3055939c51d33b024f125a08b082f83d1c81c334ef3ba8b903",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "fixture_modules": [
+    "tests.test_folio_confounds"
+  ],
+  "cohorts": 160,
+  "folios_per_cohort": 48,
+  "tokens_per_folio": 200,
+  "token_IDs": 64,
+  "permutations_per_null": 199,
+  "tail_tolerance": 1e-12,
+  "verification_tolerance": 1e-10,
+  "threshold": 0.05,
+  "manuscript_content_parsed": false,
+  "E007_original_support_failure_preserved": true,
+  "prior_unique_hash_checks": 12151
+}

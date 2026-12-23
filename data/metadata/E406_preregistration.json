@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-09T05:48:57.108299+00:00",
+  "bindings": {
+    "experiments/E406_PREFIX_FREE_BLOCK_QUALIFICATION_PROTOCOL.md": "5f0267a5b7bc7d0adcb6c6ca528803e5572be7920b16a08d42c2a0a5b35d652c",
+    "tools/E406_prefix_free_blocks.py": "e319386656acc67736e1d4ef57b9ff8e67ade7e9418ca67e6df7eb29a23ac162",
+    "tools/E406_forward_oracle.py": "ea904507e98473942ead00473ff91c20b8e30888889330c9b269478d9f294cbd",
+    "tests/test_E406_prefix_free_blocks.py": "c5ca33cc40a1796124ada4edd507c6e184dbf8854904e6677e43650c9f9fdb5b",
+    "tools/run_E406_block_qualification.py": "205775698d32e17a07a21d4bf95a68526057340928b6ecf8d65a8bcd343f7739",
+    "tools/register_E406_block_qualification.py": "1a0d1c98eb9999fd64465d208582823b5a06ab0f6bd84e6e58624ea7bf9daa3a",
+    "tools/E376_joint_lexical_constraints.py": "d9ee5b3b5424c51174d78ed9820db8562bb778ffe81a205fd8c657370910b8a1",
+    "reports/E376_JOINT_LEXICAL_CONSTRAINT_QUALIFICATION_REPORT.md": "2dbfae52496feacdeb7bc2495e8b43b4d7e34e116425f0a30070ee6e8c14f542"
+  },
+  "cases": 17199,
+  "maximum_unit_lengths": [
+    1,
+    2,
+    3
+  ],
+  "CPU_seconds_cap_per_phase": 180,
+  "artifact_cap_bytes": 104857600,
+  "native_exposure": false,
+  "comparative_corpus_exposure": false
+}

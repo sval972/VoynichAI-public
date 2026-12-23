@@ -1,0 +1,62 @@
+[
+  {
+    "language": "LA",
+    "position": "PREFIX",
+    "groups": 7,
+    "length_conditioned_beats_all": 7,
+    "unrestricted_beats_all": 7,
+    "weaker_rank": 0,
+    "equal_rank": 7,
+    "stronger_rank": 0
+  },
+  {
+    "language": "LA",
+    "position": "MIDDLE",
+    "groups": 7,
+    "length_conditioned_beats_all": 5,
+    "unrestricted_beats_all": 6,
+    "weaker_rank": 2,
+    "equal_rank": 5,
+    "stronger_rank": 0
+  },
+  {
+    "language": "LA",
+    "position": "TAIL",
+    "groups": 7,
+    "length_conditioned_beats_all": 6,
+    "unrestricted_beats_all": 6,
+    "weaker_rank": 1,
+    "equal_rank": 6,
+    "stronger_rank": 0
+  },
+  {
+    "language": "EN",
+    "position": "PREFIX",
+    "groups": 65,
+    "length_conditioned_beats_all": 65,
+    "unrestricted_beats_all": 65,
+    "weaker_rank": 0,
+    "equal_rank": 65,
+    "stronger_rank": 0
+  },
+  {
+    "language": "EN",
+    "position": "MIDDLE",
+    "groups": 65,
+    "length_conditioned_beats_all": 64,
+    "unrestricted_beats_all": 65,
+    "weaker_rank": 1,
+    "equal_rank": 64,
+    "stronger_rank": 0
+  },
+  {
+    "language": "EN",
+    "position": "TAIL",
+    "groups": 65,
+    "length_conditioned_beats_all": 61,
+    "unrestricted_beats_all": 63,
+    "weaker_rank": 3,
+    "equal_rank": 61,
+    "stronger_rank": 1
+  }
+]

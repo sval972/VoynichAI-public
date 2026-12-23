@@ -1,0 +1,139 @@
+[
+  {
+    "title": "Table 1. Source-layout and provisional annotation scope",
+    "columns": [
+      "Record",
+      "Count"
+    ],
+    "rows": [
+      [
+        "Fixed native training lines",
+        "3"
+      ],
+      [
+        "Certified isolated lines",
+        "0"
+      ],
+      [
+        "Source-linked annotation lines",
+        "3"
+      ],
+      [
+        "Separate witness records",
+        "6"
+      ],
+      [
+        "Candidate regions",
+        "16"
+      ],
+      [
+        "Overlapping uncertainty regions",
+        "13"
+      ]
+    ]
+  },
+  {
+    "title": "Table 2. Known-shape accuracy and blank refusal before a distance cutoff",
+    "columns": [
+      "Representation",
+      "Known correct",
+      "Known total",
+      "Wrong known",
+      "Blank false assignments",
+      "Blank total"
+    ],
+    "rows": [
+      [
+        "raw",
+        "258",
+        "360",
+        "102",
+        "3",
+        "6"
+      ],
+      [
+        "contrast",
+        "264",
+        "360",
+        "96",
+        "3",
+        "6"
+      ],
+      [
+        "centered-binary",
+        "360",
+        "360",
+        "0",
+        "3",
+        "6"
+      ]
+    ]
+  },
+  {
+    "title": "Table 3. Constructed unknowns and the all-known-retention cutoff",
+    "columns": [
+      "Representation",
+      "Exact unknown collisions",
+      "Unknown forced labels",
+      "Known retained",
+      "Unsupported accepted",
+      "Unsupported total",
+      "Cutoff"
+    ],
+    "rows": [
+      [
+        "old",
+        "3",
+        "5",
+        "360",
+        "3",
+        "11",
+        "0.1123046875"
+      ],
+      [
+        "aspect",
+        "0",
+        "5",
+        "360",
+        "1",
+        "11",
+        "0.1123046875"
+      ]
+    ]
+  },
+  {
+    "title": "Table 4. Frozen nuisance-grid transport",
+    "columns": [
+      "Representation",
+      "Correct accepted",
+      "Known total",
+      "Correct coverage",
+      "Wrong accepted",
+      "Rejected/tied",
+      "Blank rejected",
+      "Blank total"
+    ],
+    "rows": [
+      [
+        "old",
+        "528",
+        "864",
+        "61.1111%",
+        "0",
+        "336",
+        "4",
+        "6"
+      ],
+      [
+        "aspect",
+        "774",
+        "864",
+        "89.5833%",
+        "0",
+        "90",
+        "6",
+        "6"
+      ]
+    ]
+  }
+]

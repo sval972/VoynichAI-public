@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "report_sha256": "fe4b908b4994fcb6dddec2722d1296cc56305cb736f34bffff1422127872fffe",
+  "writer_sha256": "b43181f922ded8b07e866ec2da5553576ae9fb36c017f36daea1ea838b2a1ed0",
+  "native_table_rows": 12,
+  "numeric_native_cells": 96,
+  "control_table_rows": 12,
+  "numeric_control_cells": 24,
+  "all_aliases_failed_gates_uncertainty_retained": true,
+  "native_labels_not_translations": true
+}

@@ -1,0 +1,23 @@
+{
+  "experiment": "E088",
+  "frozen_utc": "2026-09-28T03:40:37.314851+00:00",
+  "protocol": "experiments/E088_domain_transfer_protocol_v1.md",
+  "sha256": "c7424631c92a9a3a8f53c2aaf43d6188f9d1e1c1b0f337d179a8ffab9b2b74ae",
+  "inputs": {
+    "results/E087/report_artifact_manifest.json": "9f0654cd559f0ae2b282ceff494ed5c0a74ac5d2b7e545f7ffe1b06230edf9e0",
+    "results/E087/v1/frozen.json": "ff9eb3fab9ebb7aa7a688cec5226d7eee83f342465f916f1d23b7ad46180398e",
+    "results/E087/v1/groups.json": "ee1a48758a696b0cf6cfbe0186783ece4f3fb98b6eeafc3fbd51eddfc15f1a3f",
+    "results/E087/v1/paragraph_usage.jsonl.gz": "e51d8ed973adba2f1ebc8e53e73baae19894c7af920d280b584b1c89f20fc7fe",
+    "src/models/known_key_context.py": "3bce7848ff200b66aea377304c21bf1ff8ea0ec1aa3e97f290f2d45f62b3ca62",
+    "src/models/context_path_reference.py": "8905624e40465f78a455aed809fe2b6a37a60aa37aa551e140730ba6b084a8d8",
+    "src/corpus/source_control_views.py": "2ccdd93bec2a32b1cf6bcbc8f2d63aed94e4f74141599c1292f4661277b3d750",
+    "results/E087/v1/LA/paragraph_spans.jsonl.gz": "a3e1faade917b2b7037bfdce5e8f17b49daa8b5aca14fe1c47b8160d9f04f203",
+    "results/E087/v1/EN/paragraph_spans.jsonl.gz": "db537b0033dd2c04eabde24e96886e4ed6885740c2a561f04ceb0266785f727f",
+    "results/E078/v1/fitting_LA_EXPANDED.jsonl.gz": "c6a63d0a89f51a533a421fda145e063768ede0c494253c1fd55cdf06b0ea044c",
+    "results/E078/v1/fitting_EN_LETTERS.jsonl.gz": "294e873895fac28a5443120d819ee63ea2af7f2d907265c0b57c72875361f6e8",
+    "results/E086/v1/LA/nodes.jsonl.gz": "3c33f5a3026d80d523d3da0a61ef55bc356c0792cda6e7282db733561957ab18",
+    "results/E086/v1/EN/nodes.jsonl.gz": "f4b50683ac16c9b94f3968aad77742331427958e9c3e3f3ef2e30cce9774daa0"
+  },
+  "prior_unique_hashes": 4216,
+  "main_holdout_used": false
+}

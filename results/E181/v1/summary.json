@@ -1,0 +1,15 @@
+{
+  "predictions": {
+    "leaf_only_broad_small_within_group_one": true,
+    "page_local_within_group_small": true,
+    "balanced_within_group_one": true,
+    "single_page_group_uninformative": true
+  },
+  "all_predictions_pass": true,
+  "allocations": 5062,
+  "normalization_sequences": 20480,
+  "maximum_count_sequential_difference": 7.105427357601002e-15,
+  "maximum_total_probability_error": 3.3306690738754696e-15,
+  "manuscript_content_parsed": false,
+  "semantic_or_historical_claim": false
+}

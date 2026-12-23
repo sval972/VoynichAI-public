@@ -1,0 +1,204 @@
+{
+  "optimization": [
+    {
+      "m": 2,
+      "seed": 0,
+      "mapping": [
+        0,
+        1
+      ],
+      "train_score": -1.682035255351252,
+      "global_best": -1.682035255351252,
+      "gap": 0.0,
+      "global_optimum": true,
+      "feasible_mappings": 6,
+      "neighbor_count": 3,
+      "test_score": -1.4550113702387888
+    },
+    {
+      "m": 2,
+      "seed": 1,
+      "mapping": [
+        0,
+        1
+      ],
+      "train_score": -1.682035255351252,
+      "global_best": -1.682035255351252,
+      "gap": 0.0,
+      "global_optimum": true,
+      "feasible_mappings": 6,
+      "neighbor_count": 3,
+      "test_score": -1.4550113702387888
+    },
+    {
+      "m": 2,
+      "seed": 2,
+      "mapping": [
+        0,
+        1
+      ],
+      "train_score": -1.682035255351252,
+      "global_best": -1.682035255351252,
+      "gap": 0.0,
+      "global_optimum": true,
+      "feasible_mappings": 6,
+      "neighbor_count": 3,
+      "test_score": -1.4550113702387888
+    },
+    {
+      "m": 2,
+      "seed": 3,
+      "mapping": [
+        0,
+        1
+      ],
+      "train_score": -1.682035255351252,
+      "global_best": -1.682035255351252,
+      "gap": 0.0,
+      "global_optimum": true,
+      "feasible_mappings": 6,
+      "neighbor_count": 3,
+      "test_score": -1.4550113702387888
+    },
+    {
+      "m": 3,
+      "seed": 0,
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "train_score": -1.5731328991025606,
+      "global_best": -1.5731328991025606,
+      "gap": 0.0,
+      "global_optimum": true,
+      "feasible_mappings": 6,
+      "neighbor_count": 3,
+      "test_score": -1.863330420251449
+    },
+    {
+      "m": 3,
+      "seed": 1,
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "train_score": -1.5731328991025606,
+      "global_best": -1.5731328991025606,
+      "gap": 0.0,
+      "global_optimum": true,
+      "feasible_mappings": 6,
+      "neighbor_count": 3,
+      "test_score": -1.863330420251449
+    },
+    {
+      "m": 3,
+      "seed": 2,
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "train_score": -1.5731328991025606,
+      "global_best": -1.5731328991025606,
+      "gap": 0.0,
+      "global_optimum": true,
+      "feasible_mappings": 6,
+      "neighbor_count": 3,
+      "test_score": -1.863330420251449
+    },
+    {
+      "m": 3,
+      "seed": 3,
+      "mapping": [
+        1,
+        0,
+        2
+      ],
+      "train_score": -1.5731328991025606,
+      "global_best": -1.5731328991025606,
+      "gap": 0.0,
+      "global_optimum": true,
+      "feasible_mappings": 6,
+      "neighbor_count": 3,
+      "test_score": -1.863330420251449
+    },
+    {
+      "m": 4,
+      "seed": 0,
+      "mapping": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "train_score": -1.3715055435150922,
+      "global_best": -1.3715055435150922,
+      "gap": 0.0,
+      "global_optimum": true,
+      "feasible_mappings": 54,
+      "neighbor_count": 8,
+      "test_score": -1.5653322529180127
+    },
+    {
+      "m": 4,
+      "seed": 1,
+      "mapping": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "train_score": -1.4285273350036691,
+      "global_best": -1.3715055435150922,
+      "gap": 0.05702179148857689,
+      "global_optimum": false,
+      "feasible_mappings": 54,
+      "neighbor_count": 11,
+      "test_score": -1.9745019802691741
+    },
+    {
+      "m": 4,
+      "seed": 2,
+      "mapping": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "train_score": -1.4285273350036691,
+      "global_best": -1.3715055435150922,
+      "gap": 0.05702179148857689,
+      "global_optimum": false,
+      "feasible_mappings": 54,
+      "neighbor_count": 11,
+      "test_score": -1.9745019802691741
+    },
+    {
+      "m": 4,
+      "seed": 3,
+      "mapping": [
+        1,
+        2,
+        0,
+        0
+      ],
+      "train_score": -1.4285273350036691,
+      "global_best": -1.3715055435150922,
+      "gap": 0.05702179148857689,
+      "global_optimum": false,
+      "feasible_mappings": 54,
+      "neighbor_count": 11,
+      "test_score": -1.9745019802691741
+    }
+  ],
+  "global_optima": 9,
+  "local_optima": 12,
+  "probability_cells": 35,
+  "max_probability_error": 2.7755575615628914e-17,
+  "max_normalization_error": 6.000000496442226e-10,
+  "interior_unknown_creates_triple": true,
+  "undefined_indices": 2,
+  "exceptions": 4
+}

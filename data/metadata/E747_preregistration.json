@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-16T19:36:45.809339+00:00",
+  "before_download_implementation": true,
+  "bindings": {
+    "experiments/E747_PINNED_SAT_BACKEND_PROTOCOL.md": "97a0d4819cef0b46593b94048fc8221c0aba0087d82849f8e1cc4d334be14b74",
+    "tools/register_E747_backend.py": "d7c389ee29f51e6cdfbf70e7d1ba7a0fe8c490472e85d112dc3c53459be8407c",
+    "data/metadata/LR109_backend_candidate.json": "f99c5c5afbf5d65f78b8d80681e20cd027c070d049a5d29e0527bb25f3cc2d2e",
+    "results/E746/v1/independent_audit.json": "456131a91a19f733f588257738a4ab5ee7da0b5364ffe5dd571d61e82fb29d0e",
+    "src/statistics/boolean_path_key.py": "d069d70bffba538b6f001e37ef356f0b297b9292c84a095632fa6c544501195f",
+    "results/E746/v1/A.jsonl.gz": "36245fda5c70db1694c3461a170dcc2470acfbdd7a471396f277027713627d96",
+    "results/E746/v1/B.jsonl.gz": "0ce95370316101882137a2906a1ee6c67e404f66d07c421cced293475e7c5fd0",
+    "results/E746/v1/C.jsonl.gz": "7270106ac8e44652cf700ccd75272be4e75ffe5c693074b457685920416a6cca",
+    "results/E746/v1/D.jsonl.gz": "8db61e1c53894a54ed1481fc4f72abd65720f8c1a84433a4c819ac342b4195ba",
+    "results/E746/v1/E.jsonl.gz": "0865951dfa1281066885285a7e9ac02a65c3042bbbc8cda1ecda2edc2e15e77e",
+    "results/E746/v1/F.jsonl.gz": "1d95842aa5660819a8579b8acba625526d244ed845875006595f26a8f6ec497d",
+    "results/E746/v1/G.jsonl.gz": "305fb9e34e540a015d3f044adb8d020bd0c1e6f5d4d1f88d38fa5d303fd08fb2",
+    "results/E746/v1/H.jsonl.gz": "77ee4b7d569689704f7692dd50f8bbe9966cc6411683d004885b3fce4d00300c",
+    "results/E746/v1/I.jsonl.gz": "f7859b11835e91e65a311ea1d3cb939e2c76e3133138943c2ac0b805c80eda55"
+  },
+  "GETs": 2,
+  "no_redirect_retry": true,
+  "solver": "g4",
+  "natural_or_native": false,
+  "API_url": "https://pypi.org/pypi/python-sat/1.9.dev5/json",
+  "wheel_name": "python_sat-1.9.dev5-cp313-cp313-win_amd64.whl",
+  "wheel_sha256": "47fd9ad27445d6a5e88e3fc5f9d9fca785ea4afb7c402d8fa5087dfbc5148c94"
+}

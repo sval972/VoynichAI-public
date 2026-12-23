@@ -1,0 +1,69 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1486_exposure_and_closure.json": "7ba034138c08c9131e286287f29afbaac3f8992a5c4f98a56fb1de170d986413",
+    "data/metadata/E1487/IT_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1487/ZL_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/E1487/metadata_history.json": "cfadd7eb26180ba033f9e654af5acdd22fe6e6826b94823f6ba3e2d25e76745d",
+    "data/metadata/E1497_exposure_and_closure.json": "f009e4759ae6a3a6729a7ae6b5c459947cfb0d624511a8b5a416edd7b22c4274",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/20261105_CYCLE85_WORD_TRANSITION_DECISION.md": "081c5eb58e727950629d0f89b597c10bd5aecc563a1e0823670a9ff19bfaf18d",
+    "experiments/E1498_STATIONARY_WORD_TRANSITION_PROTOCOL.md": "ae877b3034578d82a5075ffc41b7c269e196cb5f016e9e967bd5633697d7d7f8",
+    "logs/E1498/owned_auditor_qualification.json": "88c261d135daa992826914474cb59a513c978a6c7269094d8eec9493f1b58875",
+    "logs/E1498/owned_producer_qualification.json": "88c261d135daa992826914474cb59a513c978a6c7269094d8eec9493f1b58875",
+    "logs/E1498/pre_freeze_registration_before_checkpoint.json": "5a4a09e00c9488b65fcc68c2f62edc8e4ee8f34be78a1bb761e4d4d106332213",
+    "reports/E1375_STATIONARY_ONE_PAIR_CAPACITY_REPORT.md": "4aeee937d87c1ef147ffd1090e9543855a9389d0c8a2a29ce78b341891d539ef",
+    "reports/E1398_WORD_LENGTH_RETURN_REPORT.md": "b9b9b9e5b00831a307312bfd9a031381e601be012718ad6dbf96a90f8049daed",
+    "reports/E1399_CONDITIONAL_LENGTH_ORDER_REPORT.md": "315cc558086de82780aa95154163d57e8af56d2d2d971c0e18a713cd2652ab57",
+    "tools/E1377.py": "cf1645038729f3fce5630baaf5fa7375717a952a2119450962b8bb6ef84c3c21",
+    "tools/E1479.py": "d4ced29695e3417fcd22400d751313a79b147e4dfdde7c5d324bb72a0b25e4f4",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1482.py": "1f7a255e90042511cf75a55c4f8d5311ceab48de1c978c12d34c35ba68bd2234",
+    "tools/E1490.py": "0eff9b7143f9ed5f8b36a3aaf3a0674fe6e3ffcf3530ed6745577d6deae71668",
+    "tools/E1491.py": "95fdd32d69ced9f9495f1091c69d738575726011962ec0a45ad4748f8d018eae",
+    "tools/E1498.py": "cb1fffbef30d0138f5cc7c10b631ab067720df752c7e1b8d395cab81f3f76201",
+    "tools/E1498_math.py": "5b503a09e157b95765f7406e9bc6d1e2db2704e0ef14aed96d0b22fac12dc669"
+  },
+  "budgets": {
+    "BLAS_threads": 1,
+    "native_auditor_passes": 3,
+    "native_producer_passes": 3,
+    "output_cap": 67108864,
+    "progress_cap": 16777216,
+    "protected_access": 0,
+    "seconds_per_phase": 600,
+    "source_requests": 0
+  },
+  "checkpointing": "Before/after each fitting component, after each complete fold/cohort draw with cumulative group counts/hash, and full fold certificates. Any interrupted incomplete portion is unavailable, never backfilled.",
+  "cycle": 85,
+  "date": "2026-11-05",
+  "estimand": "Whole-tail WORD/LENGTH score ratio also conditions on identical full length law. NOVEL partial forecast still includes length inference; no length-supplied novelty claim.",
+  "execution_block": 4,
+  "scientific_checks": {
+    "complete_length_vector_law_equal": true,
+    "concave_fit_grid_and_certificate": true,
+    "detailed_balance": true,
+    "direct_sequential_prefixes": true,
+    "joint_pair_multi_and_boundary_measurements": true,
+    "normalized_word_transitions": true,
+    "pathwise_lengths_equal": true,
+    "reused_length_integration": true,
+    "stationary_word_marginals": true,
+    "whole_line_normalization": true
+  },
+  "selection_block": 3,
+  "source_history": "Same repeatedly used E1165/E1142 derived TRAIN hashes; preserved histories/manual prior E340/E346/E1118/E1371/E1374/E1375/E1398/E1399/E1479/E1483/E1486 review. No old native phase, rule/source/example/teacher-raw/protected body.",
+  "sources": {
+    "auditor": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+    },
+    "producer": {
+      "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+    }
+  },
+  "status": "REGISTERED_BEFORE_NATIVE"
+}

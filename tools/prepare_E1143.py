@@ -1,0 +1,8 @@
+"""Register frozen profile freegeneration, no originalmetadata/oldcohort reopening."""
+import json,hashlib
+from pathlib import Path
+from datetime import datetime,timezone
+R=Path(__file__).resolve().parents[1]
+ps=['experiments/20261031_CYCLE9_PROFILE_GENERATION_DECISION.md','experiments/E1143_PROFILE_JOINT_GENERATION_PROTOCOL.md','tools/prepare_E1143.py','results/E1122/manifest.json','results/E1124/manifest.json','results/E1128/manifest.json','results/E1126/manifest.json','results/E1141/manifest.json','results/E1142/manifest.json','data/metadata/E1142_exposure_log.json','data/metadata/E1131_qualification.json','data/metadata/E1142_qualification.json','src/statistics/word_budget_sampling.py','src/statistics/shared_word_extent.py','src/statistics/persistent_profiles.py','src/statistics/free_positional_adequacy.py','src/statistics/cross_line_collision.py','tools/E1131_sampling_oracle.py','tools/E1131_inputs.py','tools/E1126_collision_oracle.py','tools/E1141_io.py','tests/test_word_budget_sampling.py']
+with (R/'data/metadata/E1143_preregistration.json').open('x',encoding='utf-8') as f:json.dump(dict(utc=datetime.now(timezone.utc).isoformat(),before_fresh_draws=True,TRAIN_only=True,newfit=False,complete_free_generation=True,models=['GROUP_STYLE','IID_STYLE'],common_fresh_countvectors=True,actual_word_or_glyph_counts_not_given=True,metadata_reads_authorized=False,old_generated_cohort_body_reads_authorized=False,phase_seconds=900,audit_seconds=900,qualification_forecast_cap=750,output_cap_bytes=134217728,bindings={p:hashlib.sha256((R/p).read_bytes()).hexdigest() for p in ps}),f,indent=2);f.write('\n')
+print('E1143 registered before profilejointcohorts; no source/fit reopening')

@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "report_sha256": "65ae8011813f58f834314258bcdce6bd1cce9a0b034c586d29fc1dae7087547e",
+  "summary_numeric_cells": 24,
+  "case_transcripts_checked": 128,
+  "probability_records_checked": 128,
+  "rows": 24,
+  "zero_denominator_unassessable": true,
+  "failed_verification_preserved": true
+}

@@ -1,0 +1,34 @@
+{
+  "utc": "2026-10-16T17:10:04.109936+00:00",
+  "before_source_GETs": true,
+  "bindings": {
+    "experiments/E728_PINNED_RULE_SOURCE_PROTOCOL.md": "4312202c7f7606f873b37392065cf4f96d5768414a38ebf39c63b378d7ccdf29",
+    "tools/register_E728_sources.py": "4952b2317707a74cfce391100059fcfb7cdf8c7cb6bef18cd2665d0fb31411cd",
+    "tools/commit_E728_registration.py": "08cba9bd87f620dcc9abad8aee5d317492a4a1f70dc247861e3058b1e4db414f",
+    "reports/LR103_RULE_INVENTORY_READINESS_REPORT.md": "0c6f0ad352c138a955761b98e63c20a7309854fb698e20f2fb2aed2eedd9accc",
+    "results/LR103/report_artifact_manifest.json": "da54d4a364347403cf7ef2027365e5204a560113f2748d3abb21d3be43ccd369",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29"
+  },
+  "repository": "ambuda-org/vidyut",
+  "get_cap": 14,
+  "timeout_seconds": 45,
+  "phase_seconds": 600,
+  "required_paths": [
+    "README.md",
+    "Cargo.toml",
+    "vidyut-sandhi/README.md",
+    "vidyut-sandhi/Cargo.toml",
+    "vidyut-sandhi/src/generator.rs",
+    "vidyut-sandhi/src/sounds.rs",
+    "vidyut-sandhi/src/lib.rs",
+    "vidyut-sandhi/src/splitter.rs",
+    "vidyut-sandhi/src/errors.rs",
+    "vidyut-akshara/src/lib.rs"
+  ],
+  "optional_license_cap": 2,
+  "metadata_commit_cap": 1048576,
+  "metadata_tree_cap": 8388608,
+  "file_cap": 524288,
+  "output_byte_cap": 67108864
+}

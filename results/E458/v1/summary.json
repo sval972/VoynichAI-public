@@ -1,0 +1,12 @@
+{
+  "status": "pass_execution",
+  "P1": "SUPPORTED_NEW_PIXEL_AGREEMENT",
+  "P3": "SUPPORTED_CANDIDATE_BEATS_NOMINAL_BY10PCT",
+  "pixel_agreement_accepted": true,
+  "E456_primary_refusal_preserved": true,
+  "manual_views": 0,
+  "new_protected_class_transcription_values": 0,
+  "no_fitting_or_pose_mask_threshold_search": true,
+  "no_outline_transfer_or_unit_truth": true,
+  "body_seconds": 1.3021336000529118
+}

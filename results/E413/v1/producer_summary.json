@@ -1,0 +1,17 @@
+{
+  "status": "complete_pending_independent_audit",
+  "finite_cases": 1890,
+  "cap_controls": 10,
+  "sources": 2,
+  "native_queries": 12,
+  "predictions": {
+    "U1": "PENDING_AUDIT",
+    "U2": "PASS",
+    "U3": "PASS",
+    "U4": "PASS",
+    "U5": "PENDING_AUDIT"
+  },
+  "seconds": 0.1499766999622807,
+  "artifact_bytes": 492634,
+  "no_new_native_or_protected_values": true
+}

@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-02T06:49:57.205680+00:00",
+  "protocol": "experiments/E156_background_refusal_protocol_v1.md",
+  "sha256": "08ea210e02475f3bcdc8fc6e179cd8a89d55066c7df9673744bc3388c51e848f",
+  "inputs": {
+    "results/E155/report_artifact_manifest.json": "25c3b5b0897189c8fe91fd9a4ab0a2a418eb4dbdf3a2c89c869c34a68ddc606b",
+    "results/E153/v1/checkpoints/epoch_200.npz": "7892a5982bc2b39ce86ba2f89a583059130a36170b4cb6fa2c5a48054182eb19",
+    "results/E153/v1/final_outputs.jsonl": "3abb5fc2858934bca4f12039019874c5334506d0a64f404f65828ad1973dfae7"
+  },
+  "code": {
+    "src/imaging/background_controls.py": "64e54fb17f1895f901329a672d52523998c6b03997b7ea24ede2e2d1e54b0957",
+    "src/imaging/line_ctc_control.py": "29c58abc10529bd83312aa3bb0032c6b06fc73b1f4f47b5bad394219b0cbdec2",
+    "src/imaging/nonlinear_ctc.py": "45690d614e1f9b6535e58495fbf63706aadbedb7863261c50a852e9a57a02b24",
+    "src/imaging/nonlinear_scores.py": "e150e15ca6ce9b825c877a3a4d44269d18584c7385fedcc1aee3f9f780eeb9cd",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/ctc_prefix_beam.py": "ff5a8dd1f0a740ce0cd231e9f8146a0f341859e47cc35f3b97db6d15025d75b3",
+    "tools/run_background_refusal.py": "2fb5c91f616cbb9cf0449c6647484ecb98d4f85cea3af5515716f6599d38d14d"
+  },
+  "model_path": "results/E153/v1/checkpoints/epoch_200.npz",
+  "rasters": 64,
+  "outputs": 256,
+  "primary": "paired zero nonempty transcripts on all64backgrounds bothdecoders, full budget",
+  "CPU_cap_seconds": 180,
+  "exploratory": true,
+  "prior_unique_hash_checks": 9775
+}

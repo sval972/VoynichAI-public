@@ -1,0 +1,5 @@
+# E497 fixture edition v2 — explicit expectation correction
+
+Original registered test `test_injective_repeat` supplied encoded[0,0]and[0,1], dictionary{ab,aa}, but incorrectly expected no key. The globally injective key0→a,1→b reads exactlyaa/ab and is valid. The initial guarded qualification stopped at that assertion before case generation; original test, script, stderr and clean failed guard retained. This is a test-specification programming error, not storage damage or a negative research finding about the model.
+
+Keep solver, cases, limits, original registration and every original artifact unchanged. New test edition expects that exact unique valid key; add an explicit injective-negative case[0,1]with dictionary{aa}, which must refuse. New producer entrypoint selects v2fixture/outputdirectory; freeze this correction and failed-output hashes before running it. Mark outcome-informed correction, not original prospective correctness. Thirteen v2fixtures, original twelve remain a historical failed suite and must not be mistaken for the current executable verification suite. No natural/native data or semantic fitting change.

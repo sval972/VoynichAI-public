@@ -1,0 +1,156 @@
+{
+  "frozen_utc": "2026-10-14T12:09:06.133929+00:00",
+  "bindings": {
+    "experiments/E551_SELECTED_TRAIN_CATEGORY_LINEAGE_PROTOCOL.md": "a2c8ec6a269d389a39650a3fbe1c7fc645bc60898ac9ca48f38a66ea032c6570",
+    "src/corpus/selected_taxonomy_projection.py": "aaa5b20b7ca7f7fda7100279ac93c6bafc7fbb8ada5064d90e9d11afd5748fea",
+    "tests/test_selected_taxonomy_projection.py": "8f2612f71e0af42678835ddc895805b97eee1d3306f12383dd94f8e32d49d8bb",
+    "tools/register_E551_taxonomy.py": "8c008d52d7ac0080699a041487c51b1a3bc7bbf4e6f16c24cbad5d387ee6d31f",
+    "tools/run_E551_taxonomy.py": "d9907a638efd74014940c4af1a1d1930fa2e9b7ec1864f125e76f347a51b058d",
+    "tools/verify_E551_taxonomy.py": "f15837b29f47ec625abebb971fb37e00fc8c92a6fad8c91fa9cda7d3c8be10dd",
+    "tools/freeze_E551_taxonomy.py": "db01d7651ac5f9cc42059df7d822969fda5ae60f2fec7614771fe1a40ba963b9",
+    "src/corpus/copy_text_projection.py": "442a6c2d249d3dc2b4bf793bf863bc53f654a46c6358c8dadc3f10f226e019ba",
+    "src/corpus/copy_text_projection_v2.py": "9e66aa9420457420e72697fcf8c30bbcbb88b6b0447c98500c05a2f17af17602",
+    "results/E526/v1/schema_prefix_metadata.json": "504f2406928cb4fd1b704cd581025d33cc90b177805c8ecfb8b7e49c47d60763",
+    "results/E526/v1/safe_schema_prefix.sql": "938cc052273c2d35171c6322fc53fde2341ae67a2467f6ef5ddb20e198546e1d",
+    "data/raw/E526_annotation_package/project.tar.gz": "1e79c1ebcce4aa18a8fa5ad83743e9204eb1b08ea52627264bc08bf036485ba4",
+    "results/E528/v1/TRAIN_raw_geometry_projection.json": "35753f33d2d26a76270a5caa45e3fe65a1000049df9c447b6f61e8544e1d43d4",
+    "data/metadata/E550_physical_observations.json": "fdb7210c1f5b0da36c1ea49cf3c5535027693620caa67eddfd60b477d7d95b16",
+    "data/metadata/E550_observation_freeze.json": "886ceb6a5a021edb8101733595fa99f826a169a19e3d3db8cf8434d9a62b44d5",
+    "results/E550/retention_validation.json": "a93192faf541e52faec99caa96e44230e083f012b0e202e24579e156758f9ac1",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e"
+  },
+  "before_selected_taxonomy_field_reads": true,
+  "annotations": [
+    {
+      "id": "1421",
+      "image_id": "210",
+      "graph_id": "1406",
+      "source_line_ordinal": 8074
+    },
+    {
+      "id": "1422",
+      "image_id": "210",
+      "graph_id": "1407",
+      "source_line_ordinal": 8075
+    },
+    {
+      "id": "1423",
+      "image_id": "210",
+      "graph_id": "1408",
+      "source_line_ordinal": 8076
+    },
+    {
+      "id": "1424",
+      "image_id": "210",
+      "graph_id": "1409",
+      "source_line_ordinal": 8077
+    },
+    {
+      "id": "1425",
+      "image_id": "210",
+      "graph_id": "1410",
+      "source_line_ordinal": 8078
+    },
+    {
+      "id": "1426",
+      "image_id": "210",
+      "graph_id": "1411",
+      "source_line_ordinal": 8079
+    },
+    {
+      "id": "1427",
+      "image_id": "210",
+      "graph_id": "1412",
+      "source_line_ordinal": 8080
+    },
+    {
+      "id": "1428",
+      "image_id": "210",
+      "graph_id": "1413",
+      "source_line_ordinal": 8081
+    },
+    {
+      "id": "1429",
+      "image_id": "210",
+      "graph_id": "1414",
+      "source_line_ordinal": 8082
+    },
+    {
+      "id": "1430",
+      "image_id": "210",
+      "graph_id": "1415",
+      "source_line_ordinal": 8083
+    },
+    {
+      "id": "1431",
+      "image_id": "210",
+      "graph_id": "1416",
+      "source_line_ordinal": 8084
+    },
+    {
+      "id": "1432",
+      "image_id": "210",
+      "graph_id": "1417",
+      "source_line_ordinal": 8085
+    },
+    {
+      "id": "1601",
+      "image_id": "210",
+      "graph_id": "1585",
+      "source_line_ordinal": 8256
+    },
+    {
+      "id": "1602",
+      "image_id": "210",
+      "graph_id": "1586",
+      "source_line_ordinal": 8257
+    },
+    {
+      "id": "1603",
+      "image_id": "210",
+      "graph_id": "1587",
+      "source_line_ordinal": 8258
+    }
+  ],
+  "stages": [
+    {
+      "table": "digipal_graph",
+      "columns": [
+        "id",
+        "idiograph_id"
+      ],
+      "foreign": "idiograph_id"
+    },
+    {
+      "table": "digipal_idiograph",
+      "columns": [
+        "id",
+        "allograph_id"
+      ],
+      "foreign": "allograph_id"
+    },
+    {
+      "table": "digipal_allograph",
+      "columns": [
+        "id",
+        "name",
+        "character_id"
+      ],
+      "foreign": "character_id"
+    },
+    {
+      "table": "digipal_character",
+      "columns": [
+        "id",
+        "name"
+      ],
+      "foreign": null
+    }
+  ],
+  "archive_path": "data/raw/E526_annotation_package/project.tar.gz",
+  "SQL_member": "digipal_project/archetype.sql",
+  "fixtures": 12,
+  "maximum_seconds": 120,
+  "original_TRAIN_group": "f1",
+  "new_manual_views": 0
+}

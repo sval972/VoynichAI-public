@@ -1,0 +1,13 @@
+{
+  "predictions": {
+    "A_pooled_token_right_TV_lower": true,
+    "A_role_matched_right_TV_lower_with_support": false,
+    "A_expanded_counterpart_hits_greater": true
+  },
+  "joint_descriptive_pass": false,
+  "views": 2,
+  "original_reference_rows": 19933,
+  "TRAIN_only": true,
+  "witnesses_not_independent": true,
+  "no_representation_or_sound_or_translation_adoption": true
+}

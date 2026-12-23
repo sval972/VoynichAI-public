@@ -1,0 +1,9 @@
+# E138: Fixed distance-separation and abstention audit
+
+Synthetic-only additive analysis of already exposed E136/E137 controls. Register scoring code and exact threshold rule before computing aggregate extrema; no model/feature/gate changes and no new manuscript text/images. For each centered representation (old independent-axis and E137aspect-preserving), compute nearest-template squared distance for all360known controls, five constructed unknowns and six blanks, retaining the original Otsu foreground gate.
+
+Set tau to the largest nearest distance among correctly recognized known controls. Primary readiness prediction: this single cutoff retains all360known shapes with correct labels and rejects all11unknown/blank examples (constant blanks may reject through the old gate). Acceptance requires old gate pass, a unique nearest class and distance<=tau. Preserve exact ties, all scores and minimum/maximum support. If known and unsupported scores overlap, explicitly certify the separation failure. No tuning tau per class, choosing a subset or deleting hard controls.
+
+Also report the exact threshold-existence question: with correctly recognized known support, does any closed acceptance threshold satisfy maxKnown < minUnsupportedPassedGate? Equality is not separable under <=. This is a deterministic finite-control result, not a statistical error bound. Reuse is adaptive and controls hand-designed; no manuscript model approval follows even if this finite set passes.
+
+Compute aspect features for six blanks under the already frozen E137normalization; old distances reuse immutable E136scores. Meaningful fixtures cover equality, zero-distance collisions, gate rejection, tied scores and all-known retention. Verify independent extrema/decisions/summary and prior hashes. Short CPU run; next must use a fresh known-answer nuisance/unknown-family challenge before any manuscript application, preserving all previous false positives.

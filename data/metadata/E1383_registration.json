@@ -1,0 +1,23 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1173_proposed_sources.json": "48442116016a2a6b0a8b71d93d32bccea1ee74fb5a294129cdfaf12a17fd6f6b",
+    "data/metadata/E1382_exposure_and_closure.json": "e00f12b6cd8f86207b047edb2c1c8d576ee726c0d0d8300d15c613b6597edbfe",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1382_NOVEL_SUBSTITUTION_PAIR_CONCENTRATION_PROTOCOL.md": "b3e3279a1f67488fde871eee6729c84b5c914db1f7a743d42171566130f1874e",
+    "experiments/E1383_PAIRED_RECOMBINATION_PROTOCOL.md": "0472c8acf76b0539de2f9a01c21ee7a977398e3eec3c122c40a1a1b8c7969cda",
+    "tools/E1367.py": "c28c1e86521e5f5ee298d6ccc9442aecb92c2c2ed05dfe45ad4ba29185e7e0ae",
+    "tools/E1369.py": "c703755c2e7a8274142dda20c63fcf380e01f8e5026b577893c325a255b097f6",
+    "tools/E1382.py": "f5e32fed017cb11415cc138684cee52a996022b6a92e5135d7135a660cfb572f",
+    "tools/E1383.py": "fd3bd168f44885730ca956efae36d0662e5e21a77f0387a968fbad37bfb7aba5"
+  },
+  "lane": "paired TRAIN recombination",
+  "passes_per_phase": 2,
+  "protected_access": false,
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "study": "E1383",
+  "wall_seconds_per_phase": 90
+}

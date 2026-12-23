@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-23T09:57:28.833773+00:00",
+  "before_implementation_or_source": true,
+  "primary_forecast": true,
+  "semantic_observers": 1,
+  "source_status": "UNVERIFIED_NAMED_MODERN_STANDARD_DOCUMENT_CANDIDATE",
+  "source_defined_unit_composition_and_meaning_contract_unassessed": true,
+  "no_historical_or_native_relationship_claim": true,
+  "bindings": {
+    "experiments/E1083_BLISSYMBOLICS_RULE_DOCUMENT_LOCATOR_PROTOCOL.md": "3781491bc151ef000ed663b43efa4feaf88e27f62d3776ff23e65bc343306ed9",
+    "tools/register_E1083_OP.py": "beee78069c2d907ec82e9e8cc7355bc460c0f748c22f1e87b852fa110c960cec",
+    "tools/prepare_E1083_history_OP.py": "65e171c095aeae30cd2ce4d12f7f93496d69f4fe53aadba0770384449cd9aa2d",
+    "data/metadata/E1083_prior_source_review.json": "10405a51ebb980703571fb835ba673af8f5f6d49f02f932525b0b5b684829e8c",
+    "data/metadata/E1083_proposed_provider_history.json": "39aa4edfec2f76e6ad62786148c552c422b741f67ccac601ded1062ef6ff6343",
+    "data/metadata/E1083_input_spec.json": "e67aa77c8fcc49a03326a9f69b497ad9f966314f5ea9889d64e71b6d111aaca5",
+    "reports/RESEARCH_DECISION_AFTER_E1082.md": "02e6369f0766e9527a47876fc9dde67e04a5f43d12bd6d5e7297517c0addb45c",
+    "reports/E1082_SEGAR_FIRST_PAIR_FIXED_UNITS_REPORT.md": "c2d1435b9f831e5a19ed45e71429061510c7179f250fd44b66e8b23243a0597e",
+    "results/E1082/report_artifact_manifest.json": "cd54c29cf9f3aba0eb7e20c6d73cba6a1406b9620821a511e3f2e7dd85361d1b",
+    "data/metadata/E1074_process_partial.json": "c418140869155cf0f2b177556b9680cb700037cad42e81d8623e9a817d90447c",
+    "tools/E1074_partial_preservation.py": "687164c900373cc66363dd1603cb954eacd9538809886d213d93245cc65991d8"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-15T20:16:57.101112+00:00",
+  "bindings": {
+    "experiments/E681_UM_MLAUT_LABEL_PAINT_STATE_PROTOCOL.md": "b2133ff0eb80379566c38b842ead0457bdec0852cc647fe7e9d9a353d1e15fb1",
+    "tools/register_E681_paint_state.py": "cb5118af304af4474978f452028c3f0c4d3d4d39a4ed3e85104e28d45e910d49",
+    "data/raw/authentic_ciphers/LR080_delivery_v2/paper_2011/hop_0.body": "5ec2ac44f61841278fcf2ec05a04c089e4716425846fa5c0aeb71180651eea7a",
+    "results/E676/v1/ASSOCIATION_V2/all_table_cells.jsonl.gz": "b5d49eefa6d2b05df4579b30d37daec799a4a8acf78889c9426f69d9dbf47b6d",
+    "results/E676/v1/FRAMING_V4/all_page_located_operations.jsonl.gz": "302744da2e4ac457720393e77866c5337082367b6806b3fc5ac5d6666ea5125d",
+    "results/E676/v1/VISUAL_CROSSCHECK/visual_consultation.json": "28b5c5f86312803bbea20b4a29daca1d5e633963afc4b103060fd959226df4a0",
+    "results/E680/report_artifact_manifest.json": "cbee48d3447372ec6762a7904ce0d97df724c72608b3e4766c1a41fb4f0f20fa"
+  },
+  "before_paint_state_reader_or_source_trace": true,
+  "pdf_pages": [
+    7
+  ],
+  "bounding_font_objects": [
+    [
+      20,
+      0
+    ]
+  ],
+  "qualification_cases": 2048,
+  "seed": 681,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 33554432,
+  "stop_marker": "cache/E681_STOP_AFTER_CURRENT_PAGE",
+  "no_source_answers_or_new_images": true
+}

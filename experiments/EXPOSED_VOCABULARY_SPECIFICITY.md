@@ -1,0 +1,13 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# Can apparent exact matches survive wrong letters or boundaries?
+
+Use only the 72 reference segments and eight full-offer grade suffixes of the [capacity check](EXPOSED_REFERENCE_WORD_CAPACITY.md), frozen at c3cd1a6fad. Verify prior pins, edition and segment round trips, categories, reference totals and every original suffix and pooled count before computing. No new vocabulary, private forecast, or source allocation. The previously released [spacing control](../reports/PRACTICE_SPACE_WRONG_KEYS.md) tested break scores rather than this criterion.
+
+A match is a distinct, complete type of at least four normalized letters, delimited by two interior whitespace gaps. Every intervening gap must be a known nonbreak under the unchanged space adapter. An apparent corroboration requires exact membership in the author's own reference vocabulary and absence from the other. Keep the vocabularies fixed. Pass a suffix on two such types and the author on at least three of four suffixes. Run two separate exhaustive controls per author.
+
+1. Hold all true word spans fixed. Apply each of the 325 transpositions on a–z uniformly to all four gold suffixes, without retokenization. Count affected positions out of all 576, including edges. Report the subset with at least 40 changed positions. Independently verify the fixed-span matches by inversely exchanging the vocabulary. For each trial pool distinct matching types over the four suffixes, count how many changed from their true spelling at the same span and sum these counts across trials. Also give counts for just passing trials and per suffix. A repeated type counts once per trial for the pooled calculation. Trial sums can repeat types across trials.
+2. Hold all letters fixed. For each common offset 1 through 142 rotate each suffix's entire 143-slot gap vector right by that offset, including uncertainty. Do not wrap, join or rotate text. Apply the original eligibility to these displaced labels. Verify rotation indices and the independent word scans.
+
+Report the distribution of qualifying suffix counts and pass fractions separately for each author and arm. Any passing material exchange or nonzero rotation defeats reliable identification by this cutoff in that comparison. Zero material opportunities gives no support. Even a clean result warrants at most a fresh calibration. These are finite, dependent perturbations of eight exposed cases with the reference choice supplied. No threshold selection, combined probability, claims of meaning or changes to prior studies.
+

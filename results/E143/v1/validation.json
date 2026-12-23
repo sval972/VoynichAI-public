@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T05:28:21.451485+00:00",
+  "verifier_sha256": "12e78e7b04e7ba3ec543e84f37fefc10395bf4855bcbea10480dd12a42a5b668",
+  "fixture_tests": 22,
+  "exact_line_exports": 65,
+  "eligible": 42,
+  "whole_line_exclusions": 23,
+  "fit_lines": 19,
+  "development_lines": 23,
+  "cross_group_mask_pixels": 0,
+  "all_65_source_supports_checked": true,
+  "prior_unique_hash_checks": 9285,
+  "historically_pristine_evaluation": false,
+  "glyph_truth_certified": false
+}

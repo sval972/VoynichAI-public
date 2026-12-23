@@ -1,0 +1,23 @@
+{
+  "gates": {
+    "all_zero_exact": true,
+    "all_literal_truth_supported": true,
+    "all_supplied_lengths_respected": true,
+    "unrestricted_matching_natural_one_percent_each": true,
+    "all_eight_supplied_length_matching_natural_exact": true,
+    "supplied_length_matching_errors_no_worse_each": true,
+    "supplied_length_matching_exact_count_no_worse_each": true
+  },
+  "joint_broader_known_key_gate": true,
+  "cases": 32,
+  "outputs": 128,
+  "natural_messages": 8,
+  "shuffled_messages": 8,
+  "distinct_groups_each": 4,
+  "sourceworks_each": 1,
+  "adaptive_previously_exposed_development": true,
+  "known_key": true,
+  "supplied_length_only_labelled_arm": true,
+  "no_hidden_key_or_language_identity_or_native_claim": true,
+  "seconds": 68.56126139999833
+}

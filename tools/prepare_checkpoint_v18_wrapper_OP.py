@@ -1,0 +1,3 @@
+from pathlib import Path
+import ast
+R=Path(__file__).resolve().parents[1];source=R/'tools/checkpoint_next_closed_scope_OP_v4.py';s=source.read_text('utf8').replace('checkpoint_selected_scopes_target1_v17_stream','checkpoint_selected_scopes_target1_v18_stream').replace("s=old.decode().replace('helper v14 keeps','helper v17 keeps',1)","s=old.decode().replace('helper v14 keeps','helper v18 keeps',1).replace('helper v17 keeps','helper v18 keeps',1)");assert s!=source.read_text('utf8');ast.parse(s);(R/'tools/checkpoint_next_closed_scope_OP_v5.py').open('x',encoding='utf8').write(s);print('Checkpoint v18 wrapper prepared; earlier cores/wrappers unchanged, E960 missing originals protected.')

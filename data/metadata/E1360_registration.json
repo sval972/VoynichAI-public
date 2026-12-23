@@ -1,0 +1,35 @@
+{
+  "bindings": {
+    "data/metadata/E1358_exposure_and_closure.json": "188b82a0b3822f6420534a2665a365a1b43283b837b952b746904fc858c3c589",
+    "experiments/E1360_SHARED_COUNT_GIVEN_LENGTH_PROTOCOL.md": "54769b26cf25b8663333a0b2ca4d2044e87bb1efd82fc347e4a0fbbd0b2d4128",
+    "results/E1128/production_output_freeze.json": "f41baaea53cbe90d31dc1577822d0377dc308b65126f3ace3e8e60e0c740ef75",
+    "results/E1129/production_output_freeze.json": "4e7ae9ea25217d5b570b054adc1fb40bcf5b60fb28b80fe3cc5569049dae9671",
+    "src/statistics/count_hidden.py": "a0175eaa4541f9fe7da8d82b7b103e0e4f96560dfe95ea3260b99d6a1bd10a76",
+    "src/statistics/shared_word_extent.py": "a9937de822a3cde717a8b7c1542b55fe2444586f81d85e64d0646bd8e57d7df8",
+    "tools/E1180_oracle.py": "d439586e326503210275c48aa84912cda5587c71d84a040770a215be84b16843",
+    "tools/E1358.py": "fe28631245f6ceeae008fff90daf226082e584adc41b0107d452c730238e9222",
+    "tools/E1359.py": "342f94f04039fb86140a491b94f431e9a61df161855c6c72cb454d3463d9874a",
+    "tools/E1360.py": "3e6b9140ecf2e0721be2624eb7f27739f69c4f2273ae56c9dd3590159e55c8df"
+  },
+  "lane": "adaptive derived TRAIN conditional dependence",
+  "passes_per_phase": 13,
+  "protected_access": false,
+  "sources": {
+    "results/E1128/v1/IT_EVA/fit_fold0.json": "85d1b04d2235249651392d80a72a5f16096a634d0cd8f7edbb23efe3247144ff",
+    "results/E1128/v1/IT_EVA/fit_fold1.json": "3a7df6ec9bfc5e76457992475100ad143095abadac99297a9f3b896861b0c2e6",
+    "results/E1128/v1/IT_EVA/fit_fold2.json": "8d5a7677bf3be10756c6af5e598cfa00d51ef3056b63dd6f22a46cadd67ab96d",
+    "results/E1128/v1/IT_EVA/fit_fold3.json": "d3d3a11795cb1dccc421d184fa4fdf49d64ea82c016c96aeb566b0e3cac17202",
+    "results/E1128/v1/IT_EVA/fit_fold4.json": "b2601967de7f4cadb1805534310821ddc0f3f81c2f9af6e0b011aa3093b8b53f",
+    "results/E1128/v1/ZL_EVA/fit_fold0.json": "5ae10ad3fde02bba683070c601364e07ec5b06d3dcf6afa540fcd55fe6db40c1",
+    "results/E1128/v1/ZL_EVA/fit_fold1.json": "fb41a21ad62bf8f31826799ff6f0f2a2a0f241aa4d27c4b2e76e3ad5b02fd68d",
+    "results/E1128/v1/ZL_EVA/fit_fold2.json": "6ce35c0c978cb1709aac8e0a260078a50b527f97eb4ff126b22c5b2779427987",
+    "results/E1128/v1/ZL_EVA/fit_fold3.json": "f4b35b2f47fa1ffce961ed8de1357221876bcf786186c0bf00646592b6b1b604",
+    "results/E1128/v1/ZL_EVA/fit_fold4.json": "eabbb1e24416752107b29db104db123e4f812dea18b1feed6097da88ba92890d",
+    "results/E1129/v1/IT_EVA/summary.json": "4f1dfa30baced068a2fc59f1ef28f9ac42615d087a38c5abf3673e9ca6686e79",
+    "results/E1129/v1/ZL_EVA/summary.json": "73520c6d55d34355b25dbf1b58c75bb6973eff1b3636060c363d01b8028d067c",
+    "results/E1358/auditor.json.gz": "03cce3c8d1374fbb2ee557aa071ad554c347a0b45197edce1a67e3e26598d746",
+    "results/E1358/producer.json.gz": "3381fa8f3831e9c1473c99b7b9dedaa4757f9cad2d2fc9bbc19abd87f2ae9b73"
+  },
+  "study": "E1360",
+  "wall_seconds_per_phase": 60
+}

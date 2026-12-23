@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "a8f89d51ad003ad3d7656e194f9d2fbacae7f8e261c2d61a362be102414ebf23",
+  "report_writer_sha256": "a3411101ea56b1428b8922a2cee23a7309039c6624735d01c20136e2ada24909",
+  "table_rows": 24,
+  "numeric_cells_verified": 136,
+  "all_four_arms_all_six_roles": true
+}

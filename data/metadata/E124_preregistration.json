@@ -1,0 +1,99 @@
+{
+  "frozen_utc": "2026-10-02T03:10:13.698159+00:00",
+  "protocol": "experiments/E124_image_readiness_protocol_v1.md",
+  "sha256": "a1ae959dcfbd5457bd52a8177436a2bea5e902ea7176a8e0754278dae86b4d62",
+  "inputs": {
+    "data/metadata/yale_canvases.json": "502adcf4c277b8269c779166290a34baf1376866f57e15165c08377aa3c518f5",
+    "data/raw/metadata/yale_2002046_manifest.json": "317d58fd9ea90392a83d9858a91eada3d0b41416a3c835857dc0154bd123a309",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "results/E123/v1/targets.json": "bda9b2eedb14476fd631dd37b6dc7572a2fe37ae5d60f477c91dca455df7164c",
+    "results/E123/report_artifact_manifest.json": "ff2fe5314ddbdbf210bc6b43e158d53b3bee594cb8e7263f91f5d49850530e7c"
+  },
+  "selected": [
+    {
+      "page": "f15v",
+      "canvas": {
+        "index": 29,
+        "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006103",
+        "label": {
+          "none": [
+            "15v"
+          ]
+        },
+        "width": 2835,
+        "height": 3776,
+        "images": [
+          {
+            "id": "https://collections.library.yale.edu/iiif/2/1006103/full/full/0/default.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "height": 3776,
+            "width": 2835,
+            "service": [
+              {
+                "@id": "https://collections.library.yale.edu/iiif/2/1006103",
+                "@type": "ImageService2",
+                "profile": "http://iiif.io/api/image/2/level2.json"
+              }
+            ]
+          }
+        ]
+      },
+      "split": "train"
+    },
+    {
+      "page": "f16r",
+      "canvas": {
+        "index": 30,
+        "canvas_id": "https://collections.library.yale.edu/manifests/oid/2002046/canvas/1006104",
+        "label": {
+          "none": [
+            "16r"
+          ]
+        },
+        "width": 2658,
+        "height": 3758,
+        "images": [
+          {
+            "id": "https://collections.library.yale.edu/iiif/2/1006104/full/full/0/default.jpg",
+            "type": "Image",
+            "format": "image/jpeg",
+            "height": 3758,
+            "width": 2658,
+            "service": [
+              {
+                "@id": "https://collections.library.yale.edu/iiif/2/1006104",
+                "@type": "ImageService2",
+                "profile": "http://iiif.io/api/image/2/level2.json"
+              }
+            ]
+          }
+        ]
+      },
+      "split": "train"
+    }
+  ],
+  "bounds": {
+    "images": 2,
+    "per_image_bytes": 20971520,
+    "whole_pages": 2,
+    "crops": 6
+  },
+  "prediction": "All3 fixed words localized; broad repeat/different-ending shapes compatible with E123.",
+  "provider": {
+    "label": {
+      "en": [
+        "Provider"
+      ]
+    },
+    "value": {
+      "en": [
+        "Yale University Library"
+      ]
+    }
+  },
+  "rights": null,
+  "prior_unique_hash_checks": 7385,
+  "main_holdout_used": false,
+  "new_pixels_viewed": false
+}

@@ -1,0 +1,3080 @@
+{
+  "utc": "2026-10-23T05:37:55.514828+00:00",
+  "P0": "PASS_SCOPED_PROVENANCE",
+  "status": "UNIQUE_LABEL_EXPLICIT_IMAGE_POINTER",
+  "primary": true,
+  "projection": {
+    "status": "UNIQUE_LABEL_EXPLICIT_IMAGE_POINTER",
+    "primary": true,
+    "summary": {
+      "target_folio": "3r",
+      "canvas_count": 177,
+      "all_canvas_labels_present": true,
+      "matching_canvas_count": 1,
+      "selected": {
+        "canvas": {
+          "index": 16,
+          "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000011/canvas/c/17",
+          "label": {
+            "en": [
+              "f.3r"
+            ]
+          },
+          "label_present": true,
+          "width": 4469,
+          "width_present": true,
+          "height": 5567,
+          "height_present": true
+        },
+        "matching_labels": [
+          {
+            "path": [
+              "en",
+              0
+            ],
+            "span": [
+              0,
+              4
+            ],
+            "literal": "f.3r"
+          }
+        ],
+        "annotation_page_count": 1,
+        "annotation_count": 1,
+        "annotation_page_id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000011/canvas/c/17/page",
+        "annotation_page_id_present": true,
+        "annotation_id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000011/canvas/c/17/page/image",
+        "annotation_id_present": true,
+        "annotation_type": "Annotation",
+        "motivation": "painting",
+        "target": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000011/canvas/c/17",
+        "image_body_id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000011/full/823,1024/0/default.jpg",
+        "image_body_type": "Image",
+        "image_body_format": "image/jpeg",
+        "image_body_width": 823,
+        "image_body_width_present": true,
+        "image_body_height": 1024,
+        "image_body_height_present": true
+      },
+      "root_rights": "Public Domain in most countries, other than the UK.",
+      "root_rights_present": true
+    },
+    "canvas_label_ledger": [
+      {
+        "index": 0,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000001/canvas/c/1",
+        "label": {
+          "en": [
+            "front"
+          ]
+        },
+        "label_present": true,
+        "width": 5128,
+        "width_present": true,
+        "height": 6075,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 1,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000002/canvas/c/2",
+        "label": {
+          "en": [
+            "front-i"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 2,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000003/canvas/c/3",
+        "label": {
+          "en": [
+            "fs.ir"
+          ]
+        },
+        "label_present": true,
+        "width": 4562,
+        "width_present": true,
+        "height": 5401,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 3,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000004/canvas/c/4",
+        "label": {
+          "en": [
+            "fs.iv"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 4,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000005/canvas/c/5",
+        "label": {
+          "en": [
+            "fs.iir"
+          ]
+        },
+        "label_present": true,
+        "width": 4392,
+        "width_present": true,
+        "height": 5448,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 5,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000006/canvas/c/6",
+        "label": {
+          "en": [
+            "fs.iiv"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 6,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000007/canvas/c/7",
+        "label": {
+          "en": [
+            "fs.iiir"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 7,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000008/canvas/c/8",
+        "label": {
+          "en": [
+            "fs.iiiv"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 8,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000009/canvas/c/9",
+        "label": {
+          "en": [
+            "fs.ivr"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 9,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00000a/canvas/c/10",
+        "label": {
+          "en": [
+            "fs.ivv"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 10,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00000b/canvas/c/11",
+        "label": {
+          "en": [
+            "fs.vr"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 11,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00000c/canvas/c/12",
+        "label": {
+          "en": [
+            "fs.vv"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 12,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00000d/canvas/c/13",
+        "label": {
+          "en": [
+            "f.1r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 13,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00000e/canvas/c/14",
+        "label": {
+          "en": [
+            "f.1v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 14,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00000f/canvas/c/15",
+        "label": {
+          "en": [
+            "f.2r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 15,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000010/canvas/c/16",
+        "label": {
+          "en": [
+            "f.2v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 16,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000011/canvas/c/17",
+        "label": {
+          "en": [
+            "f.3r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": [
+          {
+            "path": [
+              "en",
+              0
+            ],
+            "span": [
+              0,
+              4
+            ],
+            "literal": "f.3r"
+          }
+        ]
+      },
+      {
+        "index": 17,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000012/canvas/c/18",
+        "label": {
+          "en": [
+            "f.3v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 18,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000013/canvas/c/19",
+        "label": {
+          "en": [
+            "f.4r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 19,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000014/canvas/c/20",
+        "label": {
+          "en": [
+            "f.4v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 20,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000015/canvas/c/21",
+        "label": {
+          "en": [
+            "f.5r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 21,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000016/canvas/c/22",
+        "label": {
+          "en": [
+            "f.5v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 22,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000017/canvas/c/23",
+        "label": {
+          "en": [
+            "f.6r"
+          ]
+        },
+        "label_present": true,
+        "width": 4489,
+        "width_present": true,
+        "height": 5634,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 23,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000018/canvas/c/24",
+        "label": {
+          "en": [
+            "f.6v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 24,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000019/canvas/c/25",
+        "label": {
+          "en": [
+            "f.7r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 25,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00001a/canvas/c/26",
+        "label": {
+          "en": [
+            "f.7v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 26,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00001b/canvas/c/27",
+        "label": {
+          "en": [
+            "f.8r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 27,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00001c/canvas/c/28",
+        "label": {
+          "en": [
+            "f.8v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 28,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00001d/canvas/c/29",
+        "label": {
+          "en": [
+            "f.9r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 29,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00001e/canvas/c/30",
+        "label": {
+          "en": [
+            "f.9v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 30,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00001f/canvas/c/31",
+        "label": {
+          "en": [
+            "f.10r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 31,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000020/canvas/c/32",
+        "label": {
+          "en": [
+            "f.10v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 32,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000021/canvas/c/33",
+        "label": {
+          "en": [
+            "f.11r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 33,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000022/canvas/c/34",
+        "label": {
+          "en": [
+            "f.11v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 34,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000023/canvas/c/35",
+        "label": {
+          "en": [
+            "f.12r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 35,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000024/canvas/c/36",
+        "label": {
+          "en": [
+            "f.12v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 36,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000025/canvas/c/37",
+        "label": {
+          "en": [
+            "f.13r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 37,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000026/canvas/c/38",
+        "label": {
+          "en": [
+            "f.13v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 38,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000027/canvas/c/39",
+        "label": {
+          "en": [
+            "f.14r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 39,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000028/canvas/c/40",
+        "label": {
+          "en": [
+            "f.14v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 40,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000029/canvas/c/41",
+        "label": {
+          "en": [
+            "f.15r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 41,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00002a/canvas/c/42",
+        "label": {
+          "en": [
+            "f.15v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 42,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00002b/canvas/c/43",
+        "label": {
+          "en": [
+            "f.16r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 43,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00002c/canvas/c/44",
+        "label": {
+          "en": [
+            "f.16v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 44,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00002d/canvas/c/45",
+        "label": {
+          "en": [
+            "f.17r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 45,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00002e/canvas/c/46",
+        "label": {
+          "en": [
+            "f.17v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 46,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00002f/canvas/c/47",
+        "label": {
+          "en": [
+            "f.18r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 47,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000030/canvas/c/48",
+        "label": {
+          "en": [
+            "f.18v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 48,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000031/canvas/c/49",
+        "label": {
+          "en": [
+            "f.19r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 49,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000032/canvas/c/50",
+        "label": {
+          "en": [
+            "f.19v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 50,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000033/canvas/c/51",
+        "label": {
+          "en": [
+            "f.20r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 51,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000034/canvas/c/52",
+        "label": {
+          "en": [
+            "f.20v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 52,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000035/canvas/c/53",
+        "label": {
+          "en": [
+            "f.21r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 53,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000036/canvas/c/54",
+        "label": {
+          "en": [
+            "f.21v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 54,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000037/canvas/c/55",
+        "label": {
+          "en": [
+            "f.22r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 55,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000038/canvas/c/56",
+        "label": {
+          "en": [
+            "f.22v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 56,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000039/canvas/c/57",
+        "label": {
+          "en": [
+            "f.23r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 57,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00003a/canvas/c/58",
+        "label": {
+          "en": [
+            "f.23v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 58,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00003b/canvas/c/59",
+        "label": {
+          "en": [
+            "f.24r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 59,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00003c/canvas/c/60",
+        "label": {
+          "en": [
+            "f.24v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 60,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00003d/canvas/c/61",
+        "label": {
+          "en": [
+            "f.25r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 61,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00003e/canvas/c/62",
+        "label": {
+          "en": [
+            "f.25v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 62,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00003f/canvas/c/63",
+        "label": {
+          "en": [
+            "f.26r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 63,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000040/canvas/c/64",
+        "label": {
+          "en": [
+            "f.26v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 64,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000041/canvas/c/65",
+        "label": {
+          "en": [
+            "f.27r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 65,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000042/canvas/c/66",
+        "label": {
+          "en": [
+            "f.27v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 66,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000043/canvas/c/67",
+        "label": {
+          "en": [
+            "f.28r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 67,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000044/canvas/c/68",
+        "label": {
+          "en": [
+            "f.28v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 68,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000045/canvas/c/69",
+        "label": {
+          "en": [
+            "f.29r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 69,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000046/canvas/c/70",
+        "label": {
+          "en": [
+            "f.29v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 70,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000047/canvas/c/71",
+        "label": {
+          "en": [
+            "f.30r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 71,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000048/canvas/c/72",
+        "label": {
+          "en": [
+            "f.30v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 72,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000049/canvas/c/73",
+        "label": {
+          "en": [
+            "f.31r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 73,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00004a/canvas/c/74",
+        "label": {
+          "en": [
+            "f.31v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 74,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00004b/canvas/c/75",
+        "label": {
+          "en": [
+            "f.32r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 75,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00004c/canvas/c/76",
+        "label": {
+          "en": [
+            "f.32v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 76,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00004d/canvas/c/77",
+        "label": {
+          "en": [
+            "f.33r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 77,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00004e/canvas/c/78",
+        "label": {
+          "en": [
+            "f.33v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 78,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00004f/canvas/c/79",
+        "label": {
+          "en": [
+            "f.34r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 79,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000050/canvas/c/80",
+        "label": {
+          "en": [
+            "f.34v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 80,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000051/canvas/c/81",
+        "label": {
+          "en": [
+            "f.35r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 81,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000052/canvas/c/82",
+        "label": {
+          "en": [
+            "f.35v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 82,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000053/canvas/c/83",
+        "label": {
+          "en": [
+            "f.36r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 83,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000054/canvas/c/84",
+        "label": {
+          "en": [
+            "f.36v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 84,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000055/canvas/c/85",
+        "label": {
+          "en": [
+            "f.37r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 85,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000056/canvas/c/86",
+        "label": {
+          "en": [
+            "f.37v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 86,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000057/canvas/c/87",
+        "label": {
+          "en": [
+            "f.38r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 87,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000058/canvas/c/88",
+        "label": {
+          "en": [
+            "f.38v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 88,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000059/canvas/c/89",
+        "label": {
+          "en": [
+            "f.39r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 89,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00005a/canvas/c/90",
+        "label": {
+          "en": [
+            "f.39v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 90,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00005b/canvas/c/91",
+        "label": {
+          "en": [
+            "f.40r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 91,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00005c/canvas/c/92",
+        "label": {
+          "en": [
+            "f.40v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 92,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00005d/canvas/c/93",
+        "label": {
+          "en": [
+            "f.41r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 93,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00005e/canvas/c/94",
+        "label": {
+          "en": [
+            "f.41v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 94,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00005f/canvas/c/95",
+        "label": {
+          "en": [
+            "f.42r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 95,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000060/canvas/c/96",
+        "label": {
+          "en": [
+            "f.42v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 96,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000061/canvas/c/97",
+        "label": {
+          "en": [
+            "f.43r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 97,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000062/canvas/c/98",
+        "label": {
+          "en": [
+            "f.43v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 98,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000063/canvas/c/99",
+        "label": {
+          "en": [
+            "f.44r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 99,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000064/canvas/c/100",
+        "label": {
+          "en": [
+            "f.44v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 100,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000065/canvas/c/101",
+        "label": {
+          "en": [
+            "f.45r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 101,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000066/canvas/c/102",
+        "label": {
+          "en": [
+            "f.45v"
+          ]
+        },
+        "label_present": true,
+        "width": 4643,
+        "width_present": true,
+        "height": 5744,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 102,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000067/canvas/c/103",
+        "label": {
+          "en": [
+            "f.46r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 103,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000068/canvas/c/104",
+        "label": {
+          "en": [
+            "f.46v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 104,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000069/canvas/c/105",
+        "label": {
+          "en": [
+            "f.47r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 105,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00006a/canvas/c/106",
+        "label": {
+          "en": [
+            "f.47v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 106,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00006b/canvas/c/107",
+        "label": {
+          "en": [
+            "f.48r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 107,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00006c/canvas/c/108",
+        "label": {
+          "en": [
+            "f.48v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 108,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00006d/canvas/c/109",
+        "label": {
+          "en": [
+            "f.49r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 109,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00006e/canvas/c/110",
+        "label": {
+          "en": [
+            "f.49v"
+          ]
+        },
+        "label_present": true,
+        "width": 4637,
+        "width_present": true,
+        "height": 5517,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 110,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00006f/canvas/c/111",
+        "label": {
+          "en": [
+            "f.50r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 111,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000070/canvas/c/112",
+        "label": {
+          "en": [
+            "f.50v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 112,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000071/canvas/c/113",
+        "label": {
+          "en": [
+            "f.51r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 113,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000072/canvas/c/114",
+        "label": {
+          "en": [
+            "f.51v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 114,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000073/canvas/c/115",
+        "label": {
+          "en": [
+            "f.52r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 115,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000074/canvas/c/116",
+        "label": {
+          "en": [
+            "f.52v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 116,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000075/canvas/c/117",
+        "label": {
+          "en": [
+            "f.53r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 117,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000076/canvas/c/118",
+        "label": {
+          "en": [
+            "f.53v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 118,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000077/canvas/c/119",
+        "label": {
+          "en": [
+            "f.54r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 119,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000078/canvas/c/120",
+        "label": {
+          "en": [
+            "f.54v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 120,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000079/canvas/c/121",
+        "label": {
+          "en": [
+            "f.55r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 121,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00007a/canvas/c/122",
+        "label": {
+          "en": [
+            "f.55v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 122,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00007b/canvas/c/123",
+        "label": {
+          "en": [
+            "f.56r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 123,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00007c/canvas/c/124",
+        "label": {
+          "en": [
+            "f.56v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 124,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00007d/canvas/c/125",
+        "label": {
+          "en": [
+            "f.57r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 125,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00007e/canvas/c/126",
+        "label": {
+          "en": [
+            "f.57v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 126,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00007f/canvas/c/127",
+        "label": {
+          "en": [
+            "f.58r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 127,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000080/canvas/c/128",
+        "label": {
+          "en": [
+            "f.58v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 128,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000081/canvas/c/129",
+        "label": {
+          "en": [
+            "f.59r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 129,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000082/canvas/c/130",
+        "label": {
+          "en": [
+            "f.59v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 130,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000083/canvas/c/131",
+        "label": {
+          "en": [
+            "f.60r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 131,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000084/canvas/c/132",
+        "label": {
+          "en": [
+            "f.60v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 132,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000085/canvas/c/133",
+        "label": {
+          "en": [
+            "f.61r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 133,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000086/canvas/c/134",
+        "label": {
+          "en": [
+            "f.61v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 134,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000087/canvas/c/135",
+        "label": {
+          "en": [
+            "f.62r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 135,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000088/canvas/c/136",
+        "label": {
+          "en": [
+            "f.62v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 136,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000089/canvas/c/137",
+        "label": {
+          "en": [
+            "f.63r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 137,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00008a/canvas/c/138",
+        "label": {
+          "en": [
+            "f.63v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 138,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00008b/canvas/c/139",
+        "label": {
+          "en": [
+            "f.64r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 139,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00008c/canvas/c/140",
+        "label": {
+          "en": [
+            "f.64v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 140,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00008d/canvas/c/141",
+        "label": {
+          "en": [
+            "f.65r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 141,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00008e/canvas/c/142",
+        "label": {
+          "en": [
+            "f.65v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 142,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00008f/canvas/c/143",
+        "label": {
+          "en": [
+            "f.66r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 143,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000090/canvas/c/144",
+        "label": {
+          "en": [
+            "f.66v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 144,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000091/canvas/c/145",
+        "label": {
+          "en": [
+            "f.67r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 145,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000092/canvas/c/146",
+        "label": {
+          "en": [
+            "f.67v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 146,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000093/canvas/c/147",
+        "label": {
+          "en": [
+            "f.68r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 147,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000094/canvas/c/148",
+        "label": {
+          "en": [
+            "f.68v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 148,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000095/canvas/c/149",
+        "label": {
+          "en": [
+            "f.69r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 149,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000096/canvas/c/150",
+        "label": {
+          "en": [
+            "f.69v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 150,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000097/canvas/c/151",
+        "label": {
+          "en": [
+            "f.70r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 151,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000098/canvas/c/152",
+        "label": {
+          "en": [
+            "f.70v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 152,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x000099/canvas/c/153",
+        "label": {
+          "en": [
+            "f.71r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 153,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00009a/canvas/c/154",
+        "label": {
+          "en": [
+            "f.71v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 154,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00009b/canvas/c/155",
+        "label": {
+          "en": [
+            "f.72r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 155,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00009c/canvas/c/156",
+        "label": {
+          "en": [
+            "f.72v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 156,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00009d/canvas/c/157",
+        "label": {
+          "en": [
+            "f.73r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 157,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00009e/canvas/c/158",
+        "label": {
+          "en": [
+            "f.73v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 158,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x00009f/canvas/c/159",
+        "label": {
+          "en": [
+            "f.74r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 159,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000a0/canvas/c/160",
+        "label": {
+          "en": [
+            "f.74v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 160,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000a1/canvas/c/161",
+        "label": {
+          "en": [
+            "f.75r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 161,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000a2/canvas/c/162",
+        "label": {
+          "en": [
+            "f.75v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 162,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000a3/canvas/c/163",
+        "label": {
+          "en": [
+            "f.76r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 163,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000a4/canvas/c/164",
+        "label": {
+          "en": [
+            "f.76v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 164,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000a5/canvas/c/165",
+        "label": {
+          "en": [
+            "f.77r"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 165,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000a6/canvas/c/166",
+        "label": {
+          "en": [
+            "f.77v"
+          ]
+        },
+        "label_present": true,
+        "width": 4463,
+        "width_present": true,
+        "height": 5587,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 166,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000a7/canvas/c/167",
+        "label": {
+          "en": [
+            "fse.vir"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 167,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000a8/canvas/c/168",
+        "label": {
+          "en": [
+            "fse.viv"
+          ]
+        },
+        "label_present": true,
+        "width": 4660,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 168,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000a9/canvas/c/169",
+        "label": {
+          "en": [
+            "fse.viir"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 169,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000aa/canvas/c/170",
+        "label": {
+          "en": [
+            "fse.viiv"
+          ]
+        },
+        "label_present": true,
+        "width": 4660,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 170,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000ab/canvas/c/171",
+        "label": {
+          "en": [
+            "fse.viiir"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 171,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000ac/canvas/c/172",
+        "label": {
+          "en": [
+            "fse.viiiv"
+          ]
+        },
+        "label_present": true,
+        "width": 4660,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 172,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000ad/canvas/c/173",
+        "label": {
+          "en": [
+            "fse.ixr"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 173,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000ae/canvas/c/174",
+        "label": {
+          "en": [
+            "fse.ixv"
+          ]
+        },
+        "label_present": true,
+        "width": 4660,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 174,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000af/canvas/c/175",
+        "label": {
+          "en": [
+            "back-i"
+          ]
+        },
+        "label_present": true,
+        "width": 4469,
+        "width_present": true,
+        "height": 5567,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 175,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000b0/canvas/c/176",
+        "label": {
+          "en": [
+            "back"
+          ]
+        },
+        "label_present": true,
+        "width": 5128,
+        "width_present": true,
+        "height": 6075,
+        "height_present": true,
+        "label_matches": []
+      },
+      {
+        "index": 176,
+        "id": "https://bl.digirati.io/images/ark:/81055/vdc_100055986587.0x0000b1/canvas/c/177",
+        "label": {
+          "en": [
+            "spine"
+          ]
+        },
+        "label_present": true,
+        "width": 2567,
+        "width_present": true,
+        "height": 7371,
+        "height_present": true,
+        "label_matches": []
+      }
+    ]
+  },
+  "complete_ledgers_identical": true,
+  "actors": [
+    {
+      "role": "A",
+      "result": "results/E1068/v1/run/A.json",
+      "terminal": "results/E1068/v1/run/A_terminal.json",
+      "success": true
+    },
+    {
+      "role": "B",
+      "result": "results/E1068/v1/run/B.json",
+      "terminal": "results/E1068/v1/run/B_terminal.json",
+      "success": true
+    }
+  ],
+  "bindings": {
+    "results/E1068/v1/analysis_config.json": "b0ec0a4447168bfabf15eef0b16cd663c5c46790288f63632f279b3c68083897",
+    "results/E1068/v1/run/A.json": "9a059c041ce1c7730564416812e3b3bf8b10a099a6b92ce7103dad745b94a463",
+    "results/E1068/v1/run/A_ledger.json": "8c023e18524d4b0ebfbb0b49c249fa8383c6f42b2e4d515df9e0dbba9bc995bd",
+    "results/E1068/v1/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/run/A_terminal.json": "f28150167cd93ec98222f198b9b6640db0fa9dceffc70d6b4956a93773effbd6",
+    "results/E1068/v1/run/B.json": "73eb91f547c595df8068ea0a70bb6d68c055804c8caaed3bc332d2e3a4c9d114",
+    "results/E1068/v1/run/B_ledger.json": "8c023e18524d4b0ebfbb0b49c249fa8383c6f42b2e4d515df9e0dbba9bc995bd",
+    "results/E1068/v1/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/run/B_terminal.json": "c0dea2418b1bffb0bfa7c05713bf1fd6dec623b4b35fc7d37e7e639a0cf4ef64",
+    "data/raw/external_manuscripts/E1067/retained_entity.bin": "5da565c42843f01a1db8b0fb64b7edaec76eac41a3207f1d706d9aced7225c93",
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E1068_input_spec.json": "6af43055689252697c48e185ba74ad416e33f6d0795ac164d57fa5b33c8d7c97",
+    "data/metadata/E1068_manifest_source_history.json": "d57384903a8301c3538fa4e33221e71a8d52caf0f5326896a8168d27ec138d8e",
+    "data/metadata/E1068_preregistration.json": "5dc09e20eb97b10f175cd2619f183bad81074a70defbd49d5925b32b7600b0dd",
+    "data/metadata/E1068_prior_source_review.json": "187294201a9b935ca924f5c614470937dbcbfec500fff5b9e66e737fbcf3215a",
+    "data/metadata/E1068_qualification.json": "321880ba7a21af5bde487ce4a54add40a1db53f32d323ac376437f7de85d08e6",
+    "data/metadata/E1068_registration_text_lint_capture.json": "bd6cb576b7dcc96c605b49d1afafd7339525b87836886cf415360e36057aacf6",
+    "data/metadata/E1068_registration_text_lint_note.json": "a146015d6093c4e364e53bd73e99ad2fc59db4244cc765f5565af08d02890f96",
+    "data/metadata/E1068_source_identity_pre_review.json": "c6a76268c562d14f0df62380ffd9a779c910a501a311bdf607a95901537866cb",
+    "experiments/E1068_ADD21164_FIRST_LEXICON_CANVAS_PROTOCOL.md": "34ab07883c73683a36310c86fe1541376bdf9b116789ec21890318ae66c8622b",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "logs/storage_resume_2026_10_03/OP_E1068_qualification_v1.log": "03f1b0bc7ad5b5d1ce0ced5e5386c501d6d34f3ca7f9fa0fdb67d018181c8c2f",
+    "logs/storage_resume_2026_10_03/OP_E1068_qualification_v1_guard.json": "445b7762dc002fa0131142f725dd7c37d6d38cfc91687952a0f5f448bcf0fdb4",
+    "logs/storage_resume_2026_10_03/OP_E1068_registration_v1.log": "ba1f348db75d63ad05cb938c48d28f5eb5ad2e76d6a3ec350b8fe0850843888f",
+    "logs/storage_resume_2026_10_03/OP_E1068_registration_v1_guard.json": "bd6e0f133cc91657e08025ef3cd144d74420312626d8fac1a18b054f40c7c386",
+    "reports/E1064_ADD21164_INSTITUTIONAL_DISCOVERY_REPORT.md": "3efb2e6d18ccc8b6a4f740b2ed76268066920af5761b8975d308df37965d91d6",
+    "reports/E1065_ADD21164_RECORD_DIGITAL_POINTER_REPORT.md": "1d2d38d389e5c4200012263d27990817ea98d63a9c99e99fc863a058d2565a3d",
+    "reports/E1066_RENDERED_DIGITAL_LINK_ADAPTER_REPORT.md": "7d7bcc53b053e1b985e3232b7a40cf0f73095786685a22e692f692846432bae9",
+    "reports/E1067_ADD21164_MANIFEST_METADATA_REPORT.md": "f3f1d530948437c22f788b92ccb51229b6f5e200de429ba6dfec33a47ecac8ca",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E774_CNT_EDITORIAL_CONTEXT_REPORT.md": "d5fe7ad0637bd92accd4f5e8ce75c340042b5dcdb363ea6d32b5b81b4951a976",
+    "reports/LR094_EGERTON_MANIFEST_METADATA_REPORT.md": "a41a0504d1355d2afd58422c27fe823f182e1f08d174cf1ababe06dde8591c96",
+    "reports/LR095_EXACT_ASSET_TECHNICAL_ACQUISITION_REPORT.md": "27ef3f48afdf917ee2d0ebbe2b8c83d34d914ab29f19538e2080f44b27b6ef53",
+    "results/E1067/report_artifact_manifest.json": "6aeeed57d949db72d392fa4d8a4675016948c447bf9c63afa2379b02d618a65e",
+    "results/E1067/v1/acquisition.json": "5b59c1dacba8e30612ea33c4e04c877db58cce9cc73175adfbae1ee5ecd70506",
+    "results/E1067/v1/reading/return.json": "f39abb22503b21de15ddbcf98536bfbe7338e1fc3bee4a15bb2934dc32f1ae1f",
+    "results/E1068/v1/qualification/fixture_0.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/fixture_1.bin": "5368ba564e3b4c85177f5cde320764ab4fe8deb7ff0263ce5137c2ff7a95e7ea",
+    "results/E1068/v1/qualification/fixture_10.bin": "4f0e3a97f0588aec7adfddc96e4e6ffe943d67b922dfcea1f860853429c2ff83",
+    "results/E1068/v1/qualification/fixture_11.bin": "ce18eb6da77161db30ab0aafb66176902f93244f47ac81ced10acdee1c2eb8dd",
+    "results/E1068/v1/qualification/fixture_12.bin": "734e2b5508cbdfa3361deafab98f731107c4e9395d50da77503286fd8e69d07a",
+    "results/E1068/v1/qualification/fixture_13.bin": "a7017cb90b4c3f60b65627fe450e6957cd38055e8eeb8d1229a9f8d3e614f4a2",
+    "results/E1068/v1/qualification/fixture_14.bin": "af610a2269b4b014373e80c62a57991b9dd16504a0e29cf4df5bd16a9c68e56b",
+    "results/E1068/v1/qualification/fixture_15.bin": "4adcdd468c7ae17d9439fb6befbba9edfa9b28bff066384aa7797c42a49b7ba4",
+    "results/E1068/v1/qualification/fixture_16.bin": "2abbf4b6ad6663b6be3ec028aefdd49ebbaa21cfa25c671e1a3d6afab7146164",
+    "results/E1068/v1/qualification/fixture_17.bin": "4ef75ecc07da4a17eb9eb4bba5aa84f9c59aea698d33d39fe45d9717669e9f52",
+    "results/E1068/v1/qualification/fixture_18.bin": "c67946cba4350d79c55a36afe8da6c084d14188edc96d5b8bf54364d9fe76f3a",
+    "results/E1068/v1/qualification/fixture_19.bin": "1a1ee4986dc25fe8334720115906ed898672e16df788b0452b48c81389171de1",
+    "results/E1068/v1/qualification/fixture_2.bin": "f1d3763b35fd3598678c912149296bc9d285f3bb8616541e21e90af6c4ab78fd",
+    "results/E1068/v1/qualification/fixture_20.bin": "42459c52c9b0b0f6da1487562bf46fc4185a9a48c061e24f56cf32543f4c377f",
+    "results/E1068/v1/qualification/fixture_21.bin": "c99b47ddb95a83fa227521b91449cc9e7180129fa70be7e7de5b703325260181",
+    "results/E1068/v1/qualification/fixture_22.bin": "2994aecd3f64362221216ce5a3bcd6b0a6355d327fa6f6ca4149fb5e2469b664",
+    "results/E1068/v1/qualification/fixture_23.bin": "c7309da9a6ee319ea022a6bbd9af9fd6904bad224b710d5caef783eb98297faf",
+    "results/E1068/v1/qualification/fixture_24.bin": "b2762f785bd1335abed6bd7b6a88d32b781db1e4ff1bb287353958317787d9f8",
+    "results/E1068/v1/qualification/fixture_25.bin": "8dac90855e71b6555720d7fe3b81652ed24a8e5a43e2d26821daf6af5066c0df",
+    "results/E1068/v1/qualification/fixture_26.bin": "8ad02cc943cc6abacc5e0be109a0b38a7dd6fb53fc272029a2952107f67a4ef6",
+    "results/E1068/v1/qualification/fixture_27.bin": "4b407cf23d9e1885ec67aa0cfb172e9c0073ce35332f457724ec6c0406c52200",
+    "results/E1068/v1/qualification/fixture_28.bin": "55f84100dcf61cb892d5f1a44e673ce538807f3e338c3b0c59961971375b1575",
+    "results/E1068/v1/qualification/fixture_29.bin": "427c92c16a2413275a47808c3b5d24e7da53654380ea4cb72226084532c79f55",
+    "results/E1068/v1/qualification/fixture_3.bin": "83286d84d13c6e07ff379faabbce48dc82ab20ca32b9799a5bf90026d3af11cf",
+    "results/E1068/v1/qualification/fixture_30.bin": "93f95a4c2798040e596deb077a01104b530618dd91b6204add43176b8490b662",
+    "results/E1068/v1/qualification/fixture_31.bin": "c4c08d0436b281ba1cb254c1ee18046929a7662a60f7364a2ef125a6d63b2784",
+    "results/E1068/v1/qualification/fixture_32.bin": "eaa3835513b5ab0682562af5290473f03890ccf4483f2251fba18c393fd0e0e2",
+    "results/E1068/v1/qualification/fixture_33.bin": "1c212c1a6cf1cd427233377775347d699ac6c8e0b4bc1d4424f2e20d892b94dd",
+    "results/E1068/v1/qualification/fixture_34.bin": "b973cc83e281603e67d34601110c68aaedfc4d191e3adbf63501f2a22a2525a3",
+    "results/E1068/v1/qualification/fixture_35.bin": "01dbb85de1f7927b741c3837151c1fc28b896c7bb6e149a2009c6f8f4f5c8359",
+    "results/E1068/v1/qualification/fixture_36.bin": "ebcbaafaf73dfed4be0c74556daa76e837ad11a1de4586e9acf50652607fb62e",
+    "results/E1068/v1/qualification/fixture_37.bin": "b6983fa9eb4726621736517835842ff770b47b9a41f0842eac348504cf4bd5c8",
+    "results/E1068/v1/qualification/fixture_38.bin": "f8f80dcf629dd097c610efe0d5190df8cc78e6b4f2f2e3e7723c974a3bfb902f",
+    "results/E1068/v1/qualification/fixture_39.bin": "d41b65e1363015cb2e448f7a394590963a4b1bd4d50832ab9b0fe0e866d8abed",
+    "results/E1068/v1/qualification/fixture_4.bin": "aa13e4749d856a510d18229915da1ec6c3560056f85565ca6db809c941b57c8a",
+    "results/E1068/v1/qualification/fixture_40.bin": "6e156559bd8651a73f7d6e9e2942829c686570750aaebf968a34efc4e4e8ed7c",
+    "results/E1068/v1/qualification/fixture_41.bin": "d37ba8232c261cc3f7446c50da033c42608cdd25ce363d96bfee8258ea01ebb6",
+    "results/E1068/v1/qualification/fixture_42.bin": "54164509f5e5bf24cbc627b3069645aaefc2d9b374b2c04211a152acf5c32867",
+    "results/E1068/v1/qualification/fixture_43.bin": "ccc46a605ff204a864040477e50f695556a0b24636a5856972f3e82bbc6120b1",
+    "results/E1068/v1/qualification/fixture_44.bin": "c4c4c2e9d35e0b48fc4981b9ae1da01c425bce0ed7789015d75a4d7a33e69b45",
+    "results/E1068/v1/qualification/fixture_45.bin": "9803398fa2384c19adf8857764aed1a311077291bb1e26f8d31aebc33017d486",
+    "results/E1068/v1/qualification/fixture_46.bin": "9a7acda420c0f10a1c4a244877acd5f5b5c8e2b6010f5545917e4ce19382c1b6",
+    "results/E1068/v1/qualification/fixture_47.bin": "570e78786a182c28d96a8a6d6de3cc6724e64670c294c508bd97e38dc8366a69",
+    "results/E1068/v1/qualification/fixture_48.bin": "4a5148338b383ce435bd6bb9fcb470a6d160243e9e05419fc58da6aa4817c354",
+    "results/E1068/v1/qualification/fixture_49.bin": "593c5a555d529d1868b021bc82db7bae74a8b55358c9cec2a5130d13a14c409b",
+    "results/E1068/v1/qualification/fixture_5.bin": "1a70d9305d39b12f46fa7d4eda8028cf9e274cde7536477637716855f5611667",
+    "results/E1068/v1/qualification/fixture_50.bin": "621de560e8c59aef1a8e69021cd93fee4fafc70758e2d92d4379ce9b65b60964",
+    "results/E1068/v1/qualification/fixture_51.bin": "bea616f7f715c054b1098c45d17cf3bdd05affd1fa8c6c733cc736b8f0f1e99c",
+    "results/E1068/v1/qualification/fixture_52.bin": "90a8463a41e317b7dd97eb1ebef9db1c5ade875e0d95d74765a16a7de7b9beb7",
+    "results/E1068/v1/qualification/fixture_53.bin": "3d60741d5a02d60d5f6947910a189446d8f8a32052e5461ec17305be9e2ab2bd",
+    "results/E1068/v1/qualification/fixture_54.bin": "4f75b72cb8dd67171ae60848415cf9c64e91569884e810d21124f5cdb17195f1",
+    "results/E1068/v1/qualification/fixture_55.bin": "9f495b8a9f8f06c7849966ae66c33d9699b3423c5c85a2bdf61ac42d77b142f8",
+    "results/E1068/v1/qualification/fixture_56.bin": "13e17c956437ff6291a02aae2282928ec24a87bce04ecdf9248f4592553b0005",
+    "results/E1068/v1/qualification/fixture_57.bin": "5786b1e3238ffeaffe4c1541a55611639a16f01779effb2d4e335f817c6c008b",
+    "results/E1068/v1/qualification/fixture_58.bin": "0057a7aa7fba16d18975c7557904550b00cd04b4d05940a49a0d57d3b6a87a59",
+    "results/E1068/v1/qualification/fixture_59.bin": "1079da60766deab4f4dde403404b8362ea6464f76ad7ddde0799d49ee717e8cf",
+    "results/E1068/v1/qualification/fixture_6.bin": "41d0af3be714f1eab10082467ca77248c018f2fc5f948cade7b3308aa540e4f7",
+    "results/E1068/v1/qualification/fixture_60.bin": "82aa5d757ab60b9e651c03b28e977af2da2f7e1a088c9c2b0b724275ece6ddeb",
+    "results/E1068/v1/qualification/fixture_61.bin": "6f707340c5f81393c9d11ab12d9338abdf55a6fd9051c46a46e744eb2a2bade8",
+    "results/E1068/v1/qualification/fixture_62.bin": "1216796eeeac6f02765ab2d828e25680b35ea3cd2289a670c0f772bbaffca706",
+    "results/E1068/v1/qualification/fixture_63.bin": "e32b205ec26796a90d1d49abb60240f5015d5f19e40f306937fe8e9ea0c69a68",
+    "results/E1068/v1/qualification/fixture_64.bin": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+    "results/E1068/v1/qualification/fixture_65.bin": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+    "results/E1068/v1/qualification/fixture_66.bin": "b3410d477ef324fff5e13ec050f0326f6ffcafc9afc662bd830ca1f198ab5627",
+    "results/E1068/v1/qualification/fixture_67.bin": "07e387b9dad04a6d6367dc62d656b1202b1fb5e9114b42f2641f0788ac177157",
+    "results/E1068/v1/qualification/fixture_7.bin": "10b649f9e277ee7c90c71d8ede8ea4f1cbe6e6cb0b0151273c253d4e790159ca",
+    "results/E1068/v1/qualification/fixture_8.bin": "34065b536ae94081f11652d04fbcbb55775ff6b8ad26fb2264804dc6bea96bb8",
+    "results/E1068/v1/qualification/fixture_9.bin": "3ad171aacbf24ec4d8c56f4653f4daacdd55abdfd217511b797b49f1e0f553c4",
+    "results/E1068/v1/qualification/flow_0/config.json": "c16def781b270d4a3657bd2f675e97a7bdaf13440ade89797386eb9140247dd8",
+    "results/E1068/v1/qualification/flow_0/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_0/run/A.json": "1026068a436678eb26ab89f4c4eb1fb3344167c4b439fc58e8bc2af517c2f8e2",
+    "results/E1068/v1/qualification/flow_0/run/A_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_0/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_0/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_0/run/A_terminal.json": "a9f5ba7d3b6134400f6f657b3e3b7e82dc7a1b297d3be68b7a1515d406dcb7ca",
+    "results/E1068/v1/qualification/flow_0/run/B.json": "ff2bec1addcfd3dab93441a2b4eb76fd7c46ec270347538ed82e1386e487de5e",
+    "results/E1068/v1/qualification/flow_0/run/B_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_0/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_0/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_0/run/B_terminal.json": "3a1a224c3d8dd16f8ab6f7fbd034600731a98d21ab54fa1a21642f2ed7f9e69d",
+    "results/E1068/v1/qualification/flow_1/config.json": "1358946032f63f5b7d652484facb8843cf86552da22a66ab3973350a5c4894d0",
+    "results/E1068/v1/qualification/flow_1/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_1/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_1/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_1/run/A_terminal.json": "e424c263e26cdfe2f05b1844279b5cc7aa91342861c8f4c3e2fff5cdd760f3fd",
+    "results/E1068/v1/qualification/flow_1/run/B.json": "95828e21edc886988ca539593e1a923312751e9e7eb32a752d6421a1262acf24",
+    "results/E1068/v1/qualification/flow_1/run/B_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_1/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_1/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_1/run/B_terminal.json": "67d0257fcc46da3d6745701a24f744d1e22b7465b914577a6b9a43ea63799f54",
+    "results/E1068/v1/qualification/flow_10/config.json": "0a7957ddeaca999b8ffa001b007ee17591916e418c6463a7cce7da96220c0b2e",
+    "results/E1068/v1/qualification/flow_10/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_10/run/A.json": "834babdcf1bf314d991c59d269421c76f78f68eccde6268545fedc1797098f01",
+    "results/E1068/v1/qualification/flow_10/run/A_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_10/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_10/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_10/run/A_terminal.json": "188d4ec281f1d0675b0aca9c6a2c550495bef00c0e967e019bd6aa6cbfe9a1f0",
+    "results/E1068/v1/qualification/flow_10/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_10/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_10/run/B_terminal.json": "4ae72639f0af7ab93c831bdf15b364f1593d32caecc63da42c887db3760f4a4c",
+    "results/E1068/v1/qualification/flow_11/config.json": "785c765c8d6b1ee0ad3bd2a69094f29199f203b6627f40b715b53be5568886c9",
+    "results/E1068/v1/qualification/flow_11/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_11/run/A.json": "43c616ca8aa4f9a602f338abddfee3ed90737f8257a6ec8f50de68fafeb6fb69",
+    "results/E1068/v1/qualification/flow_11/run/A_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_11/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_11/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_11/run/A_terminal.json": "cf93f0bd4466fed8c8902f6bc3172f0b88469b4b51571c47d11176e17377af39",
+    "results/E1068/v1/qualification/flow_11/run/B_cleanup.json": "12ebb490cc6016c1f8a372a6012a41264a365c5031d7e714c6422d198689d913",
+    "results/E1068/v1/qualification/flow_11/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_11/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_11/run/B_terminal.json": "e7cafec7956f03e54860ce1638b9841191f3739616def4ed84587852fa4a4dfb",
+    "results/E1068/v1/qualification/flow_12/config.json": "e4eadb1ca54bbe63f0b46496665c86e0342004d858beb064ba28832bdc5aa9ca",
+    "results/E1068/v1/qualification/flow_12/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_12/run/A.json": "a63dd5fed4232f8a2c0318ef96295763b68ec6e31de23c64b68abf8a5b08f0b3",
+    "results/E1068/v1/qualification/flow_12/run/A_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_12/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_12/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_12/run/A_terminal.json": "258064f5d769d1b4d87fc8407e6e5c4cebaa20ee3534d17127a916290673afab",
+    "results/E1068/v1/qualification/flow_12/run/B.json": "12448588c034055cad67f36120d6d386489841859487959fa992ad509b0fc65a",
+    "results/E1068/v1/qualification/flow_12/run/B_ledger.json": "b5601e3df1a3dee5cda7b57309069c1f004775f1143fb3afe99f6dec8a23968e",
+    "results/E1068/v1/qualification/flow_12/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_12/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_12/run/B_terminal.json": "8b2d37fdf07e807b10adc7f971fd25c27f870d530b91a3532b1d2b793dfa7fbc",
+    "results/E1068/v1/qualification/flow_13/config.json": "3748625111cfcc294186ed2b873857bc876ed22663a4194800a488d7215a33a1",
+    "results/E1068/v1/qualification/flow_13/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_13/run/A.json": "186be1361b5298bfc71b6dc2fb462c2f0815b535c1b50ca3e29cc105a4a3dc63",
+    "results/E1068/v1/qualification/flow_13/run/A_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_13/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_13/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_13/run/A_terminal.json": "8cb90ad3584e7962cf8d701e270bdaa2f416f7229d8a4a42ea5f7fd6b9032de9",
+    "results/E1068/v1/qualification/flow_13/run/B.json": "7a639c205e4735b753a56e0ff8f1690085d1192af14246d9b85cfe8f4658c0a2",
+    "results/E1068/v1/qualification/flow_13/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_13/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_13/run/B_terminal.json": "e03257d236bb7d84b374aca467cf695ef25813c68f5de4f6cd5601e3a0de07c2",
+    "results/E1068/v1/qualification/flow_14/config.json": "48c20bd81af22016e1848820ca00b567bb00d50005a5f8f0a0e655a624cfe467",
+    "results/E1068/v1/qualification/flow_14/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_14/run/A.json": "bbd77fdea36c3a637b3934dbf0cee6afacd71b3ca631f0598995bc8bf54cc86c",
+    "results/E1068/v1/qualification/flow_14/run/A_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_14/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_14/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_14/run/A_terminal.json": "a3bdb7baaee788bf26e6d14a377184b076a1e6d0147785263d41ac90dd234cf2",
+    "results/E1068/v1/qualification/flow_14/run/B.json": "63b80f124a227ab4042e26b87f913ecf5d07ed0e7bc6cdf0b119ce989d612581",
+    "results/E1068/v1/qualification/flow_14/run/B_ledger.json": "5cd3a0eda37e484278aceaa7ed0089115fe095593352127e645402e2dd72dae9",
+    "results/E1068/v1/qualification/flow_14/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_14/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_14/run/B_terminal.json": "b9b0c6dcfabbf5333666ad3a4a55f7e7251091270723f219598e4477edb61cea",
+    "results/E1068/v1/qualification/flow_15/config.json": "fb9b40b726b0deaf2424ee2b0c42ec6d33b8bd310fa22637fa88685ee43bddc5",
+    "results/E1068/v1/qualification/flow_15/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_15/run/A.json": "68ec178cd4be02579ea8f790fa443994c36c43751efd9c29de2a901b900bf6d2",
+    "results/E1068/v1/qualification/flow_15/run/A_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_15/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_15/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_15/run/A_terminal.json": "08194483733b422a51c4af1fa10754965e37d3020b1fbc7662325c07ad60bcf4",
+    "results/E1068/v1/qualification/flow_15/run/B.json": "84bf02533a73733019d0944a04d494e5917a0fa31151bc7424077805da1ca51e",
+    "results/E1068/v1/qualification/flow_15/run/B_ledger.json": "333e38a43fc2e41981b836fda0c05312db068f4b91a9d43056b0a2b22aab08ef",
+    "results/E1068/v1/qualification/flow_15/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_15/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_15/run/B_terminal.json": "08284155604a189f01df45b3914c393184ce11e72d0b629f8277f0be5d77dbd3",
+    "results/E1068/v1/qualification/flow_16/config.json": "ec3551eb084fa8bdaba436a787133cc5a6aeaaa989d00ed674d26cf6d37dd9f1",
+    "results/E1068/v1/qualification/flow_16/manifest.bin": "7a6da0849cdb52d93eb207c86c867eded90bbfcc6fe7f99b7d2a4c08dbd72481",
+    "results/E1068/v1/qualification/flow_16/run/A.json": "6b9cd632d4d12ef927860192dec2695c93d53e5db0aac09a40e1e5b7cf04097b",
+    "results/E1068/v1/qualification/flow_16/run/A_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_16/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_16/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_16/run/A_terminal.json": "c3ab32be7c38328d640e47e43692bbed1cbb988c803dcaca7c2874dc5ad1b35f",
+    "results/E1068/v1/qualification/flow_16/run/B.json": "3b6e6e8765f6fc5aac6004bec6eccf05c5321605763fc0d75e96bb14b4a67066",
+    "results/E1068/v1/qualification/flow_16/run/B_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_16/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_16/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_16/run/B_terminal.json": "77b7aa2b005a3198ccd5678b4c7b48c14199675199d12ededfe3f055503fe7ee",
+    "results/E1068/v1/qualification/flow_2/config.json": "874c84a5815fe591774c258bbe1d5409c372038e19444b7e42b3d05763ba171e",
+    "results/E1068/v1/qualification/flow_2/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_2/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_2/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_2/run/A_terminal.json": "a287f2e4bfc4d9e3025d63cb54e5c9f89c7cffb66029711afc0c8884fc8c4d2e",
+    "results/E1068/v1/qualification/flow_2/run/B.json": "a153c9f78ae24d636959315d098f650a64cb72c712276f3ec94df1af6cc1710d",
+    "results/E1068/v1/qualification/flow_2/run/B_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_2/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_2/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_2/run/B_terminal.json": "a9acf0408276bb0d34658314cdb862e853a326940e7bf9371acc557a1c6ca24c",
+    "results/E1068/v1/qualification/flow_3/config.json": "2eb063a4ca04984b929a9458e87c79b012a1565f68ef7d18687badb3a3d58ba2",
+    "results/E1068/v1/qualification/flow_3/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_3/run/A_cleanup.json": "ffde4889f42ce51b91365a3360a2defc49b9843eba25717b544560a397b5b485",
+    "results/E1068/v1/qualification/flow_3/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_3/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_3/run/A_terminal.json": "214fa1cbe73b9ef8895cd81b6fce58ac42c92acb028a1691a1f4bf92e401cb16",
+    "results/E1068/v1/qualification/flow_3/run/B.json": "5e46f58a68d529c1188a81627840d26d826ccd286baeb33255b71dd4901595a6",
+    "results/E1068/v1/qualification/flow_3/run/B_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_3/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_3/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_3/run/B_terminal.json": "f9c38c391703b70b49bc9bcb35708cf8263ecdbcac7ede198ccb4626edb82a6c",
+    "results/E1068/v1/qualification/flow_4/config.json": "f680323cf23bb08f5aa8215714f8187d878d246d72fd71117d3abb378cb05305",
+    "results/E1068/v1/qualification/flow_4/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_4/run/A.json": "e21caf4e851e0ce6f6ef250f7251d94e8e628a1543a685026f39385d6e727b8c",
+    "results/E1068/v1/qualification/flow_4/run/A_ledger.json": "b5601e3df1a3dee5cda7b57309069c1f004775f1143fb3afe99f6dec8a23968e",
+    "results/E1068/v1/qualification/flow_4/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_4/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_4/run/A_terminal.json": "cd0790e6d7ac084a310fe827e6bbf19817c433c0f159020f50f4756d56d06b7e",
+    "results/E1068/v1/qualification/flow_4/run/B.json": "9ce04ccdddf4f8ae807fb615183a41dc82cf62abea0cfc0e16413bbed2d802cf",
+    "results/E1068/v1/qualification/flow_4/run/B_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_4/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_4/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_4/run/B_terminal.json": "86704649699256969ffa443f5670d72aa67c53bdf6f2969b23b5f8f5e5ef6edf",
+    "results/E1068/v1/qualification/flow_5/config.json": "c225905be389e072962d74fc940915c4267e5d99fabe2d4185a1362e454b6d83",
+    "results/E1068/v1/qualification/flow_5/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_5/run/A.json": "142db843c88ef9d9bed610f64dcbbe4c36c94b5f9207061b8db3668add397989",
+    "results/E1068/v1/qualification/flow_5/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_5/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_5/run/A_terminal.json": "ec2f672bf36e02612af07b847b16179ebc33f4b9e6743cb663ceaaf2e31dc703",
+    "results/E1068/v1/qualification/flow_5/run/B.json": "8a84c8ab3fd7c694b5296f7a51de9bf9bbf007928db3c4b8764f7cbce3df1b9e",
+    "results/E1068/v1/qualification/flow_5/run/B_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_5/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_5/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_5/run/B_terminal.json": "08194483733b422a51c4af1fa10754965e37d3020b1fbc7662325c07ad60bcf4",
+    "results/E1068/v1/qualification/flow_6/config.json": "aceba18d623787f7438631034dd83926dbfb3c4ee46ff91922ad9f9ef4854725",
+    "results/E1068/v1/qualification/flow_6/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_6/run/A.json": "a64584adf496296d477a1eb6860c2752c5bbda1aa8aeed0d1e52d1e8f58d147a",
+    "results/E1068/v1/qualification/flow_6/run/A_ledger.json": "5cd3a0eda37e484278aceaa7ed0089115fe095593352127e645402e2dd72dae9",
+    "results/E1068/v1/qualification/flow_6/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_6/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_6/run/A_terminal.json": "b4901d881580e3e0713447b16c75bec44fcbcbb7f89584efafde64650c34b974",
+    "results/E1068/v1/qualification/flow_6/run/B.json": "345078d8bc86c4f7b5aaf99ea5fb176a42daafedbed3759219893de63fd2dcbf",
+    "results/E1068/v1/qualification/flow_6/run/B_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_6/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_6/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_6/run/B_terminal.json": "742ad4e96bb396a50e6540416be2eb7e7b904ad7730c396bc99ded4233e3e64b",
+    "results/E1068/v1/qualification/flow_7/config.json": "09924280a4db1b495a03139b8fac96593e341731b84ad87e65d4fd6ef759e216",
+    "results/E1068/v1/qualification/flow_7/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_7/run/A.json": "48ff62b01af2a47d051286e6716d1591563dd1198f6dce860e7e1129efc1f824",
+    "results/E1068/v1/qualification/flow_7/run/A_ledger.json": "333e38a43fc2e41981b836fda0c05312db068f4b91a9d43056b0a2b22aab08ef",
+    "results/E1068/v1/qualification/flow_7/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_7/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_7/run/A_terminal.json": "5497c59b05ad4df4799f4ba0501370022e59e6f1a224044bfdfe42dbcd5b0149",
+    "results/E1068/v1/qualification/flow_7/run/B.json": "4f6b7ebaa7a050eec0636f0bd998474f5605c29d7473bce67b8f13052972c545",
+    "results/E1068/v1/qualification/flow_7/run/B_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_7/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_7/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_7/run/B_terminal.json": "c4e5b9cd80e02d7c33b45a2907418a4690409d30f24c16964e18dd044870ab30",
+    "results/E1068/v1/qualification/flow_8/config.json": "af64ccf9eceeae3c955ffca99e45fe4e0cde6ad90b378d134ec26926c07b3c31",
+    "results/E1068/v1/qualification/flow_8/manifest.bin": "7a6da0849cdb52d93eb207c86c867eded90bbfcc6fe7f99b7d2a4c08dbd72481",
+    "results/E1068/v1/qualification/flow_8/run/A.json": "4abda9bf3ca6700f83667a106775c2c1628b7cbdc04f099fdaf9c9a537c3e6f1",
+    "results/E1068/v1/qualification/flow_8/run/A_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_8/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_8/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_8/run/A_terminal.json": "4e18b0ee4311eca3eadea5292f5653dd47c6e0051a7ac105345d1724270f8865",
+    "results/E1068/v1/qualification/flow_8/run/B_stderr.bin": "7b3e97a632b5ade8e5dc5ad380ca9a0df4fa77c378f000b033451f428822897a",
+    "results/E1068/v1/qualification/flow_8/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_8/run/B_terminal.json": "6a40e80587ea3a042c62894d6cf7c70b1bc9a4eff93b70e1cfe13caada4dbc45",
+    "results/E1068/v1/qualification/flow_9/config.json": "062f6d0b44e7668ea0c7f3524e10c9f566b9332efd2a6e03065936f57d37d648",
+    "results/E1068/v1/qualification/flow_9/manifest.bin": "86978ae4774fd7c00909037fe27facd034bef6974f3972a09480791b3c428e44",
+    "results/E1068/v1/qualification/flow_9/run/A.json": "734b741e2e01928472e4cc6376edd0ec1fb887883d590595c3917847440e96e4",
+    "results/E1068/v1/qualification/flow_9/run/A_ledger.json": "3286cef2bf4921ae450362b85b292fa256d99078cb53ff49e20255b6b5e5750c",
+    "results/E1068/v1/qualification/flow_9/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_9/run/A_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_9/run/A_terminal.json": "85657aabc4aa4a0567bb92b0df416665b8b73fa34370686224ac810bc8a33685",
+    "results/E1068/v1/qualification/flow_9/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_9/run/B_stdout.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1068/v1/qualification/flow_9/run/B_terminal.json": "9d7b0debb9052a32cc3dee006fe29623f42c1458262525f34b729338302ec1ce",
+    "tools/E1010_process_tree_v2.py": "a4f389f0b0592e42a9d8aa696c08a3b6b0f71642bc4ef5903869a4a8d563221a",
+    "tools/E1011_git_batches.py": "ce3f677c5d99f249018cafcab24b64ba35e913252e86c10d34f9c9d1f5c7e4dd",
+    "tools/E1039_lifecycle.py": "beb931c6346c168b40bf10a9176ac0cf59e3e158e9cef9f845fea9a827cba663",
+    "tools/E1047_lifecycle.py": "60111e084b3948f444e24043bd664740e04997785eecce496a34127dc976b7b7",
+    "tools/E1067_projection_A.py": "633c3385f0f877b7951bb6e376accdc2f5e9c1cbd31d2e12c5da4d988e109019",
+    "tools/E1067_projection_B.py": "5c7e78f66de145edc381b0d139d1328a253426158dec3f0dcedeeb92416ea0a8",
+    "tools/E1068_driver.py": "96b96f148c547355c4106a399df71f00ad3cb6dcf5b1318a8582d7013c9bf955",
+    "tools/E1068_io.py": "82b3fd198a34f6e769101aa0b7f888869272e548b3b555d60be2515bef066052",
+    "tools/E1068_lifecycle.py": "2740594db75438fcfab290a5c4552c32a51a39564462e86d73c45b361cb2febb",
+    "tools/E1068_projection_A.py": "178d56feb6dbc5396d8e62adaff5199938a1ba759c1dfc8c254e8353b0a38ecb",
+    "tools/E1068_projection_B.py": "a5a7e9f9564bcc33a635519dadbed84279f5375fc433ec5c12158767cb07e234",
+    "tools/E1068_worker.py": "22af88cd6cf299190f9f6b8b36f05040008eb6ced9ebdfc114709072c0aa5cf5",
+    "tools/E843_io.py": "4ec3bad1620a3ac96f10dfadad37399232da6f4ea498036009192afd5dd2dcae",
+    "tools/E844_io.py": "7834f458fdb92d078b1ad421e5942ecd79319683946e6ca56e68beb8d21c0e55",
+    "tools/E896_common.py": "83a5537384affcdae3e1ad344aa1a78815eda40f97ee55804ed144ec8898777e",
+    "tools/OP012_io.py": "458a16d230f010f14766263b7901883a92b3eac84c61acec2a978d6a2863bab6",
+    "tools/build_E1068_lifecycle_OP.py": "2daffeb6c1cb7879bca8061ce3388d9ade4bd71172a16c2acef71a8b317299f6",
+    "tools/build_E1068_scaffold_OP.py": "09061e813b4589238cbf57855edd69329909e0593e02677acc72e6b017bbb119",
+    "tools/prepare_E1068_history_OP.py": "da2a5694197ada05bff040cd44104c149f1f5af5634b09507d44974ded85867e",
+    "tools/qualify_E1068.py": "6d300f20fec6088e26b6b6a77f9a10ec1c0a669ac123fc9061a44690582887f3",
+    "tools/register_E1068_OP.py": "ac88f47ba72ef3614815563abaa611ace16bee44f9ef3496acc84fec4fe3ce0a",
+    "tools/run_E1068_final_OP.py": "09034f300e3f28960fb5feff6e3b88cd3830172a56821ba15ec9d47694ef7ce7",
+    "tools/run_E1068_freeze_OP.py": "6000d633e33cc035a9bbd5f449b3f79ecce2f34fddbc2f95187fc4a1bdb4f3da",
+    "tools/run_E1068_launch_OP.py": "f4c08aeecf8a855fe8bb567320a907c09d508c78b478982ebbb4a7652295fcd7",
+    "tools/run_E1068_prepare_OP.py": "2a3ed50aa9cdd0efaefa30026273975935fcfe8d9fdf8d849a15546068fdaf4a",
+    "tools/run_E1068_record_OP.py": "3367f56413ad5f84b64a1ba5f5874946cef1f0662d19243802137d82b8bab527",
+    "tools/run_with_storage_base_guard_v6_tree.py": "9848a50547cafcc1c4312e09da108a2070c48c502766159657f24e9de067182a",
+    "data/metadata/E1068_code_freeze.json": "598501e35071e057305eeeb59617001d664601a23773263f4bd35c4164778ae7",
+    "results/E1068/v1/launch_permit.json": "6719eadb2f696364468f0454bba1000e43cf9f31401abb264f3e8c1fe5d53f15",
+    "results/E1068/v1/analysis_intent.json": "1e3cead0cb2468399619783c91830858953adc19a64ad2dfc6533abe199288af"
+  },
+  "all_owned_children_ended": true,
+  "source_identity_after": true,
+  "new_source_requests": 0,
+  "new_source_prose_views": 0,
+  "parent_E1065_primary_unchanged": true
+}

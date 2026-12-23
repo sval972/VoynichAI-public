@@ -1,0 +1,25 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1264_LINE_INVENTORY_ORDER_PROTOCOL.md": "02f0c79486df3538b7ab45103464bba73fea3a1ff3ba6f84fb5c6d83898e964b",
+    "experiments/E1385_FIXED_JUNCTION_SUBSTITUTION_PROTOCOL.md": "d9bf2f3fa955fa8ed28be5b8e6200cbf08259c6e4a2166b342d3a20150abd4f8",
+    "reports/E1264_LINE_INVENTORY_ORDER_REPORT.md": "8f9b00715af830a47be5c6c9510ab58e22b1eb3e6a0d781954d9560cd355b9a7",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1255.py": "c32a581c8bf830c80f90cda8180bbe299f6db60a0fe9f0cc1d84ad976e95eb80",
+    "tools/E1264.py": "978258283cf142097b8c66d607798f52d0167c072651078ff3602024036191cf",
+    "tools/E1385.py": "6063834b6b4f9dd32ac4c80aa2968618b3b3958116ca6cafab800f9647af8842"
+  },
+  "lane": "TRAIN substitution adjacency at fixed junctions",
+  "passes_per_phase": 2,
+  "protected_access": false,
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "study": "E1385",
+  "wall_seconds_per_phase": 90
+}

@@ -1,0 +1,28 @@
+{
+  "frozen_utc": "2026-10-14T21:18:48.556438+00:00",
+  "before_sourcefree_option_queries": true,
+  "bindings": {
+    "experiments/E598_ALTERNATIVE_OBSERVATION_QUALIFICATION_PROTOCOL.md": "df10071f2393a1fbfe1a115c358ad70088b1de3248de9e097cd30f1a0a165d64",
+    "src/statistics/lazy_inverse_option_decision.py": "b14fcae234eb11aac8651631677ba029ea6434ed541bc1b7cc3b59abf7fc6b40",
+    "tests/test_lazy_inverse_option_decision.py": "5b489d211ada39783b2f1f7958687083cffe8e6f08ebbc5715ac8b2181a8e8f1",
+    "research/notes/E598_OPTION_SEARCH_EXACTNESS.md": "5ded3c9e30dd3c12695ef447cc79c7b7182b39fed350d757201121e940350efa",
+    "src/statistics/lazy_inverse_reading_decision_timed.py": "3470ccfb415777ecd985414db1153f72f094e0051d041d1f8934623344bd2fb3",
+    "results/E594/retention_validation.json": "5eed741577422fd38d7b021d51841f95917e2db2ecb19de9dc8c4b89d62fcbc8",
+    "results/E597/retention_validation.json": "9e54fcdbd25265d258a6c6daaabaec304aa4fbe7af57a5f8480807d23f59fd48",
+    "tools/register_E598_options.py": "d004a6656a535afa37597a9b4a5ba7b58fc05fd7b5149425e81fc56ae6c0c526",
+    "tools/prepare_E598_options.py": "7f8613abe806a58e61097d774cafdbac67d2536b1510da5e3698da1cdf860b4a",
+    "tools/run_E598_options.py": "1c5f591b14db54fb31ff84ccf8e4e0fd081ab122c2a4061863f7a90f04d90f30",
+    "tools/freeze_E598_options.py": "cd0abca06e299fd062adfbf6be38e7ff86e8d0ba96d6369d91420d372c60bdf5",
+    "tools/verify_E598_options.py": "293ff8720c4aaf0ce8257df980d8c9608beb0011f657f3e6137f21adb7a4b659"
+  },
+  "binary_models": 8316,
+  "PUA_models": 380,
+  "fixtures": 12,
+  "max_seconds": 600,
+  "max_question_seconds": 2,
+  "max_nodes": 100000,
+  "max_states": 100000,
+  "max_questions": 500000,
+  "max_artifact_bytes": 104857600,
+  "no_native_values": true
+}

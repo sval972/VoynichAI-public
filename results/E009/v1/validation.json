@@ -1,0 +1,53 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T21:11:50.361360+00:00",
+  "views": {
+    "IT|strict-v1": {
+      "scored_token_rows": 42753,
+      "generated_tokens_replayed": 85506,
+      "metric_rows_replayed": 960,
+      "folds": 5
+    },
+    "IT|uncertain-join-v1": {
+      "scored_token_rows": 42753,
+      "generated_tokens_replayed": 85506,
+      "metric_rows_replayed": 960,
+      "folds": 5
+    },
+    "IT|uncertain-split-v1": {
+      "scored_token_rows": 42753,
+      "generated_tokens_replayed": 85506,
+      "metric_rows_replayed": 960,
+      "folds": 5
+    },
+    "ZL|strict-v1": {
+      "scored_token_rows": 17046,
+      "generated_tokens_replayed": 34092,
+      "metric_rows_replayed": 960,
+      "folds": 5
+    },
+    "ZL|uncertain-join-v1": {
+      "scored_token_rows": 30711,
+      "generated_tokens_replayed": 61422,
+      "metric_rows_replayed": 960,
+      "folds": 5
+    },
+    "ZL|uncertain-split-v1": {
+      "scored_token_rows": 33132,
+      "generated_tokens_replayed": 66264,
+      "metric_rows_replayed": 960,
+      "folds": 5
+    }
+  },
+  "result_sha256": "30c20ee9a9c300b3d5eea3f378285607a9ee41e1ef5ea7b615df198a797e167d",
+  "verification_script_sha256": "3b095e063ea811d9e79d9841563409173cc305108c09b8a076d059b179b9ce06",
+  "checks": [
+    "All earlier sealed research preserved",
+    "All fitting counts reconstruct from fitting folios; no main holdout inputs",
+    "Every surface numerator, length normalizer, canonical mass and score reconstructed independently",
+    "Every generated token and latent sequence replays under independently computed conditional transitions",
+    "All diagnostics, capacity rows, paired folio scores and fixed-score resamples reconstruct; E006 M2P retained",
+    "72 scientific tests pass; IT policies identical"
+  ],
+  "test_output_sha256": "222f1b159a05e985ad2be6f4215dc8b143ce0511ba4c1182aa9d8dfba6a277dd"
+}

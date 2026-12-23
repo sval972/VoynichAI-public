@@ -1,0 +1,1 @@
+PASS internal selected-source/context/display/arithmetic/link/scope checks and exact preservation of inherited definitions. Unsubmitted and unpublished. Not external scholarly review or independent researcher replication. Novelty, redistribution rights, human authorship/responsibility and linguistic/palaeographic review remain unresolved. No decipherment claim.

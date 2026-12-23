@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "982148b9f686b6ea8dff9fe0e03580cb3a43deb0c66423bc100c4a1cdc0ff01d",
+  "primary_failure_retained": true,
+  "all_groups_witnesses_and_negative_values_retained": true,
+  "plain_language_complete": true,
+  "no_parameter_rescue_or_copying_inference": true,
+  "workers_closed_before_seal": true
+}

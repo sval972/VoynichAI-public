@@ -1,0 +1,435 @@
+{
+  "experiment": "E261",
+  "frozen_utc": "2026-10-04T19:15:50.163038+00:00",
+  "protocol": "experiments/E261_sealed_component_methods_synthesis_protocol_v1.md",
+  "sha256": "05856d4c6ff775a3638bd839af8d8b89188a0216ec36b33399635a49a7fb19fa",
+  "code": {
+    "tools/build_E261_sealed_claim_ledger.py": "6e1151d7db0b6a10fc38c45d686c1846acde7f65de4111ac65f24adb9b9a8a56",
+    "tools/register_E261_sealed_methods_synthesis.py": "34c6e7ca5c8a40da3e6949b8db2939711afff029c8be41a1ed03c03f620c2628"
+  },
+  "inputs": {
+    "literature/notes/LR015_JOINT_DECIPHERMENT_REVIEW.md": "cf84f81a55b5c808c64dbda198a70484ab89bd5e706eb9116abc8a56dc701ff7",
+    "reports/LR017_PALEOGRAPHIC_EVIDENCE_ACCESS_REVIEW.md": "104cd37698d106c83422138f8e3849b891862ea77add0fdca663288310dbbe76",
+    "results/E201/report_artifact_manifest.json": "edeb62935fee1e3ceb27a9ab0d19281d6ae367fe56b7e8a3200d2bdd48017a74",
+    "results/E201/v1/summary.json": "7d545aeead184534f761866d473a3867c1ad8b85412dc4057c049a7083d16231",
+    "results/E205/report_artifact_manifest.json": "d66cf65b0458bdfc437b0a999b1c7c8b426935d85806e21fc047a59b740f22e4",
+    "results/E205/v1/summary.json": "2e5d1b4a2d0f2a1f95aa93bc08439dbf7aecfec64001b9dbb5a4459935131efa",
+    "results/E247/report_artifact_manifest.json": "825d26ebf809a0c348eacc7cc94a204550386a829c712be098abb245e3f52904",
+    "results/E247/v1/summary.json": "8306a42c1c7712216d743e43398de6deb2c8f2d123bbd34c353428333110db38",
+    "results/E249/report_artifact_manifest.json": "85cf2ba103538b8e7d0c604c9c1c0665f346751d6af12f234bdbbee0343b0da8",
+    "results/E249/v1/recovery_rows.json": "4ecfa9501715bb977adc05ddf5a0c84e6511d338fc7115be318e606fd954225d",
+    "results/E249/v1/summary.json": "8b908e7b0295a47cd6f816173dbdf6f0d154d0771b8724f2e9ee0a8d1cd0efab",
+    "results/E250/report_artifact_manifest.json": "ee43451bddbed05fd834e26f6d2a8c6fa8ec1126ba145722749102144a6d9cf8",
+    "results/E250/v1/summary.json": "93708a899c5a38ae0564654741237e53d8bf1531d6ccbf66da80ac4c96e83789",
+    "results/E253/report_artifact_manifest.json": "ca8f1111c90e73cfc78861aa45a57e598808c596e3197acfb5c863ade50a99fb",
+    "results/E253/v1/coverage.json": "2457c12a2e566e7c8e84857e0cb2642de7e864a8cf18c443d1b84558583a6a55",
+    "results/E253/v1/summary.json": "d7f896f0a78ff5088dc7ce40040961cac438a1d93ca5a751ddeac0fc1ea06c49",
+    "results/E254/report_artifact_manifest.json": "518e59f6e766a10ae27c03cad076058733c324981f2b7e537a7e0155359a1dc7",
+    "results/E254/v1/case_rows.json": "43fde0142594870ee3d04a2d28cb889913fcc42edb6e67137520abe7a5d2e39a",
+    "results/E255/report_artifact_manifest.json": "56c1885baa6a7a11d199d7718b07fe264a0208c38cd7a662f6a78817845f014f",
+    "results/E256/report_artifact_manifest.json": "740a9336ccf3802645438ecad5e90a3866ab5942e9c8af60ee238b30c45aa79c",
+    "results/E256/v1/view_summary.json": "78387da1aa5604a68c8c563bee3719d111f3f8ef8a5db67185e17bd10a355c49",
+    "results/E257/report_artifact_manifest.json": "78c29f43ed8fe33e5b4ed59abdf0c688771e951d951340efbea6dffd2e8433fc",
+    "results/E257/v1/case_rows.json": "8036e25adb43f48117d1ab3c3d448b04f8185c9bf924aaa6a78d08bfaf7830e0",
+    "results/E258/report_artifact_manifest.json": "4415d08e68f763226762a4e8ce4f42c1c3db3a3d5ce449ea608625a6f939febb",
+    "results/E258/v1/summary.json": "dc7963c4eb5cb1debe465950f34e0438432d236acb94c465618a45ac06110d90",
+    "results/E258/v1/validation.json": "5a04fac418af7673b151814168894ae8cc76d679b26e8b10855d42539d39a6f3",
+    "results/LR015/report_artifact_manifest.json": "03352b9224f276966caecb5dc0197297ba50f08c8d140934ccb12f7449e12d47",
+    "results/LR017/report_artifact_manifest.json": "fe492d0eaff2652257ee5f761b016e8a8791f6d045973f2cadc415050dd000e8"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "source": "results/E201/v1/summary.json",
+      "path": [
+        "domains",
+        "canonical23",
+        "v1_accepted"
+      ],
+      "expected": 18913,
+      "description": "Original canonical accepted two-letter choices",
+      "operation": "value"
+    },
+    {
+      "id": "C02",
+      "source": "results/E201/v1/summary.json",
+      "path": [
+        "domains",
+        "canonical23",
+        "v1_basic_exact"
+      ],
+      "expected": 18711,
+      "description": "Original canonical choices with exact isolated decode",
+      "operation": "value"
+    },
+    {
+      "id": "C03",
+      "source": "results/E201/v1/summary.json",
+      "path": [
+        "domains",
+        "canonical23",
+        "v2_safe"
+      ],
+      "expected": 18711,
+      "description": "Stricter canonical safe two-letter choices",
+      "operation": "value"
+    },
+    {
+      "id": "C04",
+      "source": "results/E201/v1/summary.json",
+      "path": [
+        "per_pair"
+      ],
+      "expected": 529,
+      "description": "Canonical ordered source pairs with retained choice inventory",
+      "operation": "length"
+    },
+    {
+      "id": "C05",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "ZL_strict-v1",
+        "occurrences"
+      ],
+      "expected": 5682,
+      "description": "ZL strict retained token denominator",
+      "operation": "value"
+    },
+    {
+      "id": "C06",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "ZL_strict-v1",
+        "models",
+        "v2",
+        "supported_tokens"
+      ],
+      "expected": 5382,
+      "description": "ZL strict v2 supported tokens",
+      "operation": "value"
+    },
+    {
+      "id": "C07",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "ZL_strict-v1",
+        "models",
+        "v2",
+        "unparseable_tokens"
+      ],
+      "expected": 300,
+      "description": "ZL strict v2 unsupported tokens",
+      "operation": "value"
+    },
+    {
+      "id": "C08",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "ZL_strict-v1",
+        "models",
+        "v2",
+        "ambiguous_plaintext_supported_tokens"
+      ],
+      "expected": 3443,
+      "description": "ZL strict v2 multiple-stream supported tokens",
+      "operation": "value"
+    },
+    {
+      "id": "C09",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "IT_strict-v1",
+        "occurrences"
+      ],
+      "expected": 14251,
+      "description": "IT strict retained token denominator",
+      "operation": "value"
+    },
+    {
+      "id": "C10",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "IT_strict-v1",
+        "models",
+        "v2",
+        "unparseable_tokens"
+      ],
+      "expected": 913,
+      "description": "IT strict v2 unsupported tokens",
+      "operation": "value"
+    },
+    {
+      "id": "C11",
+      "source": "results/E253/v1/coverage.json",
+      "path": [
+        "line_statuses",
+        "identical"
+      ],
+      "expected": 423,
+      "description": "Complete retained concordant strict TRAINlines",
+      "operation": "value"
+    },
+    {
+      "id": "C12",
+      "source": "results/E253/v1/coverage.json",
+      "path": [
+        "identical_line_paired_positions"
+      ],
+      "expected": 3344,
+      "description": "Paired positions counted once on identical retained lines",
+      "operation": "value"
+    },
+    {
+      "id": "C13",
+      "source": "results/E253/v1/summary.json",
+      "path": [
+        "known_character_failure_paired_positions",
+        "v1"
+      ],
+      "expected": 116,
+      "description": "Known-character v1 failures on paired positions",
+      "operation": "value"
+    },
+    {
+      "id": "C14",
+      "source": "results/E253/v1/summary.json",
+      "path": [
+        "known_character_failure_paired_positions",
+        "v2"
+      ],
+      "expected": 156,
+      "description": "Known-character v2 failures on paired positions",
+      "operation": "value"
+    },
+    {
+      "id": "C15",
+      "source": "results/E256/v1/view_summary.json",
+      "path": [
+        "ZL_strict-v1",
+        "v2",
+        "category_counts",
+        "SUPPORTED_ONLY_WITH_COMPONENTS_SPANNING_GAPS"
+      ],
+      "expected": 126,
+      "description": "ZL v2 gap-only-supported lines",
+      "operation": "value"
+    },
+    {
+      "id": "C16",
+      "source": "results/E256/v1/view_summary.json",
+      "path": [
+        "ZL_strict-v1",
+        "v2",
+        "category_counts",
+        "UNSUPPORTED_EVEN_WITH_GAP_SPANNING"
+      ],
+      "expected": 109,
+      "description": "ZL v2 unsupported even spanning gaps",
+      "operation": "value"
+    },
+    {
+      "id": "C17",
+      "source": "results/E256/v1/view_summary.json",
+      "path": [
+        "IT_strict-v1",
+        "v2",
+        "category_counts",
+        "SUPPORTED_ONLY_WITH_COMPONENTS_SPANNING_GAPS"
+      ],
+      "expected": 305,
+      "description": "IT v2 gap-only-supported lines",
+      "operation": "value"
+    },
+    {
+      "id": "C18",
+      "source": "results/E256/v1/view_summary.json",
+      "path": [
+        "IT_strict-v1",
+        "v2",
+        "category_counts",
+        "UNSUPPORTED_EVEN_WITH_GAP_SPANNING"
+      ],
+      "expected": 359,
+      "description": "IT v2 unsupported even spanning gaps",
+      "operation": "value"
+    },
+    {
+      "id": "C19",
+      "source": "results/E258/v1/summary.json",
+      "path": [
+        "sourcefree_cases"
+      ],
+      "expected": 171990,
+      "description": "Exhaustive generated book/string/cut-set cases",
+      "operation": "value"
+    },
+    {
+      "id": "C20",
+      "source": "results/E258/v1/validation.json",
+      "path": [
+        "independent_barrier_subset_checks"
+      ],
+      "expected": 1175706,
+      "description": "Independent generated barrier-subset checks",
+      "operation": "value"
+    },
+    {
+      "id": "C21",
+      "source": "results/E258/v1/summary.json",
+      "path": [
+        "sourcefree_totals",
+        "positive_minimum_no_mandatory_cases"
+      ],
+      "expected": 1772,
+      "description": "Generated cases needing a crossing but no individually mandatory cut",
+      "operation": "value"
+    },
+    {
+      "id": "C22",
+      "source": "results/E247/v1/summary.json",
+      "path": [
+        "joint_path_string_disjoint_packets"
+      ],
+      "expected": 38,
+      "description": "Artificial joint path-mode versus text-mode disagreements",
+      "operation": "value"
+    },
+    {
+      "id": "C23",
+      "source": "results/E247/v1/summary.json",
+      "path": [
+        "known_model_key_path_string_disjoint_records"
+      ],
+      "expected": 114,
+      "description": "Artificial supplied-model/key path versus text-mode disagreements",
+      "operation": "value"
+    },
+    {
+      "id": "C24",
+      "source": "results/E249/v1/recovery_rows.json",
+      "path": [],
+      "expected": 14,
+      "description": "Exact broader natural key/rate requests of16",
+      "operation": "count_true",
+      "field": "exact_request"
+    },
+    {
+      "id": "C25",
+      "source": "results/E249/v1/summary.json",
+      "path": [
+        "pooled_loss_edits"
+      ],
+      "expected": 411,
+      "description": "Broader selected loss-condition edits of3840characters",
+      "operation": "value"
+    },
+    {
+      "id": "C26",
+      "source": "results/E254/v1/case_rows.json",
+      "path": [
+        0,
+        "improving_full_swaps"
+      ],
+      "expected": 0,
+      "description": "Fully reparsed improving swaps at old matching-English loss trap of253",
+      "operation": "value"
+    },
+    {
+      "id": "C27",
+      "source": "results/E254/v1/case_rows.json",
+      "path": [
+        1,
+        "improving_full_swaps"
+      ],
+      "expected": 0,
+      "description": "Fully reparsed improving swaps at old matching-English zero trap of253",
+      "operation": "value"
+    },
+    {
+      "id": "C28",
+      "source": "results/E257/v1/case_rows.json",
+      "path": [
+        0,
+        "new_exact_trials"
+      ],
+      "expected": 10,
+      "description": "Exact matching-English loss trials of32newstarts",
+      "operation": "value"
+    },
+    {
+      "id": "C29",
+      "source": "results/E257/v1/case_rows.json",
+      "path": [
+        1,
+        "new_exact_trials"
+      ],
+      "expected": 11,
+      "description": "Exact matching-English zero trials of32newstarts",
+      "operation": "value"
+    },
+    {
+      "id": "C30",
+      "source": "results/E257/v1/case_rows.json",
+      "path": [
+        0,
+        "chosen_metrics",
+        "edit_errors"
+      ],
+      "expected": 0,
+      "description": "Score-selected matching-English loss edits of480characters",
+      "operation": "value"
+    },
+    {
+      "id": "C31",
+      "source": "results/E257/v1/case_rows.json",
+      "path": [
+        1,
+        "chosen_metrics",
+        "edit_errors"
+      ],
+      "expected": 0,
+      "description": "Score-selected matching-English zero edits of480characters",
+      "operation": "value"
+    },
+    {
+      "id": "C32",
+      "source": "results/E250/v1/summary.json",
+      "path": [
+        "old_pruned"
+      ],
+      "expected": 1,
+      "description": "Old bound prunes of7590candidates",
+      "operation": "value"
+    },
+    {
+      "id": "C33",
+      "source": "results/E250/v1/summary.json",
+      "path": [
+        "new_pruned"
+      ],
+      "expected": 10,
+      "description": "New bound prunes of7590candidates",
+      "operation": "value"
+    },
+    {
+      "id": "C34",
+      "source": "results/E250/v1/summary.json",
+      "path": [
+        "candidates"
+      ],
+      "expected": 7590,
+      "description": "Paired candidate denominator",
+      "operation": "value"
+    }
+  ],
+  "before_ledger_or_manuscript": true,
+  "active_E259_E260_outcomes_excluded": true,
+  "internal_unsubmitted": true,
+  "prior_unique_hash_checks": 32691
+}

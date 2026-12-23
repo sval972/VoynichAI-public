@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T05:57:27.318522+00:00",
+  "verifier_sha256": "f62a7d461ccd2c5551b6e7010f7bf9201a12cda156a6d2c291b1fc514ac87fdc",
+  "new_numeric_cells_verified": 52,
+  "table_blocks_verified": 4,
+  "local_links_verified": 3,
+  "primary_PDF_pages": 8,
+  "exact_source_selectors": 7,
+  "earlier_manuscripts_unchanged": 3,
+  "prior_unique_hash_checks": 9473,
+  "new_native_data": false,
+  "internal_unpublished": true
+}

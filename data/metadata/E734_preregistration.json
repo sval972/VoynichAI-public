@@ -1,0 +1,29 @@
+{
+  "utc": "2026-10-16T17:50:16.894548+00:00",
+  "before_inverse_implementation_and_outcomes": true,
+  "bindings": {
+    "experiments/E734_INVERSE_LEXICAL_ORACLE_PROTOCOL.md": "4d3cebf02ca75de220280cb0ee0a04795650192de783ca11f813e8db5ff190fc",
+    "tools/register_E734_inverse.py": "4f2f98178ff648639eb764d840ee079983567e2f95c025ff6413faa2f5ba648d",
+    "results/E732/v1/block_consistency.jsonl.gz": "66def47b72246e4fd6f084a947d96f76563da9cfdd347f4afbd36664b7da7371",
+    "results/E732/v1/compiled_inventory.json": "1c9adca872aab41051faf076b609a27698452ffcac1634450d7c26bfe8a8b83c",
+    "results/E732/v1/summary.json": "a90af9f1bef3d479d07efc82b9de5cd56b58303fc29cc94c93bd224c94912476",
+    "results/E732/report_artifact_manifest.json": "8d982a580032ee0fcee55bd3c6e7cd14e3a49ba08126898bd4ad2b44ae21b18d",
+    "results/E733/v1/summary.json": "8e2fe69a8b5b8616f9439c4792f9d44e6df2d9577acfb6f0c3cfe15e74aad22c",
+    "results/E733/report_artifact_manifest.json": "5872d7614855f15e52bed806565527ceec5392ad07c25244d50c076d050843d5",
+    "reports/E733_FROZEN_JUNCTION_INVARIANTS_REPORT.md": "7f5b58466fb1d8daf849ed20b68ae0918bbd2e18d24b7bc1b57a5aebce7d64d3"
+  },
+  "vocabularies": [
+    "LOCAL_TYPES_ORACLE",
+    "EXPOSED_TRAIN_TYPES_ORACLE"
+  ],
+  "source_blocks": 534,
+  "ready_blocks": 526,
+  "max_states": 10000,
+  "max_edges": 100000,
+  "max_compiled_records": 1000000,
+  "max_trie_nodes": 1000000,
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864,
+  "source_unit_and_vocabulary_oracles": true,
+  "unknown_key_or_heldout_generalization_claimed": false
+}

@@ -1,0 +1,11 @@
+# E448 — Documented processing controls
+
+Registered before outputs. E447 inversion-only match failed; no native frame is accepted. Test one source-backed alternative, the exact arithmetic in pinned E433 scripts/gen_uv_plate.py. This does not establish the processing version of E444 or physical UV photography.
+
+New plate function copies the declared Gaussian background blur sigma=max(45,int(width*.035)), saturating blur−gray, minmax normalization,3×3 blur/scale1.4, saturated floor18, RGB merge and JPEG85. No other parameter candidate. Six scientific fixtures plus unchanged eight affine fixtures must pass. Audit runs the original pinned upstream script only on synthetic grayscale-as-RGB targets and compares exact output bytes/decoded pixels; raw source remains unchanged. Grayscale targets avoid RGB/Pillow rounding conflation in this qualification.
+
+Five fixed cases PCG448001/2/3/4,768-square worlds and512-square reference crops/annulus identical geometry to E446. Process original full world, crop, annular mask and JPEG85 to create reference. Target remains raw world during setup, then the declared plate+JPEG85 process precedes matching. Positive2 target is independently Pillow-warped world2 by the unchanged known affine. Negatives blank, unrelated and64-periodic remain. No new seed/margin/threshold sweep. Artifact records retain raw target, processed target and source.
+
+K1:14fixtures and exact original-script recipe conformance. K2: both positives ACCEPT unchanged E441gates and nine-probe planted-map error<=2px. K3: all three negatives REFUSE. K4: exact array replay and independent scalar partitions/residuals/quantiles/determinants/truth error<=1e-10, outputs frozen before audit. All gates required for qualification. A failure is bounded method failure; no native run under a failed joint gate. Shared OpenCV detector/recipe implementation explicit; byte comparison to the pinned source is conformance, not independent physical validation.
+
+Source-free only, no manual views/native/protected/class/transcription values. CPU one thread, producer/audit each expected<2minutes, maximum300seconds, <25MBdisk/<1GBRAM, disk guard physical-fault stop. No GPU/Azure/contact/publication/reset. Later native recipe application must separately freeze image/crop/resizing stage and qualify any processing-stage change. E443/E445/E447 preserved.

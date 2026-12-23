@@ -1,0 +1,16 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E436 — Public image API and fixed TRAIN coordinate frame
+
+E435's raw-asset request failed and remains sealed. This separate acquisition uses the public `folioimg` route explicitly documented by the preserved E434 static viewer: `https://voynich-sh.netlify.app/api/data?type=folioimg&folio=f85v_86r`. No cachebuster, authentication, browser, script execution, account action or alternative resource. This is an ordinary public GET, not a permission bypass. No retry if unavailable or challenged. Do not follow other API resources, glosses, processed images, fonts or corpus text.
+
+Second fixed request, only after successful image MIME and decode: `https://raw.githubusercontent.com/alessandroplaca-uro/voynich-spatial-data/7580dafa624cf23a63665f4819022003f8d128ef/rosettes/polygons_f85v_86r.json`, advertised 164,632 bytes / Git blob SHA1 7426a58503b03a6aafe65bf849db989549609858. Preserve raw bytes, SHA256, response/partial failures, UTC receipts and redirect counts. Up to two redirects restricted to the identical HTTPS host/path/query; no resource/folio substitution. Image cap 20 MiB / 100 million decoded pixels, polygon cap 1 MiB, socket 30 seconds, cooperative 300 seconds. Stop this acquisition on any non-image MIME, HTTP/authentication failure, decode failure or source mismatch.
+
+Physical group f85_f86, including fRos, is TRAIN in the unchanged split ledger. The candidate is an author-derived current viewer image; not a substituted institutional original or corpus correction. Do not open another physical group or change witnesses, tokenization, native roles or known-script roles. Polygon descriptions are not used as linguistic features. Original scan, crop, date and annotation-image binding remain UNKNOWN unless independently supported.
+
+Freeze F1: exact source/role/bytes and the 21 previously qualified geometry fixtures. F2: decoded size and polygon `imageWH` equal the documentary prediction 2412 × 2375, with exactly integer region id 1 available and its nonempty source envelope contained in the image. No resizing to make this pass, no alternative region or geometry. Parse decimal coordinates exactly as Fraction. Envelope plus 39 pixels is rounded outward and clipped explicitly for display; raw envelope and unclipped/clipped bounds are retained. Matching dimensions is a plausibility check, not original scan provenance.
+
+
+F4: independent receipt/hash/Git-blob/role audit and separate Decimal geometry reconstruction, exact crop pixels, view scope and original source bindings. Shared Pillow decoder and same-observer visual judgment are explicit limits. Bind acquired outputs before audit/views; incomplete acquisitions are audited as retained failures, not successful frames. No traces/letter-boundary adoption without a separate registered study.
+
+CPU only, expected under one minute and 25 MiB. Guard physical storage faults and stop/report Disk154 or NTFS140. No GPU, Azure, publishing, external contact or reset. Preserve originals; locally commit useful work. Every report includes plain-language question, approach, findings, limitations and next step. Source summary limited to 100 words per source with no quotations; our measurements and inferences separately labeled.

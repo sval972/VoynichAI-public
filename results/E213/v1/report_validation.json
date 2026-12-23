@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "b10ed0266e460534cdf401e3b41b48e2296e62f73b745720b80b13d84ba1667f",
+  "sealer_sha256": "7587b8816a8e031fbd973f5542d5613747a58186b0c8634826d044f242b1253d",
+  "numeric_facts_checked": 11,
+  "ideal_uniform_PRNG_limit_explicit": true,
+  "placeholder_only_support_scope": true,
+  "plain_language": true
+}

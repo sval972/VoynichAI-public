@@ -1,0 +1,13 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-01T02:58:25.814130+00:00",
+  "verifier_sha256": "76afc8dbcb555b33f341c8561008493998fcaf8a8a1bc4b6021c695c7e2d24ba",
+  "numeric_cells": 144,
+  "table_rows": 30,
+  "table_count": 5,
+  "figure_fold_cells": 40,
+  "prior_unique_hash_checks": 6784,
+  "main_holdout_used": false,
+  "new_model_fits": 0,
+  "limitations": "Independent selector/arithmetic/format replay; relies on sealed original scientific verification. Prose and visual judgments reviewed, not formally proved."
+}

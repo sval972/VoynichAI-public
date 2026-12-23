@@ -1,0 +1,22 @@
+{
+  "utc": "2026-10-22T16:50:31.940162+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_request": true,
+  "same_source_as_E1030_E1031_not_independent": true,
+  "all_member_payloads_DEFAULT_CLOSED": true,
+  "bindings": {
+    "experiments/E1032_UCI_OPAQUE_BUNDLE_DIRECTORY_PROTOCOL.md": "95dab045501d0de66abd461662d3c6d52393d0ba5cd49666c9b1e8f4ab202bf8",
+    "data/metadata/E1032_input_spec.json": "96e258a7c9a2af33d3e570bae8d0551e38a9963a193e1b0e33dc0f0b55ed0cc8",
+    "data/metadata/E1032_literal_bundle_history.json": "dbccd1c64a5c1c4448dd73d9233dcd3f2eb3c3949d5845653dd5d319e1cb12f5",
+    "reports/E1030_UCI_TRAJECTORY_SEMANTICS_DOCUMENTARY_REPORT.md": "880ef35d0ea85a925a28856648e25903f73d915ecf6ec13a7e56f3abe1913cba",
+    "reports/E1030_SIGNAL_INTERPRETATION_ADDENDUM.md": "e5e7dd5563982f6f4b97bc449bebe57898ce093bf07c0b0a230bf81d416fe3d9",
+    "reports/E1031_UCI_LITERAL_BUNDLE_LOCATOR_REPORT.md": "32ee5c890f01a40ae92810eccc2177558541ebec8190b4261e2c76371a0ae4ba",
+    "data/metadata/E1031_literal_lead_preservation_note.json": "aa62e58e95d7c9c0e3763f5731560bd064d462f709637ad79f37cea21d6e0968",
+    "results/E1031/v1/independent_audit.json": "31a0dca98b5da726ddeef8d6c130c4bd87f1d5fc8c4f566ebebb5d070c957154",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1026_no_body_preservation_note.json": "aae5ccc2dac89b86b0f6970237237452ae68d326c6cf017aca0281874b0cfa06",
+    "tools/E1007_zip_A.py": "9c746712f5d4adbd92a9fef95b0e87a54c1d736ccd7ec3fdc4775a77a5d1c1d2",
+    "tools/E1007_zip_B.py": "6bea493cf4135680157f93979d62241a9ba498e8ca9f20fa720d354fd45560f8",
+    "reports/E1007_BACKGROUND_ARCHIVE_IDENTITY_DIRECTORY_REPORT.md": "8093d57075c273fc53740828380d0cd168d0000a329d8ca76cc1161065e1bd9d"
+  }
+}

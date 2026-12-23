@@ -1,0 +1,148 @@
+{
+  "sources": {
+    "ZL": {
+      "source_rows": 2817,
+      "all_locus_types": {
+        "Ca": 1,
+        "Cc": 59,
+        "L0": 211,
+        "La": 7,
+        "Lc": 19,
+        "Lf": 100,
+        "Ln": 15,
+        "Lp": 1,
+        "Ls": 76,
+        "Lt": 19,
+        "Lx": 1,
+        "Lz": 194,
+        "P0": 1852,
+        "P1": 10,
+        "Pb": 107,
+        "Pc": 12,
+        "Pr": 6,
+        "Pt": 4,
+        "Ri": 60,
+        "Ro": 63
+      },
+      "qualified_locus_types": {
+        "Cc": 2,
+        "L0": 160,
+        "La": 4,
+        "Lc": 15,
+        "Lf": 88,
+        "Ln": 14,
+        "Lp": 1,
+        "Ls": 69,
+        "Lt": 14,
+        "Lx": 1,
+        "Lz": 163,
+        "P0": 696,
+        "P1": 6,
+        "Pb": 64,
+        "Pc": 8,
+        "Pr": 5,
+        "Pt": 4,
+        "Ri": 43,
+        "Ro": 50
+      },
+      "qualified_role_loci": {
+        "LABEL": 323,
+        "PROSE": 702,
+        "OTHER": 382
+      }
+    },
+    "IT": {
+      "source_rows": 2647,
+      "all_locus_types": {
+        "Cc": 48,
+        "L0": 72,
+        "La": 5,
+        "Lc": 16,
+        "Lf": 100,
+        "Ln": 15,
+        "Ls": 76,
+        "Lt": 19,
+        "Lz": 194,
+        "P0": 1851,
+        "P1": 10,
+        "Pb": 96,
+        "Pc": 12,
+        "Pr": 6,
+        "Pt": 4,
+        "Ri": 60,
+        "Ro": 63
+      },
+      "qualified_locus_types": {
+        "Cc": 24,
+        "L0": 70,
+        "La": 3,
+        "Lc": 12,
+        "Lf": 95,
+        "Ln": 15,
+        "Ls": 76,
+        "Lt": 18,
+        "Lz": 191,
+        "P0": 1593,
+        "P1": 10,
+        "Pb": 92,
+        "Pc": 10,
+        "Pr": 5,
+        "Pt": 4,
+        "Ri": 59,
+        "Ro": 58
+      },
+      "qualified_role_loci": {
+        "LABEL": 261,
+        "PROSE": 1603,
+        "OTHER": 471
+      }
+    }
+  },
+  "paired_loci": 2817,
+  "corroborated_loci": 843,
+  "paired_failure_reasons": {
+    "missing_witness": 170,
+    "unqualified_witness": 1367,
+    "whole_locus_literal_disagreement": 1736
+  },
+  "cohorts": {
+    "ZL": {
+      "all_types": 2167,
+      "label_types": 329,
+      "prose_types": 1941,
+      "cross_role_types": 103,
+      "candidate_types": 16,
+      "candidate_complete_single_label_types": 12,
+      "role_occurrences": {
+        "LABEL": 380,
+        "PROSE": 5751
+      }
+    },
+    "IT": {
+      "all_types": 3931,
+      "label_types": 290,
+      "prose_types": 3766,
+      "cross_role_types": 125,
+      "candidate_types": 24,
+      "candidate_complete_single_label_types": 7,
+      "role_occurrences": {
+        "LABEL": 354,
+        "PROSE": 14406
+      }
+    },
+    "PAIR": {
+      "all_types": 1373,
+      "label_types": 156,
+      "prose_types": 1269,
+      "cross_role_types": 52,
+      "candidate_types": 6,
+      "candidate_complete_single_label_types": 4,
+      "role_occurrences": {
+        "LABEL": 179,
+        "PROSE": 3392
+      }
+    }
+  },
+  "no_semantic_or_phonetic_assignment": true,
+  "no_independent_transcription_claim": true
+}

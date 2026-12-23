@@ -1,0 +1,117 @@
+{
+  "frozen_utc": "2026-10-13T00:22:27.238537+00:00",
+  "bindings": {
+    "experiments/E472_ORIENTED_SAMPLING_CONTROLS_PROTOCOL.md": "a2384c712b62a3aa40d96922c9985e095e4485c09bb6c5e86a98621db864fc04",
+    "src/imaging/oriented_sampling.py": "180c99d7ec78a4a8e362f1a05d3c53203c32793f592f500c5e2633d542f55b28",
+    "tests/test_oriented_sampling.py": "bb3673896dd948acb35585c8877bf8d25669b5fc79caf2df413af71aa84f4a5b",
+    "tools/register_E472_sampling.py": "bdeb64a7ebb5be1d79c809c48f8596d0c50390736d3f5884e61f6a7b6da2fcb0",
+    "tools/run_E472_sampling.py": "470adf74544b2d2939712d3ff48f83f6fcc53a794e3e89d95ccb84e31032149e",
+    "tools/verify_E472_sampling.py": "0458e9f5b606a2545af7879e4add62cf6f233c9f37f4c86b75d3f5515b13de7f",
+    "tools/freeze_E472_outputs.py": "11922721ba8a87c4241a4d259754b1bbbbc3fe8f01e4d5bd4369895995746ee1",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "cases": [
+    {
+      "name": "identity",
+      "origin": [
+        20,
+        30
+      ],
+      "along": [
+        1,
+        0
+      ],
+      "across": [
+        0,
+        1
+      ],
+      "expected": "pass"
+    },
+    {
+      "name": "quarter_turn",
+      "origin": [
+        80,
+        20
+      ],
+      "along": [
+        0,
+        1
+      ],
+      "across": [
+        -1,
+        0
+      ],
+      "expected": "pass"
+    },
+    {
+      "name": "oblique",
+      "origin": [
+        75,
+        25
+      ],
+      "along": [
+        "3/5",
+        "4/5"
+      ],
+      "across": [
+        "-4/5",
+        "3/5"
+      ],
+      "expected": "pass"
+    },
+    {
+      "name": "reverse",
+      "origin": [
+        90,
+        90
+      ],
+      "along": [
+        -1,
+        0
+      ],
+      "across": [
+        0,
+        -1
+      ],
+      "expected": "pass"
+    },
+    {
+      "name": "outside",
+      "origin": [
+        -1,
+        0
+      ],
+      "along": [
+        1,
+        0
+      ],
+      "across": [
+        0,
+        1
+      ],
+      "expected": "refuse"
+    },
+    {
+      "name": "degenerate",
+      "origin": [
+        20,
+        30
+      ],
+      "along": [
+        1,
+        0
+      ],
+      "across": [
+        1,
+        0
+      ],
+      "expected": "refuse"
+    }
+  ],
+  "size": [
+    32,
+    24
+  ],
+  "maximum_error": 1e-10,
+  "maximum_seconds": 300
+}

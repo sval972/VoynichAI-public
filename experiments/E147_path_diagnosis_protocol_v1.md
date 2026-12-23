@@ -1,0 +1,9 @@
+# E147: Frozen path-collapse and edit-length diagnosis
+
+No fitting, new source/native data, model change or decoding change. Use E145 final paired weights/features and E146 outputs/orders. Diagnose all42rows, with primary descriptive prediction on23development lines: original decoded total length is below359targets and median20permutation decoded total is larger than original. Preserve failed predictions. This assesses a mechanism of metric improvement, not characters/translation or population accuracy.
+
+For each original/reverse/rotate/mean/permutation path, preserve argmax-label counts, blank count, nonblank count N, adjacent repeated-nonblank count R and exact identity decoded length=N-R. Row permutations must preserve path-label counts exactly; only ordering and repetition collapse can change. Report output-length lower bounds abs(reference_length-prediction_length) alongside observed edits, without assigning a unique operation explanation.
+
+Compute ranges of deletion/insertion/substitution counts over every optimal edit path, using a DP recurrence that propagates each operation's minimum/maximum among transitions attaining minimal cost. Ranges are marginal and do not imply jointly attainable extrema. Verify with exhaustive tiny alignments and separate known cases, then independently reconstruct real-path counts and ranges. No per-character final-form frequencies, corrected strings, glyph ownership or language comparison. CPU under1minute; artifacts under5MB; prior hashes verified. Next determine data/capacity requirements rather than tuning this one exposed page.
+
+Exact control grid: all225pairs of binary-label sequences lengths0..3, compare marginal DP ranges with exhaustive legal alignments. Source masks/text unchanged. Prelock fixture cases exposed; full225grid and real diagnosis unrun. Class counts remain per-path opaque IDs for invariance checking, no historical final-form aggregation.

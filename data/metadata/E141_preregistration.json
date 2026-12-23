@@ -1,0 +1,25 @@
+{
+  "frozen_utc": "2026-10-02T05:04:51.050852+00:00",
+  "protocol": "experiments/E141_known_geometry_protocol_v1.md",
+  "sha256": "164291b0e6393d28b1b453eb55fa6ef891756f14697a78969c731f2c3336751f",
+  "inputs": {
+    "results/E140/report_artifact_manifest.json": "8cd1d0845dded3166c2bbceb2b4f89158d1ba8f52f44c5f72a53ba4e651b8484",
+    "data/raw/E083_sources/biblia_sample1.xml": "6626aeeec445ad4eeffefdd8047a16d4766890646b978506ee4ebeede4c3db6e",
+    "data/raw/E083_sources/biblia_sample1.jpg": "a7fd979b2573ecf539389b05e1291b6fb61da1a27b8b6574dae1540122326bd5",
+    "results/E100/v1/lines.jsonl.gz": "bb5dfa7f852b6760a7e21a910eb06c3a91f3525114a906f3fe363a32d09f0572",
+    "results/E100/v1/visual_selection.json": "7df0c70ddde679a88f391d68ba6feb2fa47590dcfd3c6f2fea63ea2a80dd6a3d",
+    "results/E099/v2/policy_ledger.json": "4a2237ae23d7240703b1310bf28fdec8e17a40a11d642805f74b052c11efe1c0"
+  },
+  "code": {
+    "src/imaging/annotation_geometry.py": "c3f9078af173936967d4446ad8605e3fc2252949ba62087a3d8c76ba513289e6",
+    "src/corpus/alto_markup.py": "3e92452a431f4cb515ccf014df4a5d2e06bd7b30c3f3236f879655f81f8dc09c",
+    "tests/test_annotation_geometry.py": "07e0b26e7e504371baa2628c5675c58755631f7442e429745b9f621c3b86ec2b",
+    "tools/run_known_geometry.py": "8d34facae0610d3f3f3e560f1c2b2aa672e8eba4ec2bf2a2a4c8b066cf8821df"
+  },
+  "prior_unique_hash_checks": 9142,
+  "primary": "all65positive contained boxes in matched pixel frame and zero positive-area pair overlaps",
+  "selection": "first4 + top4positive pairwise-area sums + first4invalid/outside, deduplicated <=12",
+  "known_script_geometric_only": true,
+  "source_policy_gates_unchanged": true,
+  "no_native_data": true
+}

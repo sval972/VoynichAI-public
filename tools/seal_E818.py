@@ -1,0 +1,16 @@
+from pathlib import Path
+import sys,json,hashlib
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.research_checkpoint_helpers_scoped_v3 import seal
+read=lambda p:json.loads((R/p).read_text(encoding='utf8'));sha=lambda p:hashlib.sha256((R/p).read_bytes()).hexdigest()
+B='results/E818/v1';a=read(B+'/independent_audit.json')
+assert a['P0']=='PASS_SCOPED_PROVENANCE' and a['P1']=='TABLE_RECORDED_WITH_UNCERTAINTY' and a['P2']=='ONE_KNOWN_DEVELOPMENT_REPEAT' and a['checked_bindings']==206 and a['confidence_counts']=={'HIGH':71,'MEDIUM':5,'LOW':1,'UNREADABLE':0}
+for p,h in a['bindings'].items():assert sha(p)==h,p
+s=read(B+'/final_supervisor.json');l=read(B+'/final_launch.json');g=read('logs/storage_resume_2026_10_03/OP_E818_final_v1_guard.json')
+assert s['child_ended'] and not s['timeout'] and s['returncode']==0 and s['child_pid']==l['child_pid'] and s['parent_pid']==l['parent_pid']==g['worker_pid'] and l['utc']<=a['utc']<=s['utc']<=g['finished_utc'] and g['worker_returncode']==0 and not g['stop_reason'] and not g['storage_events']
+for k in ['stdout','stderr']:assert sha(s[k+'_raw']['path'])==s[k+'_raw']['sha256']
+x=dict(source_path=a['source_path'],source_sha256=a['source_sha256'],PDF_page=98,DPI=216,deliberate_known_development_repeat=True,view_events=1,new_distinct_pages=0,new_acquisitions_or_rendering=0,complete_view=True,confidence_counts=a['confidence_counts'],combined_file_ledger=dict(acquisitions=1,successful_distinct=24,attempted_distinct=25,visual_events=26,twice_viewed=[98],prior_truncated_unread=[4],still_unrendered_unviewed=list(range(9,89))),physical_copy_collation='UNKNOWN',one_semantic_observer=True,external_review=False,no_native_or_protected_exposure=True,all_owned_children_ended=True,full_encoder='NOT_READY')
+with (R/'data/metadata/E818_exposure_log.json').open('x',encoding='utf8') as f:json.dump(x,f,indent=2);f.write('\n')
+paths=['logs/storage_resume_2026_10_03/'+tag+suffix for tag in ['OP_E818_pre_view_v1','OP_E818_final_v1'] for suffix in ['.log','_guard.json']]+['logs/source_history_lookups/E818_table_v1.json','logs/source_history_lookups/E818_manual_history_v1.json']
+note='E818 CLOSED:reg497300031/frozen0cd2ca1de before source; one deliberate known-development originalPNG98repeat216dpi/77tablecells(7base+70variants),71HIGH/5MEDIUM/1LOW. Sixuncertain variants preserved/no modernization or expansion. P0scopedPASS206bindings/P1TABLE_WITH_UNCERTAINTY/P2oneknownrepeat/P3encoderNOT_READY.42checks/8actualcheckerfunction syntheticstages/3realprocesscontrols/107runtimes; allchildrenended/guardsclean/no failedqualification. No crop/rotation/OCR/rerender/newacquisition/native/protected; exactgeometric vowelpositions/modifierforms ungrounded. Combinedfileoneacq/24successfuldistinct/25attemptedpages/26events,98twice/unread4preserved/9–88unrendered; copycollationUNKNOWN/lateredition separate. E816negative/E817missing1–3/E813negativeunchanged. Nextprospective restrictedrule4symbolicselector control mustrefuse sixuncertaincells anddisclose allknown-development; separate registration/no native trial. Latest95%remaining/goalACTIVEtoward29%.'
+print(seal('E818','reports/E818_WILLIS_PLANET_TABLE_TRANSCRIPTION_REPORT.md',note,paths,'Known-development 77-cell table transcription, six uncertain labels, no physical sign/slot reconstruction',a['bindings']))

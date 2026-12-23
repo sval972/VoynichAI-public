@@ -1,0 +1,1 @@
+PASS independent exact claim/document audit: 508 bindings, 237 inherited unchanged. [Validation](../../../results/E335/v1/validation.json). Internal, unsubmitted and unpublished; not external replication, novelty assessment, peer review or decipherment.

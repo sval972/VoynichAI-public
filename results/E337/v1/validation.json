@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all2790_supports_frequencies_8370_word_probabilities_exact": true,
+    "all8370_prefixes_270_mass_identities_shared_fallback_exact": true,
+    "all14_fixtures_retention_endpoints_pass": true,
+    "operational_producer300_independent300_peak1GiB": true
+  },
+  "joint_qualification_pass": true,
+  "cases": 2790,
+  "word_probabilities": 8370,
+  "prefix_probabilities": 8370,
+  "mass_identities": 270,
+  "supported_contexts": 35,
+  "fallback_contexts": 55,
+  "scientific_fixtures": 14,
+  "independent_saved_E336_kernels_no_pool_edit_ending_import": true,
+  "numerical_seconds": 0.32872740004677325,
+  "prior_unique_hash_checks": 36653,
+  "total_seconds": 49.09825480001746
+}

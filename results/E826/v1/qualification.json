@@ -1,0 +1,86 @@
+{
+  "utc": "2026-10-19T03:11:24.916474+00:00",
+  "status": "PASS",
+  "cases": [
+    "selection-valid",
+    "selection-1",
+    "selection-2",
+    "selection-3",
+    "selection-4",
+    "selection-5",
+    "selection-6",
+    "selection-7",
+    "selection-8",
+    "selection-structure-9",
+    "selection-structure-10",
+    "selection-structure-11",
+    "selection-structure-12",
+    "selection-structure-13",
+    "annotation-valid",
+    "sequence-valid",
+    "annotation-path",
+    "annotation-view_status",
+    "annotation-repeated_known_development",
+    "annotation-observations",
+    "annotation-inferences",
+    "annotation-unknowns",
+    "annotation-transcriptions",
+    "annotation-transcriptions",
+    "annotation-transcriptions",
+    "stopped-PARTIAL",
+    "missing-stop-PARTIAL",
+    "stopped-UNREADABLE",
+    "missing-stop-UNREADABLE",
+    "stopped-TRUNCATED",
+    "missing-stop-TRUNCATED",
+    "pending-intent",
+    "unfinished-complete",
+    "later-after-stop",
+    "wrong-time",
+    "wrong-page-order",
+    "owned-exclusive-before-launch",
+    "four-forms-valid",
+    "four-forms-missing",
+    "four-forms-medium-literal",
+    "four-forms-medium-shape",
+    "four-forms-empty-shape",
+    "four-forms-wrong-basis",
+    "four-forms-wrong-role",
+    "four-forms-wrong-value",
+    "four-forms-bool-index",
+    "four-forms-wrong-page",
+    "four-forms-missing-page",
+    "four-forms-incomplete",
+    "actual-corrupt-PNG-pre-view-refusal-no-final"
+  ],
+  "case_count": 50,
+  "stage_cases": [
+    {
+      "mode": "complete",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_actual_views": true
+    },
+    {
+      "mode": "stopped",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_actual_views": true
+    },
+    {
+      "mode": "pending",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_actual_views": true
+    },
+    {
+      "mode": "post-stop",
+      "actual_checker_functions": true,
+      "synthetic_orchestration_no_actual_views": true
+    }
+  ],
+  "corrupt_PNG_pre_view_refused_no_final_claimed": true,
+  "owned_process_cases": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "no_source_body_or_actual_image_views": true
+}

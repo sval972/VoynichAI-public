@@ -1,0 +1,46 @@
+{
+  "status": "pass",
+  "verifier_sha256": "b72872d076689870dd7f1f3f94374f4c8fc7d4e398781723e0ef8cf49d513415",
+  "fixtures": 66,
+  "source_case_book_model_reconstruction_exact": true,
+  "all_graph_fields_replayed": 64,
+  "shared_qualified_cached_graph_replay": true,
+  "independent_literal_forward_cases": [
+    {
+      "case_id": "00_0",
+      "literal_catalog_numeric_and_truth_selected_mass_exact": true
+    },
+    {
+      "case_id": "00_0.03",
+      "literal_catalog_numeric_and_truth_selected_mass_exact": true
+    },
+    {
+      "case_id": "01_0",
+      "literal_catalog_numeric_and_truth_selected_mass_exact": true
+    },
+    {
+      "case_id": "01_0.03",
+      "literal_catalog_numeric_and_truth_selected_mass_exact": true
+    },
+    {
+      "case_id": "08_0",
+      "literal_catalog_numeric_and_truth_selected_mass_exact": true
+    },
+    {
+      "case_id": "08_0.03",
+      "literal_catalog_numeric_and_truth_selected_mass_exact": true
+    },
+    {
+      "case_id": "09_0",
+      "literal_catalog_numeric_and_truth_selected_mass_exact": true
+    },
+    {
+      "case_id": "09_0.03",
+      "literal_catalog_numeric_and_truth_selected_mass_exact": true
+    }
+  ],
+  "independent_edit_metrics_strata_gates": true,
+  "independent_large_lex_extrema": false,
+  "prior_unique_hash_checks": 20547,
+  "seconds": 348.66691990000254
+}

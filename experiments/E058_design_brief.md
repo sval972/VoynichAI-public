@@ -1,0 +1,7 @@
+# E058 design brief - Exact saved-score rejection tradeoffs
+
+E056/E057 failed strict calibration; do not imply that failure alone proves no useful detector could ever be built. Audit their already saved scores to distinguish rank error from overlap of correct-match and absent-language distances. No new feature, query block, native text, source or operational threshold.
+
+For every frozen configuration and each calibration/evaluation role separately, enumerate all distinct acceptance outcomes obtainable by a single nearest-distance threshold with unique-rank tie policy unchanged. Preserve the reject-all option. Report accepted-correct, accepted-wrong and absent-language false accepts at every threshold boundary, with original query denominator including unscorable cases. These are post-outcome, in-sample oracle curves, not calibrated performance or a replacement test.
+
+Summarize maximum accepted-correct count attainable with zero accepted-wrong and zero absent false accepts, and the minimum absent false accepts needed for a predeclared75% correct-acceptance target when possible. Retain rank-limited unreachable targets. Do not collapse known and absent errors into a misleading shared denominator. Save full exact rational boundaries and query identities; independently reconstruct via a separate incremental sweep and brute enumeration. No selected threshold may be applied to native data. The result should guide a strategy review and close these fingerprint variants.

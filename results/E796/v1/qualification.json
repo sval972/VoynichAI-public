@@ -1,0 +1,931 @@
+{
+  "status": "PASS",
+  "source_free": true,
+  "no_network": true,
+  "cases": [
+    {
+      "name": "old_one_page",
+      "expected_ready": true,
+      "expected": {
+        "P2": "TREE_PAGE_SCHEMA_WITH_EMPTY_NODE_LABEL_ONLY",
+        "P3": "PAGE_STRUCTURE_METADATA_ONLY",
+        "root_type": "Document",
+        "visited_values": 7,
+        "complete_index": true,
+        "page_count": 1,
+        "node_count": 0,
+        "pages": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/page/0",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": 1,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "nodes": [],
+        "exact_typed_duplicate_indices": {
+          "pageptr": [],
+          "pagefile": [],
+          "pagetitle": []
+        },
+        "index_compact_ASCII_character_budget": 185,
+        "witness_identity": false,
+        "target_range_established": false,
+        "complete_rules": false
+      }
+    },
+    {
+      "name": "old_nested_order_escape",
+      "expected_ready": true,
+      "expected": {
+        "P2": "TREE_PAGE_SCHEMA_WITH_EMPTY_NODE_LABEL_ONLY",
+        "P3": "PAGE_STRUCTURE_METADATA_ONLY",
+        "root_type": "Monograph",
+        "visited_values": 26,
+        "complete_index": true,
+        "page_count": 4,
+        "node_count": 1,
+        "pages": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node/0/page/0",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": "00",
+            "pageptr_type": "str",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          },
+          {
+            "index": 1,
+            "source_JSON_pointer": "/node/0/page/1",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": 0,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          },
+          {
+            "index": 2,
+            "source_JSON_pointer": "/node/0/page/2",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": "0",
+            "pageptr_type": "str",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          },
+          {
+            "index": 3,
+            "source_JSON_pointer": "/node/1/a~1b~0c/0",
+            "pagetitle": "ARS NOTORIA",
+            "pagefile": "../retained-not-followed.jpg",
+            "pageptr": 4,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 1
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node/0",
+            "label_JSON_pointer": "/node/0/nodetitle",
+            "nodetitle": "Ars Notaria",
+            "nodetitle_type": "str",
+            "empty_object_label": false,
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 1,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "exact_typed_duplicate_indices": {
+          "pageptr": [],
+          "pagefile": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "pagetitle": [
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        },
+        "index_compact_ASCII_character_budget": 1031,
+        "witness_identity": false,
+        "target_range_established": false,
+        "complete_rules": false
+      }
+    },
+    {
+      "name": "old_typed_duplicates",
+      "expected_ready": true,
+      "expected": {
+        "P2": "TREE_PAGE_SCHEMA_WITH_EMPTY_NODE_LABEL_ONLY",
+        "P3": "PAGE_STRUCTURE_METADATA_ONLY",
+        "root_type": "Document",
+        "visited_values": 23,
+        "complete_index": true,
+        "page_count": 5,
+        "node_count": 0,
+        "pages": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/page/0",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": 0,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          },
+          {
+            "index": 1,
+            "source_JSON_pointer": "/page/1",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": "0",
+            "pageptr_type": "str",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          },
+          {
+            "index": 2,
+            "source_JSON_pointer": "/page/2",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": "00",
+            "pageptr_type": "str",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          },
+          {
+            "index": 3,
+            "source_JSON_pointer": "/page/3",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": 0,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          },
+          {
+            "index": 4,
+            "source_JSON_pointer": "/page/4",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": "0",
+            "pageptr_type": "str",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "nodes": [],
+        "exact_typed_duplicate_indices": {
+          "pageptr": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "pagefile": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ],
+          "pagetitle": [
+            [
+              0,
+              1,
+              2,
+              3,
+              4
+            ]
+          ]
+        },
+        "index_compact_ASCII_character_budget": 932,
+        "witness_identity": false,
+        "target_range_established": false,
+        "complete_rules": false
+      }
+    },
+    {
+      "name": "old_lone_surrogate",
+      "expected_ready": true,
+      "expected": {
+        "P2": "TREE_PAGE_SCHEMA_WITH_EMPTY_NODE_LABEL_ONLY",
+        "P3": "PAGE_STRUCTURE_METADATA_ONLY",
+        "root_type": "Document",
+        "visited_values": 9,
+        "complete_index": true,
+        "page_count": 1,
+        "node_count": 1,
+        "pages": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node/page/0",
+            "pagetitle": "\ud800",
+            "pagefile": "leaf.jpg",
+            "pageptr": 7,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node",
+            "label_JSON_pointer": "/node/nodetitle",
+            "nodetitle": "\ud800",
+            "nodetitle_type": "str",
+            "empty_object_label": false,
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "exact_typed_duplicate_indices": {
+          "pageptr": [],
+          "pagefile": [],
+          "pagetitle": []
+        },
+        "index_compact_ASCII_character_budget": 411,
+        "witness_identity": false,
+        "target_range_established": false,
+        "complete_rules": false
+      }
+    },
+    {
+      "name": "old_list",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_empty",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_error",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_false_success",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_no_type",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_empty_type",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_no_root_page_or_node",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_no_pages",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_bad_node",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_bad_page_1{'pagetitle': ''}",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_bad_page_1{'pagefile': []}",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_bad_page_1{'pageptr': True}",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_bad_page_1{'pageptr': -1}",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_bad_page_1{'pageptr': '\uff11\uff12'}",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_bad_page_1{'pageptr': '11111111111'}",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_bad_page_1{'pageptr': None}",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_missing_pagetitle",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_missing_pagefile",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_missing_pageptr",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_depth64_boundary",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_depth63_page_depth64_scalars",
+      "expected_ready": true,
+      "expected": {
+        "P2": "TREE_PAGE_SCHEMA_WITH_EMPTY_NODE_LABEL_ONLY",
+        "P3": "PAGE_STRUCTURE_METADATA_ONLY",
+        "root_type": "Document",
+        "visited_values": 68,
+        "complete_index": true,
+        "page_count": 1,
+        "node_count": 0,
+        "pages": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/page/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0/0",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": 1,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "nodes": [],
+        "exact_typed_duplicate_indices": {
+          "pageptr": [],
+          "pagefile": [],
+          "pagetitle": []
+        },
+        "index_compact_ASCII_character_budget": 307,
+        "witness_identity": false,
+        "target_range_established": false,
+        "complete_rules": false
+      }
+    },
+    {
+      "name": "old_over_values",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_queue_bound",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_page_and_index_bound",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_repeated_long_path_resource",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "old_exact_phrase_spacing",
+      "expected_ready": true,
+      "expected": {
+        "P2": "TREE_PAGE_SCHEMA_WITH_EMPTY_NODE_LABEL_ONLY",
+        "P3": "PAGE_STRUCTURE_METADATA_ONLY",
+        "root_type": "Document",
+        "visited_values": 7,
+        "complete_index": true,
+        "page_count": 1,
+        "node_count": 0,
+        "pages": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/page/0",
+            "pagetitle": "ars  notaria; ars-notoria",
+            "pagefile": "leaf.jpg",
+            "pageptr": 1,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "nodes": [],
+        "exact_typed_duplicate_indices": {
+          "pageptr": [],
+          "pagefile": [],
+          "pagetitle": []
+        },
+        "index_compact_ASCII_character_budget": 206,
+        "witness_identity": false,
+        "target_range_established": false,
+        "complete_rules": false
+      }
+    },
+    {
+      "name": "node_label_{}",
+      "expected_ready": true,
+      "expected": {
+        "P2": "TREE_PAGE_SCHEMA_WITH_EMPTY_NODE_LABEL_ONLY",
+        "P3": "PAGE_STRUCTURE_METADATA_ONLY",
+        "root_type": "Document",
+        "visited_values": 9,
+        "complete_index": true,
+        "page_count": 1,
+        "node_count": 1,
+        "pages": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node/page/0",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": 1,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node",
+            "label_JSON_pointer": "/node/nodetitle",
+            "nodetitle": {},
+            "nodetitle_type": "dict",
+            "empty_object_label": true,
+            "literal_casefold_phrase_counts": null
+          }
+        ],
+        "exact_typed_duplicate_indices": {
+          "pageptr": [],
+          "pagefile": [],
+          "pagetitle": []
+        },
+        "index_compact_ASCII_character_budget": 374,
+        "witness_identity": false,
+        "target_range_established": false,
+        "complete_rules": false
+      }
+    },
+    {
+      "name": "node_label_''",
+      "expected_ready": true,
+      "expected": {
+        "P2": "TREE_PAGE_SCHEMA_WITH_EMPTY_NODE_LABEL_ONLY",
+        "P3": "PAGE_STRUCTURE_METADATA_ONLY",
+        "root_type": "Document",
+        "visited_values": 9,
+        "complete_index": true,
+        "page_count": 1,
+        "node_count": 1,
+        "pages": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node/page/0",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": 1,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node",
+            "label_JSON_pointer": "/node/nodetitle",
+            "nodetitle": "",
+            "nodetitle_type": "str",
+            "empty_object_label": false,
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "exact_typed_duplicate_indices": {
+          "pageptr": [],
+          "pagefile": [],
+          "pagetitle": []
+        },
+        "index_compact_ASCII_character_budget": 403,
+        "witness_identity": false,
+        "target_range_established": false,
+        "complete_rules": false
+      }
+    },
+    {
+      "name": "node_label_'Ars Notaria'",
+      "expected_ready": true,
+      "expected": {
+        "P2": "TREE_PAGE_SCHEMA_WITH_EMPTY_NODE_LABEL_ONLY",
+        "P3": "PAGE_STRUCTURE_METADATA_ONLY",
+        "root_type": "Document",
+        "visited_values": 9,
+        "complete_index": true,
+        "page_count": 1,
+        "node_count": 1,
+        "pages": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node/page/0",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": 1,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node",
+            "label_JSON_pointer": "/node/nodetitle",
+            "nodetitle": "Ars Notaria",
+            "nodetitle_type": "str",
+            "empty_object_label": false,
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 1,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "exact_typed_duplicate_indices": {
+          "pageptr": [],
+          "pagefile": [],
+          "pagetitle": []
+        },
+        "index_compact_ASCII_character_budget": 414,
+        "witness_identity": false,
+        "target_range_established": false,
+        "complete_rules": false
+      }
+    },
+    {
+      "name": "node_label_{'x': 1}",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "node_label_[]",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "node_label_[1]",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "node_label_None",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "node_label_False",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "node_label_0",
+      "expected_ready": false,
+      "expected": {
+        "P2": "TREE_NOT_READY",
+        "P3": "NOT_READY",
+        "reason": "TREE_SCHEMA_OR_RESOURCE_BOUND",
+        "complete_index": false
+      }
+    },
+    {
+      "name": "nested_empty_and_string",
+      "expected_ready": true,
+      "expected": {
+        "P2": "TREE_PAGE_SCHEMA_WITH_EMPTY_NODE_LABEL_ONLY",
+        "P3": "PAGE_STRUCTURE_METADATA_ONLY",
+        "root_type": "Monograph",
+        "visited_values": 23,
+        "complete_index": true,
+        "page_count": 3,
+        "node_count": 3,
+        "pages": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node/node/0/page/0",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": 0,
+            "pageptr_type": "int",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          },
+          {
+            "index": 1,
+            "source_JSON_pointer": "/node/node/0/page/1",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": "0",
+            "pageptr_type": "str",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          },
+          {
+            "index": 2,
+            "source_JSON_pointer": "/node/node/1/page/0",
+            "pagetitle": "Leaf",
+            "pagefile": "leaf.jpg",
+            "pageptr": "00",
+            "pageptr_type": "str",
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          }
+        ],
+        "nodes": [
+          {
+            "index": 0,
+            "source_JSON_pointer": "/node",
+            "label_JSON_pointer": "/node/nodetitle",
+            "nodetitle": {},
+            "nodetitle_type": "dict",
+            "empty_object_label": true,
+            "literal_casefold_phrase_counts": null
+          },
+          {
+            "index": 1,
+            "source_JSON_pointer": "/node/node/0",
+            "label_JSON_pointer": "/node/node/0/nodetitle",
+            "nodetitle": "x",
+            "nodetitle_type": "str",
+            "empty_object_label": false,
+            "literal_casefold_phrase_counts": {
+              "ars notaria": 0,
+              "ars notoria": 0
+            }
+          },
+          {
+            "index": 2,
+            "source_JSON_pointer": "/node/node/1",
+            "label_JSON_pointer": "/node/node/1/nodetitle",
+            "nodetitle": {},
+            "nodetitle_type": "dict",
+            "empty_object_label": true,
+            "literal_casefold_phrase_counts": null
+          }
+        ],
+        "exact_typed_duplicate_indices": {
+          "pageptr": [],
+          "pagefile": [
+            [
+              0,
+              1,
+              2
+            ]
+          ],
+          "pagetitle": [
+            [
+              0,
+              1,
+              2
+            ]
+          ]
+        },
+        "index_compact_ASCII_character_budget": 1206,
+        "witness_identity": false,
+        "target_range_established": false,
+        "complete_rules": false
+      }
+    }
+  ],
+  "source_mutation_checked": false,
+  "source_free_fixture_nonmutation_checked": true,
+  "reading_controls": 5,
+  "exclusive_path_control": true
+}

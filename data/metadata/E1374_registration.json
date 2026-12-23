@@ -1,0 +1,33 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1371_exposure_and_closure.json": "e6b23ed715c9de3e2340698dd274b5138d9a64028cdac29214897edff35678ec",
+    "data/metadata/E1372_exposure_and_closure.json": "5020198a4daaf364b219fc3aaac8d7338e978b71888c34e0415a76bf5e5d80fc",
+    "data/metadata/E1373_exposure_and_closure.json": "cecb9dfe7ccf1be27ec561ae1f15cbad096296c7c3f5bc1fcf831a426389bae5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1374_ONE_COUPLED_PAIR_PROTOCOL.md": "10308b644d15214081c98a6b9fab897ff224798904bf31e3391c962902a76877",
+    "tools/E1371.py": "b95cc4301271bc019f2496819320d593836a5baacc1db121016e205043eb4fea",
+    "tools/E1372.py": "74c67e188bdff03968da98e234878b9596e69fd99541c78daf65c1053e26a60c",
+    "tools/E1373.py": "db99e3e9d711eaf7b530b33d62377b5c7f18b0df443ab39927225bdeae9493e0",
+    "tools/E1374.py": "3406732f0ec99af2682a420bfc3e271604699b8389ffec12f11707ea86ccba29"
+  },
+  "lane": "adaptive TRAIN sparse word-pair production",
+  "passes_per_phase": 4,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1371/producer.json.gz": "3b4597299d24c9c0445707d6987272044d9b48d23d6801722878f88f76bc4be2",
+      "results/E1373/auditor.json.gz": "24d5db322eac26c68d380498aaad6f57c44b1e85e3ca0fe53bab7505099a17c2"
+    },
+    "producer": {
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1371/producer.json.gz": "3b4597299d24c9c0445707d6987272044d9b48d23d6801722878f88f76bc4be2",
+      "results/E1373/producer.json.gz": "329e59363cd361574cc4d4a51da3c963d011998861a1f4dc8c5b9c083bb069e2"
+    }
+  },
+  "study": "E1374",
+  "wall_seconds_per_phase": 90
+}

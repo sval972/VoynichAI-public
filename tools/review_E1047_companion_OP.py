@@ -1,0 +1,10 @@
+from pathlib import Path
+import sys,subprocess
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import read,write,sha,now
+seal=read('results/E1037/report_artifact_manifest.json');inputs={}
+for role in ['A','B']:
+ wp='results/E1037/v1/run/'+role+'.json';assert sha(wp)==seal['hashes'][wp];w=read(wp);lp=w['ledger']['path'];assert sha(lp)==w['ledger']['SHA256']==seal['hashes'][lp];records=read(lp)['records'];matches=[r for r in records if r['source_metadata']['name']=='uji2.names'];assert len(matches)==1;record=matches[0];files=[d for d in w['files']if d['source_index']==record['source_index']];assert len(files)==1;d=files[0];assert d['bytes']==record['measured_bytes']==11793 and d['SHA256']==record['measured_SHA256']and sha(d['path'])==d['SHA256']==seal['hashes'][d['path']];inputs[role]=dict(path=d['path'],bytes=d['bytes'],SHA256=d['SHA256'],source_index=d['source_index'])
+assert inputs['A']['SHA256']==inputs['B']['SHA256'];history='data/metadata/E1047_companion_history.json';subprocess.run([sys.executable,'-B','-X','utf8','tools/lookup_source_history.py','--sha256',inputs['A']['SHA256'],'--output',history],cwd=R,check=True)
+write('data/metadata/E1047_companion_review.json',dict(utc=now(),literal_basename='uji2.names',inputs=inputs,source_archive='results/E1036/v1/raw/retained_entity.bin',source_archive_SHA256='0881b522911b99d9922820289441b50fd3d307f71cd7f9cc70e86872424a5f90',prior_permission='OPAQUE_MEMBER_INTEGRITY_ONLY_FOR_THIS_COMPANION',prior_prose_human_views_in_known_scopes=0,known_history_not_first_use_or_pristine=True,source_dependence_on_E1034_website_prose_UNKNOWN=True,manual_review=['E1034 point/contact/format report','E1036 directory and attribution correction','E1037 opaque integrity protocol/result','current state names-prose CLOSED'],E1034_contact_False_unchanged=True,no_body_decoding_or_example_scan_in_this_review=True,no_new_retrieval_or_archive_extraction=True))
+print('E1047 exact cached companion identity/history reviewed; two preserved11793byte copies, no prose decoding/view.')

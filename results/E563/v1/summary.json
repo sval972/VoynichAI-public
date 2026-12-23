@@ -1,0 +1,10 @@
+{
+  "status": "pass_execution",
+  "cases": 6,
+  "P1": "PASS_12_FIXTURES",
+  "P2": true,
+  "P3": true,
+  "joint_registered_control_readiness": true,
+  "body_seconds": 7.177368999924511,
+  "no_native_pixels": true
+}

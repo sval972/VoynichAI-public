@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-23T04:26:02.987907+00:00",
+  "before_implementation_or_query": true,
+  "primary_forecast": true,
+  "not_blind_or_independent_replication": true,
+  "bindings": {
+    "reports/E774_CNT_EDITORIAL_CONTEXT_REPORT.md": "d5fe7ad0637bd92accd4f5e8ce75c340042b5dcdb363ea6d32b5b81b4951a976",
+    "reports/E773_CNT_OPENING_IDENTITY_MAPPING_REPORT.md": "7b505c2af0914efcb35444c27e3d6594564c55fedd2fed3634a0fd0e1b930205",
+    "reports/E778_SCHMITZ_WORD_REGION_ADMISSION_REPORT.md": "1bb618af0856a257020a050ac6046e619a75b48fbbe2f27ba2d403593da8fb35",
+    "reports/LR115_MEDIEVAL_SHORTHAND_RULE_READINESS_REPORT.md": "56a7919171c8a7ecd1e6dc4cbbbd0c0a9acf217d9fa2de5c536492763b668098",
+    "reports/LR137_HAINES_WITNESS_DELIVERY_REPORT.md": "bc4c45c8bdc7ab7da803de0168148a1e879d2086d943a4b0a280c89febb2a1cc",
+    "experiments/LR137_HAINES_WITNESS_DELIVERY_PROTOCOL.md": "12335b2e758424501eb05776a9f6eec3578725f15346aa1fc8a23f0f014eb756",
+    "reports/LR144_ARUNDEL_WITNESS_CATALOGUE_REPORT.md": "ce92ec4f11dde9e4e58da48b7fb6675cbca5932a0e55f18770c338561849c513",
+    "reports/LR145_LITERAL_ARUNDEL_RECORD_REPORT.md": "1b0437f20c09ac496af6334710c42cc1ae75975d817c6ecfb44ebb7d52409e31",
+    "experiments/LR145_LITERAL_ARUNDEL_RECORD_PROTOCOL.md": "fffe59ebb704f1442b67a29db0ef55610afc87364bd880698a4a722dffb1594c",
+    "reports/E963_COMPENDIUM_LOCATOR_NEGATIVE_REPORT.md": "4d760864dbde04aa1400994e74581bbcb8ae29cfa1cd9b455bce023fbd4855c5",
+    "reports/E1063_RECENT_BIBLIOGRAPHIC_INVENTORY_REPORT.md": "63dd09a3233131aaed67ad8751f138e9bb206e6b95f4c574773177b29f111e13",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "data/metadata/E1064_BL_source_history.json": "498fe16690d5a672effcd201f05e0dee7b03db8cc632d831d41dac169e036560",
+    "results/OP012/lookups/E1064_BL.json": "25423dc44bd081799956230f39f2feaab75e3cb5c919874dcdfd3b491a84fc4e",
+    "data/metadata/E1064_CAT_source_history.json": "d285fd78df85db2ced9a05845de78488d5e12262224d4a5f6e0d9b34997c7e21",
+    "results/OP012/lookups/E1064_CAT.json": "659188d32f0bc668588ed2950001ed2ced0d19cab6ad31f2f8ff7dd52b7ba7ef",
+    "data/metadata/E1064_BARE_source_history.json": "d33dea2a27267b1d87ac9d801f90cbaeb8de675b3db6c791fe87394836740313",
+    "results/OP012/lookups/E1064_BARE.json": "a0c916299e066717644429a6ed1d69ada943c2057fa0f1ecd1b4530f1ba5bfd0",
+    "experiments/E1064_ADD21164_INSTITUTIONAL_DISCOVERY_PROTOCOL.md": "48226b0e549f289a2a1a1940d2c44b1295fbc07de6be41a7da021f6e1d659769",
+    "tools/register_E1064_OP.py": "f0038f4c11305f297a4834c8ff8de226d93cc0d4d6ebd8d1cbd34fd57ad0743b",
+    "data/metadata/E1064_input_spec.json": "cf936bb1ab28abadcf3f16a3c0945952402254926b11b77f923246d74f714c16",
+    "data/metadata/E1064_prior_source_review.json": "790485b861513cf46d15bd681a3cfa72ec58df7ec2bc83c1f9c20591213e129d"
+  }
+}

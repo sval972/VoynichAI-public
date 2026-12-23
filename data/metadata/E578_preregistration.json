@@ -1,0 +1,52 @@
+{
+  "frozen_utc": "2026-10-14T16:37:12.193539+00:00",
+  "before_connected_inference_input_packaging": true,
+  "bindings": {
+    "experiments/E578_FROZEN_CONNECTED_INFERENCE_PROTOCOL.md": "c87b6a6211e490fdc5a8480db61a687175b794ced643fece5c2a10c437c5f4b7",
+    "tools/E578_frozen_candidate_builder.py": "77961dca70ee42ae7df9ddb1cec8ab39ad87b18b726584f4ada275267fc4ff4a",
+    "tests/test_frozen_candidate_builder.py": "313f8ba419e2e713fd6a0e573e8ca5d7b36eab423ede50283500f05750d22c10",
+    "tools/E578_clone_registered_pipeline.py": "215901fd3ee6fac843f5784b99168ab68723520af30388a0f174166e321c2e2b",
+    "tools/register_E578_known.py": "bcd6e78b363c6697587771304ccdc97d194185b07a3f0323058274b153f0c788",
+    "tools/prepare_E578_known.py": "ef03b06fd73b049912fdcaab0f2e2fb2e7065a7dc930b396857c91fae5057272",
+    "tools/run_E578_known.py": "9b5ed129016bc16332096c5a00392a01fe12a8436a7f3a08166ad90a0841ae4c",
+    "tools/freeze_E578_known.py": "f794c3efcc95ab9fa8c6bfffeea1a13d5541687f5800c8639bc02854352263ab",
+    "tools/verify_E578_known.py": "ad5570b6d282c54fa72eca9a3a99f7f30eb1d34939036c2a89095761cd006870",
+    "data/metadata/E578_pipeline_reuse.json": "d53a05c6e57871251075a0e12da6eb61d361a9e9a14f483bc1da3ae14f7c4745",
+    "tools/run_E574_known.py": "6e8659a986632cf1b3d9ff2b2a27139c9eafd1229befbe7e4e210ae8961b653d",
+    "tools/freeze_E574_known.py": "cdcaa946e6a424225c7b6d7eee46996bb2e226d5575f344216f72df53da95e6b",
+    "tools/verify_E574_known.py": "d434074a8c9c3b8a5b6feb7a0ef797e0985e19aecfd5a7bf660ca45997f344fb",
+    "tools/E574_independent_word_relations.py": "9db34ccdf21982eb3344caef6b0fa0e48a718efbd2093eac309665dadde24b29",
+    "src/statistics/partial_inverse_code_families.py": "ad01798dfa109dcdb220486a38610cb205ab2c2e85d66c86dad3f4e567431baf",
+    "src/statistics/partial_family_reading_queries.py": "fd9868e0cf8f9465a5739572d2463c4a67f007d7ac82ff63b7b4fe652a052dee",
+    "src/statistics/finite_cylinder_cover.py": "92e407f00071fad1cd34946c234441151b6b6e6562eb0e8abf58fbb49121b840",
+    "src/statistics/unit_expansion_crib.py": "5ed92b398521234378c3c1860e5bd8cf5eb9c986097c748b25a3314dc39123a4",
+    "src/statistics/codeword_decodability.py": "4bdc9d6abfb10153d6bb2b241a83a68370cf964e8a417a9df3b3095d428ddd6a",
+    "src/statistics/lexical_unit_automorphisms.py": "61c67ebfb001282866c7453bf249908471df6f42106fd9cc6ff0d5e9dd54c423",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f",
+    "results/E574/v1/audit_truth.json": "8ebe24d72cfeb99c26453bba5ca4fa27e5d376767ece94b2b30a4c7da51f2df9",
+    "results/E574/v1/oracle_qualification.json": "a3aed85eb3956edf3e4cdbb1d7c0770bfd0818530b6a91f71f891f9bdbceba1b",
+    "results/E577/v1/prospective_candidate.json": "ac3e992d400d28f061d4bd3d402df8ac8ac68d6007cd274301e53b1ff9f0a33f",
+    "results/E577/v1/independent_structure_audit.json": "938274c80d85ea30a1ff8c46fea5f0f4c8e4101f4f00709fc1ce552ced069443",
+    "results/E577/retention_validation.json": "8dc3a03c90b4bb6193cad13590aa0b27bdcbafce79b4dec633e0c92004ef3c8d"
+  },
+  "max_seconds": 180,
+  "family_bounds": {
+    "max_states": 10000,
+    "max_families": 256,
+    "max_local_calls": 100000,
+    "max_local_nodes": 10000,
+    "max_local_solutions": 256
+  },
+  "query_bounds": {
+    "max_local_nodes": 10000,
+    "max_local_solutions": 256,
+    "max_family_calls": 256
+  },
+  "oracle_bounds": {
+    "max_states": 100000,
+    "max_attempts": 1000000
+  },
+  "fixed_inventory_slots": 8,
+  "domain_size": 254,
+  "no_native_or_protected_text": true
+}

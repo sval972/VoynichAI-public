@@ -1,0 +1,24 @@
+{
+  "bindings": {
+    "data/metadata/E1259_exposure_and_closure.json": "c419a8520d5e32fa8ea27d43009bb3939c538489ee9c1f010601f9de0f8395ef",
+    "data/metadata/E1260_exposure_and_closure.json": "608bd98d49e01c9e6acb5a84dddbe083f4c6ac886e5e35a95801f8e0418f7350",
+    "data/metadata/E1260_registration.json": "1a4a383f36ebe574c51b033c9d4b9cfeae8517c98b755825b5e0631bfbb26689",
+    "data/metadata/E1261_saved_output_source_history.json": "3bbb1b2cddcb11d0cd4227207f85877b54cbca8f5b6a736d334b4b30cf05f5e3",
+    "experiments/E1261_INTERIOR_CLOCK_SAVED_VERIFICATION_PROTOCOL.md": "feb2eca92c5c859977a9512ac97af4085f226880537091a67313145a97b9ed77",
+    "logs/research_run_20261026/E1261_scientific_checks.txt": "fcba9b2dffbe66dac4b7fcc89bd701a99fb5d1e2d54758aef1444097804410f5",
+    "results/E1260/producer_original_failure.json": "4b685a30aee2376ccebec3719bfb5e8c51abae251ad964cf50ba8660cabfe1b5",
+    "tests/test_word_interior_clocks.py": "52907c6cf68743bfeef3b286d9922fd6e83d0af0b2eec9316afa81d1860909d6",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1180_io.py": "e5cf4b636d1992d1c569c00a39e5e57da700ff9e2f03bb3dd7a4efddd8a693b3",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1258.py": "cea55da03eed5783826033158f40b22d284aa24638cf00c3232a286b5efc3a85",
+    "tools/E1260.py": "cfb36b96be369dd33d8e9f1db9e2563469fa116d0e441a1a6d3e8ebabdcf4ee6",
+    "tools/E1261.py": "5692e05abc67fc45866ca8d477664a91817e81e66bd69076c5306c1ad2c4b4bc"
+  },
+  "passes": 1,
+  "sources": {
+    "results/E1260/producer.json.gz": "1ab56198adb3de5bac31a8a94f69f98696a80826ea81efaa8069215df94c9661"
+  },
+  "status": "FROZEN_BEFORE_SAVED_OUTPUT_BODY",
+  "study": "E1261"
+}

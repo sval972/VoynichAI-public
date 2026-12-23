@@ -1,0 +1,14 @@
+{
+  "full_completed": true,
+  "outputs": 2208,
+  "planned_outputs": 2208,
+  "ready_rows": 92,
+  "interventions": 276,
+  "primary_pass": true,
+  "secondary_pass": true,
+  "source_glyph_truth_certified": false,
+  "source_labels_changed": false,
+  "model_updates": 0,
+  "CAL_source_CONTENT_or_pixels_accessed": false,
+  "FINAL_unselected_author_test_native_exposed": false
+}

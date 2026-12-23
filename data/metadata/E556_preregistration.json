@@ -1,0 +1,166 @@
+{
+  "frozen_utc": "2026-10-14T13:06:06.506804+00:00",
+  "before_selected_component_or_feature_fields": true,
+  "bindings": {
+    "experiments/E556_SELECTED_COMPONENT_METADATA_READINESS_PROTOCOL.md": "b991ad291cd8bc73433aae07e08e058e9d9b6109b7bf62d11e07a8f2f45bbd9a",
+    "tests/test_selected_component_projection.py": "72b2b34fa1a8419b7f8b04c0eb228eddb5f4fa28415d11b02a76ecb4974c6544",
+    "tools/register_E556_components.py": "f6244df5386733878852df0f27fae6f78c378dfe5a12ac8622dcdb0905ca4025",
+    "tools/run_E556_components.py": "6b948eecb274d5501587f167ab88e1922575a124d687cefcd90f86c5c25c80e0",
+    "tools/freeze_E556_components.py": "d6e03b824abffa6674ee7dded88e78236049ec74277340385ec103139b61dace",
+    "tools/verify_E556_components.py": "bd15ebcebf205b04360ea5d58b8b1fcac3a39d2e165faaeeda87b74e40237df9",
+    "src/corpus/train_copy_projection.py": "95a72862f0539bf355b6547fb889a7b44f06f2416409024e7559482c8bbf8cbd",
+    "src/corpus/selected_taxonomy_projection.py": "aaa5b20b7ca7f7fda7100279ac93c6bafc7fbb8ada5064d90e9d11afd5748fea",
+    "results/E526/v1/safe_schema_prefix.sql": "938cc052273c2d35171c6322fc53fde2341ae67a2467f6ef5ddb20e198546e1d",
+    "results/E526/v1/schema_prefix_metadata.json": "504f2406928cb4fd1b704cd581025d33cc90b177805c8ecfb8b7e49c47d60763",
+    "data/raw/E526_annotation_package/project.tar.gz": "1e79c1ebcce4aa18a8fa5ad83743e9204eb1b08ea52627264bc08bf036485ba4",
+    "results/E528/v1/TRAIN_raw_geometry_projection.json": "35753f33d2d26a76270a5caa45e3fe65a1000049df9c447b6f61e8544e1d43d4",
+    "data/metadata/E555_preregistration.json": "da5eeaa3b3f41705a42b42f7eb04d5bec6273b835e8d82d8df25a955650cc356",
+    "results/E555/retention_validation.json": "47a36322cb41371e03b6fe1fb745b325c102c7dfe4295d4a910617b404573b40"
+  },
+  "annotations": [
+    {
+      "annotation_id": "1421",
+      "image_id": "210",
+      "graph_id": "1406"
+    },
+    {
+      "annotation_id": "1422",
+      "image_id": "210",
+      "graph_id": "1407"
+    },
+    {
+      "annotation_id": "1423",
+      "image_id": "210",
+      "graph_id": "1408"
+    },
+    {
+      "annotation_id": "1424",
+      "image_id": "210",
+      "graph_id": "1409"
+    },
+    {
+      "annotation_id": "1425",
+      "image_id": "210",
+      "graph_id": "1410"
+    },
+    {
+      "annotation_id": "1426",
+      "image_id": "210",
+      "graph_id": "1411"
+    },
+    {
+      "annotation_id": "1427",
+      "image_id": "210",
+      "graph_id": "1412"
+    },
+    {
+      "annotation_id": "1428",
+      "image_id": "210",
+      "graph_id": "1413"
+    },
+    {
+      "annotation_id": "1429",
+      "image_id": "210",
+      "graph_id": "1414"
+    },
+    {
+      "annotation_id": "1430",
+      "image_id": "210",
+      "graph_id": "1415"
+    },
+    {
+      "annotation_id": "1431",
+      "image_id": "210",
+      "graph_id": "1416"
+    },
+    {
+      "annotation_id": "1432",
+      "image_id": "210",
+      "graph_id": "1417"
+    },
+    {
+      "annotation_id": "1451",
+      "image_id": "4",
+      "graph_id": "1436"
+    },
+    {
+      "annotation_id": "1452",
+      "image_id": "4",
+      "graph_id": "1437"
+    },
+    {
+      "annotation_id": "1453",
+      "image_id": "4",
+      "graph_id": "1438"
+    },
+    {
+      "annotation_id": "1601",
+      "image_id": "210",
+      "graph_id": "1585"
+    },
+    {
+      "annotation_id": "1602",
+      "image_id": "210",
+      "graph_id": "1586"
+    },
+    {
+      "annotation_id": "1603",
+      "image_id": "210",
+      "graph_id": "1587"
+    },
+    {
+      "annotation_id": "1604",
+      "image_id": "3",
+      "graph_id": "1588"
+    },
+    {
+      "annotation_id": "1605",
+      "image_id": "3",
+      "graph_id": "1589"
+    },
+    {
+      "annotation_id": "1606",
+      "image_id": "5",
+      "graph_id": "1590"
+    },
+    {
+      "annotation_id": "1607",
+      "image_id": "5",
+      "graph_id": "1591"
+    },
+    {
+      "annotation_id": "1608",
+      "image_id": "5",
+      "graph_id": "1592"
+    }
+  ],
+  "allowed_graph_ids": [
+    "1406",
+    "1407",
+    "1408",
+    "1409",
+    "1410",
+    "1411",
+    "1412",
+    "1413",
+    "1414",
+    "1415",
+    "1416",
+    "1417",
+    "1436",
+    "1437",
+    "1438",
+    "1585",
+    "1586",
+    "1587",
+    "1588",
+    "1589",
+    "1590",
+    "1591",
+    "1592"
+  ],
+  "archive_path": "data/raw/E526_annotation_package/project.tar.gz",
+  "SQL_member": "digipal_project/archetype.sql",
+  "fixtures": 3,
+  "new_manual_views": 0
+}

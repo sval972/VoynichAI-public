@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T06:52:24.101569+00:00",
+  "verifier_sha256": "b5ee4a9eec5e3185ab2d038f50dee73cb7163bc4de673f8f36c5daa8b51149a7",
+  "fixture_tests": 74,
+  "replayed_updates": 46080,
+  "independently_reconstructed_sampling_rounds": 180,
+  "checkpoints_verified": 10,
+  "training_empty_rasters_verified": 5760,
+  "scalar_empty_feature_checks": 123,
+  "maximum_scalar_feature_difference": 1.1102230246251565e-16,
+  "outputs_verified": 1248,
+  "metrics_verified": 40,
+  "budget_contrasts_verified": 8,
+  "independent_graph_probabilities": 2496,
+  "pruned_prefix_bounds": 19968,
+  "prior_unique_hash_checks": 10322,
+  "CAL_FINAL_author_test_native_exposed": false
+}

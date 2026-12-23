@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-20T23:26:52.370580+00:00",
+  "score_rows": 65226,
+  "baseline_observed_character_probabilities": 338872,
+  "final_distributions": 65226,
+  "model_losses": 326130,
+  "source_base_compatibility_checks": 4279,
+  "numeric_checks": 3414363,
+  "maximum_absolute_difference": 7.105427357601002e-15,
+  "prior_unique_hash_checks": 417,
+  "main_holdout_used": false,
+  "seconds": 18.095375600038096,
+  "verifier_sha256": "2254b03c1b3cb75b5c02ad406a892b4317fe139e5c698ef35b3321b0497816f1"
+}

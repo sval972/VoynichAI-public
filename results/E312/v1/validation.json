@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all692_complete_word_modes_support_and_jointmasses_exact": true,
+    "all_complete_and_two_incomplete_prefix_cover_certificates_exact": true,
+    "all16_fixtures_and_two_limit_frontiers_pass": true,
+    "operational_300seconds_1GiB": true
+  },
+  "joint_qualification_pass": true,
+  "cases": 692,
+  "exact_original_terms": 70048,
+  "labelled_paths": 8312,
+  "prefix_bound_checks": 15678,
+  "scored_word_checks": 10501,
+  "scientific_fixtures": 16,
+  "deliberate_limits": 2,
+  "independent_no_search_max_or_source_producer_import": true,
+  "all_source_prefix_tree_coverage_and_exact_bounds_verified": true,
+  "no_evidence_posterior_or_native_claim": true,
+  "numerical_seconds": 5.8010099999955855,
+  "prior_unique_hash_checks": 35100,
+  "total_seconds": 45.25100309999834
+}

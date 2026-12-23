@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-17T05:57:17.356216+00:00",
+  "status": "PASS",
+  "P0": "PASS_SCOPED_MECHANICAL_AND_RECORD_CHECKS",
+  "P1": "PASS_FIXED_PAGE_COVERAGE_ONLY",
+  "P2": "NOT_READY_EXACT_ROMAN_EDITION_OR_WITNESS_LOCATOR",
+  "P3": "NOT_READY_INCOMPLETE_OPERATIONAL_MAPPING",
+  "views": 5,
+  "observations": 18,
+  "checked_bindings": 28,
+  "producer_imports": false,
+  "failed_pre_view_runtime_launches_preserved": 2,
+  "guard_returncodes": {
+    "E766_registration_v1": 0,
+    "E766_code_freeze_v1": 0,
+    "E766_render_v1": 0,
+    "E766_render_audit_v1": 1,
+    "E766_render_audit_bundled_v2": 1,
+    "E766_render_audit_bundled_v3": 0,
+    "E766_visual_freeze_v1": 0
+  },
+  "no_new_source_or_native_or_protected_body": true,
+  "scope_closed": true,
+  "external_peer_review": false,
+  "limits": "Checks record integrity, render geometry, source-local observations and recorded omissions; not independent Fraktur/sign reading, author attribution or source-history certification"
+}

@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "verifier_sha256": "b90675656f6cd38d2328b50c9c6c2a70f190447d938b47f3e9f1b369221f530e",
+  "grid_cases": 969,
+  "oracle_complete_paths": 20811,
+  "all_fields_exact": true,
+  "long_recurrences": 2,
+  "fixtures": 26,
+  "prior_unique_hash_checks": 16739
+}

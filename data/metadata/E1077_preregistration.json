@@ -1,0 +1,30 @@
+{
+  "utc": "2026-10-23T07:56:33.712163+00:00",
+  "before_implementation_or_source": true,
+  "primary_forecast": true,
+  "semantic_observers": 1,
+  "source_status": "UNVERIFIED_NAMED_SEPARATE_MANUSCRIPT_CANDIDATE",
+  "physical_pairing_rules_and_native_relationship_unassessed": true,
+  "bindings": {
+    "reports/RESEARCH_DECISION_AFTER_E1076.md": "1cbf649720714067dcf0acc0222eefc186b88a4c28d80612c8b8c3b25f2c2757",
+    "reports/E1076_CHARACTERIE_DOCUMENTATION_LOCATOR_REPORT.md": "e73ef3d7d8635c2fb93f0e34824522685dc1b6580a3ef039d0e9313c10833b3b",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E834_WILLIS_READINESS_AUDIT_REPORT_v2.md": "02d886aa2be265b6b599b65302d6c8163c5df5be4e9ad8173165905023c2c444",
+    "reports/LR115_MEDIEVAL_SHORTHAND_RULE_READINESS_REPORT.md": "56a7919171c8a7ecd1e6dc4cbbbd0c0a9acf217d9fa2de5c536492763b668098",
+    "reports/LR137_HAINES_WITNESS_DELIVERY_REPORT.md": "bc4c45c8bdc7ab7da803de0168148a1e879d2086d943a4b0a280c89febb2a1cc",
+    "reports/LR144_ARUNDEL_WITNESS_CATALOGUE_REPORT.md": "ce92ec4f11dde9e4e58da48b7fb6675cbca5932a0e55f18770c338561849c513",
+    "reports/LR145_LITERAL_ARUNDEL_RECORD_REPORT.md": "1b0437f20c09ac496af6334710c42cc1ae75975d817c6ecfb44ebb7d52409e31",
+    "reports/E1064_ADD21164_INSTITUTIONAL_DISCOVERY_REPORT.md": "3efb2e6d18ccc8b6a4f740b2ed76268066920af5761b8975d308df37965d91d6",
+    "reports/E1065_ADD21164_RECORD_DIGITAL_POINTER_REPORT.md": "1d2d38d389e5c4200012263d27990817ea98d63a9c99e99fc863a058d2565a3d",
+    "experiments/LR137_HAINES_WITNESS_DELIVERY_PROTOCOL.md": "12335b2e758424501eb05776a9f6eec3578725f15346aa1fc8a23f0f014eb756",
+    "experiments/LR145_LITERAL_ARUNDEL_RECORD_PROTOCOL.md": "fffe59ebb704f1442b67a29db0ef55610afc87364bd880698a4a722dffb1594c",
+    "experiments/E1077_JANE_SEGAR_MANUSCRIPT_LOCATOR_PROTOCOL.md": "8e46b2648ab920fa296c694595e8f4dd41ccac809e8a3cc8824c3cf9db8e3a67",
+    "tools/register_E1077_OP.py": "d379f7693c41f6cb939fe68fa938a00bd9fc6fb7f49e21977a26ab85efc2e7fa",
+    "data/metadata/E1077_prior_source_review.json": "a2833db202804508c9abfcce1853b53e0dd5eb9bc3851cda1dbeb76908b2aac4",
+    "data/metadata/E1077_proposed_namespace_source_history.json": "d285fd78df85db2ced9a05845de78488d5e12262224d4a5f6e0d9b34997c7e21",
+    "data/metadata/E1077_input_spec.json": "1158dabfd4dfc3e443f78b1470709950d5c88460416193ec7527b7f9fccc4a07",
+    "data/metadata/E1074_process_partial.json": "c418140869155cf0f2b177556b9680cb700037cad42e81d8623e9a817d90447c",
+    "results/E1076/report_artifact_manifest.json": "4b450786feebf9e81d2bff93b1461bba76905db2df2ee34a873ae2d72a74de0b",
+    "tools/E1074_partial_preservation.py": "687164c900373cc66363dd1603cb954eacd9538809886d213d93245cc65991d8"
+  }
+}

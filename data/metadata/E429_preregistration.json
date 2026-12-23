@@ -1,0 +1,36 @@
+{
+  "frozen_utc": "2026-10-09T10:00:54.865621+00:00",
+  "bindings": {
+    "experiments/E429_FIXED_LITERAL_ERROR_ATTRIBUTION_PROTOCOL.md": "a7c8e063b6d9671e9326325fdafd702fcd1e1834dcf1529eb09e24ad01be02bf",
+    "src/statistics/optimal_edit_attribution.py": "08d4403ee3d7e9d47284d80ca30a5d330254821db83c5aaa7e899006e1b063e3",
+    "tests/test_optimal_edit_attribution.py": "8d40bd738c03f7abb7ca48c7e44058489722d728207523af1b367bf6999d8094",
+    "tools/E429_error_summary.py": "a3ffc57e9571714fb547c68c11f007f5f1b074dd2f11af829bb58e518a9efad7",
+    "tests/test_E429_error_summary.py": "9e9b209ec0a86cf3956356768d35837a90e53f4cc9fc19d1d0a14e203ae2b0f6",
+    "tools/E429_independent_graph.py": "06454620344808c2dfe1bb800d3417ebb77d568d82a0a6d07237ac775617c930",
+    "tools/register_E429_error_attribution.py": "24eccc7526cdba68d9e4ffcec94ae85fe4b9a2c6a003de92a282bd100ce5ef20",
+    "tools/run_E429_error_attribution.py": "0d663021e2f5245593a4aa28fab2149930c7f3e70d6917943ec5b58a5f427f16",
+    "tools/verify_E429_error_attribution.py": "be01c7f52b0fac6958bbecbe22dcb613c30ea6a4a9a2fee8fb7fa6c5d2ec2d64",
+    "tools/verify_E206_reader_error_attribution.py": "c2f7bfd3636343dea6747129e9875da81c97468ad90271b0995e6053d421e6c2",
+    "results/E428/v1/case_manifest.json": "96e261453d001c291344ed47578cc6b20ae66d8e1ee7466a2596676f3ff9e29e",
+    "results/E428/v1/endpoint_metrics.json": "86c2ed7f667a95df75f930b884c2af523b93bf90289abcab53921581770e1b58",
+    "results/E428/retention_validation.json": "30951e2d465afb24aa97d19d350342848325860aee2788278c8c92405c26b340",
+    "results/E428/report_artifact_manifest.json": "633bdbb78d84ad08263d83f95defdc76392cfd95af575b44a3401e1ebd7c1227",
+    "results/E402/v1/training_records.json": "ca6106be9730bf7c34204aacbf76736cdbfc2dcd7979eb1890212cb11505dc72",
+    "results/E401/v1/source_role_ledger.json": "fce2ad05e8f6bc16c0dd47e0248ff76507175192a0db96a4755fe0a0d253045c",
+    "results/E401/v1/pilot_row_selection.json": "cb63be63f0d1ba39e843f80a6feb038e591678b541636b00b71255e690e3a348",
+    "logs/E429_pre_registration_fixture_correction.md": "733dc7264d50d4a20df711bd439d521df3a0a75b1e6eac0c6e34af74b54e35b7"
+  },
+  "fixture_modules": [
+    "tests.test_optimal_edit_attribution",
+    "tests.test_E429_error_summary"
+  ],
+  "fixture_count": 18,
+  "maximum_seconds": 300,
+  "artifact_cap_bytes": 52428800,
+  "source_rows": 32,
+  "background_cases": 64,
+  "literal_only": true,
+  "exploratory_after_E428_aggregate_seen": true,
+  "upstream_overlap_unknown_anticipated": true,
+  "no_native_protected_new_corpus_or_model_execution": true
+}

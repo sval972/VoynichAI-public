@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-24T23:20:03.287087+00:00",
+  "verifier_sha256": "e76a66e181e4aedde4424a151a2010a70d756438b45a9e484f6983d2ff95c75d",
+  "tests": 20,
+  "metric_tests": 25,
+  "prior_unique_hash_checks": 2533,
+  "source_files": 30,
+  "guard_changes": 1,
+  "marked_insertions": 17,
+  "events": 555671,
+  "prefix_choices": 21546,
+  "boundaries": 37876,
+  "emitted_words": 42672,
+  "metric_sample_analyses": 384,
+  "metric_reference_tables": 38400,
+  "main_holdout_used": false
+}

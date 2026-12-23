@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "verifier_sha256": "e5fa5caada8bed9071033046c854b4a42172fc4e38075e8c7e7e9b7ed9882f81",
+  "fixture_tests": 12,
+  "occurrence_allocations_verified": 553,
+  "exact_mean_comparisons": 24,
+  "line_invariant_allocations": 47,
+  "prior_unique_hash_checks": 14020,
+  "source_free_only": true
+}

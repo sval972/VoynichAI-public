@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-17T03:27:59.367253+00:00",
+  "before_additional_views": true,
+  "max_GETs": 0,
+  "PDF_pages": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "max_views": 9,
+  "dpi": 144,
+  "crops_OCR_text_extraction": false,
+  "bindings": {
+    "experiments/E756_JOHNEN_HISTORICAL_RULE_READING_PROTOCOL.md": "80fb5f62c0376073d11e7ae2bd4cb2931fd4cad810a9c193f79a6adfb0f92b49",
+    "tools/register_E756.py": "d254acde58d85c5472b5b5b0206bfa0a34784d044ffce4612051c2d5651020cd",
+    "data/raw/external_methods/E755/source_entity.bin": "dc10689a0cd8d2114b080ed16042d00c745a5eb4a7410fe24d6a98597ebcc4d7",
+    "results/E755/v1/visual_observations.json": "2698e403ae31fdf67857598de07be395d440b1782ae467dbc234589de20a810a",
+    "results/E755/v1/independent_audit.json": "74211026dcb49433312c7606771f37acb25cec0d079ed389485b27c7718aab0a",
+    "reports/LR115_MEDIEVAL_SHORTHAND_RULE_READINESS_REPORT.md": "56a7919171c8a7ecd1e6dc4cbbbd0c0a9acf217d9fa2de5c536492763b668098"
+  }
+}

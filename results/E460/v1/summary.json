@@ -1,0 +1,347 @@
+{
+  "status": "pass_execution",
+  "joint_registered_control_readiness": true,
+  "cases": 16,
+  "positive_contexts": 6,
+  "negative_contexts": 10,
+  "rows": [
+    {
+      "case": "positive_exact_context0",
+      "positive": true,
+      "prediction_met": true,
+      "status": "SUPPORTED_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": true,
+        "paired_gap30": true
+      },
+      "patches": 20,
+      "candidate_score": 0.9823334239196834,
+      "wrong_score": 0.018881962122975857,
+      "paired_gap": 0.9611936161245442,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "positive_exact_context1",
+      "positive": true,
+      "prediction_met": true,
+      "status": "SUPPORTED_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": true,
+        "paired_gap30": true
+      },
+      "patches": 20,
+      "candidate_score": 0.9871092622467761,
+      "wrong_score": -0.06952377831507767,
+      "paired_gap": 1.0583029061885503,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "positive_warped_context0",
+      "positive": true,
+      "prediction_met": true,
+      "status": "SUPPORTED_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": true,
+        "paired_gap30": true
+      },
+      "patches": 20,
+      "candidate_score": 0.9606539995351921,
+      "wrong_score": 0.08319678316140022,
+      "paired_gap": 0.871006496486326,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "positive_warped_context1",
+      "positive": true,
+      "prediction_met": true,
+      "status": "SUPPORTED_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": true,
+        "paired_gap30": true
+      },
+      "patches": 20,
+      "candidate_score": 0.9853280809662677,
+      "wrong_score": -0.022578375618927893,
+      "paired_gap": 0.9973890377207001,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "positive_coarse_context0",
+      "positive": true,
+      "prediction_met": true,
+      "status": "SUPPORTED_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": true,
+        "paired_gap30": true
+      },
+      "patches": 20,
+      "candidate_score": 0.8828800771267525,
+      "wrong_score": 0.010205561657986795,
+      "paired_gap": 0.8679779476394391,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "positive_coarse_context1",
+      "positive": true,
+      "prediction_met": true,
+      "status": "SUPPORTED_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": true,
+        "paired_gap30": true
+      },
+      "patches": 20,
+      "candidate_score": 0.8960890799147221,
+      "wrong_score": -0.0728913226876339,
+      "paired_gap": 0.9772570067702375,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "negative_blank_context0",
+      "positive": false,
+      "prediction_met": true,
+      "status": "REFUSE_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": false,
+        "wrong_defined90": false,
+        "candidate_score60": false,
+        "paired_gap30": false
+      },
+      "patches": 20,
+      "candidate_score": -1.0,
+      "wrong_score": -1.0,
+      "paired_gap": 0.0,
+      "candidate_defined_fraction": 0.0,
+      "wrong_defined_fraction": 0.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "negative_blank_context1",
+      "positive": false,
+      "prediction_met": true,
+      "status": "REFUSE_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": false,
+        "wrong_defined90": false,
+        "candidate_score60": false,
+        "paired_gap30": false
+      },
+      "patches": 20,
+      "candidate_score": -1.0,
+      "wrong_score": -1.0,
+      "paired_gap": 0.0,
+      "candidate_defined_fraction": 0.0,
+      "wrong_defined_fraction": 0.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "negative_unrelated_context0",
+      "positive": false,
+      "prediction_met": true,
+      "status": "REFUSE_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": false,
+        "paired_gap30": false
+      },
+      "patches": 20,
+      "candidate_score": -0.04296610315621006,
+      "wrong_score": -0.020239267438568742,
+      "paired_gap": -0.013662106557669803,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "negative_unrelated_context1",
+      "positive": false,
+      "prediction_met": true,
+      "status": "REFUSE_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": false,
+        "paired_gap30": false
+      },
+      "patches": 20,
+      "candidate_score": -0.008811414752301055,
+      "wrong_score": -0.08363655028746009,
+      "paired_gap": 0.061556847322657635,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "negative_wrong_pose_context0",
+      "positive": false,
+      "prediction_met": true,
+      "status": "REFUSE_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": false,
+        "paired_gap30": false
+      },
+      "patches": 20,
+      "candidate_score": -0.020790526452248284,
+      "wrong_score": 0.00552105682580418,
+      "paired_gap": -0.01702445839657969,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "negative_wrong_pose_context1",
+      "positive": false,
+      "prediction_met": true,
+      "status": "REFUSE_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": false,
+        "paired_gap30": false
+      },
+      "patches": 20,
+      "candidate_score": -0.0019929996428640186,
+      "wrong_score": 0.018906249443579427,
+      "paired_gap": -0.01528344708412198,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "negative_rotation180_context0",
+      "positive": false,
+      "prediction_met": true,
+      "status": "REFUSE_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": false,
+        "paired_gap30": false
+      },
+      "patches": 20,
+      "candidate_score": -0.04788096619211055,
+      "wrong_score": 0.05082338480627631,
+      "paired_gap": -0.06169534007907934,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "negative_rotation180_context1",
+      "positive": false,
+      "prediction_met": true,
+      "status": "REFUSE_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": false,
+        "paired_gap30": false
+      },
+      "patches": 20,
+      "candidate_score": 0.061323011297630195,
+      "wrong_score": -0.07236297003606136,
+      "paired_gap": 0.08566954526659745,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "negative_periodic_ambiguity_context0",
+      "positive": false,
+      "prediction_met": true,
+      "status": "REFUSE_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": true,
+        "paired_gap30": false
+      },
+      "patches": 20,
+      "candidate_score": 0.9968665602614302,
+      "wrong_score": 0.9968665602614302,
+      "paired_gap": 0.0,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    },
+    {
+      "case": "negative_periodic_ambiguity_context1",
+      "positive": false,
+      "prediction_met": true,
+      "status": "REFUSE_LOCAL_IMAGE_AGREEMENT",
+      "gates": {
+        "at_least2_patches": true,
+        "candidate_defined90": true,
+        "wrong_defined90": true,
+        "candidate_score60": true,
+        "paired_gap30": false
+      },
+      "patches": 20,
+      "candidate_score": 0.9969760960866424,
+      "wrong_score": 0.9970027761125939,
+      "paired_gap": 0.0,
+      "candidate_defined_fraction": 1.0,
+      "wrong_defined_fraction": 1.0,
+      "all_patches_retained": true,
+      "overlapping_dependent_not_confidence": true
+    }
+  ],
+  "body_seconds": 1.315891099977307,
+  "native_values_or_views": 0
+}

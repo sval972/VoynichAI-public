@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T20:19:58.826556+00:00",
+  "metadata_records": 11039,
+  "eligibility_records": 16392,
+  "comparisons_reconstructed": 2880,
+  "page_field_pairs_reconstructed": 3432,
+  "locus_field_pairs_reconstructed": 69328,
+  "checks": [
+    "Earlier provenance and report manifests intact",
+    "Raw metadata replay matches preserved parser dictionaries",
+    "All source coverage, mixed groups, eligibility, unknown states, cells and fold support reconstructed",
+    "Every comparison independently reconstructed from saved loci after shared-folio removal",
+    "All pairwise agreement records and denominators reconstructed",
+    "E006 coverage totals match; IT views identical",
+    "Scientific tests pass; main holdouts excluded"
+  ],
+  "result_sha256": "82968e7188fa6c9ad18cc40fdb47b0d96c91b3e011c8aa33f777324f65cd3412",
+  "verification_script_sha256": "dea926b7697b79de7982b5979a3ec0e6d751df90924fb7bb0ef2381f8030e2e1",
+  "test_output_sha256": "0aa5b743c9f96c42fdbdd409ad5d5b335b4bab8c9e09303e51a63e982e843bc7"
+}

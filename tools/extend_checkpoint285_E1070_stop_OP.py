@@ -1,0 +1,7 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools import E1070_io as io
+io.guard('OP_E1070_delivery_stop_closure_v1');a=io.read('data/metadata/E1070_image_delivery_stop.json');assert all(not io.local(p).exists()for p in a['original_missing_paths']);cp='logs/resume_20261019_checkpoint_285.json';v=io.read(cp);assert v['closed_scopes']==369 if 'closed_scopes'in v else True
+pins=[cp,'data/metadata/E1070_image_delivery_stop.json','data/metadata/E1070_process_outcome.json','data/metadata/E1070_exposure_log.json','results/E1070/report_artifact_manifest.json','reports/E1070_UNSUPPORTED_IMAGE_DELIVERY_STOP_REPORT.md','logs/storage_resume_2026_10_03/OP_E1070_delivery_stop_closure_v1_guard.json','tools/extend_checkpoint285_E1070_stop_OP.py']
+io.write('logs/resume_20261023_checkpoint285_E1070_technical_extension.json',dict(utc=io.now(),status='COMPLETED_TECHNICAL_NONPASS_EXTENSION_NOT_A_NEW_SCIENTIFIC_CHECKPOINT',checkpoint=285,closed_scopes=369,original_P0_partials=28,separate_complete_technical_nonpasses=['E901','E933','E1070'],E1070_primary=None,E1070_view_tool_calls=1,E1070_human_image_emissions=0,E1070_normal_missing_paths=a['original_missing_paths'],goal_active_target_remaining_percent=1,no_global_source_replay=True,bindings={p:io.sha(p)for p in pins}));print('Checkpoint285 operational extension retains E1070nonpass/absences;369scientific/28partials unchanged.')

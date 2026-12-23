@@ -1,0 +1,20 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import check_guard,verify_bindings,seal
+reg=load('data/metadata/E377_preregistration.json');amend=load('data/metadata/E377_source_view_amendment.json');freeze=load('data/metadata/E377_case_freeze.json');bindings={}
+for a in (reg,amend,freeze):verify_bindings(a['bindings']);bindings.update(a['bindings'])
+for tag in ('E377_known_cases_constructor_v2','E377_known_lexical_producer_v1','E377_known_lexical_independent_v2'):check_guard(tag)
+failed=load('logs/storage_resume_2026_10_03/E377_known_cases_constructor_v1_guard.json');assert failed['worker_returncode']==1 and not failed['storage_events'] and not failed['stop_reason']
+v=load('results/E377/v1/independent_validation.json');assert v['status']=='pass' and v['runs']==896 and not v['unresolved_audit_runs'] and v['final_predictions']==dict(G1='PASS',G2='PASS',G3='PASS',G4='PASS',G5='FAIL')
+summ=load('results/E377/v1/summary.json');pos=[s for s in summ if s['kind']=='positive'];neg=[s for s in summ if s['kind']=='omission'];assert sum(x['complete_unique_true'] for x in pos)==123 and sum(x['complete_ambiguous'] for x in pos)==5 and sum(x['complete_unique_wrong'] for x in neg)==5 and sum(x['complete_no_match'] for x in neg)==762 and sum(x['complete_ambiguous'] for x in neg)==1
+rows=load('results/E377/v1/all_case_classifications.json');wrong=[r for r in rows if r['complete_unique_wrong']];assert len({r['run_id'].split('_omit_')[0] for r in wrong})==3
+latin=next(r for r in wrong if r['view']=='LA_EXPANDED');run=next(r for r in load('results/E377/v1/cipher_runs.json') if r['run_id']==latin['run_id']);key=dict(load('results/E377/v1/solver_outputs/'+latin['run_id']+'.json')['result']['partial_keys'][0]);true=next(r for r in load('results/E377/v1/source_truth.json') if r['case_id']==run['case_id']);decoded=[''.join(key[c] for c in q) for q in run['queries']];assert true['selected_plain_words']==['abram','aram','amram','merear','mare','meam'] and decoded==['auram','aram','amram','merear','mare','meam']
+dump(Path('results/E377/v1/false_unique_source_omission_example.json'),dict(run_id=run['run_id'],original_true_words=true['selected_plain_words'],conditional_wrong_words=decoded,omitted_word=run['omitted_word'],all_other_words_unchanged=decoded[1:]==true['selected_plain_words'][1:],wrong_runs=5,underlying_cases=3,not_independent_errors_or_native_reading=True))
+report='reports/E377_KNOWN_LANGUAGE_JOINT_LEXICAL_CONTROL_REPORT.md';t=Path(report).read_text(encoding='utf-8');assert all('**'+x+'.**' in t for x in ('Question','Approach','Findings','Limitations','Next step'))
+for p in ('data/metadata/E377_preregistration.json','data/metadata/E377_source_view_amendment.json','data/metadata/E377_case_freeze.json'):bindings[p]=sha(p)
+dump(Path('results/E377/retention_validation.json'),dict(status='pass',all_original_code_and_failed_constructor_retained=True,source_view_header_repair_only=True,all896independent_complete_solution_sets_preserved=True,unique_wrong_omission_cases_and_failed_gate_retained=True,no_native_or_reserved_source_input=True))
+note='E377 known ordered lexical controls:G1–G4PASS,G5FAIL. 128positives true partial key retained/123unique/5ambiguous;768omissions762no-match/5unique wrong/1ambiguous, wrongruns share3cases. All896complete sets independently joined/24fixtures/guards pass. Latin abram→auram false uniqueness illustrates missing vocabulary; not native/languageconfidence. Original pre-case input failure retained with frozen four-view-onlyv2. Next registered sixnative-surface finite-inventory feasibility.'
+extras=['tests/test_E377_known_lexical_cases.py','tests/test_E376_joint_lexical_constraints.py','experiments/E378_NATIVE_JOINT_LEXICAL_DESIGN.md']
+print(dict(status='sealed',paths=seal('E377',report,note,extras,'Known-vocabulary ordered lexical controls with failed missing-word uniqueness guarantee',bindings)))

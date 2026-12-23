@@ -1,0 +1,11 @@
+# E096 - Audited decoder evidence synthesis, v2
+
+Registered 2026-09-27 before new literature search/acquisition and manuscript authoring. Documentary and saved-result synthesis only. Preserve v0.1 and every sealed result. No native holdout access, new corpus statistics, parameter tuning, key search or language ranking.
+
+Extend the internal decoder methods note through E095. Separate source fidelity; supplied-language known-key recovery and source/position dependence; conditional order scores with per-reference model selection and empty-answer counterexamples; exact representation-dependent final-form constraints. Include the E094 failed initial fixture and missing shell fail-fast gate, followed by separately registered passing repair and independent verification. Distinguish new frozen query exposure from adaptive reuse. Do not convert controls into a translation, posterior language probability, general Hebrew exclusion or manuscript-level significance claim.
+
+Bound primary-literature refresh to eight search queries, eight direct web opens, four new papers and twelve raw download attempts totaling at most 20 MB. Reuse E080 primary sources without replacing bytes. Preserve successful raw bytes, checksums, failures, page-text derivatives and page-specific claim anchors. Target permutation reference construction and selection bias. No originality claim from a bounded search; no publication, author contact or submission.
+
+Export tables and plots from sealed result selectors, with input hashes and explicit arithmetic. Keep exact maximum-path probabilities distinct from marginal likelihoods. Maximize over the fixed three models separately for every reference; this does not account for unmodeled language/key/hypothesis search. Conditioned references diagnose specific order structure, not semantic coherence.
+
+Create papers/decoder_controls/v0.2/manuscript.md and a new PDF under output/pdf, with an exact Plain-language explanation heading, limitations, prior-art attribution and a concrete independent next test. Render and visually inspect every final page. Independently reselect every numeric evidence value; match manuscript text/tables to PDF extraction and verify all prior seals. Retain failed checks and revisions if needed. Local CPU only; expected short documentary/build commands, no GPU/Azure.

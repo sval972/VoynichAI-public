@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-10-08T22:41:55.895834+00:00",
+  "bindings": {
+    "tools/register_E363_same_clock.py": "072d5cf73113009b7341c2ce2e4250a921e0c69d3dbd7e5144fb24566a0fdc1a",
+    "tools/E363_same_clock_labels.py": "c398aaa96970e73d7da382db1d9914ec041e436acf6b5013b70696418564cb26",
+    "tests/test_E363_same_clock_labels.py": "db51609465b5951e06a0d480bd2fe8df7825554f183f9f3d37b127aa35f422d3",
+    "tools/run_E363_same_clock.py": "08564efd05730cd6330737186ec558547e035401cabbb67919e4560f219716e1",
+    "tools/verify_E363_same_clock.py": "cd2c98db64e4e122e02cd736ec6ef42fb1952afc4719e774b13763b5384472fc",
+    "results/E352/v1/paired_label_ledger.json": "da6719c530119291bcbbfd53ea12321ab2656900220be155bdb102fbd4e0330d",
+    "results/E351/v1/selected_page_line_ledger.json": "d5a732a9f620c7ea82cb78c8d02927c35611b53ae7e0af94b329c1171fb4682d",
+    "data/metadata/E362_physical_observations_v1.json": "1459559cc9cf5539558aa5ae6affdc79ee5c4fb4a36b829da558dc98f421125c",
+    "data/metadata/E353_preregistration.json": "6d665e51c915b4618be067fe4395902cbd9939aaf332a9fcd468fa09899a0aa5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E363_TRAIN_same_clock_source_protocol.md": "08c50e7754091c197ce1129e957f37cf6640d74f3586db0d51e9ad39e2c688fb"
+  },
+  "page": "f71r",
+  "clock": "!10:00",
+  "old_target": "f71r.2",
+  "split": "train",
+  "fixtures": 6,
+  "math_seconds_cap": 300,
+  "postoutcome_source_planning": true,
+  "no_new_images_or_protected_data": true
+}

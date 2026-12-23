@@ -1,0 +1,106 @@
+{
+  "utc": "2026-10-17T07:46:46.780931+00:00",
+  "before_implementation_render_views": true,
+  "source": "data/raw/external_methods/E772/entity.bin",
+  "source_container_pages": 392,
+  "PDF_page": 127,
+  "visible_table": "Tab2",
+  "dpi": 288,
+  "expected_dimensions": [
+    2116,
+    3580
+  ],
+  "rows": [
+    {
+      "row": 59,
+      "label": "veritas",
+      "crop": [
+        666,
+        2916,
+        766,
+        3008
+      ]
+    },
+    {
+      "row": 60,
+      "label": "veritates",
+      "crop": [
+        666,
+        3008,
+        766,
+        3100
+      ]
+    },
+    {
+      "row": 61,
+      "label": "veritatem",
+      "crop": [
+        1136,
+        310,
+        1258,
+        402
+      ]
+    },
+    {
+      "row": 62,
+      "label": "veritate",
+      "crop": [
+        1136,
+        402,
+        1258,
+        494
+      ]
+    },
+    {
+      "row": 63,
+      "label": "veritati",
+      "crop": [
+        1136,
+        494,
+        1258,
+        586
+      ]
+    },
+    {
+      "row": 64,
+      "label": "veritatis",
+      "crop": [
+        1136,
+        586,
+        1258,
+        678
+      ]
+    },
+    {
+      "row": 65,
+      "label": "veritatibus",
+      "crop": [
+        1136,
+        678,
+        1258,
+        770
+      ]
+    }
+  ],
+  "max_render_attempts": 1,
+  "max_views": 8,
+  "explicit_new_same_page_views": true,
+  "margin_pixels": 8,
+  "measurements_permitted": false,
+  "OCR_added": 0,
+  "network_requests": 0,
+  "bindings": {
+    "experiments/E778_SCHMITZ_WORD_REGION_ADMISSION_PROTOCOL.md": "75a52d2e1b7b9dd2ede1ae0f6538b866a74f6b2532b44268ff5b5fe8dbbce217",
+    "tools/register_E778.py": "6620b8b00232019a06e1c16d36906cf948f539d5156b30ccf7e9ad615444b690",
+    "data/raw/external_methods/E772/entity.bin": "83b0dd56eb58760bd419798a8049afbbd47b7422f3980cf4e4ea161f2f535bcf",
+    "results/E772/v1/independent_audit.json": "e9ef3de4988416552666a87bdd9e2a844b3ac4228428d4635eb538555c35c572",
+    "results/E775/v1/render_audit.json": "0cc1c05a356d8d695d530a2f9a47909094531c4bfb4002e0b696c9d80f660bc1",
+    "results/E775/v1/pages/page-127.png": "e5efc822df575e59b4a4d78f63a296a789563fdae57b4779be954d5ac3580b81",
+    "results/E777/v1/independent_audit.json": "1158a56b647a22c0db49cca0245ed0aef73525ddbc85c1e9bbb8b34dd2128cfc",
+    "data/metadata/E777_exposure_log.json": "5b06da15c2ab05762aaa4bd85eaba15c5352da2fc5f3908d33bc691d4ac6cc4c",
+    "reports/E757_SPATIAL_COMPONENT_MEASUREMENT_REPORT.md": "1dce36fa47bc9d2420a3c69594987d40848d588c6e0727fc207c9dfa3d10c1db",
+    "reports/E758_RETAINED_TRAIN_POINT_MEASUREMENT_REPORT.md": "3a6e2439aadecbad6700b6ead45034864f5f5f30f660ba8ba396c1b831d7a1ae",
+    "reports/E777_LITERAL_LABEL_ALTERNATE_EXTRACTOR_REPORT.md": "8669beddb22a94fe89d9c5b83011aa4b614b0268dbcfb3168aa340498764a151",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  }
+}

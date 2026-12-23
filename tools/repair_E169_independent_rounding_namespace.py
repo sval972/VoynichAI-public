@@ -1,0 +1,3 @@
+from pathlib import Path
+s=Path('tools/verify_E169_finer_bands.py').read_text(encoding='utf-8-sig');s=s.replace('import sys,math,json,hashlib,subprocess,time','import sys,math,json,hashlib,subprocess,time,builtins').replace('width=max(1,round(w*32/h))','width=max(1,builtins.round(w*32/h))');p=Path('tools/verify_E169_finer_bands_v2.py');assert not p.exists();p.write_text(s,encoding='utf-8')
+s=Path('tools/verify_E169_saved_prefix.py').read_text(encoding='utf-8-sig');s=s.replace('import sys,math,json,hashlib,subprocess,time','import sys,math,json,hashlib,subprocess,time,builtins').replace('width=max(1,round(w*32/h))','width=max(1,builtins.round(w*32/h))');p=Path('tools/verify_E169_saved_prefix_v2.py');assert not p.exists();p.write_text(s,encoding='utf-8')

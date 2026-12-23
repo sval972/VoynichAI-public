@@ -1,0 +1,130 @@
+{
+  "utc": "2026-10-22T23:05:39.668371+00:00",
+  "P0": "PASS_SCOPED_PROVENANCE",
+  "P1": "CONSTRUCTED_POPULATION_LAWS_ONLY",
+  "projection": {
+    "counts": {
+      "profiles": 19525,
+      "zero_delta": 1135,
+      "positive_delta": 5380,
+      "negative_delta": 13010,
+      "constant_profiles": 25,
+      "constant_independent": 25,
+      "strictly_nondegenerate_profiles": 1089
+    },
+    "min_delta": [
+      -1,
+      4
+    ],
+    "max_delta": [
+      4,
+      25
+    ],
+    "primary_witness": {
+      "TV": [
+        1,
+        8
+      ],
+      "columns": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "delta": [
+        -1,
+        16
+      ],
+      "independent": false,
+      "joint": [
+        [
+          3,
+          16
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          3,
+          16
+        ]
+      ],
+      "profile": [
+        1,
+        3,
+        1,
+        3,
+        1
+      ],
+      "rows": [
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ]
+    },
+    "primary_prediction_pass": true,
+    "secondary_prediction_pass": true,
+    "complete_ledgers_identical": true,
+    "logical_profile_rows": 19525,
+    "decoded_ledger_bytes": [
+      3134757,
+      3134757
+    ],
+    "decoded_ledger_SHA256": "8a9b1c4caa2fb0043e62afa050ce7d89b5bbd3fca5ff7240a84908550473129c"
+  },
+  "prediction_pass": true,
+  "secondary_prediction_pass": true,
+  "actors": [
+    {
+      "role": "A",
+      "parent_pid": 24464,
+      "child_pid": 24784,
+      "returncode": 0,
+      "timeout": false,
+      "child_ended": true,
+      "stdout_SHA256": "ff6835425fb42d9b0e10c05d16dda593a5b6f2208045978511389ff381980a31",
+      "stderr_SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "role": "B",
+      "parent_pid": 24464,
+      "child_pid": 25996,
+      "returncode": 0,
+      "timeout": false,
+      "child_ended": true,
+      "stdout_SHA256": "ff6835425fb42d9b0e10c05d16dda593a5b6f2208045978511389ff381980a31",
+      "stderr_SHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "all_owned_children_ended": true,
+  "failure_class": null,
+  "source_inputs": 0,
+  "native_inputs": 0,
+  "bindings": {
+    "results/E1054/v1/actual_config.json": "d41083ec2c3cdcecc614958c044730476152c0cd406119ba071680cc79171422",
+    "results/E1054/v1/run/A_laws.jsonl.gz": "178b840b6966f497c28dc318c5645258327eab645dad28a3779235f351f3a6cc",
+    "results/E1054/v1/run/A_laws.jsonl.receipt.json": "bbe9b65df2b80365efff02e7740255c1943b57fffa532177386250e1d6b99622",
+    "results/E1054/v1/run/A_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1054/v1/run/A_stdout.bin": "ff6835425fb42d9b0e10c05d16dda593a5b6f2208045978511389ff381980a31",
+    "results/E1054/v1/run/A_terminal.json": "a715031ba0961d2fe198244ba4bbc571c28dc1c31d0d6bb2c9a33ebbeed6c708",
+    "results/E1054/v1/run/B_laws.jsonl.gz": "178b840b6966f497c28dc318c5645258327eab645dad28a3779235f351f3a6cc",
+    "results/E1054/v1/run/B_laws.jsonl.receipt.json": "cd2de467c147ee8623c94a267c5d1bb0e3c4ba49d95725ce3292a6ac8664784b",
+    "results/E1054/v1/run/B_stderr.bin": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "results/E1054/v1/run/B_stdout.bin": "ff6835425fb42d9b0e10c05d16dda593a5b6f2208045978511389ff381980a31",
+    "results/E1054/v1/run/B_terminal.json": "4dbf8cdfe1aa7402fa181acec6e1ea206bf48cca4a1f46f582d2c009c1a4a800"
+  }
+}

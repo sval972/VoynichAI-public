@@ -1,0 +1,9 @@
+{
+  "cases": 16,
+  "gradient_entries": 432,
+  "maximum_gradient_error": 1.0149281415294809e-10,
+  "empty_target_cases": 4,
+  "primary_correctness_prediction_pass": true,
+  "source_data_used": false,
+  "model_fitted": false
+}

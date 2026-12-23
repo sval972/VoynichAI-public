@@ -1,0 +1,27 @@
+# E305 prospective stable binary64 log-domain qualification
+
+UNREGISTERED until E304 completes and its independent audit/report seal are retained; select only if E304 full historical readiness fails. The earlier E305 unexecuted design remains preserved. The current source-free candidate is code preparation only. No probability experiment/test has run before registration. This is expressly approximate arithmetic, separate from every earlier exact E295/E297/E303 answer. E301/E304 source/caps/results/failures are not rewritten.
+
+Keep complete E303 input and exact source-row validation, every context/codepoint and exact probability row as lineage. Store separate finite binary64 log transitions. Positive Fraction log uses log(integer numerator)-log(integer denominator), and log1p on probabilities in[0.5,1]; it must not underflow through premature float(probability). Supplied positive rule numerators/denominators remain exact before log conversion. Finite complete log evidence determines support; exponentiating for display may givezero but display-underflow is separately labelled. Zero support is an empty completed graph with log_evidence=null. Nonfinite supported logmass/moments raise explicit numerical failure. Exponentiation of negligible relative weights may round tozero; this is arithmetic approximation, no exact or certified global-error claim.
+
+Retain E297 state keys, rule masks/eligibility/denominators/emission overlap, action/growth increments, original-length grouping and every reachable state/path. Evidence-only cells add through logaddexp; products through addition. Full moments store logmass and normalized conditional expectations over sparse event labels (rule/background/literal/context). Scaling leaves expectations unchanged, action increments selected labels, and merging combines expectations by log-relative convex weights. Persistent event dictionaries are shared only when immutable by usage: action copies, addition rebinds to a fresh map; fixture checks alias isolation. No beam, path/state pruning, original-length oracle, source/alphabet folding, source fit or word mode.
+
+Freeze14 scientific fixtures, all692 E295/E297 observations/two sources/five channels,254source boundaries and52supported derivatives plus18unsupported scores,70,048 independently enumerated original terms/8,312labelledpaths. Require all692 action/growth counts equal E297 exactly; evidence-only support/counters agree with fullmoments. Freeze new approximation thresholds **absolute log-evidence/boundary error<=1e-10**, **each normalized moment/length probability absolute error<=1e-10**, **normalization/action/consumed-length conservation error<=1e-9**. Log references use independently calculated exact rational evidence and loginteger numerator-minus-loginteger denominator. Existing finite-difference score step1e-5/tolerance1e-6 unchanged; approximate analytic score additionally matches exact reference within1e-10. No post-outcome threshold relaxation.
+
+Two extreme literal-only positive-EOS sources: characterp=1/10,length400 andp=1/10^1000,length2, with EOS1-p and no markers. Exact analytical massp^length(1-p) is below display range. Require finite supported logmass/error<=1e-10, explicit display-underflow, correct deterministic length/literal count. Fourteen fixtures additionally cover empty/BOS/EOS, Unicode, overlapping/three-way/nonmatching-rule paths, zero support, evidence-only equality, source mutation isolation, unchanged cap exceptions, invalid/inexact source rejection, negative-infinity identities/extreme imbalance/nonfinite rejection and persistent-event alias isolation.
+
+Four gates: all692 probabilities/moments/counters within frozen limits;254boundaries/tails/conservation;52scores/twoextremepositive-supportcontrols;14fixtures and operational300seconds/1GiB. Producer checkpoints25cases. Independent auditor imports only E295 forward enumeration/source tables, reconstructs all probabilities/moments/derivatives from exact labelled paths, checks oldstatecounts and extremeanalytical masses; no log/reverse/compact probability helper. Mathematical audit900seconds plus separately reported prior-checksum retention. Approximate long historical error remains unverified.
+
+CPU expect seconds/fewminutes/under25MB outputs, guarded actualPID, stop physicalstoragefault, preservefailedruns/code before any amendment, plainreport/localcommit. No historical/native/protectedtext, downloads, GPU/Azure/publication/contact/reset. Only after independent qualification register a bounded historical resource pilot and independently justify any changed state budget. Background-only one-marker A130/B8 requires118,431actionstates (rule automaton empty), necessarily above E301/E30460,000; rule-bearing cases need their own proof, no extrapolated success.
+
+## Plain-language explanation
+
+**Question.** Can careful numerical arithmetic avoid giant fractions without losing tiny supported probabilities?
+
+**Approach.** Calculate with logarithms and compare against exact examples using error limits chosen before testing.
+
+**Findings.** None yet. No numerical experiment before registration.
+
+**Limitations.** This introduces rounding, and search graphs can still be too big. Supplied artificial sources do not reveal manuscript language or meanings.
+
+**Next step.** Independently verify the rounding/support checks, then register a limited historical resource test if they pass.

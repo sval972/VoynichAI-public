@@ -1,0 +1,69 @@
+{
+  "utc": "2026-10-16T17:44:08.401511+00:00",
+  "all_complete": true,
+  "fixtures": 16,
+  "source_blocks": 534,
+  "diagnosed_blocks": 526,
+  "censored_blocks": 0,
+  "old_not_run": 8,
+  "categories": {
+    "FAIL_MANDATORY_CORE_ABSENT": 319,
+    "MATCH_CORE_COMPATIBLE": 207
+  },
+  "changed_failure_categories": {
+    "FAIL_MANDATORY_CORE_ABSENT": 319
+  },
+  "subsets": {
+    "ALL_READY": {
+      "blocks": 526,
+      "nonempty_prefix": 524,
+      "negative_prefix_rejected": 524,
+      "negative_mutation_inside_agreeing_prefix": 436,
+      "actual_prefix_disagrees": 88,
+      "core_vacuous": 0,
+      "core_absent": 319
+    },
+    "CHANGED": {
+      "blocks": 466,
+      "nonempty_prefix": 464,
+      "negative_prefix_rejected": 464,
+      "negative_mutation_inside_agreeing_prefix": 376,
+      "actual_prefix_disagrees": 88,
+      "core_vacuous": 0,
+      "core_absent": 319
+    },
+    "CHANGED_FAILED": {
+      "blocks": 319,
+      "nonempty_prefix": 318,
+      "negative_prefix_rejected": 318,
+      "negative_mutation_inside_agreeing_prefix": 230,
+      "actual_prefix_disagrees": 88,
+      "core_vacuous": 0,
+      "core_absent": 319
+    },
+    "CHANGED_MATCHED": {
+      "blocks": 147,
+      "nonempty_prefix": 146,
+      "negative_prefix_rejected": 146,
+      "negative_mutation_inside_agreeing_prefix": 146,
+      "actual_prefix_disagrees": 0,
+      "core_vacuous": 0,
+      "core_absent": 0
+    },
+    "IDENTITY": {
+      "blocks": 60,
+      "nonempty_prefix": 60,
+      "negative_prefix_rejected": 60,
+      "negative_mutation_inside_agreeing_prefix": 60,
+      "actual_prefix_disagrees": 0,
+      "core_vacuous": 0,
+      "core_absent": 0
+    }
+  },
+  "P0": "PENDING_INDEPENDENT_AUDIT",
+  "D1": "PASS",
+  "D2": "PASS",
+  "old_predictions_or_rules_changed": false,
+  "source_counts_not_probabilities": true,
+  "seconds": 3.5976383999804966
+}

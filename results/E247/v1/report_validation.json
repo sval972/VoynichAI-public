@@ -1,0 +1,8 @@
+{
+  "status": "pass",
+  "report_sha256": "5aa1b27373b4e4d7ddf9478834884b6bb479c32f3add6443caa83ec379e20fcb",
+  "writer_sha256": "ea7f20ac2e56feb45cf9c1e3afbde62dcfe7dfa1d3df9a60204b1ec2c9f116ad",
+  "plain_language": true,
+  "finite_probabilities_not_historical_confidence": true,
+  "all_ties_and_false_support_retained": true
+}

@@ -1,0 +1,23 @@
+{
+  "status": "pass",
+  "time": "2026-09-19T23:48:36.721744+00:00",
+  "result_sha256": "e07a996f1c5fc93e00daee4b82d4f44786e44d9692d53b9aad3290b67e9a08f6",
+  "verification_script_sha256": "fa5035ad680d35cf337758b0399307472b5f801608c61f7e548ece30e1dce555",
+  "counts": {
+    "configurations": 88,
+    "references": 17512,
+    "donor_indices": 21855175,
+    "scored_pairs": 54963800,
+    "preserved_v1_configurations": 8
+  },
+  "independent_methods": [
+    "Training-only policies reconstructed from preserved loci",
+    "Independent STA span packing and round trips",
+    "Separate strata/support and Fisher-Yates replay",
+    "Full DP edit distances and every group count/rate",
+    "Per-position endpoint/length/role, group membership and exact edge-pair preservation",
+    "Synthetic calibration and identical IT policies"
+  ],
+  "elapsed_seconds": 221.60132529994007,
+  "test_output_sha256": "3bce65d6151c4ba811ff0e62486d57ca8ec63fc1bee09d7172060acc654e5efd"
+}

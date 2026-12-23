@@ -1,0 +1,27 @@
+{
+  "frozen_utc": "2026-10-14T11:02:03.714561+00:00",
+  "bindings": {
+    "experiments/E546_FIXED_FRAME_ZERO_TIFF_POLICY_PROTOCOL.md": "d45b41188418d3504f09f36c8a5a1bec3645fd58a528c0a2f09f365f9039df30",
+    "src/imaging/fixed_base_tiff.py": "7b97c016cc1d39e2b2ff575fbb1d1dd86810c8ec519756ab4112fa7fc0e85a58",
+    "tests/test_fixed_base_tiff.py": "8b1d1f02a0f68d1f692c5b0877b2c3a56a94f38b395f95921ce059875599c06f",
+    "tools/E546_manual_tiff_fixture.py": "723e858576a612dd06933341af10ed2873b0a1ff8dd07aa46c4bbb20498bf0be",
+    "tools/register_E546_policy.py": "24bf1fbd0d4a9bb525642679b3b3fcb28ecf052fbed40054ac0d214686dfedc0",
+    "tools/run_E546_policy.py": "370eb240985cf8ea767ab0e1a77c19ea1e563ec38e1adb5adc752ffc13bacc1b",
+    "tools/verify_E546_policy.py": "f4683980318c3240dfb43b9b6d2d0c0809a3830ee0c98e59611eacac0a6b3033",
+    "src/imaging/exact_tiff_crop.py": "292cd56fe797d7373d5625ace4e50b5fa5f1466099c9901bf8553309b18e4672",
+    "results/E544/retention_validation.json": "b2dedfc66b202a57e91b70af01ab2c52df294c1fdc86f2005db5714d69aeeb45"
+  },
+  "fixtures": 12,
+  "metadata_cases": 3072,
+  "predicted_accepted": 96,
+  "predicted_refused": 2976,
+  "selected_frame_always": 0,
+  "max_main_IFDs": 32,
+  "preliminary_official_source_search_queries": 2,
+  "preliminary_official_opens": 2,
+  "reference_URLs": [
+    "https://iipimage.sourceforge.io/documentation/images",
+    "https://iipimage.sourceforge.io/2023/03/ome-tiff-whole-slide-microscopy"
+  ],
+  "actual_native_TIFF_headers_unseen": true
+}

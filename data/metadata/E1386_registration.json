@@ -1,0 +1,28 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1317_E1142_annotation_source_history.json": "cfadd7eb26180ba033f9e654af5acdd22fe6e6826b94823f6ba3e2d25e76745d",
+    "data/metadata/E1317_registration.json": "f456a7b4e9e692c4a7d2e1e6095af567371f1e1c32147e1e8a74c4c1f54cf616",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1386_CURRIER_BOUNDARY_TRANSFER_PROTOCOL.md": "70318e473cf7f8954e2dd72f750e60b85f58843efb3ac149c94d0960a9d14abd",
+    "reports/E1109_Q_PREFIX_REPORT.md": "bb603cc4d157d40ab9fb9dd456a6b3abd05afa93237d581c05cb798d6ce45a4d",
+    "results/E1109/manifest.json": "368c6b13b03dd412d5deefb73841e4073afd4c7b4e8f237f35fd41e3472f67fd",
+    "src/statistics/conditional_layout.py": "82c441cacd45f33d8857bff31fb9c5f2dc631b6bf8694819a8b44b6e7825f9d9",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "src/statistics/hypergeometric_recurrence_reference.py": "6a3cfe7074048f29ef7251c2308f1f216074f5a542874bc7d0f6ca3274863739",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1385.py": "6063834b6b4f9dd32ac4c80aa2968618b3b3958116ca6cafab800f9647af8842",
+    "tools/E1386.py": "bb62f3ff2d3c82de4bb851bf007219c9b746e8bb02c3b7d4e7566650dd459526"
+  },
+  "lane": "derived TRAIN cross-Currier q/y transfer",
+  "passes_per_phase": 3,
+  "protected_access": false,
+  "sources": {
+    "results/E1109/v1/IT_EVA/strata.json.gz": "57a794cfdd391f4c025c5a8928ee71af452cdf0887e2945135e97051ce8950f2",
+    "results/E1109/v1/ZL_EVA/strata.json.gz": "f0145bd78a43dda031c27641b909c4b0dd1d435f49c2af4e0d7c28d04f5d6243",
+    "results/E1142/v1/metadata_frame.json": "ffda77b23b38d7e12283004325f73e49f9bec8b07fb2493285919c8a215ad0a0"
+  },
+  "study": "E1386",
+  "wall_seconds_per_phase": 90
+}

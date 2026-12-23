@@ -1,0 +1,410 @@
+{
+  "utc": "2026-10-21T09:05:22.675983+00:00",
+  "status": "PASS",
+  "window_cases": [
+    {
+      "name": "positive",
+      "status": "COMPLETE"
+    },
+    {
+      "name": "CRLF",
+      "status": "COMPLETE"
+    },
+    {
+      "name": "role",
+      "status": "REFUSED"
+    },
+    {
+      "name": "hash",
+      "status": "REFUSED"
+    },
+    {
+      "name": "boolstart",
+      "status": "REFUSED"
+    },
+    {
+      "name": "empty",
+      "status": "REFUSED"
+    },
+    {
+      "name": "count",
+      "status": "REFUSED"
+    },
+    {
+      "name": "size",
+      "status": "REFUSED"
+    },
+    {
+      "name": "boundarypage",
+      "status": "REFUSED"
+    },
+    {
+      "name": "boolboundary",
+      "status": "REFUSED"
+    },
+    {
+      "name": "typedpage",
+      "status": "REFUSED"
+    },
+    {
+      "name": "Romanboundary",
+      "status": "REFUSED"
+    },
+    {
+      "name": "outsidepath",
+      "status": "REFUSED"
+    },
+    {
+      "name": "wrongheadingend",
+      "status": "REFUSED"
+    },
+    {
+      "name": "firstliteral",
+      "status": "REFUSED"
+    },
+    {
+      "name": "nextliteral",
+      "status": "REFUSED"
+    },
+    {
+      "name": "duplicatefirst",
+      "status": "REFUSED"
+    },
+    {
+      "name": "duplicatenext",
+      "status": "REFUSED"
+    },
+    {
+      "name": "nextsection",
+      "status": "REFUSED"
+    },
+    {
+      "name": "boolheading",
+      "status": "REFUSED"
+    },
+    {
+      "name": "missingnext",
+      "status": "REFUSED"
+    },
+    {
+      "name": "EOFoverrun",
+      "status": "REFUSED"
+    },
+    {
+      "name": "crossnext",
+      "status": "REFUSED"
+    },
+    {
+      "name": "UTF8",
+      "status": "REFUSED"
+    },
+    {
+      "name": "surrogate",
+      "status": "REFUSED"
+    },
+    {
+      "name": "rawcap",
+      "status": "REFUSED"
+    },
+    {
+      "name": "slice4096",
+      "status": "COMPLETE"
+    },
+    {
+      "name": "slice4097",
+      "status": "REFUSED"
+    }
+  ],
+  "claim_cases": [
+    {
+      "name": "positive",
+      "status": "COMPLETE",
+      "prediction_pass": true,
+      "secondary_TRAIN_prediction_pass": true
+    },
+    {
+      "name": "negative",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": false
+    },
+    {
+      "name": "notink_UNKNOWN",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": true
+    },
+    {
+      "name": "notink_LAYOUT_REGIONS",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": true
+    },
+    {
+      "name": "notink_TEXT_LINES",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": true
+    },
+    {
+      "name": "notink_TRANSCRIPTION",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": true
+    },
+    {
+      "name": "notink_OTHER",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": true
+    },
+    {
+      "name": "wrongscope_CURRENT_PAPER_GENERAL",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": false
+    },
+    {
+      "name": "wrongscope_OTHER_NAMED_RESOURCE",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": false
+    },
+    {
+      "name": "wrongscope_UNRESOLVED",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": false
+    },
+    {
+      "name": "notHIGH_MEDIUM",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": false
+    },
+    {
+      "name": "notHIGH_LOW",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": false
+    },
+    {
+      "name": "unassessable",
+      "status": "COMPLETE",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "versiondisagreement",
+      "status": "COMPLETE",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "quarantine",
+      "status": "COMPLETE",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "boolspan",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "wrongliteral",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "duplicate",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "unknownenum",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "hash",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "role",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "typedassessable",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "typedpublicflag",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "longnote",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "surrogatenote",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "emptyunknown",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "notelist",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "readinghash",
+      "status": "REFUSED",
+      "prediction_pass": null,
+      "secondary_TRAIN_prediction_pass": null
+    },
+    {
+      "name": "wordbudget25",
+      "status": "COMPLETE",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": false
+    },
+    {
+      "name": "wordbudget26",
+      "status": "REFUSED",
+      "prediction_pass": false,
+      "secondary_TRAIN_prediction_pass": false
+    }
+  ],
+  "fresh_whole_builder_claim_final_entries": [
+    {
+      "name": "positive",
+      "window_audit": "results/E945/v1/qualification/full_positive/window_audit.json",
+      "final": "results/E945/v1/qualification/full_positive/final.json"
+    },
+    {
+      "name": "negative",
+      "window_audit": "results/E945/v1/qualification/full_negative/window_audit.json",
+      "final": "results/E945/v1/qualification/full_negative/final.json"
+    },
+    {
+      "name": "unassessable",
+      "window_audit": "results/E945/v1/qualification/full_unassessable/window_audit.json",
+      "final": "results/E945/v1/qualification/full_unassessable/final.json"
+    },
+    {
+      "name": "quarantine",
+      "window_audit": "results/E945/v1/qualification/full_quarantine/window_audit.json",
+      "final": "results/E945/v1/qualification/full_quarantine/final.json"
+    },
+    {
+      "name": "badledger",
+      "window_audit": "results/E945/v1/qualification/full_badledger/window_audit.json",
+      "final": "results/E945/v1/qualification/full_badledger/final.json"
+    }
+  ],
+  "unavailable_window_final": "results/E945/v1/qualification/badwindow_final.json",
+  "real_actor_partial_controls_BOTH_positions_BOTH_phases": [
+    {
+      "phase": "window",
+      "role": "A",
+      "kind": "failure",
+      "final": "results/E945/v1/qualification/control_window_A_failure_final.json"
+    },
+    {
+      "phase": "window",
+      "role": "A",
+      "kind": "missing",
+      "final": "results/E945/v1/qualification/control_window_A_missing_final.json"
+    },
+    {
+      "phase": "window",
+      "role": "A",
+      "kind": "deadline",
+      "final": "results/E945/v1/qualification/control_window_A_deadline_final.json"
+    },
+    {
+      "phase": "window",
+      "role": "B",
+      "kind": "failure",
+      "final": "results/E945/v1/qualification/control_window_B_failure_final.json"
+    },
+    {
+      "phase": "window",
+      "role": "B",
+      "kind": "missing",
+      "final": "results/E945/v1/qualification/control_window_B_missing_final.json"
+    },
+    {
+      "phase": "window",
+      "role": "B",
+      "kind": "deadline",
+      "final": "results/E945/v1/qualification/control_window_B_deadline_final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "A",
+      "kind": "failure",
+      "final": "results/E945/v1/qualification/control_claims_A_failure_final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "A",
+      "kind": "missing",
+      "final": "results/E945/v1/qualification/control_claims_A_missing_final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "A",
+      "kind": "deadline",
+      "final": "results/E945/v1/qualification/control_claims_A_deadline_final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "B",
+      "kind": "failure",
+      "final": "results/E945/v1/qualification/control_claims_B_failure_final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "B",
+      "kind": "missing",
+      "final": "results/E945/v1/qualification/control_claims_B_missing_final.json"
+    },
+    {
+      "phase": "claims",
+      "role": "B",
+      "kind": "deadline",
+      "final": "results/E945/v1/qualification/control_claims_B_deadline_final.json"
+    }
+  ],
+  "flow_refusals": [
+    "windowhash",
+    "returnhash",
+    "swappedframes"
+  ],
+  "all_owned_children_ended": true,
+  "owned_only": true,
+  "no_actual_source_window_or_human_reading": true
+}

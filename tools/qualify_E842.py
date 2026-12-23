@@ -1,0 +1,6 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from tools import E842_io as io
+io.local(io.BASE+'/qualification').mkdir(parents=True,exist_ok=False)
+x=io.owned([io.BUNDLED,'-X','utf8','tools/qualify_E842_driver.py'],io.BASE+'/qualification/driver',120);io.write(io.BASE+'/qualification/driver_supervisor.json',x);assert x['child_ended'] and not x['timeout'] and x['returncode']==0,x['stderr'];print(x['stdout'][-1000:])

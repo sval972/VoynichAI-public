@@ -1,0 +1,12 @@
+{
+  "full_completed": true,
+  "matrices": 320,
+  "outputs": 640,
+  "singleton_ratios": 9280,
+  "maximum_singleton_graph_difference": 9.166001291305292e-13,
+  "pruned_bounds": 10240,
+  "primary_audit_prediction_pass": true,
+  "model_updates": 0,
+  "thresholds_selected": 0,
+  "new_source_or_closed_content": false
+}

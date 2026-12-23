@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "graphs": 63145,
+  "all_counts": 1957495,
+  "nonzero_counts": 177603,
+  "all_graph_totals_exact": true,
+  "independent_complete_route_label_equality": true,
+  "no_production_counter_import": true,
+  "final_predictions": {
+    "C1": "PASS",
+    "C2": "PASS"
+  },
+  "seconds": 2.1272778999991715
+}

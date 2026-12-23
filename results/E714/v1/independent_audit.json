@@ -1,0 +1,20 @@
+{
+  "all_complete": true,
+  "acquisition_success": false,
+  "caption_control_ready": false,
+  "successful_overview_bytes": 137052,
+  "successful_overview_sha256": "ef3b64746fb8544c4f6afec958cb9707c75f5b9c0aa44ce60a64b7e6d5f37931",
+  "failed_full_transfer_http_status": 200,
+  "exception_reported_partial_bytes": 1654784,
+  "failed_full_partial_bytes_retained": 0,
+  "partial_bytes_lost_by_exception_handling": true,
+  "acquisition_preservation_protocol_not_fully_met": true,
+  "decoded_overview_dimensions_verified": true,
+  "source_canvas_selection_verified": true,
+  "requests": 2,
+  "visual_views": 0,
+  "derivatives": 0,
+  "no_retry": true,
+  "no_caption_or_species_claim": true,
+  "mechanical_verification_only": true
+}

@@ -1,0 +1,10 @@
+{
+  "status": "pass_execution",
+  "roman_unique_inputs": 819,
+  "cases": 1638,
+  "accepted": 1638,
+  "refused": 0,
+  "fixtures": 22,
+  "body_seconds": 1.3655724000418559,
+  "no_natural_inputs_or_scores": true
+}

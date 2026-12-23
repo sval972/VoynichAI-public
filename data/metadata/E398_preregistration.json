@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-10-09T04:09:11.853080+00:00",
+  "bindings": {
+    "experiments/E398_INSTITUTIONAL_MINIM_ILLUSTRATION_PROTOCOL.md": "fcd8414a4485ba861d7f0a0f55b657b1a67df6ca88cd1e8ad2f45668cf841f3d",
+    "tools/register_E398_minim_illustration.py": "88bdb650009e0397b10fb6a7de8c3adbe3c9223dfefd0fd8e2bd16f0180b9d96",
+    "tools/fetch_E398_minim_illustration.py": "46ddf3461af03109cd274cb2c546a83a9cffa0f1bca7286f9dd1b66bcd26b53a",
+    "tools/verify_E398_minim_asset.py": "9b9799f96cf89bf68addbdbde71f0dd15317c7f3f91958bfd5b7bb540affc8c8",
+    "data/metadata/LR044_scope_registration.json": "8af029c827871121ee376e452b229767850df8e9f9c8b5ebbfb1971d823b867b",
+    "results/LR044/v1/illustration_routes.json": "054fcb5d94e9e06301225aac89382e8d48602a31a8857fda90030b910047c771",
+    "results/LR044/v1/independent_validation.json": "5aa498142f904abcc60cd1814442c07b317301752e2dbe68ad4c1795df3b6e1f",
+    "results/LR044/review.json": "dd7ef1ccd866fd21468dc791e08bca3cd195c19d6a66a1a399eea98a3231b3a3",
+    "reports/LR043_HISTORICAL_MINIM_UNIT_EVIDENCE_REPORT.md": "74ca25531f6c834650a4ef78ab7280b4a8ef42b549afd40a94ed5d7ade214181"
+  },
+  "source_url": "https://sites.exeter.ac.uk/medievalstudies/wp-content/uploads/sites/339/2024/05/Incubator-21-1.jpg",
+  "selected_image_index": 3,
+  "body_cap": 10485760,
+  "pixel_cap": 25000000,
+  "timeout_seconds": 30,
+  "maximum_requests": 1,
+  "maximum_views": 1,
+  "maximum_crops": 0,
+  "no_models_or_intrinsic_count_forcing": true,
+  "predictions": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "guide_new_summary_cap_words": 15,
+  "guide_prior_summary_words": 102,
+  "guide_combined_cap_words": 120
+}

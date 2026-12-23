@@ -1,0 +1,10 @@
+{
+  "status": "pass_execution",
+  "fixtures": 24,
+  "toy_cases": 12,
+  "known_regressions": 12,
+  "deep_stress_rows": 1500,
+  "original_recursive_outcome": "EXPECTED_RECURSION_ERROR",
+  "body_seconds": 15.738600100041367,
+  "no_new_natural_native_data": true
+}

@@ -1,0 +1,7 @@
+# E450 — Bounded whole-reference/context structural view
+
+After E447/E449 failed native registrations. Exactly two views, fixed before opening: unchanged E444 processed reference RGB3600×3551 and unchanged institutional RGB context [2960,2274,5650,4933] retained losslessly by E449 auditor. No additional crop, candidate, enhancement, rotation, flip, overlay, OCR/class/transcription/gloss consultation or original source edit. Entire physical group is TRAIN; no protected values. Display may rescale for screen but original bytes/pixels retained and view tool detail=original.
+
+V1: source hashes/decode/roles exact; independently extracted institutional context equals E449 retained PNG pixel-for-pixel. V2: record only coarse layout/ring/illustration/relative orientation observations, same primed observer/no blind paleography. Question: does the reference's whole-picture structure resemble the mechanically selected original area? Predictions are UNKNOWN beforehand; no quantitative geometry acceptance or boundary/letter claim. If coarse mismatch, treat as source-frame diagnostic, not established wrong-source attribution. V3: two-view limit and retention audit. No new fitted transform from these views.
+
+Register code and exact sources before views; bind prepared scope before opening. CPU extraction/audit expected<1minute, <15MB/<1GB; guard physical storage stop. No GPU/Azure/network/contact/publication/reset. Preserve E443/E445 and failed fits. Later documentary checks separately budgeted/registered; no morphology/layout tuning of protected corpus.

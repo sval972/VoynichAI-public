@@ -1,0 +1,9 @@
+from pathlib import Path
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+from src.corpus.bounded_tar_headers import copy_exact_regular
+from src.imaging.raster_metadata_gate_v2 import inspect_tiff_header
+p=load('data/metadata/E545_preregistration.json');verify_bindings(p['bindings']);source=load('data/metadata/E545_verified_source_binding.json');verify_bindings(source['bindings']);verify_bindings(load('data/metadata/E545_header_output_binding.json')['bindings']);assert load('results/E545/v1/independent_header_route_audit.json')['status']=='pass_complete_metadata_inventory';selection=load('results/E545/v1/target_route_readiness.json')['selection'];assert selection['status']=='EXACT_DECLARED_ROUTE_CANDIDATE' and selection['member']['size']<=p['max_selected_file_bytes'];assert sha(source['archive_path'])==source['archive_sha256'];assert load('data/metadata/folio_split.json')['f1']['split']=='train';target=p['target'];assert target['page']=='f1r' and target['image_id']=='210';raw=Path('data/raw/E545_selected_TRAIN_raster');raw.mkdir(parents=True,exist_ok=False);part=raw/'image210_metadata_candidate.partial';receipt=copy_exact_regular(source['archive_path'],selection['member'],part,p['seconds']);final=raw/'image210_metadata_candidate.tif';part.rename(final);receipt['raw_path']=final.as_posix();dump(Path('results/E545/v1/selected_file_byte_receipt.json'),receipt)
+header=inspect_tiff_header(final,int(target['image_metadata']['width']),int(target['image_metadata']['height']));dump(Path('results/E545/v1/selected_file_metadata_readiness.json'),dict(target=target,receipt=receipt,header=header,P2_metadata_match_candidate=(header['status']=='METADATA_MATCH_CANDIDATE_FRAME_UNVERIFIED'),no_native_pixels_loaded=True,physical_folio_frame_and_primitive_units_unverified=True))

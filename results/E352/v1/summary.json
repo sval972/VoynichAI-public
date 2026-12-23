@@ -1,0 +1,73 @@
+{
+  "labels": 194,
+  "physical_groups": [
+    "f71",
+    "f72"
+  ],
+  "pages": {
+    "f71r": {
+      "labels": 15,
+      "both_plain": 13,
+      "both_single": 9,
+      "plain_equal": 9
+    },
+    "f71v": {
+      "labels": 15,
+      "both_plain": 10,
+      "both_single": 7,
+      "plain_equal": 8
+    },
+    "f72r1": {
+      "labels": 15,
+      "both_plain": 10,
+      "both_single": 6,
+      "plain_equal": 7
+    },
+    "f72r2": {
+      "labels": 29,
+      "both_plain": 23,
+      "both_single": 21,
+      "plain_equal": 19
+    },
+    "f72r3": {
+      "labels": 30,
+      "both_plain": 20,
+      "both_single": 14,
+      "plain_equal": 12
+    },
+    "f72v1": {
+      "labels": 30,
+      "both_plain": 26,
+      "both_single": 26,
+      "plain_equal": 22
+    },
+    "f72v2": {
+      "labels": 30,
+      "both_plain": 20,
+      "both_single": 18,
+      "plain_equal": 13
+    },
+    "f72v3": {
+      "labels": 30,
+      "both_plain": 21,
+      "both_single": 18,
+      "plain_equal": 9
+    }
+  },
+  "both_plain": 143,
+  "both_single": 119,
+  "plain_equal": 99,
+  "categories": {
+    "plain_disagree": 44,
+    "plain_equal": 99,
+    "not_both_plain": 51
+  },
+  "gates": {
+    "B1": "FAIL",
+    "B2": "FAIL",
+    "B3": "FAIL"
+  },
+  "E351_original_zero_preserved": true,
+  "outcome_informed_correction": true,
+  "not_physical_reading_or_names": true
+}

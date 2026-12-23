@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "verifier_sha256": "e5a51ee2d73454dd90e9173a2e05d4d3235c13fb95cc682ad050e5fbb3a8d0e9",
+  "fixtures": 31,
+  "known_model_key_rho_cases": 558,
+  "unknown_model_key_queries": 93,
+  "original_kernel_rows": 54,
+  "stopped_surviving_frontiers": 108,
+  "exact_positive_labelled_paths": 15498,
+  "fixed_complete_text_mass_checks": 7200,
+  "path_string_mode_disagreements": 66,
+  "all_evidence_paths_lengths_viterbi_text_masses_posteriors_exact": true,
+  "renamed_evidence_equal": true,
+  "duplicate_mode_disagreement": true,
+  "no_true_length_input_or_native_exposure": true,
+  "prior_unique_hash_checks": 33039,
+  "seconds": 38.420941300006234
+}

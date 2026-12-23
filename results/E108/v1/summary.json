@@ -1,0 +1,758 @@
+{
+  "BASE_19_to_55_EVA": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.6746659317943053,
+          "A": 2.6747491553695406,
+          "R": 2.6737913712312036,
+          "AR": 2.6750630570715876
+        },
+        "gains": {
+          "CTX_minus_A": -8.322357523523629e-05,
+          "R_minus_A": -0.0009577841383369671,
+          "CTX_minus_R": 0.0008745605631017309,
+          "CTX_minus_AR": -0.00039712527728234673,
+          "A_minus_AR": -0.00031390170204711044,
+          "R_minus_AR": -0.0012716858403840777
+        }
+      },
+      "KNOWN": {
+        "n": 2045,
+        "loss": {
+          "CTX": 2.655866124663914,
+          "A": 2.655943904013126,
+          "R": 2.654994107360836,
+          "AR": 2.656259433665304
+        },
+        "gains": {
+          "CTX_minus_A": -7.777934921155738e-05,
+          "R_minus_A": -0.000949796652289482,
+          "CTX_minus_R": 0.0008720173030779246,
+          "CTX_minus_AR": -0.00039330900139000025,
+          "A_minus_AR": -0.00031552965217844286,
+          "R_minus_AR": -0.001265326304467925
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 9,
+      "R_minus_A": 7,
+      "CTX_minus_R": 9,
+      "CTX_minus_AR": 7,
+      "A_minus_AR": 5,
+      "R_minus_AR": 6
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 4,
+        "R": 4,
+        "AR": 8
+      }
+    },
+    "distribution_checks": 240,
+    "variant": "BASE",
+    "fit_seed": 19,
+    "evaluation_seed": 55,
+    "unit": "EVA",
+    "fit_source_group": "generator_seed_19",
+    "evaluation_source_group": "generator_seed_55",
+    "y_unit": "y",
+    "q_unit": "q"
+  },
+  "BASE_19_to_55_STA_IT": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.7619041765625516,
+          "A": 2.761278764851231,
+          "R": 2.760711234016527,
+          "AR": 2.7616443830378397
+        },
+        "gains": {
+          "CTX_minus_A": 0.0006254117113205009,
+          "R_minus_A": -0.0005675308347040848,
+          "CTX_minus_R": 0.0011929425460245856,
+          "CTX_minus_AR": 0.00025979352471202765,
+          "A_minus_AR": -0.0003656181866084732,
+          "R_minus_AR": -0.0009331490213125579
+        }
+      },
+      "KNOWN": {
+        "n": 2038,
+        "loss": {
+          "CTX": 2.7016357621406737,
+          "A": 2.7009894687726166,
+          "R": 2.7004272635357376,
+          "AR": 2.701362987169069
+        },
+        "gains": {
+          "CTX_minus_A": 0.0006462933680576655,
+          "R_minus_A": -0.0005622052368790848,
+          "CTX_minus_R": 0.0012084986049367503,
+          "CTX_minus_AR": 0.00027277497160481065,
+          "A_minus_AR": -0.0003735183964528549,
+          "R_minus_AR": -0.0009357236333319396
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 10,
+      "R_minus_A": 7,
+      "CTX_minus_R": 10,
+      "CTX_minus_AR": 7,
+      "A_minus_AR": 6,
+      "R_minus_AR": 7
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 2,
+        "R": 3,
+        "AR": 4
+      }
+    },
+    "distribution_checks": 310,
+    "variant": "BASE",
+    "fit_seed": 19,
+    "evaluation_seed": 55,
+    "unit": "STA_IT",
+    "fit_source_group": "generator_seed_19",
+    "evaluation_source_group": "generator_seed_55",
+    "y_unit": "A2",
+    "q_unit": "D1"
+  },
+  "BASE_19_to_55_STA_ZL": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.7619041765625516,
+          "A": 2.761278764851231,
+          "R": 2.760711234016527,
+          "AR": 2.7616443830378397
+        },
+        "gains": {
+          "CTX_minus_A": 0.0006254117113205009,
+          "R_minus_A": -0.0005675308347040848,
+          "CTX_minus_R": 0.0011929425460245856,
+          "CTX_minus_AR": 0.00025979352471202765,
+          "A_minus_AR": -0.0003656181866084732,
+          "R_minus_AR": -0.0009331490213125579
+        }
+      },
+      "KNOWN": {
+        "n": 2038,
+        "loss": {
+          "CTX": 2.7016357621406737,
+          "A": 2.7009894687726166,
+          "R": 2.7004272635357376,
+          "AR": 2.701362987169069
+        },
+        "gains": {
+          "CTX_minus_A": 0.0006462933680576655,
+          "R_minus_A": -0.0005622052368790848,
+          "CTX_minus_R": 0.0012084986049367503,
+          "CTX_minus_AR": 0.00027277497160481065,
+          "A_minus_AR": -0.0003735183964528549,
+          "R_minus_AR": -0.0009357236333319396
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 10,
+      "R_minus_A": 7,
+      "CTX_minus_R": 10,
+      "CTX_minus_AR": 7,
+      "A_minus_AR": 6,
+      "R_minus_AR": 7
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 2,
+        "R": 3,
+        "AR": 4
+      }
+    },
+    "distribution_checks": 310,
+    "variant": "BASE",
+    "fit_seed": 19,
+    "evaluation_seed": 55,
+    "unit": "STA_ZL",
+    "fit_source_group": "generator_seed_19",
+    "evaluation_source_group": "generator_seed_55",
+    "y_unit": "A2",
+    "q_unit": "D1"
+  },
+  "BASE_55_to_19_EVA": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.823629221480666,
+          "A": 2.82445664218895,
+          "R": 2.823262167887967,
+          "AR": 2.8255698770972386
+        },
+        "gains": {
+          "CTX_minus_A": -0.0008274207082839205,
+          "R_minus_A": -0.0011944743009834355,
+          "CTX_minus_R": 0.000367053592699515,
+          "CTX_minus_AR": -0.0019406556165726264,
+          "A_minus_AR": -0.0011132349082887058,
+          "R_minus_AR": -0.0023077092092721415
+        }
+      },
+      "KNOWN": {
+        "n": 2045,
+        "loss": {
+          "CTX": 2.8050709478456617,
+          "A": 2.8058991125344708,
+          "R": 2.804724223606075,
+          "AR": 2.8070299807624637
+        },
+        "gains": {
+          "CTX_minus_A": -0.0008281646888091196,
+          "R_minus_A": -0.0011748889283955805,
+          "CTX_minus_R": 0.00034672423958646083,
+          "CTX_minus_AR": -0.0019590329168018305,
+          "A_minus_AR": -0.0011308682279927112,
+          "R_minus_AR": -0.002305757156388292
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 8,
+      "R_minus_A": 8,
+      "CTX_minus_R": 11,
+      "CTX_minus_AR": 11,
+      "A_minus_AR": 5,
+      "R_minus_AR": 6
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 10,
+        "R": 3,
+        "AR": 14
+      }
+    },
+    "distribution_checks": 265,
+    "variant": "BASE",
+    "fit_seed": 55,
+    "evaluation_seed": 19,
+    "unit": "EVA",
+    "fit_source_group": "generator_seed_55",
+    "evaluation_source_group": "generator_seed_19",
+    "y_unit": "y",
+    "q_unit": "q"
+  },
+  "BASE_55_to_19_STA_IT": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.9151079089524,
+          "A": 2.9163353945433683,
+          "R": 2.914703254581608,
+          "AR": 2.917184895997709
+        },
+        "gains": {
+          "CTX_minus_A": -0.0012274855909685319,
+          "R_minus_A": -0.0016321399617602538,
+          "CTX_minus_R": 0.00040465437079172193,
+          "CTX_minus_AR": -0.002076987045309215,
+          "A_minus_AR": -0.0008495014543406833,
+          "R_minus_AR": -0.002481641416100937
+        }
+      },
+      "KNOWN": {
+        "n": 2044,
+        "loss": {
+          "CTX": 2.8911776583785835,
+          "A": 2.8924029884375657,
+          "R": 2.8907935976319292,
+          "AR": 2.8932688366276493
+        },
+        "gains": {
+          "CTX_minus_A": -0.00122533005898208,
+          "R_minus_A": -0.0016093908056363047,
+          "CTX_minus_R": 0.0003840607466542247,
+          "CTX_minus_AR": -0.002091178249065952,
+          "A_minus_AR": -0.0008658481900838719,
+          "R_minus_AR": -0.0024752389957201763
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 8,
+      "R_minus_A": 8,
+      "CTX_minus_R": 9,
+      "CTX_minus_AR": 10,
+      "A_minus_AR": 7,
+      "R_minus_AR": 6
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 3,
+        "R": 3,
+        "AR": 7
+      }
+    },
+    "distribution_checks": 324,
+    "variant": "BASE",
+    "fit_seed": 55,
+    "evaluation_seed": 19,
+    "unit": "STA_IT",
+    "fit_source_group": "generator_seed_55",
+    "evaluation_source_group": "generator_seed_19",
+    "y_unit": "A2",
+    "q_unit": "D1"
+  },
+  "BASE_55_to_19_STA_ZL": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.9151079089524,
+          "A": 2.9163353945433683,
+          "R": 2.914703254581608,
+          "AR": 2.917184895997709
+        },
+        "gains": {
+          "CTX_minus_A": -0.0012274855909685319,
+          "R_minus_A": -0.0016321399617602538,
+          "CTX_minus_R": 0.00040465437079172193,
+          "CTX_minus_AR": -0.002076987045309215,
+          "A_minus_AR": -0.0008495014543406833,
+          "R_minus_AR": -0.002481641416100937
+        }
+      },
+      "KNOWN": {
+        "n": 2044,
+        "loss": {
+          "CTX": 2.8911776583785835,
+          "A": 2.8924029884375657,
+          "R": 2.8907935976319292,
+          "AR": 2.8932688366276493
+        },
+        "gains": {
+          "CTX_minus_A": -0.00122533005898208,
+          "R_minus_A": -0.0016093908056363047,
+          "CTX_minus_R": 0.0003840607466542247,
+          "CTX_minus_AR": -0.002091178249065952,
+          "A_minus_AR": -0.0008658481900838719,
+          "R_minus_AR": -0.0024752389957201763
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 8,
+      "R_minus_A": 8,
+      "CTX_minus_R": 9,
+      "CTX_minus_AR": 10,
+      "A_minus_AR": 7,
+      "R_minus_AR": 6
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 3,
+        "R": 3,
+        "AR": 7
+      }
+    },
+    "distribution_checks": 324,
+    "variant": "BASE",
+    "fit_seed": 55,
+    "evaluation_seed": 19,
+    "unit": "STA_ZL",
+    "fit_source_group": "generator_seed_55",
+    "evaluation_source_group": "generator_seed_19",
+    "y_unit": "A2",
+    "q_unit": "D1"
+  },
+  "NO_SPECIAL_19_to_55_EVA": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.790247652329756,
+          "A": 2.7984013559772993,
+          "R": 2.7960080664616185,
+          "AR": 2.7961943978311776
+        },
+        "gains": {
+          "CTX_minus_A": -0.008153703647543807,
+          "R_minus_A": -0.002393289515681119,
+          "CTX_minus_R": -0.005760414131862688,
+          "CTX_minus_AR": -0.005946745501421752,
+          "A_minus_AR": 0.0022069581461220543,
+          "R_minus_AR": -0.00018633136955906459
+        }
+      },
+      "KNOWN": {
+        "n": 2046,
+        "loss": {
+          "CTX": 2.779204354664793,
+          "A": 2.7873550861220426,
+          "R": 2.784969386897493,
+          "AR": 2.785142490253542
+        },
+        "gains": {
+          "CTX_minus_A": -0.008150731457249096,
+          "R_minus_A": -0.002385699224549311,
+          "CTX_minus_R": -0.0057650322326997855,
+          "CTX_minus_AR": -0.005938135588748768,
+          "A_minus_AR": 0.002212595868500328,
+          "R_minus_AR": -0.0001731033560489827
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 5,
+      "R_minus_A": 8,
+      "CTX_minus_R": 4,
+      "CTX_minus_AR": 5,
+      "A_minus_AR": 10,
+      "R_minus_AR": 8
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 7,
+        "R": 6,
+        "AR": 14
+      }
+    },
+    "distribution_checks": 286,
+    "variant": "NO_SPECIAL",
+    "fit_seed": 19,
+    "evaluation_seed": 55,
+    "unit": "EVA",
+    "fit_source_group": "generator_no_special_seed_19",
+    "evaluation_source_group": "generator_no_special_seed_55",
+    "y_unit": "y",
+    "q_unit": "q"
+  },
+  "NO_SPECIAL_19_to_55_STA_IT": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.818196283192525,
+          "A": 2.8219135961970974,
+          "R": 2.8221654511139245,
+          "AR": 2.8220810553758526
+        },
+        "gains": {
+          "CTX_minus_A": -0.0037173130045725575,
+          "R_minus_A": 0.00025185491682719563,
+          "CTX_minus_R": -0.003969167921399753,
+          "CTX_minus_AR": -0.0038847721833276494,
+          "A_minus_AR": -0.00016745917875509196,
+          "R_minus_AR": 8.439573807210367e-05
+        }
+      },
+      "KNOWN": {
+        "n": 2039,
+        "loss": {
+          "CTX": 2.7645355673726004,
+          "A": 2.7682623919952656,
+          "R": 2.76852014601994,
+          "AR": 2.7684212291426045
+        },
+        "gains": {
+          "CTX_minus_A": -0.0037268246226649557,
+          "R_minus_A": 0.0002577540246745268,
+          "CTX_minus_R": -0.003984578647339483,
+          "CTX_minus_AR": -0.003885661770003799,
+          "A_minus_AR": -0.00015883714733884303,
+          "R_minus_AR": 9.891687733568378e-05
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 7,
+      "R_minus_A": 10,
+      "CTX_minus_R": 7,
+      "CTX_minus_AR": 7,
+      "A_minus_AR": 8,
+      "R_minus_AR": 9
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 6,
+        "R": 9,
+        "AR": 14
+      }
+    },
+    "distribution_checks": 351,
+    "variant": "NO_SPECIAL",
+    "fit_seed": 19,
+    "evaluation_seed": 55,
+    "unit": "STA_IT",
+    "fit_source_group": "generator_no_special_seed_19",
+    "evaluation_source_group": "generator_no_special_seed_55",
+    "y_unit": "A2",
+    "q_unit": "D1"
+  },
+  "NO_SPECIAL_19_to_55_STA_ZL": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.818196283192525,
+          "A": 2.8219135961970974,
+          "R": 2.8221654511139245,
+          "AR": 2.8220810553758526
+        },
+        "gains": {
+          "CTX_minus_A": -0.0037173130045725575,
+          "R_minus_A": 0.00025185491682719563,
+          "CTX_minus_R": -0.003969167921399753,
+          "CTX_minus_AR": -0.0038847721833276494,
+          "A_minus_AR": -0.00016745917875509196,
+          "R_minus_AR": 8.439573807210367e-05
+        }
+      },
+      "KNOWN": {
+        "n": 2039,
+        "loss": {
+          "CTX": 2.7645355673726004,
+          "A": 2.7682623919952656,
+          "R": 2.76852014601994,
+          "AR": 2.7684212291426045
+        },
+        "gains": {
+          "CTX_minus_A": -0.0037268246226649557,
+          "R_minus_A": 0.0002577540246745268,
+          "CTX_minus_R": -0.003984578647339483,
+          "CTX_minus_AR": -0.003885661770003799,
+          "A_minus_AR": -0.00015883714733884303,
+          "R_minus_AR": 9.891687733568378e-05
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 7,
+      "R_minus_A": 10,
+      "CTX_minus_R": 7,
+      "CTX_minus_AR": 7,
+      "A_minus_AR": 8,
+      "R_minus_AR": 9
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 6,
+        "R": 9,
+        "AR": 14
+      }
+    },
+    "distribution_checks": 351,
+    "variant": "NO_SPECIAL",
+    "fit_seed": 19,
+    "evaluation_seed": 55,
+    "unit": "STA_ZL",
+    "fit_source_group": "generator_no_special_seed_19",
+    "evaluation_source_group": "generator_no_special_seed_55",
+    "y_unit": "A2",
+    "q_unit": "D1"
+  },
+  "NO_SPECIAL_55_to_19_EVA": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.7568945961371596,
+          "A": 2.7633772103656713,
+          "R": 2.760018556872814,
+          "AR": 2.7644139257500324
+        },
+        "gains": {
+          "CTX_minus_A": -0.006482614228511516,
+          "R_minus_A": -0.003358653492856951,
+          "CTX_minus_R": -0.003123960735654565,
+          "CTX_minus_AR": -0.00751932961287263,
+          "A_minus_AR": -0.0010367153843611138,
+          "R_minus_AR": -0.004395368877218065
+        }
+      },
+      "KNOWN": {
+        "n": 2044,
+        "loss": {
+          "CTX": 2.73339450976987,
+          "A": 2.739884138206064,
+          "R": 2.736550517851197,
+          "AR": 2.740950454507225
+        },
+        "gains": {
+          "CTX_minus_A": -0.006489628436193858,
+          "R_minus_A": -0.003333620354867221,
+          "CTX_minus_R": -0.0031560080813266365,
+          "CTX_minus_AR": -0.007555944737355227,
+          "A_minus_AR": -0.0010663163011613694,
+          "R_minus_AR": -0.00439993665602859
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 5,
+      "R_minus_A": 6,
+      "CTX_minus_R": 7,
+      "CTX_minus_AR": 6,
+      "A_minus_AR": 9,
+      "R_minus_AR": 7
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 8,
+        "R": 11,
+        "AR": 13
+      }
+    },
+    "distribution_checks": 273,
+    "variant": "NO_SPECIAL",
+    "fit_seed": 55,
+    "evaluation_seed": 19,
+    "unit": "EVA",
+    "fit_source_group": "generator_no_special_seed_55",
+    "evaluation_source_group": "generator_no_special_seed_19",
+    "y_unit": "y",
+    "q_unit": "q"
+  },
+  "NO_SPECIAL_55_to_19_STA_IT": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.802705522098817,
+          "A": 2.8098158092457766,
+          "R": 2.8051132568728403,
+          "AR": 2.809456387805737
+        },
+        "gains": {
+          "CTX_minus_A": -0.007110287146959228,
+          "R_minus_A": -0.004702552372936046,
+          "CTX_minus_R": -0.0024077347740231814,
+          "CTX_minus_AR": -0.006750865706919557,
+          "A_minus_AR": 0.0003594214400396708,
+          "R_minus_AR": -0.004343130932896375
+        }
+      },
+      "KNOWN": {
+        "n": 2033,
+        "loss": {
+          "CTX": 2.7139402190723536,
+          "A": 2.721157349313896,
+          "R": 2.716372579634928,
+          "AR": 2.720776568983861
+        },
+        "gains": {
+          "CTX_minus_A": -0.007217130241542348,
+          "R_minus_A": -0.004784769678967618,
+          "CTX_minus_R": -0.0024323605625747305,
+          "CTX_minus_AR": -0.006836349911507425,
+          "A_minus_AR": 0.00038078033003492246,
+          "R_minus_AR": -0.004403989348932695
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 6,
+      "R_minus_A": 5,
+      "CTX_minus_R": 10,
+      "CTX_minus_AR": 7,
+      "A_minus_AR": 9,
+      "R_minus_AR": 7
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 8,
+        "R": 7,
+        "AR": 11
+      }
+    },
+    "distribution_checks": 325,
+    "variant": "NO_SPECIAL",
+    "fit_seed": 55,
+    "evaluation_seed": 19,
+    "unit": "STA_IT",
+    "fit_source_group": "generator_no_special_seed_55",
+    "evaluation_source_group": "generator_no_special_seed_19",
+    "y_unit": "A2",
+    "q_unit": "D1"
+  },
+  "NO_SPECIAL_55_to_19_STA_ZL": {
+    "overall": {
+      "ALL": {
+        "n": 2048,
+        "loss": {
+          "CTX": 2.802705522098817,
+          "A": 2.8098158092457766,
+          "R": 2.8051132568728403,
+          "AR": 2.809456387805737
+        },
+        "gains": {
+          "CTX_minus_A": -0.007110287146959228,
+          "R_minus_A": -0.004702552372936046,
+          "CTX_minus_R": -0.0024077347740231814,
+          "CTX_minus_AR": -0.006750865706919557,
+          "A_minus_AR": 0.0003594214400396708,
+          "R_minus_AR": -0.004343130932896375
+        }
+      },
+      "KNOWN": {
+        "n": 2033,
+        "loss": {
+          "CTX": 2.7139402190723536,
+          "A": 2.721157349313896,
+          "R": 2.716372579634928,
+          "AR": 2.720776568983861
+        },
+        "gains": {
+          "CTX_minus_A": -0.007217130241542348,
+          "R_minus_A": -0.004784769678967618,
+          "CTX_minus_R": -0.0024323605625747305,
+          "CTX_minus_AR": -0.006836349911507425,
+          "A_minus_AR": 0.00038078033003492246,
+          "R_minus_AR": -0.004403989348932695
+        }
+      }
+    },
+    "positive_draws": {
+      "CTX_minus_A": 6,
+      "R_minus_A": 5,
+      "CTX_minus_R": 10,
+      "CTX_minus_AR": 7,
+      "A_minus_AR": 9,
+      "R_minus_AR": 7
+    },
+    "support": {
+      "q_absent_fits": 0,
+      "unseen_cells": {
+        "A": 8,
+        "R": 7,
+        "AR": 11
+      }
+    },
+    "distribution_checks": 325,
+    "variant": "NO_SPECIAL",
+    "fit_seed": 55,
+    "evaluation_seed": 19,
+    "unit": "STA_ZL",
+    "fit_source_group": "generator_no_special_seed_55",
+    "evaluation_source_group": "generator_no_special_seed_19",
+    "y_unit": "A2",
+    "q_unit": "D1"
+  }
+}

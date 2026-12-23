@@ -1,0 +1,42 @@
+{
+  "frozen_utc": "2026-10-09T05:57:13.269652+00:00",
+  "bindings": {
+    "experiments/E407_KNOWN_BLOCK_CIPHER_CONTROL_PROTOCOL.md": "c2355bffea493cc59b414dbfd3043b6fb1d4ebd3589d03778791fc0c374851cf",
+    "tools/E407_indexed_block_solver.py": "b5cb437355a5d1ab91c87e722ec4e45798450d193198b23442f1be7145af5834",
+    "tests/test_E407_indexed_block_solver.py": "64fcdc936bd24f7e67083945add19ccebe621a3987e52e7c43201d476b85eb49",
+    "tools/run_E407_known_blocks.py": "2d58fe718999c3a90d8526cd6631ad8f2c2a80d108081197f6bc08f427ff6835",
+    "tools/register_E407_known_blocks.py": "65f3a33b6eac8dd07ea9d4a8ddf9698025f699abaced5d0c93a88950b7981314",
+    "tools/E406_prefix_free_blocks.py": "e319386656acc67736e1d4ef57b9ff8e67ade7e9418ca67e6df7eb29a23ac162",
+    "tests/test_E406_prefix_free_blocks.py": "c5ca33cc40a1796124ada4edd507c6e184dbf8854904e6677e43650c9f9fdb5b",
+    "results/E406/v1/all_cases.jsonl.gz": "983bc866b48ae1f22277307b855fc7101d7ac777a1ac203ff54913ec46ceac93",
+    "results/E406/v1/independent_validation.json": "8731dad010d3f51c29ea9223040a2131c7f658f726766f62d44e2b704c0d2ba6",
+    "results/E406/retention_validation.json": "16b905c47c3944ffd04ddaf3505055506901ca52089360f0f491b7e23ee1e77c",
+    "results/E377/v1/source_truth.json": "94f8948bbd6ee9b1ae427f172250d1eebdb942281d36eb81cf06bea07022471c",
+    "results/E377/v1/cipher_cases.json": "d8bd2121de6d95cc3e8eadc9771c40ec553c90e14069ed0c559e080c79249b85",
+    "results/E377/v1/fitting_vocabularies.json": "482241048ddb9cc904cfa1c4c16dc225d1aa1204a33c592b6ea716a15674e8c2"
+  },
+  "views": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED"
+  ],
+  "inventory_types": {
+    "AR_LETTERS": 3211,
+    "EN_LETTERS": 1112,
+    "HE_FINAL": 2938,
+    "LA_EXPANDED": 2554
+  },
+  "case_indices": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "cases": 16,
+  "runs": 112,
+  "maximum_unit_length": 3,
+  "maximum_seconds": 600,
+  "artifact_cap_bytes": 268435456,
+  "no_native_or_new_protected_exposure": true
+}

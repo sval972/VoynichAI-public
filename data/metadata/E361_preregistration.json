@@ -1,0 +1,52 @@
+{
+  "frozen_utc": "2026-10-08T22:30:27.156397+00:00",
+  "bindings": {
+    "tools/register_E361_Paris_control.py": "a59e9b34280a37c8ccfe5de98efdcf11981c6a4db2b1babfeb1f924f431dcae1",
+    "tools/prepare_E361_Paris_control.py": "247f4f36c39508ab3b275a03233085842dbd009b1a954214edd805948d2fb0d0",
+    "tools/verify_and_seal_E361_Paris_control.py": "5ef597e1b02c8eb124e585862d1a56d76bcda69102b4993ba6c57ea0f04b4837",
+    "literature/raw/LR039/image_pageplate.jpg": "0eb470b533af766496811df45a56a80bc85fbfce5ef8f5daaf21a40176de00cf",
+    "literature/raw/LR039/image_page255.jpg": "c91f23d24bfe8605c4a033b5d8bded6dff98ebfd43f24495cec8a61b9faebe21",
+    "data/metadata/LR039_context_observations_v1.json": "f674ff5291c1736a2f3fa878b94e6ba439562ff9c63fd71e6f80b8ea99c7c898",
+    "data/metadata/LR038_original_alphabet_observations_v1.json": "9d59221128bd33b2a019809e5089b85573522dec8efd3cb7641380334ce568b0",
+    "data/metadata/LR039_preview_url_freeze.json": "721b9ea337b79cfaa285d26c91750cbca4362e4fade7b218c833c9af01a3e7d5",
+    "experiments/E361_Paris_first_word_key_control_protocol.md": "18514d82453854b67121ad3b29286e134c01f89dae72f4fdaf50489779e21a7d"
+  },
+  "regions": [
+    {
+      "id": "plate_first_line",
+      "source": "literature/raw/LR039/image_pageplate.jpg",
+      "box": [
+        1200,
+        340,
+        1780,
+        460
+      ],
+      "size": [
+        580,
+        120
+      ]
+    },
+    {
+      "id": "printed_excerpt",
+      "source": "literature/raw/LR039/image_page255.jpg",
+      "box": [
+        185,
+        680,
+        1635,
+        1010
+      ],
+      "size": [
+        1450,
+        330
+      ]
+    }
+  ],
+  "total_view_budget": 2,
+  "views_per_region": 1,
+  "supplied_first_word": "quia",
+  "next_word_context": "si",
+  "mechanical_panel": "upper_right",
+  "already_exposed_primed_control": true,
+  "no_reference_forced_slots": true,
+  "no_new_sources_or_native_data": true
+}

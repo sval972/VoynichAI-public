@@ -1,0 +1,17 @@
+{
+  "experiment": "E092",
+  "frozen_utc": "2026-09-28T04:03:17.929819+00:00",
+  "protocol": "experiments/E092_selection_score_protocol_v1.md",
+  "sha256": "cde94e0b067acefdee0aef6102f006700825ba460cd148345d646181cd1e59c7",
+  "inputs": {
+    "results/E091/report_artifact_manifest.json": "3253a8989162bf1a41f1c44cad8a4ef4979a245e5b0afba02e181c728e1c7893",
+    "results/E091/v1/frozen.json": "c5dda864aba5286cee060d975fa19de3ccc3112d3ac6febeca06bd31770f0d51",
+    "results/E091/v1/summary.json": "88b4c292c139a2cb205f2d15f0cb93541c25994ac0dd496aaa7dd8dae7681bc1",
+    "results/E088/v1/models.json": "a65527301400409ebaedef88b60e13107a673c4e4d2168202811a93781bd2122",
+    "results/E089/v1/models.json": "ebb9d350049d59c5e57c811eeea1d04b79b122a88bc4a954d106c734fde5ca5f",
+    "src/models/known_key_context.py": "3bce7848ff200b66aea377304c21bf1ff8ea0ec1aa3e97f290f2d45f62b3ca62",
+    "src/models/context_path_reference.py": "8905624e40465f78a455aed809fe2b6a37a60aa37aa551e140730ba6b084a8d8"
+  },
+  "prior_unique_hashes": 4858,
+  "main_holdout_used": false
+}

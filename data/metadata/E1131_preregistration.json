@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-31T07:30:26.518167+00:00",
+  "before_new_sampler": true,
+  "TRAIN_derived_only": true,
+  "phase_seconds": 900,
+  "audit_seconds": 900,
+  "output_cap_bytes": 134217728,
+  "qualification_forecast_cap": 750,
+  "bindings": {
+    "experiments/20261031_CYCLE7_CANDIDATE_DECISION.md": "a166f8e4b2e525ea49b15b0622a7da44df3525c37540db90e82264cdfe336066",
+    "experiments/E1131_WORD_EXTENT_GENERATION_PROTOCOL.md": "a975ea363cc793e06afd1749d1a175440be51a79c9ea2ce577d083e0e2d81ce9",
+    "tools/prepare_E1131.py": "a1d717f91fa8bac1af097416f35330d4e20d844ecf0407d1bf5a177f2bd18408",
+    "results/E1122/manifest.json": "e6c15b6a42beedb8cc048ebdbc207322ed0c204b2bdf31c3ae2f70b7badc563c",
+    "results/E1124/manifest.json": "496f6b70ee64959b70d77651097e0cff053182b84f738fa46a1f496384f6f15b",
+    "results/E1126/manifest.json": "ab3a6eff37f22c47a9d1aaf36b894fb1d45b50e543278257530250531cd8ad86",
+    "results/E1128/manifest.json": "63d3cbad7d7e7d1baf5a090a42063177e1e6b435ffbc0408beb9b10d8bbeb406",
+    "results/E1129/manifest.json": "492d9862aeb5fcb0076a71b6c2feb0c6fae8771b3932b7b60f0f7275e17328ce",
+    "src/statistics/latent_line_budgets.py": "7252703a88e753684ffc6f6bd5f8ce89227c3318f6074ab6020310f606d9bd40",
+    "src/statistics/cross_line_collision.py": "e0c51ae65f08c78f70a1bb2cce80fcb99093aebbe6a57a8072b9377233902157",
+    "tools/E1124_inputs.py": "56c762927b2005bd62acde3eeb2626887c884e294fed46a5dfda81d1968f8271",
+    "tools/E1128_count_oracle.py": "f12e7a787e0246921eff2a3e0474edba2c9921dc8b47a670f7728ca50c997571",
+    "tools/E1124_line_oracle.py": "381a856c820f9a82af55b6f861187b4ac6eb0fd8accb2dba47d334d8ed8d269e",
+    "tools/E1112_word_oracle.py": "a6e7b7c5ea7f99983f5dacbf603e2fe367f5045fc55cc4d3d828ae5ff02b84be",
+    "src/statistics/eligible_line.py": "1884d6007ec52b17f4b208608884bbb3b67629f508510dfc57cb152e72972dd6"
+  }
+}

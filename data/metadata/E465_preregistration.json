@@ -1,0 +1,23 @@
+{
+  "frozen_utc": "2026-10-12T23:04:50.332919+00:00",
+  "bindings": {
+    "experiments/E465_SCHOENBERG_METADATA_INDEX_PROTOCOL.md": "5a945c7ddf92d5d4c522299a66fb9aab8ca4a9ac7901bc0cc03153380d00ea3d",
+    "tools/build_E465_metadata_entrypoints.py": "00aef55933ed1b11b9c3b1ed7742361cab6fe739e4cbc85e59b00356db83ab51",
+    "tools/register_E465_catalog.py": "5c1a756b08cf8617b0a28e7e8a535d507c4fd56efa12df76c8153824761b3d26",
+    "tools/acquire_E465_schoenberg_catalog.py": "24ce9716b9e707f8faddfa6117fb3366242c50927e8d06e3f888a04815bad216",
+    "tools/verify_E465_catalog.py": "31f9b74259cd390a2107a62753ea78eed1202fab3e8f5b9749a8fa0a616692c8",
+    "tools/freeze_E465_catalog.py": "e834642efa04a64c14b27a1a58b9e72a44bcd0cdf46b9499a3bc83ef35d2a1cc",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "tests/test_E464_capped_metadata.py": "04163b7ffa20dc5cfc8e87be59fa2734fb242a2c4f494acb53136f54b7248eac",
+    "data/metadata/E465_entrypoint_derivation_v1.json": "32431a1ab0debc04bb91912aa07df6d2ae4b08e088403ea6ea28850b039dd955",
+    "data/metadata/LR052_preregistration.json": "35fe77d40dd7ff3d3346a1db1b4f896619ffe5bc225bfbf3291219aeaf727e07",
+    "literature/raw/LR052_search_args_results.json": "6e85c1201c1736e91baab6abc3046b26fa99fa10250a4bea722ec8a08b353882",
+    "literature/raw/LR052_open1_args_results.json": "f821825f70b81f5edf3e88400a5b135b599e398f836a97bf32048e5460a0ffff",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "url": "https://openn.library.upenn.edu/html/0001.html",
+  "maximum_bytes": 2097152,
+  "maximum_seconds": 90,
+  "maximum_views": 0,
+  "reference_metadata_only": true
+}

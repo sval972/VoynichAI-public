@@ -1,0 +1,32 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-21T19:49:14.672419+00:00",
+  "prior_unique_hash_checks": 548,
+  "documented_crosswalks": 3,
+  "images": 3,
+  "original_bytes": 13760251,
+  "exact_pixel_crops": 7,
+  "masked_overview_replays": 3,
+  "visual_judgments_independently_verified": false,
+  "cache_hashes": {
+    "data/raw/E034_sources/q14.html": "a7f48085a58fec9d2e842665f74424a42a9a0524f8c9e7589616c15b2a667a4f",
+    "data/raw/E034_sources/q19.html": "119fe32a005723833ec07a313fd87e1cd044a1f685ddd4fdd199e573c1dff1fb",
+    "data/raw/E034_sources/description.html": "7efcc35012e4ff54a18a5b1d4bdb621bc773d0635965c00e5e1aa2abcd750eb9",
+    "data/images/E034/D3_original.jpg": "630363719d71b356384a71aaded860df772fd23ad28dd8e6dc2db9901b6e08a1",
+    "data/images/E034/D3_overview.jpg": "34dda581df9b480f8f637c667310b15f10a733fe42911ea0c4b0230f98d9ddb0",
+    "data/images/E034/P2_original.jpg": "4c5f7642e7da2be07242968faa92a2d0bb1cb88e8589d30f5d2acbfc3cc7e0be",
+    "data/images/E034/P2_overview.jpg": "ae2a9b37af73b2756d24a676aa6cdc73b65ab7da74ca29f2dcca47b210757342",
+    "data/images/E034/D4_original.jpg": "30fd529fc6bf8999d5be48024ee6a1676af55e8d66dc0a4f77993fe2565e9d94",
+    "data/images/E034/D4_overview.jpg": "a9c196b077931da895b1fc4ed35ec9558609bd0308514734c3dd45263a7bb1b1",
+    "data/images/E034/D3_context.png": "82ee64e36123154e5e430d27c40ac355307bfaef59792bf0646f5b39d4db989e",
+    "data/images/E034/P2_context.png": "e95d458ad46e40eb3ca496b2b09db4115368b84d0af0f949eec3a5341f480121",
+    "data/images/E034/D4_context.png": "db83ecea2ff686e1e0e1014a2db1ded06e86457cf39a922bed7dd8f26ed32f43",
+    "data/images/E034/D3_detail.png": "ed205486eb326898ddd6cf4492bd21e6c071cf1534929ed216057527f6575ffb",
+    "data/images/E034/P2_detail.png": "1daaf4c81cf386d283d3bc57000e9824763141922016c04e362512ae6a79932f",
+    "data/images/E034/D4_detail.png": "301883515613b8fbd805410a4e2f6fc896f2755ce8cc05efb2c99f5b50ef02ac",
+    "data/images/E034/D4_spacing.png": "217f0f406b6d0fabf64ba7ac71e6a598eca747bd4b58049b3bc46a72ab1b4838",
+    "data/images/E034/D4_context_view.jpg": "4d2ef411ead0ad3c7f84cd3b8dd6ae87c23c522e4f8eeac57c4d648190c608de"
+  },
+  "seconds": 2.6904601000715047,
+  "verifier_sha256": "e08910a42e3aacb197d4f8c797f9660cc8d77e2e31488c231f93f6b336c94243"
+}

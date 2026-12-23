@@ -1,0 +1,36 @@
+{
+  "utc": "2026-10-16T16:00:02.135231+00:00",
+  "bindings": {
+    "experiments/E719_TRAIN_LABEL_PROSE_READINESS_PROTOCOL.md": "e079eb8401216950617ce27177c1276822039288e20527309194545eba8a9a9f",
+    "tools/register_E719_label_prose.py": "4d892fd8b5b7f49fc82bcba3d0dc94c95d6c4c0e041bdbb24e3906bbb90e59bf",
+    "data/raw/transcriptions/ZL3b-n.txt": "bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc",
+    "data/raw/transcriptions/IT2a-n.txt": "7f27a8b0feed8f6de0a99900df6bf912dd1d295c38e5f830bac8b41c3f536fb5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "src/corpus/ivtff.py": "9400fa662fc5b4c7ac64393cade84f4bc5dbf0b02203ef61aa4e847543ec87d1",
+    "tools/run_anchor_transcription.py": "b22de4e9f006187ba20b75d032f9c1df022919e27751ddaae39e411043d4a452",
+    "data/raw/documentation/IVTFF_format_extracted.txt": "c7ad5c6f420618bd9eb1887a65a38c26f06253c49594d9515b862ed9eec00c35",
+    "tools/E352_label_policy.py": "5db74755da7342b7234c6c2fa6606488cedf21e9382e45c23a3de2f0f17a69c4",
+    "reports/E718_HISTORICAL_CAPTION_RELATIONS_REPORT.md": "7765c8d3bdcb74ec0940b0d53f9ffa3014339192088838a4c2c7886ce379d082"
+  },
+  "before_new_TRAIN_role_inventory": true,
+  "no_recurrence_measurement": true,
+  "phase_seconds": 600,
+  "output_byte_cap": 67108864,
+  "role_types": [
+    "L0",
+    "La",
+    "Lc",
+    "Lf",
+    "Ln",
+    "Lp",
+    "Ls",
+    "Lt",
+    "Lx",
+    "Lz"
+  ],
+  "future_candidate_types": [
+    "Lf",
+    "Lp"
+  ],
+  "no_protected_body_parse": true
+}

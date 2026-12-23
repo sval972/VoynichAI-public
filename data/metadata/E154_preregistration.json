@@ -1,0 +1,35 @@
+{
+  "frozen_utc": "2026-10-02T06:39:19.140831+00:00",
+  "protocol": "experiments/E154_source2_transport_protocol_v1.md",
+  "sha256": "b88adcef525e8c3775a06681852939b4ceb1a4a31404f87b3aeae4f58c61e51f",
+  "inputs": {
+    "results/E153/report_artifact_manifest.json": "86fad70347f3719e2b7d4ccb11d19dd52edc3efe77fe258adf4ca2d79bdc09c2",
+    "results/E153/v1/final_model_freeze.json": "8597ae1586578766dfdaeeb655a575ef603ee4d64b0d3c689a9c00ac35cdb327",
+    "results/E153/v1/checkpoints/epoch_200.npz": "7892a5982bc2b39ce86ba2f89a583059130a36170b4cb6fa2c5a48054182eb19",
+    "results/E151/v1/sample2_acquisition_recipe.json": "3b9e845b7bd470541b8a19e0e27e04022dda713b612daccc0bae0248e2360d18",
+    "data/raw/E083_sources/biblia_sample2.xml": "f5cbca1243940490d0e981db500b4f4b6258f1db05e884200bd8275bcb58072c"
+  },
+  "code": {
+    "tools/run_source2_transport.py": "377b7c34975ff53cbdb67d337e1416fb803225204da1b16604295ef15fd4aa51",
+    "tools/acquire_source2_member.py": "26416060d05d30bc24bd63fd2dde5d46c6007711aa6a855f65f459e292e8fe30",
+    "src/corpus/zip_ranges.py": "250f8208a6a0b3510a8a14c3ef8542478d94d341f50dcf6ba1e076b545814442",
+    "src/corpus/alto_markup.py": "3e92452a431f4cb515ccf014df4a5d2e06bd7b30c3f3236f879655f81f8dc09c",
+    "src/imaging/qualified_lines.py": "22e323d8347a6fe5c5b8f8ced3037dc32d657cff445e3a5dba7c330ac0dbacae",
+    "src/imaging/annotation_geometry.py": "c3f9078af173936967d4446ad8605e3fc2252949ba62087a3d8c76ba513289e6",
+    "src/imaging/polygon_geometry.py": "2fd5151df02c38282541e5e6e5a26dd57d4a4ce8e1efa77c142189b77d6cffef",
+    "src/imaging/line_ctc_control.py": "29c58abc10529bd83312aa3bb0032c6b06fc73b1f4f47b5bad394219b0cbdec2",
+    "src/imaging/nonlinear_ctc.py": "45690d614e1f9b6535e58495fbf63706aadbedb7863261c50a852e9a57a02b24",
+    "src/imaging/nonlinear_scores.py": "e150e15ca6ce9b825c877a3a4d44269d18584c7385fedcc1aee3f9f780eeb9cd",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/ctc_prefix_beam.py": "ff5a8dd1f0a740ce0cd231e9f8146a0f341859e47cc35f3b97db6d15025d75b3"
+  },
+  "final_model_path": "results/E153/v1/checkpoints/epoch_200.npz",
+  "final_model_sha256": "7892a5982bc2b39ce86ba2f89a583059130a36170b4cb6fa2c5a48054182eb19",
+  "primary": "paired beam32original-target errors below mispaired, all matched empty controls empty; at least one ready row and full outputs",
+  "stronger_readiness": "paired beam32CER<=.50",
+  "training_permitted": false,
+  "source2_pixels_already_exposed": false,
+  "source2_text_already_exposed": true,
+  "new_native_data": false,
+  "prior_unique_hash_checks": 9657
+}

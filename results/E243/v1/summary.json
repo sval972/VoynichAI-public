@@ -1,0 +1,32 @@
+{
+  "gates": {
+    "four_distinct_new_groups_each": true,
+    "no_previous_context_public_groups": true,
+    "all_original_fields_streams_unchanged": true,
+    "all_literal_truths_supported": true,
+    "no_new_source_normalization_or_decoder": true
+  },
+  "batch_ready": true,
+  "selected_natural_messages": 8,
+  "matched_shuffled_messages": 8,
+  "cases": 32,
+  "sourcegroups_each": {
+    "LA": [
+      "22",
+      "35",
+      "33",
+      "29"
+    ],
+    "EN": [
+      "entry:201",
+      "entry:097",
+      "entry:184",
+      "entry:076"
+    ]
+  },
+  "one_sourcework_per_language": true,
+  "adaptive_previously_exposed_development": true,
+  "no_new_source_or_native_CAL_FINAL": true,
+  "no_recovery_or_language_result": true,
+  "seconds": 12.309219800001301
+}

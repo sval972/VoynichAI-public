@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('tools/report_balanced_multisource_fit.py');s=p.read_text(encoding='utf-8-sig');s=s.replace('Empty-reference CER is undefined. Nonempty output', 'The paired varied arm emits one unsupported medial nun (U+05E0) on Gaussian noise at T=160, amplitude64, in both decoders. Every other paired varied construction case is empty; the strict zero-output prediction still fails. The mispaired varied arm is empty on all64cases, which does not make it a reader.\n\nEmpty-reference CER is undefined. Nonempty output');p.write_text(s,encoding='utf-8')

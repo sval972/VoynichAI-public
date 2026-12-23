@@ -1,0 +1,138 @@
+{
+  "status": "complete",
+  "created_at": "2026-09-19T23:24:00.837273+00:00",
+  "provenance": {
+    "hashes": {
+      "experiments/E020_extraction_protocol_v1.md": "0d7e74aa9c80507a91c00f6072b735d755f921fd4cc069f8fb65d3bd03d306c3",
+      "src/corpus/casebooks_readings.py": "b254511ff2907d78a86900f88f965297583ac7322cb72dd16f27101ff21c7be9",
+      "src/corpus/structured_tei.py": "25dfbbb9e0f4c6a3d4ea784fb73a8ddfba52a9eac571a1261ba291e4b29315cb",
+      "src/statistics/matched_prediction.py": "908957520ab5c386ef310aabcd6e25527b0579b35fadf92b2b0e659d0d75bd18",
+      "tests/test_casebooks_readings.py": "66b5802bd504ae7babf7a2652bbb05b3844db1bfbf73367d4d0378cc5c2ea504",
+      "tools/run_casebooks_readings.py": "97b09d40ea4d0efd93e1275e5f0247403e19b085b1e2b16e7957ecd3af3bef54",
+      "data/metadata/E019_source_manifest_v2.json": "5eb93ba98a1b382b669a1cca8fcc1037a9765abe0ce88ba6419ecec94e11fc4c",
+      "data/raw/E018_sources/casebooks_entities.dtd": "21d25f146c208695f8ec0bc8e7d3cea40ed32f5e6540314f7cbe17bfbf1ae450",
+      "results/E019/report_artifact_manifest.json": "da9f854b19ca1e7e51798a822e1dbf3f821111355f35bc8027f97d4daa2f2c46",
+      "results/E019/v1/results.json": "cc15098b9505553d0e9354340bdc31234565db6571c5e704390bea5497d0b5be"
+    },
+    "main_holdout_used": false,
+    "new_predictive_or_entropy_outcomes": false
+  },
+  "summary": {
+    "counts": {
+      "cases": 256,
+      "role_pass": 239,
+      "links": 24,
+      "translations_removed": 5,
+      "blocks": 2003,
+      "nonempty_token_blocks": 1056,
+      "runs": 660,
+      "tokens_before_trimming": 3913,
+      "eligible_paired_tokens": 1072,
+      "eligible_changed_pairs": 99,
+      "group_supported_paired_tokens": 944,
+      "group_supported_run_tails": 852
+    },
+    "token_exclusion_reasons": {
+      "block_edge": 1938,
+      "nonlexical_codepoint": 1756
+    },
+    "barrier_reasons": {
+      "enter:body": 239,
+      "enter:div": 243,
+      "enter:p": 256,
+      "milestone:lb": 878,
+      "intervention:del": 32,
+      "exit:p": 256,
+      "exit:div": 243,
+      "exit:body": 239,
+      "milestone:figure": 114,
+      "choice:changed_whitespace_topology": 109,
+      "intervention:supplied": 2,
+      "intervention:add": 40,
+      "choice:unsupported_choice_family": 29,
+      "intervention:note": 4,
+      "certainty_attribute": 25,
+      "milestone:cb": 23,
+      "intervention:subst": 35,
+      "choice:unsupported_branch_descendant": 52,
+      "unsupported_tag:formula": 1,
+      "choice:certainty_attribute": 2,
+      "milestone:milestone": 6,
+      "milestone:anchor": 6,
+      "milestone:pb": 1
+    },
+    "choice_decisions": {
+      "preserve_orig_gloss_only": 191,
+      "regularize": 337,
+      "changed_whitespace_topology": 109,
+      "unsupported_choice_family": 29,
+      "unsupported_branch_descendant": 52,
+      "certainty_attribute": 2
+    },
+    "windows": 23,
+    "window_groups": 18,
+    "fingerprint": "da6876fb1df8fce3e50fe70b2ad87087995a79a683ea66c1df8c2836b393ca33",
+    "gates": {
+      "S1_roles": false,
+      "S2_windows": false,
+      "S3_prediction_support": false
+    },
+    "fold_support": {
+      "pass": false,
+      "folds": [
+        {
+          "fold": 0,
+          "fitting_windows": 19,
+          "evaluation_windows": 4,
+          "fitting_groups": 14,
+          "evaluation_groups": 4,
+          "pass": false
+        },
+        {
+          "fold": 1,
+          "fitting_windows": 16,
+          "evaluation_windows": 7,
+          "fitting_groups": 14,
+          "evaluation_groups": 4,
+          "pass": false
+        },
+        {
+          "fold": 2,
+          "fitting_windows": 18,
+          "evaluation_windows": 5,
+          "fitting_groups": 14,
+          "evaluation_groups": 4,
+          "pass": false
+        },
+        {
+          "fold": 3,
+          "fitting_windows": 19,
+          "evaluation_windows": 4,
+          "fitting_groups": 15,
+          "evaluation_groups": 3,
+          "pass": false
+        },
+        {
+          "fold": 4,
+          "fitting_windows": 20,
+          "evaluation_windows": 3,
+          "fitting_groups": 15,
+          "evaluation_groups": 3,
+          "pass": false
+        }
+      ]
+    }
+  },
+  "elapsed_seconds": 1.1751940000103787,
+  "local_artifacts": {
+    "data/processed/E020/v1/readings.jsonl.gz": "5d67928c8842704c4941a725d944311fd8af5535673dd7bb8372bdf4cf2c64c6",
+    "data/processed/E020/v1/windows.jsonl.gz": "83286c3b168194121ab25127be0d775e2a22c20c23d5c533d171a2a302a7dd20"
+  },
+  "artifacts": {
+    "case_coverage.json": "b773e601701038503e87a9af450a6d0266c209283c2859aa97c0ba2986d9aa25",
+    "folds.json": "39c82cb8a7a8b4725bfbf8612ac37bbdf9a5fca16ea42b9fa5bee71b4a384d02",
+    "fold_support.json": "37f11f8574d6b6f055a41dd185829bfd0fc5492152c625f6008205ea106ccb4e",
+    "source_inventory.jsonl.gz": "23fb31cf631e381521bdc40cc242b6361aa73823c9d7edda866e750ef834dcd5",
+    "summary.json": "1515abebd5e8ac25ab1d0174380e947f15b6beefbd870d65c47c668da6ca8931"
+  }
+}

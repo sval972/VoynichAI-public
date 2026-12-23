@@ -1,0 +1,9 @@
+{
+  "status": "complete_pending_independent_verification",
+  "elapsed_seconds": 1.6945352000184357,
+  "processes": 6,
+  "fixtures": 13,
+  "original_code_modified": false,
+  "language_corpus_used": false,
+  "native_text_accessed": false
+}

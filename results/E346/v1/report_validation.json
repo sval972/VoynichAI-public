@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "report_sha256": "fa33b97e2eb203411f8d71b68e61305a1fa37b02c5ffd50d90a9a4bd33e17ec5",
+  "plain_language_complete": true,
+  "scientific_joint_pass": false,
+  "all_three_estimators_groups_weightings_and_support_retained": true,
+  "original_negative_results_and_documentary_uncertainty_explicit": true,
+  "no_reading_or_copying_claim": true,
+  "workers_closed_before_seal": true,
+  "E347_preserved_unregistered_unexecuted_drafts": [
+    "experiments/E347_TRAIN_physical_layout_readiness_protocol.md",
+    "experiments/E347_unexecuted_layout_draft_preflight_note.md",
+    "tools/acquire_E347_original_layout_images.py",
+    "tools/register_E347_physical_layout_readiness.py"
+  ]
+}

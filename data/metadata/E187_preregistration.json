@@ -1,0 +1,33 @@
+{
+  "experiment": "E187",
+  "frozen_utc": "2026-10-04T04:52:16.365867+00:00",
+  "protocol": "experiments/E187_source_free_pairs_protocol_v1.md",
+  "sha256": "e9886203e99bdc383f6be1f79f0f45ecbe25a6319bd0d126e301d68175eb6d70",
+  "code": {
+    "src/statistics/literal_pair_allocation.py": "c571e6619bbce1e4afb7d54da47af3275424c77f732ccc2ccf8a074e1dda884c",
+    "tests/test_literal_pair_allocation.py": "2b0fa836da91fd100ff3395ece4581afb682d3d1924bac9da89099faa6b77abf",
+    "tools/E187_pair_helpers.py": "6e1e39b4711b7f17ad10a519e885dfca440bdb160932bb8687b677d640100969",
+    "tools/run_E187_source_free_pairs.py": "ec0449458c48096a1555355fd8cc73ddedf203ff62664f88f406ccd5f60ea660",
+    "tools/verify_E187_source_free_pairs.py": "e5fa5caada8bed9071033046c854b4a42172fc4e38075e8c7e7e9b7ed9882f81",
+    "tools/register_E187_source_free_pairs.py": "9be66d13d94624cb49ab6041bf97cd407c3ec881ad8b7f1e96a0854a6732d4e3",
+    "tools/run_with_storage_event_guard.py": "89f96a50981f84b8c32d90d9600718858710a6bfc00108b4b72f60207896ee7b"
+  },
+  "inputs": {
+    "results/E186/report_artifact_manifest.json": "ff5d0b24ecf38d8c5fe756c9c811eb084d24fd743bcd5d7adf64d1d0a211e9ca",
+    "experiments/E187_design_brief.md": "2c88f6db7d89a0d3438b894910ac7bce2ea51a381d66c10330f5e5147af7ad1d",
+    "logs/research_continuation_to_5pct/TRAIN_archive_geometry_inventory_v1.json": "bf946fd01d9cf608ce1a6996f6ff265827a2937ba81d22127e6a5eda344036e8"
+  },
+  "preserved_drafts": {
+    "tools/run_E187_source_free_pairs_pre_registration_draft.py": "62ea4889f8dd6a57a66364d05380e867404a08fae88987e0ae1d552f37d5cbe4",
+    "tools/verify_E187_source_free_pairs_pre_registration_draft.py": "82e9542a4132d953a93d8cd6b1d8bd5bb44be25a9409d6bd20d6f4303c7db038",
+    "experiments/E187_source_free_pairs_pre_registration_draft.md": "d0d476014343de280b1e5173b2b700dfa1f7efb395e3f813e10766ce418c1a02",
+    "tools/correct_E187_pre_registration_count.py": "718fefc46448fa9dcfce7cff77550e5eb8c31c2935997424775c74149d0d8645"
+  },
+  "draft_count_correction": "pre-registration arithmetic total corrected653to553; no outcome inspected",
+  "fixture_tests": 12,
+  "occurrence_allocations": 553,
+  "case_scope_comparisons": 12,
+  "mean_comparisons": 24,
+  "source_free_only": true,
+  "prior_unique_hash_checks": 14020
+}

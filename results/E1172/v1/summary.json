@@ -1,0 +1,117 @@
+{
+  "conditional_internal_only": true,
+  "full_word_probability_claim": false,
+  "outcome": "ANCHOR_CRITERION_NOT_MET",
+  "results": {
+    "IT_EVA": {
+      "ALL": {
+        "ONSET_over_LOCAL": {
+          "gain": 0.008942189568358181,
+          "lower": 0.0029258157136343482,
+          "margin": 0.01,
+          "passes": false,
+          "upper": 0.014692533280323763
+        },
+        "ONSET_over_RECENT": {
+          "gain": -0.0035736648332597163,
+          "lower": -0.0069642252597140325,
+          "margin": 0.005,
+          "passes": false,
+          "upper": -0.00022830643415673759
+        }
+      },
+      "NOVEL": {
+        "ONSET_over_LOCAL": {
+          "gain": -0.03573215544197538,
+          "lower": -0.04325673764080426,
+          "margin": 0.01,
+          "passes": false,
+          "upper": -0.027687422533402718
+        },
+        "ONSET_over_RECENT": {
+          "gain": 0.001829313999489607,
+          "lower": -0.005083294065117004,
+          "margin": 0.005,
+          "passes": false,
+          "upper": 0.009861383277404042
+        }
+      }
+    },
+    "ZL_EVA": {
+      "ALL": {
+        "ONSET_over_LOCAL": {
+          "gain": 0.015924352033264734,
+          "lower": 0.010995099241787747,
+          "margin": 0.01,
+          "passes": true,
+          "upper": 0.02054575075577809
+        },
+        "ONSET_over_RECENT": {
+          "gain": -0.009469452442377648,
+          "lower": -0.014930120227078042,
+          "margin": 0.005,
+          "passes": false,
+          "upper": -0.0017680177092104707
+        }
+      },
+      "NOVEL": {
+        "ONSET_over_LOCAL": {
+          "gain": -0.023280926834530615,
+          "lower": -0.029100831474109086,
+          "margin": 0.01,
+          "passes": false,
+          "upper": -0.01642183106699265
+        },
+        "ONSET_over_RECENT": {
+          "gain": -0.008559844586738932,
+          "lower": -0.019774068007931883,
+          "margin": 0.005,
+          "passes": false,
+          "upper": 0.007698612212915658
+        }
+      }
+    }
+  },
+  "support": {
+    "IT_EVA": {
+      "ALL": {
+        "events": 19034,
+        "groups": 45,
+        "ready": true
+      },
+      "NOVEL": {
+        "events": 7239,
+        "groups": 45,
+        "ready": true
+      },
+      "fit_events_per_fold": {
+        "0": 12171,
+        "1": 15857,
+        "2": 16550,
+        "3": 16329,
+        "4": 15229
+      },
+      "ready": true
+    },
+    "ZL_EVA": {
+      "ALL": {
+        "events": 8115,
+        "groups": 43,
+        "ready": true
+      },
+      "NOVEL": {
+        "events": 3578,
+        "groups": 43,
+        "ready": true
+      },
+      "fit_events_per_fold": {
+        "0": 5262,
+        "1": 6688,
+        "2": 7196,
+        "3": 6932,
+        "4": 6382
+      },
+      "ready": true
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "gates": {
+    "zero_E236_trials_and_numeric_choices_exact": true,
+    "both_natural_loss_ten_percent": true,
+    "both_truth_observed_keys_exact": true,
+    "both_source_profiles_correct": true,
+    "all_32_conditional_stops": true,
+    "each_language_no_worse_paired": true,
+    "strict_pooled_loss_improvement": true,
+    "both_loss_pooled_requests_exact": true
+  },
+  "joint_supplied_length_key_gate": true,
+  "requests": 4,
+  "trials": 32,
+  "supplied_lengths": [
+    120,
+    120,
+    120,
+    120
+  ],
+  "old_pooled_loss_edits": 412,
+  "new_pooled_loss_edits": 0,
+  "no_full_neighborhood_or_global_claim": true,
+  "adaptive_reused_passages": true,
+  "no_native_or_inferred_length_claim": true
+}

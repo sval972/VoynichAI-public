@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE_EXECUTION",
+  "processed": 16,
+  "counts": {
+    "POSSIBLE": 12,
+    "UNKNOWN_CENSORED": 4
+  },
+  "decision_paths": [
+    "results/E628/v1/decisions/K0000.json",
+    "results/E628/v1/decisions/K0001.json",
+    "results/E628/v1/decisions/K0002.json",
+    "results/E628/v1/decisions/K0003.json",
+    "results/E628/v1/decisions/K0004.json",
+    "results/E628/v1/decisions/K0005.json",
+    "results/E628/v1/decisions/K0006.json",
+    "results/E628/v1/decisions/K0007.json",
+    "results/E628/v1/decisions/K0008.json",
+    "results/E628/v1/decisions/K0009.json",
+    "results/E628/v1/decisions/K0010.json",
+    "results/E628/v1/decisions/K0011.json",
+    "results/E628/v1/decisions/K0012.json",
+    "results/E628/v1/decisions/K0013.json",
+    "results/E628/v1/decisions/K0014.json",
+    "results/E628/v1/decisions/K0015.json"
+  ],
+  "seconds": 73.20067759999802,
+  "halt": null
+}

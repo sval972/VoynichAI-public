@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "predictions": {
+    "N1": "PASS",
+    "N2": "PASS_EXACT_REPLAY",
+    "N3": "PASS",
+    "N4": "PASS",
+    "N5": "PASS"
+  },
+  "network_layer_checks": 76,
+  "same_runtime_states_replayed": 152,
+  "replay_max_abs": 0.0,
+  "pixel_cases": 2,
+  "decoder_cases": 3280,
+  "joint_readiness": true,
+  "shared_Pillow_kernel_explicit": true,
+  "NumPy_arithmetic_independent_of_reader_forward": true,
+  "no_corpus_or_graphic_exposure": true
+}

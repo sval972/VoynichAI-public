@@ -1,0 +1,33 @@
+{
+  "utc": "2026-10-22T12:46:13.884218+00:00",
+  "primary_forecast": true,
+  "limited_exception": "Only exact104new replication member bytes; opaque integrity; zero pixel/document/grammar/geometric interpretation",
+  "source_role": "EXTERNAL_CONTROL_FROZEN_MODEL_REPLICATION_DEVELOPMENT",
+  "original_E1015_closed_default_preserved": true,
+  "later_model_predictions_not_executed": true,
+  "bindings": {
+    "experiments/E1016_REPLICATION_MEMBER_INTEGRITY_PROTOCOL.md": "001171166fa833565bc7aa6b1ea20890386b344aadeb7eb8a51854108a365cc9",
+    "data/metadata/E1016_image_archive_history.json": "0d9f5a15ef536263f0da9af3ed4483e6e4ca9b1afb43bc6dea5b81d7d11c6814",
+    "data/metadata/E1016_stroke_archive_history.json": "c6dc0eaee90c7a5d62fee659cfce2ae76de1d12e513815f4c27141ea2310a9e0",
+    "results/E1015/v1/independent_audit.json": "e012d33a2254efddaad0530c0f4713986cf2e390cb3a9c7c41bbda19117987dc",
+    "results/E1015/v1/replication_role_declaration.json": "969466b73e76f77bcfc165e1855d9a674d38145c5dcedf557652dfcb107f19d2",
+    "data/metadata/E1015_exposure_log.json": "e6d6bb5a85afb53e9e8006fdbed425dfc143ae94078a44d9127c664d5329a3a1",
+    "data/metadata/E1015_input_spec.json": "33686ce595bfb679d7e4e721129d6021245092020e88e724da5b07f55878c642",
+    "data/metadata/E1010_input_spec.json": "d4b622fdf54fca466771513e54dc6e8542f666f8a07e1b42b4a12cd2f1fefd2f",
+    "results/E1010/v1/actual_config.json": "61076f32db43968cce0b7710febff34b05a46632515bd90f5a5a18e8d16b1299",
+    "results/E1015/v1/run/A.json": "e9167ea56d2644f82728da497c8151279ec2faf8c24f4f1c1fb419d96b1bf8f7",
+    "results/E1015/v1/run/A_selection.jsonl.gz": "ed76e2d661a5f1238a52d9ad847b26f434c5879aed6b5b7f75fdbed46383e387",
+    "results/E1015/v1/run/A_receipt.json": "d07a40827c102af3fd476c807b2e64964a61a74bdd10c88430ec94a9e2718ed7",
+    "results/E1015/v1/run/B.json": "7e2956260b9a9cef1c5e612d4701b86fef1e64aea74e84679b37832db71f673b",
+    "results/E1015/v1/run/B_selection.jsonl.gz": "ed76e2d661a5f1238a52d9ad847b26f434c5879aed6b5b7f75fdbed46383e387",
+    "results/E1015/v1/run/B_receipt.json": "d07a40827c102af3fd476c807b2e64964a61a74bdd10c88430ec94a9e2718ed7",
+    "data/metadata/E1016_input_spec.json": "e804417efe3d62f832cc7d0f579c76c853738e41dae8d74c91d2ad219d69bbc9",
+    "results/E1007/v1/raw/0/entity.bin": "ad41ab679c8b5d90b271ef46be6987cc81211774a695c29dcc5367b2b26ee640",
+    "results/E1007/v1/raw/1/entity.bin": "c1e445d158fd74b6adf81f1387ebe051f5a23923bdb0c16f539d6e707ce056d4",
+    "results/E1009/v1/run/A_selection.jsonl.gz": "2f51f8fe80f5f6619d4a7bf70e631d693cd4d051ca4c480b7a07d6e44936ff85",
+    "results/E1009/v1/run/A_receipt.json": "79e18e1fea4abd71e1373b7894ff1898e1cdcc11ed945a490800a749d49feb23",
+    "results/E1009/v1/run/B_selection.jsonl.gz": "2f51f8fe80f5f6619d4a7bf70e631d693cd4d051ca4c480b7a07d6e44936ff85",
+    "results/E1009/v1/run/B_receipt.json": "79e18e1fea4abd71e1373b7894ff1898e1cdcc11ed945a490800a749d49feb23"
+  },
+  "history": "Fresh SHA lookups unknown in bounded index; manual E1007\u2013E1015exposure/role review; no pristine/independence assertion"
+}

@@ -1,0 +1,31 @@
+{
+  "frozen_utc": "2026-10-02T04:53:33.830212+00:00",
+  "protocol": "experiments/E140_image_synthesis_protocol_v1.md",
+  "sha256": "a0e55684cea72369f4b85c8b73f19a3267b025fd3ed6271b267b955fe626a437",
+  "inputs": {
+    "results/E139/report_artifact_manifest.json": "6f1dd6d0970b8649b723a3c93be94d5628d80ea50e7553a3d2a15fd7cbdd32e8",
+    "reports/E033_IMAGE_CASE_AUDIT_REPORT.md": "7f787112c817820096a830074d302e7b2bbc90779f009d286ed320609f3bf1f6",
+    "reports/E034_FOLDOUT_MAPPING_REPORT.md": "b4f2a32c4069ae583958c033fe676f08d85b21eeb7a80cc94d85516c1e6308f2",
+    "reports/E045_COMPETING_TAIL_IMAGE_REPORT.md": "16ac31b620c4f1a50c0d53a5ec5abefc8cf62e008c942ce61657778af0c28507",
+    "reports/E100_MARKUP_CONCORDANCE_REPORT.md": "0b11b2bd9ae6c89f00bee3256db035da5278155aa361cb9e7b89b3214ad939b0",
+    "results/E134/v1/summary.json": "80b715ee95f40322a39f8a1ae0eecb48fcddbd4c983fc62bfe60284d1a8df2c0",
+    "results/E136/v1/summary.json": "7d78e54d601b09f3c2d23814704e7a171e08e2bacfb9243ea67af52cd100f96f",
+    "results/E137/v1/summary.json": "cc582d11e36cd2edf963f0210b9d425fbbef8fab8682e7518ab97f30fdb188db",
+    "results/E138/v1/summary.json": "e0bb72bb845b565e2e202d5efae64b8409db02481a2750b19a53e004154d80b1",
+    "results/E139/v1/summary.json": "01fa9054dd2c6b5d3d62f3e46d9e71b061eb4f4ca295e6d94aa6ae8a21564b3f",
+    "results/E134/v1/decision.json": "2e2a81ea40ef8e85f08277c1ccc068df2ac4b9584bfa527ecbe42f0b55fbc01e",
+    "results/E135/v1/validation.json": "b57551ef27ca7cfce80581a5e7628e24e23c2d263b60c22d5aaa9573fdb8721a",
+    "results/E139/v1/execution.json": "d5351b23bf55942a4d8636b1d6bc1cde5ce220a08dd6fc28053e77fb8ea176ed",
+    "papers/boundary_prediction/v0.1/manuscript.md": "c60c0c9b3c7082a0ddcacf896cab81162c656b6b469ea20dde7786e1fdf3e800",
+    "papers/decoder_controls/v0.2/manuscript.md": "42a6c6fe7fc38b3e62973d545245bc958f87ad5f3bea6b970e3fccfe2ef2f700"
+  },
+  "bounds": {
+    "queries": 2,
+    "open_click": 4,
+    "downloaded_metadata_records": 1
+  },
+  "prior_unique_hash_checks": 9113,
+  "additive_synthesis": true,
+  "no_new_native_access": true,
+  "no_publication_or_novelty_claim": true
+}

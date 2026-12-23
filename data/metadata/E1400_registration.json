@@ -1,0 +1,29 @@
+{
+  "bindings": {
+    "data/metadata/E1361_exposure_and_closure.json": "ed4e8037a17d5d0d99c08cb693828ad36a58bc4aaa360a901f9794fe885642ca",
+    "data/metadata/E1397_exposure_and_closure.json": "561b667ac9d04f3b2ee26a8ef4a831a5d4391a57a48af4dc27034e730c21742a",
+    "experiments/E1400_LINKED_LENGTH_SPREAD_PROTOCOL.md": "3cf753772e6ec2b5793f51a556a112ce5facfe767dead884e7c52a392fc782f2",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1361.py": "5246db34dabbcb196e2ece91d9b3a9311623b0450ff1ff417a84358d3dbe9da8",
+    "tools/E1363.py": "cd7f66eac88234b346b41510dca72f0472461088f66c07e445bb0202c767a4a1",
+    "tools/E1397.py": "4281f7f4c5c5fea4e3f40a1c7dea531a5aa57b10a7676af283a30f016ad23f43",
+    "tools/E1400.py": "36352c6f03e4d47bd18587db2865764decf5a63ec8247d1a96a8e362665a0675"
+  },
+  "lane": "TRAIN size-adjusted spread across verified lines",
+  "passes_per_phase": 2,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1361/auditor.json.gz": "093aa8f8383398bcc6c3cbf7a78f930a8304cf499167b2d32d683bf542d71e90",
+      "results/E1397/auditor.json.gz": "8e3eafccf00eb8f0caa58e0a4a9c7a7b361e330ff7bb0413e240f903d70d553f"
+    },
+    "producer": {
+      "results/E1361/producer.json.gz": "e861526991854aef5df1e165cc6be5f9bc84f9fa195c26cd8d9254c40a9847ad",
+      "results/E1397/producer.json.gz": "8d484338f38d0dd6d5f1b5b5fe1015e219541a177389c56430cea83f45a5c97e"
+    }
+  },
+  "study": "E1400",
+  "wall_seconds_per_phase": 90
+}

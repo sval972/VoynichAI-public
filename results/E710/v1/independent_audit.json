@@ -1,0 +1,33 @@
+{
+  "all_complete": true,
+  "fixtures": 20,
+  "selected_definitions": 10,
+  "tokenizer_cases": 512,
+  "cases_with_undeclared_fallback": 504,
+  "metric_cases": 512,
+  "maximum_mi_difference": 4.218847493575595e-15,
+  "maximum_end_start_difference": 0.0,
+  "shape_cases": 1728,
+  "constant_frequency_r2_not_identifiable": 12,
+  "near_threshold_cases_not_class_decisive": 0,
+  "shape_counts": {
+    "Plateau": 1071,
+    "Intermediate": 570,
+    "Zipfian": 87
+  },
+  "maximum_nondegenerate_r2_difference": 3.3306690738754696e-15,
+  "maximum_cv_difference": 2.220446049250313e-16,
+  "gate_cases": 2400,
+  "gate_check_sets_differ": 1440,
+  "gate_whole_verdicts_differ": 234,
+  "main_all_pass": 288,
+  "verifier_all_pass": 162,
+  "component_differences": {
+    "Bilat": 1200,
+    "MI": 480
+  },
+  "fixed_examples": 9,
+  "actual_function_file_io_memory_only": true,
+  "no_foreign_module_or_native_input": true,
+  "no_historical_paper_result_reproduced": true
+}

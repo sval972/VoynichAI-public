@@ -1,0 +1,9 @@
+# LR057 — Metadata-filtered period comparator selection in Digital Bodleian
+
+Different declared question from the closed named-title route: identify a documented period-script sample in the institution's collection, not force the1644lead to match. One metadata query "Sanskrit" via the observed q/exclude-text parameters. Use visible date controls1250–1650and archives/manuscript filter if available. A language query only identifies leads; explicit script still required.
+
+Inspect up to the first five filtered source-ranked individual metadata records, at most two result pages, eight navigations and sixteen text states. Keep default relevance/shelfmark order as reported; no rearrangement by glyph resemblance, pleasing images or native word fit. Admit at most two records with date interval wholly1250–1650, explicitIndic script, namedindividualimage route and identifier/rights or stated uncertainty. Incidental descriptive text is metadata, not a transcription corpus.
+
+Use browser text/DOM only; no explicit screenshots, source image downloads or image viewer actions. Automatic interface thumbnail loading is unmeasured and not counted as a research image acquisition; no thumbnail pixels are requested or used as paleographic evidence. Record initial/UI priming limitations. Do not claim rawHTTP/imagebytes from DOMstates. Capture relevant complete settled metadata representations and exact arguments insideproject.
+
+No guessed shelfmarks/item IDs/API routes, query grid, changed date window, language-as-script substitution, contact/login/auth/cloud/GPU/model/native/protecteddata. Browser lookups reversible and authorized withinresearch; if gatesunresolved, NOT_READYandH012untested. Later rawimage/shapecomparison needs its ownprotocol. Sourceparaphrases<=120words each,quotes0; report plainlanguagequestion/approach/findings/limitations/nextstep.

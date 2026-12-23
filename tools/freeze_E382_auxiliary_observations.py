@@ -1,0 +1,9 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+reg=load('data/metadata/E382_preregistration.json');p=Path('data/metadata/E382_physical_observations_v1.json');assert not p.exists()
+dump(p,dict(recorded_utc=datetime.now(timezone.utc).isoformat(),source_sha256=sha(reg['source_asset']),whole_views=1,detail_views=0,tool_rendered_size=[374,600],budget_closed=True,no_detail_generated=True,source_content_correspondence_supported=True,framing='Closer view of the curved stream, human figure/net and lower branches from the parent folio. Only part of the left large plant and its terminal caption group remain at the left/top edge.',first_supplied_prefix_group_present=False,first_supplied_terminal_group_visible=True,complete_first_inscription_coverage=False,first_inscription_prefix_clipped_by_asset_framing=True,first_abbreviation_not_available_for_check=True,no_switch_to_other_caption=True,no_unrelated_label_transcription=True,no_modern_plant_identity_or_voynich_comparison=True,same_primed_nonexpert_observer=True,complete_diplomatic_transcription_certified=False,intrinsic_physical_unit_count=None,original_E380_source_or_E381_size_failure_unchanged=True,final_predictions=dict(C1='PASS',C2='FAIL',C3='NOT_READY')))
+dump(Path('data/metadata/E382_observation_freeze.json'),dict(frozen_utc=datetime.now(timezone.utc).isoformat(),observation_sha256=sha(p),bindings={'data/metadata/E382_preregistration.json':sha('data/metadata/E382_preregistration.json'),reg['source_asset']:sha(reg['source_asset']),reg['inspection_copy']:sha(reg['inspection_copy'])},same_primed_reader_not_independent=True))
+print('E382 auxiliary is closer scene detail but clips fixed first-caption prefix; no target switch/detail')

@@ -1,0 +1,1 @@
+from tools.E856_release_gate_contract import validate

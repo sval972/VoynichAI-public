@@ -1,0 +1,6 @@
+from pathlib import Path
+import sys,shutil,json
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import dump,sha
+p=Path('tools/register_E199_terminal_allograph_transport.py');old=Path('tools/register_E199_terminal_allograph_transport_v1.py.txt');assert not old.exists();shutil.copyfile(p,old);dump(Path('logs/research_continuation_to_5pct/E199_registration_AST_failure_v1.json'),dict(stage='preregistration_ast_scan',exception='SyntaxError',reason='Inherited original Perl source was passed to Python AST',original_writer_sha256=sha(old),scientific_feature_outputs_not_created=True,registration_not_completed=True,fix='Restrict AST scan to .py files; still hash all inherited source files'))
+t=p.read_text(encoding='utf8');t=t.replace("for p in code:ast.parse(Path(p).read_text(encoding='utf-8-sig'))", "for p in code:\n if p.endswith('.py'):ast.parse(Path(p).read_text(encoding='utf-8-sig'))");t=t.replace("paths=sorted(set(code+inputs+", "paths=sorted(set(code+inputs+['tools/register_E199_terminal_allograph_transport_v1.py.txt','tools/correct_E199_registration_AST.py','logs/research_continuation_to_5pct/E199_registration_AST_failure_v1.json']+");p.write_text(t,encoding='utf8')

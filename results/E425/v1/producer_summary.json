@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "body_seconds": 101.1754695000127,
+  "stages": 4,
+  "sampled_project_bytes": 699420505,
+  "no_reader_CoreML_import_or_model_inference": true,
+  "no_new_corpus_or_graphics": true,
+  "existing_environments_not_install_targets": true
+}

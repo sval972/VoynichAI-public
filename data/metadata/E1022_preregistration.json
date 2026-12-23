@@ -1,0 +1,16 @@
+{
+  "utc": "2026-10-22T14:37:28.097442+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_external_call": true,
+  "candidate_normative_identity_and_contents_UNVERIFIED": true,
+  "semantic_observers": 1,
+  "bindings": {
+    "experiments/E1022_INKML_GROUP_SEMANTICS_PROTOCOL.md": "6f91e565adb4eadae9816d8e7cd8093ff7a9d2fbc5b898808f581719e58a7b4b",
+    "data/metadata/E1022_input_spec.json": "961d5467ecdcd6af26023f9bab044d33096af0d8964c65a2d43f18cb995d7a24",
+    "data/metadata/E1022_proposed_InkML_history.json": "650eea9edfc6a9ef98a423aab9fbba0c0d65236a5c99326220b1af6b830ecd5f",
+    "reports/RESEARCH_DECISION_AFTER_E1021.md": "fc64e26b2ff9404fbd339426550f9ab9e1ccaca88a08b6e6e0fae814b90f50d3",
+    "results/E1021/v1/independent_audit.json": "15f05532914f3b1d34b54472d17c3e1e7656a222dad48c49a069532e1281b66c",
+    "reports/E1021_UNAVAILABLE_SOURCE_PLAIN_LANGUAGE_ADDENDUM.md": "ced5f25593bfb1e3fde42b10601a4e01c37fcf6cc76033a79130a83fd7716c17",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d"
+  }
+}

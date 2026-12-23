@@ -1,0 +1,2994 @@
+{
+  "frozen_utc": "2026-10-05T06:45:46.234550+00:00",
+  "protocol": "experiments/E322_internal_methods_v04_protocol.md",
+  "sha256": "68264e17d908dab29876d29d77255a4520d31d7fca2f3a15ee35c719ebfd1e99",
+  "code": {
+    "tools/register_E322_internal_methods_v04.py": "416a0630108dec6d22edade8b096b65d0b70d6bfee0a775aa1bf423ac56ef1dc",
+    "tools/build_E322_internal_methods_v04.py": "dd3d3b0407db52dc9f4f8ef313a9f7d7b3de8eae50c8952fc5e4b3f6fa67661a",
+    "tools/verify_E322_internal_methods_v04.py": "b5bdd5645ba358c7c66948731972e2d2fdb0e819669e585b2225984a122f85d7",
+    "tools/E322_readable_prose.py": "e1cb7b5e98d97ff4d57935bbcccd282a24e9c89f87cf2f2a2ab04d94cffe0dde",
+    "tools/prepare_E322_continuation_editorial_update.py": "3e4a775d82fdb4717dc3adca66878b43c0dd04a5b787cd178227db68bd243af2",
+    "tools/prepare_E322_readable_editorial.py": "05ec3fd3703f915c17a725b217b567dea8101bd21c6ae75fe1aee5781ae0a0d6"
+  },
+  "inputs": {
+    "data/metadata/E299_preregistration.json": "cc261df4fa513bc239bf29db19acc5f1d1b01070fe4e59b0598f49a16fbb1ecd",
+    "papers/component_cipher_controls/v0.3/audit_status.md": "7e16ea8007a3a130db7b91449508958f41952493630d3c36ec5e32b9afa2173e",
+    "papers/component_cipher_controls/v0.3/claim_table.md": "a8a73d53c561293c6f84f9b92b5fe15c31e11619bedbaf979c4472a7e5d178a2",
+    "papers/component_cipher_controls/v0.3/manuscript.md": "a0acc92a834fbcaf4c6b331171a72a1840734fa10731dbb128a90cdb55d80418",
+    "papers/component_cipher_controls/v0.3/readiness.md": "1af410eb2470d8da14fad85bd202527a0c605a33772f0207489b94c51bf75f6e",
+    "results/E201/v1/summary.json": "7d545aeead184534f761866d473a3867c1ad8b85412dc4057c049a7083d16231",
+    "results/E205/v1/summary.json": "2e5d1b4a2d0f2a1f95aa93bc08439dbf7aecfec64001b9dbb5a4459935131efa",
+    "results/E247/v1/summary.json": "8306a42c1c7712216d743e43398de6deb2c8f2d123bbd34c353428333110db38",
+    "results/E249/v1/recovery_rows.json": "4ecfa9501715bb977adc05ddf5a0c84e6511d338fc7115be318e606fd954225d",
+    "results/E249/v1/summary.json": "8b908e7b0295a47cd6f816173dbdf6f0d154d0771b8724f2e9ee0a8d1cd0efab",
+    "results/E250/v1/summary.json": "93708a899c5a38ae0564654741237e53d8bf1531d6ccbf66da80ac4c96e83789",
+    "results/E253/v1/coverage.json": "2457c12a2e566e7c8e84857e0cb2642de7e864a8cf18c443d1b84558583a6a55",
+    "results/E253/v1/summary.json": "d7f896f0a78ff5088dc7ce40040961cac438a1d93ca5a751ddeac0fc1ea06c49",
+    "results/E254/v1/case_rows.json": "43fde0142594870ee3d04a2d28cb889913fcc42edb6e67137520abe7a5d2e39a",
+    "results/E256/v1/view_summary.json": "78387da1aa5604a68c8c563bee3719d111f3f8ef8a5db67185e17bd10a355c49",
+    "results/E257/v1/case_rows.json": "8036e25adb43f48117d1ab3c3d448b04f8185c9bf924aaa6a78d08bfaf7830e0",
+    "results/E258/v1/summary.json": "dc7963c4eb5cb1debe465950f34e0438432d236acb94c465618a45ac06110d90",
+    "results/E258/v1/validation.json": "5a04fac418af7673b151814168894ae8cc76d679b26e8b10855d42539d39a6f3",
+    "results/E259/v1/summary.json": "a9c63c69fa355005d1d866dd4c93eb0ebc127bf442c885cdb8b6b108e1a8040f",
+    "results/E260/v1/closed_set_summary.json": "f834824b0e822d081a89758e029a93d6553ab31413b20c9eb19d1cad1dd7a9b9",
+    "results/E263/v1/summary.json": "f2a264b411990c0c7b0d3de19859c73e4a1214c74775bc86dfaf6ae634cdc1ae",
+    "results/E264/v1/summary.json": "3f983ec6d2a6cd9f17976ad2b4816b67352e211626e536bbe9339861f1c1fc6d",
+    "results/E265/v1/summary.json": "0cd33d78b4d93be4050fdd490979b6be197dfb204faddb24b49a2cab844acaac",
+    "results/E266/v1/summary.json": "d4423e09f20a5345ca3f29e69455af35801d21401052ee105780feaf0e486f5b",
+    "results/E266/v1/validation.json": "2bab568616a7a8360883f7a9f4e64a99f23520abc420438f7c3be813955aa9a8",
+    "results/E267/v1/summary.json": "2164622988f4d3e4273ea82ce169ab24331af009af2b36747cde3c9e0bcc7023",
+    "results/E269/v1/summary.json": "f1eedb0394e2f8ce7f9fbcbf1e0f39bef611230fefab3f13fefee809d29a2c18",
+    "results/E271/v1/summary.json": "df1d60ffcded48dd1fd691f4c91e5b0020ec5a08009b5711bb88ae6a0288f73f",
+    "results/E272/v1/summary.json": "23136fa027caccf644362f56f18ef00b8be66ec5bd3c0782397cd578f2f532cb",
+    "results/E273/v1/summary.json": "cad5eb5e096f1d703e171fd57856f0857ec467b63f7fd87945fbcc78a3a9d18e",
+    "results/E274/v1/summary.json": "b70e79e567ab017bcdfbb32970e6b3345d06035a405022da991a9293dab928a1",
+    "results/E278/v1/summary.json": "709e8404b117b9a830a558f3697fd107d270f000fe3a7e28330990d59e1245f1",
+    "results/E283/v2/summary.json": "09b6b8d1f6d596edf53f657fb59811a3ac2c8ec44be54bf06c10a1e8e7c6a054",
+    "results/E286/v1/summary.json": "c09568b72b0c87467524bf2bea1658f48fe483cedcb2ab2b8d76454260605c01",
+    "results/E287/v1/summary.json": "1786ac0a9c1bbc5c246caa8342472ddb8cf044d008bdf1f9d63ad37515a3b22f",
+    "results/E294/v1/summary.json": "f227e2d90ba31b5216e772fc7027594e850fa4a49555ec53972daa2ebe59441d",
+    "results/E295/v1/validation.json": "7a55a77833d092839cc30ee7bbee1d4cf698b755cd00d4ff9f7cc0dc84cec418",
+    "results/E296/v1/summary.json": "ace987f208e95bfd3551fc2ba4eac5e43e8acda0ead8b79d0e62d8ebe0fd68d3",
+    "results/E297/v1/validation.json": "96fcf849a065c6a7a4656ae92a6d4c627df4cb4ce5330cc6743e43984fe1adfc",
+    "results/E298/v1/summary.json": "b19f3592055d5fb5ac40cc7b1f5534afa67b98d91589366c3d0bdebcdd3576f1",
+    "results/E313/report_artifact_manifest.json": "7ec7c560f43f1fbf0f1a41c8ae19c8f1f73e76d8ae01296bf1c466494c61d5ee",
+    "results/E313/v1/summary.json": "92316f58ab26b111462da735e749eff73b792e52c810591529f2283639bd9a5d",
+    "results/E315/report_artifact_manifest.json": "5e55dce6917d22140c9d4850a20b62d64fb7784d222a48c5fe6ee5e1a3f13e59",
+    "results/E315/v1/summary.json": "dcb46a556579c7a1d1fe1f5ab2feebfc42139da71613246c70e0dfff0d2300a9",
+    "results/E316/report_artifact_manifest.json": "761107e3b5217bf9a6e58bd507c679f99e79b0ef65956026c5fcf7b1e99c1256",
+    "results/E316/v1/summary.json": "f9a7de0b4c2eb3c1b23e24764234696f3180c29d6b162695e8fc6d96c573bf42",
+    "results/E317/report_artifact_manifest.json": "3f0ef30a300eecb5ea4a7b8666f24b2c73f8afdf4ffcb19b676db8b1aa010cc7",
+    "results/E317/v1/summary.json": "ef2b16f82b8b16d8ea3f9939da7a0285ca5627bc7160a1ddfbf9c83e60c95c7e",
+    "results/E318/report_artifact_manifest.json": "d8d2b71f9af4ddc26e138454824bf6013817d3203654c98ce6de1f33268d13ea",
+    "results/E318/v1/summary.json": "707bcdc633c5dba1f5d977311bcb52f1de2caefd0200e851e41c9f7ab17ce77e",
+    "results/E319/report_artifact_manifest.json": "6cb7695f79434687bb49079c98c06d358728955ccde5400e038402fc06bf263a",
+    "results/E319/v1/summary.json": "3cd7b72821c391393fd14650377557ef7e3d674e8df1736353539e65dd346384",
+    "results/E320/report_artifact_manifest.json": "8f48e0690be76107d1057b673b40d36744aed2ca0dab3e4e2a7530eb1166a79f",
+    "results/E320/v1/summary.json": "ed0fe0c1ce659a8224d8dc5942501bcd748adb8f3f761a531dd892059204b8da",
+    "results/E321/report_artifact_manifest.json": "8b7c0da17f37a02a97da7d5c04489a32ae776940a1d23ec8649188d88f7acfd0",
+    "results/E321/v1/summary.json": "925d6c1d3fde63924456afa9e89f97d3b0387d4411a1e7715e26bb478f1953f7",
+    "results/E323/report_artifact_manifest.json": "c57eae7eeffcc3875d5d86494032196ad621b2f8957549b7544925bfd4d7a9e1",
+    "results/E323/v1/summary.json": "449c0144492b467ff8f7ebd71c5a6b55587338def6e9873dadcd52eae7f017f4"
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "source": "results/E201/v1/summary.json",
+      "path": [
+        "domains",
+        "canonical23",
+        "v1_accepted"
+      ],
+      "expected": 18913,
+      "description": "Original canonical accepted two-letter choices",
+      "operation": "value"
+    },
+    {
+      "id": "C02",
+      "source": "results/E201/v1/summary.json",
+      "path": [
+        "domains",
+        "canonical23",
+        "v1_basic_exact"
+      ],
+      "expected": 18711,
+      "description": "Original canonical choices with exact isolated decode",
+      "operation": "value"
+    },
+    {
+      "id": "C03",
+      "source": "results/E201/v1/summary.json",
+      "path": [
+        "domains",
+        "canonical23",
+        "v2_safe"
+      ],
+      "expected": 18711,
+      "description": "Stricter canonical safe two-letter choices",
+      "operation": "value"
+    },
+    {
+      "id": "C04",
+      "source": "results/E201/v1/summary.json",
+      "path": [
+        "per_pair"
+      ],
+      "expected": 529,
+      "description": "Canonical ordered source pairs with retained choice inventory",
+      "operation": "length"
+    },
+    {
+      "id": "C05",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "ZL_strict-v1",
+        "occurrences"
+      ],
+      "expected": 5682,
+      "description": "ZL strict retained token denominator",
+      "operation": "value"
+    },
+    {
+      "id": "C06",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "ZL_strict-v1",
+        "models",
+        "v2",
+        "supported_tokens"
+      ],
+      "expected": 5382,
+      "description": "ZL strict v2 supported tokens",
+      "operation": "value"
+    },
+    {
+      "id": "C07",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "ZL_strict-v1",
+        "models",
+        "v2",
+        "unparseable_tokens"
+      ],
+      "expected": 300,
+      "description": "ZL strict v2 unsupported tokens",
+      "operation": "value"
+    },
+    {
+      "id": "C08",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "ZL_strict-v1",
+        "models",
+        "v2",
+        "ambiguous_plaintext_supported_tokens"
+      ],
+      "expected": 3443,
+      "description": "ZL strict v2 multiple-stream supported tokens",
+      "operation": "value"
+    },
+    {
+      "id": "C09",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "IT_strict-v1",
+        "occurrences"
+      ],
+      "expected": 14251,
+      "description": "IT strict retained token denominator",
+      "operation": "value"
+    },
+    {
+      "id": "C10",
+      "source": "results/E205/v1/summary.json",
+      "path": [
+        "views",
+        "IT_strict-v1",
+        "models",
+        "v2",
+        "unparseable_tokens"
+      ],
+      "expected": 913,
+      "description": "IT strict v2 unsupported tokens",
+      "operation": "value"
+    },
+    {
+      "id": "C11",
+      "source": "results/E253/v1/coverage.json",
+      "path": [
+        "line_statuses",
+        "identical"
+      ],
+      "expected": 423,
+      "description": "Complete retained concordant strict TRAINlines",
+      "operation": "value"
+    },
+    {
+      "id": "C12",
+      "source": "results/E253/v1/coverage.json",
+      "path": [
+        "identical_line_paired_positions"
+      ],
+      "expected": 3344,
+      "description": "Paired positions counted once on identical retained lines",
+      "operation": "value"
+    },
+    {
+      "id": "C13",
+      "source": "results/E253/v1/summary.json",
+      "path": [
+        "known_character_failure_paired_positions",
+        "v1"
+      ],
+      "expected": 116,
+      "description": "Known-character v1 failures on paired positions",
+      "operation": "value"
+    },
+    {
+      "id": "C14",
+      "source": "results/E253/v1/summary.json",
+      "path": [
+        "known_character_failure_paired_positions",
+        "v2"
+      ],
+      "expected": 156,
+      "description": "Known-character v2 failures on paired positions",
+      "operation": "value"
+    },
+    {
+      "id": "C15",
+      "source": "results/E256/v1/view_summary.json",
+      "path": [
+        "ZL_strict-v1",
+        "v2",
+        "category_counts",
+        "SUPPORTED_ONLY_WITH_COMPONENTS_SPANNING_GAPS"
+      ],
+      "expected": 126,
+      "description": "ZL v2 gap-only-supported lines",
+      "operation": "value"
+    },
+    {
+      "id": "C16",
+      "source": "results/E256/v1/view_summary.json",
+      "path": [
+        "ZL_strict-v1",
+        "v2",
+        "category_counts",
+        "UNSUPPORTED_EVEN_WITH_GAP_SPANNING"
+      ],
+      "expected": 109,
+      "description": "ZL v2 unsupported even spanning gaps",
+      "operation": "value"
+    },
+    {
+      "id": "C17",
+      "source": "results/E256/v1/view_summary.json",
+      "path": [
+        "IT_strict-v1",
+        "v2",
+        "category_counts",
+        "SUPPORTED_ONLY_WITH_COMPONENTS_SPANNING_GAPS"
+      ],
+      "expected": 305,
+      "description": "IT v2 gap-only-supported lines",
+      "operation": "value"
+    },
+    {
+      "id": "C18",
+      "source": "results/E256/v1/view_summary.json",
+      "path": [
+        "IT_strict-v1",
+        "v2",
+        "category_counts",
+        "UNSUPPORTED_EVEN_WITH_GAP_SPANNING"
+      ],
+      "expected": 359,
+      "description": "IT v2 unsupported even spanning gaps",
+      "operation": "value"
+    },
+    {
+      "id": "C19",
+      "source": "results/E258/v1/summary.json",
+      "path": [
+        "sourcefree_cases"
+      ],
+      "expected": 171990,
+      "description": "Exhaustive generated book/string/cut-set cases",
+      "operation": "value"
+    },
+    {
+      "id": "C20",
+      "source": "results/E258/v1/validation.json",
+      "path": [
+        "independent_barrier_subset_checks"
+      ],
+      "expected": 1175706,
+      "description": "Independent generated barrier-subset checks",
+      "operation": "value"
+    },
+    {
+      "id": "C21",
+      "source": "results/E258/v1/summary.json",
+      "path": [
+        "sourcefree_totals",
+        "positive_minimum_no_mandatory_cases"
+      ],
+      "expected": 1772,
+      "description": "Generated cases needing a crossing but no individually mandatory cut",
+      "operation": "value"
+    },
+    {
+      "id": "C22",
+      "source": "results/E247/v1/summary.json",
+      "path": [
+        "joint_path_string_disjoint_packets"
+      ],
+      "expected": 38,
+      "description": "Artificial joint path-mode versus text-mode disagreements",
+      "operation": "value"
+    },
+    {
+      "id": "C23",
+      "source": "results/E247/v1/summary.json",
+      "path": [
+        "known_model_key_path_string_disjoint_records"
+      ],
+      "expected": 114,
+      "description": "Artificial supplied-model/key path versus text-mode disagreements",
+      "operation": "value"
+    },
+    {
+      "id": "C24",
+      "source": "results/E249/v1/recovery_rows.json",
+      "path": [],
+      "expected": 14,
+      "description": "Exact broader natural key/rate requests of16",
+      "operation": "count_true",
+      "field": "exact_request"
+    },
+    {
+      "id": "C25",
+      "source": "results/E249/v1/summary.json",
+      "path": [
+        "pooled_loss_edits"
+      ],
+      "expected": 411,
+      "description": "Broader selected loss-condition edits of3840characters",
+      "operation": "value"
+    },
+    {
+      "id": "C26",
+      "source": "results/E254/v1/case_rows.json",
+      "path": [
+        0,
+        "improving_full_swaps"
+      ],
+      "expected": 0,
+      "description": "Fully reparsed improving swaps at old matching-English loss trap of253",
+      "operation": "value"
+    },
+    {
+      "id": "C27",
+      "source": "results/E254/v1/case_rows.json",
+      "path": [
+        1,
+        "improving_full_swaps"
+      ],
+      "expected": 0,
+      "description": "Fully reparsed improving swaps at old matching-English zero trap of253",
+      "operation": "value"
+    },
+    {
+      "id": "C28",
+      "source": "results/E257/v1/case_rows.json",
+      "path": [
+        0,
+        "new_exact_trials"
+      ],
+      "expected": 10,
+      "description": "Exact matching-English loss trials of32newstarts",
+      "operation": "value"
+    },
+    {
+      "id": "C29",
+      "source": "results/E257/v1/case_rows.json",
+      "path": [
+        1,
+        "new_exact_trials"
+      ],
+      "expected": 11,
+      "description": "Exact matching-English zero trials of32newstarts",
+      "operation": "value"
+    },
+    {
+      "id": "C30",
+      "source": "results/E257/v1/case_rows.json",
+      "path": [
+        0,
+        "chosen_metrics",
+        "edit_errors"
+      ],
+      "expected": 0,
+      "description": "Score-selected matching-English loss edits of480characters",
+      "operation": "value"
+    },
+    {
+      "id": "C31",
+      "source": "results/E257/v1/case_rows.json",
+      "path": [
+        1,
+        "chosen_metrics",
+        "edit_errors"
+      ],
+      "expected": 0,
+      "description": "Score-selected matching-English zero edits of480characters",
+      "operation": "value"
+    },
+    {
+      "id": "C32",
+      "source": "results/E250/v1/summary.json",
+      "path": [
+        "old_pruned"
+      ],
+      "expected": 1,
+      "description": "Old bound prunes of7590candidates",
+      "operation": "value"
+    },
+    {
+      "id": "C33",
+      "source": "results/E250/v1/summary.json",
+      "path": [
+        "new_pruned"
+      ],
+      "expected": 10,
+      "description": "New bound prunes of7590candidates",
+      "operation": "value"
+    },
+    {
+      "id": "C34",
+      "source": "results/E250/v1/summary.json",
+      "path": [
+        "candidates"
+      ],
+      "expected": 7590,
+      "description": "Paired candidate denominator",
+      "operation": "value"
+    },
+    {
+      "id": "N01",
+      "source": "results/E259/v1/summary.json",
+      "path": [
+        "requests"
+      ],
+      "expected": 16,
+      "description": "Shuffled hidden-key control requests, supplied length and family",
+      "operation": "value"
+    },
+    {
+      "id": "N02",
+      "source": "results/E259/v1/summary.json",
+      "path": [
+        "pooled_loss_edits"
+      ],
+      "expected": 3215,
+      "description": "Shuffled selected loss-condition errors among 3840 characters",
+      "operation": "value"
+    },
+    {
+      "id": "N03",
+      "source": "results/E260/v1/closed_set_summary.json",
+      "path": [
+        "joint_closedset_prediction_pass"
+      ],
+      "expected": true,
+      "description": "Balanced EN/LA comparison passes both adaptive old cases; closed set only",
+      "operation": "value"
+    },
+    {
+      "id": "N04",
+      "source": "results/E260/v1/closed_set_summary.json",
+      "path": [
+        "new_Latin_trials"
+      ],
+      "expected": 72,
+      "description": "New Latin trials in balanced profile comparison",
+      "operation": "value"
+    },
+    {
+      "id": "N05",
+      "source": "results/E260/v1/closed_set_summary.json",
+      "path": [
+        "reused_English_trials"
+      ],
+      "expected": 72,
+      "description": "Reused English trials; equal per-profile budgets",
+      "operation": "value"
+    },
+    {
+      "id": "N06",
+      "source": "results/E263/v1/summary.json",
+      "path": [
+        "joint_descriptive_pass"
+      ],
+      "expected": false,
+      "description": "Native fixed abbreviation rival joint prediction fails; TRAIN only",
+      "operation": "value"
+    },
+    {
+      "id": "N07",
+      "source": "results/E264/v1/summary.json",
+      "path": [
+        "joint_descriptive_pass"
+      ],
+      "expected": false,
+      "description": "Higher RAW memory joint prediction fails; no representation adopted",
+      "operation": "value"
+    },
+    {
+      "id": "N08",
+      "source": "results/E265/v1/summary.json",
+      "path": [
+        "eligible_families"
+      ],
+      "expected": 0,
+      "description": "Historical deterministic-alias families passing frozen readiness gate",
+      "operation": "value"
+    },
+    {
+      "id": "N09",
+      "source": "results/E265/v1/summary.json",
+      "path": [
+        "ambiguous_signs"
+      ],
+      "expected": 16,
+      "description": "Marked sign strings with multiple expansions among 31 strings",
+      "operation": "value"
+    },
+    {
+      "id": "N10",
+      "source": "results/E266/v1/validation.json",
+      "path": [
+        "known_model_key_rho_cases"
+      ],
+      "expected": 558,
+      "description": "Stopped IID component control cases",
+      "operation": "value"
+    },
+    {
+      "id": "N11",
+      "source": "results/E266/v1/validation.json",
+      "path": [
+        "unknown_model_key_queries"
+      ],
+      "expected": 93,
+      "description": "Stopped IID unknown model/key posterior queries",
+      "operation": "value"
+    },
+    {
+      "id": "N12",
+      "source": "results/E266/v1/validation.json",
+      "path": [
+        "path_string_mode_disagreements"
+      ],
+      "expected": 66,
+      "description": "Known-model/key path and whole-text modes disagreeing",
+      "operation": "value"
+    },
+    {
+      "id": "N13",
+      "source": "results/E266/v1/summary.json",
+      "path": [
+        "renamed_key_marginalized_evidence_equal"
+      ],
+      "expected": true,
+      "description": "Renamed model evidence equals original under marginalized keys",
+      "operation": "value"
+    },
+    {
+      "id": "N14",
+      "source": "results/E267/v1/summary.json",
+      "path": [
+        "eligible_records"
+      ],
+      "expected": 59158,
+      "description": "Eligible aligned editorial historical word occurrences",
+      "operation": "value"
+    },
+    {
+      "id": "N15",
+      "source": "results/E267/v1/summary.json",
+      "path": [
+        "changed_records"
+      ],
+      "expected": 21275,
+      "description": "Changed historical word occurrences",
+      "operation": "value"
+    },
+    {
+      "id": "N16",
+      "source": "results/E267/v1/summary.json",
+      "path": [
+        "coverage",
+        "FULL",
+        "supported_changed_records"
+      ],
+      "expected": 21148,
+      "description": "FULL supported changed words; supplied editorial answer",
+      "operation": "value"
+    },
+    {
+      "id": "N17",
+      "source": "results/E267/v1/summary.json",
+      "path": [
+        "coverage",
+        "MODE",
+        "supported_changed_records"
+      ],
+      "expected": 12358,
+      "description": "One-expansion MODE supported changed words; supplied answer",
+      "operation": "value"
+    },
+    {
+      "id": "N18",
+      "source": "results/E267/v1/summary.json",
+      "path": [
+        "coverage",
+        "FULL",
+        "unsupported_records"
+      ],
+      "expected": 127,
+      "description": "Unsupported FULL originals; full-set loss infinite",
+      "operation": "value"
+    },
+    {
+      "id": "N19",
+      "source": "results/E269/v1/summary.json",
+      "path": [
+        "prior_metrics",
+        "LEX90_M2_10",
+        "original_exact"
+      ],
+      "expected": 95,
+      "description": "Fixed mixture exact expansions of 100 adaptive changed-word pilot cases",
+      "operation": "value"
+    },
+    {
+      "id": "N20",
+      "source": "results/E269/v1/summary.json",
+      "path": [
+        "prior_metrics",
+        "LEX90_M2_10",
+        "original_wrong_with_posterior_ge_99pct"
+      ],
+      "expected": 1,
+      "description": "Incorrect original pilot outputs with word posterior at least 99 percent",
+      "operation": "value"
+    },
+    {
+      "id": "N21",
+      "source": "results/E269/v1/summary.json",
+      "path": [
+        "prior_metrics",
+        "LEX90_M2_10",
+        "perturbed_changed_supported"
+      ],
+      "expected": 67,
+      "description": "Changed pilot permutations with positive mixture support; not semantic labels",
+      "operation": "value"
+    },
+    {
+      "id": "N22",
+      "source": "results/E269/v1/summary.json",
+      "path": [
+        "prior_metrics",
+        "LEX90_M2_10",
+        "perturbed_changed_posterior_ge_99pct"
+      ],
+      "expected": 13,
+      "description": "Changed permutations with at least 99 percent model word posterior",
+      "operation": "value"
+    },
+    {
+      "id": "N23",
+      "source": "results/E271/v1/summary.json",
+      "path": [
+        "joint_descriptive_pass"
+      ],
+      "expected": false,
+      "description": "Opportunity-channel joint recovery/density prediction fails",
+      "operation": "value"
+    },
+    {
+      "id": "N24",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "ALL",
+        "records"
+      ],
+      "expected": 500,
+      "description": "All-word sample denominator",
+      "operation": "value"
+    },
+    {
+      "id": "N25",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "ALL",
+        "exact"
+      ],
+      "expected": 492,
+      "description": "Opportunity mixture exact all-word expansions",
+      "operation": "value"
+    },
+    {
+      "id": "N26",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "ALL",
+        "supported"
+      ],
+      "expected": 499,
+      "description": "Positive canonical evidence among all 500 originals",
+      "operation": "value"
+    },
+    {
+      "id": "N27",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "ALL",
+        "full_canonical_loss_infinite"
+      ],
+      "expected": true,
+      "description": "Full 500-word canonical loss infinite, one zero retained",
+      "operation": "value"
+    },
+    {
+      "id": "N28",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "CHANGED",
+        "records"
+      ],
+      "expected": 181,
+      "description": "Changed-word denominator in all-word sample",
+      "operation": "value"
+    },
+    {
+      "id": "N29",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "CHANGED",
+        "exact"
+      ],
+      "expected": 174,
+      "description": "Exact changed words in all-word sample",
+      "operation": "value"
+    },
+    {
+      "id": "N30",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "UNCHANGED",
+        "records"
+      ],
+      "expected": 319,
+      "description": "Unchanged-word denominator in all-word sample",
+      "operation": "value"
+    },
+    {
+      "id": "N31",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "UNCHANGED",
+        "exact"
+      ],
+      "expected": 318,
+      "description": "Exact unchanged words in all-word sample",
+      "operation": "value"
+    },
+    {
+      "id": "N32",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "ALL",
+        "finite_comparison_records"
+      ],
+      "expected": 499,
+      "description": "Explicit finite subset, not substitute for full-support gate",
+      "operation": "value"
+    },
+    {
+      "id": "N33",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "ALL",
+        "finite_canonical_metrics",
+        "bits_per_surface"
+      ],
+      "expected": 14.712211948468562,
+      "description": "Global canonical loss, bits per surface on 499 finite records",
+      "operation": "value"
+    },
+    {
+      "id": "N34",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "groups",
+        "OPPORTUNITY_POSITION",
+        "LEX90_M2_10",
+        "ALL",
+        "finite_RAW_metrics",
+        "bits_per_surface"
+      ],
+      "expected": 14.034820060145824,
+      "description": "Global direct RAW loss, bits per surface on same 499 finite records",
+      "operation": "value"
+    },
+    {
+      "id": "N35",
+      "source": "results/E272/v1/summary.json",
+      "path": [
+        "old_pilot_overlap_cases"
+      ],
+      "expected": 0,
+      "description": "Overlap with old 100-word pilot; same exposed edition nevertheless",
+      "operation": "value"
+    },
+    {
+      "id": "N36",
+      "source": "results/E273/v1/summary.json",
+      "path": [
+        "RAW_LOOKUP",
+        "exact"
+      ],
+      "expected": 409,
+      "description": "RAW lookup exact expansions of 500, abstentions remain errors in denominator",
+      "operation": "value"
+    },
+    {
+      "id": "N37",
+      "source": "results/E273/v1/summary.json",
+      "path": [
+        "RAW_LOOKUP",
+        "abstentions"
+      ],
+      "expected": 86,
+      "description": "RAW lookup abstentions of 500",
+      "operation": "value"
+    },
+    {
+      "id": "N38",
+      "source": "results/E273/v1/summary.json",
+      "path": [
+        "full_corpus_single_map_oracle",
+        "ambiguous_raw_types"
+      ],
+      "expected": 38,
+      "description": "Observed raw spelling collision types in eligible source",
+      "operation": "value"
+    },
+    {
+      "id": "N39",
+      "source": "results/E273/v1/summary.json",
+      "path": [
+        "full_corpus_single_map_oracle",
+        "minimum_errors"
+      ],
+      "expected": 267,
+      "description": "Answer-informed minimum errors for one fixed map among 59158 occurrences",
+      "operation": "value"
+    },
+    {
+      "id": "N40",
+      "source": "results/E273/v1/summary.json",
+      "path": [
+        "sample_fold_raw_oracle",
+        "majority_oracle_correct"
+      ],
+      "expected": 499,
+      "description": "Answer-informed fold/raw sample bound of 500; not a decoder",
+      "operation": "value"
+    },
+    {
+      "id": "N41",
+      "source": "results/E273/v1/summary.json",
+      "path": [
+        "model_diagnostics",
+        "OPPORTUNITY_POSITION/LEX90_M2_10",
+        "category_counts",
+        "COMPETING_TEXT_MODE"
+      ],
+      "expected": 6,
+      "description": "Wrong competing modes under opportunity mixture",
+      "operation": "value"
+    },
+    {
+      "id": "N42",
+      "source": "results/E273/v1/summary.json",
+      "path": [
+        "model_diagnostics",
+        "OPPORTUNITY_POSITION/LEX90_M2_10",
+        "wrong_supported_seen_true_unseen_mode"
+      ],
+      "expected": 1,
+      "description": "Seen true pair loses to an unseen chosen pair under productive model",
+      "operation": "value"
+    },
+    {
+      "id": "N43",
+      "source": "results/E274/v1/summary.json",
+      "path": [
+        "groups",
+        "ALL",
+        "exact"
+      ],
+      "expected": 491,
+      "description": "Observed-neighbor integrated-context exact expansions of unchanged 500 cases",
+      "operation": "value"
+    },
+    {
+      "id": "N44",
+      "source": "results/E274/v1/summary.json",
+      "path": [
+        "context_status_counts",
+        "INTEGRATED_CONTEXT"
+      ],
+      "expected": 379,
+      "description": "Integrated observed-neighbor target cases",
+      "operation": "value"
+    },
+    {
+      "id": "N45",
+      "source": "results/E274/v1/summary.json",
+      "path": [
+        "context_status_counts",
+        "NO_PREDECESSOR"
+      ],
+      "expected": 120,
+      "description": "No-predecessor target cases use frozen global fallback",
+      "operation": "value"
+    },
+    {
+      "id": "N46",
+      "source": "results/E274/v1/summary.json",
+      "path": [
+        "context_status_counts",
+        "ZERO_PREVIOUS_SUPPORT"
+      ],
+      "expected": 1,
+      "description": "Zero predecessor support target uses frozen global fallback",
+      "operation": "value"
+    },
+    {
+      "id": "N47",
+      "source": "results/E274/v1/summary.json",
+      "path": [
+        "comparisons",
+        "CONTEXT_CAN_vs_GLOBAL_CAN",
+        "left",
+        "bits_per_surface"
+      ],
+      "expected": 15.139874956623332,
+      "description": "Conditional canonical loss on fixed 499 finite targets",
+      "operation": "value"
+    },
+    {
+      "id": "N48",
+      "source": "results/E274/v1/summary.json",
+      "path": [
+        "comparisons",
+        "CONTEXT_CAN_vs_CONTEXT_RAW",
+        "right",
+        "bits_per_surface"
+      ],
+      "expected": 14.520061179953718,
+      "description": "Conditional direct RAW loss on same finite targets",
+      "operation": "value"
+    },
+    {
+      "id": "N49",
+      "source": "results/E274/v1/summary.json",
+      "path": [
+        "joint_descriptive_pass"
+      ],
+      "expected": false,
+      "description": "All three registered neighbor improvement predictions fail",
+      "operation": "value"
+    },
+    {
+      "id": "X001",
+      "key": "E278_ALL_records",
+      "source": "results/E278/v1/summary.json",
+      "path": [
+        "groups",
+        "LATENT",
+        "ALL",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 500,
+      "description": "E278 supplied topology/open-mixture ALL records; exposed development"
+    },
+    {
+      "id": "X002",
+      "key": "E278_ALL_exact",
+      "source": "results/E278/v1/summary.json",
+      "path": [
+        "groups",
+        "LATENT",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 489,
+      "description": "E278 supplied topology/open-mixture ALL exact; exposed development"
+    },
+    {
+      "id": "X003",
+      "key": "E278_CHANGED_records",
+      "source": "results/E278/v1/summary.json",
+      "path": [
+        "groups",
+        "LATENT",
+        "CHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 181,
+      "description": "E278 supplied topology/open-mixture CHANGED records; exposed development"
+    },
+    {
+      "id": "X004",
+      "key": "E278_CHANGED_exact",
+      "source": "results/E278/v1/summary.json",
+      "path": [
+        "groups",
+        "LATENT",
+        "CHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 171,
+      "description": "E278 supplied topology/open-mixture CHANGED exact; exposed development"
+    },
+    {
+      "id": "X005",
+      "key": "E278_UNCHANGED_records",
+      "source": "results/E278/v1/summary.json",
+      "path": [
+        "groups",
+        "LATENT",
+        "UNCHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 319,
+      "description": "E278 supplied topology/open-mixture UNCHANGED records; exposed development"
+    },
+    {
+      "id": "X006",
+      "key": "E278_UNCHANGED_exact",
+      "source": "results/E278/v1/summary.json",
+      "path": [
+        "groups",
+        "LATENT",
+        "UNCHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 318,
+      "description": "E278 supplied topology/open-mixture UNCHANGED exact; exposed development"
+    },
+    {
+      "id": "X007",
+      "key": "E283_UNIFORM",
+      "source": "results/E283/v2/summary.json",
+      "path": [
+        "groups",
+        "UNIFORM",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 363,
+      "description": "E283 length-only UNIFORM exact of500; same closed support"
+    },
+    {
+      "id": "X008",
+      "key": "E283_LATENT",
+      "source": "results/E283/v2/summary.json",
+      "path": [
+        "groups",
+        "LATENT",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 356,
+      "description": "E283 length-only LATENT exact of500; same closed support"
+    },
+    {
+      "id": "X009",
+      "key": "E286_BACKGROUND_ONLY",
+      "source": "results/E286/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 368,
+      "description": "E286 BACKGROUND_ONLY exact of500; known source/literals"
+    },
+    {
+      "id": "X010",
+      "key": "E286_TOPRULE_UNIFORM",
+      "source": "results/E286/v1/summary.json",
+      "path": [
+        "groups",
+        "TOPRULE_UNIFORM",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 374,
+      "description": "E286 TOPRULE_UNIFORM exact of500; known source/literals"
+    },
+    {
+      "id": "X011",
+      "key": "E286_TOPRULE_LATENT",
+      "source": "results/E286/v1/summary.json",
+      "path": [
+        "groups",
+        "TOPRULE_LATENT",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 375,
+      "description": "E286 TOPRULE_LATENT exact of500; known source/literals"
+    },
+    {
+      "id": "X012",
+      "key": "E287_BACKGROUND_ONLY",
+      "source": "results/E287/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "ALL",
+        "conservative_correct_upper_bound"
+      ],
+      "operation": "value",
+      "expected": 396,
+      "description": "E287 sufficient BACKGROUND_ONLY ceiling; loose/answer-informed"
+    },
+    {
+      "id": "X013",
+      "key": "E287_PROPOSAL_RULES",
+      "source": "results/E287/v1/summary.json",
+      "path": [
+        "groups",
+        "PROPOSAL_RULES",
+        "ALL",
+        "conservative_correct_upper_bound"
+      ],
+      "operation": "value",
+      "expected": 416,
+      "description": "E287 sufficient PROPOSAL_RULES ceiling; loose/answer-informed"
+    },
+    {
+      "id": "X014",
+      "key": "E287_ORACLE_UNION",
+      "source": "results/E287/v1/summary.json",
+      "path": [
+        "groups",
+        "ORACLE_UNION",
+        "ALL",
+        "conservative_correct_upper_bound"
+      ],
+      "operation": "value",
+      "expected": 417,
+      "description": "E287 sufficient ORACLE_UNION ceiling; loose/answer-informed"
+    },
+    {
+      "id": "X015",
+      "key": "E294_BACKGROUND_ONLY_ALL_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "ALL",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 500,
+      "description": "E294 BACKGROUND_ONLY ALL records; matched exposed control"
+    },
+    {
+      "id": "X016",
+      "key": "E294_BACKGROUND_ONLY_ALL_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 368,
+      "description": "E294 BACKGROUND_ONLY ALL exact; matched exposed control"
+    },
+    {
+      "id": "X017",
+      "key": "E294_BACKGROUND_ONLY_CHANGED_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "CHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 181,
+      "description": "E294 BACKGROUND_ONLY CHANGED records; matched exposed control"
+    },
+    {
+      "id": "X018",
+      "key": "E294_BACKGROUND_ONLY_CHANGED_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "CHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 115,
+      "description": "E294 BACKGROUND_ONLY CHANGED exact; matched exposed control"
+    },
+    {
+      "id": "X019",
+      "key": "E294_BACKGROUND_ONLY_UNCHANGED_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "UNCHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 319,
+      "description": "E294 BACKGROUND_ONLY UNCHANGED records; matched exposed control"
+    },
+    {
+      "id": "X020",
+      "key": "E294_BACKGROUND_ONLY_UNCHANGED_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "UNCHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 253,
+      "description": "E294 BACKGROUND_ONLY UNCHANGED exact; matched exposed control"
+    },
+    {
+      "id": "X021",
+      "key": "E294_BACKGROUND_ONLY_supported",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "ALL",
+        "supported"
+      ],
+      "operation": "value",
+      "expected": 421,
+      "description": "E294 BACKGROUND_ONLY supported of500; model confidence not calibration"
+    },
+    {
+      "id": "X022",
+      "key": "E294_BACKGROUND_ONLY_truth_outside_positive_candidates",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "ALL",
+        "truth_outside_positive_candidates"
+      ],
+      "operation": "value",
+      "expected": 83,
+      "description": "E294 BACKGROUND_ONLY truth_outside_positive_candidates of500; model confidence not calibration"
+    },
+    {
+      "id": "X023",
+      "key": "E294_BACKGROUND_ONLY_wrong_ge99pct",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "ALL",
+        "wrong_ge99pct"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "E294 BACKGROUND_ONLY wrong_ge99pct of500; model confidence not calibration"
+    },
+    {
+      "id": "X024",
+      "key": "E294_BACKGROUND_ONLY_full_CANONICAL",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "ALL",
+        "full_CANONICAL",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": "INFINITE",
+      "description": "E294 BACKGROUND_ONLY full_CANONICAL; finite support421 versus full500"
+    },
+    {
+      "id": "X025",
+      "key": "E294_BACKGROUND_ONLY_common_support_CANONICAL",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "ALL",
+        "common_support_CANONICAL",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": 13.498276196248119,
+      "description": "E294 BACKGROUND_ONLY common_support_CANONICAL; finite support421 versus full500"
+    },
+    {
+      "id": "X026",
+      "key": "E294_BACKGROUND_ONLY_common_support_RAW",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "BACKGROUND_ONLY",
+        "ALL",
+        "common_support_RAW",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": 10.450843434736779,
+      "description": "E294 BACKGROUND_ONLY common_support_RAW; finite support421 versus full500"
+    },
+    {
+      "id": "X027",
+      "key": "E294_OLD100/TOP1/LATENT_ALL_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "ALL",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 500,
+      "description": "E294 OLD100/TOP1/LATENT ALL records; matched exposed control"
+    },
+    {
+      "id": "X028",
+      "key": "E294_OLD100/TOP1/LATENT_ALL_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 386,
+      "description": "E294 OLD100/TOP1/LATENT ALL exact; matched exposed control"
+    },
+    {
+      "id": "X029",
+      "key": "E294_OLD100/TOP1/LATENT_CHANGED_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "CHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 181,
+      "description": "E294 OLD100/TOP1/LATENT CHANGED records; matched exposed control"
+    },
+    {
+      "id": "X030",
+      "key": "E294_OLD100/TOP1/LATENT_CHANGED_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "CHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 133,
+      "description": "E294 OLD100/TOP1/LATENT CHANGED exact; matched exposed control"
+    },
+    {
+      "id": "X031",
+      "key": "E294_OLD100/TOP1/LATENT_UNCHANGED_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "UNCHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 319,
+      "description": "E294 OLD100/TOP1/LATENT UNCHANGED records; matched exposed control"
+    },
+    {
+      "id": "X032",
+      "key": "E294_OLD100/TOP1/LATENT_UNCHANGED_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "UNCHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 253,
+      "description": "E294 OLD100/TOP1/LATENT UNCHANGED exact; matched exposed control"
+    },
+    {
+      "id": "X033",
+      "key": "E294_OLD100/TOP1/LATENT_supported",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "ALL",
+        "supported"
+      ],
+      "operation": "value",
+      "expected": 421,
+      "description": "E294 OLD100/TOP1/LATENT supported of500; model confidence not calibration"
+    },
+    {
+      "id": "X034",
+      "key": "E294_OLD100/TOP1/LATENT_truth_outside_positive_candidates",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "ALL",
+        "truth_outside_positive_candidates"
+      ],
+      "operation": "value",
+      "expected": 83,
+      "description": "E294 OLD100/TOP1/LATENT truth_outside_positive_candidates of500; model confidence not calibration"
+    },
+    {
+      "id": "X035",
+      "key": "E294_OLD100/TOP1/LATENT_wrong_ge99pct",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "ALL",
+        "wrong_ge99pct"
+      ],
+      "operation": "value",
+      "expected": 2,
+      "description": "E294 OLD100/TOP1/LATENT wrong_ge99pct of500; model confidence not calibration"
+    },
+    {
+      "id": "X036",
+      "key": "E294_OLD100/TOP1/LATENT_full_CANONICAL",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "ALL",
+        "full_CANONICAL",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": "INFINITE",
+      "description": "E294 OLD100/TOP1/LATENT full_CANONICAL; finite support421 versus full500"
+    },
+    {
+      "id": "X037",
+      "key": "E294_OLD100/TOP1/LATENT_common_support_CANONICAL",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "ALL",
+        "common_support_CANONICAL",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": 12.476891226273715,
+      "description": "E294 OLD100/TOP1/LATENT common_support_CANONICAL; finite support421 versus full500"
+    },
+    {
+      "id": "X038",
+      "key": "E294_OLD100/TOP1/LATENT_common_support_RAW",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "OLD100/TOP1/LATENT",
+        "ALL",
+        "common_support_RAW",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": 10.450843434736779,
+      "description": "E294 OLD100/TOP1/LATENT common_support_RAW; finite support421 versus full500"
+    },
+    {
+      "id": "X039",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_ALL_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "ALL",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 500,
+      "description": "E294 EXPANDED1000/TOP1/LATENT ALL records; matched exposed control"
+    },
+    {
+      "id": "X040",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_ALL_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 389,
+      "description": "E294 EXPANDED1000/TOP1/LATENT ALL exact; matched exposed control"
+    },
+    {
+      "id": "X041",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_CHANGED_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "CHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 181,
+      "description": "E294 EXPANDED1000/TOP1/LATENT CHANGED records; matched exposed control"
+    },
+    {
+      "id": "X042",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_CHANGED_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "CHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 136,
+      "description": "E294 EXPANDED1000/TOP1/LATENT CHANGED exact; matched exposed control"
+    },
+    {
+      "id": "X043",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_UNCHANGED_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "UNCHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 319,
+      "description": "E294 EXPANDED1000/TOP1/LATENT UNCHANGED records; matched exposed control"
+    },
+    {
+      "id": "X044",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_UNCHANGED_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "UNCHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 253,
+      "description": "E294 EXPANDED1000/TOP1/LATENT UNCHANGED exact; matched exposed control"
+    },
+    {
+      "id": "X045",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_supported",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "ALL",
+        "supported"
+      ],
+      "operation": "value",
+      "expected": 421,
+      "description": "E294 EXPANDED1000/TOP1/LATENT supported of500; model confidence not calibration"
+    },
+    {
+      "id": "X046",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_truth_outside_positive_candidates",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "ALL",
+        "truth_outside_positive_candidates"
+      ],
+      "operation": "value",
+      "expected": 83,
+      "description": "E294 EXPANDED1000/TOP1/LATENT truth_outside_positive_candidates of500; model confidence not calibration"
+    },
+    {
+      "id": "X047",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_wrong_ge99pct",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "ALL",
+        "wrong_ge99pct"
+      ],
+      "operation": "value",
+      "expected": 3,
+      "description": "E294 EXPANDED1000/TOP1/LATENT wrong_ge99pct of500; model confidence not calibration"
+    },
+    {
+      "id": "X048",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_full_CANONICAL",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "ALL",
+        "full_CANONICAL",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": "INFINITE",
+      "description": "E294 EXPANDED1000/TOP1/LATENT full_CANONICAL; finite support421 versus full500"
+    },
+    {
+      "id": "X049",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_common_support_CANONICAL",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "ALL",
+        "common_support_CANONICAL",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": 12.334202405789377,
+      "description": "E294 EXPANDED1000/TOP1/LATENT common_support_CANONICAL; finite support421 versus full500"
+    },
+    {
+      "id": "X050",
+      "key": "E294_EXPANDED1000/TOP1/LATENT_common_support_RAW",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP1/LATENT",
+        "ALL",
+        "common_support_RAW",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": 10.450843434736779,
+      "description": "E294 EXPANDED1000/TOP1/LATENT common_support_RAW; finite support421 versus full500"
+    },
+    {
+      "id": "X051",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_ALL_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "ALL",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 500,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM ALL records; matched exposed control"
+    },
+    {
+      "id": "X052",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_ALL_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 375,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM ALL exact; matched exposed control"
+    },
+    {
+      "id": "X053",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_CHANGED_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "CHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 181,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM CHANGED records; matched exposed control"
+    },
+    {
+      "id": "X054",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_CHANGED_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "CHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 122,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM CHANGED exact; matched exposed control"
+    },
+    {
+      "id": "X055",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_UNCHANGED_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "UNCHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 319,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM UNCHANGED records; matched exposed control"
+    },
+    {
+      "id": "X056",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_UNCHANGED_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "UNCHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 253,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM UNCHANGED exact; matched exposed control"
+    },
+    {
+      "id": "X057",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_supported",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "ALL",
+        "supported"
+      ],
+      "operation": "value",
+      "expected": 421,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM supported of500; model confidence not calibration"
+    },
+    {
+      "id": "X058",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_truth_outside_positive_candidates",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "ALL",
+        "truth_outside_positive_candidates"
+      ],
+      "operation": "value",
+      "expected": 83,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM truth_outside_positive_candidates of500; model confidence not calibration"
+    },
+    {
+      "id": "X059",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_wrong_ge99pct",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "ALL",
+        "wrong_ge99pct"
+      ],
+      "operation": "value",
+      "expected": 1,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM wrong_ge99pct of500; model confidence not calibration"
+    },
+    {
+      "id": "X060",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_full_CANONICAL",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "ALL",
+        "full_CANONICAL",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": "INFINITE",
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM full_CANONICAL; finite support421 versus full500"
+    },
+    {
+      "id": "X061",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_common_support_CANONICAL",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "ALL",
+        "common_support_CANONICAL",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": 13.413323793586565,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM common_support_CANONICAL; finite support421 versus full500"
+    },
+    {
+      "id": "X062",
+      "key": "E294_EXPANDED1000/TOP3/UNIFORM_common_support_RAW",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/UNIFORM",
+        "ALL",
+        "common_support_RAW",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": 10.450843434736779,
+      "description": "E294 EXPANDED1000/TOP3/UNIFORM common_support_RAW; finite support421 versus full500"
+    },
+    {
+      "id": "X063",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_ALL_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "ALL",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 500,
+      "description": "E294 EXPANDED1000/TOP3/LATENT ALL records; matched exposed control"
+    },
+    {
+      "id": "X064",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_ALL_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "ALL",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 381,
+      "description": "E294 EXPANDED1000/TOP3/LATENT ALL exact; matched exposed control"
+    },
+    {
+      "id": "X065",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_CHANGED_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "CHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 181,
+      "description": "E294 EXPANDED1000/TOP3/LATENT CHANGED records; matched exposed control"
+    },
+    {
+      "id": "X066",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_CHANGED_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "CHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 128,
+      "description": "E294 EXPANDED1000/TOP3/LATENT CHANGED exact; matched exposed control"
+    },
+    {
+      "id": "X067",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_UNCHANGED_records",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "UNCHANGED",
+        "records"
+      ],
+      "operation": "value",
+      "expected": 319,
+      "description": "E294 EXPANDED1000/TOP3/LATENT UNCHANGED records; matched exposed control"
+    },
+    {
+      "id": "X068",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_UNCHANGED_exact",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "UNCHANGED",
+        "exact"
+      ],
+      "operation": "value",
+      "expected": 253,
+      "description": "E294 EXPANDED1000/TOP3/LATENT UNCHANGED exact; matched exposed control"
+    },
+    {
+      "id": "X069",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_supported",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "ALL",
+        "supported"
+      ],
+      "operation": "value",
+      "expected": 421,
+      "description": "E294 EXPANDED1000/TOP3/LATENT supported of500; model confidence not calibration"
+    },
+    {
+      "id": "X070",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_truth_outside_positive_candidates",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "ALL",
+        "truth_outside_positive_candidates"
+      ],
+      "operation": "value",
+      "expected": 83,
+      "description": "E294 EXPANDED1000/TOP3/LATENT truth_outside_positive_candidates of500; model confidence not calibration"
+    },
+    {
+      "id": "X071",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_wrong_ge99pct",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "ALL",
+        "wrong_ge99pct"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "E294 EXPANDED1000/TOP3/LATENT wrong_ge99pct of500; model confidence not calibration"
+    },
+    {
+      "id": "X072",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_full_CANONICAL",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "ALL",
+        "full_CANONICAL",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": "INFINITE",
+      "description": "E294 EXPANDED1000/TOP3/LATENT full_CANONICAL; finite support421 versus full500"
+    },
+    {
+      "id": "X073",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_common_support_CANONICAL",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "ALL",
+        "common_support_CANONICAL",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": 11.919702362848735,
+      "description": "E294 EXPANDED1000/TOP3/LATENT common_support_CANONICAL; finite support421 versus full500"
+    },
+    {
+      "id": "X074",
+      "key": "E294_EXPANDED1000/TOP3/LATENT_common_support_RAW",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "groups",
+        "EXPANDED1000/TOP3/LATENT",
+        "ALL",
+        "common_support_RAW",
+        "bits_per_word"
+      ],
+      "operation": "value",
+      "expected": 10.450843434736779,
+      "description": "E294 EXPANDED1000/TOP3/LATENT common_support_RAW; finite support421 versus full500"
+    },
+    {
+      "id": "X075",
+      "key": "E294_SAMPLE_TOP1_0_to_1",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "paired_exact_transitions",
+        "SAMPLE_TOP1",
+        "0_to_1"
+      ],
+      "operation": "value",
+      "expected": 3,
+      "description": "E294 SAMPLE_TOP1 0_to_1 paired exact recovery transition"
+    },
+    {
+      "id": "X076",
+      "key": "E294_SAMPLE_TOP1_1_to_0",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "paired_exact_transitions",
+        "SAMPLE_TOP1",
+        "1_to_0"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "E294 SAMPLE_TOP1 1_to_0 paired exact recovery transition"
+    },
+    {
+      "id": "X077",
+      "key": "E294_INVENTORY_EXPANDED_0_to_1",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "paired_exact_transitions",
+        "INVENTORY_EXPANDED",
+        "0_to_1"
+      ],
+      "operation": "value",
+      "expected": 2,
+      "description": "E294 INVENTORY_EXPANDED 0_to_1 paired exact recovery transition"
+    },
+    {
+      "id": "X078",
+      "key": "E294_INVENTORY_EXPANDED_1_to_0",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "paired_exact_transitions",
+        "INVENTORY_EXPANDED",
+        "1_to_0"
+      ],
+      "operation": "value",
+      "expected": 10,
+      "description": "E294 INVENTORY_EXPANDED 1_to_0 paired exact recovery transition"
+    },
+    {
+      "id": "X079",
+      "key": "E294_gates",
+      "source": "results/E294/v1/summary.json",
+      "path": [
+        "predictions"
+      ],
+      "operation": "sum_true",
+      "expected": 3,
+      "description": "E294 registered research gates passed of5"
+    },
+    {
+      "id": "X080",
+      "key": "E295_complete_observations",
+      "source": "results/E295/v1/validation.json",
+      "path": [
+        "complete_observations"
+      ],
+      "operation": "value",
+      "expected": 692,
+      "description": "E295 complete_observations; artificial exact qualification"
+    },
+    {
+      "id": "X081",
+      "key": "E295_original_probability_path_terms",
+      "source": "results/E295/v1/validation.json",
+      "path": [
+        "original_probability_path_terms"
+      ],
+      "operation": "value",
+      "expected": 70048,
+      "description": "E295 original_probability_path_terms; artificial exact qualification"
+    },
+    {
+      "id": "X082",
+      "key": "E295_labelled_writing_paths",
+      "source": "results/E295/v1/validation.json",
+      "path": [
+        "labelled_writing_paths"
+      ],
+      "operation": "value",
+      "expected": 8312,
+      "description": "E295 labelled_writing_paths; artificial exact qualification"
+    },
+    {
+      "id": "X083",
+      "key": "E295_exact_moment_entries",
+      "source": "results/E295/v1/validation.json",
+      "path": [
+        "exact_moment_entries"
+      ],
+      "operation": "value",
+      "expected": 6386,
+      "description": "E295 exact_moment_entries; artificial exact qualification"
+    },
+    {
+      "id": "X084",
+      "key": "E295_source_boundary_words",
+      "source": "results/E295/v1/validation.json",
+      "path": [
+        "source_boundary_words"
+      ],
+      "operation": "value",
+      "expected": 254,
+      "description": "E295 source_boundary_words; artificial exact qualification"
+    },
+    {
+      "id": "X085",
+      "key": "E295_supported_score_checks",
+      "source": "results/E295/v1/validation.json",
+      "path": [
+        "supported_score_checks"
+      ],
+      "operation": "value",
+      "expected": 52,
+      "description": "E295 supported_score_checks; artificial exact qualification"
+    },
+    {
+      "id": "X086",
+      "key": "E295_unsupported_score_cases",
+      "source": "results/E295/v1/validation.json",
+      "path": [
+        "unsupported_score_cases"
+      ],
+      "operation": "value",
+      "expected": 18,
+      "description": "E295 unsupported_score_cases; artificial exact qualification"
+    },
+    {
+      "id": "X087",
+      "key": "E295_scientific_fixtures",
+      "source": "results/E295/v1/validation.json",
+      "path": [
+        "scientific_fixtures"
+      ],
+      "operation": "value",
+      "expected": 16,
+      "description": "E295 scientific_fixtures; artificial exact qualification"
+    },
+    {
+      "id": "X088",
+      "key": "E297_complete_observations",
+      "source": "results/E297/v1/validation.json",
+      "path": [
+        "complete_observations"
+      ],
+      "operation": "value",
+      "expected": 692,
+      "description": "E297 complete_observations; artificial exact qualification"
+    },
+    {
+      "id": "X089",
+      "key": "E297_original_probability_path_terms",
+      "source": "results/E297/v1/validation.json",
+      "path": [
+        "original_probability_path_terms"
+      ],
+      "operation": "value",
+      "expected": 70048,
+      "description": "E297 original_probability_path_terms; artificial exact qualification"
+    },
+    {
+      "id": "X090",
+      "key": "E297_source_boundary_words",
+      "source": "results/E297/v1/validation.json",
+      "path": [
+        "source_boundary_words"
+      ],
+      "operation": "value",
+      "expected": 254,
+      "description": "E297 source_boundary_words; artificial exact qualification"
+    },
+    {
+      "id": "X091",
+      "key": "E297_scientific_fixtures",
+      "source": "results/E297/v1/validation.json",
+      "path": [
+        "scientific_fixtures"
+      ],
+      "operation": "value",
+      "expected": 20,
+      "description": "E297 scientific_fixtures; artificial exact qualification"
+    },
+    {
+      "id": "X092",
+      "key": "E297_old_new_scientific_records_equal",
+      "source": "results/E297/v1/validation.json",
+      "path": [
+        "old_new_scientific_records_equal"
+      ],
+      "operation": "value",
+      "expected": 692,
+      "description": "E297 old_new_scientific_records_equal; artificial exact qualification"
+    },
+    {
+      "id": "X093",
+      "key": "E297_strict_growth_savings",
+      "source": "results/E297/v1/validation.json",
+      "path": [
+        "strict_growth_savings"
+      ],
+      "operation": "value",
+      "expected": 234,
+      "description": "E297 strict_growth_savings; artificial exact qualification"
+    },
+    {
+      "id": "X094",
+      "key": "E297_old_total_growth_states",
+      "source": "results/E297/v1/validation.json",
+      "path": [
+        "old_total_growth_states"
+      ],
+      "operation": "value",
+      "expected": 18902,
+      "description": "E297 old_total_growth_states; artificial exact qualification"
+    },
+    {
+      "id": "X095",
+      "key": "E297_new_total_growth_states",
+      "source": "results/E297/v1/validation.json",
+      "path": [
+        "new_total_growth_states"
+      ],
+      "operation": "value",
+      "expected": 11836,
+      "description": "E297 new_total_growth_states; artificial exact qualification"
+    },
+    {
+      "id": "X096",
+      "key": "E296_cases",
+      "source": "results/E296/v1/summary.json",
+      "path": [
+        "cases"
+      ],
+      "operation": "value",
+      "expected": 36,
+      "description": "E296 cases; synthetic operational scope"
+    },
+    {
+      "id": "X097",
+      "key": "E296_complete",
+      "source": "results/E296/v1/summary.json",
+      "path": [
+        "complete"
+      ],
+      "operation": "value",
+      "expected": 24,
+      "description": "E296 complete; synthetic operational scope"
+    },
+    {
+      "id": "X098",
+      "key": "E296_resource_limited",
+      "source": "results/E296/v1/summary.json",
+      "path": [
+        "resource_limited"
+      ],
+      "operation": "value",
+      "expected": 12,
+      "description": "E296 resource_limited; synthetic operational scope"
+    },
+    {
+      "id": "X099",
+      "key": "E296_time_limited",
+      "source": "results/E296/v1/summary.json",
+      "path": [
+        "time_limited"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "E296 time_limited; synthetic operational scope"
+    },
+    {
+      "id": "X100",
+      "key": "E296_joint_resource_pass",
+      "source": "results/E296/v1/summary.json",
+      "path": [
+        "joint_resource_pass"
+      ],
+      "operation": "value",
+      "expected": false,
+      "description": "E296 joint_resource_pass; synthetic operational scope"
+    },
+    {
+      "id": "X101",
+      "key": "E296_gates",
+      "source": "results/E296/v1/summary.json",
+      "path": [
+        "predictions"
+      ],
+      "operation": "sum_true",
+      "expected": 1,
+      "description": "E296 operational gates passed"
+    },
+    {
+      "id": "X102",
+      "key": "E298_cases",
+      "source": "results/E298/v1/summary.json",
+      "path": [
+        "cases"
+      ],
+      "operation": "value",
+      "expected": 36,
+      "description": "E298 cases; synthetic operational scope"
+    },
+    {
+      "id": "X103",
+      "key": "E298_complete",
+      "source": "results/E298/v1/summary.json",
+      "path": [
+        "complete"
+      ],
+      "operation": "value",
+      "expected": 30,
+      "description": "E298 complete; synthetic operational scope"
+    },
+    {
+      "id": "X104",
+      "key": "E298_resource_limited",
+      "source": "results/E298/v1/summary.json",
+      "path": [
+        "resource_limited"
+      ],
+      "operation": "value",
+      "expected": 6,
+      "description": "E298 resource_limited; synthetic operational scope"
+    },
+    {
+      "id": "X105",
+      "key": "E298_time_limited",
+      "source": "results/E298/v1/summary.json",
+      "path": [
+        "time_limited"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "E298 time_limited; synthetic operational scope"
+    },
+    {
+      "id": "X106",
+      "key": "E298_joint_resource_pass",
+      "source": "results/E298/v1/summary.json",
+      "path": [
+        "joint_resource_pass"
+      ],
+      "operation": "value",
+      "expected": false,
+      "description": "E298 joint_resource_pass; synthetic operational scope"
+    },
+    {
+      "id": "X107",
+      "key": "E298_gates",
+      "source": "results/E298/v1/summary.json",
+      "path": [
+        "predictions"
+      ],
+      "operation": "sum_true",
+      "expected": 4,
+      "description": "E298 operational gates passed"
+    },
+    {
+      "id": "X108",
+      "key": "E298_rescued_cases",
+      "source": "results/E298/v1/summary.json",
+      "path": [
+        "rescued_cases"
+      ],
+      "operation": "value",
+      "expected": 6,
+      "description": "E298 rescued_cases versus immutable E296"
+    },
+    {
+      "id": "X109",
+      "key": "E298_lost_complete_cases",
+      "source": "results/E298/v1/summary.json",
+      "path": [
+        "lost_complete_cases"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "E298 lost_complete_cases versus immutable E296"
+    },
+    {
+      "id": "X110",
+      "key": "E298_strict_common_growth_reductions",
+      "source": "results/E298/v1/summary.json",
+      "path": [
+        "strict_common_growth_reductions"
+      ],
+      "operation": "value",
+      "expected": 8,
+      "description": "E298 strict_common_growth_reductions versus immutable E296"
+    },
+    {
+      "id": "C194",
+      "key": "E313_complete",
+      "source": "results/E313/v1/summary.json",
+      "path": [
+        "complete"
+      ],
+      "operation": "value",
+      "expected": 1,
+      "description": "E313 completed cases of the same4historical queries"
+    },
+    {
+      "id": "C195",
+      "key": "E315_complete",
+      "source": "results/E315/v1/summary.json",
+      "path": [
+        "complete"
+      ],
+      "operation": "value",
+      "expected": 2,
+      "description": "E315 completed cases of the same4historical queries"
+    },
+    {
+      "id": "C196",
+      "key": "E318_complete",
+      "source": "results/E318/v1/summary.json",
+      "path": [
+        "complete"
+      ],
+      "operation": "value",
+      "expected": 4,
+      "description": "E318 completed cases of the same4historical queries"
+    },
+    {
+      "id": "C197",
+      "key": "E315_rescued",
+      "source": "results/E315/v1/summary.json",
+      "path": [
+        "rescued"
+      ],
+      "operation": "value",
+      "expected": 1,
+      "description": "E315 rescued cases versus previous unchanged-budget bound"
+    },
+    {
+      "id": "C198",
+      "key": "E315_lost",
+      "source": "results/E315/v1/summary.json",
+      "path": [
+        "lost"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "E315 lost cases versus previous unchanged-budget bound"
+    },
+    {
+      "id": "C199",
+      "key": "E318_rescued",
+      "source": "results/E318/v1/summary.json",
+      "path": [
+        "rescued"
+      ],
+      "operation": "value",
+      "expected": 2,
+      "description": "E318 rescued cases versus previous unchanged-budget bound"
+    },
+    {
+      "id": "C200",
+      "key": "E318_lost",
+      "source": "results/E318/v1/summary.json",
+      "path": [
+        "lost"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "E318 lost cases versus previous unchanged-budget bound"
+    },
+    {
+      "id": "C201",
+      "key": "E316_model_maxposterior_0",
+      "source": "results/E316/v1/summary.json",
+      "path": [
+        "nonempty_model_maxposterior_displays",
+        0
+      ],
+      "operation": "value",
+      "expected": 0.05224753316470929,
+      "description": "E316 approximate modelrelative conditional bestword mass, backgroundthenfixedR, not semanticconfidence"
+    },
+    {
+      "id": "C202",
+      "key": "E316_model_maxposterior_1",
+      "source": "results/E316/v1/summary.json",
+      "path": [
+        "nonempty_model_maxposterior_displays",
+        1
+      ],
+      "operation": "value",
+      "expected": 0.02759599932497074,
+      "description": "E316 approximate modelrelative conditional bestword mass, backgroundthenfixedR, not semanticconfidence"
+    },
+    {
+      "id": "C203",
+      "key": "E317_cases",
+      "source": "results/E317/v1/summary.json",
+      "path": [
+        "cases"
+      ],
+      "operation": "value",
+      "expected": 692,
+      "description": "E317 cases in source-free exactqualification"
+    },
+    {
+      "id": "C204",
+      "key": "E317_exact_original_terms",
+      "source": "results/E317/v1/summary.json",
+      "path": [
+        "exact_original_terms"
+      ],
+      "operation": "value",
+      "expected": 70048,
+      "description": "E317 exact_original_terms in source-free exactqualification"
+    },
+    {
+      "id": "C205",
+      "key": "E317_labelled_paths",
+      "source": "results/E317/v1/summary.json",
+      "path": [
+        "labelled_paths"
+      ],
+      "operation": "value",
+      "expected": 8312,
+      "description": "E317 labelled_paths in source-free exactqualification"
+    },
+    {
+      "id": "C206",
+      "key": "E317_labelled_templates",
+      "source": "results/E317/v1/summary.json",
+      "path": [
+        "labelled_templates"
+      ],
+      "operation": "value",
+      "expected": 1640,
+      "description": "E317 labelled_templates in source-free exactqualification"
+    },
+    {
+      "id": "C207",
+      "key": "E317_original_prefix_joint_bound_checks",
+      "source": "results/E317/v1/summary.json",
+      "path": [
+        "original_prefix_joint_bound_checks"
+      ],
+      "operation": "value",
+      "expected": 415604,
+      "description": "E317 original_prefix_joint_bound_checks in source-free exactqualification"
+    },
+    {
+      "id": "C208",
+      "key": "E317_guaranteed_rule_subset_checks",
+      "source": "results/E317/v1/summary.json",
+      "path": [
+        "guaranteed_rule_subset_checks"
+      ],
+      "operation": "value",
+      "expected": 117774,
+      "description": "E317 guaranteed_rule_subset_checks in source-free exactqualification"
+    },
+    {
+      "id": "C209",
+      "key": "E317_constrained_source_checks",
+      "source": "results/E317/v1/summary.json",
+      "path": [
+        "constrained_source_checks"
+      ],
+      "operation": "value",
+      "expected": 680,
+      "description": "E317 constrained_source_checks in source-free exactqualification"
+    },
+    {
+      "id": "C210",
+      "key": "E317_search_prefix_bound_checks",
+      "source": "results/E317/v1/summary.json",
+      "path": [
+        "search_prefix_bound_checks"
+      ],
+      "operation": "value",
+      "expected": 2582,
+      "description": "E317 search_prefix_bound_checks in source-free exactqualification"
+    },
+    {
+      "id": "C211",
+      "key": "E317_scientific_fixtures",
+      "source": "results/E317/v1/summary.json",
+      "path": [
+        "scientific_fixtures"
+      ],
+      "operation": "value",
+      "expected": 24,
+      "description": "E317 scientific_fixtures in source-free exactqualification"
+    },
+    {
+      "id": "C212",
+      "key": "E319_mapped_cases",
+      "source": "results/E319/v1/summary.json",
+      "path": [
+        "mapped_cases"
+      ],
+      "operation": "value",
+      "expected": 2768,
+      "description": "E319 mapped_cases explicitliteralmap qualification"
+    },
+    {
+      "id": "C213",
+      "key": "E319_original_word_terms",
+      "source": "results/E319/v1/summary.json",
+      "path": [
+        "original_word_terms"
+      ],
+      "operation": "value",
+      "expected": 280192,
+      "description": "E319 original_word_terms explicitliteralmap qualification"
+    },
+    {
+      "id": "C214",
+      "key": "E319_labelled_paths",
+      "source": "results/E319/v1/summary.json",
+      "path": [
+        "labelled_paths"
+      ],
+      "operation": "value",
+      "expected": 33248,
+      "description": "E319 labelled_paths explicitliteralmap qualification"
+    },
+    {
+      "id": "C215",
+      "key": "E319_scientific_fixtures",
+      "source": "results/E319/v1/summary.json",
+      "path": [
+        "scientific_fixtures"
+      ],
+      "operation": "value",
+      "expected": 12,
+      "description": "E319 scientific_fixtures explicitliteralmap qualification"
+    },
+    {
+      "id": "C216",
+      "key": "E320_correct_1",
+      "source": "results/E320/v1/summary.json",
+      "path": [
+        "correct_observable_classes",
+        "1"
+      ],
+      "operation": "value",
+      "expected": 8,
+      "description": "E320 correctobservableclasses of12worlds at1trainingoutputs"
+    },
+    {
+      "id": "C217",
+      "key": "E320_correct_8",
+      "source": "results/E320/v1/summary.json",
+      "path": [
+        "correct_observable_classes",
+        "8"
+      ],
+      "operation": "value",
+      "expected": 8,
+      "description": "E320 correctobservableclasses of12worlds at8trainingoutputs"
+    },
+    {
+      "id": "C218",
+      "key": "E320_correct_64",
+      "source": "results/E320/v1/summary.json",
+      "path": [
+        "correct_observable_classes",
+        "64"
+      ],
+      "operation": "value",
+      "expected": 12,
+      "description": "E320 correctobservableclasses of12worlds at64trainingoutputs"
+    },
+    {
+      "id": "C219",
+      "key": "E320_worlds",
+      "source": "results/E320/v1/summary.json",
+      "path": [
+        "worlds"
+      ],
+      "operation": "value",
+      "expected": 12,
+      "description": "E320 worlds in tiny suppliedfamily"
+    },
+    {
+      "id": "C220",
+      "key": "E320_decisions",
+      "source": "results/E320/v1/summary.json",
+      "path": [
+        "decisions"
+      ],
+      "operation": "value",
+      "expected": 36,
+      "description": "E320 decisions in tiny suppliedfamily"
+    },
+    {
+      "id": "C221",
+      "key": "E320_unique_labelled_keys",
+      "source": "results/E320/v1/summary.json",
+      "path": [
+        "unique_labelled_keys"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "E320 unique_labelled_keys in tiny suppliedfamily"
+    },
+    {
+      "id": "C222",
+      "key": "E320_source_alias_pairs",
+      "source": "results/E320/v1/summary.json",
+      "path": [
+        "source_alias_pairs"
+      ],
+      "operation": "value",
+      "expected": 4,
+      "description": "E320 source_alias_pairs in tiny suppliedfamily"
+    },
+    {
+      "id": "C223",
+      "key": "E321_complete_mixtures",
+      "source": "results/E321/v1/summary.json",
+      "path": [
+        "complete_mixtures"
+      ],
+      "operation": "value",
+      "expected": 33,
+      "description": "E321 complete_mixtures originaltimebudget failure retained"
+    },
+    {
+      "id": "C224",
+      "key": "E321_planned_mixtures",
+      "source": "results/E321/v1/summary.json",
+      "path": [
+        "planned_mixtures"
+      ],
+      "operation": "value",
+      "expected": 36,
+      "description": "E321 planned_mixtures originaltimebudget failure retained"
+    },
+    {
+      "id": "C225",
+      "key": "E321_joint_evaluation_pass",
+      "source": "results/E321/v1/summary.json",
+      "path": [
+        "joint_evaluation_pass"
+      ],
+      "operation": "value",
+      "expected": false,
+      "description": "E321 joint_evaluation_pass originaltimebudget failure retained"
+    },
+    {
+      "id": "C226",
+      "key": "E321_status",
+      "source": "results/E321/v1/summary.json",
+      "path": [
+        "status"
+      ],
+      "operation": "value",
+      "expected": "TIME_BUDGET_FAILURE",
+      "description": "E321 status originaltimebudget failure retained"
+    },
+    {
+      "id": "C227",
+      "key": "E323_candidate_word_terms",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "candidate_word_terms"
+      ],
+      "operation": "value",
+      "expected": 9240,
+      "description": "E323 candidate_word_terms frozen artificialheldout evaluation with extra continuation budget"
+    },
+    {
+      "id": "C228",
+      "key": "E323_word_mixtures",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "word_mixtures"
+      ],
+      "operation": "value",
+      "expected": 36,
+      "description": "E323 word_mixtures frozen artificialheldout evaluation with extra continuation budget"
+    },
+    {
+      "id": "C229",
+      "key": "E323_output_bins",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "output_bins"
+      ],
+      "operation": "value",
+      "expected": 540,
+      "description": "E323 output_bins frozen artificialheldout evaluation with extra continuation budget"
+    },
+    {
+      "id": "C230",
+      "key": "E323_nonempty_ambiguity_checks",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "nonempty_ambiguity_checks"
+      ],
+      "operation": "value",
+      "expected": 504,
+      "description": "E323 nonempty_ambiguity_checks frozen artificialheldout evaluation with extra continuation budget"
+    },
+    {
+      "id": "C231",
+      "key": "E323_heldout_outputs",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "heldout_outputs"
+      ],
+      "operation": "value",
+      "expected": 768,
+      "description": "E323 heldout_outputs frozen artificialheldout evaluation with extra continuation budget"
+    },
+    {
+      "id": "C232",
+      "key": "E323_single_nonempty_word_posterior_cap",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "single_nonempty_word_posterior_cap"
+      ],
+      "operation": "value",
+      "expected": [
+        1,
+        2
+      ],
+      "description": "E323 single_nonempty_word_posterior_cap frozen artificialheldout evaluation with extra continuation budget"
+    },
+    {
+      "id": "C233",
+      "key": "E323_max_joint_gain_ratio",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "max_joint_gain_ratio"
+      ],
+      "operation": "value",
+      "expected": [
+        4,
+        1
+      ],
+      "description": "E323 max_joint_gain_ratio frozen artificialheldout evaluation with extra continuation budget"
+    },
+    {
+      "id": "C234",
+      "key": "E323_joint_evaluation_pass",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "joint_evaluation_pass"
+      ],
+      "operation": "value",
+      "expected": true,
+      "description": "E323 joint_evaluation_pass frozen artificialheldout evaluation with extra continuation budget"
+    },
+    {
+      "id": "C235",
+      "key": "E323_improved_1",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "improved_uniform_worlds",
+        "1"
+      ],
+      "operation": "value",
+      "expected": 10,
+      "description": "E323 improved jointprediction versusuniform of12worlds at1trainingoutputs"
+    },
+    {
+      "id": "C236",
+      "key": "E323_improved_8",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "improved_uniform_worlds",
+        "8"
+      ],
+      "operation": "value",
+      "expected": 9,
+      "description": "E323 improved jointprediction versusuniform of12worlds at8trainingoutputs"
+    },
+    {
+      "id": "C237",
+      "key": "E323_improved_64",
+      "source": "results/E323/v1/summary.json",
+      "path": [
+        "improved_uniform_worlds",
+        "64"
+      ],
+      "operation": "value",
+      "expected": 12,
+      "description": "E323 improved jointprediction versusuniform of12worlds at64trainingoutputs"
+    }
+  ],
+  "inherited_claims": 193,
+  "new_claims": 44,
+  "known_outcomes_retrospective_editorial_selection": true,
+  "before_new_ledger_or_manuscript": true,
+  "no_new_corpus_analysis": true,
+  "internal_unsubmitted_unpublished": true
+}

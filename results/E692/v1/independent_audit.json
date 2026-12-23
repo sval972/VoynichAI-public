@@ -1,0 +1,28 @@
+{
+  "all_complete": true,
+  "base_questions": 1024,
+  "alternate_gap_questions": 1024,
+  "full_assignment_checks_base": 19582,
+  "distinct_decoded_strings_base": 9753,
+  "key_status_counts": {
+    "MULTIPLE_OBSERVED_MAPS": 323,
+    "UNIQUE_OBSERVED_MAP": 245,
+    "NO_COMPATIBLE_OBSERVED_MAP": 456
+  },
+  "reading_status_counts": {
+    "MULTIPLE_PROJECTED_STRINGS": 308,
+    "UNIQUE_PROJECTED_STRING": 260,
+    "NO_READING": 456
+  },
+  "total_compatible_maps": 2071,
+  "total_aligned_compatible_maps": 468,
+  "multi_key_unique_text_cases": 15,
+  "fixed_examples": 11,
+  "intended_node_censor_examples": 2,
+  "all_keys_strings_segmentation_counts_and_certificates_verified": true,
+  "aligned_full_key_sets_independently_enumerated": true,
+  "continuous_inference_gap_invariant": true,
+  "producer_search_receives_no_teacher_key_target_or_seed": true,
+  "no_producer_trie_search_segmentation_import": true,
+  "no_native_or_historical_source_use": true
+}

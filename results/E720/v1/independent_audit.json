@@ -1,0 +1,47 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-16T16:07:26.274116+00:00",
+  "fixtures": 14,
+  "label_rows": 17,
+  "distinct_label_spellings": 17,
+  "view_region_records": 51,
+  "exact_hit_coordinates": 209,
+  "all_targets_and_opportunity_denominators_rebuilt": true,
+  "own_page_hit_labels": {
+    "PAIRED_EQUAL": 0,
+    "ZL_PLAIN": 1,
+    "IT_PLAIN": 1
+  },
+  "anywhere_hit_labels": {
+    "PAIRED_EQUAL": [
+      "f88r.13",
+      "f88r.14",
+      "f88r.15",
+      "f88r.6",
+      "f88v.14",
+      "f88v.3"
+    ],
+    "ZL_PLAIN": [
+      "f88r.13",
+      "f88r.14",
+      "f88r.15",
+      "f88r.6",
+      "f88v.14",
+      "f88v.3"
+    ],
+    "IT_PLAIN": [
+      "f88r.13",
+      "f88r.14",
+      "f88r.15",
+      "f88r.6",
+      "f88v.14",
+      "f88v.3"
+    ]
+  },
+  "common_anywhere_hit_labels": 6,
+  "R1": false,
+  "R2": false,
+  "no_protected_or_new_raw_source": true,
+  "seconds": 0.4140186999866273,
+  "limits": "Independent exhaustive occurrence scan and complete source-projection reconstruction; no physical role, semantic, population or independent manuscript claim."
+}

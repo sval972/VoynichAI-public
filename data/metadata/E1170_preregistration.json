@@ -1,0 +1,67 @@
+{
+  "study": "E1170",
+  "status": "REFROZEN_AFTER_PREACCESS_METADATA_DRIVER_CORRECTION",
+  "images": {
+    "f36r": {
+      "url": "https://collections.library.yale.edu/iiif/2/1006144/full/full/0/default.jpg",
+      "dimensions": [
+        2793,
+        3743
+      ],
+      "group": "f36",
+      "split": "train"
+    },
+    "f38r": {
+      "url": "https://collections.library.yale.edu/iiif/2/1006148/full/full/0/default.jpg",
+      "dimensions": [
+        2793,
+        3743
+      ],
+      "group": "f38",
+      "split": "train"
+    },
+    "f39r": {
+      "url": "https://collections.library.yale.edu/iiif/2/1006150/full/full/0/default.jpg",
+      "dimensions": [
+        2793,
+        3743
+      ],
+      "group": "f39",
+      "split": "train"
+    }
+  },
+  "count_sources": {
+    "ZL_EVA": [
+      "results/E1155/v1/ZL_EVA/length_frame.json.gz",
+      "7a9ba663f3a1878c47ea1d3cc66a1c4a255b382992871a8ab36138b68b801635"
+    ],
+    "IT_EVA": [
+      "results/E1155/v1/IT_EVA/length_frame.json.gz",
+      "a7d88ad850623b5fe98f4e27ef373147498b8caec6fcd2152a553f68995b1a69"
+    ]
+  },
+  "count_passes_per_file": {
+    "producer": 1,
+    "auditor": 1
+  },
+  "code_frozen_before_data": true,
+  "bindings": {
+    "src/statistics/illustration_capacity.py": "55ff800ba71c1771abdc8f7c6d556366031fdcd27eeb3a6f465c2bcab803cb5f",
+    "tools/E1170.py": "842135f45e14c78ace374ec289a28f7d30f38991c6b24e202235332dc6e2a1e0",
+    "tests/test_illustration_capacity.py": "9c9a36449831bef259079e8fe97a3f8430b934e9b122e7918c753a46325ad935",
+    "experiments/E1170_ILLUSTRATION_CAPACITY_PROTOCOL.md": "f478a754d55d8af6d99b141ebaa1cad20aa145055b41966ea8fc00a88c70780e",
+    "experiments/20261031_CYCLE17_LAYOUT_DECISION.md": "00e295a6cdacf8ec66a25165030673046e7c9ab816ef858eff0c92c3bb123bf5",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/yale_canvases.json": "502adcf4c277b8269c779166290a34baf1376866f57e15165c08377aa3c518f5",
+    "data/metadata/E1170_ZL_count_source_history.json": "cb9bd22994af349255fc50560c554bf2f8fa81611a490dd3dd8d2777c63e0903",
+    "data/metadata/E1170_IT_count_source_history.json": "30b2722afda951cc31260a27d00238ce25668f5b1bc544199b6fdc60832587e2",
+    "data/metadata/CYCLE17_f36r_source_history.json": "86ab6c14bfc8d74de73b0f4b2e657f69a604c98fa8069d44b29b37d5eb59a4de",
+    "data/metadata/CYCLE17_f38r_source_history.json": "ce612e51dda3221d327a024dde2d3195d93c68aea0b82233b6f2c29c45d81ef0",
+    "data/metadata/CYCLE17_f39r_source_history.json": "33e29214c586bbed68d0bea4b4372074c903e38a78195f19a92227a0fa66b2c2",
+    "data/metadata/E1170_qualification.json": "835df3614720b5e94f9b28aaff507fe4cfa636106d1a2f4778dbdc86ade5ac70",
+    "logs/research_run_20261026/E1170_scientific_checks.txt": "e3605d3d8a1f052d369b062785e327dc5de00a1feab4e062e02e7be63a8dcf4e",
+    "data/metadata/E1170_preaccess_driver_failure.json": "89f2038ce9b76eff163661f0b6fdca8a4c05a22b7b7ac01a676f1b5451c4edb4"
+  },
+  "prior_scopes_unchanged": true,
+  "previous_version_preserved": "logs/research_run_20261026/E1170_initial_E1170_preregistration.json"
+}

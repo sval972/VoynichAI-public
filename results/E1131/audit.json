@@ -1,0 +1,17 @@
+{
+  "audit": "PASS",
+  "seconds": 118.49576379999053,
+  "completed_lines": 176046,
+  "checkpoints": 780,
+  "group_statistics": 6864,
+  "max_density_residual": 1.1368683772161603e-13,
+  "max_direct_residual": 5.684341886080801e-13,
+  "max_neumann_tail": 0.0,
+  "max_neumann_iterations": 88,
+  "outcomes": {
+    "INDEP_WORD": "SAME_DIRECTION_MISMATCH_UNDER",
+    "SHARED_WORD": "SAME_DIRECTION_MISMATCH_UNDER"
+  },
+  "independent_original_rows": true,
+  "no_production_sampler_import": true
+}

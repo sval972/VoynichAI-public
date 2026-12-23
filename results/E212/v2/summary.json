@@ -1,0 +1,20 @@
+{
+  "gates": {
+    "context_below_unigram_each_source_version": true,
+    "matching_below_other_each_source_version": false,
+    "ten_percent_each_source_version": false,
+    "all_original_truth_retained": true
+  },
+  "joint_context_qualification": false,
+  "messages": 94,
+  "natural_messages": 47,
+  "encoder_runs": 188,
+  "units": 376,
+  "outputs": 1504,
+  "strata": 64,
+  "prior_exposed_FIT_only": true,
+  "known_key_supplied": true,
+  "score_not_original_encoder_likelihood": true,
+  "not_translation_or_unknown_language_acceptance": true,
+  "seconds": 514.7410529999979
+}

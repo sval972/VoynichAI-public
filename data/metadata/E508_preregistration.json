@@ -1,0 +1,355 @@
+{
+  "frozen_utc": "2026-10-14T03:59:22.098223+00:00",
+  "bindings": {
+    "experiments/E508_INTERNAL_METHODS_V09_PROTOCOL.md": "504eb34ae7e18880ae6b4c2d087077bd0c339f6fe8aca9d5c9b9cc1c4b397ca8",
+    "tools/register_E508_paper.py": "0c206020b9fc59a61f13b616101890cac56eae72076b511e5a05757e8d3ccd08",
+    "tools/build_E508_paper.py": "8ca0c05b4559a17bb7b1dd988c448d9ce618abb38c833fedb832c114281a2e14",
+    "tools/verify_E508_paper.py": "de9cdfab37d1702075ab01a9debfed19313a101f47fbcefe72d37860235242e9",
+    "results/E479/v1/claims.json": "61536fb5bb421fdfdc8230162dc0efe5d4f159a4efbadf567e71580f7a4490ed",
+    "papers/component_cipher_controls/v0.8/manuscript.md": "3b36563915533cc4a94b8cbbbdfa2b42bb46c0e25da52e6ba64966fc20016816",
+    "papers/component_cipher_controls/v0.8/claim_table.md": "098dd92d76d14cf300fd34f6ae2d7b5de8243163b2e3b6252a438d67ea91c89b",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f",
+    "results/E499/v1/word_consensus.json": "28a24f19971fc296e1051930778f03102e47798650249c5bdbdded71899753e8",
+    "results/E500/retention_validation.json": "1f2d60f4ce57900b6d2f6820e0277fc91eadb880a92751439a1186a8cef124b3",
+    "results/E505/retention_validation.json": "3ec29455ccb6ff27121d8c33f70b330b9f72df84c24ab749653a5f93af3bd991",
+    "results/E507/retention_validation.json": "ff550bad4bffd2deb28b0a6a8b409ddc845aa45db81c075472a48bffc8913a00",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E494/v1/inputs.json": "49188f24491861a382f20125af405878d03c265b049c9f39afde39d9ad0ac3f9",
+    "results/E498/v1/summary.json": "60282ab79424fd15834edb4c402163d170fcf01772ab4f7adb50f23e5d055a15",
+    "results/E499/v1/summary.json": "a530f1fe1fda8f873680f9e119b934a14a767420991c82fcb8e6ecdeb1add32c",
+    "results/E500/v1/summary.json": "54f1be3b5dc76faba6afe060897d835c838b0fafa9ea9653688bef87d5657fa8",
+    "results/E501/retention_validation.json": "3004ecab299dade4463c2a48a88c61a3713add51a691ee9a70cb1e745553c851",
+    "results/E505/v1/independent_seeded_matrix_audit.json": "98b18611a4fe1682fefac866425708db2fe67138906513d8a3e59f07ecc844fd",
+    "results/E506/retention_validation.json": "1fab6fcefbe65e6103bbd69c00da3a35556ed00d2d725ad563e50f38bf7ad622",
+    "results/E507/v1/case_0.json": "ec160298b075fdca8ece91cc380e6d8ec5370a1057d1cbd9988de9bfe7f5e5e7",
+    "results/E507/v1/independent_interval_regex_audit.json": "3cb40c7241ad3560ce5441073f17dcb536dfdedaa6642bcd3ba5c2470f5b8509"
+  },
+  "claims": [
+    {
+      "id": "C972",
+      "source": "results/E498/v1/summary.json",
+      "path": [
+        "case_rows",
+        0,
+        "main_word_occurrences"
+      ],
+      "operation": "value",
+      "expected": 718,
+      "description": "All known source word occurrences"
+    },
+    {
+      "id": "C973",
+      "source": "results/E498/v1/summary.json",
+      "path": [
+        "case_rows",
+        0,
+        "vocabulary_distinct"
+      ],
+      "operation": "value",
+      "expected": 473,
+      "description": "Literal correct-dictionary model words"
+    },
+    {
+      "id": "C974",
+      "source": "results/E498/v1/summary.json",
+      "path": [
+        "case_rows",
+        0,
+        "solutions_found"
+      ],
+      "operation": "value",
+      "expected": 80,
+      "description": "Returned full compatible keys, all wrong"
+    },
+    {
+      "id": "C975",
+      "source": "results/E498/v1/summary.json",
+      "path": [
+        "case_rows",
+        0,
+        "actual_key_returned"
+      ],
+      "operation": "value",
+      "expected": false,
+      "description": "Actual key absent from the censored returned list"
+    },
+    {
+      "id": "C976",
+      "source": "results/E494/v1/inputs.json",
+      "path": [
+        0,
+        "actual_observed_key"
+      ],
+      "operation": "length",
+      "expected": 219,
+      "description": "Opaque known source unit types"
+    },
+    {
+      "id": "C977",
+      "source": "results/E498/v1/summary.json",
+      "path": [
+        "case_rows",
+        0,
+        "word_reconstruction_exact_counts"
+      ],
+      "operation": "minimum",
+      "expected": 709,
+      "description": "Minimum exact actual words among returned keys"
+    },
+    {
+      "id": "C978",
+      "source": "results/E498/v1/summary.json",
+      "path": [
+        "case_rows",
+        0,
+        "word_reconstruction_exact_counts"
+      ],
+      "operation": "maximum",
+      "expected": 713,
+      "description": "Maximum exact actual words among returned keys"
+    },
+    {
+      "id": "C979",
+      "source": "results/E498/v1/case_0.json",
+      "path": [
+        "checks",
+        "actual_key_fits_assumed_vocabulary"
+      ],
+      "operation": "value",
+      "expected": true,
+      "description": "Known actual key feasible under the same literal dictionary"
+    },
+    {
+      "id": "C980",
+      "source": "results/E499/v1/summary.json",
+      "path": [
+        "distinct_full_reading_vectors"
+      ],
+      "operation": "value",
+      "expected": 80,
+      "description": "Distinct full reading vectors in the returned list"
+    },
+    {
+      "id": "C981",
+      "source": "results/E499/v1/summary.json",
+      "path": [
+        "partial_list_unanimous_words"
+      ],
+      "operation": "value",
+      "expected": 714,
+      "description": "Partial-list unanimous known word positions"
+    },
+    {
+      "id": "C982",
+      "source": "results/E499/v1/summary.json",
+      "path": [
+        "partial_list_unanimous_wrong_words"
+      ],
+      "operation": "value",
+      "expected": 5,
+      "description": "Wrong known words unanimous in the partial list"
+    },
+    {
+      "id": "C983",
+      "source": "results/E499/v1/summary.json",
+      "path": [
+        "singleton_one_unit_components"
+      ],
+      "operation": "value",
+      "expected": 0,
+      "description": "Predicted singleton countermechanism not available"
+    },
+    {
+      "id": "C984",
+      "source": "results/E499/v1/summary.json",
+      "path": [
+        "distinct_full_reading_vectors"
+      ],
+      "operation": "add_one",
+      "expected": 81,
+      "description": "Lower bound with the separate feasible actual reading, not an exhaustive count"
+    },
+    {
+      "id": "C985",
+      "source": "results/E500/v1/summary.json",
+      "path": [
+        "pairs"
+      ],
+      "operation": "value",
+      "expected": 23871,
+      "description": "All unordered actual-value swaps tested"
+    },
+    {
+      "id": "C986",
+      "source": "results/E500/v1/summary.json",
+      "path": [
+        "admissible_swaps"
+      ],
+      "operation": "value",
+      "expected": 1,
+      "description": "Alphabet-preserving nontrivial dictionary-compatible swaps"
+    },
+    {
+      "id": "C987",
+      "source": "results/E500/retention_validation.json",
+      "path": [
+        "changed_words"
+      ],
+      "operation": "value",
+      "expected": 3,
+      "description": "Word positions changed by the admissible swap"
+    },
+    {
+      "id": "C988",
+      "source": "results/E500/retention_validation.json",
+      "path": [
+        "unweighted_key_CP_cost"
+      ],
+      "operation": "value",
+      "expected": 415,
+      "description": "Whole-key CP cost invariant"
+    },
+    {
+      "id": "C989",
+      "source": "results/E500/retention_validation.json",
+      "path": [
+        "weighted_text_CP_delta"
+      ],
+      "operation": "value",
+      "expected": 1,
+      "description": "Weighted decoded-text CP change, not invariant"
+    },
+    {
+      "id": "C990",
+      "source": "results/E501/retention_validation.json",
+      "path": [
+        "unique_inputs"
+      ],
+      "operation": "value",
+      "expected": 128,
+      "description": "Distinct native fixed model inputs"
+    },
+    {
+      "id": "C991",
+      "source": "results/E501/retention_validation.json",
+      "path": [
+        "source_cells"
+      ],
+      "operation": "value",
+      "expected": 256,
+      "description": "Separately retained dependent table cells"
+    },
+    {
+      "id": "C992",
+      "source": "results/E501/retention_validation.json",
+      "path": [
+        "complete_zero"
+      ],
+      "operation": "value",
+      "expected": 112,
+      "description": "Originally complete native zeros"
+    },
+    {
+      "id": "C993",
+      "source": "results/E501/retention_validation.json",
+      "path": [
+        "censored_zero"
+      ],
+      "operation": "value",
+      "expected": 16,
+      "description": "Original censored native zeros"
+    },
+    {
+      "id": "C994",
+      "source": "results/E505/retention_validation.json",
+      "path": [
+        "seeded_cases"
+      ],
+      "operation": "value",
+      "expected": 700,
+      "description": "Consistent native partial-key extensions"
+    },
+    {
+      "id": "C995",
+      "source": "results/E505/retention_validation.json",
+      "path": [
+        "complete_zero"
+      ],
+      "operation": "value",
+      "expected": 128,
+      "description": "Complete conditional native family zeros after seeded coverage"
+    },
+    {
+      "id": "C996",
+      "source": "results/E505/retention_validation.json",
+      "path": [
+        "former_censored_resolved"
+      ],
+      "operation": "value",
+      "expected": 16,
+      "description": "Earlier censored cases resolved without regrading E501"
+    },
+    {
+      "id": "C997",
+      "source": "results/E505/v1/independent_seeded_matrix_audit.json",
+      "path": [
+        "nodes_replayed"
+      ],
+      "operation": "value",
+      "expected": 1032672,
+      "description": "Exact independently replayed native seeded nodes"
+    },
+    {
+      "id": "C998",
+      "source": "results/E507/v1/independent_interval_regex_audit.json",
+      "path": [
+        "all_source_pixels_checked"
+      ],
+      "operation": "value",
+      "expected": 34723952,
+      "description": "Source-only pixel diagnostic audit"
+    },
+    {
+      "id": "C999",
+      "source": "results/E507/v1/case_0.json",
+      "path": [
+        "diagnostic",
+        "threshold_rows",
+        1,
+        "raw_longest_run",
+        "length"
+      ],
+      "operation": "value",
+      "expected": 4814,
+      "description": "Known-line raw longest dark run at128"
+    },
+    {
+      "id": "C1000",
+      "source": "results/E507/v1/case_0.json",
+      "path": [
+        "diagnostic",
+        "threshold_rows",
+        1,
+        "conditional_longest_run",
+        "length"
+      ],
+      "operation": "value",
+      "expected": 69,
+      "description": "Known-line conditional longest run at128, mask not certified background"
+    },
+    {
+      "id": "C1001",
+      "source": "results/E506/retention_validation.json",
+      "path": [
+        "manual_known_views"
+      ],
+      "operation": "value",
+      "expected": 1,
+      "description": "Fixed known-source primed whole-line view"
+    }
+  ],
+  "inherited_claims": 971,
+  "retrospective_known_outcomes": true,
+  "internal_unsubmitted_unpublished": true,
+  "maximum_phase_seconds": 300
+}

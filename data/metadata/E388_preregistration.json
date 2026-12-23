@@ -1,0 +1,186 @@
+{
+  "frozen_utc": "2026-10-09T02:15:28.929644+00:00",
+  "bindings": {
+    "experiments/E388_EXACT_TARGET_SEQUENCE_COUNT_PROTOCOL.md": "2c63d4383f5e59e084523522edaa52b2b96a56da7082f02eeb0fe13e76bfa839",
+    "tools/E388_target_sequence_count.py": "412dce98e8ade0902b24c791a378468655b436af30a79d2561479f854583934e",
+    "tests/test_E388_target_sequence_count.py": "1424824e4f135e240fc69ce48a52a5d734299147a9220500e84ee2ad402f6bb5",
+    "tools/run_E388_target_sequence_count.py": "c1fb629d4d10e47925763153b773dea1e5a53f6ea51adbd7b3c61df185db5d06",
+    "tools/verify_E388_target_sequence_count.py": "9c98791749794ff0fa780ca5e7fd720b03ae922d1f110678fb525f1b5d61811d",
+    "tools/register_E388_target_sequence_count.py": "6b4d40580407e19403acee6d2fb7cdd43283e9f30483066d880c91231774e178",
+    "tools/E386_sequence_graph.py": "6f67b809f9ad60a631b7f4550ce625bce027e7afd11290f2302198cf0bfcfea7",
+    "data/metadata/E386_preregistration.json": "227167285fd1174e3756f527d44152c850d260cb233a723d79c101db87f13ed9",
+    "results/E386/v1/all_cases.jsonl": "f8374145347b2cfdb73a3e2ee0943e878ffa35473377109efd4e6e93d0ea89c1",
+    "results/E386/v1/independent_validation.json": "140c63081289e10c20dc01bb270da86c9f49f8f735fd436fa47a4c3de903f2f1"
+  },
+  "queries": [
+    [],
+    [
+      "a"
+    ],
+    [
+      "b"
+    ],
+    [
+      "a",
+      "a"
+    ],
+    [
+      "a",
+      "b"
+    ],
+    [
+      "b",
+      "a"
+    ],
+    [
+      "b",
+      "b"
+    ],
+    [
+      "a",
+      "a",
+      "a"
+    ],
+    [
+      "a",
+      "a",
+      "b"
+    ],
+    [
+      "a",
+      "b",
+      "a"
+    ],
+    [
+      "a",
+      "b",
+      "b"
+    ],
+    [
+      "b",
+      "a",
+      "a"
+    ],
+    [
+      "b",
+      "a",
+      "b"
+    ],
+    [
+      "b",
+      "b",
+      "a"
+    ],
+    [
+      "b",
+      "b",
+      "b"
+    ],
+    [
+      "a",
+      "a",
+      "a",
+      "a"
+    ],
+    [
+      "a",
+      "a",
+      "a",
+      "b"
+    ],
+    [
+      "a",
+      "a",
+      "b",
+      "a"
+    ],
+    [
+      "a",
+      "a",
+      "b",
+      "b"
+    ],
+    [
+      "a",
+      "b",
+      "a",
+      "a"
+    ],
+    [
+      "a",
+      "b",
+      "a",
+      "b"
+    ],
+    [
+      "a",
+      "b",
+      "b",
+      "a"
+    ],
+    [
+      "a",
+      "b",
+      "b",
+      "b"
+    ],
+    [
+      "b",
+      "a",
+      "a",
+      "a"
+    ],
+    [
+      "b",
+      "a",
+      "a",
+      "b"
+    ],
+    [
+      "b",
+      "a",
+      "b",
+      "a"
+    ],
+    [
+      "b",
+      "a",
+      "b",
+      "b"
+    ],
+    [
+      "b",
+      "b",
+      "a",
+      "a"
+    ],
+    [
+      "b",
+      "b",
+      "a",
+      "b"
+    ],
+    [
+      "b",
+      "b",
+      "b",
+      "a"
+    ],
+    [
+      "b",
+      "b",
+      "b",
+      "b"
+    ]
+  ],
+  "graphs": 63145,
+  "counts": 1957495,
+  "fixtures": 10,
+  "seconds_cap": 300,
+  "artifact_bytes_cap": 52428800,
+  "no_image_native_or_decoder_input": true,
+  "predictions": [
+    "C1",
+    "C2"
+  ]
+}

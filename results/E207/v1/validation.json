@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "verifier_sha256": "392921ac9160b6b04961e3e44c8edd3b840840963b2d5c9a877aa2b5b373c076",
+  "fixture_tests": 15,
+  "exhaustive_paths": 2178,
+  "short_cases": 30,
+  "independent_score_function_gradient": true,
+  "maximum_enumeration_difference": 2.220446049250313e-15,
+  "finite_directions": 60,
+  "maximum_central_difference_error": 2.498001805406602e-10,
+  "long_cases": 3,
+  "maximum_float32_transfer_difference": 5.0323535560892196e-08,
+  "zero_weight_objective_and_gradients_exact": true,
+  "integration_cases": 4,
+  "shared_Torch_CTC_for_integration": true,
+  "prior_unique_hash_checks": 16619,
+  "seconds": 26.729874600001494
+}

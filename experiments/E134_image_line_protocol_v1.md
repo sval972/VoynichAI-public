@@ -1,0 +1,9 @@
+# E134: Fixed training-image line segmentation audit
+
+Use only original E124 f15v/f16r scans and E123 witness line records. Already exposed training/discovery images, exploratory ROI geometry from previously viewed overviews. Register three fixed rectangles before numerical analysis: f15v.1 [780,570,1930,720], f16r.1 [350,400,2380,570], f16r.10 [350,1140,1600,1280], half-open original pixel coordinates. Preserve exact PNG crops and hashes; review all three for neighboring-line and plant contamination without changing them.
+
+Implement image-specific science code with meaningful fixture tests: box bounds, coordinate mapping, deterministic foreground thresholding and interval extraction. Fixed global Otsu threshold, column active when at least2foreground pixels, candidate separators are interior inactive runs at least8/12/20pixels. No selecting a threshold to match transcription word counts. Preserve full profiles and all segmentation variants; components are ink supports, not letters or word ground truth.
+
+Primary readiness prediction: all three fixed crops isolate one text line without unrelated line/plant ink. Evaluate by primed manual review; preserve failures. Secondary descriptive endpoint: stability of segment count/geometry across the three gap cutoffs; compare against each witness's fixed certain/uncertain boundaries without forcing agreement or merging witnesses. No phonetics/botanical identification, validation/test image access, model fitting, downloads or threshold rescue. Training-only exploratory analysis; no independent confirmation claim.
+
+CPU only, expected under two minutes. Register protocol, sources, code and numerical parameters before running on actual image crops. Verify fixtures plus exact pixels/coordinates and all prior hashes. Report plainly, checkpoint and commit. Next: a separately registered polygon/word-level annotation or glyph-uncertainty control if rectangle isolation fails, not same-threshold tuning.

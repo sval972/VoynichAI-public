@@ -1,0 +1,14 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E280: historical wildcard candidate/resource census
+
+2026-10-05 prospective resource study after E278/E279. No historical fit or recovery evaluation. Use the existing five E278 training selections (100 occurrences per fold, 400 observed-string groups). Known marker surfaces come from the declared per-fold E267 fitting-page inventory, discarding expansion strings/counts; maximum consumption 8 is development-informed from the inspected inventories. Literal-copy identities and a closed canonical fitting-word lexicon remain known. No new source, protected/native text or held-page target preimages.
+
+Build the qualified finite-lexicon inverse once per fold; enumerate every compatible original for every selected raw training group. Save exact sorted candidate lists, visited-state counts, lexical probability masses from count-plus-one-half normalized over that fold's complete lexicon, node counts and timings. Candidates may differ from E278's supplied-expansion/open-source candidates; do not mislabel that as a recovery comparison. No annotated expansion path or occurrence canonical answer is used in inverse eligibility. No unpaired fit receives raw/expanded pairs. The source lexicon still contains aggregate editorial information.
+
+Caps per observation: 150,000 visited inverse states and 100,000 candidate words. If a cap occurs, preserve a RESOURCE_LIMIT row and no complete-census claim; never replace with zero support. Total phase cap 10 minutes; checkpoint after each observation and fold. Preserve EMPTY_SUPPORT as a distinct completed result. No convenient dropping, re-selection, bound/mark inventory tuning or rereading targets.
+
+Register predictions: (1) all 400 groups complete without resource limits under the fixed caps; (2) all selected training observations have at least one lexicon original compatible with the wildcard channel; (3) maximum positive candidates per observation ≤10,000 and total candidate bindings ≤500,000, for a predeclared manageable implementation budget. This is an operational gate, not evidence of correct expansions or native decipherment. A failure guides a new separately registered architecture, not a relaxed post-hoc threshold.
+
+Independent audit reconstructs all selected raw groups, source lexicons and marker-only inventories. Verify every candidate's support through an independent wildcard/literal segmentation Boolean recurrence; verify candidate completeness using independent finite-lexicon scanning with anchor-aware memoization, not the producer trie. If this is costly, freeze a justified scientific audit phase before run, never call spot checks complete. Confirm normalized lexical priors and declared limits/timings from retained manifests. Report CPU/time/memory/candidate sizes and recommend a later historical fit budget only after this census.
+

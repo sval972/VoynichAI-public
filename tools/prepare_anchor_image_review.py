@@ -1,0 +1,12 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+OUT=Path('results/E124/v1')
+rows=[dict(target='BAX_POROR',crop='POROR',visual='Initial tall compound sign followed by two alternating rounded/hooked pairs; broad shape compatible with preserved poror.',reading_confidence='Broad compatibility, not certified stroke segmentation'),dict(target='BAX_TOROR',crop='TOROR',visual='Different initial tall compound sign followed by two alternating rounded/hooked pairs; broad shape compatible with preserved toror.',reading_confidence='Broad compatibility, not certified stroke segmentation'),dict(target='BAX_OROM',crop='OROM',visual='Rightmost word in first line: two rounded signs with a hooked sign between, and a visibly different terminal looped/downward sign. Region also retains previous word and next-line context.',reading_confidence='Broad compatibility with orom; no equivalence of terminal sign to r asserted')]
+dump(OUT/'visual_review.json',dict(created_utc=datetime.now(timezone.utc).isoformat(),whole_pages_reviewed=['f15v','f16r'],crops_reviewed=['POROR','OROM','TOROR'],observations=rows,primed=True,independent_palaeography=False,botanical_assessment_performed=False,incidental_pixels='f16r left gutter includes narrow fragments of facing f15v, also training and already selected; f15v gutter/edge fragments not assigned/transcribed or analyzed. No historically pristine pixel claim.'))
+dump(Path('data/metadata/E124_visual_exposure.json'),dict(created_utc=datetime.now(timezone.utc).isoformat(),selected_pages=['f15v','f16r'],all_selected_training=True,whole_pages_viewed=2,target_crops_viewed=3,source='Yale University Library primary digital photographs',public_discovery_not_pristine_confirmation=True,main_holdout_used=False,botanical_identity_assessed=False,incidental_exposure=load(OUT/'visual_review.json')['incidental_pixels']))
+dump(OUT/'decision.json',dict(created_utc=datetime.now(timezone.utc).isoformat(),prediction_pass=True,fixed_target_regions_localized=3,broad_glyph_compatibility=True,complete_diplomatic_reading_certified=False,independent_palaeography=False,botanical_identification=False,final_r_m_equivalence=False,phonetic_mapping=False,main_holdout_used=False))
+print('Three target regions localized; priming and interpretation limits retained.')
+

@@ -1,0 +1,55 @@
+{
+  "frozen_utc": "2026-10-14T16:30:14.004234+00:00",
+  "before_connected_selection_or_inference": true,
+  "bindings": {
+    "experiments/E576_CONNECTED_KNOWN_TRAIN_PROTOCOL.md": "e94788f5716a5f81b15ad53b3c71cbb10bd0a6f81bd072464519b9f89c36265d",
+    "tools/E576_connected_known_builder.py": "4b3fd31062d4bc5f913db625c6ecf73b0d3e1404569deca4c80551183bd99315",
+    "tests/test_connected_known_builder.py": "d8dc8ed28c0a260a605831d78d0dbf4bc46bee2b919bf81c454dc3a2e85d9fde",
+    "tools/E576_clone_registered_pipeline.py": "c9f14a895612c11d3f74171406fc2447a7250dd2afc10a46f6c8a55f778d08e5",
+    "tools/register_E576_known.py": "6db02dffe528d9684e2cb43cc89ed2dfda85afecabf91374356417c3ae3de065",
+    "tools/prepare_E576_known.py": "c8528cccc09c42d674f074ccc4e85378c1f0ff692dbdb29928032d04bf40aadf",
+    "tools/run_E576_known.py": "435a0e1a31b6241e94449035d423bdc5599ad65d108399f4b175a36c0200aa9b",
+    "tools/freeze_E576_known.py": "2301ecdc27cdaa52982b29cdaccbe134f9ad5cec927d3aba93f36dfa8c38a534",
+    "tools/verify_E576_known.py": "fffb719e8252f124fe22e899a503098cd8b0ba4ba1851ca16b0aa66cb8337c3b",
+    "data/metadata/E576_pipeline_reuse.json": "19ce0247dea58f2e2ec8975637cf62ad98a9d0e4e35d5ac328bb6eb78252c134",
+    "tools/run_E574_known.py": "6e8659a986632cf1b3d9ff2b2a27139c9eafd1229befbe7e4e210ae8961b653d",
+    "tools/freeze_E574_known.py": "cdcaa946e6a424225c7b6d7eee46996bb2e226d5575f344216f72df53da95e6b",
+    "tools/verify_E574_known.py": "d434074a8c9c3b8a5b6feb7a0ef797e0985e19aecfd5a7bf660ca45997f344fb",
+    "tools/E574_independent_word_relations.py": "9db34ccdf21982eb3344caef6b0fa0e48a718efbd2093eac309665dadde24b29",
+    "src/statistics/partial_inverse_code_families.py": "ad01798dfa109dcdb220486a38610cb205ab2c2e85d66c86dad3f4e567431baf",
+    "src/statistics/partial_family_reading_queries.py": "fd9868e0cf8f9465a5739572d2463c4a67f007d7ac82ff63b7b4fe652a052dee",
+    "src/statistics/finite_cylinder_cover.py": "92e407f00071fad1cd34946c234441151b6b6e6562eb0e8abf58fbb49121b840",
+    "src/statistics/unit_expansion_crib.py": "5ed92b398521234378c3c1860e5bd8cf5eb9c986097c748b25a3314dc39123a4",
+    "src/statistics/codeword_decodability.py": "4bdc9d6abfb10153d6bb2b241a83a68370cf964e8a417a9df3b3095d428ddd6a",
+    "src/statistics/lexical_unit_automorphisms.py": "61c67ebfb001282866c7453bf249908471df6f42106fd9cc6ff0d5e9dd54c423",
+    "tools/E468_unit_views.py": "0fa06a1b33fa8d98f784d09df1bc111692d829a9931395379e8a6f40a16c9913",
+    "results/E498/v1/case_0.json": "ae18523be6957649baed4da86a07157c400314c389abad9191253d835bfbea0f",
+    "results/E574/v1/audit_truth.json": "8ebe24d72cfeb99c26453bba5ca4fa27e5d376767ece94b2b30a4c7da51f2df9",
+    "results/E574/v1/oracle_qualification.json": "a3aed85eb3956edf3e4cdbb1d7c0770bfd0818530b6a91f71f891f9bdbceba1b",
+    "results/E574/retention_validation.json": "53035e4df0126ff238c52bc477b171e4c4a3a66d501d4e3bc2afb3618b96ceda",
+    "results/E575/retention_validation.json": "7aad90b32c86b9ec8c199e9465f01c17f154146431d28ba6bd0c0102bb70d80d",
+    "logs/E576_development/fixture_correction_note.md": "d10347feb22803e93acd82698f6a16e2d02d2bca3648c92d836d9d35c040922e",
+    "logs/E576_development/invalid_eight_character_fixture.stderr.txt": "fe568bda5426b0c5e9710fe8fa0eff3c74c3d460001a409734c3c5bf38d0aa3b",
+    "logs/E576_development/test_connected_known_builder_pre_key_fixture_correction.py.txt": "6688b2aba5735ef9d9e754fa3b35d805af2290e9b7c91fde384b02400ae58efa"
+  },
+  "max_seconds": 180,
+  "family_bounds": {
+    "max_states": 10000,
+    "max_families": 256,
+    "max_local_calls": 100000,
+    "max_local_nodes": 10000,
+    "max_local_solutions": 256
+  },
+  "query_bounds": {
+    "max_local_nodes": 10000,
+    "max_local_solutions": 256,
+    "max_family_calls": 256
+  },
+  "oracle_bounds": {
+    "max_states": 100000,
+    "max_attempts": 1000000
+  },
+  "fixed_inventory_slots": 8,
+  "domain_size": 254,
+  "no_native_or_protected_text": true
+}

@@ -1,0 +1,42 @@
+{
+  "utc": "2026-10-15T16:05:58.385397+00:00",
+  "before_length_histograms_or_matching_implementation": true,
+  "bindings": {
+    "experiments/E655_TRAIN_LENGTH_CAPACITY_MATCHING_PROTOCOL.md": "78e0d5f3a2fbf3193f2a31217781dd139b37aa7ebbbd6b049cc2741fcbc79efd",
+    "tools/register_E655_length_capacity.py": "9c54f8c6f2aea40f94e1c83b00ddba43cd2a9f8ee83bf31f6c924dcf9eacb082",
+    "results/E596/report_artifact_manifest.json": "342145b7ed100510fd402710bff42c1516bd46bfb1bca3ec56cefcec1d25fea9",
+    "results/E596/v1/types_by_witness.json": "2af6d9c08d71850dfd8f20c51e138cadabf931f8fd24a65ca6d053039a64fa4f",
+    "results/E596/v1/selected_token_references.jsonl.gz": "132f132e42bc7ef8bb9d61dc392704049d4a35471c929b2450bb28c400040e9f",
+    "results/E596/v1/locus_membership.json": "4f78053f2c1b2f751ff7d60e368c513198f1005848831ad84f16d2b1e6a18d73",
+    "results/E596/v1/capacity_matrix.json": "b9aa6e720615eacde324507c37189a17d2605022ce41e96948d2d738c7161eb0",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "results/E377/v1/fitting_vocabularies.json": "482241048ddb9cc904cfa1c4c16dc225d1aa1204a33c592b6ea716a15674e8c2",
+    "results/E653/report_artifact_manifest.json": "9be810e035514a2f255d080aa5f6c1ebc84eb747e83044b239aa3ac5be0d12b5",
+    "results/E653/v1/SOURCE/full_development_vocabulary.jsonl.gz": "88409e2860b9034acd73c9d94d5ff78cfbf475d7403d5083819a1bccd71ec1d9",
+    "results/E653/v1/SOURCE/systematic10000_vocabulary.jsonl.gz": "4c2ba0fa8e706b3b568389f2b67c2883eda7b341d57a3e7fb10b7fd09143c4b3",
+    "data/metadata/E651_external_work_role.json": "86aed3f8d23d1b1b978808ddb133a0d5933f71c16dc6e5a49fee578722ad807e"
+  },
+  "witnesses": [
+    "ZL|strict-v1",
+    "IT|strict-v1"
+  ],
+  "vocabularies": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED",
+    "MED_AR_LETTERS_FULL_V1",
+    "MED_AR_LETTERS_SYSTEMATIC10000_V1"
+  ],
+  "max_lengths": [
+    1,
+    2,
+    4
+  ],
+  "questions": 36,
+  "qualification_questions": 3675,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 134217728,
+  "stop_marker": "cache/E655_STOP_AFTER_CURRENT_QUESTION",
+  "no_key_search_or_protected_exposure": true
+}

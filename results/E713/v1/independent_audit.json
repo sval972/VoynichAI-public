@@ -1,0 +1,13 @@
+{
+  "all_complete": true,
+  "fixtures": 14,
+  "mode_cells": 16,
+  "replicates_replayed": 16384,
+  "boundary_events_rebuilt": 113324032,
+  "max_information_error": 1.198151820813731e-14,
+  "all_expected_tables_exact": true,
+  "all_seed_order_hashes_match": true,
+  "no_protected_text_opened": true,
+  "seconds": 245.63930699997582,
+  "no_language_meaning_or_key_claim": true
+}

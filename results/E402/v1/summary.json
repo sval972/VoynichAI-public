@@ -1,0 +1,35 @@
+{
+  "status": "complete_pending_independent_validation",
+  "initial": {
+    "nominal_lines": 32,
+    "ready_lines": 31,
+    "target_codepoints": 4337,
+    "edit_errors": 4332,
+    "CER": 0.9988471293520867,
+    "exact_lines": 0,
+    "first4_mean_CTC_loss": 7.660297155380249
+  },
+  "endpoint": {
+    "nominal_lines": 32,
+    "ready_lines": 31,
+    "target_codepoints": 4337,
+    "edit_errors": 4337,
+    "CER": 1.0,
+    "exact_lines": 0,
+    "first4_mean_CTC_loss": 3.216672718524933
+  },
+  "parameter_count": 79924,
+  "alphabet_nonblank": 51,
+  "updates": 16,
+  "CPU_only": true,
+  "predictions": {
+    "S1": "FAIL",
+    "S2": "PASS",
+    "S3": "PASS",
+    "S4": "PASS"
+  },
+  "training_only_no_generalization_claim": true,
+  "protected_research_values_uninspected": true,
+  "source_codec_boundary_documented": true,
+  "seconds": 27.870158699981403
+}

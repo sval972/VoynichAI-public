@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "source_members": 66,
+  "metadata_status": "DOCUMENTED",
+  "predictions": {
+    "D1": "PASS",
+    "D2": "PENDING_STATIC_SYNTHESIS",
+    "D3": "DOCUMENTED",
+    "D4": "PASS"
+  },
+  "no_runtime_certification": true
+}

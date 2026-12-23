@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "report_sha256": "30ac605dd1d0ff337bd3d1a73a6e3469f99076ced405da535ebe8b7f7aaa9e22",
+  "writer_sha256": "259d274daaacf379a3f811c945b05a07acd54070e97618040b8083d7700f4e77",
+  "numeric_facts": {
+    "gates": {
+      "all_zero_exact": true,
+      "all_truth_retained": true,
+      "matching_three_percent_each": true,
+      "matching_no_worse_bigram_each": false,
+      "matching_better_other_each": true,
+      "one_exact_loss_each": true
+    },
+    "joint_full_cipher_gate": false,
+    "messages": 16,
+    "cases": 32,
+    "outputs": 64,
+    "strata": 16,
+    "known_key": true,
+    "ambiguous_components_retained": true,
+    "same_E216_encodings": true,
+    "adaptive_prior_exposed_FIT": true,
+    "no_native_or_translation_claim": true,
+    "seconds": 320.90081149999605
+  },
+  "plain_language": true,
+  "known_key_and_audit_limits_retained": true
+}

@@ -1,0 +1,32 @@
+{
+  "bindings": {
+    "data/metadata/E1358_exposure_and_closure.json": "188b82a0b3822f6420534a2665a365a1b43283b837b952b746904fc858c3c589",
+    "experiments/E1359_EXTENT_SCORE_PROTOCOL.md": "79a27c878c49b7f2563411898c2c26c5c0aa0c64dd0b4be22d57f8d38741ffc6",
+    "results/E1128/production_output_freeze.json": "f41baaea53cbe90d31dc1577822d0377dc308b65126f3ace3e8e60e0c740ef75",
+    "src/statistics/budget_evaluation.py": "5eaddf2bf2873c22fb54b55e166391537019a6b9cc7b451d0c07b5c2385a2670",
+    "src/statistics/latent_line_budgets.py": "7252703a88e753684ffc6f6bd5f8ce89227c3318f6074ab6020310f606d9bd40",
+    "tools/E1358.py": "fe28631245f6ceeae008fff90daf226082e584adc41b0107d452c730238e9222",
+    "tools/E1359.py": "342f94f04039fb86140a491b94f431e9a61df161855c6c72cb454d3463d9874a"
+  },
+  "lane": "adaptive derived TRAIN score attribution",
+  "passes_per_phase": 13,
+  "protected_access": false,
+  "sources": {
+    "results/E1128/v1/IT_EVA/fit_fold0.json": "85d1b04d2235249651392d80a72a5f16096a634d0cd8f7edbb23efe3247144ff",
+    "results/E1128/v1/IT_EVA/fit_fold1.json": "3a7df6ec9bfc5e76457992475100ad143095abadac99297a9f3b896861b0c2e6",
+    "results/E1128/v1/IT_EVA/fit_fold2.json": "8d5a7677bf3be10756c6af5e598cfa00d51ef3056b63dd6f22a46cadd67ab96d",
+    "results/E1128/v1/IT_EVA/fit_fold3.json": "d3d3a11795cb1dccc421d184fa4fdf49d64ea82c016c96aeb566b0e3cac17202",
+    "results/E1128/v1/IT_EVA/fit_fold4.json": "b2601967de7f4cadb1805534310821ddc0f3f81c2f9af6e0b011aa3093b8b53f",
+    "results/E1128/v1/IT_EVA/summary.json": "8f84ab450e5f7f7653204f5e679d0d0679ed308cb93bfabeecb40c40e0896cc4",
+    "results/E1128/v1/ZL_EVA/fit_fold0.json": "5ae10ad3fde02bba683070c601364e07ec5b06d3dcf6afa540fcd55fe6db40c1",
+    "results/E1128/v1/ZL_EVA/fit_fold1.json": "fb41a21ad62bf8f31826799ff6f0f2a2a0f241aa4d27c4b2e76e3ad5b02fd68d",
+    "results/E1128/v1/ZL_EVA/fit_fold2.json": "6ce35c0c978cb1709aac8e0a260078a50b527f97eb4ff126b22c5b2779427987",
+    "results/E1128/v1/ZL_EVA/fit_fold3.json": "f4b35b2f47fa1ffce961ed8de1357221876bcf786186c0bf00646592b6b1b604",
+    "results/E1128/v1/ZL_EVA/fit_fold4.json": "eabbb1e24416752107b29db104db123e4f812dea18b1feed6097da88ba92890d",
+    "results/E1128/v1/ZL_EVA/summary.json": "9eb17bafc53995d398cbdac69b248bd2d99e65334895ef46064d7c959975e18e",
+    "results/E1358/auditor.json.gz": "03cce3c8d1374fbb2ee557aa071ad554c347a0b45197edce1a67e3e26598d746",
+    "results/E1358/producer.json.gz": "3381fa8f3831e9c1473c99b7b9dedaa4757f9cad2d2fc9bbc19abd87f2ae9b73"
+  },
+  "study": "E1359",
+  "wall_seconds_per_phase": 60
+}

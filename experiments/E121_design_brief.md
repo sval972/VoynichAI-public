@@ -1,0 +1,5 @@
+# E121: Bounded Arabic primary scan concordance
+
+E120's digital Ibn al-Baytar tree entry is a provisional independent historical lead. Register a fixed12-page inspection: PDFpages113..123 inclusive, plus174 colophon, in the unchanged174-page Wiki scan. Page117 is already exposed; mark it as revisit. No downloads/searches needed. Compare literal عرعر headword, named attributions, tree/fruit description and ambiguous Greek transliteration to the digital p164 derivative. Preserve exact page coordinates/crops and uncertain readings; do not equate edition page numbers or correct a source silently.
+
+Predict the target entry occurs within the fixed inspected range; if not, retain failure and stop source-page expansion. Check identity/date evidence only if explicit in the fixed pages; no inferred print date. This verifies transmitted print spelling, not original medieval manuscript glyphs or taxonomy. No reserved Canonbook2/native source, plant classification, sound mapping or new decoder. Separately justify further semantic evidence if concordance succeeds.

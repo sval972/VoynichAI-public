@@ -1,0 +1,55 @@
+{
+  "frozen_utc": "2026-10-02T02:17:21.205869+00:00",
+  "protocol": "experiments/E115_arabic_views_protocol_v1.md",
+  "sha256": "93418f53a4a42ef29e1d060b475bc1774f4aab8715fa34c6246e88ea4c531191",
+  "inputs": {
+    "results/E114/report_artifact_manifest.json": "a799a129822809cc2c460a5da8f5e59b3be23e287684fea03600fabdb438e635",
+    "results/E112/v1/nodes.jsonl.gz": "c3e72913b9ceb924f5303966ba27e911e0ad69fcdd6f801b8772fa66521ab9e2",
+    "results/E113/v1/paragraphs.jsonl.gz": "dcd6b6acd7c61810742f42d9806500b36f425a8ffe4a57dd9d205e3d4cbf62c0",
+    "data/raw/E111_sources/canon_current.xml": "4b28ffd17a2612dc557d7f53bb7e217b4e6d218ab300df54dca01acad53970bc"
+  },
+  "source": "Canon0.4.0 only",
+  "books": [
+    {
+      "path": "/TEI[1]/text[1]/body[1]/div[3]",
+      "role": "FIT",
+      "hash": "31b9f54a025849281aaeb1b6222ad49e7abea32b471255c6dbbc17a6d280964f"
+    },
+    {
+      "path": "/TEI[1]/text[1]/body[1]/div[1]",
+      "role": "FIT",
+      "hash": "57e7843a3a7a3bce649fe0d9b816a33eca9f72a1297a5253a5eeec8d6af57b67"
+    },
+    {
+      "path": "/TEI[1]/text[1]/body[1]/div[4]",
+      "role": "FIT",
+      "hash": "6a52a55fd15994176129fc862fde2aef638bbccba97b251104da12375e033d4a"
+    },
+    {
+      "path": "/TEI[1]/text[1]/body[1]/div[5]",
+      "role": "CALIBRATION",
+      "hash": "77d574f0d6f5d2369d913bbf733dee99d5877f5ad8b24ac63a218cfed306f64b"
+    },
+    {
+      "path": "/TEI[1]/text[1]/body[1]/div[2]",
+      "role": "EVALUATION",
+      "hash": "b633e2e01feb35dd51b2a0a28630ab1d8ebd907ad867246e270b4de740db9e0e"
+    }
+  ],
+  "letters": "ءآأؤإئابتثجحخدذرزسشصضطظعغفقكلمنهويىةٱ",
+  "removed_marks": [
+    "ً",
+    "ٌ",
+    "ٍ",
+    "َ",
+    "ُ",
+    "ِ",
+    "ّ",
+    "ْ",
+    "ٰ"
+  ],
+  "unicode_version": "15.1.0",
+  "prior_unique_hash_checks": 6911,
+  "main_holdout_used": false,
+  "exposure": "Prior global structural counts and public examples only; lexical preparation restricted to FIT."
+}

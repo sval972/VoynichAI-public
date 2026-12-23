@@ -1,0 +1,12 @@
+from pathlib import Path
+import sys,ast
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+names=['E886_io.py','run_E886.py','run_E886_final.py','issue_E886_launch_permit.py','prepare_E886_reading.py','record_E886_reading.py','E886_verify.py']
+for old in names:
+ new=old.replace('E886','E894');s=(R/'tools'/old).read_text(encoding='utf8').replace('E886','E894')
+ if new=='E894_io.py':
+  s=s.replace(" from tools.E885_io import preserve_E884\n preserve_E884()", " for p,h in r['artifact_bindings'].items():assert sha(p)==h,p\n assert sha(r['original_configuration_path'])==r['original_configuration_SHA256'] and sha(r['original_checker_path'])==r['original_checker_SHA256']\n b=r['BPE_asset'];assert identity(Path(b['path']),2**21)=={k:b[k] for k in ['bytes','SHA256']}\n from tools.E888_io import preserve\n preserve()")
+ if new=='E894_verify.py':
+  start=s.index(" projection=p['projection'];");end=s.index('\n return dict',start);s=s[:start]+" projection=p['projection'];g['named_original_refusal_and_trace_restoration']=projection is not None and len(projection['roles'])==2 and all(r['validator_returned_valid']is False and r['state_valid']is True and r['accepted_F64_returned']is False and r['trace_restored']is True and 1<=len(r['markers'])<=reg['trace_event_cap'] for r in projection['roles'])\n g['original_validator_and_no_execution']=p['original_validator_unmodified']is q['original_validator_unmodified']is True and p['no_target_import_model_or_pixel_decode']is q['no_target_import_model_or_pixel_decode']is True"+s[end:];s=s.replace("p['no_network_requests_target_imports_or_API_queries'] and q['no_network_requests_target_imports_or_API_queries']","p['no_network_target_imports_native_API_or_model'] and q['no_network_target_imports_native_API_or_model']");s=s.replace('RETAINED_REDIRECT_REFUSAL_DIAGNOSIS_AGREES','RETAINED_VALIDATOR_FAILURE_MARKERS_AGREE').replace('RETAINED_METADATA_ONLY_NO_HOST_OR_ACQUISITION_ADMISSION','NO_RECOGNITION_SCORE_OR_DECISION_DISCLOSURE').replace('NO_WEIGHTS_DESERIALIZATION_MODEL_CONTROL_NATIVE_OR_HOLDOUT_USE','NO_MODEL_NATIVE_OR_TRANSLATION_ADMISSION').replace('prediction_independent_named_refusal_agrees=positive',"prediction_independent_failure_markers_agree=positive,prediction_missing_BOS_is_first_failure=None if not evaluation or evaluation['projection']is None else evaluation['projection']['prediction_missing_BOS_is_first_failure']")
+ ast.parse(s);(R/'tools'/new).open('x',encoding='utf8').write(s)
+print('E894 bounded retained-validator support prepared without actual tracing')

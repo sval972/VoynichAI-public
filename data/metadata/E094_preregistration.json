@@ -1,0 +1,22 @@
+{
+  "experiment": "E094",
+  "frozen_utc": "2026-09-28T04:16:12.403611+00:00",
+  "protocol": "experiments/E094_final_support_protocol_v1.md",
+  "sha256": "9b08e545bc93db971778de8754bd1211b6c2780d62b8a8b0f145de53b59b9322",
+  "inputs": {
+    "results/E093/report_artifact_manifest.json": "cdb01695775c8e059cfec4a8e4542b4c2571ec3f0b40cd8fb47d864f46952346",
+    "results/E084/report_artifact_manifest.json": "7753bf3183da7b8858341b476ff36c7f81dc4566bf4267a664db8816880709ad",
+    "results/E084/v2/summary.json": "7a0fa432b9065bd37183a23320aa615601b1bb3b2f099ae4b540a90603393568",
+    "results/E030/v1/records.jsonl.gz": "86c6cbeca207fd871df53616d71aaee67795246e82f48d48181a761b302764f0",
+    "results/E030/v1/memberships.json": "46bdd081fd23cf2da49cac97453ccf6733d4deef817e2f6531dc5b91e722519b",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "src/corpus/atomic_units.py": "cff42d936f74730dfb0bf36a1d5d42741e26cb0069d1bc7247a04c52dc626a79",
+    "data/raw/E008_sources/STA-Eva_def.bit": "7f37853510144fb3e2dc3ee9458d634f41e6d95bc1fbf1c4b8f479a53a021f81",
+    "data/raw/E008_sources/STA-EvaT_def.bit": "c8ff6e19b0273ceaa2f5a8a82584dc3bc9eec08f004864836988969601f9c96c",
+    "results/E078/v1/fitting_HE_FINAL.jsonl.gz": "accb2458b362de73034a5e0d729d4725ab83b746f84372a764f1cdbd661b7412",
+    "results/E087/v1/HE/paragraph_spans.jsonl.gz": "f53599431c525d1b5e5d38f4106be0d71eee57e6e8338cfac4ec6893e3c640c5",
+    "results/E087/v1/frozen.json": "ff9eb3fab9ebb7aa7a688cec5226d7eee83f342465f916f1d23b7ad46180398e"
+  },
+  "prior_unique_hashes": 5048,
+  "main_holdout_used": false
+}

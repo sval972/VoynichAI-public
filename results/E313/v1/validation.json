@@ -1,0 +1,75 @@
+{
+  "status": "pass",
+  "predictions": {
+    "all_four_historical_word_searches_complete": false,
+    "both_longer_queries_complete": false,
+    "all_complete_partial_certificates_and_E311_comparisons_valid": true,
+    "source_preserved_and_all_limits_honest": true,
+    "operational_900seconds_peak1GiB": true
+  },
+  "joint_resource_pass": false,
+  "cases": 4,
+  "complete": 1,
+  "limited": 3,
+  "case_statuses": [
+    "COMPLETE",
+    "EXPANSION_LIMIT",
+    "EXPANSION_LIMIT",
+    "EXPANSION_LIMIT"
+  ],
+  "certificates": [
+    {
+      "index": 0,
+      "status": "COMPLETE",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 1,
+        "scored_path_checks": 1,
+        "prefix_bound_checks": 0,
+        "complete": true
+      }
+    },
+    {
+      "index": 1,
+      "status": "EXPANSION_LIMIT",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 503,
+        "scored_path_checks": 503,
+        "prefix_bound_checks": 65001,
+        "complete": false
+      }
+    },
+    {
+      "index": 2,
+      "status": "EXPANSION_LIMIT",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 512,
+        "scored_path_checks": 1005,
+        "prefix_bound_checks": 65001,
+        "complete": false
+      }
+    },
+    {
+      "index": 3,
+      "status": "EXPANSION_LIMIT",
+      "certificate": {
+        "exact_original_terms": 0,
+        "labelled_paths": 0,
+        "scored_word_checks": 544,
+        "scored_path_checks": 1,
+        "prefix_bound_checks": 65001,
+        "complete": false
+      }
+    }
+  ],
+  "independent_no_search_max_or_source_producer_import": true,
+  "no_evidence_posterior_or_native_claim": true,
+  "numerical_seconds": 52.439714399995864,
+  "prior_unique_hash_checks": 35132,
+  "total_seconds": 92.65074019999884
+}

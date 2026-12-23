@@ -1,0 +1,26 @@
+{
+  "experiment": "E217",
+  "frozen_utc": "2026-10-04T11:09:46.798179+00:00",
+  "protocol": "experiments/E217_exact_bigram_key_kernel_protocol_v1.md",
+  "sha256": "18c59ebc61f96a718bc1dd981fae4f54dbdad473c752cd54666be96f377b5ce9",
+  "code": {
+    "src/statistics/exact_bigram_key.py": "91350d01982acdf8b31502f7bd64fb5df7e20f916ddf81ed54d76a648da3b572",
+    "tests/test_exact_bigram_key.py": "56e5565c7d10829e5cb374c5455170f3ba490d58806b6aa2102a8c960adca438",
+    "tools/run_E217_exact_bigram_key.py": "44306b1dfa4ec59564290e1b895036b8d36a924c1e20e4cb9963784776cb3515",
+    "tools/verify_E217_exact_bigram_key.py": "f2fc0c5ac7b524c52061bf8806420e898cf85875f23de7da538314103940fb26",
+    "tools/register_E217_exact_bigram_key.py": "09343b812ee7bd86c0897a7c30b2c2bd37109f100075809efe720f19343dc634"
+  },
+  "inputs": {
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "results/E215/report_artifact_manifest.json": "1a6aa71260d7138d52b4a910194b28b18f496f3e8755ced8874adadbd56859ba",
+    "experiments/E065_key_swap_protocol_v1.md": "5cb57eba2a9e5074413705e971c18d5d39a1d6f35e649f4528314633e7655dbf",
+    "experiments/E070_attack_kernel_protocol_v1.md": "b3cb51da7bab86145c66f021ec3283802fb5dd4998af865621bf1200c5b8cd01"
+  },
+  "before_generated_key_score_outcomes": true,
+  "fixtures": 14,
+  "small_ratios": 4932,
+  "large_ratios": 24288,
+  "searches": 1644,
+  "no_source_native_or_E216_outcome": true,
+  "prior_unique_hash_checks": 17547
+}

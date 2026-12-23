@@ -1,0 +1,13 @@
+# E461 — Local image agreement around all 19 existing outlines
+
+Registered after E460 source-free local qualification, before native local values. TRAIN f85_f86 only, reused E438 traces/E456working grayscale images/support/E458three frozen poses. No class/attribute/token strings, native protected values, source replacement, new model/fit/pose/mask/threshold selection or manual views. Original E456 keypoint refusal remains immutable; candidate is tested with separate pixel evidence.
+
+Take every E438mapped record, ordered by integerID, preserving source-index. Use its unchanged raw source envelope, expanded39raw-reference edge pixels each side, then multiply edge coordinates by source working/original width/height ratios and outward round. Preserve raw, fractional, unclipped/clipped rectangles. A clipped/empty region remains UNKNOWN and is not silently shrunk. No selection by class, apparent shape, fit, scan quality or prior success. Freeze every box/ID/source and exact code before values.
+
+Run E460 local selector on each permitted box: whole32-square patches on global16grid, >=512source eligible pixels, all cell parities. Candidate/wrong_shift64/nominal_published unchanged from E458. Retain every patch/undefined record, including contexts with zero or one patch. Gates unchanged:>=2patches,>=90%defined both principal poses, candidate median>=0.60, median paired difference>=0.30. SparseUNKNOWN; other failureREFUSE. Secondary candidate-minus-nominal paired median>=0.10 supports local nominal mismatch; no probability/p-value/independent-patch claim. Overlapping contexts may reuse the same pixels.
+
+Predictions: P1 exact ID/box/source/pose/selection/sampling/audit agreement and17fixtures pass; P2>=15of19contexts support principal local agreement; P3sameID1supports local agreement; P4>=15of19contexts support secondary nominal gap. These are prospective expectations, never adjusted after values. Retain the denominator19 even for sparse/clipped/undefined. No original-unit labels follow from a pass.
+
+Record counts/distinct positions of old E456fit/check pairs and old E458odd-cell patch centers inside each raw expanded context, without widening/refit. This is descriptive TRAIN source reuse, not spatially held-out native confirmation. Author processing/version and exact ink boundary remain UNKNOWN. Shared global pose and source group make these19dependent cases, not19independent manuscripts.
+
+Bind completed outputs before separate scalar numerical/selection and rational box audits. CPU maximum300seconds, fewMB, physical storage guard. No long GPU/cloud run or external source request. If controls/predictions fail, preserve negative results and reassess physical/source adequacy before shape/name hypotheses.

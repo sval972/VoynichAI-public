@@ -1,0 +1,25 @@
+{
+  "experiment": "E211",
+  "frozen_utc": "2026-10-04T09:55:56.930897+00:00",
+  "protocol": "experiments/E211_context_graph_protocol_v1.md",
+  "sha256": "0c9e138ece415be28f00e547984ad8fad50bf2e4e632ce92a4b82a1edc7f4a70",
+  "code": {
+    "src/statistics/context_reading_graph.py": "5c6e2739a301eb26420a54ed8c2921f86f49e1cb8565614c1c2b0278adcfbb02",
+    "tests/test_context_reading_graph.py": "2efd89575ea069d4827a70c3067f32beb18e83f767a9ec2d67382e269bdb8ef2",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44",
+    "tools/verify_E211_context_graph.py": "b90675656f6cd38d2328b50c9c6c2a70f190447d938b47f3e9f1b369221f530e",
+    "tools/register_E211_context_graph.py": "7da55ff691c268ebf3a7b9a706f50f56626ae3d40e07258fef4365bd6f2b4597"
+  },
+  "inputs": {
+    "src/statistics/reading_graph.py": "9112bdbdcfa90056393215fe88e5850cf021b20b9c6a4999b04da19fa9ac2e1f",
+    "results/E204/report_artifact_manifest.json": "cbe636a3f4206dc217013026187f38abb96e3f0ee60808edac61f6a8aac92699",
+    "results/LR010/report_artifact_manifest.json": "2d92d6509ccf1eec745cbdb5464c2c1df011baab2babf4ef597ff4832cc29cdb",
+    "results/LR010/v1/validation.json": "08ebcc100a9fdf794c99f63d5e51881105505113391174b22b99c4a282b46bda"
+  },
+  "before_generated_grid": true,
+  "fixture_tests": 26,
+  "grid_cases": 969,
+  "long_cases": 2,
+  "no_native_corpus_CAL_FINAL_or_published_examples": true,
+  "prior_unique_hash_checks": 16739
+}

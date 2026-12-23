@@ -1,0 +1,21 @@
+{
+  "status": "pass",
+  "all_graph_nodes": 7851,
+  "all_incidence_entries": 25068,
+  "final_predictions": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "PASS"
+  },
+  "seconds": 0.9681793000199832,
+  "frozen_documented_policy_replayed": true,
+  "reused_audited_pairing_not_new_transcription": true,
+  "no_production_graph_import": true,
+  "all_sources_unchanged": true,
+  "no_independent_image_or_semantic_identity": true,
+  "auditor_version": "v2_synthetic_fixture_newline_only",
+  "synthetic_fixture_newline": "CRLF",
+  "original_auditor_failed_before_graph_checks": true,
+  "fixture_bytes_not_rewritten": true,
+  "no_native_or_image_normalization": true
+}

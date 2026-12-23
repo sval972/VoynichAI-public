@@ -1,0 +1,52 @@
+{
+  "utc": "2026-10-20T04:24:19.349121+00:00",
+  "status": "PASS",
+  "sourcefree": true,
+  "case_count": 15,
+  "cases": [
+    "staged_good",
+    "staged_unknown_type",
+    "staged_tainted_stage",
+    "staged_wrong_prediction",
+    "staged_font_after_present",
+    "staged_audit_denied",
+    "staged_wrong_role",
+    "staged_bad_identity",
+    "independent_selected_projection_exact",
+    "bounded_diagnostic_raw_message_omitted_refused",
+    "bounded_diagnostic_code_refused",
+    "bounded_diagnostic_type_refused",
+    "bounded_diagnostic_stage_refused",
+    "unrelated_raw_fields_paths_queries_omitted",
+    "summary_cap_refused"
+  ],
+  "staged_failures": [
+    {
+      "mode": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "corrupt_receipt",
+      "corrupt_receipt_refused": true
+    }
+  ],
+  "actual_E890_field_interpretations": 0,
+  "all_owned_children_ended": true,
+  "reused_E865_NOTfresh": true,
+  "reused_bindings": {
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc"
+  }
+}

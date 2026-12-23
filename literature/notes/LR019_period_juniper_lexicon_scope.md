@@ -1,0 +1,9 @@
+# LR019 — Period-sensitive juniper-name source readiness
+
+2026-10-04. Separately bounded documentary follow-up to LR001. Hebrew ערער and Arabic عرعر share a repeated pattern, but modern nomenclature is not evidence of a medieval botanical identification or language. Seek primary dated-text/repository/official historical dictionary evidence of these names and their stated meaning, including alternatives or ambiguity, without adapting a Voynich letter map.
+
+Maximum four search queries, six opens/click retrievals and two finds. Prefer original texts and institutional/publisher/author sources; metadata, passage access and taxonomic inference separately qualified. Biblical Hebrew ar'ar is one possible early lexical lead, not an assumption that a verse identifies modern Juniperus. Medieval Arabic drug-name texts and period Latin juniper names can provide multilingual alternatives. Do not multiply cognate repetition as independent support. No modern dictionary hit alone establishes period meaning; no assumed medieval spelling/species or source translation.
+
+Retain exact tool responses/args/hashes and access failures. No download or full-corpus acquisition under this narrow scope; no protected native text/image, updated crib/sound table, botanical classification or experiment. Public examples are documentary only, excluded newfeatures/anchors/freshconfirmation. Report a source-readiness decision and concrete next discriminator, with plain-language question/approach/findings/limits/nextstep. Budget closes evenif primary passage remains inaccessible; preserve limitations ratherthan inventing an attestation.
+
+Smalllocalretention<10MB/no longcompute/GPU/Azure/reset/contact/publication. Scope/provenance registered beforequeries, localcommit/seal. Existing E259/E263audits continue independently; userautonomousallowance~5%target remainsactive.

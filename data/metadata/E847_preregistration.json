@@ -1,0 +1,47 @@
+{
+  "utc": "2026-10-19T08:42:35.348032+00:00",
+  "before_geometry_render_views_and_implementation": true,
+  "source_path": "literature/raw/LR027/Davis_2020_original_article_v1.pdf",
+  "source_sha256": "f536cca81bcaf0697f02377cf37a8b324942088405abdeaf2388446c80ef8937",
+  "expected_page_count": 21,
+  "fixed_PDF_pages": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "DPI": 144,
+  "max_page_pixels": 6000000,
+  "max_RGB_bytes": 67108864,
+  "max_compressed_output_bytes": 33554432,
+  "geometry_max_dimension_difference_points": "0.001",
+  "geometry_requires_identical_pixel_shapes": true,
+  "source_identity_reused_from_LR027_not_new_confirmation": true,
+  "all_previous_text_read_figures_unrendered": true,
+  "prior_public_example_exclusions_preserved": true,
+  "no_native_feature_adoption_or_holdout_body": true,
+  "predictions": {
+    "at_least_one_documented_annotation_label": true,
+    "at_least_one_example_without_exact_locus": true
+  },
+  "bindings": {
+    "experiments/E847_PALEOGRAPHY_FIGURE_PROVENANCE_PROTOCOL.md": "9bd8a46243c7856ba23b7ea18a9a3101d38f99d9005111a5eaeb06a0f8551b0b",
+    "tools/register_E847.py": "e64e1f420a8316e699ee765373069e9c8a857a8ee87f959d96e2da8ddb16b3cb",
+    "data/metadata/E847_source_history_lookup.json": "d5567478990e45c429520e543f4ff829bd53e9d3eccf8af7f7de4789acf3c7da",
+    "literature/raw/LR027/Davis_2020_original_article_v1.pdf": "f536cca81bcaf0697f02377cf37a8b324942088405abdeaf2388446c80ef8937",
+    "data/metadata/LR027_preregistration.json": "79e2a8a806af364598c8baa2647f3fcc02b1e37d603dd21a18c1167c2d1c76ea",
+    "literature/notes/LR027_original_paleography_article_scope.md": "3dd54bcee7d29e5a7291920ea42f938c3841e068a4a706728120d2c66d25bb15",
+    "reports/LR027_ORIGINAL_PALEOGRAPHY_ARTICLE_REVIEW.md": "6983414ebaa25036e9d2fbb14f0e0ef354f8adc1fb264345b995d8a102cbda42",
+    "results/LR027/validation.json": "e0978db35d6d4e7deddfec869350e3ff2a903364e4f08dd2bbbb53a3c3f49541",
+    "results/LR027/documentary_exposure_review_v2.json": "c84f82637d26cafc76df783eb36611f482649456dc67b8dd22499001ebc5f805",
+    "results/LR027/report_artifact_manifest.json": "4993c33222a4f43f2201363ac061dbd799ec17f8ee944fa75ba12d51d882bf41",
+    "reports/LR061_ORIGINAL_DATA_ACCESS_AND_MSI_LEAD_REPORT.md": "95c8d78599e0c3ce37c755115b8c65976c8c42af2e914e315e889d23154e6924",
+    "reports/LR060_PUBLIC_PALEOGRAPHY_METADATA_READINESS_REPORT.md": "7d1106e7d2828d14a3f4e143c0013f2a20d916e7c46896e00e9c0664e83029fd",
+    "reports/E708_RESEARCH_DECISION_NOTE.md": "45e77dc7b579fef515c3710dbe52bcceb5ba24b665def4b776cbb518bb021bdd",
+    "reports/E478_NATIVE_WEAK_LABEL_TRANSFER_CANARY_REPORT.md": "861c6edd512283e2e190bddbb80bf6fd83411846961cfaea08d9f8cbf3f7681f",
+    "reports/E846_GENERATOR_COMPLETENESS_REVIEW_REPORT.md": "2d4b623f9dd6e90453a30782f41a5773f6dd847a831069a8ba1a16a85230500e",
+    "logs/resume_20261019_checkpoint_60.json": "5ec9631c592a948e400225f17bec59de66de29138be129538f29278c11529a60"
+  }
+}

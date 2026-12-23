@@ -1,0 +1,47 @@
+{
+  "utc": "2026-10-19T11:49:50.274161+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 18,
+  "cases": [
+    "fixed-range-and-independent-plan",
+    "actual-PDF9-16-padding-and-PNG-independent-check",
+    "two-explicit-pairs-leadingzeros-Unicode-preserved",
+    "partial-window-no-admission",
+    "single-pair-not-ready",
+    "nonHIGH",
+    "handwrittenID",
+    "two-digit-runs",
+    "nonASCII-digit",
+    "missing-ID",
+    "refuse-missing-pair",
+    "refuse-changed-literal",
+    "refuse-wrong-number",
+    "refuse-duplicate",
+    "refuse-drop-unlinked",
+    "unlinked-boundary-image-preserved-not-conflict",
+    "conflicting-duplicate-name-not-ready",
+    "actual-eight-frame-strictbyte-sequence"
+  ],
+  "actual_stage_cases": [
+    "good",
+    "renderer_failed",
+    "png_failed",
+    "missing_png_audit",
+    "corrupt_PNG",
+    "deadline"
+  ],
+  "actual_strictbyte_recorder_cases": [
+    "COMPLETE",
+    "PARTIAL",
+    "UNREADABLE",
+    "TRUNCATED",
+    "RESIZED",
+    "BAD_UTF8",
+    "BAD_SCALAR",
+    "WRONG_PAGE"
+  ],
+  "reused_immutable_E852_bounds_PNG_and_renderer_controls": true,
+  "actual_original_book_render_or_views": 0,
+  "network_requests": 0
+}

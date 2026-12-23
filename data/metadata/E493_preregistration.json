@@ -1,0 +1,38 @@
+{
+  "frozen_utc": "2026-10-13T02:45:59.497410+00:00",
+  "bindings": {
+    "experiments/E493_ITERATIVE_DICTIONARY_ENGINE_PROTOCOL.md": "3081522da7d87938bf818905a17cab82379f89319079d39f576df89d89f6dadc",
+    "src/statistics/unit_expansion_dictionary_iterative.py": "422971d50ed4be51e3240ba6559c5867c6b93969cdb5b772374a90c8206f2f00",
+    "src/statistics/unit_expansion_dictionary_on_demand.py": "1670272f48e488eaec3a3c3b94f1df81e57fddca5891b3b9d3c10ee326d09873",
+    "tools/E492_independent_on_demand_replay.py": "24ec9c03ca147fef561123ee10fea10834236a62139939fe684e1fd9b21b252a",
+    "tests/test_unit_expansion_dictionary_iterative.py": "0e5599d71dcbfdcf2af2f97fdd27fa0674c967ab1f00e398a77cd500aa137907",
+    "tests/test_unit_expansion_dictionary_on_demand.py": "4b28ee2fe59e63230ae83875743f23c68401fde77c428d9670ad1d6deac93920",
+    "tests/test_unit_expansion_dictionary.py": "c304b0ae6d817f100e6cc27b8385167c4f2ad67695d6452662246faa3a1c575a",
+    "tools/register_E493_iterative.py": "ed7136fadadb92c980b42d2411f2b8a0d36f4af7965020eddb84cf2d161ee65d",
+    "tools/run_E493_iterative.py": "539bcb96a0aaa4eac51777d6e5c649f540ac9f8f6346e0ddc538b58996891584",
+    "tools/verify_E493_iterative.py": "1e3e35ea502d7e5faa883f4a17b6b3b4f28a2f7a4b63b876705787963e0c765b",
+    "results/E491/v1/cases.json": "785d6855359fdd41a4745d9127cd33ef32a35f5888a63e8cab784ed83b5dedc9",
+    "results/E492/retention_validation.json": "6d1fbc034734ff27b2fac224c4969bbad01c61302e18485aa23aa3e2fe9896aa",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97",
+    "results/E492/v1/case_00.json": "e3bcf754da1b4250d090b303a1ac601fe7f21210cda26eea1bf94c6621a5c762",
+    "results/E492/v1/case_01.json": "dd5059fd1c45b063506cd3b8740d9570e07b5489ca79597c3ed626cd1409746f",
+    "results/E492/v1/case_02.json": "f72afb2d33ef984c704693ce7c5719f88ec06617bfa0c96a450eb564db1ea53e",
+    "results/E492/v1/case_03.json": "cc437db107deb7c12970e7f894f830dab5d47736cd66ae6588c29e55c280db2b",
+    "results/E492/v1/case_04.json": "9631ea312f8b7362367a0ee08117df942b7643db3848c1a57e6f2276142d8d1c",
+    "results/E492/v1/case_05.json": "90827a64ba08eacc9ec967e73118a4add29cf139fb255d74d2f92034766ff3b9",
+    "results/E492/v1/case_06.json": "ef948a8cf6c47fabfb26b406ed044fe431d4a1bbe33937b2b91eeb92fdd89712",
+    "results/E492/v1/case_07.json": "e030f3c49979e831d099e2688d93a4c4e720aa876dcbef7399d93ed42b5cd1e7",
+    "results/E492/v1/case_08.json": "2161cd129905715f51ae444f17ef9a8117ed957b5abaf827c1930ab16218604a",
+    "results/E492/v1/case_09.json": "6b0f8f7aad17dec6f590dc48dd9615dd741749e8636b8563cf0c4233dfa20866",
+    "results/E492/v1/case_10.json": "02f708b7aa19ba1385b6be5721874d49260106aebfb9a44e9d8981119a5e4c3b",
+    "results/E492/v1/case_11.json": "bbe1442eeeec65eee234e88eb7f0202affc5cdc116593fce0848350a9cf2356f"
+  },
+  "recursion_limit": 1000,
+  "stress_rows": 1500,
+  "known_bounds": {
+    "max_expansion": 16,
+    "max_nodes": 1000000,
+    "max_word_checks": 250000,
+    "max_solutions": 128
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "bindings": {
+    "data/metadata/E1184_exposure_and_closure.json": "cafc7fdf8955eba606c7ad53bb79f9a4b2b2fd1c3137738e7d7ceb4023e2f95f",
+    "data/metadata/E1186_exposure_and_closure.json": "8370819ce54539b10a0304679582f4ccf1970f331229800ea54223167cee1339",
+    "data/metadata/E1186_kernel_source_history.json": "4ffee05f8ffc6272119215298607c28b158fd7edbaabb71a1c6e93ba7371bc07",
+    "data/metadata/E1186_registration.json": "2e814bd6529e571fa9d9516e01a8cdd5f85d624126c35891c5eae2a10db2367b",
+    "data/metadata/E1215_exposure_and_closure.json": "0541c1aa424a666ba5db3eb6cbae044dec890852526f06dbb506fe2fef24a263",
+    "data/metadata/E1216_kernel_source_history.json": "4ffee05f8ffc6272119215298607c28b158fd7edbaabb71a1c6e93ba7371bc07",
+    "experiments/E1186_MATCHED_SHELF_LENGTH_PROTOCOL.md": "1d0bef80c55715381f500b4a67e292993701c2b49f3694d9818314240f312715",
+    "experiments/E1216_CAUSAL_SHELF_EDGE_CONTROL_PROTOCOL.md": "894c97ebaf91f0d14f462967a18e2c8b5c80a19a070cd2c59d8d262444570b08",
+    "logs/research_run_20261026/E1186_scientific_checks.txt": "ef5471a3103c82cd469d62fbdc1b37eea628b57acd505061f78ddaee3309641d",
+    "logs/research_run_20261026/E1216_scientific_checks.txt": "541799926ebddc02d224d7eb79a5d194d32a116fbceb6535a87936a201e7173e",
+    "tests/test_causal_shelf_edge_control.py": "5f28d48e71395f2cde456c4e6c7243479cc19538ae6212819c1e0a81646697d7",
+    "tests/test_matched_shelf_length.py": "d3f19db08d6c9178e6a33ba5459641392a7bf29dd8dc1d50450446c0df980121",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "tools/E1185.py": "5edcfb226f190e2a1a46898ce446d30c558c85f0a4c10d4f18496ea54749b834",
+    "tools/E1186.py": "e383d42723196d87febff3bca160c7f4d05a212e06cb1f8ca0e9fef17ad136a8",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1216.py": "f76ebddda07e8be7b17e9736f64853b019d2faf830df71200c712c30d4683455"
+  },
+  "passes": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "scientific_checks": 3,
+  "sha256": "9544023db18b1cc0dccd3e9a9b797d8cf0d5f3d3c634b5593a9460a2bb1cd9c4",
+  "source": "results/E1184/producer.json.gz",
+  "status": "FROZEN_BEFORE_NEW_KERNEL_BODY",
+  "study": "E1216"
+}

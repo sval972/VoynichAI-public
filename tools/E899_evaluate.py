@@ -1,0 +1,4 @@
+def evaluate(acq,p,q,pipe):
+ gates=dict(all_children_ended=pipe.get('all_children_ended')is True,pipeline_complete=pipe.get('complete')is True,one_request_attempt=type(acq.get('GETs_started'))is int and acq['GETs_started']==1,entity_complete=acq.get('success')is True and acq.get('EOF')is True,two_records_present=p is not None and q is not None,independent_metadata_agree=p is not None and p==q,stream_identity_agrees=p is not None and p.get('SHA256')==acq.get('stream_SHA256')and p.get('entity_bytes')==acq.get('entity_bytes'))
+ ready=all(gates.values());metadata=p['metadata']if ready else None
+ return dict(technical_ready=ready,gates=gates,P1='CATALOGUE_METADATA_ONLY'if ready else 'NOT_READY',metadata=metadata,prediction_at_least_one_eligible_metadata_candidate=metadata['prediction_at_least_one_eligible_metadata_candidate']if ready else None)

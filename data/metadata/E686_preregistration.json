@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-15T21:11:04.841029+00:00",
+  "bindings": {
+    "experiments/E686_KNOWN_HERBAL_FIRST_LEAF_PILOT_PROTOCOL.md": "698adab674d2302d06331eb0defe09b3baa8309288f3fda296380ec73efa5e2c",
+    "tools/register_E686_herbal_pilot.py": "a1920f47fe9fe3f4faa5531151809144ae9a43614cd786a0b024f4746237e15b",
+    "results/LR084/v1/selected_first_drawing_surface.json": "1e8e84a302cc3728aec32432242c38516ad0c0f581e7a469580da3c14041c91b",
+    "data/raw/external_herbals/LR084_LJS62/tei/body.bin": "7d6e107db02aec50e2fabcc802f6fbd4a63dddf7ea94a749220cebbba8617a58",
+    "data/raw/external_herbals/LR084_LJS62/catalogue/body.bin": "aae5aace41bedea14167c3b2e860662d01cb682aa55be4abe0b39346f4a54577",
+    "results/LR084/report_artifact_manifest.json": "9bbeadcd70565aec890d8f38b0413583dc27cf4a58ee91555957d04893b77ae0"
+  },
+  "master_url": "https://openn.library.upenn.edu/Data/0001/ljs62/data/master/0270_0002.tif",
+  "folio": "1r",
+  "declared_dimensions": [
+    5598,
+    6987
+  ],
+  "max_download_bytes": 167772160,
+  "total_seconds": 600,
+  "stop_marker": "cache/E686_STOP_TRANSFER",
+  "max_total_artifact_bytes": 419430400,
+  "wholeleaf_views": 1,
+  "fixed_quadrant_views": 4,
+  "source_work_role": "EXTERNAL_KNOWN_GREEK_HERBAL_DEVELOPMENT",
+  "before_any_master_pixels_or_caption_values": true
+}

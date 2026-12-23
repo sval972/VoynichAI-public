@@ -1,0 +1,12 @@
+{
+  "predictions": {
+    "at_least_one_new_exact_reading_each": false,
+    "all72_conditional_stops": true,
+    "chosen_exact_both": false
+  },
+  "joint_escape_prediction_pass": false,
+  "trials": 72,
+  "new_trials": 64,
+  "old_replays": 8,
+  "no_native_or_generalization_or_language_id_claim": true
+}

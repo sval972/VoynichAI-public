@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-16T18:37:54.570293+00:00",
+  "before_source_body_read": true,
+  "members": [
+    "Zenodo_Reproducibility/code/image_analysis.py",
+    "Zenodo_Reproducibility/code/ivtff_utils.py"
+  ],
+  "external_execution_authorized": false,
+  "bindings": {
+    "experiments/E740_CORRIDOR_STATIC_METHODS_PROTOCOL.md": "27c1dc7b6b91bcd41a6612c26bbf685f61f76eaf1bb2cc19fede57ac0acbf52b",
+    "tools/register_E740_static_methods.py": "dc9a35b378dc2925a1e05f6e08298616a5c279a2b788e11c40603ca0352dd3f7",
+    "data/raw/external_methods/E737/v2/response_body.bin": "587fd963f1e507712b3b4d0add5f25ddb00a85ad89d0fcc9108a22851cefa597",
+    "results/E737/v2/header_inventory.json": "ea482662e148550708de6c8d438bfef32bbea38f6140cb29e2b37c548b0d991f",
+    "results/E739/v1/independent_audit.json": "3af058fa489def82952b12c89fbb330189db53fb4e4f9945f327d5cf6fb02245",
+    "literature/raw/E738/README.md": "1172ba9c50a5cb4474971b5eac42a7664bddec1bbd2f8494a692d23f290fa45b"
+  }
+}

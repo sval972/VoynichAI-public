@@ -1,0 +1,42 @@
+{
+  "utc": "2026-10-19T04:06:54.237948+00:00",
+  "before_implementation_source_geometry_or_pixels": true,
+  "source_path": "data/raw/external_methods/E814/01_entity.bin",
+  "source_sha256": "650f47ec6d81942beb35be55ea5a534ff7872601453a11d2d58843b450f4aced",
+  "source_bytes": 67216752,
+  "source_pages": 105,
+  "fixed_PDF_pages": [
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "ranges": [
+    [
+      45,
+      48
+    ],
+    [
+      49,
+      52
+    ]
+  ],
+  "DPI": 216,
+  "bindings": {
+    "experiments/E830_WILLIS_TWO_LETTER_CONTINUATION_PROTOCOL.md": "a3c64e33774c05c20b8d2bf27b10ff743cd00eeb6af8b0afaf87cf06949c8199",
+    "logs/source_history_lookups/E830_twoletter_v1.json": "094f14eceebd71a4bcbf35a2b7da61ffa755af7bb44769f08f6679a308fc28b7",
+    "logs/source_history_lookups/E830_manual_history_v1.json": "8296acdc2865d99bea6f366bc521143b630e6b004f7483b5075da13c33a9efe1",
+    "tools/prepare_E830_registration.py": "d457b06868fcbbfb112ec4344290ebeff3abbf09ef20f318016695dff68a4090",
+    "reports/E824_WILLIS_WORD_COMPOSITION_REPORT.md": "ebac85500a455f641c84b6a069a3dcbb605258bd6a92ae10de4670b32dd01c4c",
+    "reports/E828_WILLIS_FIXED_400DPI_PRESENTATION_REPORT.md": "7c3f04c8a030121f60823fb1315772bab8df7739c31caebdf5e5ef6a280248ba",
+    "reports/E829_WILLIS_DEFECTIVE_NOTE_CONTINUATION_REPORT.md": "8b7124591335a12f490f0fdd474aca05e91981da0dd2e60951de4a61c5cf5a45",
+    "results/E829/v1/observations/44_observation.json": "5a92aa833f9e1ab77d2110ab3924ac786425b2c15a363e941dd40ca50cd23faa",
+    "results/E829/preservation_audit_v2.json": "f0432d466b98056b225bfa0e8ddce12dd209a526630620fc0e300075324b2747",
+    "data/metadata/E829_exposure_log.json": "0b1d974efe8e230b35a3cbb9b97d178a15bcb3039fc3a266915f04f2f02086f2",
+    "results/E829/report_artifact_manifest.json": "9bb0b3b5adf456d4ff758ffad2949584cb9bfde5f5acb16e050181711e3714f2"
+  }
+}

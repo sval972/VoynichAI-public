@@ -1,0 +1,626 @@
+{
+  "utc": "2026-10-22T20:04:28.026895+00:00",
+  "protocol_path": "experiments/E1044_INTERNAL_V019_OBSERVATION_SYNTHESIS_PROTOCOL.md",
+  "template": "papers/templates/E1044_v019_template.md",
+  "retrospective_completed_outcomes": true,
+  "no_new_empirical_experiment": true,
+  "before_builder_or_auditor": true,
+  "inherited_claims": 1337,
+  "new_claims": 40,
+  "claims": [
+    {
+      "id": "C1338",
+      "label": "NEW_MAP_CASES",
+      "source": "results/E1027/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "cases"
+      ],
+      "expected": 729,
+      "description": "Source-free new-map finite cases",
+      "operation": "value"
+    },
+    {
+      "id": "C1339",
+      "label": "NEW_MAP_SUPPORTED",
+      "source": "results/E1027/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "supported"
+      ],
+      "expected": 720,
+      "description": "Source-free new-map finite supported",
+      "operation": "value"
+    },
+    {
+      "id": "C1340",
+      "label": "NEW_MAP_UNSUPPORTED",
+      "source": "results/E1027/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "unsupported"
+      ],
+      "expected": 9,
+      "description": "Source-free new-map finite unsupported",
+      "operation": "value"
+    },
+    {
+      "id": "C1341",
+      "label": "NEW_FIT_PAIRS",
+      "source": "results/E1028/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "pairs"
+      ],
+      "expected": 52,
+      "description": "New fixed canvas DEVELOPMENT pairs",
+      "operation": "value"
+    },
+    {
+      "id": "C1342",
+      "label": "NEW_FIT_GROUPS",
+      "source": "results/E1028/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "groups"
+      ],
+      "expected": 26,
+      "description": "New fixed canvas DEVELOPMENT groups",
+      "operation": "value"
+    },
+    {
+      "id": "C1343",
+      "label": "NEW_FIT_CELLS",
+      "source": "results/E1028/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "score_cells"
+      ],
+      "expected": 104,
+      "description": "New fixed canvas DEVELOPMENT score_cells",
+      "operation": "value"
+    },
+    {
+      "id": "C1344",
+      "label": "NEW_FIT_MARGINS",
+      "source": "results/E1028/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "positive_margins"
+      ],
+      "expected": 14,
+      "description": "New fixed canvas DEVELOPMENT positive_margins",
+      "operation": "value"
+    },
+    {
+      "id": "C1345",
+      "label": "NEW_FIT_RECORDED",
+      "source": "results/E1028/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "positive_recorded"
+      ],
+      "expected": 22,
+      "description": "New fixed canvas DEVELOPMENT positive_recorded",
+      "operation": "value"
+    },
+    {
+      "id": "C1346",
+      "label": "OPAQUE_MEMBERS",
+      "source": "results/E1037/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "complete_members"
+      ],
+      "expected": 2,
+      "description": "Opaque two-member stage complete_members",
+      "operation": "value"
+    },
+    {
+      "id": "C1347",
+      "label": "OPAQUE_BYTES",
+      "source": "results/E1037/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "measured_total_bytes"
+      ],
+      "expected": 7137767,
+      "description": "Opaque two-member stage measured_total_bytes",
+      "operation": "value"
+    },
+    {
+      "id": "C1348",
+      "label": "OPAQUE_PARSES",
+      "source": "results/E1037/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "text_or_record_parses"
+      ],
+      "expected": 0,
+      "description": "Opaque two-member stage text_or_record_parses",
+      "operation": "value"
+    },
+    {
+      "id": "C1349",
+      "label": "ROUTE_HEADERS",
+      "source": "results/E1038/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "headers"
+      ],
+      "expected": 11640,
+      "description": "Limited frozen header-role stage headers",
+      "operation": "value"
+    },
+    {
+      "id": "C1350",
+      "label": "ROUTE_TRAIN",
+      "source": "results/E1038/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "trn_records"
+      ],
+      "expected": 7760,
+      "description": "Limited frozen header-role stage trn_records",
+      "operation": "value"
+    },
+    {
+      "id": "C1351",
+      "label": "ROUTE_TEST",
+      "source": "results/E1038/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "tst_records"
+      ],
+      "expected": 3880,
+      "description": "Limited frozen header-role stage tst_records",
+      "operation": "value"
+    },
+    {
+      "id": "C1352",
+      "label": "ROUTE_TRAIN_WRITERS",
+      "source": "results/E1038/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "trn_writers"
+      ],
+      "expected": 40,
+      "description": "Limited frozen header-role stage trn_writers",
+      "operation": "value"
+    },
+    {
+      "id": "C1353",
+      "label": "ROUTE_TEST_WRITERS",
+      "source": "results/E1038/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "tst_writers"
+      ],
+      "expected": 20,
+      "description": "Limited frozen header-role stage tst_writers",
+      "operation": "value"
+    },
+    {
+      "id": "C1354",
+      "label": "TEST_BODY_DECODES",
+      "source": "results/E1038/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "test_character_or_body_decodes"
+      ],
+      "expected": 0,
+      "description": "Limited frozen header-role stage test_character_or_body_decodes",
+      "operation": "value"
+    },
+    {
+      "id": "C1355",
+      "label": "ROUTE_SCHEMA_PARSES",
+      "source": "results/E1038/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "coordinate_or_schema_parses"
+      ],
+      "expected": 0,
+      "description": "Limited frozen header-role stage coordinate_or_schema_parses",
+      "operation": "value"
+    },
+    {
+      "id": "C1356",
+      "label": "GRAMMAR_RECORDS",
+      "source": "results/E1039/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "records"
+      ],
+      "expected": 7760,
+      "description": "Complete TRAIN-only grammar records",
+      "operation": "value"
+    },
+    {
+      "id": "C1357",
+      "label": "GRAMMAR_WRITERS",
+      "source": "results/E1039/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "writers"
+      ],
+      "expected": 40,
+      "description": "Complete TRAIN-only grammar writers",
+      "operation": "value"
+    },
+    {
+      "id": "C1358",
+      "label": "GRAMMAR_CHARACTERS",
+      "source": "results/E1039/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "characters"
+      ],
+      "expected": 97,
+      "description": "Complete TRAIN-only grammar characters",
+      "operation": "value"
+    },
+    {
+      "id": "C1359",
+      "label": "GRAMMAR_GROUPS",
+      "source": "results/E1039/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "strokes"
+      ],
+      "expected": 12382,
+      "description": "Complete TRAIN-only grammar strokes",
+      "operation": "value"
+    },
+    {
+      "id": "C1360",
+      "label": "GRAMMAR_POINTS",
+      "source": "results/E1039/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "points"
+      ],
+      "expected": 452796,
+      "description": "Complete TRAIN-only grammar points",
+      "operation": "value"
+    },
+    {
+      "id": "C1361",
+      "label": "GRAMMAR_DUPLICATES",
+      "source": "results/E1039/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "consecutive_duplicate_points"
+      ],
+      "expected": 88198,
+      "description": "Complete TRAIN-only grammar consecutive_duplicate_points",
+      "operation": "value"
+    },
+    {
+      "id": "C1362",
+      "label": "GRAMMAR_NEGATIVE",
+      "source": "results/E1039/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "negative_coordinate_tokens"
+      ],
+      "expected": 18,
+      "description": "Complete TRAIN-only grammar negative_coordinate_tokens",
+      "operation": "value"
+    },
+    {
+      "id": "C1363",
+      "label": "GRAMMAR_MATRIX",
+      "source": "results/E1039/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "matrix_rows"
+      ],
+      "expected": 7760,
+      "description": "Complete TRAIN-only grammar matrix_rows",
+      "operation": "value"
+    },
+    {
+      "id": "C1364",
+      "label": "COMPONENT_BUDGET",
+      "source": "results/E1040/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "preflight",
+        "logical_pairs"
+      ],
+      "expected": 3446885,
+      "description": "Complete TRAIN model segment-pair budget",
+      "operation": "value"
+    },
+    {
+      "id": "C1365",
+      "label": "COMPONENT_REDUCED",
+      "source": "results/E1040/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "geometry",
+        "reduced_component_records"
+      ],
+      "expected": 1433,
+      "description": "Exact model grouping reduced_component_records",
+      "operation": "value"
+    },
+    {
+      "id": "C1366",
+      "label": "COMPONENT_DISJOINT",
+      "source": "results/E1040/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "geometry",
+        "all_groups_disjoint_multi_records"
+      ],
+      "expected": 2324,
+      "description": "Exact model grouping all_groups_disjoint_multi_records",
+      "operation": "value"
+    },
+    {
+      "id": "C1367",
+      "label": "COMPONENT_EDGES",
+      "source": "results/E1040/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "geometry",
+        "intersection_edges"
+      ],
+      "expected": 1599,
+      "description": "Exact model grouping intersection_edges",
+      "operation": "value"
+    },
+    {
+      "id": "C1368",
+      "label": "INTEGER_BUDGET",
+      "source": "results/E1042/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "preflight",
+        "logical_pairs"
+      ],
+      "expected": 7182665,
+      "description": "Full recorded-point/other-group logical budget",
+      "operation": "value"
+    },
+    {
+      "id": "C1369",
+      "label": "INTEGER_RECORDS",
+      "source": "results/E1042/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "incidence",
+        "incident_records"
+      ],
+      "expected": 16,
+      "description": "Recorded integer-point incidence incident_records",
+      "operation": "value"
+    },
+    {
+      "id": "C1370",
+      "label": "INTEGER_PAIRS",
+      "source": "results/E1042/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "incidence",
+        "positive_ordered_pairs"
+      ],
+      "expected": 19,
+      "description": "Recorded integer-point incidence positive_ordered_pairs",
+      "operation": "value"
+    },
+    {
+      "id": "C1371",
+      "label": "GENERATED_POINTS",
+      "source": "results/E1042/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "construction",
+        "generated_point_count"
+      ],
+      "expected": 93,
+      "description": "First-witness generated alternative generated_point_count",
+      "operation": "value"
+    },
+    {
+      "id": "C1372",
+      "label": "GENERATED_GROUPS",
+      "source": "results/E1042/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "construction",
+        "generated_group_count"
+      ],
+      "expected": 2,
+      "description": "First-witness generated alternative generated_group_count",
+      "operation": "value"
+    },
+    {
+      "id": "C1373",
+      "label": "ORIGINAL_GROUPS",
+      "source": "results/E1042/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "construction",
+        "original_group_count"
+      ],
+      "expected": 3,
+      "description": "First-witness generated alternative original_group_count",
+      "operation": "value"
+    },
+    {
+      "id": "C1374",
+      "label": "GENERATED_BYTES",
+      "source": "results/E1042/v1/independent_audit.json",
+      "path": [
+        "projection",
+        "construction",
+        "generated_record_bytes"
+      ],
+      "expected": 1027,
+      "description": "First-witness generated alternative generated_record_bytes",
+      "operation": "value"
+    },
+    {
+      "id": "C1375",
+      "label": "UNREAD_SCALARS",
+      "source": "results/E1043/v1/independent_audit.json",
+      "path": [
+        "frame",
+        "sizes",
+        "representation_scalars"
+      ],
+      "expected": 17892,
+      "description": "Cap-refused unread managed representation scalars",
+      "operation": "value"
+    },
+    {
+      "id": "C1376",
+      "label": "FROZEN_SOURCE_CAP",
+      "source": "data/metadata/E1043_input_spec.json",
+      "path": [
+        "representation_scalar_cap"
+      ],
+      "expected": 16384,
+      "description": "Frozen whole-source scalar cap",
+      "operation": "value"
+    },
+    {
+      "id": "C1377",
+      "label": "UNREAD_SOURCE_VIEWS",
+      "source": "data/metadata/E1043_exposure_log.json",
+      "path": [
+        "source_human_views"
+      ],
+      "expected": 0,
+      "description": "No source human views in cap-refused scope",
+      "operation": "value"
+    }
+  ],
+  "target_paper": "papers/component_cipher_controls/v0.19",
+  "old_paper": "papers/component_cipher_controls/v0.18",
+  "scope_storage_cap": 67108864,
+  "reserve": 8388608,
+  "bindings": {
+    ".gitattributes": "0dde28eea5276d7b39cb798fe5171fff419a529d5d97d80408ec4fb7ce3ad488",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1022_postseal_additional_exposure_note.json": "1b76ccf1d2ff020518a527452a4e875f4f13fc67ac25fe7416b67adc06315b42",
+    "data/metadata/E1025_process_outcome.json": "b9ae7ce377c71f554ea38c2f3edaa318a379289fe3e6d36eb94740c5c8acdc2c",
+    "data/metadata/E1026_no_body_preservation_note.json": "aae5ccc2dac89b86b0f6970237237452ae68d326c6cf017aca0281874b0cfa06",
+    "data/metadata/E1026_process_outcome.json": "6dff18ad781475e8b44b35f79cc5f52f81c59de97cd4da2e26459cbab170e48e",
+    "data/metadata/E1027_process_outcome.json": "c6cdbdf5accb504d03c6d729430153a7a71289260a094b325202fc8b6830ba18",
+    "data/metadata/E1028_process_outcome.json": "63d1633dcc6f9eceb323a2d153a14c2340dbdc032f23fdc54631f88be6e96cba",
+    "data/metadata/E1029_process_outcome.json": "e48145131d9666981ffd94223ca1c7d569f258504d7d0a50a46af6a324d0fa53",
+    "data/metadata/E1030_process_outcome.json": "4c05ed200e3771a916b5285b1766de958b3287304d0d76288b8ee0f534a901bc",
+    "data/metadata/E1031_process_outcome.json": "011a413c85a580f1f9d1c3d15eb6680f1d71fd8cf328edb5b6179f22942361e0",
+    "data/metadata/E1032_no_body_preservation_note.json": "18273a18ec56c8e1e8729214d32c98da3ee966563fd9cc13b90f5cb3a450bd51",
+    "data/metadata/E1032_process_outcome.json": "5a1aebda147729cafaef7772aac7987c790381aead46cb0f0084e5da4d66479b",
+    "data/metadata/E1033_process_outcome.json": "1d0f515815be90af501aa5b520c633706598c05cb9866ed1bf6c4efaff51cd2f",
+    "data/metadata/E1034_process_outcome.json": "34c8c06a27e22b1bbc253e3572f130c01b7ce27a46c838ae0765b44ebdc6bd64",
+    "data/metadata/E1035_process_outcome.json": "35eedac7cca4ed4edc94a1945d54a7858bcb74decf65f00838fcadf09bc0f8df",
+    "data/metadata/E1036_process_outcome.json": "62a911c893512994d68dc0947cf7f4e3fe05e32d25571ee14986760c46b8b80a",
+    "data/metadata/E1037_process_outcome.json": "44245591a4a9b5cde4596f72530f23b1016749786c43b8465c882426bf95ce62",
+    "data/metadata/E1038_process_outcome.json": "b047da2a9fae39d9b2d86483da7148a2aea0484244e2c64f0a2bb57d684fa8eb",
+    "data/metadata/E1039_process_outcome.json": "b6be0c557fda3a56301296e7fa3e44f5142a4149dd92c620eefa93fea0da407f",
+    "data/metadata/E1040_process_outcome.json": "20e46f15bb9b76fab0745ec0276f3c4ea46bf2c6e49c925a3c80a821403dd0a9",
+    "data/metadata/E1041_process_outcome.json": "8e435445626f593a13bee0800edc6295ac5518a87fb7ce3a0bdece8e1d339f0a",
+    "data/metadata/E1042_process_outcome.json": "4cd8349f70dae0e628ea564d5cf4e8d65d5610620c8a38008646b921bcf38cdb",
+    "data/metadata/E1043_exposure_log.json": "3ce6f630f14d4af4508539bc4b99b508bc25e2e11c09ca2a852b4e58856c01e9",
+    "data/metadata/E1043_input_spec.json": "54f47e16d3213004f38afd7bbc5f68d01fabc4aff4c594fc53951a65691274d8",
+    "data/metadata/E1043_process_outcome.json": "794c482064cc66fe31c9c2bd459c2ff874d099c111b02bbe8158b213d9b85fa5",
+    "experiments/E1044_INTERNAL_V019_OBSERVATION_SYNTHESIS_PROTOCOL.md": "a665918299b78d4e0a334e838883721d7923c1fecd2e28bf5a3bb205a3f4d293",
+    "logs/git_lfs_migration_20261016/all-unpushed-commits.csv": "e02c444a7fdc9f0f399048a02b42b8b88f34fba138ff94d40eb69e10193e8d02",
+    "papers/component_cipher_controls/v0.18/claim_table.md": "b2f9eae1b38f06f7ff1d92e04626451c47277f3a3fad8b4d1576d06e7a858992",
+    "papers/component_cipher_controls/v0.18/compatibility_counts.png": "65b94de91643242a244a457984b1b34e8e8520880607e7e61b76cb061aa464f2",
+    "papers/component_cipher_controls/v0.18/compatibility_counts.svg": "8852072a83a1b0544c1561f838a049fd4f3223d8d5d5780dd9d93ea75f2c39fb",
+    "papers/component_cipher_controls/v0.18/compatibility_plot_data.json": "c0a46e136c74bfb7044f1523f9d30863324d90344c3914541edc980fabab1db7",
+    "papers/component_cipher_controls/v0.18/derived_displays.json": "260953a318167be100a8a18615445cdc5dbcbe84865c92d03bf0a77e808dd0c0",
+    "papers/component_cipher_controls/v0.18/earlier_addendum_v014.md": "ed55f46051cc77dd5c4094072ae4f12b9696eabef4c198f0295d848bfe18a1a0",
+    "papers/component_cipher_controls/v0.18/earlier_addendum_v015.md": "77a81c513f3ce188f46e0778eaed3b47ffb6e6bb4f208ee68c669908ff1185ec",
+    "papers/component_cipher_controls/v0.18/earlier_addendum_v016.md": "80b0a82d68d167d8d6f1c3475a2fdbb3c34c577f67450044849b8a451174ac47",
+    "papers/component_cipher_controls/v0.18/earlier_addendum_v017.md": "154d54c56119ed7355066306b476c579225717cb6bbf2245df0073132cdb2d44",
+    "papers/component_cipher_controls/v0.18/earlier_readiness_v017.md": "8cc1bd5b9a763ffef0449e46ec1e77378ba8c0bd4d5cf41955c39de5f5693217",
+    "papers/component_cipher_controls/v0.18/inherited_claims_v014.json": "a2230fc18b2fb4a29188a272b69535e1e8f4a2380eb01174e9a396d2ec698f43",
+    "papers/component_cipher_controls/v0.18/inherited_claims_v015.json": "3273c824f724619d44de91993be595596cddcb93bc899ea7ff54a48c8e5026c4",
+    "papers/component_cipher_controls/v0.18/inherited_claims_v016.json": "c18c9404212881293cfb4f1b8627a8ad1909da2c94c72b0550af444b672ce8aa",
+    "papers/component_cipher_controls/v0.18/inherited_claims_v017.json": "e90b718e6ce9c385b11f6e048a1410610c4c3a23151f38b6e928e6922ca52549",
+    "papers/component_cipher_controls/v0.18/manuscript.md": "89cf760bf2f0e75b375d11dafb4aa2fb19f78098dad0d55838876e0ef1122764",
+    "papers/component_cipher_controls/v0.18/manuscript_pre_spacing.md": "d0555cdc8348365d2b1e5fa5891f3ee4d5c7d6d703204a41ad0a36cbb1a3086a",
+    "papers/component_cipher_controls/v0.18/readiness_audited.md": "b06ad431d4cc1d8477d61ce497653c4d98467ee3534aaec290977252e21fb307",
+    "papers/component_cipher_controls/v0.18/readiness_pending.md": "7d2265f29a28c6128657fa6d5e99c8534084f493963d46ca41fbcb34d990ba6e",
+    "papers/templates/E1044_v019_template.md": "e35bd80e3190586a37849358a5a6b9036bfbf6c9a0ebf0df1a35f8c2cd17d7d5",
+    "reports/E1025_AMADI_TASK_DOCUMENTARY_REPORT.md": "800350b277f73bfaa309dc4fed6d490ebdd367e4469ab1c4ee4c406ff63bf994",
+    "reports/E1025_CATALOGUE_SCOPE_PLAIN_LANGUAGE_ADDENDUM.md": "11a124d7f5ba1d01a5955e031545d19103ab11eae0601fd556d69b0269b42537",
+    "reports/E1026_LITERAL_RESOURCE_HEAD_REPORT.md": "a249230867e97cdb82c0407b36d3caac48fb22e521143546f9a336b8006ec3e5",
+    "reports/E1027_CENTERED_ISOTROPIC_DOMAIN_REPORT.md": "18c4fea05b2a31cf356b7b9ebf5c9854188ea86ca168dc82d6e3673d68b0f352",
+    "reports/E1028_CENTERED_CANVAS_DEVELOPMENT_REPORT.md": "c256be6fb626c26ada4a492694f0148b27890d036f1cfacf11ea0a600399495d",
+    "reports/E1029_IAM_ONLINE_MEASUREMENT_DOCUMENTARY_REPORT.md": "9e183235fd9f814344198c8739161595cfdc48d1df8b833e1dcd85d47107d753",
+    "reports/E1029_UNAVAILABLE_SOURCE_AND_FRAME_FIELDS_ADDENDUM.md": "1159d1d2eb1861c60c02afe42eed99a5b8f05df078ae5ccd5a7de1df00670d0f",
+    "reports/E1030_SIGNAL_INTERPRETATION_ADDENDUM.md": "e5e7dd5563982f6f4b97bc449bebe57898ce093bf07c0b0a230bf81d416fe3d9",
+    "reports/E1030_UCI_TRAJECTORY_SEMANTICS_DOCUMENTARY_REPORT.md": "880ef35d0ea85a925a28856648e25903f73d915ecf6ec13a7e56f3abe1913cba",
+    "reports/E1031_UCI_LITERAL_BUNDLE_LOCATOR_REPORT.md": "32ee5c890f01a40ae92810eccc2177558541ebec8190b4261e2c76371a0ae4ba",
+    "reports/E1032_HEADER_REFUSAL_PLAIN_LANGUAGE_ADDENDUM.md": "e492cb6df3e7c87d9319bd3659efafaf3ee66f74939e33d6060d311809b08da5",
+    "reports/E1032_UCI_OPAQUE_BUNDLE_DIRECTORY_REPORT.md": "09061114bacb6ee34182d72027ba9f72d71046ab920db14e13f817e94c858011",
+    "reports/E1033_CACHED_PREFIX_PDF_LOCATOR_REPORT.md": "8e2518a63424bebdb470ebe9d6f10303b8053e5955e55498e47c750279775eaf",
+    "reports/E1034_SCOPE_AND_MEASUREMENT_PLAIN_LANGUAGE_ADDENDUM.md": "71164180d0ed2aea1aed41408250b3a881d8b6b5c679940bac5000edc57fa54c",
+    "reports/E1034_UJI_POINT_CONTACT_FORMAT_DOCUMENTARY_REPORT.md": "4c3daf3cda9ccc1f2a8cf118755ec6aed1a4f4a05fb5200c82516739cd73528d",
+    "reports/E1035_UJI_LITERAL_BUNDLE_LOCATOR_REPORT.md": "2c7b76a95d83f6746726b29248a78c33d11627f511395001525ab17a1b83fdef",
+    "reports/E1036_SOURCE_SCOPE_CORRECTION_ADDENDUM.md": "d6cd96be0dd918efeacce0e3086beb8fc63c638e1c41f5d1f2580c6354c6eaee",
+    "reports/E1036_UJI_OPAQUE_BUNDLE_DIRECTORY_REPORT.md": "f4a2cf236cab5d5a59da03a511a66955671d05c3521919c17b82e3405e761a96",
+    "reports/E1037_UJI_OPAQUE_MEMBER_INTEGRITY_REPORT.md": "15d49d30df8c1aa086ee4c059591f8df92eb132e3c1fc085783280b2a82b6729",
+    "reports/E1038_SOURCE_FREE_ROUTING_ARGUMENT.md": "45e8f46189dfd112aa02f5bee30d15083ae1c6adea9b22f50031564e3dfeb589",
+    "reports/E1038_UJI_OPAQUE_TEST_ROUTING_REPORT.md": "80620b861fc9d8432549dfbc1a9a4c1aa8fb65f41808d64b2d7bae468b526735",
+    "reports/E1039_FORMAT_FINDINGS_PLAIN_LANGUAGE_ADDENDUM.md": "f95408bc89e7d41e55d8155a442c1df4e2076952cea09e891c94bf70c8bcca07",
+    "reports/E1039_OWNED_QUALIFIER_FIXTURE_NOTE.md": "e6a6c5a9db7851fe4a8a11a83b2dd8798bd98809e0c769dcc33c84f35221ebf1",
+    "reports/E1039_UJI_TRAIN_RECORD_GRAMMAR_REPORT.md": "90291b5191ce75b0366c896d3173f5238335ceddb49876d4e8384e2ad65fa75e",
+    "reports/E1040_MODEL_UNIT_LIMITS_PLAIN_LANGUAGE_ADDENDUM.md": "386cdd10ecd5848c882bb0d31bab7f7f16d64c79ddc8e650d3ddafcdc0c737e7",
+    "reports/E1040_SOURCE_FREE_COMPONENT_ARGUMENT.md": "e856f487c1860c328c506bfbfd46dcf6eabe9bb08f57f15cd7420b20d55f3b87",
+    "reports/E1040_TRAIN_POLYLINE_GROUP_COMPONENT_REPORT.md": "02af09ea91ff0dc9c0663542449df9e8a50321d511ed537ba26fcfe72f46c86c",
+    "reports/E1041_PAPER_IDENTITY_DOCUMENTARY_REPORT.md": "627df2b7fc391040ee4fd933b8e4147d354c00da5595c0d055a1ed23914c7bbd",
+    "reports/E1041_UNAVAILABLE_TARGET_PLAIN_LANGUAGE_ADDENDUM.md": "1fdb989ed3e2a64437ed16cabf9a4a8b4e8c131d53de01040e56777ca56d2530",
+    "reports/E1042_INTEGER_GROUPING_AMBIGUITY_REPORT.md": "71fbfa293f040a083577e7f3bdad40a292cc00cdee09fd84d6f8ff26697ebff0",
+    "reports/E1042_MODEL_AMBIGUITY_PLAIN_LANGUAGE_ADDENDUM.md": "5d501ffc94cb0cc29bb6d4ec4930af0e0cc6bd4dc2fea4082b95d115f7b85ada",
+    "reports/E1042_OWNED_QUALIFIER_FIXTURE_NOTE.md": "d4276542d503742c38497e68db4cc9058303ae252f881a43abdc93164acf145f",
+    "reports/E1042_SOURCE_FREE_GROUPING_ARGUMENT.md": "87134f7903f2717b9b00eee64fa14785d7f6ca806e2640b510f1622d380f7620",
+    "reports/E1043_CAP_REFUSAL_PLAIN_LANGUAGE_ADDENDUM.md": "b2d1e7ae6b65ee87bf266f702aa4a3fb3a00bec8700b9d7f4f13f421f74c38c6",
+    "reports/E1043_UNIT_UNCERTAINTY_DOCUMENTARY_REPORT.md": "91eb4aa8afd2d51babb374477480e8a4f87c7fffb643483a4aba81e0a36a83ae",
+    "results/E1024/v1/claims.json": "01318011e0e94ae55dcaed8367c8011962f93dd12ed5b8d9a1fe12e4d72b6eb5",
+    "results/E1024/v1/independent_audit.json": "6d878761dd112f446cb915f9ea3cfbd976e413e14d8313e9dba64c62317f3db6",
+    "results/E1025/report_artifact_manifest.json": "f51cfd265b768535ca57220a5b3010800474498eb1c0e1e50da1fa09f25e9d03",
+    "results/E1025/v1/documentary_assessment.json": "7b4ff7a84baa054f98f07e043406d1cc86bc36f4a886f5474795ae6156c58525",
+    "results/E1026/report_artifact_manifest.json": "f38a3608cf522d29d5d82e7fb57b9d54691da448b290d163d639ba6eba63039d",
+    "results/E1027/report_artifact_manifest.json": "c20469d8fda77a0f3f57cd9a9f7506d368f05b3bd14089255eb14a92be7da841",
+    "results/E1027/v1/independent_audit.json": "154c9fdbd8bc1a6b44b0e2b84a9823ab3f630f56723e213d2be41a6634fa0474",
+    "results/E1028/report_artifact_manifest.json": "b19469ea9b6b7c813ae73ece2ce018092578f9a52329eafee2413a3a769da075",
+    "results/E1028/v1/independent_audit.json": "315441d542a0613133be58f9e3a5334dc368445699213cef64a1c84a06e52940",
+    "results/E1029/report_artifact_manifest.json": "a7e59f89813349cf9918067d0272045a6c11daacbccfca9d8c6807d453136d8f",
+    "results/E1029/v1/documentary_assessment.json": "46c6a2c4e0a06ccda991f054d77652d06c5f242a7e8a6c4836d6ebc07d30aeef",
+    "results/E1030/report_artifact_manifest.json": "ee9c46388603c84aea5ae58c6ceaedfd20253bea04463810cb9c6642a8bc6425",
+    "results/E1030/v1/documentary_assessment.json": "39812dcf0251e19bf4f9e61d3183ef25419c4ebd26b7111854d5146ed79d6976",
+    "results/E1031/report_artifact_manifest.json": "1462296341e4876db2352696ccbfefcbb37209c0064af8480030169b47de9c08",
+    "results/E1032/report_artifact_manifest.json": "7a56bfba8db52837bd425ee8ac3de420da8f745c0f32b618cddc04528bb9ef14",
+    "results/E1033/report_artifact_manifest.json": "8749d133ed1640cbdee694a45819cfa1810e46b8b36365aeb01601333f7e3dff",
+    "results/E1034/report_artifact_manifest.json": "dd1cde1cfecb349f2bc1cf27abf24cca61c65ca66e66356c6a3618adda941def",
+    "results/E1034/v1/documentary_assessment.json": "c2fbe7c24cf807a1dd51a2f7674d2f75d44823a92d29981c7eb425f8d9a1f351",
+    "results/E1035/report_artifact_manifest.json": "af6e32c0b2a1f0be43e247e002f7f6ffa28e0cdec5c7651824a6261734b27bda",
+    "results/E1036/report_artifact_manifest.json": "5a3818d460694226d07da2de33a11f2b10f646d6c3046a3e6ba603b82f1a4917",
+    "results/E1037/report_artifact_manifest.json": "17dff669d580fdcb478b5021d29de2c02870e5f3ae114a27b922b6a08d23a8f4",
+    "results/E1037/v1/independent_audit.json": "fbccef931d04626e1dbfa0ad4602474eaec16d83f2dc7ec703ca5e8cfdb6decc",
+    "results/E1038/report_artifact_manifest.json": "523dfe5238b73fc19795c68cff7c816799a51463c12ea51ad89c86ef47c6254f",
+    "results/E1038/v1/independent_audit.json": "17cc5fa82b542d7c6f4386153513dedf10076e7e5161fb2b9a84a6b1e444ef65",
+    "results/E1039/report_artifact_manifest.json": "98a832707e6f65904b908db96356cde83bd94b0fc3a612e9694eea77c59833f3",
+    "results/E1039/v1/independent_audit.json": "b018c30f30860b23bd7c443a7dd72e84907a39dc5212bcdba47b4f78e3994af5",
+    "results/E1040/report_artifact_manifest.json": "e5c338fc48fe36e2f27380a8e6700e42f56d2cada1319ab01b7a8c23508c956e",
+    "results/E1040/v1/independent_audit.json": "4db1fe4091f8f4155333212081191da1d7316d4ddfb545b5c6af1a49966144b5",
+    "results/E1041/report_artifact_manifest.json": "30244cb2c845a965d8f4d9e6715648460f500e3e136468f50f83867e3f885741",
+    "results/E1041/v1/documentary_assessment.json": "5ca4c20e0c1b6d3da5e335e0ad8d54e782cd153850b6823f442c4c8c2a4629c4",
+    "results/E1042/report_artifact_manifest.json": "2a42cab76fc52fe04c8828c159cba2f2fd88e1efc85901f6dd6862ea80bad98a",
+    "results/E1042/v1/independent_audit.json": "ddd662594152e954c7060b5e075a5550f84b2870b01b3da30cc635cf4021e6b2",
+    "results/E1043/report_artifact_manifest.json": "2f7174f63f10744404915e83e614f201bc1ffabd0305a567491d4c06a0ccafba",
+    "results/E1043/v1/documentary_assessment.json": "6c870a81b0c9a9da552ccf6c72cd84eb0425c9357025b1cfeba103509662fe31",
+    "results/E1043/v1/independent_audit.json": "e768f4393712a257b418d344852a239c02f626a0a776046fc193e3a86c8f284e",
+    "tools/E1044_claim_specs.py": "46e85315673409307d8a1ec8a0558491b798f84a6923b12abc5713753acba8ef"
+  }
+}

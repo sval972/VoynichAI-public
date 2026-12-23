@@ -1,0 +1,10 @@
+{
+  "status": "pass",
+  "verifier_sha256": "2ad1151bb448d02665756851253ec14e134c24abc5cc261da7fd451a116890f2",
+  "fixtures": 16,
+  "production_scaler_imported": false,
+  "independent_integer_power_comparisons": 192,
+  "conditional_rows_exact": 1106,
+  "prior_unique_hash_checks": 24845,
+  "seconds": 29.97401450000325
+}

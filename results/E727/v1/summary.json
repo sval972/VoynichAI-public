@@ -1,0 +1,17 @@
+{
+  "utc": "2026-10-16T17:05:15.849577+00:00",
+  "all_complete": true,
+  "fixtures": 32,
+  "systems": 6,
+  "small_queries": 186,
+  "small_analyses": 915,
+  "small_witnesses": 877,
+  "ambiguous_queries": 127,
+  "no_solution_queries": 28,
+  "large_count": "573147844013817084101",
+  "large_witnesses": 3,
+  "large_witnesses_truncated": true,
+  "censored_queries": 3,
+  "natural_or_native_queries": 0,
+  "seconds": 0.03459799999836832
+}

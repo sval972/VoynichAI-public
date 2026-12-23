@@ -1,0 +1,19 @@
+{
+  "full_acquisition_and_qualification": true,
+  "acquired_sources": 4,
+  "qualified_sources": 4,
+  "ready_rows_per_source": {
+    "fit01": 47,
+    "fit02": 8,
+    "fit03": 29,
+    "fit04": 8
+  },
+  "ready_rows_total": 92,
+  "ready_reference_characters": 1816,
+  "primary_data_gate_pass": false,
+  "failure": null,
+  "new_native_data": false,
+  "CAL_FINAL_author_test_exposed": false,
+  "model_fitted": false,
+  "source_truth_or_rights_certified": false
+}

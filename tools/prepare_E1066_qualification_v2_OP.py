@@ -1,0 +1,6 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import write,sha,now
+old='tools/qualify_E1066.py';s=(R/old).read_text();needle="base.replace(b'Digitised','digitised')";assert s.count(needle)==1;s=s.replace(needle,"base.replace(b'Digitised',b'digitised')");root="root=io.BASE+'/qualification'";assert s.count(root)==1;s=s.replace(root,"root=io.BASE+'/qualification/v2'");new='tools/qualify_E1066_v2.py';(R/new).open('x',encoding='utf8',newline='\n').write(s)
+write('data/metadata/E1066_qualification_v1_failure.json',dict(utc=now(),stage='OWNED_NEGATIVE_FIXTURE_CONSTRUCTION',error='bytes.replace supplied str replacement',original_qualifier=old,original_SHA256=sha(old),original_guard='logs/storage_resume_2026_10_03/OP_E1066_qualification_v1_guard.json',original_guard_SHA256=sha('logs/storage_resume_2026_10_03/OP_E1066_qualification_v1_guard.json'),new_qualifier=new,new_SHA256=sha(new),actual_retained_field_parses=0,new_source_requests=0,production_parsers_unchanged=True,original_fixtures_and_failure_preserved=True));print('E1066 original owned bytes-fixture construction failure retained; separate v2 qualifier prepared.')

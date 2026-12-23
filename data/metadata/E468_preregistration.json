@@ -1,0 +1,29 @@
+{
+  "frozen_utc": "2026-10-12T23:28:12.789037+00:00",
+  "bindings": {
+    "experiments/E468_REFERENCE_COMPLEX_UNIT_CONTROLS_PROTOCOL.md": "f4957cc277a1a31ab4f1bbf7d397005d076ad27ac51e51cd9cf5b1885936ece9",
+    "tools/E468_unit_views.py": "0fa06a1b33fa8d98f784d09df1bc111692d829a9931395379e8a6f40a16c9913",
+    "tests/test_E468_unit_views.py": "7a4111bb88bcbf8d8011329520a67f62a418525591349b94607daa148e5d7dab",
+    "tools/run_E468_complex_unit_controls.py": "df313b6c32188ef499c37dced4cb6f583e059a0b42236207d2e51a5fe6803d0b",
+    "tools/verify_E468_complex_unit_controls.py": "c75f346badb8c0bb3bed4c4108d0324e0532331dcff04bffb7a2faa4ac10e021",
+    "tools/freeze_E468_outputs.py": "a5ab3132bc4a38bb3577fd97d89004d74e5379c32f8fdda75b891e127c444d51",
+    "tools/register_E468_complex_unit_controls.py": "744fb585f2622a8255f2dda341a6010b74318e10a6e13b24951484bd7347cb59",
+    "results/E193/v1/reference_records.jsonl.gz": "4cce700f9c78e8f86f4da31e012b356c319636bec1fe1350c977f12a9ca86364",
+    "results/E193/v1/role_manifest.json": "6bfee6dce71740e9ddf2c842e912944bd93ca007b90c278ffeb7ca000822e830",
+    "data/metadata/E193_preregistration.json": "ec70e61266dac220b13f2ee96c1228212e7a74f7ab3741f095f478b0b3e6240b",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source_records": "results/E193/v1/reference_records.jsonl.gz",
+  "cohort_names": [
+    "udhr-hin.txt",
+    "udhr-mar.txt",
+    "udhr-nep.txt",
+    "udhr-san.txt"
+  ],
+  "producer_Unicode_version": "15.1.0",
+  "auditor_Unicode_version": "15.0.0",
+  "maximum_seconds": 300,
+  "maximum_derived_bytes": 104857600,
+  "maximum_views": 0,
+  "no_native_values": true
+}

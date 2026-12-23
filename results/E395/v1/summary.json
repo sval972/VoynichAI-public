@@ -1,0 +1,11 @@
+{
+  "correct": 69,
+  "wrong": 0,
+  "refused": 0,
+  "positives": 69,
+  "omissions": 138,
+  "pixel_variants": 138,
+  "full_control_graphs": 347,
+  "source_audit_binding": "982ea1ff663ab52eead53c5b96d2c05232e8d9db12bd2a4939f19b50378b745c",
+  "seconds": 41.88873400003649
+}

@@ -1,0 +1,15 @@
+{
+  "independent_line_audit": true,
+  "outcome": "CONTINUOUS_JOINT_ADVANTAGE",
+  "line_identities": 2257,
+  "cut_posteriors": 99948,
+  "count_events_rebuilt": 488552,
+  "model_fits_rebuilt": 10,
+  "bootstrap_draws": 4000,
+  "max_log_difference": 0.0,
+  "max_marginal_difference": 2.8199664825478976e-14,
+  "max_gain_bits_difference": 2.842170943040401e-14,
+  "seconds": 19.899004700011574,
+  "new_raw_source": false,
+  "protected_source": false
+}

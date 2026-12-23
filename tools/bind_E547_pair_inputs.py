@@ -1,0 +1,7 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+p=load('data/metadata/E547_preregistration.json');verify_bindings(p['bindings']);assert load('results/E547/qualification/independent_comparison_audit.json')['status']=='pass';assert load('results/E545/v1/independent_selected_file_audit.json')['status']=='pass_exact_selected_bytes_metadata_scope';primary=load('results/E547/primary_source/primary_source_receipt.json');assert primary['metadata_ready'];selected=load('results/E545/v1/selected_file_byte_receipt.json');assert sha(primary['raw_path'])==primary['sha256'] and sha(selected['raw_path'])==selected['sha256'];paths=['results/E547/qualification/summary.json','results/E547/qualification/independent_comparison_audit.json','results/E547/primary_source/primary_source_receipt.json','results/E545/v1/selected_file_byte_receipt.json','results/E545/v1/independent_selected_file_audit.json',primary['raw_path'],selected['raw_path']];target=Path('data/metadata/E547_pair_input_binding.json');assert not target.exists();dump(target,dict(frozen_utc=datetime.now(timezone.utc).isoformat(),before_native_TIFF_pixel_access=True,bindings={s:sha(s) for s in paths},primary_path=primary['raw_path'],selected_path=selected['raw_path']))

@@ -1,0 +1,63 @@
+{
+  "frozen_utc": "2026-10-09T01:04:10.361395+00:00",
+  "bindings": {
+    "experiments/E378_NATIVE_JOINT_LEXICAL_DESIGN.md": "2042d8f286aea4b730b83d4bf1c307c78705ccc0a8627744b346761e1c41b99a",
+    "experiments/E378_NATIVE_JOINT_LEXICAL_PROTOCOL.md": "f354ea1da522bbf1da194cb1d48fbd7058851d20a7c5749e03379a82f199aee5",
+    "results/E371/v1/PAIR_candidate_rank.json": "1b3da21c5551f3bdd272cfb5b21cef9de5302fc9f32c04c9e0cc085baa5438c1",
+    "results/E371/v1/PAIR_all_surface_nodes.jsonl.gz": "8eade3ed38cecc41df2340219ce16e74271e4b98081a8693724ff895fe7c7a51",
+    "results/E371/v1/independent_validation.json": "b2984164487bfe2e5b303a6a8f7575036b1b9d743ec936d3ca200417f004b274",
+    "results/E366/v1/TRAIN_source_row_ledger.jsonl.gz": "8f113c1a4e3a525061a456cd9cc798af93b35b38b404439aed4e1974029d10f2",
+    "data/metadata/E373_physical_observations_v1.json": "116772950918109aec4290fb7a40fb40d0cbc49bfe150b35defd6129ac6e005e",
+    "data/metadata/E373_physical_observation_freeze.json": "829c1364f67e31cfc64ed0efaab12806380fd20f0d400619c09892f01d92a65a",
+    "results/E377/v1/fitting_vocabularies.json": "482241048ddb9cc904cfa1c4c16dc225d1aa1204a33c592b6ea716a15674e8c2",
+    "data/metadata/E377_case_freeze.json": "60b0191c0726b171031b6713243a2b739b283445902e9b25068566498dee9118",
+    "results/E377/v1/independent_validation.json": "dfe0498267aa0bd84d30ef57920f0258c32ac162f809305ab365785b137a06c8",
+    "results/E377/v1/summary.json": "4d6a7842b46f4bf48cca722510c5f2f28c260e6743fc739edafc660527d07e67",
+    "results/E377/v1/false_unique_source_omission_example.json": "ba7c6b97dcc6dd167bcd919134a1a096b22af5ccd7475d466b8b40b2c60c4289",
+    "results/E063/v1/lexicons.jsonl.gz": "f83e55cbf65a1b9b361b7e872fa83bcc68749af14863d07893bac0003bda9cd9",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/E378_audit_relations.py": "e1d467f68361d336730590b38b716b650d9da84443a6a79e95975964c6baf138",
+    "tests/test_E378_audit_relations.py": "05dba17fafdbb9855033610831eee7dc9a9cf5f4dc8623975bca46070b85c35f",
+    "tools/register_E378_native_lexical.py": "19a6d99dd3b0443351af6338872437781aad1f248057c9b2a1fa7ab1af726f09",
+    "tools/run_E378_native_lexical.py": "3b16929999c473a9012ebbf6f54c264faa513c965414e0cea986a5ec82b590da",
+    "tools/verify_E378_native_lexical.py": "f8d406d2cb5b8247412ca3d0c70f5ae3caf8c4d2964e09d0b910265259f60b29",
+    "tools/E376_joint_lexical_constraints.py": "d9ee5b3b5424c51174d78ed9820db8562bb778ffe81a205fd8c657370910b8a1",
+    "tests/test_E376_joint_lexical_constraints.py": "e3d4f3f6e667b7265913d16562ca1085af82945cb3853f4164f50da84e1d992e"
+  },
+  "queries": [
+    "okaiin",
+    "otol",
+    "otaiin",
+    "okol",
+    "okaly",
+    "otaldy"
+  ],
+  "views": [
+    "AR_LETTERS",
+    "EN_LETTERS",
+    "HE_FINAL",
+    "LA_EXPANDED"
+  ],
+  "source_types": [
+    3211,
+    1112,
+    2938,
+    2554
+  ],
+  "prefixes": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "solution_cap": 10000,
+  "node_cap": 200000,
+  "independent_join_state_cap": 200000,
+  "math_seconds_cap": 300,
+  "artifact_cap_bytes": 52428800,
+  "prior_false_uniqueness_gate": "FAIL",
+  "native_key_truth_unknown": true,
+  "protected_sources_closed": true
+}

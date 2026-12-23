@@ -1,0 +1,27 @@
+{
+  "utc": "2026-10-22T15:22:29.579119+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_external_call": true,
+  "candidate_identity_contents_annotations_UNVERIFIED": true,
+  "annotation_task_not_ink_unit_or_TRAIN_admission": true,
+  "unused_DIBCO2017_history_not_executed_experiment": true,
+  "semantic_observers": 1,
+  "bindings": {
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d",
+    "data/metadata/E1022_postseal_additional_exposure_note.json": "1b76ccf1d2ff020518a527452a4e875f4f13fc67ac25fe7416b67adc06315b42",
+    "data/metadata/E1025_input_spec.json": "dddc8ea0ae3e3fe98e3fa391d5c7a4d750b40d17aedfde13ad76ecfa3a7e8be9",
+    "data/metadata/E1025_proposed_AMADI_history.json": "26f8c94b61d9722eda166e829429843d7bf752e3d47de4841dff6aa6f1b1de41",
+    "data/metadata/E1025_proposed_namespace_history.json": "573cbcde182c11fbcfcf6861ba8da82a530fd9f6f153501724dda837e85d518e",
+    "experiments/E1025_AMADI_TASK_DOCUMENTARY_PROTOCOL.md": "1f6296b08b718c61bdafb34ab415882c755629c0c28bdc29e72566518979aa45",
+    "reports/E920_BINARIZATION_LOCATOR_REPORT.md": "8f0877e011e0916268deb306650f99d53a1bf97b93e73fc09eba27807b2f7477",
+    "reports/E921_LABEL_MEANING_ROLE_REPORT.md": "f347aa9df550e8ba4fb77d51d1027a8bd6907850f2f30c97cee1eb7fb052a43c",
+    "reports/E937_DISTINCT_2016_METADATA_UNAVAILABLE_REPORT.md": "7916f9b2f73455d3e5243192205263e3352e9ff5e8b41332174e00e48ff436de",
+    "reports/E940_DBLP_METADATA_UNASSESSED_REPORT.md": "a76b233f8bf61d354a1da9d764112934f776ee76d6acc2e82d55076dafd7cad4",
+    "reports/RESEARCH_DECISION_AFTER_E1024.md": "02a3f4a30b429aed3a251d2062055b8d3ee3b69cbb573d28f5ffc0eb7045d219",
+    "results/E1024/v1/independent_audit.json": "6d878761dd112f446cb915f9ea3cfbd976e413e14d8313e9dba64c62317f3db6",
+    "results/E920/report_artifact_manifest.json": "4afee393e48ed57fda1d4e4c00f44ad49d5cafdded6f840fffbc21e0839b7876",
+    "results/E921/report_artifact_manifest.json": "3af26bf3dc469bae413e82595e948beaa4bf148a5916fa89504eacdea256f6fa",
+    "results/E937/report_artifact_manifest.json": "48465ce21bcdeb8c5aba4809e9a71ca88e454b3b508fd94d56f6d0ef925594d3",
+    "results/E940/report_artifact_manifest.json": "e57a12922073aa8404b93f8ccb9f700e35eb9ae92ab8ea42d22cef7e7f7d6afc"
+  }
+}

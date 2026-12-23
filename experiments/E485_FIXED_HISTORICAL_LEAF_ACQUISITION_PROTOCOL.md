@@ -1,0 +1,7 @@
+# E485 — Acquire only the two fixed historical text leaves
+
+E484 fixed selections, same order. For each advertised Image API2service use `info.json` then `full/full/0/default.jpg`, following the official IIIF2.1.1syntax checked13October2026UTC (https://iiif.io/api/image/2.1/). Require infoID and width/height equal frozen manifest dimensions, and no explicit maxArea/maxWidth/maxHeight restriction below full dimensions. If absent/invalid, retain failure and skip its image; no page/size replacement.
+
+At most4GETs, no retries, up to2redirects per GET only to identicalHTTPSresource,30seconds socket timeout,180seconds total. Metadata cap256KiB; image cap80MiB (one4096byte cap-crossing chunk retained);120million pixels per source. Preserve rawbytes/headers/errors/partials/SHA256. Verify positive exactdimensions before decode, RGBconversion derived explicitly; originalJPEGunchanged. No manualviews, crops, rotation/contrast/lettersegmentation, sourcewordextraction or native/protected data.
+
+P1strict info fixtures and independent rawchecksum/directJSON/OpenCVpixel audit pass. P2both fixedimagesavailable at frozen dimensions; missing/failedsource means NOT_READY, no substitution. No script/sound/language similarity claim. Preserve tentativeŚāradādate/damagedleaf andJaina1rrole uncertainty. Freeze outputs beforeaudit. Expected1–3minutes/<165MBdisk/<1.5GBRAM, stoponstorageevent, partialreceipts aftereachrequest. Reportplainlanguage.

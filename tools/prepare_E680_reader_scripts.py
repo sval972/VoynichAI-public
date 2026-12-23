@@ -1,0 +1,8 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys,ast
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings
+verify_bindings(load('data/metadata/E678_source_code_freeze.json')['bindings']);old=Path('tools/build_E678_source_lattices.py').read_text(encoding='utf8');new=old.replace('E678','E680');start=new.index("bridge=load('results/E676");end=new.index("alignment,=read(",start);new=new[:start]+"key=load('results/E680/v1/BRIDGE/supplied_code_relation.json');assert len(key)>=76;"+new[end:];new=new.replace("'source_code_freeze']","'source_code_freeze','bridge_output_freeze']");p=Path('tools/build_E680_source_lattices.py');assert not p.exists();ast.parse(new);p.write_text(new,encoding='utf8')
+old=Path('tools/evaluate_E678_frozen_lattices.py').read_text(encoding='utf8');new=old.replace('E678','E680');q=Path('tools/evaluate_E680_frozen_lattices.py');assert not q.exists();ast.parse(new);q.write_text(new,encoding='utf8');paths=[p.as_posix(),q.as_posix(),'tools/prepare_E680_reader_scripts.py','tools/build_E678_source_lattices.py','tools/evaluate_E678_frozen_lattices.py'];f=Path('data/metadata/E680_reader_script_derivation.json');assert not f.exists();dump(f,dict(utc=datetime.now(timezone.utc).isoformat(),bindings={x:sha(x) for x in paths},changes='Experiment/output IDs and read newly frozen supplied relation instead of rebuilding old76code key. Reader, context, projection, unknown and target scoring unchanged.',before_bridge_or_corpus_evaluation=True))

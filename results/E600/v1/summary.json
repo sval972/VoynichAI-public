@@ -1,0 +1,10 @@
+{
+  "status": "COMPLETE_PENDING_AUDIT",
+  "processed": 9489,
+  "counts": {
+    "POSSIBLE": 4836,
+    "IMPOSSIBLE": 4653
+  },
+  "seconds": 6.392894199932925,
+  "no_native_inference": true
+}

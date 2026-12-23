@@ -1,0 +1,21 @@
+{
+  "full_budget_completed": true,
+  "completed_rounds": 600,
+  "updates_per_arm": 38400,
+  "new_updates_per_arm": 11520,
+  "outputs": 1248,
+  "tasks": 1248,
+  "balanced_sample_counts": {
+    "fit01": 4800,
+    "fit02": 4800,
+    "fit03": 4800,
+    "fit04": 4800
+  },
+  "source_fit_prediction_pass": true,
+  "background_refusal_prediction_pass": false,
+  "primary_engineering_prediction_pass": false,
+  "secondary_budget_prediction_pass": true,
+  "CAL_FINAL_author_test_native_exposed": false,
+  "source_glyph_truth_certified": false,
+  "training_only": true
+}

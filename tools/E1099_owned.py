@@ -1,0 +1,5 @@
+import copy,json
+from tools import E1099_io as io
+def envelope(value='https://zenodo.org/records/123',raised=False):return dict(index=0,call_args=io.read(io.SPEC)['call'],started_utc='2026-10-22T00:00:00+00:00',finished_utc='2026-10-22T00:00:01+00:00',return_value=value,tool_raised=raised)
+def bind(root,value='https://zenodo.org/records/123',packet=None,raw_override=None):
+ io.local(root).mkdir(parents=True,exist_ok=False);p=copy.deepcopy(io.read(io.SPEC));p.update(raw=root+'/raw.json',original=root+'/original.json',capture_receipt=root+'/receipt.json');e=envelope(value)if packet is None else packet;raw=json.dumps(e,ensure_ascii=True,indent=2).encode()+b'\n'if raw_override is None else raw_override;original=json.dumps(e.get('return_value'),ensure_ascii=True,indent=2).encode()+b'\n';io.local(p['raw']).open('xb').write(raw);io.local(p['original']).open('xb').write(original);io.write(p['capture_receipt'],dict(raw_path=p['raw'],original_path=p['original'],raw_SHA256=io.sha(p['raw']),original_SHA256=io.sha(p['original']),raw_bytes=len(raw),original_bytes=len(original)));return p

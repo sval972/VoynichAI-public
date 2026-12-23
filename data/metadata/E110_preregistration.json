@@ -1,0 +1,22 @@
+{
+  "frozen_utc": "2026-10-01T02:55:55.645402+00:00",
+  "protocol": "experiments/E110_methods_synthesis_protocol_v1.md",
+  "sha256": "b552b3922d805e5b5f1f904dae207d11553c096d59c43e539e1a5f1d9ca137ef",
+  "input_hashes": {
+    "results/E103/report_artifact_manifest.json": "c34ae1e5263e63d06b00c2c55733b40243093534b87cb281f91b6ddcd2929b2d",
+    "results/E104/report_artifact_manifest.json": "339521bde3fa5ea39b039f818a384bc0e81c06078665a4dc1bdbcaed309914f4",
+    "results/E105/report_artifact_manifest.json": "ff5b26d2fe20889e63634428a2e36a0a33e74b09e7ec6f1d1f5a08f4ec1f3ff1",
+    "results/E106/report_artifact_manifest.json": "ecdde38aa56283835e533a2ab1f6d2a187c8ff63f280b71d3a2ecc293b701fad",
+    "results/E107/report_artifact_manifest.json": "ba7e10bdc483324f477d36d913409d7a9d532fa2d509a816e48cf48fdf112bf8",
+    "results/E108/report_artifact_manifest.json": "f29a3646208e2864137f23d5f1879b5e3cb512b2d309453063fabafa86946a06",
+    "results/E109/report_artifact_manifest.json": "ce1ae86959b92fc377027674e26799cc82d18b945b54a45f6f6c79c24287f171",
+    "results/E104/v1/summary.json": "9f9e9bc34609f0ef57b2d2ea8ac98b7840729be90ed75b2328d0de0d6f9fc76f",
+    "results/E105/v1/summary.json": "5d332164ff103358d48995af31bbe8ccddad19e507d0609844b737f51921caaf",
+    "results/E106/v1/summary.json": "384f0ed26f8687057675041d851c995b2993a6347ed9174f53436b940c43e17c",
+    "results/E107/v1/summary.json": "80438164dbf812af763f072401cfac8361a3b9fa5962c9990188c9e0c13a5a92",
+    "results/E108/v1/summary.json": "423504b20edcf582179569e002ca57ab3943c8254a3e92d9c0a4f70e124fb8a5"
+  },
+  "prior_unique_hash_checks": 6784,
+  "main_holdout_used": false,
+  "retrospective_synthesis": true
+}

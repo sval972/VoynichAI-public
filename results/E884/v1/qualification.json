@@ -1,0 +1,109 @@
+{
+  "utc": "2026-10-20T02:50:48.899278+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 56,
+  "cases": [
+    "literal_URL_both_implementations",
+    "URL_refusal_1",
+    "URL_refusal_2",
+    "URL_refusal_3",
+    "URL_refusal_4",
+    "URL_refusal_5",
+    "URL_refusal_6",
+    "URL_refusal_7",
+    "URL_refusal_8",
+    "URL_refusal_9",
+    "URL_refusal_10",
+    "URL_refusal_11",
+    "relative_server_location",
+    "redirect_refusal_13",
+    "redirect_refusal_14",
+    "redirect_refusal_15",
+    "headers_both_positive",
+    "header_refusal_17",
+    "header_refusal_18",
+    "header_refusal_19",
+    "header_refusal_20",
+    "header_refusal_21",
+    "header_refusal_22",
+    "header_refusal_23",
+    "header_refusal_24",
+    "header_refusal_25",
+    "header_refusal_26",
+    "header_refusal_27",
+    "header_refusal_28",
+    "stream_exactcap",
+    "stream_short",
+    "stream_overflow",
+    "stream_no_CL",
+    "stream_empty",
+    "stream_read_error",
+    "native_positive_35",
+    "native_positive_36",
+    "native_refusal_37",
+    "native_refusal_38",
+    "native_refusal_39",
+    "native_refusal_40",
+    "native_refusal_41",
+    "staged_good",
+    "staged_redirect",
+    "staged_network_error",
+    "staged_bad_host",
+    "staged_cycle",
+    "staged_redirect_limit",
+    "staged_error_status",
+    "staged_short",
+    "staged_overcap",
+    "staged_wrong_media",
+    "staged_duplicate_length",
+    "staged_gzip",
+    "staged_wrong_length",
+    "staged_wrong_expected_hash"
+  ],
+  "staged_failures": [
+    {
+      "mode": "failed_worker",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "missing_result",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "deadline",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "corrupt_receipt",
+      "corruption_or_changed_command_refused": true
+    },
+    {
+      "mode": "native_failed",
+      "corruption_or_changed_command_refused": true
+    },
+    {
+      "mode": "native_timeout",
+      "P0": "PARTIAL_REQUIRED_STAGE_OR_DEADLINE"
+    },
+    {
+      "mode": "native_output_mismatch",
+      "corruption_or_changed_command_refused": true
+    }
+  ],
+  "external_requests": 0,
+  "owned_native_hashes_of_synthetic_bytes": true,
+  "reference_budget180_split_flat_owned_worker60_native120_no_nested_process": true,
+  "exactcap_EOF_probe_one_excess_byte_separate_error_evidence": true,
+  "reused_HTTP13_reader5_process3_gate10_NOTfresh": true,
+  "reused_bindings": {
+    "results/E857/v1/qualification.json": "e153147d80de2489efdf43d2b94fbdecb0fd556a2d4eede4dbfefd81e34f2bd3",
+    "results/E865/v1/qualification.json": "4642471a89de0f5b6d9fc7b5c830aaedd754822bba0faf6161c1ffd54e9f943e",
+    "results/E865/v1/qualification_batch.json": "c47c36b9c9f3a299f904b2913e6e84df2525c4714d195791edb12c21aff007bc"
+  },
+  "all_owned_children_ended": true
+}

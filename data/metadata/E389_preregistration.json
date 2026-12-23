@@ -1,0 +1,36 @@
+{
+  "frozen_utc": "2026-10-09T02:27:57.521500+00:00",
+  "bindings": {
+    "experiments/E389_PRINTED_PARTITION_AMBIGUITY_PROTOCOL.md": "dc7daeca70e8a32ccaf25e8a68a4cb923152b7fbf012181e158326183261fcc5",
+    "tools/E389_partition_diagnostics.py": "abc14e6fcbdeebcd58382bd9f2ce443e1502f0f66098f36cead1aa8b48f64ae5",
+    "tests/test_E389_partition_diagnostics.py": "09c9eae3d3adc3a26a0c71daa25fa4746bb96c4001ec803657a1ea74d8af14ef",
+    "tools/run_E389_partition_diagnostics.py": "2f56a668d4a01cd8454ec07a41b6891ea243bf158729eb5a33ca507a6a500b1b",
+    "tools/verify_E389_partition_diagnostics.py": "9f401909fcdc118255fcd6dc5c5f5a8e882047e6303b860f71292a62738a5ca5",
+    "tools/register_E389_partition_diagnostics.py": "048a65786c431b806f1fabe725b3ee621b78951273db04d292b1a9d155f0d7e7",
+    "tools/E388_target_sequence_count.py": "412dce98e8ade0902b24c791a378468655b436af30a79d2561479f854583934e",
+    "tools/E386_sequence_graph.py": "6f67b809f9ad60a631b7f4550ce625bce027e7afd11290f2302198cf0bfcfea7",
+    "tests/test_E388_target_sequence_count.py": "1424824e4f135e240fc69ce48a52a5d734299147a9220500e84ee2ad402f6bb5",
+    "results/E388/v1/independent_validation.json": "3094b6ce389d2c23c7ac90dd24e5a17d0a6aa2959b719507c0c05905c2f2ed7b",
+    "data/metadata/E387_preregistration.json": "7e425f69f72426346a647988c87dcbcfa6772f4577f5a4fb7b51418a7dc0ddb2",
+    "data/metadata/E387_case_freeze.json": "ae82b74e296456b17219e9d2e87be6c6f4b5bf1b186b6ce5636df2bc6e4a49cb",
+    "results/E387/cases/positive_cases.jsonl.gz": "6152cffa8b8d51b3a3e9c9eeadb753325dcb7288a398768e28438ab0986dc147",
+    "results/E387/v1/all_positive_interval_graphs.jsonl.gz": "f23d9f5ab61e43d7fac86433fd2bce3fb1fe6e316bb8ce508cb87e1ba1e54574",
+    "results/E387/v1/base_normalized_patterns.jsonl.gz": "fbf020ad43aab5ddcb7bdda47cddd2706f41a516c78f19ca4fc95ab495b141c0",
+    "results/E387/v1/summary.json": "bf1acb584659a313610818e1a5b5c6d7392e61a09379c7047e2e9033a244698d",
+    "results/E387/v1/independent_validation.json": "d7d02a6a5d33bf47345340a52eaefe00ba8b9e3d47b1327dcd2b158164e12b44"
+  },
+  "outcome_informed_diagnostic": true,
+  "old_reader_failure_unchanged": true,
+  "source_known_public_construction_not_native": true,
+  "cases": 207,
+  "fixtures": 17,
+  "seconds_cap": 300,
+  "artifact_bytes_cap": 52428800,
+  "predictions": [
+    "D1",
+    "D2",
+    "D3",
+    "D4"
+  ],
+  "target_not_used_for_reading": true
+}

@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "report_sha256": "749f4cf97770d6f8d4d3538d50aa445d07c3051090ff1dfe0a9446d662c23c10",
+  "writer_sha256": "3532222fe4cf19b8fa6befc3e152e12022b47edd43545c40043b9036b44d9755",
+  "plain_language": true,
+  "narrow_failures_preserved": 1006,
+  "uncertified_global": 516,
+  "score_only": true
+}

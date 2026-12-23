@@ -1,0 +1,16 @@
+{
+  "all_complete": true,
+  "fixtures": 10,
+  "base_questions": 1024,
+  "alternate_questions": 1024,
+  "fixed_examples": 11,
+  "stress_cases": 2,
+  "entire_result_objects_equal": true,
+  "search_AST_identical_except_name_and_count_callee": true,
+  "independent_full_map_boundary_replay": true,
+  "stress_counts_verified_by_binomial_inclusion_exclusion": true,
+  "large_counts_exact": true,
+  "E692_code_and_outputs_unchanged": true,
+  "E693_not_yet_prepared": true,
+  "no_actual_source_or_native_use": true
+}

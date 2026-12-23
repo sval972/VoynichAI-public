@@ -1,0 +1,25 @@
+{
+  "utc": "2026-10-15T17:42:16.584752+00:00",
+  "before_bounded_omission_implementation": true,
+  "bindings": {
+    "experiments/E665_BOUNDED_LEXICAL_OMISSION_QUALIFICATION_PROTOCOL.md": "947c5ce53569c20e2edd6652e1ed2ba8b159f2349b460616c3804b421f4c6818",
+    "tools/register_E665_omission_qualification.py": "bf772f58d904e4bdf5de5c6ce3a00f80106fd26e1a40c87a0c34bb7ca9a97f48",
+    "results/E664/report_artifact_manifest.json": "e1763a6c6d01be5d191502b21ac2912145b5f2a879c8735b632dc2155866b5b0",
+    "results/E664/v1/QUALIFICATION/all_cases.jsonl.gz": "bed8f551d906d5cf9dbdbe7554afe0ce49ccab62b727ff79711abbb9e08f6f17",
+    "results/E664/v1/QUALIFICATION/independent_qualification_audit.json": "e60e1812b251b953af500ed5d08e816dd7aff26f6a24410c6c8fa0f0147ef5b7",
+    "results/E664/v1/LENGTH_BRANCH_QUALIFICATION/all_cases.jsonl.gz": "b6294b875effe25805e68027993ea241930d0187c5e90b1d61a24a43a6ebfe95",
+    "results/E664/v1/LENGTH_BRANCH_QUALIFICATION/independent_branch_audit.json": "84f068b5497cd9c50228b6b201eeee8b1ebd58504e594cf28059b13a23ee9ee0",
+    "src/statistics/forced_dictionary_extension.py": "c333350004f097de43e2dae37885e1617313aa90d249ea8ab2bf458029266dfb",
+    "tools/E664_independent_trace.py": "db80a0a5db62aeee39ddc55a46534ad96ef12d712f3422d1fad8ae3395960793"
+  },
+  "primary_cases": 132096,
+  "branch_cases": 1024,
+  "strict_B0_comparisons": 44032,
+  "phase_seconds": 600,
+  "max_artifact_bytes": 268435456,
+  "max_rounds": 64,
+  "max_checks": 5000000,
+  "max_word_steps": 200000,
+  "stop_marker": "cache/E665_STOP_AFTER_CURRENT_CASE",
+  "no_medical_native_or_language_result": true
+}

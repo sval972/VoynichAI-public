@@ -1,0 +1,15 @@
+{
+  "all_complete": true,
+  "utc": "2026-10-15T20:22:55.588774+00:00",
+  "qualification_cases": 2048,
+  "page_text_operations": 411,
+  "label_operations": 78,
+  "label_bars": 3,
+  "bar_fill": "WHITE_GRAY1",
+  "bar_no_paint_certificates": 0,
+  "source_font20_unembedded": true,
+  "glyph_bounds_withheld": true,
+  "no_producer_state_or_classifier_imports": true,
+  "external_pypdf_parser_shared": true,
+  "no_answers_images_or_key_changes": true
+}

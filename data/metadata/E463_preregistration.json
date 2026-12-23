@@ -1,0 +1,35 @@
+{
+  "frozen_utc": "2026-10-12T22:52:47.849043+00:00",
+  "bindings": {
+    "experiments/E463_SOURCE_ORIENTATION_HINTS_PROTOCOL.md": "9b4327d57bda5473d02ff8637bddfcd9863301def0936f7492bbdd919a17894e",
+    "tools/E463_orientation_hints.py": "41a695d5e247092d37fbaefe09623117980455f3025eaef5a2705c2cbf53d7c9",
+    "tests/test_E463_orientation_hints.py": "f7ff3987a4ef2145b9b89db2b255fd152ab1f481aa38575a214684f93132ccd2",
+    "tools/run_E463_orientation_hints.py": "b712500c1c95f0ecfa639a280ec6a0b1d3593a5e574589c8bb5d57992d313718",
+    "tools/verify_E463_orientation_hints.py": "da43b63cbe205c4ae3f0bfa9cde1aa171a4a10a3035c461f17d6616d0ad7bb5f",
+    "tools/freeze_E463_outputs.py": "99f0eb7f8db73d7aed3992cbc62c26d8dd944f636d440fc4beecdbd5917635bd",
+    "tools/register_E463_orientation_hints.py": "0018967c39cdb5e8dc8a60947933ab4a159aec070e4a0bfda5c309c11e52b6b3",
+    "data/raw/E437_tracing_metadata/rosettes/gallows/f85v_86r_P1.json": "92b65661c07a09b8a6983f11ccccac094ff1354b14a70cdbcfcf66e7f5cad660",
+    "results/E438/v1/mapped_records.json": "24738923d630e749828856785999127865f3841148df6413897cf2a0be310fd4",
+    "results/E437/v1/structural_inventory.json": "32d69e59c677cf4ed3f94bfefde30870f1d6c1a943a2076b5637b5a6cf18f1c9",
+    "data/raw/E433_annotation_docs/scripts/rebuild_overlay_defaults.py": "350c70b814964d4e10742b1a8896790f115950e4b7759d0e53bfa1e7e2577a3a",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "source_path": "data/raw/E437_tracing_metadata/rosettes/gallows/f85v_86r_P1.json",
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "maximum_views": 0,
+  "maximum_seconds": 300,
+  "whitelist_fields": [
+    "id",
+    "inclination",
+    "ringCenter.cx",
+    "ringCenter.cy",
+    "wordVec",
+    "x1",
+    "y1",
+    "x2",
+    "y2"
+  ],
+  "source_convention_not_physical_ground_truth": true
+}

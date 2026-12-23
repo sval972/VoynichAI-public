@@ -1,0 +1,272 @@
+{
+  "utc": "2026-10-21T10:14:36.533303+00:00",
+  "status": "PASS",
+  "hand_extrema_cases": [
+    [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      0,
+      3,
+      0,
+      1
+    ],
+    [
+      1,
+      2,
+      1,
+      3,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      0,
+      6,
+      0,
+      2
+    ],
+    [
+      2,
+      2,
+      1,
+      15,
+      1,
+      2
+    ],
+    [
+      2,
+      2,
+      9,
+      15,
+      1,
+      2
+    ],
+    [
+      2,
+      2,
+      3,
+      3,
+      1,
+      1
+    ],
+    [
+      2,
+      2,
+      15,
+      15,
+      1,
+      1
+    ]
+  ],
+  "small_exhaustive_grids": [
+    {
+      "intervals": 3,
+      "completion_visits": 4,
+      "binary_masks": 2,
+      "all_certificates_verified": true,
+      "all_extrema_match_complete_enumeration": true,
+      "direct_endpoint_witnesses": [],
+      "diagonal_counterexample": null,
+      "prediction_pass": true,
+      "source_free": true,
+      "physical_ink_bounds_and_letter_identity_NOT_ESTABLISHED": true
+    },
+    {
+      "intervals": 9,
+      "completion_visits": 16,
+      "binary_masks": 4,
+      "all_certificates_verified": true,
+      "all_extrema_match_complete_enumeration": true,
+      "direct_endpoint_witnesses": [],
+      "diagonal_counterexample": null,
+      "prediction_pass": true,
+      "source_free": true,
+      "physical_ink_bounds_and_letter_identity_NOT_ESTABLISHED": true
+    },
+    {
+      "intervals": 9,
+      "completion_visits": 16,
+      "binary_masks": 4,
+      "all_certificates_verified": true,
+      "all_extrema_match_complete_enumeration": true,
+      "direct_endpoint_witnesses": [],
+      "diagonal_counterexample": null,
+      "prediction_pass": true,
+      "source_free": true,
+      "physical_ink_bounds_and_letter_identity_NOT_ESTABLISHED": true
+    },
+    {
+      "intervals": 81,
+      "completion_visits": 256,
+      "binary_masks": 16,
+      "all_certificates_verified": true,
+      "all_extrema_match_complete_enumeration": true,
+      "direct_endpoint_witnesses": [],
+      "diagonal_counterexample": null,
+      "prediction_pass": true,
+      "source_free": true,
+      "physical_ink_bounds_and_letter_identity_NOT_ESTABLISHED": true
+    }
+  ],
+  "hand_binary_counts": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      15,
+      1
+    ]
+  ],
+  "invalid_cases": [
+    "boolwidth",
+    "floatwidth",
+    "zerowidth",
+    "width4",
+    "negativeheight",
+    "height4",
+    "eight",
+    "boolconnect",
+    "wrongscope",
+    "boolexpected",
+    "floatexpected",
+    "negativeexpected",
+    "hugeexpected",
+    "extra",
+    "missing",
+    "notdict",
+    "negative",
+    "outside",
+    "not_subset",
+    "boolL",
+    "boolU",
+    "floatL"
+  ],
+  "auditor_corruption_refusals": [
+    "cover",
+    "matching",
+    "independent",
+    "H",
+    "minwitness",
+    "maxwitness",
+    "boolminimum",
+    "floatmaximum",
+    "edge_not_present",
+    "missing_interval",
+    "duplicate_interval",
+    "binary_count",
+    "total_visits",
+    "interval_visits",
+    "reference_extremum",
+    "grid_binding"
+  ],
+  "order_independence": true,
+  "strict_refusals": [
+    "duplicate",
+    "nonfinite",
+    "surrogate",
+    "badUTF8",
+    "duplicate_final_key"
+  ],
+  "fresh_full_final_entries": [
+    {
+      "name": "positive",
+      "final": "results/E948/v1/qualification/positive_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "EXACT_COMPONENT_EXTREMA_VERIFIED",
+      "prediction": true
+    },
+    {
+      "name": "negative",
+      "final": "results/E948/v1/qualification/negative_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "EXACT_COMPONENT_EXTREMA_CONTRADICTED",
+      "prediction": false
+    },
+    {
+      "name": "refusal",
+      "final": "results/E948/v1/qualification/refusal_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction": null
+    },
+    {
+      "name": "exception",
+      "final": "results/E948/v1/qualification/exception_final.json",
+      "P0": "PASS_SCOPED_PROVENANCE",
+      "P1": "NOT_READY_CONTRACT",
+      "prediction": null
+    }
+  ],
+  "real_actor_partial_controls": [
+    {
+      "name": "A_failure",
+      "final": "results/E948/v1/qualification/A_failure_final.json"
+    },
+    {
+      "name": "A_missing",
+      "final": "results/E948/v1/qualification/A_missing_final.json"
+    },
+    {
+      "name": "A_deadline",
+      "final": "results/E948/v1/qualification/A_deadline_final.json"
+    },
+    {
+      "name": "B_failure",
+      "final": "results/E948/v1/qualification/B_failure_final.json"
+    },
+    {
+      "name": "B_missing",
+      "final": "results/E948/v1/qualification/B_missing_final.json"
+    },
+    {
+      "name": "B_deadline",
+      "final": "results/E948/v1/qualification/B_deadline_final.json"
+    }
+  ],
+  "standalone_success": true,
+  "all_owned_children_ended": true,
+  "no_actual_3x3_exhaustive_run": true,
+  "source_free": true
+}

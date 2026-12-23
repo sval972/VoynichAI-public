@@ -1,0 +1,28 @@
+{
+  "utc": "2026-10-19T02:23:21.741018+00:00",
+  "before_model_implementation_and_actual_comparison": true,
+  "inputs": [
+    "results/E820/v1/observations/14_observation.json",
+    "results/E820/v1/observations/15_observation.json",
+    "results/E820/v1/observations/position_decision.json",
+    "results/E820/v1/independent_audit.json",
+    "results/E820/report_artifact_manifest.json",
+    "data/metadata/E820_exposure_log.json"
+  ],
+  "expected_forward": 12,
+  "expected_inverse": 27,
+  "expected_unknown_class_ambiguous_sites": 2,
+  "expected_ambiguous_original_cases": 4,
+  "known_source_development": true,
+  "no_new_raw_body_view_native_or_network": true,
+  "bindings": {
+    "experiments/E821_WILLIS_CONDITIONAL_PLACE_PROTOCOL.md": "d129cc86210eae2f0ecf83ef1d0d6c201daa193780461da70691810747779fbd",
+    "tools/prepare_E821_registration.py": "516078b84b9c7efd91853454d1c4b29ff10c2734a7b4ddeb508c67ba68b0d0ee",
+    "results/E820/v1/observations/14_observation.json": "84c12aec8ee3d58ef6b713be3b37ff7ca8ebad41caa2f4e8809d17b8b3189d10",
+    "results/E820/v1/observations/15_observation.json": "360152eb543e5b8bfb516ba4864a3143a86a6f59c356dd38fb6ca7441d61baf6",
+    "results/E820/v1/observations/position_decision.json": "53fb39d642a5fbc002799cba692ff0f8f596554286af1920d497347beaaed4e5",
+    "results/E820/v1/independent_audit.json": "ba61750f98da6e17bc936a805080e9ce78eaaf7672a525adf32d4a3e59f8c0a1",
+    "results/E820/report_artifact_manifest.json": "f844f6d9f32b79db73a7ce7039d04be87e42982595f645a2b80651a42387a15d",
+    "data/metadata/E820_exposure_log.json": "021c1f9cbe8645219c967dc891eb2c433826c2f4739663aa8a312a40ed7cdd51"
+  }
+}

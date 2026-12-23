@@ -1,0 +1,14 @@
+{
+  "audit": "PASS",
+  "outcome": "SAME_DIRECTION_MISMATCH_UNDER",
+  "provided_word_counts": true,
+  "complete_free_generation": false,
+  "seconds": 59.741495799971744,
+  "completed_lines": 88023,
+  "checkpoints": 390,
+  "group_statistics": 3432,
+  "exact_original_denominator_checks": 3432,
+  "max_density_residual": 1.1368683772161603e-13,
+  "max_direct_residual": 2.2737367544323206e-13,
+  "no_production_sampler_import": true
+}

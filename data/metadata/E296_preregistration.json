@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-05T03:20:17.323841+00:00",
+  "protocol": "experiments/E296_reverse_open_scaling_protocol.md",
+  "sha256": "69d07cdfe3ac63edaa283dad394ea09c039d558fa7e3648057d9ef430ed5d151",
+  "code": {
+    "tools/E296_control_spec.py": "4afa635bd33ec8122fffc1dda02a6d05e7acdcc5f992d38da586a229df323a8f",
+    "tools/run_E296_reverse_open_scaling.py": "ac29904cea7ceebec21cc1f77aca9b284ef0ba52a76169e1a3986311b2fca9a2",
+    "tools/register_E296_reverse_open_scaling.py": "e1284274d48679fc6527be92bb86c8b26471f4215bda509b1a474f275485339e"
+  },
+  "inputs": {
+    "src/statistics/reverse_open_spelling_evidence.py": "1966c8b0b89efe5fcc6989302e5582db361de125ace16b52f9ec5b4d678e2f23",
+    "results/E295/report_artifact_manifest.json": "f262b25b3d8ad3e56d2276ad73e27664318384a199e540002c82853647d220ca",
+    "tools/E282_process_memory.py": "30656eb5a456503440385e7b39e9b44250410a5f0e8bde940c1fa17ef0b16a45",
+    "tools/E269_control_spec.py": "76f306b0b0a29bf5d72fa9e4b456f12617b2fa2e5591d3a9f5fad56deccf028d",
+    "tools/run_positional_inventory.py": "b1e7e08e1facd4dfc4fdc76c18d37c45f55129480b00b208fe00e7a2a484a087",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "python": "3.12.14",
+  "before_resource_outcomes": true,
+  "synthetic_cases": 36,
+  "per_case_seconds": 20,
+  "worker_cap_seconds": 900,
+  "action_cap": 10000,
+  "growth_cap": 100000,
+  "no_corpus_or_word_mode": true
+}

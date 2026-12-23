@@ -1,0 +1,60 @@
+{
+  "status": "pass",
+  "report_sha256": "8f4122527ca0cff98f75074a3150d48215c76121914749f380b5ac5527d6084f",
+  "writer_sha256": "994b34d12a7ca2c9196c21e450a3c7917b8f6eb0f11a014b93810b1425f1720a",
+  "numeric_table_rows": 4,
+  "numeric_table_cells": 24,
+  "table_source_selectors": [
+    {
+      "language": "LA",
+      "version": "v1",
+      "messages": 18,
+      "CER_percent": [
+        "73.564815",
+        "107.546296",
+        "50.138889",
+        "40.046296"
+      ],
+      "mean_decoded": "162.388889"
+    },
+    {
+      "language": "LA",
+      "version": "v2",
+      "messages": 18,
+      "CER_percent": [
+        "70.138889",
+        "102.731481",
+        "49.861111",
+        "39.259259"
+      ],
+      "mean_decoded": "162.888889"
+    },
+    {
+      "language": "EN",
+      "version": "v1",
+      "messages": 29,
+      "CER_percent": [
+        "67.787356",
+        "89.655172",
+        "32.385057",
+        "65.775862"
+      ],
+      "mean_decoded": "145.344828"
+    },
+    {
+      "language": "EN",
+      "version": "v2",
+      "messages": 29,
+      "CER_percent": [
+        "72.844828",
+        "88.764368",
+        "34.166667",
+        "66.925287"
+      ],
+      "mean_decoded": "147.206897"
+    }
+  ],
+  "all64_no_exact_or_unknown_and_truth_present_verified": true,
+  "original_setup_failure_retained": true,
+  "plain_language": true
+}

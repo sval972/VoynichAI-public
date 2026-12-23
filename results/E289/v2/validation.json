@@ -1,0 +1,92 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/E289_independent_spelling_reference.py": "b2ed82924be62425305dae61d7dd3d52e50315d2633b5ce1baf7f6a36750f85f",
+    "tools/verify_E289_unit_rule_removal.py": "70325618edd3e7745730322e3edd05248da90c644abd37d91be22b9d5f5950f9",
+    "tools/register_E289_audit.py": "da5b5092a96ff466878d703903e15b4e9a7e73df321ebd5464f7c9121c3aa2c1"
+  },
+  "reference_exact_fixture_word_outputs": 18258,
+  "independent_candidate_probability_and_moment_reconstructions": {
+    "FULL": 129788,
+    "REMOVE_UNIT_RULES": 228799
+  },
+  "FULL_saved_word_probability_checks": 129788,
+  "complete_observation_contribution_checks": 545,
+  "spelling_moment_and_aggregate_checks": 1346341,
+  "all_fold_unit_proposal_checks": 296,
+  "annotation_set_checks": 296,
+  "groups": {
+    "FULL": {
+      "ALL": {
+        "entries": 148,
+        "proposed": 52,
+        "matches": 37,
+        "abstained": 96
+      },
+      "OLD_PROPOSED": {
+        "entries": 52,
+        "proposed": 52,
+        "matches": 37,
+        "abstained": 0
+      },
+      "OLD_ABSTAIN": {
+        "entries": 96,
+        "proposed": 0,
+        "matches": 0,
+        "abstained": 96
+      }
+    },
+    "REMOVE_UNIT_RULES": {
+      "ALL": {
+        "entries": 148,
+        "proposed": 50,
+        "matches": 33,
+        "abstained": 98
+      },
+      "OLD_PROPOSED": {
+        "entries": 52,
+        "proposed": 50,
+        "matches": 33,
+        "abstained": 2
+      },
+      "OLD_ABSTAIN": {
+        "entries": 96,
+        "proposed": 0,
+        "matches": 0,
+        "abstained": 96
+      }
+    }
+  },
+  "match_transitions": {
+    "ALL": {
+      "0_to_0": 111,
+      "0_to_1": 0,
+      "1_to_0": 4,
+      "1_to_1": 33
+    },
+    "OLD_PROPOSED": {
+      "0_to_0": 15,
+      "0_to_1": 0,
+      "1_to_0": 4,
+      "1_to_1": 33
+    },
+    "OLD_ABSTAIN": {
+      "0_to_0": 96,
+      "0_to_1": 0,
+      "1_to_0": 0,
+      "1_to_1": 0
+    }
+  },
+  "predictions": {
+    "complete_qualified_extraction_and_conservation_pending_audit": true,
+    "old_proposal_matches_gain_ge3": false,
+    "retains_full_proposal_count_minus5": true,
+    "old_abstain_new_matches_ge3": false
+  },
+  "joint_descriptive_pass": false,
+  "v1_partial79_records_preserved_and_identical": true,
+  "prior_unique_hash_checks": 33931,
+  "actual_historical_per_word_moments_not_individually_stored": true,
+  "no_producer_count_probability_or_summary_kernel": true,
+  "seconds": 114.51077639999858
+}

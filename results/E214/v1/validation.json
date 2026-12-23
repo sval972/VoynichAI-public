@@ -1,0 +1,12 @@
+{
+  "status": "pass",
+  "verifier_sha256": "248c07d854ff275c0772bc4028bb715f536cb4653952246fba8b28d77177f6e5",
+  "fixtures": 13,
+  "independent_integer_rational_comparisons": true,
+  "rows_exact": 1504,
+  "strata_exact": 64,
+  "source_strings_and_lengths": true,
+  "shared_classifier": false,
+  "known_E212_source_masses_already_independently_audited": true,
+  "prior_unique_hash_checks": 17491
+}

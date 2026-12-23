@@ -1,0 +1,31 @@
+{
+  "status": "pass",
+  "code": {
+    "tools/E286_independent_reference.py": "a6a6efafb49cfc2595080b36d246057d2696f885ebd22fbdc94b0f2fc01cc2cd",
+    "tools/verify_E286_historical_sparse_rules.py": "635fc28a8c676b1b07f328931af1470d56990672c0a4cf703c9b8f9e55457b8b",
+    "tools/register_E286_audit.py": "bd98c47006d0c8f63244514952aed51aef11f6b5a973f61c0e36beedd617c086"
+  },
+  "independent_suffix_fixture_checks": 6086,
+  "fixtures": 39,
+  "training_candidate_bindings": 129788,
+  "training_likelihood_checks": 305,
+  "fixed_base_Mstep_gradient_checks": 15,
+  "group_likelihood_evaluations": 1851350,
+  "full_target_dictionary_membership_checks": 5093847,
+  "target_candidate_bindings": 134884,
+  "target_word_probability_posterior_moment_checks": 404652,
+  "complete_target_observations": 427,
+  "target_truth_checks": 1500,
+  "summary_scope_groups": 9,
+  "predictions": {
+    "all_fits_queries_complete_and_penalized_progress": true,
+    "latent_exact378_all125_changed": false,
+    "latent_changed_gain_ge10_over_background": false,
+    "latent_common_support_density_beats_background_and_uniform": true,
+    "latent_wrong_ge99pct_le5": true
+  },
+  "joint_descriptive_pass": false,
+  "prior_unique_hash_checks": 33811,
+  "no_producer_statistics_optimizer_kernel_in_reference": true,
+  "seconds": 223.01260009998805
+}

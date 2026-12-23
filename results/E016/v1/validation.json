@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "verified_at": "2026-09-19T22:39:31.839022+00:00",
+  "result_sha256": "f3d096824f6f529502f37377e4d13cf4021361c3e27f0914252033473144d0e2",
+  "verification_script_sha256": "4ca4c38c45bccb2c9f4cfb65713a0a1625dc5c11afb6bb803a8bd66580550b97",
+  "test_output_sha256": "5abebb3b0e2fa21e3fb3febb1ffab25eb59a11ba15205b18dfbbc6f4c6c3ca3b",
+  "sample_scope_analyses_verified": 4096,
+  "new_reference_tables_verified": 307200,
+  "frozen_window_analyses_reused": 1024,
+  "cross_source_rows_verified": 12288,
+  "expansion_rows_verified": 512,
+  "checks": [
+    "All earlier sealed source/results/report hashes preserved",
+    "Independent source windows/units and encounter-ordered grouping match",
+    "All observed pairs and raw MI exactly reproduce E015 at every scope",
+    "Every new indexed shuffle/table hash and alternate entropy identity replays; WINDOW exactly reused",
+    "All scope/expansion/cross-source summaries and IT policy identity agree",
+    "136 scientific tests pass; no new source or holdout use"
+  ]
+}

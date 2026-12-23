@@ -1,0 +1,24 @@
+{
+  "experiment": "E252",
+  "frozen_utc": "2026-10-04T18:03:22.076918+00:00",
+  "protocol": "experiments/E252_nonsemantic_block_similarity_protocol_v1.md",
+  "sha256": "fd2bfb06cb3e63ce1bf53e93aa095757794ef42ae77b8d38973265c6802b60e4",
+  "code": {
+    "src/statistics/block_similarity_controls.py": "76e75038dea44b42cb9508a1304dc9958cf77a8a08de9c616db6614031f91a66",
+    "tests/test_block_similarity_controls.py": "d586c410ca2d372716419c1ebee22cf482e72894442c9085367bd4ff9a70a942",
+    "tools/run_E252_nonsemantic_block_similarity.py": "cf0a7481276e4ce8a8a2297dde4dca4b89b8c49d1d4baec023f8fd49c1f9f29d",
+    "tools/verify_E252_nonsemantic_block_similarity.py": "acfd6b38235871d48387eb979a7336a8830b17f8f124b02415b3b79f3a28f7a5",
+    "tools/register_E252_nonsemantic_block_similarity.py": "ebbdf526c212fb8f01d852cc4d7b858ed2de5ff809ccbbc1ed41e727995408ad"
+  },
+  "inputs": {
+    "results/LR016/report_artifact_manifest.json": "24983a83123d447e2db346628519446f30b80a4e21f74cf320c24de54b44bb28",
+    "results/E224/report_artifact_manifest.json": "f5e5fffa0d55e833f12689495fa671f9e8fb6cfcdd561953d8942a1aaa711410",
+    "tools/run_with_storage_base_guard_v2.py": "bf95a6ae0d396540ee5db552b5b225950dc97b16883a07a7230bd5520cf9b54f",
+    "tools/research_checkpoint_helpers.py": "f822bca49ed9e38b29b8e3f6f2836b8dfc60c327cb425116e8088e4741f6e06f",
+    "tools/run_E211_context_graph.py": "a9cc411e9badf33bb9b946fc5049ec635cb135e097aac2921a3559f97b172d44"
+  },
+  "before_packet_output_or_similarity_or_null_grid": true,
+  "fixtures": 15,
+  "no_native_or_external_text": true,
+  "prior_unique_hash_checks": 32165
+}

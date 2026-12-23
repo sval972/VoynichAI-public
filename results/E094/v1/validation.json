@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-28T04:20:53.316196+00:00",
+  "verifier_sha256": "2661d92e239cb8cdbad21af339b8b6339b99e7a6b049648444eb437cfb9d3a19",
+  "prior_unique_hashes": 5048,
+  "tests": 9,
+  "original_suite_failed": true,
+  "validation_repair": "experiments/E094_validation_repair_v2.md",
+  "configurations": 32,
+  "candidate_combinations": 3110,
+  "direct_word_subset_checks": 27619306,
+  "maximum_support_token_witnesses": 32351,
+  "control_words": 22041,
+  "main_holdout_used": false
+}

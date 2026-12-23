@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "cases": 69,
+  "all_candidate_intervals": 155207,
+  "all_patterns": 143924,
+  "all_score_entries": 3310252,
+  "all_column_splits_checked": 4551,
+  "final_predictions": {
+    "O1": "PASS",
+    "O2": "PASS",
+    "O3": "PASS",
+    "O4": "PASS"
+  },
+  "no_production_source_adapter_overlap_helper_reader_scorer_graph_or_spelling_import": true,
+  "seconds": 217.32783409999683
+}

@@ -1,0 +1,18 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# E347: bounded image-only layout readiness on the lowest eligible TRAIN group
+
+Freeze before acquisition or pixel viewing, while E346 audit remains ungraded. Choose lowest numerical group in E329's existing eligible TRAIN list: f69, both r/v pages. Selection does not use E346 scores, a readable word, illustration identity, or appearance. This is a coarse physical-layout question, not a glyph/unit/taxon/sound/semantic test and not a statistical order rescue.
+
+## Scope and prediction
+
+Question: are these pages compatible with a single family of straight, parallel running-text rows, or is visibly curved/radial writing present? Prediction: at least one fixed page has curved/radial text arrangement. Failure/unresolvable cases retained, no replacement page. This is not a claim that text must be read clockwise, left-to-right or in drawing order; physical arrangement does not establish temporal writing sequence.
+
+Match exact existing Yale IIIF canvas labels69r/69v, require unique metadata assignments to TRAIN and existing E329 eligibility/exclusion checks. Acquire at most2public original full JPEGs, one request perpage,30MBcap plus1retained-byte oversize indicator perimage,90stimeout. No retry/version replacement. Preserve status/headers/resolvedURL/rawbytes/SHA256/dimensions/provider/rights attribution and every failed/partial request. Originals stay in data/images/E347/, never overwrite an existing source. No whole native corpus, excluded local tokens, CAL/VAL/FINAL or other images. Later literature uncertainty remains: coarse image annotations are new TRAIN discovery, not fresh corroboration of paper examples.
+
+View both original images once in registered r/v order, before any E347 transcription/locus/word lookup; no glyph-reading or string transcription. Prior project knowledge of the manuscript and E330/E340 text exists, so this is not human-blind or independently replicated visual judgment. Root image comprehension may have training-data familiarity; make no external-rater claim. Save firstview timestamps/tool path/source hash, whole-page annotations before sourceword/locus use. E347 forbids such word/locus lookup entirely; later mapping requires separate protocol.
+
+For each page annotate up to4coarse original-pixel rectangular zones with fixed types STRAIGHT_ROWS, CURVED_OR_RADIAL_TEXT, ISOLATED_LABEL_LIKE, ILLUSTRATION_ONLY, or UNRESOLVED. Types describe visible arrangement, not linguistic units. A curved type needs visibly arranged repeated ink marks around/along an arc; drawing circles alone do not count as text. Borderlines UNRESOLVED, no rotation/enhancement/threshold sweep/OCR/word-count/segmentation/alphabet assignment. Keep all unclassified areas, fullpage sources and descriptions; rectangles illustrative/exploratory, not exhaustive segmentation. Fullimage may also be unresolved at available resolution. No minimum character or word threshold invented after viewing.
+
+After both annotations freeze, grade three gates: (1) exact unique canvas/TRAIN/source identities and complete successful2image acquisition, (2) complete2page ordered-view/uncertainty record and source/bounds/rights audit, (3) predictedcurvedtext at leastone page. Arithmetic/source audit can pass while visual prediction fails. It can verify bytes/dimensions/bounds/references/record completeness, not independently certify a visual annotation. No chemical/pen-direction/chronology/semantic inference. Current native original order and all model outcomes stay unchanged; no reordering or model scoring under E347.
+

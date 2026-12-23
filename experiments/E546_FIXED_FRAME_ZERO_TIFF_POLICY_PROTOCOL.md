@@ -1,0 +1,13 @@
+# E546 — Fixed baseframe policy for documented simple TIFF pyramids
+
+14October2026. Source-free policy qualification BEFORE actualE532TIFFheaders; not adaptationtoobservednativefile. IIPImageofficialdocs explain tiledmulti-resolution TIFF layers, classicmainIFDandSubIFDvariants. Two searchqueries/twoofficialopensprecederegistration; no documentimagesor samplesviewed/downloaded. This independently motivates a separate policy. E539/E544/E545single-frame rules remain unchanged, with any eventualfailurepreserved; no sourcefile decodedyet.
+
+Policyalwaysselectsframe0, neverthelargest/prettiest/matchinglaterframe. Its storeddimensions must equal externalpreselectedmetadata. Max32mainIFDs read byboundedseek, no n_framesunboundedscan or pixel load; recordstored/reported dims/mode/bits/orientation/subfiletype/SubIFDoffsets. EverymainlevelL/RGB8bit, orientationNone/1, samemode. BaseSubfileTypeabsent/0. Eachlaterlevelmust be strictlysmaller, eachdimensionfloororceilhalfprevious (min1), reducedSubfileTypeabsent/1; page/maskflags/equallysizedpages/nonhalvinglayoutsrefuse. Missingflags remainexplicituncertainty. SubIFDsrecorded but neverfollowed/decoded, max32positiveoffsets; matchingbaseframe does not establishallotherimagesor chronology. This is a limitedpolicy, notallIIPformats.
+
+Twelvefixtures include literalmanualmulti-IFDTIFFs independentofPillowwriter, patched load() toforbid anymetadata-phasepixeldecode, and frame0pixelcrop with deliberatelydifferentlowerlevelbytes. Positivepolicy permits onlyconstantframe0decode with exactE544box/export, max50millionpixels, no scale/rotate/normalize or otherframepixels. Physicalfolio/frame/glyph roles stillunverified.
+
+Complete puremetadata matrix: basewidth/height1..4, secondwidth/height1..4, secondorientationNone/1/3, secondsubfiletypeNone/0/1/3:3072cases. Predict96accepted/2976refused; acceptedshape24strictfloor/ceilhalf pairs×2orientations×2flags. Retaineverycase, freezebeforeaudit, independentlyreplaypredicate/coverage. ManualTIFFfixturesproveIOcontract; matrixisprogramqualification, notmanuscriptfrequency. No sourcearchive/nativeimage/protectedtext/LM/GPU/Azure; expectedshortCPU/<15MB, physicalguard/plain-language report/localcommit.
+
+After E545exactselectedbyteaudit, separatelybind nativefile and applyTHISpolicy metadata-only withoutchangingit. Anyincompatibleencodingrefuses andremainsnotready; no croporview here. A separatelyregistered nativeframe/correspondence study maythen useonlyqualifiedframe0. Sourceand originalsingleframeoutcomes preserved.
+
+[IIPImage imageformats](https://iipimage.sourceforge.io/documentation/images), [IIPImage classicIFD/SubIFD explanation](https://iipimage.sourceforge.io/2023/03/ome-tiff-whole-slide-microscopy).

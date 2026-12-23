@@ -1,0 +1,34 @@
+{
+  "status": "pass",
+  "qualification_pass": true,
+  "gates": {
+    "exact_posteriors_match": true,
+    "exact_one_step_match": true,
+    "iterative_exact_Decimal_and_guards": true,
+    "stress_underflow_resilience": true,
+    "scientific_fixtures": true
+  },
+  "exact_posterior_cases": 315,
+  "exact_one_step_updates": 36,
+  "exact_iterative_updates": 24,
+  "Decimal_iterative_updates": 192,
+  "Decimal_precision": 80,
+  "stress_cases": 3,
+  "stress_cases_below_smallest_binary64_linear": 2,
+  "stress_log_absolute_errors": [
+    7.275957614183426e-12,
+    1.4779288903810084e-12,
+    1.000444171950221e-11
+  ],
+  "numerical_scalar_comparisons": 9170,
+  "maximum_absolute_error_across_mixed_quantities": 1.317857822868973e-09,
+  "tolerated_negative_binary64_objective_changes": 1,
+  "Decimal_roundoff_negative_changes": 0,
+  "scientific_fixtures": 14,
+  "approximate_not_exact": true,
+  "no_iteration_convergence_global_optimum_native_or_mechanism_claim": true,
+  "Decimal_reference_independent_numeric_route_shared_forward_backward_math": true,
+  "math_seconds": 1.2042431000154465,
+  "total_seconds": 46.47183749999385,
+  "prior_unique_hash_checks": 37535
+}

@@ -1,0 +1,19 @@
+{
+  "frozen_utc": "2026-10-14T14:04:26.358977+00:00",
+  "before_size_field_or_file_view_application": true,
+  "bindings": {
+    "experiments/E559_OPTICAL_SIZE_AND_PUBLIC_FILE_VIEW_METADATA_PROTOCOL.md": "dd47cfed25f720b33468be670760e9644bb87b03ce06d7672ce05c263ad0866f",
+    "tools/prepare_E559_registration.py": "777849062dfd961e9ee7d9342fbe8a358a70c82c7a62a771ce475d2c556ee55e",
+    "tools/acquire_E559_metadata.py": "b408b9f09b61f8aa5b3b3f4e45da5039610c38012a73d55444b20b39236b0725",
+    "tools/summarize_E559_metadata.py": "a52dc5124b7ac08fbf32876986c261d1baf7aa32700589e94456f729131ccf73",
+    "tools/verify_E559_metadata.py": "e99dc51ae5010dd654e11e1462a7b1813f0b6ccc1f3f72432b30dcee7aa53106",
+    "src/corpus/explicit_listing_columns.py": "4f7ad9aa3e259035e6cbcd0820e1ca937522b2a9a54e10c38a6b74ba66127725",
+    "tests/test_explicit_listing_columns.py": "ed920514a57ba5e1f54bdcd848bebde63a82ac16e74d412f7034635822cb9a18",
+    "results/E557/root_metadata_rows.json": "99777dae2696ae84ba342c6538bd1ab401de62c1ed79761525d57132cf627ffd",
+    "results/E558/observed_child_metadata.json": "21ec892aca88fb7bcbf0139e6faf001c8cd9d3a0832b802b1120d9fc64838a21",
+    "results/E558/request_summary.json": "f12ba49bf4322ea90d713014bbcc6dff23f5117fd4c73b4e1ffa02846a6cfc3a",
+    "results/E558/retention_validation.json": "f7a4a0b1639065516e352364e1ec3b97f5795f9f5b893b457b37ae7a869adb95"
+  },
+  "max_bytes_each": 4194304,
+  "max_seconds_each": 60
+}

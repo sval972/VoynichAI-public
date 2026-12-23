@@ -1,0 +1,7 @@
+# E454 — Exact documented whole-page processed asset availability
+
+After E453 failed native eligibility check. Preserved E434HTML line254 documents assets/folii/${FOLIO}/uv.jpg?v=5. Substitute only the fixed TRAINfolio f85v_86r, retain literal documented queryv=5; no invented cachebuster, endpoint search, login, browser/JS execution or API/table/gloss/font request.
+
+One GET https://voynich-sh.netlify.app/assets/folii/f85v_86r/uv.jpg?v=5, maximum20MiB/100Mdecodedpixels/300seconds,30second socket timeout,<=2redirects only same HTTPS host/path/query. Preserve error body/partial/hashes, no retries under this ID. Independent exact bytes/source-role/decoded-pixel audit; freeze acquired outputs before audit. Expected frame2412×2375 because viewer swaps it into the existing full-page display; this is a documentary prediction, not coordinate identity. Different size remains failed/unknown prediction with valid source retained. No image views, transfer, glyph/unit/processing-date/physicalUV truth claim.
+
+CPU transfer/decode expected<1minute, <30MBdisk/<1GBRAM; physical disk guard stop/report Disk154/NTFS140. All artifacts inside project. No GPU/Azure/contact/publication/reset/protected/class/transcription values or source/corpus/model changes. Later image-to-image links separately registered and geometrically checked; matching dimensions alone cannot transfer tracing coordinates. Prior failed fits/observations preserved.

@@ -1,0 +1,30 @@
+{
+  "id": "E2255",
+  "source": "results/E2249/producer_output.json.gz",
+  "sha256": "e1cff35d5cf73a9361e5d0681715ca8ece80a8c259bd916a76d2385ac37ed82b",
+  "split": "data/metadata/folio_split.json",
+  "split_sha256": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+  "out": "results/E2255",
+  "bindings": {
+    "tools/run_two_choice_coverage.py": "fb4c9dcbf7e9d8ab97df95900c7883b97e2fb62135f5ea939391a46aa0729da7",
+    "tools/prepare_two_choice_coverage.py": "59b429ab06a2fa8dd114f3621ace315f5bd42e4854b76979244ff3de97cd0cc9",
+    "src/statistics/two_choice_coverage.py": "a9e77ad34b190a796568aae8f965fbb2ddc90d4ff76189d8fe4d149996628df6",
+    "src/statistics/spelling_list_transfer.py": "02234454cf2aa4ddfdbb33f62d672a2e0b380bc8dbd0498eec036efb84f096c4",
+    "src/statistics/occurrence_ambiguity.py": "f7398a15293dcffbb24add2c68d29c451edc523e835c034fb23f84e499735ef0",
+    "src/statistics/mixed_dictionary.py": "bd5f0995d1747e2a53781168d154f740b05ebcd36283cf52f979ddd0e3055d13",
+    "tools/run_mixed_dictionary.py": "d88bba108916c2f61fae112b9aa8b0e270ca112ffe866d58e960a4d1723bb01a",
+    "tools/profile_cell_runner.py": "a3de4977086eb8716ac90f8be34259e4e7fdd4f84bff4880962f90854aa2dcf4",
+    "tests/test_two_choice_coverage.py": "d47922edcf60b2811e36242cc4c396fc3f1caa2b5878fd71c62a35060a33f68f",
+    "experiments/E2255_TWO_CHOICE_COVERAGE_PROTOCOL.md": "ce441e194da2f38e9775bb61b3fd86f335b4c2fb12a286cad05315e12ff6b556",
+    "experiments/20261123_TWO_CHOICE_COVERAGE_DECISION.md": "ac3b1a220326f5635befa0fb4767b6bed0f1d83401e043f84639db1d02b93e75",
+    "data/metadata/20261123_TWO_CHOICE_history.json": "bd0a3a21eae621562d1e08e6715f6a81917a7b4c3869f6721bcc077100d95033",
+    "data/metadata/E2253_closure.json": "2bd5cec25daa8d5d5d9afc9472935469604a66c3f55ab6241d130895ae88021a",
+    "results/preparation/20261123_two_choice_coverage/corrected/rescue/output/auditor_receipt.json": "d220beb7de32727874d2ff30b01db43289c588ee003fcaca2e26e8866b7b0c86",
+    "results/preparation/20261123_two_choice_coverage/corrected/reject/output/auditor_receipt.json": "c366a6054f602ecd62da506021348239982ee5b529a405db8598aafc3785e4ee"
+  },
+  "status": "FROZEN_READY",
+  "passes": {
+    "producer": 1,
+    "auditor": 1
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "experiment": "E171",
+  "frozen_utc": "2026-10-03T19:05:02.491796+00:00",
+  "protocol": "experiments/E171_export32_math_protocol_v1.md",
+  "sha256": "04dad116f0ea24b099e3a03bc4ad090fadb7d688e129741504b5aef306e843b7",
+  "inputs": {
+    "results/E170/v1/validation.json": "7e4fb3235102721216f8a734114810cef46842bb282785c2ba42b840db820eb6",
+    "results/E170/report_artifact_manifest.json": "a2de1e6b6ceda32c893ee0226ed0cc99a2be609b34f7bedf39cbed189e6552fd",
+    "logs/E171_source_free_attempts/attempt001.md": "ca03219b1bee41e71530583b4e715e7ce426d8e2f863f855e45317c6c1d5576f",
+    "logs/E171_source_free_attempts/test_export_ctc32_attempt001.py": "0dc2dd2d66231e70f9f0049204e636f1aacf7f22a56d7520a8448f55daab0081",
+    "logs/E171_source_free_attempts/attempt002.json": "dab3a0feb97a452e93cf8665ba33105608219c08758ee99d03581505251b2eb4"
+  },
+  "code": {
+    "src/imaging/export_ctc32.py": "74d7396f3800c2eb3120fdcc233030982bb1bfa142aee3bea97171d982b13dd8",
+    "src/imaging/export_prefix_beam32.py": "ffa4cf8a21dc5833d10c787571d07519280094b29cb980323e986dba312414eb",
+    "src/corpus/punctuation_export.py": "4817bf7c556cb37b86f1bbfa7402bf653ee89b1aa349006baf509c6ad68567aa",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "src/imaging/nonlinear_ctc.py": "45690d614e1f9b6535e58495fbf63706aadbedb7863261c50a852e9a57a02b24",
+    "src/imaging/native_checkpoint_io.py": "5ac9c64495392c3055939c51d33b024f125a08b082f83d1c81c334ef3ba8b903",
+    "tests/test_export_ctc32.py": "0dc2dd2d66231e70f9f0049204e636f1aacf7f22a56d7520a8448f55daab0081",
+    "tools/run_E171_export32_math.py": "a3af3ec4efcfe0d323237e2a65adf65785a43450d668325bf9071a2f60828c8d",
+    "tools/verify_E171_export32_math.py": "1c3e95a63daeb196827d5308aa52d566b2c4c0ec1fb7721108bd7eddd8a658f9",
+    "tools/register_E171_export32_math.py": "4689546c9079948b190835265cec3d083c2a3027ccbeba23317b997e2d9979c3",
+    "tools/source2_verification_helpers.py": "cfa006ede0c9d4847ca02504e192b2be923cdc64b41ffab2af2bc66bc2b10300"
+  },
+  "fixture_modules": [
+    "tests.test_export_ctc32"
+  ],
+  "score_matrices": 9,
+  "expected_feasible_targets": 48,
+  "expected_infeasible_targets": 15,
+  "loss_and_gradient_absolute_tolerance": 1e-10,
+  "manuscript_inputs": 0,
+  "model_updates": 0,
+  "prior_unique_hash_checks": 11340
+}

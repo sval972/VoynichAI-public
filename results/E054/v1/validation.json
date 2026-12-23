@@ -1,0 +1,14 @@
+{
+  "status": "pass",
+  "created_utc": "2026-09-23T00:45:30.579040+00:00",
+  "prior_unique_hash_checks": 1720,
+  "verses": 23403,
+  "base_word_records": 79982,
+  "events_or_segments": 739318,
+  "decoded_source_characters_covered": 11878074,
+  "fixture_samples": 40,
+  "tests": 15,
+  "verifier_sha256": "771ea68d9d628b53e9cfa62c88ab584b58f308f0dfa3d3a1b1530c7f4d5b39a8",
+  "benchmark_ready": false,
+  "native_text_accessed": false
+}

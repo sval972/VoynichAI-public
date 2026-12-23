@@ -1,0 +1,20 @@
+{
+  "utc": "2026-10-22T19:24:49.752054+00:00",
+  "primary_forecast": true,
+  "before_implementation_or_external_call": true,
+  "candidate_target_identity_UNVERIFIED": true,
+  "semantic_observers": 1,
+  "source_citation_and_dataset_versions_not_merged": true,
+  "bindings": {
+    "experiments/E1041_PROPOSED_PAPER_IDENTITY_DOCUMENTARY_PROTOCOL.md": "7a8f30fca7d4d41287779090b2e624c1873b955f8144b9701882ad95a79e947c",
+    "data/metadata/E1041_input_spec.json": "5c0346b9460c0f1d3f56629af251e6d150bd809592710503816193f2977794de",
+    "reports/RESEARCH_DECISION_AFTER_E1040.md": "f7db2fec7d45c37995c4b24cea92fae37c80817c2de353df2d6431e6293c131a",
+    "data/metadata/E1041_paper_lead_review.json": "c89d4afa836fe1abb41c235981e607eb053ab2b5d99191fa5fbac8cb51f95d7c",
+    "data/metadata/E1041_proposed_paper_page_history.json": "500bbed6eef7a02e3a1cd7f2d1e7e4e944e0ef760bf6e36bbf217f8f4e7cd18e",
+    "data/metadata/E1041_raw_citation_token_history.json": "7b11e7bf980ccecd0c647a77c4d56c9a7831640ea7bd79ca4e002549ba7d95c6",
+    "reports/E1034_SCOPE_AND_MEASUREMENT_PLAIN_LANGUAGE_ADDENDUM.md": "71164180d0ed2aea1aed41408250b3a881d8b6b5c679940bac5000edc57fa54c",
+    "reports/E1040_MODEL_UNIT_LIMITS_PLAIN_LANGUAGE_ADDENDUM.md": "386cdd10ecd5848c882bb0d31bab7f7f16d64c79ddc8e650d3ddafcdc0c737e7",
+    "data/metadata/E1032_no_body_preservation_note.json": "18273a18ec56c8e1e8729214d32c98da3ee966563fd9cc13b90f5cb3a450bd51",
+    "data/metadata/E1017_original_unsupported_absences_note.json": "89b424de725f1e9be21611a5614222a9af782d74eaa7f8bbfde2855c833ed54d"
+  }
+}

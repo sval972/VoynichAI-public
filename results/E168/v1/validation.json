@@ -1,0 +1,15 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-03T08:20:52.259041+00:00",
+  "verifier_sha256": "c409213435ffef5de09898befb8def44744c3b2964d017e69e4cfd2ce01b8d14",
+  "fixture_tests": 35,
+  "independent_DOM_rows": 194,
+  "independent_DOM_attribute_and_raw_span_checks": 194,
+  "independent_character_counter_rows": 128,
+  "independent_outside_position_checks": 145,
+  "candidate_rows_verified": 85,
+  "prior_unique_hash_checks": 11093,
+  "source_labels_changed": false,
+  "model_updates": 0,
+  "CAL_source_CONTENT_or_pixels_parsed": false
+}

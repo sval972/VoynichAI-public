@@ -1,0 +1,42 @@
+{
+  "archive_cap_bytes": 4194304,
+  "bindings": {
+    "data/metadata/E1422_exposure_and_closure.json": "4ba84ec6fdb3e51f9d85fc7bad9009da3015e680ef818fceb483fbe8232a3236",
+    "experiments/E1423_Q_CROSS_RUN_STATE_PROTOCOL.md": "3729ab1aa15632265016fd8eb5c8abeeed8d40e889f8658abf73c85503773184",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1386.py": "bb62f3ff2d3c82de4bb851bf007219c9b746e8bb02c3b7d4e7566650dd459526",
+    "tools/E1387.py": "2f7ea3fa5891309efa5383aae8cbaa42a464afa83ea7b3631fce70a031f87e6c",
+    "tools/E1392.py": "3ea24053bb3eb3aa9c7845c1943100deff63c0f68f07ac378b2fb7dad7346b2e",
+    "tools/E1393.py": "59c4813cf96cf05917c4936f0bf175b8782ea8d4ad7d586e189ca061a370a09b",
+    "tools/E1397.py": "4281f7f4c5c5fea4e3f40a1c7dea531a5aa57b10a7676af283a30f016ad23f43",
+    "tools/E1401.py": "6566d63147c0c93f7da833544056858ddf39f4859c22fa4c0f3610a93e24416b",
+    "tools/E1402.py": "9079d149e273cc6ae5561dd74ec6d2512d9acfb2caaa92f59813fb9d4c3a6bae",
+    "tools/E1403.py": "2a89872ecb4edd53fec957f45d909551c53606d57dcef6109e802c6e74623ead",
+    "tools/E1404.py": "b0db7d1158afe5cf3b9e60ce768348d85adb1e99ef7cf0c33de3d6673e86db44",
+    "tools/E1411.py": "ab03921af518f06a8003f132410aa419f89e28968dc12c221deced9fb8cb468a",
+    "tools/E1416.py": "1115a07e2216a8f8e1d8bb4d3ca25c4a4ecc9ffe3f2a9ff86b0812f58274a6d6",
+    "tools/E1417.py": "e8ea56f9d72454b78a9ae71dc27f14ff0956428220c11437c083fa26bf3854e3",
+    "tools/E1419.py": "4d848a45903f9184ab99175705b2d2f04a0851bc2be551ed14b05123b7ea1091",
+    "tools/E1420.py": "f98803477d757cece07798db69ba8582aeb8aa8c47f70e3678791829dd532fb9",
+    "tools/E1421.py": "30843cbef18a2873adabc95cf94850e12245f176226ca745dabcf4856c3f27b3",
+    "tools/E1422.py": "b6f52b80fbda6b1ddaafbe24926a03ae47fef78a25b553042817bee5875aba96",
+    "tools/E1423.py": "2f5f4f0b7a301a2f4f20d6bf36dde6ca9295cf8cc616082dc465f330763598f1"
+  },
+  "lane": "TRAIN q count cross-run side state",
+  "passes_per_phase": 1,
+  "protected_access": false,
+  "sources": {
+    "auditor": {
+      "results/E1422/auditor.json.gz": "a9d7b7a3ba17b82a757fe60240e6486005e52779d0b526914a4063ca987afd40"
+    },
+    "producer": {
+      "results/E1422/producer.json.gz": "62d05d0d2d74d0694632125e141e4d2c661af9f35446beb6d0120fd61625743e"
+    }
+  },
+  "study": "E1423",
+  "wall_seconds_per_phase": 90
+}

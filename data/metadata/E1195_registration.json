@@ -1,0 +1,45 @@
+{
+  "bindings": {
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "data/metadata/E1182_exposure_and_closure.json": "e25d2d4c3d2a0c2c9ff714e4a94344f7bfe6d90c773d665b4bf23949176d60c3",
+    "data/metadata/E1188_exposure_and_closure.json": "b9c9ca789e06f81e9a0f9b182868a5911fc56a2144f5af326bd185f968397d01",
+    "data/metadata/E1191_exposure_and_closure.json": "dcda74164c6a942dec245e0481bd0b4c51521fd319edc76e8beaf5cce6faee01",
+    "data/metadata/E1192_exposure_and_closure.json": "3a9288b86fbf98019ad6d485a1054557bb1c228a16bf9357e4b23a6a7136762d",
+    "data/metadata/E1194_exposure_and_closure.json": "5deefb2d7e7251f29906a99b2e33792e8c47c0759a11a1cdfcaa4749fbb99303",
+    "data/metadata/E1195_IT_source_history.json": "f5faa46d6de41a0a3a0dcab63bd505f5a495f84c86f1ccf15474c40a80d8aba1",
+    "data/metadata/E1195_ZL_source_history.json": "31486f2e5de4950a1e132893802d3c10ad64b1fa56f5bb8729aa26a57c19a141",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "experiments/E1192_ADDRESS_SEPARABILITY_PROTOCOL.md": "658b76ea580c5cb1f4ec4669450fcdce7869e4df4465cd485ee316ebe5215657",
+    "experiments/E1193_INTERIOR_ADDRESS_PROTOCOL.md": "fab4c12576e7e9f56abd0a84b5e22a87c990349aec83a57d9c7443359a32dd25",
+    "experiments/E1195_MATCHED_REPRESENTATION_INTERACTION_PROTOCOL.md": "11dbc56f436316b9c1fc7f821542bd8037426a8edf38e00c4fd5a39160f7de55",
+    "logs/research_run_20261026/E1195_scientific_checks.txt": "c3d01d1bfa9bb42b0b704e921df184f209105cf4af76a3eb7746c23292e87d57",
+    "src/statistics/hidden_spaces.py": "647eabed73f7f37656dfe432e1231f3abd93f56148a3e0234e61d387fb25acb1",
+    "tests/test_address_separability.py": "7483bc42991be1025183bb817cd406a601d995f3052f0fcbfc542ea052a3168c",
+    "tests/test_interior_address.py": "1915a6ecf6b5605d314d6a55164a0915d27f9c3ba0cc9b56353799c998205253",
+    "tests/test_matched_representation_interaction.py": "c08dd5dafef514d5e50091d017e64707dbf4409688325e5778924f3184f15085",
+    "tests/test_shelf_stopping.py": "46cd872a368b1e274f6732256cb014fe092dfb10a950403410193c777baf55c5",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1177_oracle.py": "67d5a5014606d3fd0bb1eecc52dd14c5e558da4cecc6a3cfbbe9e0794688019d",
+    "tools/E1180_io.py": "e5cf4b636d1992d1c569c00a39e5e57da700ff9e2f03bb3dd7a4efddd8a693b3",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1192.py": "74d3291a3c7531f8ea1d2ab5d8f2b2d408bb67436ee0973172c01b7ecd12fae1",
+    "tools/E1193.py": "560bd6b9443f7a6942c98c16a6e7d706fc81831b4c787065b47a8b7a86c27f47",
+    "tools/E1195.py": "be463af3196aed5789c8637c9a7d8a602d8cdf9e9d6d620ab215d01791fc14b8"
+  },
+  "excluded_groups": [
+    "f2",
+    "f7"
+  ],
+  "passes_per_file": {
+    "auditor": 1,
+    "producer": 1
+  },
+  "scientific_checks": 7,
+  "sources": {
+    "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+    "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c"
+  },
+  "status": "FROZEN_BEFORE_NEW_SOURCE_BODY_HASH",
+  "study": "E1195"
+}

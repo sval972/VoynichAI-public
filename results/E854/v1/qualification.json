@@ -1,0 +1,40 @@
+{
+  "utc": "2026-10-19T12:00:50.846036+00:00",
+  "status": "PASS",
+  "source_free": true,
+  "case_count": 10,
+  "cases": [
+    "fresh37pagefixture-and-independent16frame-plan",
+    "newRGB64MiB-boundary-300",
+    "newRGB64MiB-boundary-400",
+    "actual17-32filepadding-and-CRC-rowlength",
+    "two-new-plus-one-inherited-separated",
+    "one-new-plus-inherited-cannot-pass",
+    "partial16frame-window-no-admission",
+    "corrupted-primary-count-rejected",
+    "actual16frame-sequence-completeness",
+    "new32MiB-renderer-cap-bound"
+  ],
+  "actual_stage_cases": [
+    "good",
+    "renderer_failed",
+    "png_failed",
+    "missing_png_audit",
+    "corrupt_PNG",
+    "deadline"
+  ],
+  "actual_strictbyte_recorder_cases": [
+    "COMPLETE",
+    "PARTIAL",
+    "UNREADABLE",
+    "TRUNCATED",
+    "RESIZED",
+    "BAD_UTF8",
+    "BAD_SCALAR",
+    "WRONG_PAGE"
+  ],
+  "actual16frame_sequence": true,
+  "reused_immutable_E852_bounds_PNG_controls_and_E853_pair_tests_not_fresh": true,
+  "actual_original_book_render_or_views": 0,
+  "network_requests": 0
+}

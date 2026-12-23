@@ -1,0 +1,125 @@
+{
+  "utc": "2026-10-21T02:08:48.547319+00:00",
+  "status": "PASS",
+  "owned_only": true,
+  "network_requests": 0,
+  "capture_cases": [
+    {
+      "name": "positive",
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "no_length",
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "octet",
+      "expected": true,
+      "pass_": true
+    },
+    {
+      "name": "non200",
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "URLchange",
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "wrongMIME",
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "compressed",
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "wrong_length",
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "declared_cap",
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "signature",
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "nonASCIIlength",
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "negative_length",
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "stream_cap",
+      "expected": false,
+      "pass_": true
+    },
+    {
+      "name": "duplicate_length",
+      "expected": false,
+      "pass_": true
+    }
+  ],
+  "full_pipeline_cases": [
+    {
+      "name": "good",
+      "ready": true,
+      "verified": true
+    },
+    {
+      "name": "short",
+      "ready": false,
+      "verified": true
+    },
+    {
+      "name": "rotated",
+      "ready": false,
+      "verified": true
+    }
+  ],
+  "claim_cases": [
+    "positive",
+    "negative",
+    "medium",
+    "unknown_abstraction",
+    "partial_window",
+    "bool_page",
+    "outoforder",
+    "later_after_stop",
+    "word_cap",
+    "wrong_field",
+    "claim_cap"
+  ],
+  "fresh_final_entries": [
+    "positive",
+    "negative",
+    "source_refusal",
+    "pdf_refusal",
+    "missing_stage",
+    "partial_read",
+    "malformed"
+  ],
+  "process_controls": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "PNG_positive_and_dimensions_and_reference_CRC_checked": true,
+  "Pillow_CRC_behavior_not_claimed_equal_to_chunk_reference": true,
+  "no_actual_source_page_PDF_or_pixel_read": true
+}

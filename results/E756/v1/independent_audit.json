@@ -1,0 +1,19 @@
+{
+  "utc": "2026-10-17T03:33:36.331752+00:00",
+  "status": "PASS",
+  "P0": "PASS",
+  "P1": "PASS_SCOPE_ONLY",
+  "P2": "NOT_READY_INCOMPLETE_OR_UNCERTIFIED_OPERATIONAL_MAPPING",
+  "P2_positive_components": "Conceptual composition, partial tables and three older-system labelled word notes present",
+  "P3": "PASS_IDENTIFIED_EDITION_REFERENCE_ONLY_NOT_READ",
+  "P4": "NOT_READY",
+  "views": 9,
+  "observations": 25,
+  "checked_bindings": 15,
+  "producer_imports": false,
+  "scope_closed": true,
+  "citation_dependence": "Johnen and Haines both cite Mentz; not two independent rule observations",
+  "no_native_or_protected_body": true,
+  "external_peer_review": false,
+  "limits": "Verifies frozen records, hashes, coverage, recorded omissions and citation lineage; cannot independently certify visual German/sign readings or source truth"
+}

@@ -1,0 +1,314 @@
+{
+  "status": "PASS",
+  "normalizer_cases": [
+    {
+      "name": "owned_positive",
+      "accepted": true,
+      "selected": "owned_a"
+    },
+    {
+      "name": "zero_results",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "first_returned_not_resorted",
+      "accepted": true,
+      "selected": "owned_z"
+    },
+    {
+      "name": "duplicate_identifier",
+      "accepted": true,
+      "selected": "owned_a"
+    },
+    {
+      "name": "unsafe_identifier",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "missing_year_no_date_inference",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "boolean_year",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "string_year",
+      "accepted": true,
+      "selected": "owned_a"
+    },
+    {
+      "name": "unicode_digit_year_refused",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "year_below",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "year_above",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "lower_year_endpoint",
+      "accepted": true,
+      "selected": "owned_a"
+    },
+    {
+      "name": "upper_year_endpoint",
+      "accepted": true,
+      "selected": "owned_a"
+    },
+    {
+      "name": "wrong_title",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "wrong_creator",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "wrong_mediatype",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "long_title",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "many_creator_strings",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "nonobject_row",
+      "accepted": true,
+      "selected": null
+    },
+    {
+      "name": "bool_status",
+      "accepted": false,
+      "selected": null
+    },
+    {
+      "name": "bool_count",
+      "accepted": false,
+      "selected": null
+    },
+    {
+      "name": "bool_start",
+      "accepted": false,
+      "selected": null
+    },
+    {
+      "name": "more_docs_than_count",
+      "accepted": false,
+      "selected": null
+    },
+    {
+      "name": "too_many_docs",
+      "accepted": false,
+      "selected": null
+    },
+    {
+      "name": "duplicate_json_key",
+      "accepted": false,
+      "selected": null
+    },
+    {
+      "name": "NaN",
+      "accepted": false,
+      "selected": null
+    },
+    {
+      "name": "float_overflow",
+      "accepted": false,
+      "selected": null
+    },
+    {
+      "name": "escaped_surrogate",
+      "accepted": false,
+      "selected": null
+    },
+    {
+      "name": "bad_utf8",
+      "accepted": false,
+      "selected": null
+    },
+    {
+      "name": "entity_overcap",
+      "accepted": false,
+      "selected": null
+    }
+  ],
+  "HTTP_capture_cases": [
+    {
+      "name": "exact",
+      "accepted": true,
+      "retained_bytes": 2
+    },
+    {
+      "name": "no_length",
+      "accepted": true,
+      "retained_bytes": 2
+    },
+    {
+      "name": "non200",
+      "accepted": false,
+      "retained_bytes": 0
+    },
+    {
+      "name": "redirect_address",
+      "accepted": false,
+      "retained_bytes": 0
+    },
+    {
+      "name": "wrong_mime",
+      "accepted": false,
+      "retained_bytes": 0
+    },
+    {
+      "name": "compressed",
+      "accepted": false,
+      "retained_bytes": 0
+    },
+    {
+      "name": "declared_overcap",
+      "accepted": false,
+      "retained_bytes": 0
+    },
+    {
+      "name": "body_overcap",
+      "accepted": false,
+      "retained_bytes": 524288
+    },
+    {
+      "name": "short_length",
+      "accepted": false,
+      "retained_bytes": 2
+    }
+  ],
+  "fresh_process_activation": [
+    {
+      "role": "producer",
+      "mode": "valid",
+      "expected_status": "CATALOGUE_METADATA_ONLY",
+      "receipt": {
+        "script": "tools/E902_extract.py",
+        "args": [
+          "producer",
+          "results/E902/v1/qualification/owned_valid.json",
+          "results/E902/v1/qualification/producer_valid.json"
+        ],
+        "pid": 71944,
+        "returncode": 0,
+        "timed_out": false,
+        "reaped": true,
+        "seconds": 0.13152709999121726
+      }
+    },
+    {
+      "role": "producer",
+      "mode": "invalid",
+      "expected_status": "NOT_READY",
+      "receipt": {
+        "script": "tools/E902_extract.py",
+        "args": [
+          "producer",
+          "results/E902/v1/qualification/owned_invalid.bin",
+          "results/E902/v1/qualification/producer_invalid.json"
+        ],
+        "pid": 58244,
+        "returncode": 0,
+        "timed_out": false,
+        "reaped": true,
+        "seconds": 0.1376215000054799
+      }
+    },
+    {
+      "role": "reference",
+      "mode": "valid",
+      "expected_status": "CATALOGUE_METADATA_ONLY",
+      "receipt": {
+        "script": "tools/E902_extract.py",
+        "args": [
+          "reference",
+          "results/E902/v1/qualification/owned_valid.json",
+          "results/E902/v1/qualification/reference_valid.json"
+        ],
+        "pid": 53648,
+        "returncode": 0,
+        "timed_out": false,
+        "reaped": true,
+        "seconds": 0.2110320000210777
+      }
+    },
+    {
+      "role": "reference",
+      "mode": "invalid",
+      "expected_status": "NOT_READY",
+      "receipt": {
+        "script": "tools/E902_extract.py",
+        "args": [
+          "reference",
+          "results/E902/v1/qualification/owned_invalid.bin",
+          "results/E902/v1/qualification/reference_invalid.json"
+        ],
+        "pid": 65736,
+        "returncode": 0,
+        "timed_out": false,
+        "reaped": true,
+        "seconds": 0.10443969996413216
+      }
+    }
+  ],
+  "controller_cases": [
+    {
+      "script": "tools/E902_owned_child.py",
+      "args": [
+        "success"
+      ],
+      "pid": 73888,
+      "returncode": 0,
+      "timed_out": false,
+      "reaped": true,
+      "seconds": 0.033145499997772276
+    },
+    {
+      "script": "tools/E902_owned_child.py",
+      "args": [
+        "failure"
+      ],
+      "pid": 71032,
+      "returncode": 7,
+      "timed_out": false,
+      "reaped": true,
+      "seconds": 0.036400800046976656
+    },
+    {
+      "script": "tools/E902_owned_child.py",
+      "args": [
+        "timeout"
+      ],
+      "pid": 72080,
+      "returncode": 1,
+      "timed_out": true,
+      "reaped": true,
+      "seconds": 0.127811299986206
+    }
+  ],
+  "owned_large_field_renderer_scalars": 9650,
+  "source_free_no_network": true,
+  "only_owned_synthetic_bytes": true
+}

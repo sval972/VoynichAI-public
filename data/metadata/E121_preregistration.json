@@ -1,0 +1,32 @@
+{
+  "frozen_utc": "2026-10-02T02:50:43.739789+00:00",
+  "protocol": "experiments/E121_scan_concordance_protocol_v1.md",
+  "sha256": "698cd1d30b2083b75f2dfac4d2b96cbb26ea65cd2b2f551b50ed172c867a7ed5",
+  "inputs": {
+    "data/raw/E120_sources/ibn_baytar_v3.pdf": "a7bb716794ef90c8acc3d9594af7590efe41388ecb3f1aae8f06bf1e55802314",
+    "results/E120/v1/web_records.json": "043ff7cc9011a7fdbd0d6cae498016ed64173a0aab4430a4e1c51d02a481b940",
+    "results/E120/v1/sources.json": "e6473ea2cf52cff9ec30b76a11b26f28dd8fc0f299d53670025784e6db59f948",
+    "results/E120/report_artifact_manifest.json": "8d41fb38b1f920885dd850a624f8554b9c4440c3de287f01f49b21b5e24b5642"
+  },
+  "pages": [
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    174
+  ],
+  "revisited_pages": [
+    117
+  ],
+  "prediction": "Literal عرعر tree entry within frozen page range.",
+  "prior_unique_hash_checks": 7297,
+  "main_holdout_used": false,
+  "reserved_Arabic_book_used": false
+}

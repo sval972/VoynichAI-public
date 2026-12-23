@@ -1,0 +1,8 @@
+from pathlib import Path
+import sys
+R=Path(__file__).resolve().parents[1];sys.path.insert(0,str(R))
+from tools.E896_common import read,write,sha,now
+p=read('data/metadata/E932_f80r_metadata_preparation.json');assert not p['registered']and not p['executed']and p['unreviewed_candidates_require_read_before_registration']==['reports/E931_PROPOSED_CATALOGUE_LOCATOR_NEGATIVE_REPORT.md']
+paths=['reports/E931_PROPOSED_CATALOGUE_LOCATOR_NEGATIVE_REPORT.md','reports/E901_RECORDED_METADATA_TECHNICAL_STOP_REPORT.md','reports/E722_RETAINED_FIRST_CANDIDATE_ROLE_REPORT.md','reports/E834_WILLIS_READINESS_AUDIT_REPORT_v2.md','reports/E835_WILLIS_SECRET_ASSIGNMENT_REPORT.md']
+write('data/metadata/E932_completed_metadata_review.json',dict(utc=now(),preparation='data/metadata/E932_f80r_metadata_preparation.json',preparation_SHA256=sha('data/metadata/E932_f80r_metadata_preparation.json'),additional_completed_reports_reviewed={x:sha(x)for x in paths},all_prior_pending_report_candidates_reviewed=True,original_preparation_preserved=True,E931_same_agent_proposal_not_independent_source_or_image_exposure=True,E901_full_fresh_process_post_hook_import_path_must_be_qualified_prospectively=True,E901_original_technical_nonpass_not_repaired_or_retried=True,E722_other_f88r_envelope_not_transferred_to_f80r=True,E834_E835_physical_encoder_and_inverse_NOT_READY_preserved=True,completed_report_native_quotes_not_new_raw_corpus_reads_or_feature_premises=True,E847_unlocated_public_overlap_UNKNOWN=True,no_native_or_image_byte_or_pixel_body_access=True,does_not_register_experiment_or_authorize_view=True))
+print('E932 pending completed-entry review resolved additively; no image bytes/view or scientific execution.')

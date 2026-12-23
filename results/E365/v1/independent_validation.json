@@ -1,0 +1,19 @@
+{
+  "status": "pass",
+  "printed_components_compared": 357,
+  "all_hole_entries_compared": 640,
+  "word_hole_membership_entries_compared": 406,
+  "summary_records": 12,
+  "independent_direct_border_holes_and_row_runs": true,
+  "no_production_adapter_import": true,
+  "all_noise_and_settings_retained": true,
+  "source_hashes_unchanged": true,
+  "no_native_or_protected_processing": true,
+  "final_gates": {
+    "G1": "PASS",
+    "G2": "PASS",
+    "G3": "FAIL",
+    "G4": "FAIL"
+  },
+  "seconds": 0.5027243999647908
+}

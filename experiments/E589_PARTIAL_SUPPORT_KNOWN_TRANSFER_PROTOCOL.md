@@ -1,0 +1,11 @@
+# E589 — Transfer the qualified partial-assignment formulation
+
+Conditional on sealed E588 correctness, register before packaging or outcomes. Reuse exactly the 14,708 E587 questions and 22 models: 12,780 smaller known questions and 1,928 larger-control questions. Old outcomes are audit-only; no source, dictionary, atom alphabet, code bound, query order or unitization change. E585/E587 time cuts remain original results.
+
+Use the unchanged E588 backend, proof and pinned dependency. Fixed 500 ms/one million solver resources per check; exact compilation capped at one million cut/pool attempts, 200,000 rows/pool values, 30 seconds/model and remaining phase time. Cache each model; 600-second total phase, checkpoints every 32 questions. Expected 2–10 minutes local CPU, under 250 MB artifacts and 2 GB memory; notify before launch. No retuning or retry.
+
+P1 preserve the eight decision-summary fixtures and E588's separate qualification. P2 all completed answers agree with every available completed E581/E585 answer. P3 every positive assignment independently satisfies all literal observations, requested readings, injectivity and full-domain completion capacity; no actual-constructor-compatible query may be rejected. P4 use the pre-existing complete-decision domain rules: two positives prove multiplicity; uniqueness needs all 16 candidates completed with one positive. P5 compare fixed-model observation-ladder monotonicity only on completed answers. P6 finite one-atom negatives must not become positive. Complete disagreements halt dependent research.
+
+Audit also compares E587 complete answers separately in a frozen additional comparison artifact; no disagreements permitted. Marginal possibilities cannot be concatenated into a joint message. Preserve pair matrices, unknowns, not-run questions, native reasons, formulas and output freeze before audit. No solver/compiler import in the literal/prior auditor. A newly resolved question is not automatically a second independent implementation confirmation. E588 and earlier SMT backends share Z3core.
+
+Known-source controls only. No native manuscript units, translation or language claim; no GPU/Azure/network/publication/contact/reset. Plain-language report and local commit. A conditional native TRAIN feasibility experiment requires its own protocol and source-alphabet accounting.

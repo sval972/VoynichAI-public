@@ -1,0 +1,42 @@
+{
+  "frozen_utc": "2026-10-09T11:58:20.010847+00:00",
+  "bindings": {
+    "experiments/E436_PUBLIC_IMAGE_API_FRAME_PROTOCOL.md": "ee13c1e837669f187a5f6cc3d1afd19748fc82706ef131976d9449fe414c11d0",
+    "tools/build_E436_frozen_entrypoints.py": "19d7f06638d3701bb21ca0b952d2c1873fc0e97d2463adefdd74d0e9c7b9050f",
+    "tools/register_E436_public_image_frame.py": "2d0df0b2d13d605c47c37f40738c4f3e854b0d4f54d4f2f03cf0a38f78a0b47e",
+    "tools/acquire_E436_frame_plausibility.py": "44b0aaaca108cf2c8ebcb007a3e764160f4bb6e8782f3357812a2db128df6c9c",
+    "tools/freeze_E436_source_outputs.py": "b4f22fd880cb3887620bcbe37d42fbbe9498f9c4f2d192a0c82373319e0324c4",
+    "tools/prepare_E436_fixed_region_crop.py": "320600c6ead56a807c05ace2a1b342b6516bee0e22609c26d79651a812073e84",
+    "tools/verify_E436_frame_plausibility.py": "62e52b3e707cd61489dd38fa8972dff63721de9c4c96a964b99ef7169c998136",
+    "tools/E435_region_geometry.py": "62019ef62c3f24e3cc7cb2bf0cb3f99c4bb898c3b7ab8ec0b581457140730435",
+    "tests/test_E435_region_geometry.py": "dfbc2962660b53bf7271b76cb7cf368e136f7fe7ad0f5829ff1bfac56d1f85d2",
+    "src/imaging/annotation_geometry.py": "c3f9078af173936967d4446ad8605e3fc2252949ba62087a3d8c76ba513289e6",
+    "tests/test_annotation_geometry.py": "07e0b26e7e504371baa2628c5675c58755631f7442e429745b9f621c3b86ec2b",
+    "tools/E433_git_blob.py": "d933c91521f1c02879f0ab28b6bf0196ad0f77422f1d96d6918ea0fac8ab0aa4",
+    "data/metadata/E436_entrypoint_derivation.json": "3215162737fb89dbecae2f77671954407811f518c170c00ac99ee0554eb9f409",
+    "data/raw/E434_static_viewer/document.html": "5ef4360a486cbc08250cc25dce9639c4882316ea622a39d918af2b447951e2ad",
+    "results/E435/retention_validation.json": "44e0427158660e5b9b5fc51d14fb9b4aaf7f595ec859e6b897c290c1664634bd",
+    "results/LR049/metadata/commit_tree.response": "5c1bb4c79294df994a3a5881eb06e2eeb7c5e1bbd1f4c3e1c76e8cad5ce3598f",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "physical_group": "f85_f86",
+  "role": "TRAIN",
+  "source_url": "https://voynich-sh.netlify.app/api/data?type=folioimg&folio=f85v_86r",
+  "polygon_url": "https://raw.githubusercontent.com/alessandroplaca-uro/voynich-spatial-data/7580dafa624cf23a63665f4819022003f8d128ef/rosettes/polygons_f85v_86r.json",
+  "polygon_bytes": 164632,
+  "polygon_git_blob_sha1": "7426a58503b03a6aafe65bf849db989549609858",
+  "expected_size": [
+    2412,
+    2375
+  ],
+  "selected_region_id": 1,
+  "maximum_requests": 2,
+  "maximum_seconds": 300,
+  "maximum_image_bytes": 20971520,
+  "maximum_polygon_bytes": 1048576,
+  "maximum_decoded_pixels": 100000000,
+  "maximum_views": 2,
+  "skip_all_views_on_frame_gate_failure": true,
+  "no_semantic_or_glyph_truth_adoption": true
+}

@@ -1,0 +1,27 @@
+"""Pure retained-data and provenance evaluation; no target package imports."""
+from pathlib import Path
+from tools.E900_io import read,sha,local,BASE
+from tools.E900_contract import compare
+from tools.E900_reference import compare as independent_compare
+from tools.E888_software_reference import verify as software
+from tools.E883_adapter_reference import verify as adapter
+from tools.E893_check import state_check
+def role_check(role,reg,cfg,inventory,cache):
+ gates={k:False for k in ['receipt_process','production_kind','runtime_complete','fixed_state','post_state_unchanged','current_software','configured_adapter','fixed_encoder','input_identity','feature_identity','independent_bit_checks']};out=dict(role=role,valid=False,gates=gates,comparison=None,software=None,adapter_valid=False,state_valid=False,diagnostic=None,checker_refusal_type=None)
+ try:
+  base=BASE+'/run/'+role;record=read(base+'/receipt.json');launch=read(base+'/launch.json');ticket=BASE+'/tickets/'+role+'.json';v=record['value'];gates['receipt_process']=launch['returncode']==0 and not launch['timed_out']and launch['ended']and record['pid']==launch['pid']and record['parent_pid']==launch['parent_pid']and launch['started_utc']<=v['execution_start_utc']<=record['utc']<=launch['finished_utc']and record['role']==role and record['ticket_SHA256']==sha(ticket)
+  gates['production_kind']=record['qualification']is False and v['qualification_stub_only']is False and v['real_weight_load_entered']is v['real_model_construction_entered']is True and record['profile_SHA256']==sha('data/metadata/E900_worker_runtime_profile.json')and record['input_plan_SHA256']==sha('data/metadata/E900_'+role+'_input_plan.json')
+  gates['runtime_complete']=v['complete']is True and v['diagnostic']is None;out['diagnostic']=v['diagnostic'];state=state_check(v,cfg);out['state_valid']=state['valid'];gates['fixed_state']=state['valid'];gates['post_state_unchanged']=v['post_model_state_table_unchanged']is True
+  sw=software(v,cfg,inventory,cache);out['software']={k:sw[k]for k in ['valid','gates','selected_module_rows','fresh_unique_selected_paths']};gates['current_software']=sw['valid'];ad=adapter(v['adapter'],cfg,record['pid'],v['execution_start_utc'],record['utc'],v['stage_ledger']);gates['configured_adapter']=out['adapter_valid']=ad['valid']
+  gates['fixed_encoder']=v['model_class']=='open_clip.model.CLIP'and v['CPU_only']is v['model_eval']is v['all_parameter_gradients_absent']is v['inference_mode_used']is v['autocast_explicitly_disabled']is True and v['CPU_threads']==v['CPU_interop_threads']==1 and v['policy_variant']['full_tools_read_root_removed']is True and v['policy_variant']['exact_tool_files']==len(cfg['allowed_tool_files'])and Path(v['source_cache_prefix']).resolve()==local('cache/E900/'+role+'/source_cache')and record['fresh_prefix_before_target_imports']is True
+  f=v['image_features'];plan=read('data/metadata/E900_'+role+'_input_plan.json');expected=[dict(slot=x['slot'],bytes=x['bytes'],SHA256=x['SHA256'],working_tensor_byte_identical=True)for x in plan['items']];gates['input_identity']=f['input_roundtrip_checks']==expected and f['forward_rows']==8 and f['no_text_forward_or_class_headings']is True and f['all_parameter_gradients_absent']is True
+  raw=local(base+'/image_features.f32').read_bytes();gates['feature_identity']=f['shape']==[8,512]and f['bytes']==len(raw)==16384 and f['dtype']=='LE_F32'and f['SHA256']==sha(base+'/image_features.f32')
+  source=next(s for s in reg['sources']if s['role']==role);old=local(source['embedding_path']).read_bytes();baseline=old[:16384];assert len(old)==source['embedding_bytes']and sha(source['embedding_path'])==source['embedding_SHA256']
+  a=compare(raw,baseline,reg['orders'][role]);b=independent_compare(raw,baseline,reg['orders'][role]);assert a==b and a['baseline_SHA256']==source['selected_prefix_SHA256'];gates['independent_bit_checks']=True;out['comparison']=a
+ except (OSError,KeyError,TypeError,ValueError,AssertionError,AttributeError)as error:out['checker_refusal_type']=type(error).__name__
+ out['valid']=all(gates.values());return out
+def evaluate(reg):
+ cfg=read('data/metadata/E900_worker_runtime_profile.json');inventory=read('data/metadata/E900_current_inventory.json');pipe=read(BASE+'/pipeline_receipt.json');coverage=pipe['all_owned_children_ended']and len(pipe['workers'])==2 and all(x['ended']and x['returncode']==0 and not x['timed_out']for x in pipe['workers'])and all(local(BASE+'/run/'+r+'/receipt.json').is_file()for r in ['producer','reference'])
+ if not coverage:return dict(P0='PARTIAL_REQUIRED_REPLAY_STAGE_OR_DEADLINE',P1='NOT_READY',technical_ready=False,prediction_all16_vectors_bitwise_identical=None,role_checks=[],original_missing_paths=[p for r in ['producer','reference']for p in [BASE+'/run/'+r+'/receipt.json']if not local(p).exists()],all_owned_children_ended=pipe['all_owned_children_ended'])
+ cache={};checks=[role_check(r,reg,cfg,inventory,cache)for r in ['producer','reference']];ready=all(x['valid']for x in checks);prediction=all(x['comparison']['all_bitwise_identical']for x in checks)if ready else None
+ return dict(P0='PASS_SCOPED_PROVENANCE',P1=('BITWISE_REPLAY_IDENTICAL'if prediction else'BITWISE_REPLAY_MISMATCH')if ready else'NOT_READY',technical_ready=ready,prediction_all16_vectors_bitwise_identical=prediction,role_checks=checks,original_missing_paths=[],all_owned_children_ended=pipe['all_owned_children_ended'],fresh_unique_selected_software_paths=len(cache))

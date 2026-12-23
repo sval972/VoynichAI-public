@@ -1,0 +1,20 @@
+{
+  "status": "pass",
+  "created_utc": "2026-10-02T06:54:51.648239+00:00",
+  "verifier_sha256": "30db45d069814a17c2e476f6f3874466203b752d8a9c47c090d1e5087e8725a6",
+  "fixture_tests": 42,
+  "rasters_independently_reconstructed": 64,
+  "raster_pixels": 614400,
+  "features_verified": 64,
+  "maximum_independent_feature_difference": 1.1102230246251565e-16,
+  "outputs_verified": 256,
+  "metric_aggregates": 4,
+  "strata_aggregates": 64,
+  "independent_forward_graph_probabilities": 512,
+  "pruned_hypothesis_bounds_checked": 4096,
+  "white_outputs_identical_to_prior": 64,
+  "prior_unique_hash_checks": 9775,
+  "model_refitted": false,
+  "new_native_data": false,
+  "exploratory": true
+}

@@ -1,0 +1,7 @@
+# E484 — Acquire two advertised manifests and resolve fixed leaf resources
+
+Retrieve the exact LR058 advertised manifest URLs in source order, once each, no retries/replacements. Metadata only, two GETs, up to two redirects restricted to identical HTTPS host/path/query, 2MiB per response (one4096byte final chunk may exceed cap before refusal),120seconds total,30seconds socket timeout. Retain HTTP/errors/partials/checksums. No image downloads, views, text extraction, login/contact or native/protected data.
+
+Resolve the exact fixed labels `fol. 2r` and `1r`; require a unique canvas, one image painting/resource with a direct HTTPS image URL and positive integer canvas/image dimensions. Support declared IIIFPresentation2/3 structures with explicit strict refusals for ambiguity. No label normalization/fuzzy match. A resource URL resolves only source availability; no reading/glyph boundary is adopted. Primary role of1r pending; fol.2r damaged; dates/rights from LR057 remain uncertain.
+
+P1: fixture and independent direct rawJSON source-order/label/resource audits reproduce producer selection. P2: both fixed resources are available; missing/malformed/ambiguous/capped cases retained as NOT_READY, not replaced. Freeze outputs before audit. Scientific fixtures test v2/v3 positives, duplicate/missing-label refusal, multiple-body refusal and bad dimensions. Report includes plain language. Local CPU, under2minutes/5MBexpected; stop on guarded disk events.

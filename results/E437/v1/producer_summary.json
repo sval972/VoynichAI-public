@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "body_seconds": 0.6792391000199132,
+  "total_received_bytes": 45578,
+  "requests": 2,
+  "completed_files": 2,
+  "source_commit": "7580dafa624cf23a63665f4819022003f8d128ef",
+  "no_new_images_corpus_glosses_or_external_code_execution": true
+}

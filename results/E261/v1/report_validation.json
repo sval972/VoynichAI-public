@@ -1,0 +1,11 @@
+{
+  "status": "pass",
+  "writer_sha256": "d651579dc11a9559741f3957ba9debc19d77ed3448feb098c78c0c57dcf44ab3",
+  "plain_language_complete": true,
+  "report_sha256": "2501d4deabbbb79e9bd0ffdb6c9c68c7a4a737738b47b772c67fe868b09b107c",
+  "manuscript_sha256": "19619dfe016025b59cb8146cb54f9f985517682cb47de0522f6d337009093943",
+  "ledger_claims": 34,
+  "local_links": 43,
+  "active_E259_E260_outcomes_excluded": true,
+  "internal_unsubmitted": true
+}

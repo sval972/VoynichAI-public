@@ -1,0 +1,35 @@
+{
+  "status": "AUDIT_PASS",
+  "scope": "source identity, crop pixels, and arithmetic only",
+  "outcome": "UNASSESSABLE_PHYSICAL_PANEL",
+  "images": 2,
+  "views": 6,
+  "review_sha256": "8a97c041254de28a87b027b443e7f1eaa7ecb7fb779e7f81f5b399d4b54e9ab5",
+  "projection_sha256": "f021438630643264058963ccabe71f0bd97a36d73956ce0355fa3856cb2713a5",
+  "pages": {
+    "f24v": {
+      "crop_pixels": "PASS",
+      "row_control_identity": "PASS",
+      "exact_entity": "PASS",
+      "gaps_px": {
+        "common_cut": 25,
+        "common_noncut": 9,
+        "candidate": 10
+      },
+      "nominal_lower_quarter": 13.0,
+      "nominal_candidate": 10,
+      "nominal_gap_margin": 3.0,
+      "conservative_classification": "UNRESOLVED_EDGE_SENSITIVITY"
+    },
+    "f43r": {
+      "crop_pixels": "PASS",
+      "row_control_identity": "PASS",
+      "exact_entity": "PASS",
+      "gaps_px": {
+        "common_cut": 20,
+        "common_noncut": null,
+        "candidate": 8
+      }
+    }
+  }
+}

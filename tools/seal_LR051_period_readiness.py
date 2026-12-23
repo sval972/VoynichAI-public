@@ -1,0 +1,8 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import sys
+sys.path.insert(0,str(Path.cwd()))
+from tools.run_positional_inventory import load,dump,sha
+from tools.research_checkpoint_helpers_scoped_v3 import verify_bindings,seal
+p=load('data/metadata/LR051_preregistration.json');verify_bindings(p['bindings']);o=Path('results/LR051');o.mkdir(exist_ok=False);raw=sorted(q.as_posix() for q in Path('literature/raw').glob('LR051*json'));assert len(raw)==5
+search=load(raw[-1]) if 'search' in raw[-1] else load('literature/raw/LR051_search_args_results.json');assert len(search['args']['search_query'])==4;calls=[load(q) for q in raw];opens=sum(len(v['args'].get('open',[])) for v in calls);finds=sum(len(v['args'].get('find',[])) for v in calls);assert opens==5 and finds==2;dump(o/'validation.json',dict(status='pass_documentary_budget_and_retention',readiness='NOT_READY',queries=4,opens=opens,finds=finds,metadata_gets=0,views=0,raw_representations={q:sha(q) for q in raw},source_representation_not_original_http_bytes=True,no_native_values=True,period_and_script_not_both_resolved_for_admitted_record=True));dump(o/'retention_validation.json',dict(status='pass_preservation_readiness_not_ready',comparator_ready=False,search_budget_closed=True,manual_views=0));bindings={**p['bindings'],**{q:sha(q) for q in raw}};print(dict(sealed=seal('LR051','reports/LR051_PERIOD_SCRIPT_SOURCE_READINESS_REPORT.md','LR051bounded period-script catalogs NOT_READY:4queries/5opens(2timeouts)/2finds, date/script/image-route gaps retained. No pixels/native values; next separately registered static catalog retrieval.',raw,'Metadata-only period comparator readiness with negative/excluded sources',bindings)))

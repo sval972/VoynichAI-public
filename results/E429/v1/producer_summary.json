@@ -1,0 +1,9 @@
+{
+  "status": "pass",
+  "body_seconds": 2.831500500033144,
+  "completed_cases": 96,
+  "artifact_bytes": 629107,
+  "model_executions": 0,
+  "new_corpus_values": 0,
+  "no_native_or_protected_values": true
+}

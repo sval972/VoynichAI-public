@@ -1,0 +1,507 @@
+{
+  "utc": "2026-10-21T07:13:38.627898+00:00",
+  "status": "PASS",
+  "metadata_cases": [
+    {
+      "name": "target",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "case_whitespace",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "remove_whitespace_only",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "wrong_title",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "punctuation_preserved",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "wrong_year",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "empty",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "titles_multiple",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "titles_missing",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "titles_empty",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "titles_nonstring",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "titles_oversize",
+      "status": "COMPLETE",
+      "prediction_pass": null
+    },
+    {
+      "name": "DOI_short_prefix",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "DOI_empty",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "DOI_missing",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "DOI_query",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "DOI_fragment",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "DOI_percent",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "DOI_Unicode",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "DOI_leading_suffix",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "DOI_oversize",
+      "status": "COMPLETE",
+      "prediction_pass": false
+    },
+    {
+      "name": "DOIvalid_minimum",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "DOIvalid_nine_digits",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "DOIvalid_punctuation",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "status",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "root_type",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "bool_count",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "negative_count",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "too_many_items",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "count_mismatch",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "item_type",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "URL_missing",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "URL_query",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "URL_fragment",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "URL_port",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "URL_auth",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "URL_percent",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "URL_IP",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "URL_Unicode",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "URL_malformed",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "authors_missing",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "authors_too_many",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "authors_explicit_first4",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "long_name",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "container_cap",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "type_cap",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "date_json_scalar_4094",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "date_json_scalar_4095",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "strict_duplicate",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "strict_nonfinite",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "strict_UTF8",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "strict_surrogate",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "strict_BOM",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "strict_cap",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "depth_15",
+      "status": "COMPLETE",
+      "prediction_pass": true
+    },
+    {
+      "name": "depth_16",
+      "status": "REFUSED",
+      "prediction_pass": null
+    },
+    {
+      "name": "nodecap",
+      "status": "REFUSED",
+      "prediction_pass": null
+    }
+  ],
+  "header_cases": [
+    {
+      "name": "positive",
+      "eligible": true
+    },
+    {
+      "name": "uppercase_type",
+      "eligible": true
+    },
+    {
+      "name": "non200",
+      "eligible": false
+    },
+    {
+      "name": "URL",
+      "eligible": false
+    },
+    {
+      "name": "bool_status",
+      "eligible": false
+    },
+    {
+      "name": "not_parsed",
+      "eligible": false
+    },
+    {
+      "name": "duplicate_type",
+      "eligible": false
+    },
+    {
+      "name": "MIME",
+      "eligible": false
+    },
+    {
+      "name": "charset",
+      "eligible": false
+    },
+    {
+      "name": "gzip",
+      "eligible": false
+    },
+    {
+      "name": "length_cap",
+      "eligible": false
+    },
+    {
+      "name": "length_space",
+      "eligible": false
+    },
+    {
+      "name": "length_Unicode",
+      "eligible": false
+    },
+    {
+      "name": "TE_length",
+      "eligible": false
+    },
+    {
+      "name": "CRLF",
+      "eligible": false
+    },
+    {
+      "name": "header_count",
+      "eligible": false
+    },
+    {
+      "name": "chunked_no_length",
+      "eligible": true
+    }
+  ],
+  "capture_cases": [
+    {
+      "name": "positive",
+      "success": true,
+      "retained_bytes": 561
+    },
+    {
+      "name": "negative",
+      "success": true,
+      "retained_bytes": 498
+    },
+    {
+      "name": "empty",
+      "success": true,
+      "retained_bytes": 83
+    },
+    {
+      "name": "ambiguous_title",
+      "success": true,
+      "retained_bytes": 636
+    },
+    {
+      "name": "bad_JSON",
+      "success": true,
+      "retained_bytes": 1
+    },
+    {
+      "name": "non200",
+      "success": false,
+      "retained_bytes": 0
+    },
+    {
+      "name": "bad_MIME",
+      "success": false,
+      "retained_bytes": 0
+    },
+    {
+      "name": "length_mismatch",
+      "success": false,
+      "retained_bytes": 561
+    },
+    {
+      "name": "stream_cap",
+      "success": false,
+      "retained_bytes": 524288
+    },
+    {
+      "name": "controls",
+      "success": true,
+      "retained_bytes": 561
+    }
+  ],
+  "fresh_full_final_entries": [
+    {
+      "name": "positive",
+      "final": "results/E939/v1/qualification/run_positive_final.json"
+    },
+    {
+      "name": "negative",
+      "final": "results/E939/v1/qualification/run_negative_final.json"
+    },
+    {
+      "name": "empty",
+      "final": "results/E939/v1/qualification/run_empty_final.json"
+    },
+    {
+      "name": "ambiguous_title",
+      "final": "results/E939/v1/qualification/run_ambiguous_title_final.json"
+    },
+    {
+      "name": "bad_JSON",
+      "final": "results/E939/v1/qualification/run_bad_JSON_final.json"
+    },
+    {
+      "name": "non200",
+      "final": "results/E939/v1/qualification/run_non200_final.json"
+    },
+    {
+      "name": "bad_MIME",
+      "final": "results/E939/v1/qualification/run_bad_MIME_final.json"
+    },
+    {
+      "name": "length_mismatch",
+      "final": "results/E939/v1/qualification/run_length_mismatch_final.json"
+    },
+    {
+      "name": "stream_cap",
+      "final": "results/E939/v1/qualification/run_stream_cap_final.json"
+    }
+  ],
+  "real_metadata_partial_controls_BOTH_positions": [
+    {
+      "role": "producer",
+      "kind": "failure",
+      "final": "results/E939/v1/qualification/control_producer_failure_final.json"
+    },
+    {
+      "role": "producer",
+      "kind": "missing",
+      "final": "results/E939/v1/qualification/control_producer_missing_final.json"
+    },
+    {
+      "role": "producer",
+      "kind": "deadline",
+      "final": "results/E939/v1/qualification/control_producer_deadline_final.json"
+    },
+    {
+      "role": "reference",
+      "kind": "failure",
+      "final": "results/E939/v1/qualification/control_reference_failure_final.json"
+    },
+    {
+      "role": "reference",
+      "kind": "missing",
+      "final": "results/E939/v1/qualification/control_reference_missing_final.json"
+    },
+    {
+      "role": "reference",
+      "kind": "deadline",
+      "final": "results/E939/v1/qualification/control_reference_deadline_final.json"
+    }
+  ],
+  "real_request_partial_final_controls": [
+    {
+      "kind": "failure",
+      "final": "results/E939/v1/qualification/request_failure/final.json"
+    },
+    {
+      "kind": "missing",
+      "final": "results/E939/v1/qualification/request_missing/final.json"
+    },
+    {
+      "kind": "deadline",
+      "final": "results/E939/v1/qualification/request_deadline/final.json"
+    }
+  ],
+  "receipt_refusals": [
+    "bool_GET",
+    "reverse",
+    "naive",
+    "bool_seconds"
+  ],
+  "all_owned_children_ended": true,
+  "owned_only": true,
+  "network_requests": 0,
+  "no_actual_source_request_or_reading": true
+}

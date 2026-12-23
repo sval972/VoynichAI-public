@@ -1,0 +1,7 @@
+{
+  "status": "pass",
+  "verifier_sha256": "899386999e561a8e4dddea88b56f3285fc8a7ed27d55e96d6dac2fa16130343a",
+  "report_sha256": "b773fba032c7925e16916a771060eddbf8eefa43b72286c4ae8db5b0f990c654",
+  "rows_verified": 18,
+  "numeric_cells_verified": 54
+}

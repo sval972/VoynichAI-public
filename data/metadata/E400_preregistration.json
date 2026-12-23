@@ -1,0 +1,26 @@
+{
+  "frozen_utc": "2026-10-09T04:48:36.310043+00:00",
+  "bindings": {
+    "experiments/E400_CATMUS_BYTES_FOOTER_PROTOCOL.md": "7a5244d8a329245e037b1f78d74944f5f4e682e57ef7a5b2de8ae71bde7e6be1",
+    "tools/E400_acquisition.py": "14a9b9f425894ac66f127f2301aa36c37ad7ba766404ff61448341d950b943e2",
+    "tests/test_E400_acquisition.py": "11410f8970926a20e61da03af1c6efa897c3ff0b0bda0f9d88fa4d34622b9d14",
+    "tools/run_E400_catmus_acquisition.py": "31b77b238b1099537daf7ac2651893e59e0875a4dabd39b40c2914727a433ba5",
+    "tools/register_E400_catmus_acquisition.py": "5b7c8df1f865a2ffe9e7be917624aaa60c347fd2b517682448e0e17d2ce9da41",
+    "reports/E399_CATMUS_ACQUISITION_METADATA_REPORT.md": "29e80aabb63f1d4d5ebfc331cf6fea55533ad1ba5e16c21ba9fad8d9600d7e0b",
+    "results/E399/v1/metadata_validation.json": "fdee44e02be54614a11eda78a6c8611ea49048ea52bbbf1ee0c245cd033a88b0",
+    "results/E399/retention_validation.json": "35d854c3db5d20d312500f49ee06f1e21307921b8f433cedee4609c43905c8ce"
+  },
+  "dataset_url": "https://huggingface.co/datasets/CATMuS/medieval/resolve/main/train/L-Cas.C-13.S-Sem.Paris__BnF__esp__480.H-84129.Part-0.parquet",
+  "source_file": "L-Cas.C-13.S-Sem.Paris__BnF__esp__480.H-84129.Part-0.parquet",
+  "revision": "e11965909ba89dea89476f665fc4d8541b0bf7a1",
+  "expected_bytes": 35503947,
+  "maximum_transfer_redirects": 4,
+  "maximum_package_metadata_requests": 1,
+  "maximum_wheel_transfers": 1,
+  "maximum_dataset_transfers": 1,
+  "maximum_real_rows_read": 0,
+  "maximum_image_views": 0,
+  "total_deadline_seconds": 900,
+  "planned_storage_bytes": 314572800,
+  "fixture_test_count": 7
+}

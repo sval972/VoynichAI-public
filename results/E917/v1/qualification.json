@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "cases": [
+    "unicode",
+    "empty",
+    "normal_error",
+    "raised",
+    "blocks",
+    "canonical",
+    "scalar_cut",
+    "exact_end",
+    "bool_index",
+    "wrong_index",
+    "wrong_call",
+    "boolflag",
+    "nonUTC",
+    "naive",
+    "backwards",
+    "cap",
+    "surrogate",
+    "nan",
+    "missing_return"
+  ],
+  "claim_cases": [
+    "positive",
+    "negative",
+    "error",
+    "raised",
+    "low_DOI",
+    "duplicate",
+    "wrong_span",
+    "bool_span",
+    "quote_mismatch",
+    "value_mismatch",
+    "unknown_conflict",
+    "missing_status",
+    "bad_kind",
+    "cap"
+  ],
+  "fresh_entry_cases": [
+    "producer/good",
+    "reference/good",
+    "producer/empty",
+    "reference/empty",
+    "producer/refusal",
+    "reference/refusal"
+  ],
+  "fresh_claim_entries": [
+    "producer/positive",
+    "reference/positive",
+    "producer/negative",
+    "reference/negative",
+    "producer/error",
+    "reference/error"
+  ],
+  "owned_controls": [
+    "success",
+    "failure",
+    "timeout"
+  ],
+  "owned_synthetic_only": true,
+  "network_requests": 0,
+  "complete_refusal_and_positive_negative_entries_qualified": true
+}

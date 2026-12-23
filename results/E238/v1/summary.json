@@ -1,0 +1,19 @@
+{
+  "gates": {
+    "disabled_all64_E235_graph_fields_exact": true,
+    "all_zero_exact": true,
+    "all_truth_retained": true,
+    "no_worse_matching_each": true,
+    "strict_pooled_matching_improvement": false,
+    "exact_matching_no_worse_each": true,
+    "source_probabilities_model_math_exact": true
+  },
+  "joint_emission_recovery_gate": false,
+  "outputs": 128,
+  "source_messages": 16,
+  "emission_enabled_outputs": 64,
+  "known_key": true,
+  "IID_not_original_finite_deck": true,
+  "no_language_identity_or_native_claim": true,
+  "seconds": 16.18402210000204
+}

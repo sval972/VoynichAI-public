@@ -1,0 +1,63 @@
+{
+  "study": "E1553",
+  "stage": "FROZEN_NATIVE",
+  "sources": {
+    "producer": {
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1533/producer.json.gz": "f4838aebabd043cf5d78c6cb1a416a0ec4fd92ffc0ffb55204e2b96e00a527dd"
+    },
+    "auditor": {
+      "results/E1165/v1/ZL_EVA/frame.json.gz": "5fa1f5af7e1fbd2780a3257f7e070f35063bf9006af088bbf8bc8cdb2b4fc22c",
+      "results/E1165/v1/IT_EVA/frame.json.gz": "420a1d9b40f2d567a3162ed66ba65b7e21359dbf8f193939e144707b6722b72b",
+      "results/E1533/auditor.json.gz": "be40453f921a91e0b88b296a877140d9694106b23d662913f98a365cd35cd815"
+    }
+  },
+  "bindings": {
+    "tools/E1549.py": "6b3e4b2098e6c149cf2cc30a3f121f7fbde70e58df67a6ba16038eae9eb21fe1",
+    "tools/E1549_core.py": "41caac7207f1eca6bc06fc294bf4d6864c8f3fc6114b5e5a3d80b24df1e55dfc",
+    "tools/E1547.py": "2266d4b221c8368ea5b681913b34711c95f9e216ecca004511cc3e84a093e14d",
+    "tools/E1547_core.py": "176285e79f83a36aa12475f9bea1bd192db72f4f8b6b5f805a44616164e02ea9",
+    "tools/E1545.py": "3f0d02282c2ce45a787d01d5e27b975169f2b9ffa5d280aa579da4b436bb58b7",
+    "tools/E1539.py": "55199f20fec4ff73fe7e8a173d499b8a52206b9c00aecf86ef341f3452008054",
+    "tools/E1539_interval.py": "ddf2006d19c1034c9e99618e9d5e3309b4e07b88f8a6451fa5b49d215043aab7",
+    "tools/E1480.py": "ac7501be184c6d80d78e26b888859a03690792ad94e1d22d6fca8508f2ed34f8",
+    "tools/E1479.py": "d4ced29695e3417fcd22400d751313a79b147e4dfdde7c5d324bb72a0b25e4f4",
+    "tools/E1519_cost.py": "ae98ba83ff23596796b24edc28ba265d97b9c684175fa8a909dda5886a700260",
+    "tools/E1448.py": "0dd00058d322dc5ee7a0ad1efeea610acf35156064bcbd9339a9e60210093331",
+    "tools/E1182.py": "52fb143c95f0f367bee9422f25f9a2dc1e1575c8090755d2b2f66c1fd13cf2b7",
+    "tools/E1194.py": "54e33d136630e1ba4b6671338c729b904703a28656b199cfcc586d962d2b89d5",
+    "tools/E1176_io.py": "b962eaf208254da1ec3fed7d6b133e2a857beb982aaacae2c23afb6811155baa",
+    "tools/E1171.py": "54d961aadadc1f9ec8ef815236c367933a53cb86e18ee41d2ac58c610b94d700",
+    "data/metadata/folio_split.json": "8bbc9d6aa1cb718e4f18b1af2ad3a07368d9aa0542d95e99d318ace087c5006e",
+    "data/metadata/E005_development_folds.json": "a1dae35e7c85820d7b964ff8f682e4a269fcb52dc2ab833b34061bcfbb6ecf56",
+    "tools/E1491.py": "95fdd32d69ced9f9495f1091c69d738575726011962ec0a45ad4748f8d018eae",
+    "tools/E1551.py": "64bd942685bcb8102c2b9b290972a0551de6abe49016fdb82e79267dcdcbf192",
+    "data/metadata/E1551_producer_fit_history.json": "b127cf395ef7ec5dc9d90c83b21b45732f67bc497e3ad3671e720ad93186eb0c",
+    "data/metadata/E1551_auditor_fit_history.json": "aad96c74630adff74d07de19f6c6ce16b989c03d25ece780863cdbf509b49576",
+    "tools/E1553.py": "49fabab384da767f716416ee9fd42017074bcc7cf377f4cb0b94455a7a39a5e0",
+    "tools/E1553_core.py": "a687f49cccbbbfb7c5df099e025d13309b96e7861ee3c3f3ce4bc6501c1f04e2",
+    "experiments/E1553_MIXED_REFIT_ENCLOSURE_PROTOCOL.md": "043e39db1853206310ed53d761a0344cd4e1636c4611ee737f498196a550189e",
+    "experiments/E1553_OWNED_COMPARISON_SCHEMA_ADDENDUM.md": "fdf985a92c18f091c5a8a41d8e1ce34c86c424090d2876c92feafbd577fec29e",
+    "experiments/E1553_RETAINED_ARTIFACT_VERIFICATION.md": "218a95fa2f681208f7757dba08f21a513db84f160145a6bbd119644d3d6fcfa4",
+    "results/E1553/retained_verification/complete.json": "a37b68afbc0b7681489f232c6d675ed9f3cf5ded256e26f3765d737250dd9771",
+    "results/E1553/owned_original_failure.json": "6f882a1d3a6561c3fb91cc8067179bdb150bbce53bebe53571458e950d64fcb1",
+    "results/E1553/owned_schema_v1/owned_original_failure.json": "65ece7ae7e3a66b3d370a511f05e3ec42b3a6ea40085a65bf30c6097c1e5bc9c"
+  },
+  "passes_total": 6,
+  "passes_per_phase": 3,
+  "authority": "NEW routine TRAIN passes, no closed real-source exception",
+  "readiness": "PASS_RETAINED_ARTIFACT_VERIFICATION, original two owned qualifications FAILED preserved",
+  "root_definition": "EXACT mathematical M_A(g)=prior, not all historical floating fits",
+  "root_bisections_per_endpoint": 24,
+  "empirical_weight_exact": "1/2",
+  "hard_seconds": 300,
+  "memory_bytes": 805306368,
+  "decoded_input_bytes": 67108864,
+  "result_bytes": 33554432,
+  "progress_bytes": 16777216,
+  "primary_margin": 2,
+  "bootstrap_resamples": 2000,
+  "seed": 1553000,
+  "failure": "Preserve original partials, no native rerun/retime/gate/rounding/algorithm/source rescue"
+}

@@ -1,0 +1,26 @@
+{
+  "utc": "2026-10-23T05:43:02.539294+00:00",
+  "before_implementation_or_request": true,
+  "primary_forecast": true,
+  "no_human_image_view": true,
+  "bindings": {
+    "reports/E1067_ADD21164_MANIFEST_METADATA_REPORT.md": "f3f1d530948437c22f788b92ccb51229b6f5e200de429ba6dfec33a47ecac8ca",
+    "reports/E1068_ADD21164_FIRST_LEXICON_CANVAS_REPORT.md": "03f036cc6e0e95f7b8d2db5ca6573654c863bf2b290b950454f8dc6c362a3d41",
+    "reports/OP005_HTTP_ENTITY_PRESERVATION_REPORT.md": "77a7ff1a777540eefd2a96ee7541105e56fe64a53e344c4aa011e53310b4ba32",
+    "reports/LR094_EGERTON_MANIFEST_METADATA_REPORT.md": "a41a0504d1355d2afd58422c27fe823f182e1f08d174cf1ababe06dde8591c96",
+    "reports/LR095_EXACT_ASSET_TECHNICAL_ACQUISITION_REPORT.md": "27ef3f48afdf917ee2d0ebbe2b8c83d34d914ab29f19538e2080f44b27b6ef53",
+    "experiments/E772_CNT_NETWORK_PERMISSION_ENTITY_PROTOCOL.md": "0918fa272ffa22a43bbecb975080c5ef9a542908ce0d8c5b930fb0f9dcb3c3f7",
+    "data/metadata/E1069_image_source_history.json": "1a9ac0be96005ffb8f843b3197401069518dd19365f66a5c8693fd43a20b69fd",
+    "data/metadata/E1069_image_identity_pre_review.json": "a88f03e47f6597c3d03f2a514b6e143bf7fdf3c003ee0c5fbbc709a1820e564a",
+    "data/metadata/E1069_prior_source_review.json": "fa3969113389f6fc9395c85991ed3bf4210c24562c9d88a8d10911669f085a6e",
+    "data/metadata/E1069_input_spec.json": "5d0198cc3533cee2b3334ba2a56dea823e15f2560ba27b715339264a11ced552",
+    "experiments/E1069_ADD21164_OVERVIEW_ACQUISITION_PROTOCOL.md": "e35749348be217f28cd29e08ca09bff063342f623b3e05d7f7967fa4dab037cc",
+    "tools/register_E1069_OP.py": "9b2f8227268fd7ebe7733679ae23da0fed3ccd27bfd8fc9e03a7fccd0f0d1bfa",
+    "tools/prepare_E1069_history_OP.py": "9ae5a4420f0bee0d43ef5f992928b198bf37e9952485e2a9cf6674e3a24188f8",
+    "results/E1068/report_artifact_manifest.json": "09330181be455f037cba3f49763fada0f6be6d7a18617df603005ef3e6689901",
+    "src/corpus/retained_transfer.py": "9d5476eaaa3735901e846382f2c60d2de56f3ff646e3e2bf3be0c35628cc0c29",
+    "src/corpus/http_entity_retention.py": "c29854c460885ce97137b89563d71177af25023f46bc8b52683546d5e779ddfd",
+    "tools/E1067_transport.py": "4af5169b1cf6c5e435a724b6b7f9a0d54e4b5d79fb6ac057f36f912975ff7fbc",
+    "tools/E1067_context.py": "51ea6eede25c926b777a4a7f21c6e0529b65e583c71bd192cbaad803e2512be1"
+  }
+}

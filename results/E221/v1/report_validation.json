@@ -1,0 +1,28 @@
+{
+  "status": "pass",
+  "report_sha256": "f9cf165a2c08b6dcc352c0cb3671178f02b50b6bec5cde835210809f2a6c1db4",
+  "writer_sha256": "77979e2e84800070abc6aecc08283c2cd253ff71d4eec56a2600fc7554d26b75",
+  "numeric_facts": {
+    "gates": {
+      "mathematical_and_source_exact": true,
+      "truth_above_every_wrong_natural_endpoint": true,
+      "fewer_natural_messages_with_wrong_above_truth": true
+    },
+    "joint_objective_diagnostic_gate": true,
+    "scores": 576,
+    "old_endpoint_scores_exact": 128,
+    "natural_matching_truth_above_all_wrong_by_order": {
+      "2": 5,
+      "3": 8
+    },
+    "natural_matching_messages_wrong_above_by_order": {
+      "2": 3,
+      "3": 0
+    },
+    "no_search": true,
+    "oracle_insertion_not_recovery": true,
+    "prior_exposed_FIT": true
+  },
+  "plain_language": true,
+  "oracle_diagnostic_not_recovery": true
+}

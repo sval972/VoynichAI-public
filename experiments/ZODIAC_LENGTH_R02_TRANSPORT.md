@@ -1,0 +1,14 @@
+_Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
+
+# Revised execution and reporting terms for the five length conventions
+
+Apply the eight mandatory conditions in the archived r01 original. The r01 protocol, scripts, inputs and definitions remain byte-pinned. E2407's 32 is the STA integrity replication. The new launcher adds request-wide custody and status reporting. No historical registration or grant accompanies this review.
+
+3. One atomic certificate contains both the science records and the completed full-budget checkpoint index (0–5). Each view records baseline or full-budget status, offered node budget (0 or 1,400), solver stop and checkpoint index. A bound alone requires no tree search. The final checkpoint may predate an interrupted calculation; report only sealed progress. The disk audit records presence and reason of any producer fault and presence of the storage marker. A 1,400-node limit may produce an unresolved interval after a completed budgeted call. An unfinished next call cannot receive credit. Only a recorded CPU or memory cap after a sealed checkpoint, or the specified storage stop, permits partial certificate reporting. Other faults, a missing checkpoint or failed audit close the request.
+6. Copy the following commands into the future registration and announce them, caps, checkpoint order and closure terms before custody. Each stage receives 120 CPU seconds and 512 MiB peak working set; each serialized input or certificate may use at most 4 MiB, and retained execution artifacts must total less than 20 MiB. The 1,400-node budget applies separately per convention. Seal all five baselines, then checkpoint mixed, literal, STA, v101 and FSG in that order. Run from the registered project root.
+
+```powershell
+```
+
+7. The revision pins the entire r01 scientific pin map unchanged. The r02 wrapper calls the original validation, custody projection, baseline solve, full solve and independent disk verifier; its checkpoint envelope adds progress metadata. The separate invented rehearsal generates its own corpus, charts, membership and mock grant in a temporary directory, with only the required source modules copied there. No fixture handle or injected provider is accepted by the production CLI. Review this new gate before any registration or historical access.
+8. Mixed grants the most favorable per-caption use of the documented v101, FSG and E008 STA edges, literal fallback and the j option, subject to the original wildcard rule. Report wildcard row counts for all five conventions. A mixed feasible witness removes this length obstruction under the relaxation. A mixed exclusion reaches conventions within the documented edge set. Report each named determination, checked witness or bound, unresolved intervals and STA [32,32] separately. No historical alphabet, object identity, referent, shared word or language follows.

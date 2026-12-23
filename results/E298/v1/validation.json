@@ -1,0 +1,22 @@
+{
+  "status": "pass",
+  "records": 36,
+  "exact_tiny_comparisons": 8,
+  "tiny_original_terms": 152,
+  "tiny_labelled_paths": 256,
+  "predictions": {
+    "all36_classified_and_four_tiny_moment_cases_complete": true,
+    "small_alphabets_all_complete": true,
+    "rescues_at_least6_resource_limits_with_no_lost_completions": true,
+    "common_scientific_outputs_identical_with_strict_growth_reduction": true,
+    "all32_evidence_complete_within_worker_memory_time": false
+  },
+  "joint_resource_pass": false,
+  "rescued_cases": 6,
+  "lost_complete_cases": 0,
+  "strict_common_growth_reductions": 8,
+  "common_complete_cases": 24,
+  "qualified_kernel_hash_preserved": true,
+  "larger_case_arithmetic_not_independently_enumerated": true,
+  "prior_unique_hash_checks": 34592
+}

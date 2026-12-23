@@ -1,0 +1,18 @@
+{
+  "status": "pass",
+  "verifier_sha256": "5184afa7bde9d4c58f3495784ead2e1bed68844d16ced465fce45ca6447e71c9",
+  "fixtures": 26,
+  "sourcefree_inverse_queries": 312,
+  "selected_original_targets": 100,
+  "inverse_records": 600,
+  "independent_training_word_counts": 59673,
+  "exact_word_signatures": 59673,
+  "exhaustive_unpruned_word_support_scans": 2386920,
+  "positive_word_likelihood_checks": 361,
+  "all_priors_evidence_full_text_posteriors_lengths_modes_truths_and_predictions_exact": true,
+  "no_target_text_or_length_input": true,
+  "known_learned_channel_and_closed_source_vocabulary": true,
+  "no_native_or_confidence_calibration_claim": true,
+  "prior_unique_hash_checks": 33108,
+  "seconds": 79.30936769999971
+}

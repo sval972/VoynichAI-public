@@ -1,0 +1,163 @@
+{
+  "frozen_utc": "2026-10-14T04:17:56.563677+00:00",
+  "bindings": {
+    "experiments/E511_FIXED_TRAIN_CONTEXT_CHAPTER_PROTOCOL.md": "e5d90cc2e083d29c5be478ff776e37046a6b7541f49c6e9ab75cc33c81efe72b",
+    "tools/register_E511_chapters.py": "573daed5da34c6ec0e1165c473324c8e0c81991e63272ebc0a2443e9f0d92454",
+    "tools/acquire_E511_chapters.py": "0042c115a34695bedce3a0141255caeb13744143889c03921b25248a832f28a5",
+    "tools/verify_E511_chapters.py": "bd1ce8d005435ae028b1176368a1cf3148985a54dd4579d7760349fe22c35d8a",
+    "tools/E464_capped_metadata.py": "f9121567f9f739ed4b97dc69bb9e23f1ea32a254100b4712f93188ee1a030c7d",
+    "tests/test_E464_capped_metadata.py": "04163b7ffa20dc5cfc8e87be59fa2734fb242a2c4f494acb53136f54b7248eac",
+    "results/E510/v1/first_train_schema_folders.json": "c085053696be2fff6f5c7a6b43504b2d8b9153c8ff2d2c1c2880f8f423919327",
+    "results/E510/v1/document_role_ledger.json": "2393a7f478e30bcdd61cad29d1d4e57c4e0416f41efb55d8b4c1b3d7df8eb01b",
+    "results/E510/retention_validation.json": "4ae92b33d9f83814fa91c9b56f97a9f6d5cad3335ed4745d766559788e3b9e67",
+    "results/E509/retention_validation.json": "1aa108ac0df9015c25698935f5be48d300bf3331f411ceb2a5ce9087a14014d7",
+    "tools/run_with_storage_base_guard_v4.py": "2833d2a7edfa068f0099e847906a4c04c89a8d909d752422f51f06832e17eb97"
+  },
+  "folders": [
+    {
+      "name": "Abhidharmakośa",
+      "path": "dcs/data/conllu/files/Abhidharmakośa",
+      "type": "dir",
+      "sha": "cfcef50dc0110c2979faf56db286b02783e31564",
+      "size": 0,
+      "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+      "source_identity": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359:dcs/data/conllu/files/Abhidharmakośa:cfcef50dc0110c2979faf56db286b02783e31564",
+      "role": "PRIOR_TRAIN",
+      "group_id": "4123cd5cb4aa7cc297722a64be1032a06db5abe9584ec1f1581393777203e73d",
+      "bucket": 50,
+      "group_paths": [
+        "dcs/data/conllu/files/Abhidharmakośa",
+        "dcs/data/conllu/files/Abhidharmakośabhāṣya"
+      ],
+      "text_family_independence": "UNKNOWN",
+      "values_exposed": false
+    },
+    {
+      "name": "Abhidharmakośabhāṣya",
+      "path": "dcs/data/conllu/files/Abhidharmakośabhāṣya",
+      "type": "dir",
+      "sha": "f3fad6495c3ec50ebc1ad743d93cbf85e10304f4",
+      "size": 0,
+      "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+      "source_identity": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359:dcs/data/conllu/files/Abhidharmakośabhāṣya:f3fad6495c3ec50ebc1ad743d93cbf85e10304f4",
+      "role": "PRIOR_TRAIN",
+      "group_id": "4123cd5cb4aa7cc297722a64be1032a06db5abe9584ec1f1581393777203e73d",
+      "bucket": 50,
+      "group_paths": [
+        "dcs/data/conllu/files/Abhidharmakośa",
+        "dcs/data/conllu/files/Abhidharmakośabhāṣya"
+      ],
+      "text_family_independence": "UNKNOWN",
+      "values_exposed": false
+    },
+    {
+      "name": "Abhidhānacintāmaṇi",
+      "path": "dcs/data/conllu/files/Abhidhānacintāmaṇi",
+      "type": "dir",
+      "sha": "97ff6cfecc092ce5fef096b31f66a2e2256f31c1",
+      "size": 0,
+      "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+      "source_identity": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359:dcs/data/conllu/files/Abhidhānacintāmaṇi:97ff6cfecc092ce5fef096b31f66a2e2256f31c1",
+      "role": "PRIOR_TRAIN",
+      "group_id": "406a2a201a68c1822dde54232b2e43cd980e21ac83396bc02cccb9e14bd00756",
+      "bucket": 2,
+      "group_paths": [
+        "dcs/data/conllu/files/Abhidhānacintāmaṇi"
+      ],
+      "text_family_independence": "UNKNOWN",
+      "values_exposed": false
+    },
+    {
+      "name": "Acintyastava",
+      "path": "dcs/data/conllu/files/Acintyastava",
+      "type": "dir",
+      "sha": "aaca933d3a803a4c4784cdeb9c02cd786dcd4dd4",
+      "size": 0,
+      "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+      "source_identity": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359:dcs/data/conllu/files/Acintyastava:aaca933d3a803a4c4784cdeb9c02cd786dcd4dd4",
+      "role": "PRIOR_TRAIN",
+      "group_id": "b510e1221b70de4ef9155f5ee3e18ebdcb93d0351daad82bd5ba2e0bd10a2d9f",
+      "bucket": 50,
+      "group_paths": [
+        "dcs/data/conllu/files/Acintyastava"
+      ],
+      "text_family_independence": "UNKNOWN",
+      "values_exposed": false
+    },
+    {
+      "name": "Agnipurāṇa",
+      "path": "dcs/data/conllu/files/Agnipurāṇa",
+      "type": "dir",
+      "sha": "e498e4e3034b87b406318dc816830b0bf6b72cd9",
+      "size": 0,
+      "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+      "source_identity": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359:dcs/data/conllu/files/Agnipurāṇa:e498e4e3034b87b406318dc816830b0bf6b72cd9",
+      "role": "PRIOR_TRAIN",
+      "group_id": "2bdbb155dd01c4ebc089a2ac163b844897feb7ff4917fe9e7c0c511103f6e650",
+      "bucket": 7,
+      "group_paths": [
+        "dcs/data/conllu/files/Agnipurāṇa"
+      ],
+      "text_family_independence": "UNKNOWN",
+      "values_exposed": false
+    },
+    {
+      "name": "Aitareyabrāhmaṇa",
+      "path": "dcs/data/conllu/files/Aitareyabrāhmaṇa",
+      "type": "dir",
+      "sha": "096bc85885babd3fab326b4ba4b87a031a1efdf8",
+      "size": 0,
+      "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+      "source_identity": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359:dcs/data/conllu/files/Aitareyabrāhmaṇa:096bc85885babd3fab326b4ba4b87a031a1efdf8",
+      "role": "PRIOR_TRAIN",
+      "group_id": "bb1d8d6b5a6e55f1ae556c26fa02ff06dff96c075d45b717663f863f6a1a65d1",
+      "bucket": 45,
+      "group_paths": [
+        "dcs/data/conllu/files/Aitareyabrāhmaṇa"
+      ],
+      "text_family_independence": "UNKNOWN",
+      "values_exposed": false
+    },
+    {
+      "name": "Amaraughaśāsana",
+      "path": "dcs/data/conllu/files/Amaraughaśāsana",
+      "type": "dir",
+      "sha": "988586828161d073f53a3d16048b875b309c583c",
+      "size": 0,
+      "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+      "source_identity": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359:dcs/data/conllu/files/Amaraughaśāsana:988586828161d073f53a3d16048b875b309c583c",
+      "role": "PRIOR_TRAIN",
+      "group_id": "0ed7cce6746cf150b59fd351ffe60aff4f525e5b2f063adb9de98a79dca6d2a5",
+      "bucket": 48,
+      "group_paths": [
+        "dcs/data/conllu/files/Amaraughaśāsana"
+      ],
+      "text_family_independence": "UNKNOWN",
+      "values_exposed": false
+    },
+    {
+      "name": "Arthaśāstra",
+      "path": "dcs/data/conllu/files/Arthaśāstra",
+      "type": "dir",
+      "sha": "839b19ef66a7975bc3321b3e75c243ddcb2af680",
+      "size": 0,
+      "commit": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359",
+      "source_identity": "8aeed5a1343d0e48b64eb32af8c00e8c6eb29359:dcs/data/conllu/files/Arthaśāstra:839b19ef66a7975bc3321b3e75c243ddcb2af680",
+      "role": "PRIOR_TRAIN",
+      "group_id": "abd05c922c6cdc0b3246d919a64e3f88882b83ac4d48555a72649078ab9e80c9",
+      "bucket": 35,
+      "group_paths": [
+        "dcs/data/conllu/files/Arthaśāstra"
+      ],
+      "text_family_independence": "UNKNOWN",
+      "values_exposed": false
+    }
+  ],
+  "listing_cap": 2097152,
+  "body_cap": 5242880,
+  "total_body_cap": 41943040,
+  "max_requests": 16,
+  "maximum_seconds": 600,
+  "predicate": "file ending literal .conllu",
+  "metadata_and_train_source_only": true
+}

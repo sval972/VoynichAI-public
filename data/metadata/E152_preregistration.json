@@ -1,0 +1,15 @@
+{
+  "frozen_utc": "2026-10-02T06:21:51.940926+00:00",
+  "protocol": "experiments/E152_nonlinear_core_protocol_v1.md",
+  "sha256": "79f313ed87a14ab199b21d49633e92597a728239408121a530db6efaa9d0120e",
+  "code": {
+    "src/imaging/nonlinear_ctc.py": "45690d614e1f9b6535e58495fbf63706aadbedb7863261c50a852e9a57a02b24",
+    "tests/test_nonlinear_ctc.py": "845c62d331b09ff9087575468f347717ef209b67cdbe0715417b0c51c91f48ef",
+    "src/imaging/ctc_numpy.py": "33d2e063d3dd59700f23a71479c2ebe4577aa33c1a9aea3ffab423d1deb9e9ad",
+    "tools/run_nonlinear_ctc_controls.py": "f44d8b7bd782ea9471d43577e66a61d03c3d7ff237eb379feaf86753e67aa599"
+  },
+  "prior_unique_hash_checks": 9588,
+  "primary": "all432nonlinear parameter derivatives error<2e-6",
+  "source_data_used": false,
+  "model_fitted": false
+}

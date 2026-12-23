@@ -18,7 +18,7 @@ These links identify sources. Consult each provider for terms and current versio
 
 | Study | Starting point | Public calculation |
 | --- | --- | --- |
-| E030 | Strict native position table, signs m and n | Four rows of counts, with line-final counts conditional on token endings |
+| E030 | Strict native position table, signs m, r and n | Six rows of counts, with line-final counts conditional on token endings |
 | E128 | Registered primary endpoint table | All four rows at the reported precision, with gains recalculated |
 | E2365 | Two contradictory transition pairs described in the decision | Inclusive word-count limits and minimum possible period |
 | E2404 | Eight panels of anonymous sign counts in the archived input | Within each caption, count occurrences of each sign, sort counts largest first and group equal profiles by panel |

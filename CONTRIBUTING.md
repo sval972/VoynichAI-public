@@ -6,4 +6,6 @@ For a new test, describe the competing explanations and the prediction that woul
 
 Use a known example and a case where none of the proposed answers is correct. For a translation, describe how someone could check the meaning independently. Report failed checks and inconclusive results alongside positive ones.
 
-Supply only material you have permission to share. Give the source, version, rights and transformations for each input. Prefer small aggregate tables and runnable examples. Run `python -m unittest -v` from the repository root before submitting code. Disclose substantive use of AI and how the result was checked.
+Supply only material you have permission to share. Give the source, version, rights and transformations for each input. Prefer small aggregate tables and runnable examples. Run `python -m unittest test_reproduce -v` from the repository root for the table checks and include a focused test of your change. Disclose substantive use of AI and how the result was checked.
+
+See [tested commands and historical dependencies](EDITION.md) before running other tests.

@@ -1,3 +1,5 @@
+**Historical record.** Start with the [research guide and glossary](RESEARCH.md) for current scope and [tested commands](EDITION.md) for this edition.
+
 _Edited archive copy. Some lines were omitted. See [edition notes](EDITION.md)._
 
 # Experiment registry

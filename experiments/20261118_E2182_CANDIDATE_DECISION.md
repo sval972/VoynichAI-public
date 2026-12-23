@@ -29,8 +29,8 @@ optimum for that separate bound. A fixed denominator of original
 windows would not answer the proposed share question. Both
 physical-group and exact denominators remain explicit.
 
-Use one exact E008 strict TRAIN pass per phase. [Literal history
-check](../data/metadata/20261118_E2182_E008_history.json) and
+Use one exact E008 strict TRAIN pass per phase. Literal history
+check and
 authored E1553, E2170, E2172 and E2181 records reconcile repeated
 use and closed earlier phases. No new uncertainty policy or role
 projection, raw, protected, images, reused or external access.

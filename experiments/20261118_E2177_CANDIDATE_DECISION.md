@@ -29,8 +29,8 @@ contrasts then isolate which site is chosen, with no fitted rate or bin
 selection. Preserve complete event census and insufficient support.
 
 Use the exact E008 derived TRAIN archive once per phase after full
-rehearsals and a local freeze. Run the [literal checksum history
-check](../data/metadata/20261118_E2177_E008_history.json) before
+rehearsals and a local freeze. Run the literal checksum history
+check before
 registration. The bounded index miss is reconciled by E1553, E2148,
 E2164 and E2170–E2175 authored scopes. All earlier precise scopes
 remain closed. Use the proven original strict entry point and the

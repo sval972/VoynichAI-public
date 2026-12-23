@@ -4,6 +4,17 @@
 
 The input tables contain aggregate observations. Each row has a defined denominator. In particular, a transcription is an editor's reading of the page, and a token is a string between recorded divisions. Either can differ from what the writer intended.
 
+## Run the examples
+
+These commands use only the Python standard library. They were tested on Python 3.13. Run them from the repository root. On Windows you can substitute `py` for `python`.
+
+```sh
+python reproduce.py
+python -m unittest test_reproduce -v
+```
+
+Look for four positive gains, a lower bound of 41 entries, at least 11 exceptions for a list of 30, and two incompatible counter transitions. Try `python reproduce.py --slots 36` to change the proposed list size. These calculations start from tables and do not retrain models or repeat the original tests on reserved pages.
+
 ## Word and line endings
 
 In [positions.csv](data/positions.csv), divide `token_final` by `total` to estimate how often the sign ends a token. Divide `line_final` by `token_final` to answer a different question. Given a token ending in that sign, how often does it also end a line? The latter gives about 70% for ZL `m` and 10% for ZL `n`. The two samples use each editor's strict inclusion rules.

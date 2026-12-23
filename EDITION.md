@@ -8,15 +8,37 @@ Use Python 3.13 from the root. No installation or network access is needed for t
 
 ```sh
 python replicate.py
+python count_labels.py
 python reproduce.py
-python -m unittest test_reproduce
+python -m unittest test_reproduce test_replicate
 python -m unittest discover -s tests -p test_positional_inventory.py
 python -m unittest discover -s tests -p test_character_entropy.py
 ```
 
-The first command reads the actual IT and ZL records and calls the original [positional inventory](src/statistics/positional_inventory.py). It should find 14,251 tokens on 1,575 IT lines and 5,682 tokens on 682 ZL lines. It checks the four published m and n counts and displays r for comparison. This reruns the strict native part of E030. The spacing variants, alternate sign units and later validation studies are separate experiments.
+The first command reads [IT](corpus/IT.jsonl) and [ZL](corpus/ZL.jsonl) and calls the original [positional inventory](src/statistics/positional_inventory.py). It checks 14,251 tokens on 1,575 IT lines and 5,682 tokens on 682 ZL lines. For each reading it compares total, word-final and line-final counts for m, r and n against [six reference rows](data/positions.csv) from the [E030 report](reports/E030_POSITIONAL_INVENTORY_REPORT.md). A successful run ends with `PASS`. A missing, duplicate or mismatched row fails the run. Only the strict native counts are checked. The spacing variants, alternate sign units and later validation studies are outside this check.
 
-The second command works from aggregate tables. For another analysis, read one JSON object per line from a single file in [corpus](corpus). Filter by split, source and eligibility before counting. The [parser](src/corpus/ivtff.py) documents normalization. Keep doubtful readings separate and preserve the record identifiers.
+The [public atlas example](count_labels.py) builds an in-memory SQLite table from all five public readings and uses the [original selection logic](src/corpus/campaign_atlas.py). It counts one location even when multiple editors transcribed it. Expect 254 zodiac and 119 pharmaceutical locations on a corpus of 169 panels. The [historical census](reports/E2360_FIRST_CENSUS.md) used a larger inventory of 171 panels and found 254 and 178 respectively. Cite the population you used. No pictures or label meanings are scored.
+
+`reproduce.py` works from aggregate tables. For another analysis, read one JSON object per line from a single file in [corpus](corpus). Filter by split, source and eligibility before counting. The [parser](src/corpus/ivtff.py) documents normalization. Keep doubtful readings separate and preserve the record identifiers.
+
+## Reuse individual methods
+
+These selected tests use synthetic examples and the Python 3.13 standard library. Passing them checks the implementation on those examples. It does not reproduce a historical model fit.
+
+```sh
+python -m unittest discover -s tests -p test_qy_compression.py
+python -m unittest discover -s tests -p test_campaign_atlas.py
+python -m unittest discover -s tests -p test_campaign_scoring.py
+python -m unittest discover -s tests -p test_campaign_slots.py
+python -m unittest discover -s tests -p test_campaign_rivals.py
+python -m unittest discover -s tests -p test_campaign_native.py
+```
+
+For a model with no file access, see [whole-word prediction](tools/sheet_pair_model.py). For a worked probability check, compare the [q/y model](src/statistics/qy_compression.py) with [its tests](tests/test_qy_compression.py). For a comparison that should sometimes reject every offered answer, see [scoring](src/statistics/campaign_scoring.py). A separate [E1286 example](tests/test_E1286.py) was tested with NumPy 2.3.2.
+
+### Known gaps in historical tests
+
+The archived order and panel tests require external conversion and generator files. The tally and zodiac tests reference omitted modules. Calibration and prediction tests also depend on an unavailable E1338 module, even with NumPy installed. These are known examples from a targeted check. There is no verified environment for running the entire historical collection. Do not interpret an unavailable input as a failed scientific prediction.
 
 ## Corpus provenance and terms
 

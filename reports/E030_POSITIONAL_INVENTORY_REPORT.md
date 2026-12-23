@@ -1,3 +1,5 @@
+**Reproduction note.** Run `python replicate.py` from the repository root to verify the six strict native rows for m, r and n and the sample sizes. The other tables are outside this check. Code and inputs
+
 _Edited archive copy. Some lines were omitted. See [edition notes](../EDITION.md)._
 
 # E030: word endings and line endings are different signals

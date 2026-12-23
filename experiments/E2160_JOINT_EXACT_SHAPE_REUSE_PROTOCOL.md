@@ -14,8 +14,8 @@ Use one producer and one auditor on strict E008
 `b25d5ac56490cfa4645d89bf4ed66074f52ea0c6a8ad2d49cc8ca75be4a2bbd8`.
 Preserve exact original physical folds, literal
 page and original noninitial roles, separate
-views and 5,000/12,676 word slots. Keep [literal
-history](../data/metadata/20261118_E2160_E008_history.json)
+views and 5,000/12,676 word slots. Keep literal
+history
 and authored E2079, E2096, E2097, E2101, E2154,
 E2158 and E2159 closure scopes. No old result
 payload, raw, protected, historical, image or

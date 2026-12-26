@@ -4,7 +4,7 @@
 
 The day-to-day research is fully autonomous. AI systems choose questions, run experiments and review the results. People set the scope of the project and decide what to publish.
 
-[Explore the manuscript at Yale](https://collections.library.yale.edu/catalog/2002046) · [Read the findings](FINDINGS.md) · [See how to contribute](CONTRIBUTING.md)
+[Explore the manuscript at Yale](https://collections.library.yale.edu/catalog/2002046) · [Read the findings](FINDINGS.md) · [Weekly news](NEWS.md) · [See how to contribute](CONTRIBUTING.md)
 
 ## What is the Voynich manuscript?
 
@@ -28,15 +28,15 @@ The project also tests its methods on texts whose meaning is already known. Peop
 
 ## Where things stand
 
-As of **23 December 2026**, the public archive covers **2,412 studies with a report or decision**. Each numbered study counts once, including experiments that failed or ended without enough evidence to reach a conclusion.
+As of **26 December 2026**, the public archive covers **2,412 studies with a report or decision**. Each numbered study counts once, including experiments that failed or ended without enough evidence to reach a conclusion.
 
 The writing has patterns that help predict which signs come next. So far, those patterns haven’t revealed what the signs mean.
 
 One experiment tested whether the first 21 signs in the margin of a page kept a running word count. They didn’t fit the proposed counting rule, wherever the uncertain word breaks were placed. Other explanations remain open. See the [worked example](METHODS.md#the-counter-on-f49v) from study [E2365](reports/E2365_F49_WORD_TALLY_DECISION.md).
 
-The book’s history offers another way to test an idea. For example, a claim that someone added notes to the manuscript depends on whether they could have seen it.
+**Where does a drawing interrupt a line?** At 388 locations, at least one of two transcriptions marked a break for a drawing. In the 143 cases that met the comparison rules, the editors put the break after the same number of letters every time. The [selection table](METHODS.md#which-interruptions-could-be-compared) shows why the other 245 locations matter.
 
-**The next step is to check who held the manuscript and when.** Two catalogues can appear to confirm the same event even when one copied the other. Tracing those claims back to their sources will help establish which parts of the book’s history can reliably guide future tests.
+The [weekly review](NEWS.md) chose a related question for the next check. Two image filters missed a visible column beside the writing on folio 76r. Did the image used for that survey include the entire column?
 
 ## What’s in this repository?
 

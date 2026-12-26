@@ -46,3 +46,23 @@ Suppose a common list supplies a distinct slot for each caption on a panel. Othe
 The eight panels come from two physical groups, f71 and f72. Only 92 of 194 locations qualified as agreed single-word captions under a deterministic STA conversion. The other 102 impose no constraints. Different sign units, spelling variants or multiple signs mapping to the same sign change the question.
 
 To apply the idea elsewhere, use `profile(signs)` on a sequence of sign units, count each profile separately within each panel, and fill missing counts with zero. Decide which captions qualify before inspecting the bound. Keep multi-character units together.
+
+## Which interruptions could be compared?
+
+E2447 asked whether two editions put a drawing interruption after the same number of letters. A location is a line address in the editions. The comparison needs one mark on each side and letter sequences that can be lined up. Here is the complete accounting for the 388 locations marked by at least one editor.
+
+| Location in the two editions | Count | What the record permits |
+| --- | ---: | --- |
+| Only one edition marked it | 23 | 11 in IT alone and 12 in ZL alone |
+| Both marked it and at least one marked it more than once | 68 | No pairing of multiple interruptions was attempted |
+| One mark each, without two usable letter sequences | 107 | No comparison of positions |
+| One mark each, usable sequences differed | 47 | No comparison of positions |
+| One mark each, usable sequences identical | 143 | Compare the number of letters before each mark |
+
+Both editions marked **365** locations. Of these, 68 had multiple interruptions and **297** had a single mark in each edition. The split of the 154 excluded single-mark locations into 107 and 47 was checked after the weekly cutoff on 25 December. Among the 68 with multiple marks, 28 had matching letter sequences. Those locations still needed a rule for pairing the marks.
+
+The 388 locations came from 35 sheets. The final 143 came from 24. The rules had already excluded poorly aligned interruptions. Agreement on the alignment category was therefore automatic. Agreement on the number of preceding letters was a separate observation. If both editions give five letters, for instance, one can still place a mark after the second and the other after the third. In the selected records, the positions matched in 143 of 143 cases.
+
+Leaving out one sheet at a time and then one gathering at a time gave 24 and 11 checks. Every subset of the 143 matches necessarily agrees. These checks reuse the same observations. The number of sheets contributing the 154 exclusions cannot be recovered from these totals alone.
+
+[Return to the findings](FINDINGS.md) · [Weekly news](NEWS.md)

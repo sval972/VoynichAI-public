@@ -5,7 +5,8 @@ type: software
 authors:
   - family-names: Altoukhov
     given-names: Alex
-version: "2026.12.23"
+version: "2026.12.26"
+date-released: 2026-12-26
 abstract: "Tests of structural and interpretive hypotheses about the Voynich manuscript."
 license: BSD-3-Clause
 repository-code: "https://github.com/sval972/VoynichAI-public"

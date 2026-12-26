@@ -1,10 +1,12 @@
 # A researcher's guide to the evidence
 
-[Overview](README.md) · [Findings in date order](FINDINGS.md) · [Corpus and commands](EDITION.md) · [Study numbers](STUDIES.md)
+[Overview](README.md) · [Findings in date order](FINDINGS.md) · [Corpus and commands](EDITION.md) · [Study numbers](STUDIES.md) · [Weekly news](NEWS.md)
 
 **Where the project stands.** The writing has predictable structure across spaces. That observation alone cannot distinguish meaningful writing from a process that imitates it. None of six fixed implementations met the joint threshold on ZL. IT could not be assessed in that comparison. The label atlas did not establish a word meaning that transferred to another leaf. A useful next test would predict something on a different sheet that spelling, layout and repetition already struggle to explain.
 
 These 14 examples were selected retrospectively to cover the main questions in the findings, show both positive and failed tests, and offer different ways to check the evidence. They are not a representative sample of the numbered studies. Start with the question closest to yours. The last column says how far you can get here. A check from records starts with the distributed transcriptions. A table check starts later, with reported measurements. A report gives the historical method and outcome without promising a runnable reconstruction.
+
+For the [25 December update](NEWS.md), start with the [selection audit](reports/editorial_audit/SELECTION.md). The [eligibility rules](reports/graphic_site/AB.md) allowed different letter indices even after selection. In a separate design check, the [profile table](reports/attribution/DISJOINT.md) shows why dropping one sheet and dropping both text-only sheets have different consequences.
 
 ## Signs, words and page layout
 
@@ -15,7 +17,7 @@ These 14 examples were selected retrospectively to cover the main questions in t
 | [Does the entire previous word help? E2412](reports/E2412_SHEET_FORECAST_DECISION.md) | Exploratory. Gains on different sheets were small. Reassigning the preceding word did slightly better. This predicts whole spellings, a different task from E128. | **Report** · Inspect the [conditional models](tools/sheet_pair_model.py). |
 | [Where do repeated words occur? E2418](reports/E2418_REPEAT_DECISION.md) | Exploratory. Clustering on lines and fewer immediate repeats could reverse under alternative divisions. | **Report** · Compare the two spacing assumptions before reusing the result. |
 | [What follows a drawing interruption? E2429](reports/E2429_DRAWING_EDGES_DECISION.md) | Exploratory. The following sign resembled a line start. [E2430](reports/E2430_AFTER_PROFILE_DECISION.md) failed its controls for a distinct forecast. | **Reports** · Read the follow-up before treating the resemblance as predictive. |
-| [Do editors put spaces in the same places? E2445](reports/E2445_EXCLUSIVE_DIVISIONS_DECISION.md) | Descriptive. On 74 of 749 rows the letters agreed but spacing differed. | **Report** · Contrast [agreement on graphic interruptions](reports/E2447_GRAPHIC_RECORDS_DECISION.md), a more restricted sample. |
+| [Do editors put spaces in the same places? E2445](reports/E2445_EXCLUSIVE_DIVISIONS_DECISION.md) | Descriptive. On 74 of 749 rows the letters agreed but spacing differed. | **Report** · Contrast [the 143 matched positions](reports/E2447_GRAPHIC_RECORDS_DECISION.md) with [the 388 marked addresses](METHODS.md#which-interruptions-could-be-compared). |
 
 ## Pictures, counts and candidate explanations
 
@@ -32,7 +34,7 @@ These 14 examples were selected retrospectively to cover the main questions in t
 
 | Question and report | Evidence and limit | What you can check |
 | --- | --- | --- |
-| [Can attributed hands be compared fairly? E2448](reports/E2448_ATTRIBUTION_SUPPORT_DECISION.md) | Design check. The comparison covered 138 panels. No hand contrast survived every tested omission. This did not measure an effect of the writer. | **Report** · Inspect which combinations of attributes were represented. |
+| [Can attributed hands be compared fairly? E2448](reports/E2448_ATTRIBUTION_SUPPORT_DECISION.md) | Design check. The 138 panels came from 43 sheets. No hand contrast remained estimable after every single sheet or gathering omission. This did not measure an effect of the writer. | **Report** · Inspect which combinations of attributes were represented. |
 | [What does the date refer to?](reports/material_date/INDEX.md) | Historical review. The reported 1404–1438 interval concerns sampled parchment. The time between manufacture and writing remains unknown. | **Source review** · Follow the [dated accounts](reports/production_order/DATING_20261223.md). The laboratory calculation is unavailable. |
 
 ## Terms used in the reports
